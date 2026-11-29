@@ -6,7 +6,7 @@
 <meta name="ladipage-rules" content="v2">
 <title>Sun Saphia Residence – Tour căn hộ</title>
 <meta name="description" content="Tham quan Sun Saphia Residence: flycam toà tháp ven biển, vào từng căn Studio, 1PN, 2PN và tiện ích.">
-<meta property="og:image" content="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg">
 <!-- Google tag (gtag.js) – Google Ads AW-872503827 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-872503827"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","AW-872503827");/* Chuyển đổi "Sun Saphia – Gửi form": ghi khi khách gửi form hoặc để lại số trong khung chat (1 lần / số) */window.HHC_ADS_SEND_TO="AW-872503827/BtrxCMasq6QdEJO0haAD";/* Chuyển đổi "Bấm gọi": dán nhãn vào HHC_ADS_CALL_TO khi đã tạo trong Google Ads, ví dụ "AW-872503827/xxxx" */window.HHC_ADS_CALL_TO="";document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.HHC_ADS_CALL_TO&&window.gtag)gtag("event","conversion",{send_to:window.HHC_ADS_CALL_TO});},true);</script>
@@ -26,7 +26,7 @@ body{margin:0}
 html,body{height:100%}
 [hidden]{display:none!important}
 body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hidden}
-.stage{position:fixed;inset:0;background:var(--ink) url("https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg") center/cover no-repeat;overflow:hidden}
+.stage{position:fixed;inset:0;background:var(--ink) url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg") center/cover no-repeat;overflow:hidden}
 .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity .7s ease,transform .9s cubic-bezier(.5,0,.2,1),filter .9s ease}
 .stage video.on{opacity:1}
 .stage video.push-out{opacity:0;transform:scale(1.14);filter:blur(3px)}
@@ -113,7 +113,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <body>
 
 <div class="stage" id="stage">
-  <video id="vA" muted playsinline preload="auto" poster="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg"></video>
+  <video id="vA" muted playsinline preload="auto" poster="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg"></video>
   <video id="vB" muted playsinline preload="auto"></video>
   <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
   <div class="shade"></div>
@@ -186,26 +186,38 @@ const vids=[$("vA"),$("vB")];let front=0;
 const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const CDN="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@fa42bc6111703419577c8e6ab4594e349df9db00/landing/sun-saphia/tour/";
+// Video lấy thẳng từ GitHub (raw): không giới hạn dung lượng kho như jsDelivr
+const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/fa42bc6111703419577c8e6ab4594e349df9db00/landing/sun-saphia/tour/";
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
 const BLOB={};const bkey=n=>(PORT()?"p:":"l:")+n;
 // Tải sẵn video ngầm để bấm là phát ngay, không chờ mạng: đường bay vào trước, rồi phòng, rồi tiện ích
+const LOADING={};
+// Tải trọn 1 video vào bộ nhớ (blob kiểu video/mp4) – gọi nhiều lần chỉ tải 1 lần
+function getClip(n){
+  const key=bkey(n);if(BLOB[key])return Promise.resolve(BLOB[key]);
+  if(!LOADING[key])LOADING[key]=fetch(VBASE_()+n+".mp4").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})
+    .then(b=>BLOB[key]=URL.createObjectURL(new Blob([b],{type:"video/mp4"}))).catch(()=>{delete LOADING[key];return null});
+  return LOADING[key];
+}
 function preload(list){
-  let i=0;const next=()=>{if(i>=list.length)return;const n=list[i++];
-    const key=bkey(n);if(BLOB[key])return next();
-    fetch(VBASE_()+n+".mp4").then(r=>r.ok?r.blob():null).then(b=>{if(b)BLOB[key]=URL.createObjectURL(b)}).catch(()=>{}).finally(next)};
+  let i=0;const next=()=>{if(i>=list.length)return;getClip(list[i++]).finally(next)};
   next();next();
 }
 function preloadFor(key){
   const k={Studio:"st","1PN":"p1","2PN":"p2"}[key];
   preload(["enter-"+k,...TYPES[key].rooms.map(r=>r.id),"out-"+k]);
 }
-function play(name,{loop=false,push=false}={}){
+async function play(name,opt={}){
+  let url=BLOB[bkey(name)];
+  if(!url){const lt=setTimeout(()=>$("loadmsg").classList.add("on"),250);url=await getClip(name);clearTimeout(lt)}
+  return playUrl(name,url||VBASE_()+name+".mp4",opt);
+}
+function playUrl(name,url,{loop=false,push=false}={}){
   return new Promise(res=>{
     const v=vids[1-front],old=vids[front];
-    v.loop=loop;v.src=BLOB[bkey(name)]||VBASE_()+name+".mp4";v.currentTime=0;
+    v.loop=loop;v.src=url;v.currentTime=0;
     v.className=push?"push-in":"";
     const rate=/^(enter|out)-/.test(name)?1.6:loop?1:1.25;
     v.defaultPlaybackRate=v.playbackRate=reduce?1:rate;
