@@ -28,6 +28,14 @@ canvas{position:absolute;left:0;top:0}
 .plan{background:#fff;padding:8px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.7);overflow:hidden}
 .plan img{display:block;width:100%;border-radius:10px}
 .plan .cap2{position:absolute;left:18px;top:-26px;background:#F6C84F;color:#111;font-weight:900;font-size:28px;padding:6px 16px;border-radius:8px;transform:rotate(-3deg)}
+.chart{width:940px;background:rgba(8,14,24,.88);border:2px solid var(--gold);border-radius:18px;padding:22px 30px 18px;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.chart .ch{font-weight:900;font-size:30px;letter-spacing:1px;color:#FFD45A;margin-bottom:14px}
+.brow{display:flex;align-items:center;gap:16px;margin:12px 0}
+.brow .bl{width:170px;font-weight:800;font-size:34px}
+.brow .bt{flex:1;height:54px;background:rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
+.brow .bf{height:100%;width:0;border-radius:10px;box-shadow:0 0 18px rgba(246,188,62,.5)}
+.brow .bv{width:190px;text-align:right;font-weight:900;font-size:48px}
+.chart .cn{margin-top:10px;font-size:24px;color:rgba(255,255,255,.8);font-weight:600}
 .follow{background:#FE2C55;color:#fff;font-weight:900;font-size:44px;padding:18px 50px;border-radius:60px}
 </style></head><body>
 <canvas id="map" width="1080" height="1920"></canvas>
@@ -36,11 +44,11 @@ canvas{position:absolute;left:0;top:0}
 <img id="wm" src="sig/watermark.png" style="position:absolute;left:50%;top:50%;width:560px;transform:translate(-50%,-50%);opacity:.18;pointer-events:none">
 <img id="sig" style="position:absolute;left:50%;top:1250px;width:440px;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 0 10px rgba(0,0,0,.6))">
 <div id="ui"></div>
-<div class="src" id="src">Ảnh vệ tinh: Esri World Imagery · Ranh giới thành phố: © OpenStreetMap · Góc nhìn cá nhân, không phải khuyến nghị đầu tư</div>
+<div class="src" id="src">Ảnh vệ tinh: Esri World Imagery · Ranh giới thành phố: © OpenStreetMap · Thông tin tham khảo, không phải khuyến nghị đầu tư</div>
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=102.28; window.TOTAL=TOTAL;
+const TOTAL=101.71; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -114,11 +122,17 @@ function drawVec(t){
   zone('nuithanh','orange',w('s3','nam'),en('s3')+.2,t); zone('chulaiair','orange',w('s3','nam')+.3,en('s3')+.2,t);
   { const a=0; if(a>0)poly([[16.10,108.12],[16.07,108.22],[15.88,108.33],[15.57,108.47],[15.43,108.66]],ease((t-w('s3','nam')-1.0)/1.4),{color:'#fff',glow:'rgba(255,255,255,.9)',width:6,dash:[18,14],alpha:a}); }
   // s4 sea / mountain / river
-  zone('sontra','cyan',st('s4')+.2,42.9,t,7); zone('nhs','green',st('s4')+.35,42.9,t,7); zone('haichau','gold',st('s4')+.5,42.9,t,7);
+  zone('sontra','green',w('s4','núi')-.05,w('s4','chín')-.1,t,7);
+  if(window.C4){for(const c of window.C4){const a=win(t,c.t0+.15,w('s4','chín')-.15,.25,.25); if(a<=0)continue;
+      const q=P(POI[c.k][0],POI[c.k][1]); const y=c.side?c.top+115:c.top, x0=c.side?c.left+326:c.left+160;
+      vc.save();vc.globalAlpha=a;vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=14;vc.lineWidth=4;vc.setLineDash([]);
+      const p=ease((t-c.t0-.15)/.5);vc.beginPath();vc.moveTo(x0,y);vc.lineTo(x0+(q[0]-x0)*p,y+(q[1]-y)*p);vc.stroke();
+      if(c.k!=='sontra'){vc.fillStyle='#FF8A1F';vc.beginPath();vc.arc(q[0],q[1],11,0,7);vc.fill();vc.strokeStyle='#FF8A1F';vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],24+6*Math.sin(t*6),0,7);vc.stroke();}
+      vc.restore();}}
   // s5 university village, s6 high-tech park, s7 port
   { const a=win(t,st('s5')+1.0,en('s5')+.2,.4,.5); if(a>0){const ph=(t*1.6)%1; ring(POI.langdh,120,'#F6C34A',a*ease((t-st('s5')-1.0)/.6)); const q=P(POI.langdh[0],POI.langdh[1]); vc.save();vc.globalAlpha=a*(1-ph);vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=20;vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],120+ph*60,0,7);vc.stroke();vc.globalAlpha=a;vc.fillStyle='#FF8A1F';vc.beginPath();vc.arc(q[0],q[1],12,0,7);vc.fill();vc.restore();} }
   zone('cnc','cyan',st('s6')+1.6,en('s6')+.2,t,9);
-  { const a=win(t,st('s7')+1.0,en('s7')+.2,.3,.5); if(a>0){D.port.forEach(l=>poly(l,ease((t-st('s7')-1.0)/1.2),{color:'#F6C34A',glow:'rgba(246,195,74,.95)',core:'#FFF2C4',width:11,alpha:a,blur:20})); ring(POI.port,60+6*Math.sin(t*5),'#FF8A1F',a);} }
+  { const a=win(t,st('s7')+1.0,en('s7')+.2,.3,.5); if(a>0){{const pr=ease((t-st('s7')-1.0)/1.2); poly(D.portZone,pr,{color:'#F6C34A',glow:'rgba(246,195,74,.95)',core:'#FFF2C4',width:8,alpha:a,blur:20}); if(pr>=.98){vc.save();vc.globalAlpha=.25*a;vc.beginPath();D.portZone.forEach((q,i)=>{const s=P(q[0],q[1]);i?vc.lineTo(s[0],s[1]):vc.moveTo(s[0],s[1]);});vc.closePath();vc.fillStyle='#F6C34A';vc.fill();vc.restore();} poly(D.breakwater,ease((t-st('s7')-1.6)/1.0),{color:'#fff',glow:'rgba(255,255,255,.9)',width:5,dash:[14,10],alpha:a*.9,blur:12});} ring(POI.port,150+8*Math.sin(t*5),'#FF8A1F',a*.9);} }
   // s8 everything lights up
   const z8=st('s8')+1.8;
   [['lienchieu','gold'],['haivan','gold'],['haichau','gold'],['sontra','cyan'],['nhs','green'],['hoian','cyan'],['tamky','orange'],['nuithanh','orange']].forEach(([k,c],i)=>zone(k,c,z8+i*.18,en('s8')+.3,t,5));
@@ -132,18 +146,19 @@ function num(n,title,t0,t1){add(`<div class="gold" style="font-size:130px;line-h
 function big(txt,sub,t0,t1,top=1060,size=120){add(`<div class="gold" style="font-size:${size}px">${txt}</div>`,{left:'50%',top:top+'px',transform:X,width:'1040px'},t0,t1);if(sub)add(`<div class="tag" style="font-size:38px;white-space:normal;text-align:center;max-width:940px;line-height:1.25">${sub}</div>`,{left:'50%',top:(top+size+40)+'px',transform:X,width:'max-content',maxWidth:'940px'},t0+.3,t1);}
 function src(t,t0,t1){add(`<div class="chip" style="font-size:22px;border-width:1px;padding:8px 16px">Nguồn: ${t}</div>`,{left:'50%',top:'1780px',transform:X},t0,t1,'fade');}
 // s0 hook (photo)
-add('<div class="h1">Góc nhìn Hoàng Hiệp</div>',{left:'50%',top:'300px',transform:X,width:'1000px'},.1,en('s0'),'up');
+add('<div class="h1">Động lực phát triển</div>',{left:'50%',top:'300px',transform:X,width:'1000px'},.1,en('s0'),'up');
 add('<div class="gold" style="font-size:90px">ĐÀ NẴNG<br>10 NĂM TỚI</div>',{left:'50%',top:'420px',transform:X,width:'1040px'},w('s0','đà'),en('s0'));
-add('<div class="tag" style="font-size:56px">8 lý do · có số liệu</div>',{left:'50%',top:'690px',transform:X},w('s0','tám'),en('s0'));
+add('<div class="tag" style="font-size:56px">8 động lực · có số liệu</div>',{left:'50%',top:'690px',transform:X},w('s0','tám'),en('s0'));
 // s1 economy
 num(1,'Kinh tế tăng tốc',st('s1'),en('s1'));
-big('+10,31%','GRDP 9 tháng 2026',w('s1','grdp'),en('s1'),1110,120);
-[['du','Du lịch'],['logistics','Logistics'],['khu','Khu thương mại tự do'],['trung','TT tài chính quốc tế'],['công','Công nghiệp']].forEach(([k,n],i)=>add(`<div class="chip" style="font-size:26px;padding:8px 18px">${n}</div>`,{left:(60+(i%2)*480)+'px',top:(1350+Math.floor(i/2)*70)+'px'},w('s1',k),en('s1')));
-src('VietnamPlus, VOV · 10/2026',w('s1','grdp'),en('s1'));
-pin('hoian','<div class="chip" style="font-size:26px">Du lịch · Hội An</div>',w('s1','du')+.3,en('s1'),70);
-pin('port','<div class="chip" style="font-size:26px">Cảng Liên Chiểu</div>',w('s1','logistics')+.3,en('s1'));
-pin('haichau','<div class="chip" style="font-size:26px">Tài chính · Hải Châu</div>',w('s1','trung')+.3,en('s1'),70);
-pin('nuithanh','<div class="chip" style="font-size:26px">Công nghiệp · Chu Lai</div>',w('s1','công')+.3,en('s1'),70);
+{const bar=(lab,val,txt,col,t0)=>`<div class="brow" data-t0="${t0}"><div class="bl">${lab}</div><div class="bt"><div class="bf" style="background:${col}" data-w="${val/11*100}"></div></div><div class="bv" style="color:${col==='#9AA4B2'?'#DDE3EA':'#FFD45A'}">${txt}</div></div>`;
+ const e=add(`<div class="chart"><div class="ch">TĂNG TRƯỞNG GRDP · 9 THÁNG 2026</div>${bar('Đà Nẵng',10.31,'+10,31%','linear-gradient(90deg,#CC8418,#F6BC3E,#FFEA9A)',w('s1','grdp')-st('s1')+.2)}${bar('Cả nước',9.01,'+9,01%','#9AA4B2',w('s1','cao')-st('s1'))}<div class="cn">Đà Nẵng xếp thứ 9/34 tỉnh, thành · Quý III đạt 11,83%</div></div>`,{left:'50%',top:'1170px',transform:X},w('s1','grdp')-.2,en('s1'));
+ e.upd=(p,n)=>n.querySelectorAll('.brow').forEach(r=>{const k=ease((p-(+r.dataset.t0-(w('s1','grdp')-.2-st('s1'))))/0.9);const f=r.querySelector('.bf');f.style.width=(+f.dataset.w*k)+'%';r.style.opacity=Math.min(1,k*3);r.querySelector('.bv').style.opacity=k>.6?1:0;});}
+src('Cục Thống kê, VietnamPlus, VOV · 10/2026',w('s1','grdp'),en('s1'));
+pin('hoian','<div class="chip" style="font-size:26px;position:relative;left:170px">Du lịch · Hội An</div>',w('s1','du')+.3,en('s1'),-20);
+pin('port','<div class="chip" style="font-size:26px;position:relative;left:-160px">Logistics · Cảng Liên Chiểu</div>',w('s1','logistics')+.3,en('s1'),-70);
+pin('haichau','<div class="chip" style="font-size:26px;position:relative;left:-180px">Tài chính · Hải Châu</div>',w('s1','trung')+.3,en('s1'),10);
+pin('nuithanh','<div class="chip" style="font-size:26px;position:relative;left:190px">Công nghiệp · Chu Lai</div>',w('s1','công')+.3,en('s1'),-20);
 // s2 scale
 num(2,'Quy mô mới sau hợp nhất',st('s2'),en('s2'));
 big('11.859 km²','Lớn nhất trong 6 TP trực thuộc Trung ương',w('s2','mười'),en('s2'),1160,120);
@@ -160,9 +175,9 @@ add('<div class="plan" style="width:780px"><div class="cap2">CẢNG CHU LAI · K
 num(4,'Chất lượng sống',st('s4'),en('s4'));
 big('~16 TRIỆU','lượt khách lưu trú · 9 tháng 2026',w('s4','chín'),en('s4'),1300,110);
 src('VietnamPlus · 10/2026 · Flycam biển Mỹ Khê',w('s4','chín'),en('s4'));
-add('<div class="tag" style="font-size:60px">Biển Mỹ Khê</div>',{left:'50%',top:'1180px',transform:X},42.65,43.8,'pop');
-add('<div class="tag" style="font-size:60px">Núi Sơn Trà</div>',{left:'50%',top:'1180px',transform:X},43.8,44.55,'pop');
-add('<div class="tag" style="font-size:60px">Sông Hàn</div>',{left:'50%',top:'1180px',transform:X},44.55,45.4,'pop');
+const C4=[{k:'mykhe',img:'mykhe.png',cap:'BIỂN MỸ KHÊ',left:710,top:1190,t0:w('s4','biển')-.25},{k:'sontra',img:'sontra.jpg',cap:'NÚI SƠN TRÀ',left:40,top:530,side:1,t0:w('s4','núi')-.2},{k:'rong',img:'songhan.jpg',cap:'SÔNG HÀN',left:50,top:1190,t0:w('s4','sông')-.2}];
+C4.forEach(c=>{c.el=add(`<div class="plan" style="width:320px;padding:6px"><div class="cap2" style="font-size:22px">${c.cap}</div><img src="img/${c.img}" style="height:190px;object-fit:cover"></div>`,{left:c.left+'px',top:c.top+'px'},c.t0,w('s4','chín')-.15,'pop');});
+window.C4=C4;
 // s5 education
 num(5,'Giáo dục',st('s5'),en('s5'));
 big('300 HA','Làng Đại học · ~60.000 sinh viên',w('s5','làng'),en('s5'),990,100);
@@ -189,10 +204,10 @@ add('<div class="h1">Nhưng…</div>',{left:'50%',top:'300px',transform:X,width:
 add('<div class="stamp" style="font-size:62px;white-space:normal;text-align:center;line-height:1.15">KHÔNG PHẢI BĐS NÀO<br>CŨNG TĂNG GIÁ</div>',{left:'50%',top:'560px',marginLeft:'-450px',width:'900px'},w('s9','không'),en('s9'),'stamp');
 add('<div class="tag" style="font-size:44px">Thị trường càng lớn, phân hóa càng mạnh</div>',{left:'50%',top:'1000px',transform:X},w('s9','thị'),en('s9'));
 // s10 three groups
-add('<div class="h1">3 nhóm tôi quan tâm</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s10'),en('s10'),'up');
+add('<div class="h1">3 nhóm BĐS đáng chú ý</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s10'),en('s10'),'up');
 add('<div class="chip" style="font-size:38px;white-space:normal;width:960px"><b>1 · Nhà ở thực</b> nơi dân số và việc làm tăng</div>',{left:'60px',top:'440px'},w('s10','nhà'),en('s10'));
 add('<div class="chip" style="font-size:38px;white-space:normal;width:960px"><b>2 · Thương mại, khách sạn, căn hộ dịch vụ</b> nơi kinh doanh thực chất</div>',{left:'60px',top:'580px'},w('s10','thương'),en('s10'));
-add('<div class="chip" style="font-size:38px;white-space:normal;width:960px"><b>3 · BĐS gắn công nghiệp, logistics, hạ tầng</b></div>',{left:'60px',top:'760px'},w('s10','bất'),en('s10'));
+add('<div class="chip" style="font-size:38px;white-space:normal;width:960px"><b>3 · BĐS gắn công nghiệp, logistics, hạ tầng</b></div>',{left:'60px',top:'760px'},w('s10','bất',1),en('s10'));
 // s11
 add('<div class="h1" style="font-size:52px">Còn bạn quan tâm</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s11'),TOTAL,'up');
 add('<div class="gold" style="font-size:100px">NHÓM NÀO?</div>',{left:'50%',top:'410px',transform:X,width:'1040px'},w('s11','nhóm'),TOTAL);
@@ -209,7 +224,7 @@ function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if
 async function getFly(seg,t){const i=Math.min(seg.n,Math.max(1,Math.floor((t-seg.t0)*30)+1));const k=seg.id+'/'+String(i).padStart(5,'0');
   if(!flyImg[k]){const im=new Image();im.src='fly/'+k+'.jpg';flyImg[k]=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)});}
   const im=await flyImg[k]; delete flyImg[k]; return im;}
-const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Hình ảnh Đà Nẵng · Góc nhìn cá nhân, không phải khuyến nghị đầu tư';
+const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Hình ảnh Đà Nẵng · Thông tin tham khảo, không phải khuyến nghị đầu tư';
 window.render=async function(t){
   C=cam(t); const F=flyAt(t);
   if(!F||F.a<1){await drawMap(); drawVec(t);} else {vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920);}
@@ -222,7 +237,7 @@ window.render=async function(t){
     else if(e.anim==='up'){const k=ease(p/.45);op=k;tf=`translateY(${(1-k)*40}px)`;}
     else if(e.anim==='fade'){op=ease(p/.5);}
     else if(e.anim==='pin'){const q=P(e.poi[0],e.poi[1]);n.style.left=q[0]+'px';n.style.top=q[1]+'px';const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.5+.5*k})`;}
-    n.style.opacity=Math.max(0,Math.min(op,fo));n.style.transform=(e.cx?e.cx+' ':'')+tf;
+    if(e.upd)e.upd(p,n); n.style.opacity=Math.max(0,Math.min(op,fo));n.style.transform=(e.cx?e.cx+' ':'')+tf;
     const gs=n.querySelectorAll('.gold'); if(gs.length){const f=((t-e.t0)/2.4)%1, tri=1-Math.abs(2*f-1); const pos=(100-tri*100).toFixed(1); gs.forEach(g=>g.style.backgroundPosition=pos+'% 0, 0 0');}}
   {const S0=st('s11')-0.6, el=document.getElementById('sig'), wm=document.getElementById('wm');
    if(t>=S0){const i=Math.min(243,Math.floor((t-S0)*54)+1);const src='sig/w/'+String(i).padStart(5,'0')+'.png';
