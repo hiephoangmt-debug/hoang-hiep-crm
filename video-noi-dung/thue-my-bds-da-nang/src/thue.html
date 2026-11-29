@@ -1,0 +1,294 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--gold:#F2C14E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05080d;font-family:Inter,sans-serif;color:#fff}
+canvas{position:absolute;left:0;top:0}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 40%,rgba(3,10,32,.6) 100%),linear-gradient(180deg,rgba(3,10,32,.5) 0%,rgba(3,10,32,0) 28%,rgba(3,10,32,0) 70%,rgba(3,10,32,.65) 100%)}
+.el{position:absolute;opacity:0;will-change:transform,opacity}
+.h1{font-weight:900;text-transform:uppercase;letter-spacing:2px;font-size:56px;text-align:center;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.h1:after{content:"";display:block;width:220px;height:6px;margin:14px auto 0;background:linear-gradient(90deg,#F6D06A,#E09A2C);border-radius:3px}
+.gold{font-weight:900;font-size:100px;text-align:center;line-height:1.22;padding-top:.1em;background-image:linear-gradient(105deg,rgba(255,255,255,0) 44%,rgba(255,250,225,.75) 50%,rgba(255,255,255,0) 56%),linear-gradient(180deg,#FFE27A 0%,#F6BC3E 50%,#D08A1C 100%);background-size:320% 100%,100% 100%;background-repeat:no-repeat;background-position:100% 0,0 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.2px rgba(70,34,0,.9);paint-order:stroke fill;filter:drop-shadow(0 3px 2px rgba(0,0,0,.9)) drop-shadow(0 0 1px rgba(0,0,0,.9))}
+.tag{background:linear-gradient(180deg,#F8D46E,#DFA23A);color:#1b1205;font-weight:900;font-size:40px;padding:12px 30px;border-radius:10px;white-space:nowrap;box-shadow:0 8px 26px rgba(0,0,0,.5);transform-origin:center}
+.chip{background:rgba(9,24,60,.88);border:2px solid var(--gold);color:#fff;font-weight:800;font-size:34px;padding:12px 22px;border-radius:12px;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.chip b{color:var(--gold)}
+.pin{position:absolute;width:0;height:0}
+.pin .lab{position:absolute;left:0;top:-92px;transform:translateX(-50%)}
+.pin .dot{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#fff;border:6px solid #FF8A1F;box-shadow:0 0 20px #FF8A1F}
+.press{width:980px;background:#fff;color:#111;border-radius:14px;padding:30px 34px 26px;border:4px solid var(--gold);box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.press .k{position:absolute;left:-14px;top:-34px;transform:rotate(-4deg);background:#F6C84F;color:#111;font-weight:900;font-size:34px;padding:8px 20px;border-radius:8px;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.press .t{font-weight:800;font-size:42px;line-height:1.25;font-family:Georgia,serif}
+.press .t mark{background:#FDE68A;padding:0 4px}
+.press .s{margin-top:16px;font-size:26px;color:#555;font-weight:600}
+.src{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:24px;color:rgba(255,255,255,.75);font-weight:600;text-shadow:0 2px 6px #000}
+.cap{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font-weight:900;font-style:italic;font-size:50px;line-height:1.2;text-transform:uppercase;text-shadow:0 3px 0 #000,0 0 18px rgba(0,0,0,.9)}
+.cap .w{opacity:.55}.cap .w.on{opacity:1;color:var(--gold)}
+.stamp{border:10px solid #E5484D;color:#E5484D;font-weight:900;padding:14px 30px;border-radius:18px;transform:rotate(-6deg);letter-spacing:2px;background:rgba(0,0,0,.45)}
+.plan{background:#fff;padding:8px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.7);overflow:hidden}
+.plan img{display:block;width:100%;border-radius:10px}
+.plan .cap2{position:absolute;left:18px;top:-26px;background:#F6C84F;color:#111;font-weight:900;font-size:28px;padding:6px 16px;border-radius:8px;transform:rotate(-3deg)}
+.chart{width:940px;background:rgba(9,24,60,.9);border:2px solid var(--gold);border-radius:18px;padding:22px 30px 18px;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.chart .ch{font-weight:900;font-size:30px;letter-spacing:1px;color:#FFD45A;margin-bottom:14px}
+.brow{display:flex;align-items:center;gap:16px;margin:12px 0}
+.brow .bl{width:170px;font-weight:800;font-size:34px}
+.brow .bt{flex:1;height:54px;background:rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
+.brow .bf{height:100%;width:0;border-radius:10px;box-shadow:0 0 18px rgba(246,188,62,.5)}
+.brow .bv{width:190px;text-align:right;font-weight:900;font-size:48px}
+.chart .cn{margin-top:10px;font-size:24px;color:rgba(255,255,255,.8);font-weight:600}
+.tl{width:960px;background:rgba(9,24,60,.9);border:2px solid var(--gold);border-radius:18px;padding:26px 30px;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.tl .it{display:flex;gap:18px;align-items:flex-start;margin:10px 0;opacity:0;transform:translateX(-20px)}
+.tl .d{min-width:210px;font-weight:900;font-size:32px;color:#FFD45A}
+.tl .x{font-weight:700;font-size:32px;line-height:1.25}
+.tl .x small{display:block;font-size:24px;color:rgba(255,255,255,.7);font-weight:600}
+.cols{display:flex;gap:22px;width:980px}
+.col{flex:1;background:rgba(9,24,60,.9);border-radius:18px;padding:24px 24px 18px;border:3px solid}
+.col h3{margin:0 0 14px;font-size:36px;font-weight:900}
+.col div{font-size:31px;font-weight:700;line-height:1.3;margin:10px 0}
+.price{display:flex;gap:40px;align-items:flex-end;height:520px;padding:0 20px}
+.pc{width:230px;text-align:center}
+.pc .bar{width:150px;margin:0 auto;border-radius:12px 12px 0 0;background:linear-gradient(180deg,#9AA4B2,#5f6b7c);position:relative;height:0}
+.pc .tax{position:absolute;left:0;right:0;top:0;background:linear-gradient(180deg,#FF8A5B,#E5484D);border-radius:12px 12px 0 0}
+.pc .v{font-weight:900;font-size:50px;margin-bottom:10px}
+.pc .l{font-weight:800;font-size:28px;margin-top:12px;color:rgba(255,255,255,.85)}
+.lab2{position:absolute;transform:translate(-50%,-50%);white-space:nowrap}
+.follow{background:#FE2C55;color:#fff;font-weight:900;font-size:44px;padding:18px 50px;border-radius:60px}
+</style></head><body>
+<canvas id="map" width="1080" height="1920"></canvas>
+<canvas id="vec" width="1080" height="1920"></canvas>
+<div id="vig"></div>
+<img id="wm" src="sig/watermark.png" style="position:absolute;left:50%;top:50%;width:560px;transform:translate(-50%,-50%);opacity:.18;pointer-events:none">
+<img id="sig" style="position:absolute;left:50%;top:1250px;width:440px;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 0 10px rgba(0,0,0,.6))">
+<div id="ui"></div>
+<div class="src" id="src">Ảnh vệ tinh: Esri World Imagery · Ranh giới: © OpenStreetMap · Thông tin tham khảo, không phải khuyến nghị đầu tư</div>
+<script src="data.js"></script><script src="fly.js"></script>
+<script>
+const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
+const TOTAL=118.69; window.TOTAL=TOTAL;
+const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
+const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
+// ---------- projection ----------
+function merc0(lat,lon){const x=(lon+180)/360*256;const r=lat*Math.PI/180;const y=(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*256;return[x,y];}
+const ss=x=>x*x*(3-2*x);
+function cam(t){const K=D.cam.keys;if(t<=K[0][0]){const a=K[0];const m=merc0(a[1],a[2]);return{x:m[0],y:m[1],z:a[3],r:a[4]};}
+  for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1];if(t>=a[0]&&t<=b[0]){const u=ss(b[0]>a[0]?(t-a[0])/(b[0]-a[0]):1);const A=merc0(a[1],a[2]),B=merc0(b[1],b[2]);
+    return{x:A[0]+(B[0]-A[0])*u,y:A[1]+(B[1]-A[1])*u,z:a[3]+(b[3]-a[3])*u,r:a[4]+(b[4]-a[4])*u};}}
+  const a=K[K.length-1];const m=merc0(a[1],a[2]);return{x:m[0],y:m[1],z:a[3],r:a[4]};}
+let C=null;
+function P(lat,lon){const m=merc0(lat,lon);const k=Math.pow(2,C.z);let dx=(m[0]-C.x)*k,dy=(m[1]-C.y)*k;const a=C.r*Math.PI/180;return[540+dx*Math.cos(a)-dy*Math.sin(a),960+dx*Math.sin(a)+dy*Math.cos(a)];}
+// ---------- tiles ----------
+const cache={};
+function tile(z,x,y){const k=z+'/'+x+'/'+y;if(!cache[k]){const im=new Image();im.src='tiles/'+k+'.jpg';cache[k]=im;im._p=new Promise(r=>{im.onload=()=>r(true);im.onerror=()=>r(false)});}return cache[k];}
+const mc=document.getElementById('map').getContext('2d'), vc=document.getElementById('vec').getContext('2d');
+async function drawMap(){
+  const L=Math.max(3,Math.min(17,Math.floor(C.z+0.4))), s=Math.pow(2,C.z-L), cx=C.x*Math.pow(2,L), cy=C.y*Math.pow(2,L), h=1110/s;
+  const list=[];for(let tx=Math.floor((cx-h)/256);tx<=Math.floor((cx+h)/256);tx++)for(let ty=Math.floor((cy-h)/256);ty<=Math.floor((cy+h)/256);ty++){const n=1<<L; if(ty<0||ty>=n)continue; list.push([tx,ty,tile(L,((tx%n)+n)%n,ty)]);}
+  await Promise.all(list.map(l=>l[2]._p));
+  mc.setTransform(1,0,0,1,0,0);mc.fillStyle='#0a1838';mc.fillRect(0,0,1080,1920);
+  mc.translate(540,960);mc.rotate(C.r*Math.PI/180);mc.scale(s,s);
+  for(const [tx,ty,im] of list){if(im.complete&&im.naturalWidth)mc.drawImage(im,tx*256-cx,ty*256-cy,256.6,256.6);}
+  mc.setTransform(1,0,0,1,0,0);
+  // sea unify: open-sea pixels (dark, bluish) -> one smooth sea colour (+ big blur) to hide imagery tile seams
+  if(!window._off){window._off=document.createElement('canvas');_off.width=108;_off.height=192;window._oc=_off.getContext('2d');
+    window._big=document.createElement('canvas');_big.width=1080;_big.height=1920;window._bc=_big.getContext('2d');}
+  _oc.filter='blur(14px)';_oc.clearRect(0,0,108,192);_oc.drawImage(mc.canvas,0,0,108,192);_oc.filter='none';
+  _bc.imageSmoothingQuality='high';_bc.drawImage(_off,0,0,1080,1920);
+  const A=mc.getImageData(0,0,1080,1920), B=_bc.getImageData(0,0,1080,1920), a=A.data, bb=B.data;
+  const SR=10,SG=26,SB=60;
+  for(let i=0;i<a.length;i+=4){const r=a[i],g=a[i+1],bl=a[i+2];const lum=(r+g+bl)/3;
+    if(bl>r+4 && lum<88){const k=lum<60?1:(88-lum)/28; const tr=SR*.6+bb[i]*.4, tg=SG*.6+bb[i+1]*.4, tb=SB*.6+bb[i+2]*.4;
+      a[i]=r+(tr-r)*k;a[i+1]=g+(tg-g)*k;a[i+2]=bl+(tb-bl)*k;}}
+  mc.putImageData(A,0,0);
+  // grade: slightly darker & warmer like reference
+  mc.globalCompositeOperation='soft-light';mc.fillStyle='rgba(20,60,150,.55)';mc.fillRect(0,0,1080,1920);mc.globalCompositeOperation='source-over';mc.fillStyle='rgba(6,16,44,.16)';mc.fillRect(0,0,1080,1920);
+}
+// ---------- vectors ----------
+const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+function poly(pts,prog,style){ // pts lat/lon list, prog 0..1 draw-on
+  const sp=pts.map(p=>P(p[0],p[1]));let tot=0;const seg=[];for(let i=1;i<sp.length;i++){const d=Math.hypot(sp[i][0]-sp[i-1][0],sp[i][1]-sp[i-1][1]);seg.push(d);tot+=d;}
+  let lim=tot*prog;vc.beginPath();vc.moveTo(sp[0][0],sp[0][1]);
+  for(let i=1;i<sp.length;i++){if(lim<=0)break;if(seg[i-1]<=lim){vc.lineTo(sp[i][0],sp[i][1]);lim-=seg[i-1];}else{const f=lim/seg[i-1];vc.lineTo(sp[i-1][0]+(sp[i][0]-sp[i-1][0])*f,sp[i-1][1]+(sp[i][1]-sp[i-1][1])*f);lim=0;}}
+  vc.save();vc.lineJoin='round';vc.lineCap='round';vc.setLineDash(style.dash||[]);
+  vc.shadowColor=style.glow;vc.shadowBlur=style.blur||18;vc.strokeStyle=style.color;vc.globalAlpha=style.alpha??1;vc.lineWidth=style.width;vc.stroke();
+  vc.shadowBlur=0;vc.lineWidth=style.width*0.45;vc.strokeStyle=style.core||style.color;vc.stroke();vc.restore();
+}
+const BOUND=D.bound, POI=D.poi, ZN=D.zones;
+function win(t,a,b,fi=.4,fo=.4){return Math.max(0,Math.min(1,(t-a)/fi,(b-t)/fo));}
+let SP=[];
+function spotPoly(pts,a){SP.push({k:'p',pts:pts.map(q=>P(q[0],q[1])),a});}
+function spotCirc(q,r,a){SP.push({k:'c',q,r,a});}
+function ring(p,r,col,a){const q=P(p[0],p[1]);spotCirc(q,r*1.15,a);vc.save();vc.globalAlpha=a;vc.strokeStyle=col;vc.shadowColor=col;vc.shadowBlur=24;vc.lineWidth=7;vc.beginPath();vc.arc(q[0],q[1],r,0,7);vc.stroke();vc.globalAlpha=a*.18;vc.fillStyle=col;vc.fill();vc.restore();}
+const COL={gold:['#F6C34A','rgba(246,195,74,.95)'],cyan:['#6FE3FF','rgba(111,227,255,.95)'],orange:['#FF8A5B','rgba(255,138,91,.95)'],green:['#7CF29A','rgba(124,242,154,.95)'],white:['#ffffff','rgba(255,255,255,.95)']};
+function zone(k,c,t0,t1,t,width=6){const a=win(t,t0,t1,.35,.5);if(a<=0)return;const p=ease((t-t0)/1.4);const [col,glow]=COL[c];
+  for(const r of ZN[k]){poly(r,p,{color:col,glow:glow,width:width,alpha:a,blur:22}); spotPoly(r,a*Math.min(1,p*1.3));
+    if(p>=.98){vc.save();vc.globalAlpha=.20*a;vc.beginPath();r.forEach((q,i)=>{const s=P(q[0],q[1]);i?vc.lineTo(s[0],s[1]):vc.moveTo(s[0],s[1]);});vc.closePath();vc.fillStyle=col;vc.fill();vc.restore();}}}
+
+function drawVec(t){
+  vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920); SP=[];
+  // s0/s1: VN + US nodes
+  {const a=win(t,0.6,en('s1')+.2,.4,.5); if(a>0){ring(POI.vn,26+3*Math.sin(t*5),'#F6C34A',a); ring(POI.us,26+3*Math.sin(t*5+1),'#6FE3FF',a);}}
+  // s1 arcs
+  arc(POI.vn,POI.us,ease((t-w('s1','bán'))/1.4),'#F6C34A',14,win(t,w('s1','bán'),en('s1')+.2),.32);
+  arc(POI.us,POI.vn,ease((t-w('s1','mua'))/1.4),'#6FE3FF',4,win(t,w('s1','mua'),en('s1')+.2),.18);
+  // s4 detour: China -> VN -> US
+  {const a=win(t,st('s4')+.3,en('s4')+.2,.4,.5); if(a>0){ring(POI.cn,30,'#FF8A5B',a); ring(POI.vn,26,'#F6C34A',a); ring(POI.us,26,'#6FE3FF',a);}}
+  arc(POI.cn,POI.vn,ease((t-w('s4','nhập'))/1.2),'#FF8A5B',11,win(t,w('s4','nhập'),en('s4')+.2),.25);
+  arc(POI.vn,POI.us,ease((t-w('s4','xuất'))/1.4),'#F6C34A',11,win(t,w('s4','xuất'),en('s4')+.2),.32);
+  // s5 sea lanes + Bien Dong
+  {const a=win(t,w('s5','biển')-.3,en('s5')+.3,.4,.5); if(a>0){D.lanes.forEach((l,i)=>poly(l,ease((t-w('s5','biển')+.3-i*.2)/1.6),{color:'#6FE3FF',glow:'rgba(111,227,255,.95)',core:'#E6FBFF',width:7,alpha:a,blur:20,dash:[22,14]})); spotPoly(D.bdong,a);
+     const ph=(t*1.2)%1; D.lanes.forEach(l=>{const q=along(l,ph);vc.save();vc.globalAlpha=a;vc.fillStyle='#fff';vc.shadowColor='#6FE3FF';vc.shadowBlur=20;vc.beginPath();vc.arc(q[0],q[1],9,0,7);vc.fill();vc.restore();});}}
+  {const a=win(t,w('s5','nằm'),en('s5')+.3,.3,.5); if(a>0) ring(POI.dn,34+4*Math.sin(t*6),'#F6C34A',a);}
+  // s6 Da Nang boundary
+  {const a=win(t,st('s6')+1.2,en('s6')+.3,.4,.5); if(a>0){const p=ease((t-st('s6')-1.2)/2.0); poly(BOUND,p,{color:'#fff',glow:'rgba(255,255,255,.95)',width:5,alpha:a,blur:20}); spotPoly(BOUND,a*Math.max(0,(p-.5)/.5));}}
+  // s7 industrial parks + port
+  [['hoaninh','#6FE3FF','hòa'],['vsip','#F6C34A','vsip'],['port','#FF8A1F','cảng']].forEach(([k,c,kw])=>{const t0=w('s7',kw);const a=win(t,t0,en('s7')+.2,.3,.5); if(a>0){const q=P(POI[k][0],POI[k][1]),ph=((t-t0)*1.3)%1; ring(POI[k],62+4*Math.sin(t*5),c,a*ease((t-t0)/.5)); vc.save();vc.globalAlpha=a*(1-ph)*.8;vc.strokeStyle=c;vc.shadowColor=c;vc.shadowBlur=16;vc.lineWidth=4;vc.beginPath();vc.arc(q[0],q[1],62+ph*90,0,7);vc.stroke();vc.restore();}});
+}
+function bez(A,B,lift){const mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2,dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);const nx=dy/L,ny=-dx/L;const s=(nx*0+ny*-1)>0?1:-1;return [mx+s*nx*L*lift,my+s*ny*L*lift];}
+function arc(a,b,prog,col,width,al,lift){if(al<=0||prog<=0)return;const A=P(a[0],a[1]),B=P(b[0],b[1]),M=bez(A,B,lift);const N=80,pts=[];
+  for(let i=0;i<=N*prog;i++){const u=i/N;pts.push([(1-u)*(1-u)*A[0]+2*(1-u)*u*M[0]+u*u*B[0],(1-u)*(1-u)*A[1]+2*(1-u)*u*M[1]+u*u*B[1]]);}
+  if(pts.length<2)return;
+  vc.save();vc.globalAlpha=al;vc.lineCap='round';vc.lineJoin='round';vc.strokeStyle=col;vc.shadowColor=col;vc.shadowBlur=26;vc.lineWidth=width;vc.beginPath();pts.forEach((p,i)=>i?vc.lineTo(p[0],p[1]):vc.moveTo(p[0],p[1]));vc.stroke();
+  vc.shadowBlur=0;vc.strokeStyle='rgba(255,255,255,.85)';vc.lineWidth=Math.max(2,width*.3);vc.stroke();
+  const e=pts[pts.length-1],e0=pts[Math.max(0,pts.length-4)],ang=Math.atan2(e[1]-e0[1],e[0]-e0[0]),hs=14+width*1.4;
+  vc.fillStyle=col;vc.shadowColor=col;vc.shadowBlur=20;vc.beginPath();vc.moveTo(e[0]+Math.cos(ang)*hs*.6,e[1]+Math.sin(ang)*hs*.6);vc.lineTo(e[0]+Math.cos(ang+2.5)*hs,e[1]+Math.sin(ang+2.5)*hs);vc.lineTo(e[0]+Math.cos(ang-2.5)*hs,e[1]+Math.sin(ang-2.5)*hs);vc.closePath();vc.fill();
+  if(prog>=1){const n=Math.max(2,Math.round(width/3));for(let k=0;k<n;k++){const u=((Date.now?0:0)+T_NOW*0.45+k/n)%1;const p=[(1-u)*(1-u)*A[0]+2*(1-u)*u*M[0]+u*u*B[0],(1-u)*(1-u)*A[1]+2*(1-u)*u*M[1]+u*u*B[1]];vc.fillStyle='#fff';vc.shadowColor=col;vc.shadowBlur=18;vc.beginPath();vc.arc(p[0],p[1],Math.max(4,width*.45),0,7);vc.fill();}}
+  vc.restore(); SP.push({k:'c',q:A,r:60,a:al}); SP.push({k:'c',q:B,r:60,a:al});}
+function along(l,u){const sp=l.map(p=>P(p[0],p[1]));let tot=0;const seg=[];for(let i=1;i<sp.length;i++){const d=Math.hypot(sp[i][0]-sp[i-1][0],sp[i][1]-sp[i-1][1]);seg.push(d);tot+=d;}let r=tot*u;for(let i=1;i<sp.length;i++){if(r<=seg[i-1]){const f=r/seg[i-1];return[sp[i-1][0]+(sp[i][0]-sp[i-1][0])*f,sp[i-1][1]+(sp[i][1]-sp[i-1][1])*f];}r-=seg[i-1];}return sp[sp.length-1];}
+let T_NOW=0;
+
+function applyDim(){const A=Math.max(0,...SP.map(s=>s.a));if(A<=0.01)return;
+  if(!window._dc){window._dc=document.createElement('canvas');_dc.width=1080;_dc.height=1920;window._dx=_dc.getContext('2d');}
+  const x=_dx;x.globalCompositeOperation='source-over';x.filter='none';x.clearRect(0,0,1080,1920);x.fillStyle='rgba(3,9,28,'+(0.62*A)+')';x.fillRect(0,0,1080,1920);
+  x.globalCompositeOperation='destination-out';x.filter='blur(16px)';x.fillStyle='#000';
+  for(const s of SP){if(s.a<=0)continue;x.globalAlpha=Math.min(1,s.a);x.beginPath();if(s.k==='c'){x.arc(s.q[0],s.q[1],s.r,0,7);}else{s.pts.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();}x.fill();}
+  x.globalAlpha=1;x.filter='none';x.globalCompositeOperation='source-over';mc.drawImage(_dc,0,0);}
+// ---------- UI elements ----------
+const ui=document.getElementById('ui'), els=[];
+function add(html,css,t0,t1,anim='pop'){const d=document.createElement('div');d.className='el';d.innerHTML=html;Object.assign(d.style,css);ui.appendChild(d);const e={n:d,t0,t1,anim,cx:css.transform||''};els.push(e);return e;}
+function pin(key,html,t0,t1,dy=-92){const e=add(`<div class="dot"></div><div class="lab" style="top:${dy}px">${html}</div>`,{},t0,t1,'pin');e.n.classList.add('pin');e.poi=POI[key];return e;}
+const X='translateX(-50%)';
+function num(n,title,t0,t1){add(`<div class="gold" style="font-size:130px;line-height:1">0${n}</div>`,{left:'50%',top:'250px',transform:X,width:'1040px'},t0,t1);add(`<div class="h1" style="font-size:48px">${title}</div>`,{left:'50%',top:'410px',transform:X,width:'1040px'},t0+.25,t1,'up');}
+function big(txt,sub,t0,t1,top=1060,size=120){add(`<div class="gold" style="font-size:${size}px">${txt}</div>`,{left:'50%',top:top+'px',transform:X,width:'1040px'},t0,t1);if(sub)add(`<div class="tag" style="font-size:38px;white-space:normal;text-align:center;max-width:940px;line-height:1.25">${sub}</div>`,{left:'50%',top:(top+size+40)+'px',transform:X,width:'max-content',maxWidth:'940px'},t0+.3,t1);}
+function src(t,t0,t1){add(`<div class="chip" style="font-size:22px;border-width:1px;padding:8px 16px">Nguồn: ${t}</div>`,{left:'50%',top:'1780px',transform:X},t0,t1,'fade');}
+
+function title(k,h,t0,t1){add(`<div class="tag" style="font-size:32px">${k}</div>`,{left:'50%',top:'250px',transform:X},t0,t1,'pop');add(`<div class="h1" style="font-size:54px">${h}</div>`,{left:'50%',top:'330px',transform:X,width:'1040px'},t0+.2,t1,'up');}
+function big(txt,sub,t0,t1,top=1060,size=120){add(`<div class="gold" style="font-size:${size}px">${txt}</div>`,{left:'50%',top:top+'px',transform:X,width:'1040px'},t0,t1);if(sub)add(`<div class="tag" style="font-size:34px;white-space:normal;text-align:center;max-width:940px;line-height:1.25">${sub}</div>`,{left:'50%',top:(top+size*1.25+10)+'px',transform:X},t0+.25,t1);}
+function src(t,t0,t1){add(`<div class="chip" style="font-size:22px;border-width:1px;padding:8px 16px">Nguồn: ${t}</div>`,{left:'50%',top:'1780px',transform:X},t0,t1,'fade');}
+function geo(p,html,t0,t1,dx=0,dy=0){const e=add(`<div class="lab2" style="left:${dx}px;top:${dy}px">${html}</div>`,{},t0,t1,'pin');e.n.classList.add('pin');e.poi=p;return e;}
+function pin(key,html,t0,t1,dy=-92){const e=add(`<div class="dot"></div><div class="lab" style="top:${dy}px">${html}</div>`,{},t0,t1,'pin');e.n.classList.add('pin');e.poi=POI[key];return e;}
+function stepIn(e,ts){e.upd=(p,n)=>{n.querySelectorAll('.it').forEach((r,i)=>{const k=ease((p-(ts[i]-e.t0))/.5);r.style.opacity=k;r.style.transform=`translateX(${(1-k)*-20}px)`;});};}
+// s0 hook
+add('<div class="press" style="width:960px"><div class="k">BÁO THANH NIÊN · 26/11/2026</div><div class="t">Mỹ đề xuất áp thuế bổ sung <mark>35%</mark> với Việt Nam, vẫn còn cơ hội giảm thuế</div><div class="s">USTR kết luận sơ bộ điều tra Mục 301 về dư thừa công suất · có thể giảm còn 20% nếu đạt hiệp định</div></div>',{left:'50%',top:'300px',transform:X},.3,en('s0'),'pop');
+big('35%','thuế bổ sung tối đa Mỹ đề xuất',w('s0','ba'),en('s0'),1050,170);
+geo(POI.vn,'<div class="chip" style="font-size:28px">VIỆT NAM</div>',1.0,en('s1'),0,70);
+geo(POI.us,'<div class="chip" style="font-size:28px">MỸ</div>',1.0,en('s1'),0,70);
+src('Thanh Niên, Bộ Công Thương · 11/2026',.3,en('s0'));
+// s1
+title('MỸ ĐANG MUỐN GÌ?','Mỹ – người mua lớn nhất',st('s1'),en('s1'));
+geo(POI.lab_ex,'<div class="gold" style="font-size:64px">159,4 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN bán sang Mỹ</div>',w('s1','bán')+.8,en('s1'),0,-330);
+geo(POI.lab_im,'<div style="font-weight:900;font-size:44px;color:#9FEFFF;text-shadow:0 3px 10px #000">19,3 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN mua từ Mỹ</div>',w('s1','mua')+.8,en('s1'),0,-20);
+{const bar=(lab,val,txt,col,t0)=>`<div class="brow" data-t0="${t0}"><div class="bl">${lab}</div><div class="bt"><div class="bf" style="background:${col}" data-w="${val/165*100}"></div></div><div class="bv" style="color:${col.startsWith('#6')?'#9FEFFF':'#FFD45A'}">${txt}</div></div>`;
+ const t00=w('s1','bán')-.2;
+ const e=add(`<div class="chart"><div class="ch">10 THÁNG 2026 · TỶ USD</div>${bar('Bán sang Mỹ',159.4,'159,4','linear-gradient(90deg,#CC8418,#F6BC3E,#FFEA9A)',w('s1','bán')-t00)}${bar('Mua từ Mỹ',19.3,'19,3','#6FB8D8',w('s1','mua')-t00)}<div class="cn">Mỹ thâm hụt với Việt Nam ≈ <b style="color:#FFD45A">140,1 tỷ USD</b></div></div>`,{left:'50%',top:'1210px',transform:X},t00,en('s1'));
+ e.upd=(p,n)=>n.querySelectorAll('.brow').forEach(r=>{const k=ease((p-(+r.dataset.t0))/0.9);const f=r.querySelector('.bf');f.style.width=(+f.dataset.w*k)+'%';r.style.opacity=Math.min(1,k*3);r.querySelector('.bv').style.opacity=k>.6?1:0;});}
+src('Cục Thống kê · số liệu 10 tháng 2026',w('s1','mười'),en('s1'));
+// s2 timeline
+title('VÌ SAO ÁP THUẾ?','Thuế là quân bài mặc cả',st('s2'),en('s2'));
+{const ts=[w('s2','tháng'),w('s2','mục'),w('s2','dư'),w('s2','lao'),w('s2','sở')];
+ const e=add(`<div class="tl">
+ <div class="it"><div class="d">20/2/2026</div><div class="x">Tòa án Tối cao Mỹ bác thuế đối ứng<small>Phán quyết 6–3: luật IEEPA không cho phép áp thuế</small></div></div>
+ <div class="it"><div class="d">3–5/2026</div><div class="x">Mỹ mở 3 cuộc điều tra Mục 301<small>Công cụ mới để áp thuế</small></div></div>
+ <div class="it"><div class="d">① 25/11/2026</div><div class="x">Dư thừa công suất<small>Đề xuất tối đa 35% · có thể giảm còn 20%</small></div></div>
+ <div class="it"><div class="d">② 24/7/2026</div><div class="x">Lao động cưỡng bức<small>Đã áp thuế bổ sung 12,5%</small></div></div>
+ <div class="it"><div class="d">③ 29/5/2026</div><div class="x">Sở hữu trí tuệ<small>Điều tra riêng với Việt Nam · chưa có kết luận</small></div></div></div>`,{left:'50%',top:'480px',transform:X},st('s2')+.5,en('s2'),'fade'); stepIn(e,ts);}
+src('EY, TTWTO VCCI, Bộ Công Thương',st('s2')+.5,en('s2'));
+// s3 price example
+title('HIỂU ĐƠN GIẢN','1 món hàng Việt sang Mỹ',st('s3'),en('s3'));
+{const t0=w('s3','hiểu');const cols=[['10 đồng',10,0,'Giá gốc',w('s3','mười')],['≈ 11,25',10,1.25,'+12,5% (hiện tại)',w('s3','đang')],['13,5 đồng',10,3.5,'+35% (đề xuất)',w('s3','giá',1)]];
+ const e=add(`<div class="price">${cols.map(c=>`<div class="pc" data-t0="${c[4]}"><div class="v">${c[0]}</div><div class="bar" data-h="${(c[1]+c[2])*32}" data-x="${c[2]*32}"><div class="tax"></div></div><div class="l">${c[3]}</div></div>`).join('')}</div>`,{left:'50%',top:'560px',transform:X},t0,en('s3'),'fade');
+ e.upd=(p,n)=>n.querySelectorAll('.pc').forEach(c=>{const k=ease((p-(+c.dataset.t0-t0))/.8);const b=c.querySelector('.bar');b.style.height=(+b.dataset.h*k)+'px';b.querySelector('.tax').style.height=(+b.dataset.x*k)+'px';c.style.opacity=Math.min(1,k*3);});}
+add('<div class="tag" style="font-size:40px">Hàng đắt hơn → đơn hàng dễ dịch chuyển</div>',{left:'50%',top:'1240px',transform:X},w('s3','hàng',1),en('s3'));
+src('Ví dụ minh họa · thuế Mục 301 hiện hành 12,5%',w('s3','hiểu'),en('s3'));
+// s4 detour
+title('NGHI NGỜ LỚN NHẤT','Hàng Trung Quốc đi đường vòng?',st('s4'),en('s4'));
+geo(POI.cn,'<div class="chip" style="font-size:28px">TRUNG QUỐC</div>',st('s4')+.4,en('s4'),0,-70);
+geo(POI.vn,'<div class="chip" style="font-size:28px">VIỆT NAM</div>',st('s4')+.4,en('s4'),0,70);
+geo(POI.us,'<div class="chip" style="font-size:28px">MỸ</div>',st('s4')+.4,en('s4'),0,70);
+geo(POI.lab_cn,'<div style="font-weight:900;font-size:46px;color:#FFB08F;text-shadow:0 3px 10px #000">134,9 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN nhập siêu từ TQ</div>',w('s4','nhập')+.8,en('s4'),40,-240);
+geo(POI.lab_ex,'<div class="gold" style="font-size:56px">140,1 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN xuất siêu sang Mỹ</div>',w('s4','xuất')+.8,en('s4'),60,-300);
+big('140 ≈ 135','Hai con số gần bằng nhau',w('s4','hai'),en('s4'),1220,140);
+src('Cục Thống kê · 10 tháng 2026',w('s4','xuất'),en('s4'));
+// s5 advantages
+title('LỢI THẾ THƯƠNG LƯỢNG','Việt Nam vẫn có quân bài',st('s5'),en('s5'));
+add('<div class="chip" style="font-size:32px">① Nơi thay thế sản xuất</div>',{left:'60px',top:'470px'},w('s5','thay'),en('s5'));
+add('<div class="chip" style="font-size:32px">② Vị trí cạnh Biển Đông</div>',{left:'60px',top:'560px'},w('s5','biển'),en('s5'));
+geo(POI.bdl,'<div style="font-weight:900;font-size:40px;letter-spacing:3px;color:#BFF4FF;text-shadow:0 3px 12px #000">BIỂN ĐÔNG</div>',w('s5','biển')+.3,en('s5'));
+big('~1/3','thương mại đường biển thế giới đi qua',w('s5','một'),en('s5'),1200,130);
+geo(POI.dn,'<div class="chip" style="font-size:26px">Đà Nẵng</div>',w('s5','nằm'),en('s5'),-150,0);
+src('CSIS ChinaPower · ước tính',w('s5','biển'),en('s5'));
+// s6 Da Nang FDI
+title('ĐÀ NẴNG Ở ĐÂU?','Giữa dải bờ biển miền Trung',st('s6'),en('s6'));
+big('803,9 TRIỆU USD','FDI vào Đà Nẵng 10 tháng 2026 · +147,2%',w('s6','vốn'),en('s6'),1180,104);
+src('Thống kê TP Đà Nẵng · 10/2026',w('s6','vốn'),en('s6'));
+// s7 industrial parks
+title('ĐÓN SÓNG SẢN XUẤT','Khu công nghiệp mới',st('s7'),en('s7'));
+pin('hoaninh','<div class="chip" style="font-size:26px;position:relative;left:-150px">KCN Hòa Ninh · <b>400 ha</b><br>đã khởi công</div>',w('s7','hòa')+.3,en('s7'),96);
+pin('vsip','<div class="chip" style="font-size:26px;position:relative;left:120px">VSIP Đà Nẵng · <b>250 ha</b><br>Điện Bàn Bắc</div>',w('s7','vsip')+.3,en('s7'),96);
+pin('port','<div class="chip" style="font-size:26px;position:relative;left:60px">Bến cảng Liên Chiểu</div>',w('s7','cảng')+.3,en('s7'),-100);
+add('<div class="chip" style="font-size:30px">+ KCN WHA Đà Nẵng · <b>400 ha</b> · chấp thuận 10/2026</div>',{left:'50%',top:'480px',transform:X},w('s7','wha'),en('s7'));
+src('Nhà Đầu tư, CafeLand · vị trí minh họa theo địa bàn',w('s7','hòa'),en('s7'));
+// s8 impact
+title('TÁC ĐỘNG ĐẾN BĐS','Không phải nhóm nào cũng như nhau',st('s8'),en('s8'));
+add(`<div class="cols"><div class="col" style="border-color:#7CF29A"><h3 style="color:#7CF29A">✓ HƯỞNG LỢI</h3><div>BĐS công nghiệp, nhà xưởng</div><div>Kho vận, logistics</div><div>Nhà ở chuyên gia, công nhân quanh KCN</div></div><div class="col" style="border-color:#FF8A5B"><h3 style="color:#FF8A5B">! THẬN TRỌNG</h3><div>Thuế cao kéo dài</div><div>Doanh nghiệp xuất khẩu chậm mở rộng</div><div>Nhu cầu thuê có thể chững lại</div></div></div>`,{left:'50%',top:'520px',transform:X},w('s8','bất'),en('s8'),'pop');
+src('Phân tích tham khảo · không phải khuyến nghị đầu tư',w('s8','bất'),en('s8'));
+// s9 milestones
+title('CẦN THEO DÕI','Các mốc sắp tới',st('s9'),en('s9'));
+{const ts=[w('s9','phiên'),w('s9','quyết'),w('s9','nếu')];
+ const e=add(`<div class="tl">
+ <div class="it"><div class="d">25/1/2027</div><div class="x">Phiên điều trần công khai<small>Các bên góp ý mức thuế đề xuất</small></div></div>
+ <div class="it"><div class="d">2 – 11/3/2027</div><div class="x">Quyết định cuối cùng<small>Sớm nhất tháng 2, chậm nhất 11/3/2027</small></div></div>
+ <div class="it"><div class="d">Nếu đạt HĐ</div><div class="x">Hiệp định thương mại đối ứng<small>Thuế đề xuất có thể giảm từ 35% xuống 20%</small></div></div></div>`,{left:'50%',top:'480px',transform:X},st('s9')+.4,en('s9'),'fade'); stepIn(e,ts);}
+big('35% → 20%','nếu Việt Nam – Mỹ đạt hiệp định',w('s9','nếu'),en('s9'),1120,120);
+src('USTR, Bộ Công Thương · 11/2026',st('s9')+.4,en('s9'));
+// s10 CTA
+add('<div class="h1" style="font-size:50px">Theo bạn, dòng vốn về Đà Nẵng</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s10'),TOTAL,'up');
+add('<div class="gold" style="font-size:92px">CHẬM LẠI<br>HAY NHANH HƠN?</div>',{left:'50%',top:'420px',transform:X,width:'1040px'},w('s10','chậm'),TOTAL);
+add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'730px',transform:X},w('s10','bình'),TOTAL);
+
+// captions
+const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
+const chunks=D.caps;
+const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const FLY=window.FLY, flyImg={};
+function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if(!seg)return null;
+  const prevAdj=FLY.some(f=>f!==seg&&f.t1>=seg.t0-0.01&&f.t0<seg.t0), nextAdj=FLY.some(f=>f!==seg&&f.t0<=seg.t1+0.01&&f.t0>seg.t0);
+  let a=1; if(!prevAdj)a=Math.min(a,(t-seg.t0)/0.3); if(!nextAdj)a=Math.min(a,(seg.t1-t)/0.3);
+  return {seg,a:Math.max(0,Math.min(1,a))};}
+async function getFly(seg,t){const i=Math.min(seg.n,Math.max(1,Math.floor((t-seg.t0)/(seg.t1-seg.t0)*seg.n)+1));const k=seg.id+'/'+String(i).padStart(5,'0');
+  if(!flyImg[k]){const im=new Image();im.src='fly/'+k+'.jpg';flyImg[k]=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)});}
+  const im=await flyImg[k]; delete flyImg[k]; return im;}
+const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Hình ảnh Đà Nẵng · Thông tin tham khảo, không phải khuyến nghị đầu tư';
+window.render=async function(t){ T_NOW=t;
+  C=cam(t); const F=flyAt(t);
+  if(!F||F.a<1){await drawMap(); drawVec(t); applyDim();} else {vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920);}
+  if(F&&F.a>0){const im=await getFly(F.seg,t); if(im){mc.save();mc.globalAlpha=F.a;mc.drawImage(im,0,0,1080,1920);mc.globalCompositeOperation='soft-light';mc.fillStyle='rgba(20,60,150,.45)';mc.fillRect(0,0,1080,1920);mc.restore();}
+    document.getElementById('vec').style.opacity=1-F.a;} else document.getElementById('vec').style.opacity=1;
+  srcEl.innerHTML=(F&&F.a>0.5)?SRC_FLY:SRC_MAP;
+  for(const e of els){const n=e.n;if(t<e.t0||t>=e.t1){n.style.opacity=0;continue;}
+    const p=t-e.t0,fo=Math.min(1,(e.t1-t)/.25);let op=1,tf='';
+    if(e.anim==='pop'){const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.6+.4*k})`;}
+    else if(e.anim==='up'){const k=ease(p/.45);op=k;tf=`translateY(${(1-k)*40}px)`;}
+    else if(e.anim==='fade'){op=ease(p/.5);}
+    else if(e.anim==='pin'){const q=P(e.poi[0],e.poi[1]);n.style.left=q[0]+'px';n.style.top=q[1]+'px';const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.5+.5*k})`;}
+    if(e.upd)e.upd(p,n); n.style.opacity=Math.max(0,Math.min(op,fo));n.style.transform=(e.cx?e.cx+' ':'')+tf;
+    const gs=n.querySelectorAll('.gold'); if(gs.length){const f=((t-e.t0)/2.4)%1, tri=1-Math.abs(2*f-1); const pos=(100-tri*100).toFixed(1); gs.forEach(g=>g.style.backgroundPosition=pos+'% 0, 0 0');}}
+  {const S0=st('s10')-0.6, el=document.getElementById('sig'), wm=document.getElementById('wm');
+   if(t>=S0){const i=Math.min(243,Math.floor((t-S0)*54)+1);const src='sig/w/'+String(i).padStart(5,'0')+'.png';
+     if(el.dataset.s!==src){el.src=src;el.dataset.s=src;await new Promise(r=>{if(el.complete&&el.naturalWidth)r();else{el.onload=r;el.onerror=r;}});}
+     el.style.opacity=Math.min(1,(t-S0)/0.3); wm.style.opacity=.18*Math.max(0,1-(t-S0)/0.5);} else {el.style.opacity=0; wm.style.opacity=.18;}}
+  const c=chunks.find(c=>t>=c.t0&&t<c.t1);
+  if(c){capEl.style.opacity=1;capEl.innerHTML=c.ws.map(x=>`<span class="w${t>=x.t?' on':''}">${x.w}</span>`).join(' ');}else capEl.style.opacity=0;
+};
+window.READY=true;
+</script></body></html>
