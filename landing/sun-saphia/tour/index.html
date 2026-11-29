@@ -135,9 +135,11 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
   .picker.off{transform:translateY(20px)}
   .picker p{display:none}
   .type output{font-size:36px}
-  .dock{justify-content:flex-start}
+  .dock{justify-content:center;flex-wrap:wrap;overflow:visible;gap:6px;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 12px)}
+  .dock .pill{padding:7px 11px;font-size:12px}
   .badge b{font-size:21px}
 }
+@media (max-width:380px){.top{gap:6px}.top .pill{padding:7px 9px;font-size:11px}.logo b{font-size:13px;letter-spacing:.22em}#register .full{display:none}}
 @media (prefers-reduced-motion:reduce){.rays{animation:none}#dust{display:none}.hs .dot{animation:none}.stage video{transition:none}}
 </style>
 </head>
@@ -155,7 +157,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <header class="top">
   <div class="l"><button class="pill glass" id="back" type="button" hidden>← Về toà tháp</button></div>
   <div class="logo"><b>Sun Saphia</b><small>Residence</small></div>
-  <div class="r"><button class="pill blue" id="register" type="button">Đăng ký quan tâm</button></div>
+  <div class="r"><button class="pill blue" id="register" type="button">Đăng ký<span class="full">&nbsp;quan tâm</span></button></div>
 </header>
 
 <section class="picker glass" id="picker" aria-label="Chọn căn hộ">
