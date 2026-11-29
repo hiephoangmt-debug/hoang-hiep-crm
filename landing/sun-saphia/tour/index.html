@@ -258,22 +258,25 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 const TYPES={
   Studio:{label:"Căn hộ studio",plan:"mb-studio.jpg",entry:[.5,.03],rooms:[
     {id:"st-bed",name:"Phòng ngủ",hx:.62,hy:.5,mx:0.6,my:0.42},
+    {id:"balcony",name:"Ban công view biển",hx:.5,hy:.5,mx:0.5,my:0.03},
     {id:"st-kitchen",name:"Bếp & tủ",hx:.4,hy:.5,mx:0.12,my:0.8},
     {id:"pc-studio15",name:"View tầng 15",hx:.5,hy:.5,mx:.5,my:.1},
     {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55,mx:0.75,my:0.84},
     {id:"st-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.5,my:0.14}]},
   "1PN":{label:"1 phòng ngủ",plan:"mb-1pn.jpg",entry:[.4,.08],rooms:[
     {id:"p1-living",name:"Phòng khách",hx:.35,hy:.55,mx:0.21,my:0.3},
+    {id:"balcony",name:"Ban công view biển",hx:.5,hy:.5,mx:0.4,my:0.08},
     {id:"p1-bed",name:"Phòng ngủ",hx:.55,hy:.5,mx:0.73,my:0.22},
     {id:"p1-kitchen",name:"Bếp",hx:.4,hy:.5,mx:0.29,my:0.66},
     {id:"p1-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.45,my:0.47}]},
   "2PN":{label:"2 phòng ngủ",plan:"mb-2pn.jpg",entry:[.93,.2],rooms:[
     {id:"p2-living",name:"Phòng khách",hx:.35,hy:.6,mx:0.7,my:0.18},
+    {id:"balcony",name:"Ban công view biển",hx:.5,hy:.5,mx:0.93,my:0.2},
     {id:"p2-bed",name:"Phòng ngủ",hx:.6,hy:.45,mx:0.69,my:0.79},
     {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45,mx:0.38,my:0.16},
     {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.58,my:0.36}]}
 };
-const PCS=[{id:"pc-aerial-day",name:"Toàn khu"},{id:"pc-aerial-night",name:"Ban đêm"},{id:"pc-tower",name:"Toà tháp"},{id:"pc-studio15",name:"Studio tầng 15"}];
+const PCS=[{id:"pc-aerial-day",name:"Toàn khu"},{id:"pc-lobby-tour",name:"Sảnh & hành lang"},{id:"pc-aerial-night",name:"Ban đêm"},{id:"pc-tower",name:"Toà tháp"},{id:"pc-studio15",name:"Studio tầng 15"}];
 const AMEN=[{id:"pc-pool-tour",name:"Bể bơi"},{id:"pc-locker",name:"Tủ đồ & thay đồ"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
 let tIdx=0,mode="hero",room=-1,busy=false;
@@ -283,12 +286,12 @@ const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Video lấy thẳng từ GitHub (raw): không giới hạn dung lượng kho như jsDelivr
-const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/fb0bf50b6e81715c7be8115cdb95c1bb06171337/landing/sun-saphia/tour/";
+const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/8df694348cc1c3d72a3cf0f5935acf0fe9c71c53/landing/sun-saphia/tour/";
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
 // cảnh dựng từ ảnh phối cảnh 4K (nét hơn) nằm ở pc/ (ngang) và pcp/ (dọc)
-const clipUrl=n=>/^pc-/.test(n)?CDN.replace(/[0-9a-f]{40}\/landing/,"acfa39ffd553d3300060cd21fd7631300524ca0f/landing")+(PORT()?"pcp/":"pc/")+n.slice(3)+".mp4":VBASE_()+n+".mp4";
+const clipUrl=n=>/^pc-/.test(n)?CDN.replace(/[0-9a-f]{40}\/landing/,"8df694348cc1c3d72a3cf0f5935acf0fe9c71c53/landing")+(PORT()?"pcp/":"pc/")+n.slice(3)+".mp4":VBASE_()+n+".mp4";
 const BLOB={};const bkey=n=>(PORT()?"p:":"l:")+n;
 // Tải sẵn video ngầm để bấm là phát ngay, không chờ mạng: đường bay vào trước, rồi phòng, rồi tiện ích
 const LOADING={};
@@ -378,7 +381,7 @@ async function enterUnit(){
   if(busy)return;lock(true);picker.classList.add("off");mode="unit";
   const T=TYPES[typeKeys[tIdx]];
   $("back").hidden=false;setDock(T.rooms,-1,goRoom);
-  setBadge("Căn "+typeKeys[tIdx],"Đang bay vào căn…");mini(T,T.entry[0],T.entry[1],"Ban công");
+  setBadge("Căn "+typeKeys[tIdx],"Đi vào căn hộ");mini(T,T.entry[0],T.entry[1],"Lối vào");
   await play("enter-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]]);
   room=0;arrived(T,0);
   lock(false);
