@@ -153,7 +153,7 @@ function drawVec(t){
   {const a=win(t,0.6,en('s1')+.2,.4,.5); if(a>0){ring(POI.vn,26+3*Math.sin(t*5),'#F6C34A',a); ring(POI.us,26+3*Math.sin(t*5+1),'#6FE3FF',a);}}
   // s1 arcs
   arc(POI.vn,POI.us,ease((t-w('s1','bán'))/1.4),'#F6C34A',14,win(t,w('s1','bán'),en('s1')+.2),.32);
-  arc(POI.us,POI.vn,ease((t-w('s1','mua'))/1.4),'#6FE3FF',4,win(t,w('s1','mua'),en('s1')+.2),.18);
+  arc(POI.us,POI.vn,ease((t-w('s1','mua',1))/1.2),'#6FE3FF',4,win(t,w('s1','mua',1),en('s1')+.2),.18);
   // s4 detour: China -> VN -> US
   {const a=win(t,st('s4')+.3,en('s4')+.2,.4,.5); if(a>0){ring(POI.cn,30,'#FF8A5B',a); ring(POI.vn,26,'#F6C34A',a); ring(POI.us,26,'#6FE3FF',a);}}
   arc(POI.cn,POI.vn,ease((t-w('s4','nhập'))/1.2),'#FF8A5B',11,win(t,w('s4','nhập'),en('s4')+.2),.25);
@@ -209,12 +209,12 @@ geo(POI.us,'<div class="chip" style="font-size:28px">MỸ</div>',1.0,en('s1'),0,
 src('Thanh Niên, Bộ Công Thương · 11/2026',.3,en('s0'));
 // s1
 title('MỸ ĐANG MUỐN GÌ?','Mỹ – người mua lớn nhất',st('s1'),en('s1'));
-geo(POI.lab_ex,'<div class="gold" style="font-size:64px">159,4 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN bán sang Mỹ</div>',w('s1','bán')+.8,en('s1'),0,-330);
-geo(POI.lab_im,'<div style="font-weight:900;font-size:44px;color:#9FEFFF;text-shadow:0 3px 10px #000">19,3 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN mua từ Mỹ</div>',w('s1','mua')+.8,en('s1'),0,-20);
+geo(POI.lab_ex,'<div class="gold" style="font-size:64px">159,4 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN bán sang Mỹ</div>',w('s1','gần'),en('s1'),0,-330);
+geo(POI.lab_im,'<div style="font-weight:900;font-size:44px;color:#9FEFFF;text-shadow:0 3px 10px #000">19,3 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN mua từ Mỹ</div>',w('s1','mười',1),en('s1'),0,-20);
 {const bar=(lab,val,txt,col,t0)=>`<div class="brow" data-t0="${t0}"><div class="bl">${lab}</div><div class="bt"><div class="bf" style="background:${col}" data-w="${val/165*100}"></div></div><div class="bv" style="color:${col.startsWith('#6')?'#9FEFFF':'#FFD45A'}">${txt}</div></div>`;
  const t00=w('s1','bán')-.2;
- const e=add(`<div class="chart"><div class="ch">10 THÁNG 2026 · TỶ USD</div>${bar('Bán sang Mỹ',159.4,'159,4','linear-gradient(90deg,#CC8418,#F6BC3E,#FFEA9A)',w('s1','bán')-t00)}${bar('Mua từ Mỹ',19.3,'19,3','#6FB8D8',w('s1','mua')-t00)}<div class="cn">Mỹ thâm hụt với Việt Nam ≈ <b style="color:#FFD45A">140,1 tỷ USD</b></div></div>`,{left:'50%',top:'1210px',transform:X},t00,en('s1'));
- e.upd=(p,n)=>n.querySelectorAll('.brow').forEach(r=>{const k=ease((p-(+r.dataset.t0))/0.9);const f=r.querySelector('.bf');f.style.width=(+f.dataset.w*k)+'%';r.style.opacity=Math.min(1,k*3);r.querySelector('.bv').style.opacity=k>.6?1:0;});}
+ const e=add(`<div class="chart"><div class="ch">10 THÁNG 2026 · TỶ USD</div>${bar('Bán sang Mỹ',159.4,'159,4','linear-gradient(90deg,#CC8418,#F6BC3E,#FFEA9A)',w('s1','gần')-t00)}${bar('Mua từ Mỹ',19.3,'19,3','#6FB8D8',w('s1','mười',1)-t00)}<div class="cn">Mỹ thâm hụt với Việt Nam ≈ <b style="color:#FFD45A">140,1 tỷ USD</b></div></div>`,{left:'50%',top:'1210px',transform:X},t00,en('s1'));
+ e.upd=(p,n)=>{n.querySelectorAll('.brow').forEach(r=>{const k=ease((p-(+r.dataset.t0))/0.9);const f=r.querySelector('.bf');f.style.width=(+f.dataset.w*k)+'%';r.style.opacity=Math.min(1,k*3);r.querySelector('.bv').style.opacity=k>.6?1:0;}); const cn=n.querySelector('.cn'); if(cn){cn.style.opacity=ease((p-(w('s1','thâm')-t00))/.5);}};}
 src('Cục Thống kê · số liệu 10 tháng 2026',w('s1','mười'),en('s1'));
 // s2 timeline
 title('VÌ SAO ÁP THUẾ?','Thuế là quân bài mặc cả',st('s2'),en('s2'));
@@ -235,7 +235,7 @@ title('MỸ SẼ SIẾT GÌ?','3 điểm · ví dụ cụ thể',st('s2b'),en('s
 src('USTR (điều tra Mục 301, báo cáo Special 301 · 2026), Reuters · ví dụ minh họa',st('s2b'),en('s2b'));
 // s3 price example
 title('HIỂU ĐƠN GIẢN','1 món hàng Việt sang Mỹ',st('s3'),en('s3'));
-{const t0=w('s3','hiểu');const cols=[['10 đồng',10,0,'Giá gốc',w('s3','mười')],['≈ 11,25',10,1.25,'+12,5% (hiện tại)',w('s3','đang')],['13,5 đồng',10,3.5,'+35% (đề xuất)',w('s3','giá',1)]];
+{const t0=w('s3','hiểu');const cols=[['10 đồng',10,0,'Giá gốc',w('s3','mười')],['≈ 11,25',10,1.25,'+12,5% (hiện tại)',w('s3','hơn')],['13,5 đồng',10,3.5,'+35% (đề xuất)',w('s3','thành')]];
  const e=add(`<div class="price">${cols.map(c=>`<div class="pc" data-t0="${c[4]}"><div class="v">${c[0]}</div><div class="bar" data-h="${(c[1]+c[2])*32}" data-x="${c[2]*32}"><div class="tax"></div></div><div class="l">${c[3]}</div></div>`).join('')}</div>`,{left:'50%',top:'560px',transform:X},t0,en('s3'),'fade');
  e.upd=(p,n)=>n.querySelectorAll('.pc').forEach(c=>{const k=ease((p-(+c.dataset.t0-t0))/.8);const b=c.querySelector('.bar');b.style.height=(+b.dataset.h*k)+'px';b.querySelector('.tax').style.height=(+b.dataset.x*k)+'px';c.style.opacity=Math.min(1,k*3);});}
 add('<div class="tag" style="font-size:40px">Hàng đắt hơn → đơn hàng dễ dịch chuyển</div>',{left:'50%',top:'1240px',transform:X},w('s3','hàng',1),en('s3'));
@@ -245,8 +245,8 @@ title('NGHI NGỜ LỚN NHẤT','Hàng Trung Quốc đi đường vòng?',st('s4
 geo(POI.cn,'<div class="chip" style="font-size:28px">TRUNG QUỐC</div>',st('s4')+.4,en('s4'),0,-70);
 geo(POI.vn,'<div class="chip" style="font-size:28px">VIỆT NAM</div>',st('s4')+.4,en('s4'),0,70);
 geo(POI.us,'<div class="chip" style="font-size:28px">MỸ</div>',st('s4')+.4,en('s4'),0,70);
-geo(POI.lab_cn,'<div style="font-weight:900;font-size:46px;color:#FFB08F;text-shadow:0 3px 10px #000">134,9 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN nhập siêu từ TQ</div>',w('s4','nhập')+.8,en('s4'),40,-240);
-geo(POI.lab_ex,'<div class="gold" style="font-size:56px">140,1 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN xuất siêu sang Mỹ</div>',w('s4','xuất')+.8,en('s4'),60,-300);
+geo(POI.lab_cn,'<div style="font-weight:900;font-size:46px;color:#FFB08F;text-shadow:0 3px 10px #000">134,9 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN nhập siêu từ TQ</div>',w('s4','gần'),en('s4'),40,-240);
+geo(POI.lab_ex,'<div class="gold" style="font-size:56px">140,1 tỷ USD</div><div class="chip" style="font-size:24px;display:inline-block">VN xuất siêu sang Mỹ</div>',w('s4','khoảng'),en('s4'),60,-300);
 big('140 ≈ 135','Hai con số gần bằng nhau',w('s4','hai'),en('s4'),1220,140);
 src('Cục Thống kê · 10 tháng 2026',w('s4','xuất'),en('s4'));
 // s5 advantages
@@ -259,7 +259,7 @@ geo(POI.dn,'<div class="chip" style="font-size:26px">Đà Nẵng</div>',w('s5','
 src('CSIS ChinaPower · ước tính',w('s5','biển'),en('s5'));
 // s6 Da Nang FDI
 title('ĐÀ NẴNG Ở ĐÂU?','Giữa dải bờ biển miền Trung',st('s6'),en('s6'));
-big('803,9 TRIỆU USD','FDI vào Đà Nẵng 10 tháng 2026 · +147,2%',w('s6','vốn'),en('s6'),1180,104);
+big('803,9 TRIỆU USD','FDI vào Đà Nẵng 10 tháng 2026 · +147,2%',w('s6','gần'),en('s6'),1180,104);
 src('Thống kê TP Đà Nẵng · 10/2026',w('s6','vốn'),en('s6'));
 // s7 industrial parks
 title('ĐÓN SÓNG SẢN XUẤT','Khu công nghiệp mới',st('s7'),en('s7'));
