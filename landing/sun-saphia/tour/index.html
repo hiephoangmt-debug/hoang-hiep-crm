@@ -78,7 +78,11 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
   padding-bottom:calc(env(safe-area-inset-bottom,0px) + 18px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .dock .pill{flex:none}
 .dock .pill[aria-pressed="true"]{background:#fff;color:#0b1b26}
-.busy .hs,.busy .dock .pill,.busy .picker .pill,.busy .arrow{pointer-events:none}
+.busy .hs,.busy .picker .pill,.busy .arrow{pointer-events:none}
+.skip{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);opacity:0;pointer-events:none;transition:opacity .3s}
+.busy .skip{opacity:1;pointer-events:auto}
+.loadmsg{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none}
+.loadmsg.on{opacity:1}
 
 .intro{position:fixed;inset:0;z-index:15;display:grid;place-items:center;text-align:center;background:rgba(4,10,14,.35);transition:opacity 1.2s ease;pointer-events:none}
 .intro.gone{opacity:0}
@@ -137,6 +141,8 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 
 <div class="badge glass off" id="badge"><small id="badgeK"></small><b id="badgeT"></b></div>
 <nav class="dock" id="dock" aria-label="Phòng"></nav>
+<button class="pill glass skip" id="skip" type="button">Bỏ qua ⏭</button>
+<div class="pill glass loadmsg" id="loadmsg">Đang tải video…</div>
 
 <div class="sheet" id="sheet" hidden>
   <form id="form" class="glass">
@@ -201,13 +207,18 @@ function play(name,{loop=false,push=false}={}){
     const v=vids[1-front],old=vids[front];
     v.loop=loop;v.src=BLOB[bkey(name)]||VBASE_()+name+".mp4";v.currentTime=0;
     v.className=push?"push-in":"";
-    const go=()=>{requestAnimationFrame(()=>{v.classList.add("on");v.classList.remove("push-in")});
+    const rate=/^(enter|out)-/.test(name)?1.6:loop?1:1.25;
+    v.defaultPlaybackRate=v.playbackRate=reduce?1:rate;
+    cur=loop?null:v;
+    const lt=setTimeout(()=>$("loadmsg").classList.add("on"),350);
+    const go=()=>{clearTimeout(lt);$("loadmsg").classList.remove("on");v.playbackRate=reduce?1:rate;requestAnimationFrame(()=>{v.classList.add("on");v.classList.remove("push-in")});
       old.classList.remove("drift");if(push)old.classList.add("push-out");old.classList.remove("on");
       setTimeout(()=>{old.pause();old.className=""},900);front=1-front;if(loop)res()};
     v.onended=()=>{if(!reduce)v.classList.add("drift");res()};
     const p=v.play();
     v.addEventListener("playing",go,{once:true});
     if(p&&p.catch)p.catch(()=>{go();res()});
+    v.onerror=()=>{clearTimeout(lt);$("loadmsg").classList.remove("on");go();res()};
   });
 }
 
@@ -229,7 +240,14 @@ function setDock(items,active,fn){
   items.forEach((it,i)=>{const b=document.createElement("button");b.type="button";b.className="pill glass";b.textContent=it.name;
     b.setAttribute("aria-pressed",i===active);b.onclick=()=>fn(i);dock.appendChild(b)});
 }
-function lock(on){busy=on;document.body.classList.toggle("busy",on)}
+let cur=null,pending=null;
+function lock(on){busy=on;document.body.classList.toggle("busy",on);
+  if(!on){cur=null;if(pending){const f=pending;pending=null;f()}}}
+// Bấm trong lúc đang bay: tua ngay tới cuối đoạn, rồi làm việc vừa bấm
+function skip(){const v=cur;if(v&&isFinite(v.duration)&&v.duration>0.3&&v.currentTime<v.duration-0.15){v.currentTime=v.duration-0.05;if(v.paused)v.play().catch(()=>{})}}
+function act(fn){if(busy){pending=fn;skip();return true}return false}
+$("skip").onclick=()=>skip();
+stage.addEventListener("click",e=>{if(busy&&e.target===stage||busy&&e.target.tagName==="VIDEO")skip()});
 function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).length)preloadFor(typeKeys[tIdx]);const k=typeKeys[tIdx];$("typeName").innerHTML=k+"<small>"+TYPES[k].label+"</small>";$("f-type").value=k}
 
 async function toHero(fromInside){
@@ -248,7 +266,7 @@ async function enterUnit(){
   lock(false);
 }
 async function goRoom(i){
-  if(busy)return;lock(true);hideHs();room=i;
+  if(act(()=>goRoom(i)))return;lock(true);hideHs();room=i;
   const key=typeKeys[tIdx],T=TYPES[key],r=T.rooms[i];
   setDock(T.rooms,i,goRoom);setBadge("Căn "+key,r.name);
   await play(r.id,{push:true});
@@ -261,7 +279,7 @@ function arrived(T,i){document.body.classList.add("inroom");
   showHs(r.hx,r.hy,"Sang "+T.rooms[n].name.toLowerCase(),()=>goRoom(n));
 }
 async function goAmen(i){
-  if(busy)return;lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
+  if(act(()=>goAmen(i)))return;lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
   setDock(AMEN,i,goAmen);setBadge("Tiện ích",AMEN[i].name);
   await play(AMEN[i].id,{push:true});
   const n=(i+1)%AMEN.length;showHs(.6,.45,"Tiếp: "+AMEN[n].name,()=>goAmen(n));
@@ -269,7 +287,7 @@ async function goAmen(i){
 }
 $("enter").onclick=enterUnit;
 $("amen").onclick=()=>goAmen(0);
-$("back").onclick=()=>{if(!busy)toHero(mode==="unit")};
+$("back").onclick=()=>{if(act(()=>toHero(mode==="unit")))return;toHero(mode==="unit")};
 $("prev").onclick=()=>{tIdx=(tIdx+typeKeys.length-1)%typeKeys.length;renderType()};
 $("nextT").onclick=()=>{tIdx=(tIdx+1)%typeKeys.length;renderType()};
 
