@@ -258,3 +258,6 @@
 | CHỜ | Sun | 30/11 | (bài web 29/11 13:30) Sun Saphia so với An Thượng | sun-saphia-residence-so-voi-an-thuong (chờ) |
 | CHỜ | Sun | 30/11 | (bài web 29/11 18:00) Từ Sun Saphia đi Mỹ Sơn | sun-saphia-residence-di-my-son (chờ) |
 | CHỜ | Sun | 30/11 | (bài web 29/11 20:30) Có nên mua S-Light Tower | co-nen-mua-s-light-tower (chờ) |
+| 29/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Triển vọng BĐS Đà Nẵng 10 năm tới (+2 tin ở bình luận) | /trien-vong-bat-dong-san-da-nang-10-nam-toi/ /thue-can-ho-masteri-rivera-danang/ /thue-can-ho-fpt-plaza-da-nang/ |
+| CHỜ | Sun | 30/11 | (bài web 29/11 08:15) Thuê căn hộ Sun Ponte Residence | thue-can-ho-sun-ponte-residence (chờ) |
+| CHỜ | Sun | 30/11 | (bài web 28/11 21:45) Nội thất studio Sun Saphia Modern Asian Luxury | noi-that-studio-sun-saphia-modern-asian-luxury (chờ) |
