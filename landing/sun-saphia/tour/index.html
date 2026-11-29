@@ -171,13 +171,16 @@ const vids=[$("vA"),$("vB")];let front=0;
 const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const VBASE="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@f9d6d428d0be30d3cb4797089990a0623c80c8ec/landing/sun-saphia/tour/v2/";
-const BLOB={};
+const CDN="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@1927147f3dd7ec3bd6f8659c2c82448450a5860c/landing/sun-saphia/tour/";
+// Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
+const PORT=()=>innerHeight>innerWidth*1.05;
+const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
+const BLOB={};const bkey=n=>(PORT()?"p:":"l:")+n;
 // Tải sẵn video ngầm để bấm là phát ngay, không chờ mạng: đường bay vào trước, rồi phòng, rồi tiện ích
 function preload(list){
   let i=0;const next=()=>{if(i>=list.length)return;const n=list[i++];
-    if(BLOB[n])return next();
-    fetch(VBASE+n+".mp4").then(r=>r.ok?r.blob():null).then(b=>{if(b)BLOB[n]=URL.createObjectURL(b)}).catch(()=>{}).finally(next)};
+    const key=bkey(n);if(BLOB[key])return next();
+    fetch(VBASE_()+n+".mp4").then(r=>r.ok?r.blob():null).then(b=>{if(b)BLOB[key]=URL.createObjectURL(b)}).catch(()=>{}).finally(next)};
   next();next();
 }
 function preloadFor(key){
@@ -187,7 +190,7 @@ function preloadFor(key){
 function play(name,{loop=false,push=false}={}){
   return new Promise(res=>{
     const v=vids[1-front],old=vids[front];
-    v.loop=loop;v.src=BLOB[name]||VBASE+name+".mp4";v.currentTime=0;
+    v.loop=loop;v.src=BLOB[bkey(name)]||VBASE_()+name+".mp4";v.currentTime=0;
     v.className=push?"push-in":"";
     const go=()=>{requestAnimationFrame(()=>{v.classList.add("on");v.classList.remove("push-in")});
       old.classList.remove("drift");if(push)old.classList.add("push-out");old.classList.remove("on");
@@ -204,10 +207,10 @@ const hs=document.createElement("button");hs.type="button";hs.className="hs pill
 hs.innerHTML='<span class="dot"></span><span id="hsT"></span>';stage.appendChild(hs);
 let hsAt=null;
 function placeHs(){
-  if(!hsAt)return;const W=innerWidth,H=innerHeight,k=Math.max(W/1280,H/720),w=1280*k,h=720*k;
+  if(!hsAt)return;const W=innerWidth,H=innerHeight,sw=PORT()?608:1280,sh=PORT()?1080:720,k=Math.max(W/sw,H/sh),w=sw*k,h=sh*k;
   hs.style.left=Math.min(W-90,Math.max(90,(W-w)/2+hsAt.x*w))+"px";hs.style.top=((H-h)/2+hsAt.y*h)+"px";
 }
-function showHs(x,y,text,fn){hsAt={x,y};$("hsT").textContent=text;hs.onclick=fn;placeHs();hs.classList.add("show")}
+function showHs(x,y,text,fn){if(PORT()){x=.5;y=.58}hsAt={x,y};$("hsT").textContent=text;hs.onclick=fn;placeHs();hs.classList.add("show")}
 function hideHs(){hs.classList.remove("show")}
 addEventListener("resize",placeHs);
 
