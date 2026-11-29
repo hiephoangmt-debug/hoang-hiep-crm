@@ -715,338 +715,378 @@
  },
  {
   "id": "s2b",
-  "text": "Ba điểm Mỹ sẽ siết. Một: dư thừa công suất, ví dụ hàng Trung Quốc chỉ lắp ráp qua Việt Nam rồi gắn mác Việt Nam. Hai: lao động cưỡng bức, ví dụ áo may từ bông hay tấm pin từ silicon không rõ nguồn gốc. Ba: sở hữu trí tuệ, ví dụ web phim lậu, hàng giả thương hiệu và phần mềm không bản quyền.",
+  "text": "Ba điểm Mỹ sẽ siết. Thứ nhất là dư thừa công suất, ví dụ hàng Trung Quốc chỉ lắp ráp qua Việt Nam rồi gắn mác Việt Nam. Thứ hai là lao động cưỡng bức, ví dụ áo may từ bông hay tấm pin mặt trời không rõ nguồn gốc nguyên liệu. Thứ ba là sở hữu trí tuệ, ví dụ web phim lậu, hàng giả thương hiệu và phần mềm không bản quyền.",
   "start": 34.338,
-  "dur": 17.841632653061225,
+  "dur": 17.78938775510204,
   "words": [
    {
-    "end": 0.26,
-    "start": 0.16,
+    "end": 0.3,
+    "start": 0.18,
     "word": "Ba"
    },
    {
-    "end": 0.44,
-    "start": 0.3,
+    "end": 0.52,
+    "start": 0.34,
     "word": "điểm"
    },
    {
-    "end": 0.62,
-    "start": 0.48,
+    "end": 0.74,
+    "start": 0.58,
     "word": "Mỹ"
    },
    {
-    "end": 0.84,
-    "start": 0.7,
+    "end": 0.92,
+    "start": 0.8,
     "word": "sẽ"
    },
    {
-    "end": 1.12,
-    "start": 0.88,
+    "end": 1.18,
+    "start": 0.96,
     "word": "siết."
    },
    {
-    "end": 2.32,
-    "start": 2.12,
-    "word": "Một:"
+    "end": 2.02,
+    "start": 1.92,
+    "word": "Thứ"
    },
    {
-    "end": 3.0,
-    "start": 2.9,
+    "end": 2.26,
+    "start": 2.08,
+    "word": "nhất"
+   },
+   {
+    "end": 2.5,
+    "start": 2.34,
+    "word": "là"
+   },
+   {
+    "end": 2.66,
+    "start": 2.56,
     "word": "dư"
    },
    {
-    "end": 3.2,
-    "start": 3.06,
+    "end": 2.82,
+    "start": 2.68,
     "word": "thừa"
    },
    {
-    "end": 3.36,
-    "start": 3.24,
+    "end": 2.98,
+    "start": 2.88,
     "word": "công"
    },
    {
-    "end": 3.58,
-    "start": 3.4,
+    "end": 3.2,
+    "start": 3.04,
     "word": "suất,"
    },
    {
-    "end": 5.7,
-    "start": 5.6,
+    "end": 3.88,
+    "start": 3.78,
     "word": "ví"
    },
    {
-    "end": 5.88,
-    "start": 5.74,
+    "end": 4.08,
+    "start": 3.94,
     "word": "dụ"
    },
    {
-    "end": 6.1,
-    "start": 5.94,
+    "end": 4.28,
+    "start": 4.12,
     "word": "hàng"
    },
    {
-    "end": 6.26,
-    "start": 6.12,
+    "end": 4.44,
+    "start": 4.32,
     "word": "Trung"
    },
    {
-    "end": 6.44,
-    "start": 6.3,
+    "end": 4.64,
+    "start": 4.5,
     "word": "Quốc"
    },
    {
-    "end": 6.6,
-    "start": 6.5,
+    "end": 4.82,
+    "start": 4.7,
     "word": "chỉ"
    },
    {
-    "end": 6.78,
-    "start": 6.66,
+    "end": 4.98,
+    "start": 4.84,
     "word": "lắp"
    },
    {
-    "end": 6.96,
-    "start": 6.82,
+    "end": 5.16,
+    "start": 5.02,
     "word": "ráp"
    },
    {
-    "end": 7.1,
-    "start": 7.0,
+    "end": 5.32,
+    "start": 5.2,
     "word": "qua"
    },
    {
-    "end": 7.28,
-    "start": 7.16,
+    "end": 5.5,
+    "start": 5.36,
     "word": "Việt"
    },
    {
-    "end": 7.54,
-    "start": 7.34,
+    "end": 5.72,
+    "start": 5.56,
     "word": "Nam"
    },
    {
-    "end": 7.74,
-    "start": 7.62,
+    "end": 5.9,
+    "start": 5.8,
     "word": "rồi"
    },
    {
-    "end": 7.88,
-    "start": 7.76,
+    "end": 6.06,
+    "start": 5.94,
     "word": "gắn"
    },
    {
-    "end": 8.039,
-    "start": 7.94,
+    "end": 6.22,
+    "start": 6.1,
     "word": "mác"
    },
    {
-    "end": 8.2,
-    "start": 8.08,
+    "end": 6.4,
+    "start": 6.28,
     "word": "Việt"
    },
    {
-    "end": 8.46,
-    "start": 8.26,
+    "end": 6.66,
+    "start": 6.44,
     "word": "Nam."
    },
    {
-    "end": 9.74,
-    "start": 9.52,
-    "word": "Hai:"
+    "end": 7.2,
+    "start": 7.06,
+    "word": "Thứ"
    },
    {
-    "end": 10.68,
-    "start": 10.56,
+    "end": 7.42,
+    "start": 7.26,
+    "word": "hai"
+   },
+   {
+    "end": 7.56,
+    "start": 7.48,
+    "word": "là"
+   },
+   {
+    "end": 7.7,
+    "start": 7.6,
     "word": "lao"
    },
    {
-    "end": 10.84,
-    "start": 10.72,
+    "end": 7.88,
+    "start": 7.74,
     "word": "động"
    },
    {
-    "end": 11.02,
-    "start": 10.9,
+    "end": 8.06,
+    "start": 7.92,
     "word": "cưỡng"
    },
    {
-    "end": 11.2,
-    "start": 11.06,
+    "end": 8.22,
+    "start": 8.1,
     "word": "bức,"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 8.58,
+    "start": 8.5,
     "word": "ví"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 8.76,
+    "start": 8.64,
     "word": "dụ"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 8.92,
+    "start": 8.82,
     "word": "áo"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 9.12,
+    "start": 8.98,
     "word": "may"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 9.28,
+    "start": 9.18,
     "word": "từ"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 9.5,
+    "start": 9.34,
     "word": "bông"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 9.64,
+    "start": 9.54,
     "word": "hay"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 9.82,
+    "start": 9.7,
     "word": "tấm"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 10.0,
+    "start": 9.88,
     "word": "pin"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
-    "word": "từ"
+    "end": 10.16,
+    "start": 10.04,
+    "word": "mặt"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
-    "word": "silicon"
+    "end": 10.4,
+    "start": 10.18,
+    "word": "trời"
    },
    {
-    "end": 11.22,
-    "start": 11.22,
+    "end": 10.58,
+    "start": 10.44,
     "word": "không"
    },
    {
-    "end": 11.24,
-    "start": 11.24,
+    "end": 10.72,
+    "start": 10.62,
     "word": "rõ"
    },
    {
-    "end": 11.24,
-    "start": 11.24,
+    "end": 10.9,
+    "start": 10.76,
     "word": "nguồn"
    },
    {
-    "end": 11.24,
-    "start": 11.24,
-    "word": "gốc."
+    "end": 11.06,
+    "start": 10.94,
+    "word": "gốc"
    },
    {
-    "end": 12.8,
-    "start": 12.6,
-    "word": "Ba:"
+    "end": 11.22,
+    "start": 11.08,
+    "word": "nguyên"
    },
    {
-    "end": 13.6,
-    "start": 13.5,
+    "end": 11.46,
+    "start": 11.28,
+    "word": "liệu."
+   },
+   {
+    "end": 12.24,
+    "start": 12.12,
+    "word": "Thứ"
+   },
+   {
+    "end": 12.44,
+    "start": 12.3,
+    "word": "ba"
+   },
+   {
+    "end": 12.6,
+    "start": 12.5,
+    "word": "là"
+   },
+   {
+    "end": 12.76,
+    "start": 12.66,
     "word": "sở"
    },
    {
-    "end": 13.76,
-    "start": 13.64,
+    "end": 12.94,
+    "start": 12.8,
     "word": "hữu"
    },
    {
-    "end": 13.94,
-    "start": 13.82,
+    "end": 13.1,
+    "start": 12.98,
     "word": "trí"
    },
    {
-    "end": 14.16,
-    "start": 13.98,
+    "end": 13.32,
+    "start": 13.16,
     "word": "tuệ,"
    },
    {
-    "end": 14.64,
-    "start": 14.56,
+    "end": 14.24,
+    "start": 14.14,
     "word": "ví"
    },
    {
-    "end": 14.82,
-    "start": 14.7,
+    "end": 14.44,
+    "start": 14.3,
     "word": "dụ"
    },
    {
-    "end": 15.02,
-    "start": 14.88,
+    "end": 14.62,
+    "start": 14.48,
     "word": "web"
    },
    {
-    "end": 15.18,
-    "start": 15.06,
+    "end": 14.8,
+    "start": 14.64,
     "word": "phim"
    },
    {
-    "end": 15.4,
-    "start": 15.24,
+    "end": 15.0,
+    "start": 14.86,
     "word": "lậu,"
    },
    {
-    "end": 15.86,
-    "start": 15.72,
+    "end": 15.72,
+    "start": 15.6,
     "word": "hàng"
    },
    {
-    "end": 16.02,
-    "start": 15.9,
+    "end": 15.9,
+    "start": 15.76,
     "word": "giả"
    },
    {
-    "end": 16.18,
-    "start": 16.059,
+    "end": 16.1,
+    "start": 15.96,
     "word": "thương"
    },
    {
-    "end": 16.4,
-    "start": 16.219,
+    "end": 16.34,
+    "start": 16.14,
     "word": "hiệu"
    },
    {
-    "end": 16.52,
-    "start": 16.44,
+    "end": 16.46,
+    "start": 16.4,
     "word": "và"
    },
    {
-    "end": 16.7,
-    "start": 16.58,
+    "end": 16.66,
+    "start": 16.52,
     "word": "phần"
    },
    {
-    "end": 16.94,
-    "start": 16.76,
+    "end": 16.88,
+    "start": 16.7,
     "word": "mềm"
    },
    {
-    "end": 17.1,
-    "start": 16.98,
+    "end": 17.06,
+    "start": 16.92,
     "word": "không"
    },
    {
-    "end": 17.28,
-    "start": 17.16,
+    "end": 17.22,
+    "start": 17.1,
     "word": "bản"
    },
    {
-    "end": 17.58,
-    "start": 17.34,
+    "end": 17.52,
+    "start": 17.28,
     "word": "quyền."
    }
   ]
