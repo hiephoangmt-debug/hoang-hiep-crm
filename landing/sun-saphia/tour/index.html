@@ -132,9 +132,9 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 @media (min-width:641px){
   .picker{top:calc(env(safe-area-inset-top,0px) + 110px);transform:none;max-height:calc(100dvh - 130px);overflow-x:hidden;overflow-y:auto}
   .picker.off{transform:translateX(20px)}
-  .skip{right:calc(max(16px,env(safe-area-inset-right,0px)) + 70px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 28px)!important}
+  .skip{right:calc(max(16px,env(safe-area-inset-right,0px)) + 70px)!important}
 }
-.skip{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);opacity:0;pointer-events:none;transition:opacity .3s}
+.skip{bottom:calc(var(--dkh,62px) + 10px)!important;position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);opacity:0;pointer-events:none;transition:opacity .3s}
 .busy .skip{opacity:1;pointer-events:auto}
 .loadmsg{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none}
 .loadmsg.on{opacity:1}
@@ -400,7 +400,9 @@ addEventListener("resize",placeVlabel);
 addEventListener("resize",placeHs);
 
 function setBadge(k,t){if(!t){badge.classList.add("off");return}$("badgeK").textContent=k;$("badgeT").textContent=t;badge.classList.remove("off")}
-function setDock(items,active,fn){
+function dkh(){document.documentElement.style.setProperty("--dkh",(dock.children.length?dock.offsetHeight:20)+"px")}
+addEventListener("resize",()=>dkh());
+function setDock(items,active,fn){setTimeout(dkh,0);
   dock.innerHTML="";
   items.forEach((it,i)=>{const b=document.createElement("button");b.type="button";b.className="pill glass";b.textContent=it.name;
     b.setAttribute("aria-pressed",i===active);b.onclick=()=>fn(i);dock.appendChild(b)});
