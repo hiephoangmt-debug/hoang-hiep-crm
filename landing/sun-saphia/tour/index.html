@@ -32,6 +32,11 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 .stage video.push-out{opacity:0;transform:scale(1.14);filter:blur(3px)}
 .stage video.push-in{transform:scale(1.07)}
 .stage video.drift{transform:scale(1.06);transition:transform 16s linear,opacity .7s ease}
+.amb{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.4s ease}
+.inroom:not(.busy) .amb{opacity:1}
+.rays{position:absolute;inset:-20%;background:repeating-linear-gradient(115deg,rgba(255,236,200,0) 0 9%,rgba(255,236,200,.13) 11%,rgba(255,236,200,0) 14% 22%);mix-blend-mode:screen;animation:rays 14s ease-in-out infinite alternate}
+@keyframes rays{from{transform:translateX(-4%);opacity:.55}to{transform:translateX(4%);opacity:1}}
+#dust{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen}
 .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,rgba(4,10,14,.45),transparent 20%,transparent 72%,rgba(4,10,14,.55))}
 
 .glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
@@ -98,7 +103,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
   .dock{justify-content:flex-start}
   .badge b{font-size:21px}
 }
-@media (prefers-reduced-motion:reduce){.hs .dot{animation:none}.stage video{transition:none}}
+@media (prefers-reduced-motion:reduce){.rays{animation:none}#dust{display:none}.hs .dot{animation:none}.stage video{transition:none}}
 </style>
 </head>
 <body>
@@ -106,6 +111,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <div class="stage" id="stage">
   <video id="vA" muted playsinline preload="auto" poster="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg"></video>
   <video id="vB" muted playsinline preload="auto"></video>
+  <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
   <div class="shade"></div>
 </div>
 
@@ -153,15 +159,18 @@ const TYPES={
   Studio:{label:"Căn hộ studio",rooms:[
     {id:"st-bed",name:"Phòng ngủ",hx:.62,hy:.5},
     {id:"st-kitchen",name:"Bếp & tủ",hx:.4,hy:.5},
-    {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55}]},
+    {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55},
+    {id:"st-life",name:"Cuộc sống",hx:.5,hy:.5}]},
   "1PN":{label:"1 phòng ngủ",rooms:[
     {id:"p1-living",name:"Phòng khách",hx:.35,hy:.55},
     {id:"p1-bed",name:"Phòng ngủ",hx:.55,hy:.5},
-    {id:"p1-kitchen",name:"Bếp",hx:.4,hy:.5}]},
+    {id:"p1-kitchen",name:"Bếp",hx:.4,hy:.5},
+    {id:"p1-life",name:"Cuộc sống",hx:.5,hy:.5}]},
   "2PN":{label:"2 phòng ngủ",rooms:[
     {id:"p2-living",name:"Phòng khách",hx:.35,hy:.6},
     {id:"p2-bed",name:"Phòng ngủ",hx:.6,hy:.45},
-    {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45}]}
+    {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45},
+    {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5}]}
 };
 const AMEN=[{id:"am-pool",name:"Bể bơi"},{id:"am-gym",name:"Gym & Yoga"},{id:"am-spa",name:"Spa & Sauna"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
@@ -171,7 +180,7 @@ const vids=[$("vA"),$("vB")];let front=0;
 const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const CDN="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@1927147f3dd7ec3bd6f8659c2c82448450a5860c/landing/sun-saphia/tour/";
+const CDN="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@fa42bc6111703419577c8e6ab4594e349df9db00/landing/sun-saphia/tour/";
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
@@ -224,7 +233,7 @@ function lock(on){busy=on;document.body.classList.toggle("busy",on)}
 function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).length)preloadFor(typeKeys[tIdx]);const k=typeKeys[tIdx];$("typeName").innerHTML=k+"<small>"+TYPES[k].label+"</small>";$("f-type").value=k}
 
 async function toHero(fromInside){
-  lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;
+  lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");
   if(fromInside)await play("out-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]],{push:room>0});
   mode="hero";room=-1;await play("hero",{loop:true});
   picker.classList.remove("off");lock(false);
@@ -246,7 +255,7 @@ async function goRoom(i){
   arrived(T,i);
   lock(false);
 }
-function arrived(T,i){
+function arrived(T,i){document.body.classList.add("inroom");
   const r=T.rooms[i],n=(i+1)%T.rooms.length;
   setDock(T.rooms,i,goRoom);setBadge("Căn "+typeKeys[tIdx],r.name);
   showHs(r.hx,r.hy,"Sang "+T.rooms[n].name.toLowerCase(),()=>goRoom(n));
@@ -273,6 +282,17 @@ $("form").addEventListener("submit",e=>{e.preventDefault();
   ok.hidden=false;});
 addEventListener("keydown",e=>{if(e.key==="Escape")sheet.hidden=true});
 
+(function(){const c=$("dust"),x=c.getContext("2d");let W,H,P=[];
+  function size(){W=c.width=innerWidth*Math.min(devicePixelRatio,2);H=c.height=innerHeight*Math.min(devicePixelRatio,2)}
+  size();addEventListener("resize",size);
+  for(let i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.8,vx:(Math.random()-.5)*.00012,vy:-.00004-Math.random()*.00012,a:Math.random()*6.28});
+  function tick(t){if(document.body.classList.contains("inroom")&&!reduce){x.clearRect(0,0,W,H);
+    P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.a+=.01;if(p.y<-.02){p.y=1.02;p.x=Math.random()}if(p.x<-.02)p.x=1.02;if(p.x>1.02)p.x=-.02;
+      const al=.25+.35*Math.sin(p.a),R=p.r*(W/1000+1);
+      const g=x.createRadialGradient(p.x*W,p.y*H,0,p.x*W,p.y*H,R*3);g.addColorStop(0,"rgba(255,240,215,"+al+")");g.addColorStop(1,"rgba(255,240,215,0)");
+      x.fillStyle=g;x.beginPath();x.arc(p.x*W,p.y*H,R*3,0,6.28);x.fill()})}
+    requestAnimationFrame(tick)}
+  requestAnimationFrame(tick)})();
 renderType();
 preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id))},6000);
 toHero(false);
