@@ -190,7 +190,6 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
   <canvas id="bgfill" width="96" height="54" aria-hidden="true"></canvas>
   <video id="vA" muted playsinline preload="auto"></video>
   <video id="vB" muted playsinline preload="auto"></video>
-  <div class="vlabel" id="vlabel" aria-hidden="true"><small>Tiện ích</small><b id="vlabelT"></b></div>
   <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
   <div class="shade"></div>
 </div>
@@ -275,7 +274,7 @@ const TYPES={
     {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.58,my:0.36}]}
 };
 const PCS=[{id:"pc-aerial-day",name:"Toàn khu"},{id:"pc-aerial-night",name:"Ban đêm"},{id:"pc-tower",name:"Toà tháp"},{id:"pc-studio15",name:"Studio tầng 15"}];
-const AMEN=[{id:"am-pool",name:"Bể bơi",cover:1},{id:"am-gym",name:"Gym & Yoga",cover:1},{id:"am-spa",name:"Spa & Sauna",cover:1},{id:"am-beach",name:"Bãi tắm"}];
+const AMEN=[{id:"pc-pool-tour",name:"Bể bơi"},{id:"pc-locker",name:"Tủ đồ & thay đồ"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
 let tIdx=0,mode="hero",room=-1,busy=false;
 const $=id=>document.getElementById(id);
@@ -289,7 +288,7 @@ const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/fb
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
 // cảnh dựng từ ảnh phối cảnh 4K (nét hơn) nằm ở pc/ (ngang) và pcp/ (dọc)
-const clipUrl=n=>/^pc-/.test(n)?CDN.replace(/[0-9a-f]{40}\/landing/,"24afcba2b2c964d7c057cac740752f9d55fb724e/landing")+(PORT()?"pcp/":"pc/")+n.slice(3)+".mp4":VBASE_()+n+".mp4";
+const clipUrl=n=>/^pc-/.test(n)?CDN.replace(/[0-9a-f]{40}\/landing/,"acfa39ffd553d3300060cd21fd7631300524ca0f/landing")+(PORT()?"pcp/":"pc/")+n.slice(3)+".mp4":VBASE_()+n+".mp4";
 const BLOB={};const bkey=n=>(PORT()?"p:":"l:")+n;
 // Tải sẵn video ngầm để bấm là phát ngay, không chờ mạng: đường bay vào trước, rồi phòng, rồi tiện ích
 const LOADING={};
@@ -346,7 +345,7 @@ function showHs(x,y,text,fn){if(PORT()){x=.5;y=.58}hsAt={x,y};$("hsT").textConte
 function hideHs(){hs.classList.remove("show")}
 // Nhãn của trang đặt đúng góc trái dưới khung video (che chữ in sẵn trong cảnh tiện ích)
 let vlab=null;
-function placeVlabel(){const e=$("vlabel");if(!vlab||PORT()){e.classList.remove("on");return}
+function placeVlabel(){const e=$("vlabel");if(!e)return;if(!vlab||PORT()){e.classList.remove("on");return}
   const W=innerWidth,H=innerHeight,k=Math.min(W/1920,H/1080),w=1920*k,h=1080*k,x0=(W-w)/2,y0=(H-h)/2;
   Object.assign(e.style,{left:x0+"px",top:y0+.66*h+"px",width:.46*w+"px",height:.32*h+"px"});
   $("vlabelT").textContent=vlab;e.classList.add("on")}
@@ -414,7 +413,7 @@ async function goPc(i){
 }
 async function goAmen(i){
   if(act(()=>goAmen(i)))return;lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
-  setDock(AMEN,i,goAmen);setBadge("Tiện ích",AMEN[i].name);vlab=AMEN[i].cover?AMEN[i].name:null;placeVlabel();
+  setDock(AMEN,i,goAmen);setBadge("Tiện ích",AMEN[i].name);
   await play(AMEN[i].id,{push:true});
   const n=(i+1)%AMEN.length;showHs(.6,.45,"Tiếp: "+AMEN[n].name,()=>goAmen(n));
   lock(false);
