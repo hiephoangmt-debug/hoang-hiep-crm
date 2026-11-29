@@ -127,3 +127,9 @@ Yêu cầu của anh: ảnh đẹp chuẩn FB; lời văn **mềm mỏng, nhẹ 
 - Tài khoản Threads @hiephoangmt kết nối ở brand Sun (blogId 7637635). Brand Casamia không có Threads/TikTok → bài Threads/TikTok của Casamia cũng đặt ở blogId 7637635.
 - Mỗi bài FB trang Sun và Casamia → 1 bài Threads, giờ FB + 5 phút (09:05, 09:35, 19:05, 19:35). providers [{"network":"threads"}], "threadsData":{}.
 - Tối đa 500 ký tự (kể cả link): câu mở có từ khoá, 2–3 gạch đầu dòng số liệu có thật, 1 câu gợi ý, link bài web (curl 200), "Zalo Hiệp: 0904 567 009". Tối đa 1 hashtag. Ảnh: 1–2 ảnh đầu của bài FB. Giữ đủ lưu ý pháp lý bắt buộc.
+
+## TRANG HOÀNG HIỆP – GIẢM LINK (anh Hiệp 29/11/2026, sau khi trang bị Facebook tạm ngừng đề xuất)
+- Bài 11:00: bình luận đầu CHỈ 1 link (bài chính). Không liệt kê link tin phụ.
+- Bài 17:00: KHÔNG link (không link trong bài, không bình luận đầu). Viết đủ ý ngay trong bài.
+- Tin phụ: tối đa 2, mỗi tin 1 câu ngắn trong thân bài ("Cũng trong hôm nay: …"), không kèm link.
+- Không dùng câu kiểu "xem ngay", "bấm link", không tiêu đề giật gân.
