@@ -32,6 +32,10 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 @media (orientation:portrait){.stage{background-image:url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/24afcba2b2c964d7c057cac740752f9d55fb724e/landing/sun-saphia/tour/p/hero-pcp.jpg")}}
 .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity .7s ease,transform .9s cubic-bezier(.5,0,.2,1),filter .9s ease}
 .stage video.on{opacity:1}
+/* Màn hình ngang: hiện trọn khung video, phần thừa lấp bằng hình mờ của chính video */
+.fit .stage video{object-fit:contain}
+#bgfill{position:absolute;inset:-6%;width:112%;height:112%;filter:blur(28px) saturate(1.15) brightness(.8);opacity:0;transition:opacity .6s}
+.fit #bgfill{opacity:1}
 .stage video.push-out{opacity:0;transform:scale(1.08);filter:blur(3px)}
 .stage video.push-in{transform:scale(1.03)}
 .stage video.drift{transform:scale(1.025);transition:transform 16s linear,opacity .7s ease}
@@ -97,7 +101,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 .planbig p{position:absolute;left:10px;bottom:8px;margin:0;font-size:11px;color:#333;background:rgba(255,255,255,.85);padding:3px 8px;border-radius:6px}
 @media (max-width:640px){.mini{left:auto;right:16px;bottom:auto;top:calc(env(safe-area-inset-top,0px) + 66px);width:112px;padding:6px}.mini .mk span:last-child{display:none}.mini img{max-height:150px}}
 @media (prefers-reduced-motion:reduce){.mini .you,.planbig .you{animation:none;transition:none}}
-.fab{position:fixed;z-index:7;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 130px);display:grid;gap:12px}
+.fab{position:fixed;z-index:7;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 20px);display:grid;gap:12px}
 .fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 8px 22px -6px rgba(0,0,0,.45);position:relative}
 .fab a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .fab .zl{background:#0068FF;font:800 13px var(--body);letter-spacing:-.02em}
@@ -110,6 +114,11 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 .fab a:hover span.tip,.fab a:focus-visible span.tip{opacity:1;transform:none}
 @media (max-width:640px){.fab{top:34%;bottom:auto;transform:translateY(-50%);gap:10px;transition:top .4s}.fab a{width:48px;height:48px}.unitview .fab{top:64%}}
 @media (prefers-reduced-motion:reduce){.fab a::after{animation:none}}
+@media (min-width:641px){
+  .picker{top:calc(env(safe-area-inset-top,0px) + 110px);transform:none;max-height:calc(100dvh - 290px);overflow:auto}
+  .picker.off{transform:translateX(20px)}
+  .skip{right:calc(max(16px,env(safe-area-inset-right,0px)) + 70px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 28px)!important}
+}
 .skip{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);opacity:0;pointer-events:none;transition:opacity .3s}
 .busy .skip{opacity:1;pointer-events:auto}
 .loadmsg{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none}
@@ -121,12 +130,34 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 .intro small{display:block;margin-top:14px;font:500 12px var(--body);letter-spacing:.5em;text-transform:uppercase;color:var(--muted)}
 
 .sheet{position:fixed;inset:0;z-index:20;background:rgba(11,36,71,.55);display:grid;place-items:center;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.sheet form{width:min(400px,100%);max-height:calc(100dvh - 24px);overflow:auto;border-radius:22px;padding:20px;display:grid;gap:12px;background:rgba(11,36,71,.88)}
-.sheet h2{margin:0;font:600 clamp(22px,6vw,28px)/1.2 var(--display)}
-.sheet label{display:grid;gap:5px;font-size:12.5px;color:var(--muted)}
-.sheet input,.sheet select{font:16px var(--body);width:100%;min-width:0;padding:12px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text)}
-.sheet .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
-.ok{color:var(--gold);font-size:14px;margin:0}
+.ok{color:var(--gold);font-size:14px;margin:0;font-weight:600}
+.lead{width:min(420px,100%);max-height:calc(100dvh - 24px);overflow:auto;border-radius:22px;background:linear-gradient(170deg,#0B2447,#12355c);border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(0,0,0,.6);color:#fff}
+.lead-hero{position:relative;height:150px;background:#12355c center/cover no-repeat;border-radius:22px 22px 0 0}
+.lead-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,36,71,0) 40%,#0B2447);border-radius:inherit}
+.lead-x{position:absolute;z-index:2;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(11,36,71,.65);color:#fff;font-size:20px;cursor:pointer}
+.eb{position:absolute;z-index:2;left:16px;bottom:14px;background:linear-gradient(90deg,var(--blue),var(--blue2));color:#fff;font:700 12px var(--body);letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;box-shadow:0 6px 18px -4px rgba(233,97,24,.7)}
+.eb b{font-size:15px;color:#fff}
+.lead-body{padding:4px 20px 20px;display:grid;gap:12px}
+.lead .ey{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.lead h2{margin:0;font:600 clamp(21px,5.6vw,26px)/1.25 var(--display);text-wrap:balance}
+.lead h2 b{color:var(--blue2)}
+.ck{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:13.5px;line-height:1.45;color:#FFEDE2}
+.ck li{position:relative;padding-left:24px}
+.ck li::before{content:"✓";position:absolute;left:0;top:0;width:17px;height:17px;border-radius:50%;background:rgba(255,170,1,.18);color:var(--gold);font:700 11px/17px var(--body);text-align:center}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.types button{font:600 14px var(--body);padding:10px 6px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.types button[aria-checked="true"]{border-color:var(--blue2);background:rgba(242,128,47,.18);box-shadow:inset 0 0 0 1px var(--blue2)}
+.fl{display:grid;gap:5px;font-size:12.5px;color:#FFEDE2}
+.fl input{font:16px var(--body);width:100%;min-width:0;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.22);color:#fff}
+.fl input::placeholder{color:rgba(255,237,226,.45)}
+.fl input:focus{outline:none;border-color:var(--blue2);box-shadow:0 0 0 3px rgba(242,128,47,.25)}
+.fl input.err{border-color:#ff6b6b;box-shadow:0 0 0 3px rgba(255,107,107,.25)}
+.go{font:700 16px var(--body);color:#fff;border:0;border-radius:14px;padding:15px;cursor:pointer;background:linear-gradient(90deg,var(--blue),var(--blue2));box-shadow:0 12px 28px -10px rgba(233,97,24,.85);animation:go 2.6s ease-in-out infinite}
+@keyframes go{0%,100%{transform:none}50%{transform:scale(1.025)}}
+.go:focus-visible,.types button:focus-visible,.lead-x:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.alt{margin:0;text-align:center;font-size:12px;color:rgba(255,237,226,.75)}
+.alt a{color:#fff;font-weight:700}
+@media (prefers-reduced-motion:reduce){.go{animation:none}}
 
 @media (max-width:640px){
   .logo b{font-size:15px}.logo small{display:none}
@@ -146,6 +177,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <body>
 
 <div class="stage" id="stage">
+  <canvas id="bgfill" width="96" height="54" aria-hidden="true"></canvas>
   <video id="vA" muted playsinline preload="auto"></video>
   <video id="vB" muted playsinline preload="auto"></video>
   <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
@@ -157,7 +189,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <header class="top">
   <div class="l"><button class="pill glass" id="back" type="button" hidden>← Về toà tháp</button></div>
   <div class="logo"><b>Sun Saphia</b><small>Residence</small></div>
-  <div class="r"><button class="pill blue" id="register" type="button"><span>Đăng ký<span class="full"> quan tâm</span></span></button></div>
+  <div class="r"><button class="pill blue" id="register" type="button"><span>Nhận<span class="full"> bảng</span> giá</span></button></div>
 </header>
 
 <section class="picker glass" id="picker" aria-label="Chọn căn hộ">
@@ -185,17 +217,30 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <div class="pill glass loadmsg" id="loadmsg">Đang tải video…</div>
 
 <div class="sheet" id="sheet" hidden>
-  <form id="form" class="glass">
-    <h2>Đăng ký quan tâm</h2>
-    <label for="f-name">Họ tên<input id="f-name" required autocomplete="name"></label>
-    <label for="f-phone">Số điện thoại / Zalo<input id="f-phone" required inputmode="tel" ></label>
-    <label for="f-type">Loại căn
-      <select id="f-type"><option>Studio</option><option>1PN</option><option>2PN</option></select>
-    </label>
-    <p class="ok" id="ok" hidden></p>
-    <div class="row">
-      <button class="pill glass" type="button" id="close">Đóng</button>
-      <button class="pill blue" type="submit">Gửi</button>
+  <form id="form" class="lead" novalidate>
+    <div class="lead-hero" id="leadHero">
+      <button class="lead-x" type="button" id="close" aria-label="Đóng">×</button>
+      <span class="eb">Early Bird <b>3%</b></span>
+    </div>
+    <div class="lead-body">
+      <small class="ey">Sun Saphia Residence · Đà Nẵng</small>
+      <h2>Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp</h2>
+      <ul class="ck">
+        <li>CĐT chính thức công bố ưu đãi Early Bird 3%</li>
+        <li>Gửi bảng giá, mặt bằng qua Zalo ngay khi CĐT công bố</li>
+        <li>Hướng dẫn chọn căn và đặt chỗ theo quy trình chính thức</li>
+      </ul>
+      <div class="types" role="radiogroup" aria-label="Loại căn quan tâm">
+        <button type="button" role="radio" data-t="Studio">Studio</button>
+        <button type="button" role="radio" data-t="1PN">1PN</button>
+        <button type="button" role="radio" data-t="2PN">2PN</button>
+      </div>
+      <input type="hidden" id="f-type" value="Studio">
+      <label class="fl"><span>Họ và tên</span><input id="f-name" autocomplete="name" placeholder="VD: Nguyễn Văn A"></label>
+      <label class="fl"><span>Số điện thoại / Zalo *</span><input id="f-phone" required inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
+      <p class="ok" id="ok" hidden></p>
+      <button class="go" type="submit">Nhận bảng giá &amp; ưu đãi →</button>
+      <p class="alt">Miễn phí · Không cần đặt cọc · Hoặc nhắn Zalo <a href="https://zalo.me/0904567009" target="_blank" rel="noopener">0904 567 009</a></p>
     </div>
   </form>
 </div>
@@ -283,7 +328,7 @@ const hs=document.createElement("button");hs.type="button";hs.className="hs pill
 hs.innerHTML='<span class="dot"></span><span id="hsT"></span>';stage.appendChild(hs);
 let hsAt=null;
 function placeHs(){
-  if(!hsAt)return;const W=innerWidth,H=innerHeight,sw=PORT()?608:1280,sh=PORT()?1080:720,k=Math.max(W/sw,H/sh),w=sw*k,h=sh*k;
+  if(!hsAt)return;const W=innerWidth,H=innerHeight,sw=PORT()?608:1280,sh=PORT()?1080:720,k=PORT()?Math.max(W/sw,H/sh):Math.min(W/sw,H/sh),w=sw*k,h=sh*k;
   hs.style.left=Math.min(W-90,Math.max(90,(W-w)/2+hsAt.x*w))+"px";hs.style.top=((H-h)/2+hsAt.y*h)+"px";
 }
 function showHs(x,y,text,fn){if(PORT()){x=.5;y=.58}hsAt={x,y};$("hsT").textContent=text;hs.onclick=fn;placeHs();hs.classList.add("show")}
@@ -368,10 +413,15 @@ $("prev").onclick=()=>{tIdx=(tIdx+typeKeys.length-1)%typeKeys.length;renderType(
 $("nextT").onclick=()=>{tIdx=(tIdx+1)%typeKeys.length;renderType()};
 
 const sheet=$("sheet"),ok=$("ok");
-$("register").onclick=()=>{ok.hidden=true;sheet.hidden=false;$("f-name").focus()};
+function setType(t){$("f-type").value=t;document.querySelectorAll(".types button").forEach(b=>b.setAttribute("aria-checked",b.dataset.t===t))}
+document.querySelectorAll(".types button").forEach(b=>b.onclick=()=>setType(b.dataset.t));
+function openLead(){ok.hidden=true;$("leadHero").style.backgroundImage="url("+PIMG+"hero-pc.jpg)";setType(typeKeys[tIdx]);sheet.hidden=false;setTimeout(()=>{if(innerWidth>640)$("f-phone").focus()},60)}
+$("register").onclick=openLead;
 $("close").onclick=()=>sheet.hidden=true;
+sheet.addEventListener("click",e=>{if(e.target===sheet)sheet.hidden=true});
 $("form").addEventListener("submit",e=>{e.preventDefault();
   const r=window.hhcLead?window.hhcLead({name:$("f-name").value.trim(),phone:$("f-phone").value,interest:"Tour video – căn "+$("f-type").value,form:"Tour video"}):"";
+  $("f-phone").classList.toggle("err",r==="");if(r==="ok")$("form").querySelector(".go").textContent="Đã gửi ✓";
   ok.textContent=r==="ok"?"Cảm ơn anh/chị! Chuyên viên sẽ gửi bảng giá & mặt bằng qua Zalo 0904 567 009 trong ít phút.":r==="dup"?"Số này đã đăng ký trước đó, chuyên viên sẽ liên hệ sớm.":"Số điện thoại chưa đúng, anh/chị kiểm tra lại giúp.";
   ok.hidden=false;});
 addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig").hidden=true}});
@@ -387,6 +437,12 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig
       x.fillStyle=g;x.beginPath();x.arc(p.x*W,p.y*H,R*3,0,6.28);x.fill()})}
     requestAnimationFrame(tick)}
   requestAnimationFrame(tick)})();
+// Lớp nền mờ: vẽ khung hình hiện tại (rất nhỏ) rồi làm mờ bằng CSS – nhẹ máy
+(function(){const c=$("bgfill"),x=c.getContext("2d");
+  function fit(){document.body.classList.toggle("fit",!PORT());placeHs()}
+  fit();addEventListener("resize",fit);
+  setInterval(()=>{if(!document.body.classList.contains("fit"))return;const v=vids[front];
+    if(v&&v.readyState>=2){try{x.drawImage(v,0,0,96,54)}catch(e){}}},120);})();
 renderType();
 getClip("pc-hero-loop");preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},6000);
 toHero(false);
