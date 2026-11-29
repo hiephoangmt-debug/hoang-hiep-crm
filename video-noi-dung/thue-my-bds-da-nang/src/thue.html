@@ -61,12 +61,12 @@ canvas{position:absolute;left:0;top:0}
 .steps .sd{font-weight:900;font-size:28px;margin-top:10px}
 .steps .sn{font-size:22px;color:rgba(255,255,255,.75);font-weight:700}
 .steps .qbox{position:relative;width:150px;height:330px;margin:0 auto;border-bottom:3px dashed rgba(255,255,255,.5)}
-.steps .ql{position:absolute;left:0;right:0;height:0;border-top:5px dashed;opacity:0;transform-origin:left}
-.steps .ql span{position:absolute;right:-6px;top:-40px;font-weight:900;font-size:30px;text-shadow:0 2px 8px #000}
+.steps .ql{position:absolute;left:0;right:0;border:3px dashed;border-radius:6px;opacity:0;transform-origin:left}
+.steps .ql span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-weight:900;font-size:24px;text-shadow:0 2px 8px #000;white-space:nowrap;color:#fff}
 .steps .qm{position:absolute;left:0;right:0;bottom:-4px;font-weight:900;font-size:84px;color:rgba(255,255,255,.22)}
 .scn{width:320px;background:rgba(9,24,60,.92);border:3px solid;border-radius:18px;padding:16px 14px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.5)}
 .scn .k{font-weight:900;font-size:28px;letter-spacing:2px}
-.scn .v{font-weight:900;font-size:70px;line-height:1.1}
+.scn .v{font-weight:900;font-size:54px;line-height:1.15;white-space:nowrap}
 .scn .d{font-weight:700;font-size:26px}
 .c3{width:980px;background:rgba(9,24,60,.92);border:3px solid;border-radius:20px;padding:20px 26px 18px;box-shadow:0 14px 36px rgba(0,0,0,.55)}
 .c3 .h{display:flex;align-items:center;gap:14px;font-weight:900;font-size:38px;letter-spacing:1px;margin-bottom:12px}
@@ -87,7 +87,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=145.28; window.TOTAL=TOTAL;
+const TOTAL=148.94; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -276,17 +276,17 @@ src('Phân tích tham khảo · không phải khuyến nghị đầu tư',w('s8'
 title('CẦN THEO DÕI','Thuế Mỹ qua các mốc',st('s9'),en('s9'));
 {const wi=n=>st('s9')+S.s9.words[n].start;
  const cols=[['4/2025','46%',46,'#FF6B5B','công bố',wi(17)],['8/2025','20%',20,'#F6C34A','chốt',wi(24)],['2/2026','10%',10,'#9AA4B2','tạm thời',wi(28)],['7/2026','12,5%',12.5,'#6FE3FF','hiện hành',wi(37)]];
- const sc=[[12.5,'#6FE3FF',wi(62)],[20,'#F6C34A',wi(66)],[35,'#FF6B5B',wi(69)]];
+ const sc=[[10,15,'dưới 15%','#6FE3FF',w('s9','dưới',1)],[17,23,'~20%','#F6C34A',w('s9','trên')],[30,36,'trên 30%','#FF6B5B',w('s9','trên',1)]];
  const H=8.0, t0=wi(0)-.2;
- const e=add(`<div class="steps"><div class="sh">THUẾ BỔ SUNG MỸ ÁP LÊN HÀNG VIỆT NAM</div><div class="sr">${cols.map(c=>`<div class="sc" data-t0="${c[5]}"><div class="sv" style="color:${c[3]}">${c[1]}</div><div class="sb" style="background:${c[3]}" data-h="${c[2]*H}"></div><div class="sd">${c[0]}</div><div class="sn">${c[4]}</div></div>`).join('')}<div class="sc q" data-t0="${wi(43)}"><div class="qbox">${sc.map(x=>`<div class="ql" data-t0="${x[2]}" style="bottom:${x[0]*H}px;border-color:${x[1]};color:${x[1]}"><span>${String(x[0]).replace('.',',')}%</span></div>`).join('')}<div class="qm">?</div></div><div class="sd">3/2027</div><div class="sn">quyết định</div></div></div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s9'),'fade');
+ const e=add(`<div class="steps"><div class="sh">THUẾ BỔ SUNG MỸ ÁP LÊN HÀNG VIỆT NAM</div><div class="sr">${cols.map(c=>`<div class="sc" data-t0="${c[5]}"><div class="sv" style="color:${c[3]}">${c[1]}</div><div class="sb" style="background:${c[3]}" data-h="${c[2]*H}"></div><div class="sd">${c[0]}</div><div class="sn">${c[4]}</div></div>`).join('')}<div class="sc q" data-t0="${wi(43)}"><div class="qbox">${sc.map(x=>`<div class="ql" data-t0="${x[4]}" style="bottom:${x[0]*H}px;height:${(x[1]-x[0])*H}px;border-color:${x[3]};color:${x[3]};background:${x[3]}33"><span>${x[2]}</span></div>`).join('')}<div class="qm">?</div></div><div class="sd">3/2027</div><div class="sn">quyết định</div></div></div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s9'),'fade');
  e.upd=(p,n)=>{n.querySelectorAll('.sc').forEach(c=>{const k=ease((p-(+c.dataset.t0-t0))/.7);c.style.opacity=Math.min(1,k*2.5);const b=c.querySelector('.sb');if(b)b.style.height=(+b.dataset.h*k)+'px';});
    n.querySelectorAll('.ql').forEach(l=>{const k=ease((p-(+l.dataset.t0-t0))/.5);l.style.opacity=k;l.style.transform=`scaleX(${.3+.7*k})`;});};
- const scn=[['THẤP','12,5%','giữ mức hiện hành','#6FE3FF',wi(62)],['GIỮA','20%','nếu đạt hiệp định','#F6C34A',wi(66)],['CAO','35%','mức trần đề xuất','#FF6B5B',wi(69)]];
- scn.forEach((c,ix)=>add(`<div class="scn" style="border-color:${c[3]}"><div class="k" style="color:${c[3]}">${c[0]}</div><div class="v" style="color:${c[3]}">${c[1]}</div><div class="d">${c[2]}</div></div>`,{left:(40+ix*340)+'px',top:'1110px'},c[4],en('s9'),'pop'));}
-src('Bộ Công Thương, EY, VnEconomy, USTR · mức thuế bổ sung ngoài thuế MFN',st('s9')+.4,en('s9'));
+ const scn=[['THẤP','dưới 15%','đàm phán rất thuận lợi','#6FE3FF',w('s9','dưới',1)],['DỰ ĐOÁN','~20%','trên dưới 20%','#F6C34A',w('s9','trên')],['CAO','trên 30%','đàm phán không đạt','#FF6B5B',w('s9','trên',1)]];
+ scn.forEach((c,ix)=>add(`<div class="scn" style="border-color:${c[3]};${ix==1?'transform:scale(1.06);box-shadow:0 0 34px rgba(246,195,74,.55)':''}"><div class="k" style="color:${c[3]}">${c[0]}</div><div class="v" style="color:${c[3]}">${c[1]}</div><div class="d">${c[2]}</div></div>`,{left:(40+ix*340)+'px',top:'1110px'},c[4],en('s9'),'pop'));}
+src('Bộ Công Thương, EY · kịch bản là ước tính, không phải số chính thức',st('s9')+.4,en('s9'));
 // s10 CTA
-add('<div class="h1" style="font-size:48px">Theo bạn, thuế cuối cùng là</div>',{left:'50%',top:'290px',transform:X,width:'1040px'},st('s10'),TOTAL,'up');
-add('<div class="gold" style="font-size:96px">12,5% · 20% · 35%?</div>',{left:'50%',top:'390px',transform:X,width:'1040px'},w('s10','thuế'),TOTAL);
+add('<div class="h1" style="font-size:48px">Theo bạn, thuế cuối cùng khoảng</div>',{left:'50%',top:'290px',transform:X,width:'1040px'},st('s10'),TOTAL,'up');
+add('<div class="gold" style="font-size:84px">&lt;15% · ~20% · &gt;30%?</div>',{left:'50%',top:'390px',transform:X,width:'1040px'},w('s10','thuế'),TOTAL);
 add('<div class="tag" style="font-size:38px">Dòng vốn về Đà Nẵng chậm lại hay nhanh hơn?</div>',{left:'50%',top:'560px',transform:X},w('s10','dòng'),TOTAL);
 add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'680px',transform:X},w('s10','bình'),TOTAL);
 // captions
