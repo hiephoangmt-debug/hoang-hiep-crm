@@ -84,6 +84,7 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 .arrow:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .picker .pill.blue{justify-content:center;padding:12px}
 .picker .alt{justify-content:center;background:transparent}
+.alts{display:grid;gap:10px}
 
 .hs{position:absolute;z-index:4;transform:translate(-50%,-50%);border:1px solid var(--line);opacity:0;pointer-events:none;transition:opacity .45s}
 .hs.show{opacity:1;pointer-events:auto}
@@ -129,7 +130,7 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 @media (max-width:640px){.fab{top:34%;bottom:auto;transform:translateY(-50%);gap:10px;transition:top .4s}.fab a{width:48px;height:48px}.unitview .fab{top:64%}}
 @media (prefers-reduced-motion:reduce){.fab a::after{animation:none}}
 @media (min-width:641px){
-  .picker{top:calc(env(safe-area-inset-top,0px) + 110px);transform:none;max-height:calc(100dvh - 290px);overflow:auto}
+  .picker{top:calc(env(safe-area-inset-top,0px) + 110px);transform:none;max-height:calc(100dvh - 130px);overflow-x:hidden;overflow-y:auto}
   .picker.off{transform:translateX(20px)}
   .skip{right:calc(max(16px,env(safe-area-inset-right,0px)) + 70px)!important;bottom:calc(env(safe-area-inset-bottom,0px) + 28px)!important}
 }
@@ -138,7 +139,18 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 .loadmsg{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none}
 .loadmsg.on{opacity:1}
 
-.poster{position:fixed;inset:0;z-index:16;display:grid;place-items:center;transition:opacity .7s ease;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+html{overflow:hidden}
+.heroP{position:fixed;inset:0;z-index:2;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .8s ease}
+body.hero .heroP{opacity:1}
+.hpbg{position:absolute;inset:-8%;background:#0B2447 center/cover no-repeat;filter:blur(34px) saturate(1.25) brightness(.85)}
+#hpimg{position:absolute;top:calc(env(safe-area-inset-top,0px) + 84px);left:max(24px,calc((100vw - 360px - min(1080px,(100dvh - 120px)*.8))/2));width:min(1080px,calc((100dvh - 120px)*.8),calc(100vw - 400px));height:auto;border-radius:18px;box-shadow:0 30px 80px -20px rgba(0,0,0,.55)}
+@media (max-width:700px){#hpimg{left:50%;transform:translateX(-50%);width:min(calc(100vw - 32px),calc((100dvh - env(safe-area-inset-top,0px) - 62px - var(--pkh,320px) - 30px)*.8));top:calc(env(safe-area-inset-top,0px) + 62px);border-radius:14px}
+  body.hero .picker .alt{display:inline-flex}
+  .picker .alts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .picker .type{padding:6px 10px}.picker .type output{font-size:30px}
+  .picker h2{font-size:24px}}
+@media (min-width:641px){body.hero .fab{right:calc(max(16px,env(safe-area-inset-right,0px)) + 316px)}}
+.poster{overflow:hidden;position:fixed;inset:0;z-index:16;display:grid;place-items:center;transition:opacity .7s ease;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .poster.gone{opacity:0;pointer-events:none}
 .pbg{position:absolute;inset:-8%;background:#0B2447 center/cover no-repeat;filter:blur(30px) saturate(1.2) brightness(.75)}
 .pwrap{position:relative;display:grid;gap:14px;justify-items:center;max-height:calc(100dvh - 32px)}
@@ -206,7 +218,8 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 </div>
 
 <div class="intro" id="intro"><div><b>Sun Saphia</b><small>Residence</small></div></div>
-<div class="poster" id="poster" role="dialog" aria-label="Ưu đãi Early Bird 3%">
+<div class="heroP" id="heroP" aria-hidden="true"><div class="hpbg" id="hpbg"></div><img id="hpimg" alt="" width="1080" height="1350"></div>
+<div class="poster gone" id="poster" role="dialog" aria-label="Ưu đãi Early Bird 3%">
   <div class="pbg" id="pbg"></div>
   <div class="pwrap">
     <img id="pimg" alt="Sun Saphia Residence Đà Nẵng chính thức công bố Early Bird 3%" width="1080" height="1350">
@@ -233,8 +246,8 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
     <button class="arrow" id="nextT" type="button" aria-label="Loại căn sau">›</button>
   </div>
   <button class="pill blue" id="enter" type="button">Vào căn hộ →</button>
-  <button class="pill glass alt" id="pcb" type="button">Xem phối cảnh</button>
-  <button class="pill glass alt" id="amen" type="button">Xem tiện ích</button>
+  <div class="alts"><button class="pill glass alt" id="pcb" type="button">Xem phối cảnh</button>
+  <button class="pill glass alt" id="amen" type="button">Xem tiện ích</button></div>
 </section>
 
 <div class="badge glass off" id="badge"><small id="badgeK"></small><b id="badgeT"></b></div>
@@ -396,11 +409,11 @@ function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).lengt
 async function toHero(fromInside){
   vlab=null;placeVlabel();lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");$("mini").classList.remove("on");document.body.classList.remove("unitview");
   if(fromInside)await play("out-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]],{push:room>0});
-  mode="hero";room=-1;await play("pc-hero-loop2",{loop:true});
+  mode="hero";room=-1;document.body.classList.add("hero");await play("pc-hero-loop2",{loop:true});
   picker.classList.remove("off");lock(false);
 }
 async function enterUnit(){
-  if(busy)return;lock(true);picker.classList.add("off");mode="unit";
+  if(busy)return;document.body.classList.remove("hero");lock(true);picker.classList.add("off");mode="unit";
   const T=TYPES[typeKeys[tIdx]];
   $("back").hidden=false;setDock(T.rooms,-1,goRoom);
   setBadge("Căn "+typeKeys[tIdx],"Đi vào căn hộ");mini(T,T.entry[0],T.entry[1],"Lối vào");
@@ -430,14 +443,14 @@ function arrived(T,i){document.body.classList.add("inroom");mini(T,T.rooms[i].mx
   showHs(r.hx,r.hy,"Sang "+T.rooms[n].name.toLowerCase(),()=>goRoom(n));
 }
 async function goPc(i){
-  if(act(()=>goPc(i)))return;vlab=null;placeVlabel();lock(true);hideHs();picker.classList.add("off");mode="pc";$("back").hidden=false;$("mini").classList.remove("on");document.body.classList.remove("unitview");
+  if(act(()=>goPc(i)))return;document.body.classList.remove("hero");vlab=null;placeVlabel();lock(true);hideHs();picker.classList.add("off");mode="pc";$("back").hidden=false;$("mini").classList.remove("on");document.body.classList.remove("unitview");
   setDock(PCS,i,goPc);setBadge("Phối cảnh",PCS[i].name);
   await play(PCS[i].id,{push:true});
   const n=(i+1)%PCS.length;showHs(.6,.45,"Tiếp: "+PCS[n].name,()=>goPc(n));
   lock(false);
 }
 async function goAmen(i){
-  if(act(()=>goAmen(i)))return;lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
+  if(act(()=>goAmen(i)))return;document.body.classList.remove("hero");lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
   setDock(AMEN,i,goAmen);setBadge("Tiện ích",AMEN[i].name);
   await play(AMEN[i].id,{push:true});
   const n=(i+1)%AMEN.length;showHs(.6,.45,"Tiếp: "+AMEN[n].name,()=>goAmen(n));
@@ -491,7 +504,7 @@ getClip("pc-hero-loop2");preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");
 toHero(false);
 setTimeout(()=>$("intro").classList.add("gone"),reduce?0:1400);
 (function(){const P=CDN.replace(/[0-9a-f]{40}\/landing/,"ecdf65bd368fa69d456ce36f403192fa8d8af413/landing")+"p/";
-  $("pimg").src=P+"eb-poster.jpg";$("pbg").style.backgroundImage="url("+P+"eb-blur.jpg)";
+  $("pimg").src=P+"eb-poster.jpg";$("pbg").style.backgroundImage="url("+P+"eb-blur.jpg)";$("hpimg").src=P+"eb-poster.jpg";const pk=()=>document.documentElement.style.setProperty("--pkh",$("picker").offsetHeight+"px");pk();addEventListener("resize",pk);$("hpbg").style.backgroundImage="url("+P+"eb-blur.jpg)";
   const close=()=>$("poster").classList.add("gone");
   $("pGo").onclick=close;$("pLead").onclick=()=>{close();openLead()};
   $("poster").addEventListener("click",e=>{if(e.target.id==="poster"||e.target.id==="pbg")close()});
