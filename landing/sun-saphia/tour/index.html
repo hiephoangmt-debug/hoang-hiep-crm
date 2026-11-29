@@ -32,9 +32,9 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 @media (orientation:portrait){.stage{background-image:url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/24afcba2b2c964d7c057cac740752f9d55fb724e/landing/sun-saphia/tour/p/hero-pcp.jpg")}}
 .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity .7s ease,transform .9s cubic-bezier(.5,0,.2,1),filter .9s ease}
 .stage video.on{opacity:1}
-.stage video.push-out{opacity:0;transform:scale(1.14);filter:blur(3px)}
-.stage video.push-in{transform:scale(1.07)}
-.stage video.drift{transform:scale(1.06);transition:transform 16s linear,opacity .7s ease}
+.stage video.push-out{opacity:0;transform:scale(1.08);filter:blur(3px)}
+.stage video.push-in{transform:scale(1.03)}
+.stage video.drift{transform:scale(1.025);transition:transform 16s linear,opacity .7s ease}
 .amb{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.4s ease}
 .inroom:not(.busy) .amb{opacity:1}
 .rays{position:absolute;inset:-20%;background:repeating-linear-gradient(115deg,rgba(255,236,200,0) 0 9%,rgba(255,236,200,.13) 11%,rgba(255,236,200,0) 14% 22%);mix-blend-mode:screen;animation:rays 14s ease-in-out infinite alternate}
@@ -229,7 +229,7 @@ const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Video lấy thẳng từ GitHub (raw): không giới hạn dung lượng kho như jsDelivr
-const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/fa42bc6111703419577c8e6ab4594e349df9db00/landing/sun-saphia/tour/";
+const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/7d91ee187ba575f3d34474da4fd2b98a23719222/landing/sun-saphia/tour/";
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
