@@ -261,3 +261,5 @@
 | 29/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Triển vọng BĐS Đà Nẵng 10 năm tới (+2 tin ở bình luận) | /trien-vong-bat-dong-san-da-nang-10-nam-toi/ /thue-can-ho-masteri-rivera-danang/ /thue-can-ho-fpt-plaza-da-nang/ |
 | CHỜ | Sun | 30/11 | (bài web 29/11 08:15) Thuê căn hộ Sun Ponte Residence | thue-can-ho-sun-ponte-residence (chờ) |
 | CHỜ | Sun | 30/11 | (bài web 28/11 21:45) Nội thất studio Sun Saphia Modern Asian Luxury | noi-that-studio-sun-saphia-modern-asian-luxury (chờ) |
+| 29/11/2026 | Hoàng Hiệp | 14:05 | (phiên khác, Reel video) Thuế Mỹ 35% – BĐS Đà Nẵng ảnh hưởng ra sao | (Reel) |
+| CHỜ | Hoàng Hiệp | 30/11 | (bài web 29/11 15:30) Vị trí Capital Square Đà Nẵng – lượt 17:00 dừng vì trang đã đủ 2 bài (11:00 + Reel 14:05) | vi-tri-capital-square-da-nang-ven-song-han (chờ) |
