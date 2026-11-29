@@ -277,7 +277,7 @@ const TYPES={
     {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.58,my:0.36}]}
 };
 const PCS=[{id:"pc-aerial-day",name:"Toàn khu"},{id:"pc-lobby-tour",name:"Sảnh & hành lang"},{id:"pc-aerial-night",name:"Ban đêm"},{id:"pc-tower",name:"Toà tháp"},{id:"pc-studio15",name:"Studio tầng 15"}];
-const AMEN=[{id:"pc-pool-tour",name:"Bể bơi"},{id:"pc-locker",name:"Tủ đồ & thay đồ"},{id:"am-beach",name:"Bãi tắm"}];
+const AMEN=[{id:"pc-pool-tour",name:"Bể bơi"},{id:"am-poolv",name:"Bể bơi trong nhà"},{id:"am-gym",name:"Gym & Yoga"},{id:"am-spa",name:"Spa & Sauna"},{id:"pc-locker",name:"Tủ đồ & thay đồ"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
 let tIdx=0,mode="hero",room=-1,busy=false;
 const $=id=>document.getElementById(id);
@@ -286,7 +286,7 @@ const stage=$("stage"),dock=$("dock"),picker=$("picker"),badge=$("badge");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Video lấy thẳng từ GitHub (raw): không giới hạn dung lượng kho như jsDelivr
-const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/8df694348cc1c3d72a3cf0f5935acf0fe9c71c53/landing/sun-saphia/tour/";
+const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/472169fd8d379a658a34dbc2226c0fa7a316f1fd/landing/sun-saphia/tour/";
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
