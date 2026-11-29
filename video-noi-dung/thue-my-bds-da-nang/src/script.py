@@ -8,6 +8,6 @@ S = {
 's6': ["Và Đà Nẵng nằm ngay giữa dải bờ biển ấy.",("Mười tháng đầu năm nay,","10 tháng đầu năm 2026,"),"vốn FDI vào Đà Nẵng đạt",("gần tám trăm lẻ bốn triệu đô la,","803,9 triệu USD,"),"tăng",("một trăm bốn mươi bảy phần trăm","147%"),"so với cùng kỳ."],
 's7': ["Các khu công nghiệp mới đang được triển khai: Hòa Ninh",("bốn trăm héc ta","400 ha"),"đã khởi công, VSIP",("hai trăm năm mươi héc ta","250 ha"),"và WHA",("bốn trăm héc ta","400 ha"),"được chấp thuận chủ trương, cùng bến cảng Liên Chiểu."],
 's8': ["Với bất động sản, tác động không giống nhau. Bất động sản công nghiệp, kho vận và nhà ở quanh khu công nghiệp được hưởng lợi nếu dòng vốn tiếp tục về. Nhưng nếu thuế cao kéo dài, doanh nghiệp xuất khẩu có thể chậm mở rộng."],
-'s9': ["Mốc cần theo dõi: phiên điều trần từ",("ngày hai mươi lăm tháng một,","ngày 25/1/2027,"),"và quyết định cuối cùng chậm nhất",("ngày mười một tháng ba năm sau.","ngày 11/3/2027."),"Nếu đạt hiệp định, thuế có thể giảm còn",("hai mươi phần trăm.","20%.")],
-'s10': ["Theo bạn, thuế Mỹ sẽ làm dòng vốn về Đà Nẵng chậm lại hay nhanh hơn? Bình luận cho mình biết nhé."],
+    's9': ["Nhìn lại các mốc:",("tháng tư năm hai nghìn không trăm hai mươi lăm,","tháng 4/2025,"),"Mỹ công bố",("bốn mươi sáu phần trăm,","46%,"),"rồi chốt",("hai mươi phần trăm.","20%."),"Sau phán quyết của tòa, mức đang áp là",("mười hai phẩy năm phần trăm.","12,5%."),"Quyết định cuối cùng dự kiến chậm nhất",("ngày mười một tháng ba năm sau,","ngày 11/3/2027,"),"với ba kịch bản:",("mười hai phẩy năm,","12,5%,"),("hai mươi,","20%,"),"hoặc",("ba mươi lăm phần trăm.","35%.")],
+    's10': ["Theo bạn, thuế cuối cùng sẽ là bao nhiêu, và dòng vốn về Đà Nẵng sẽ chậm lại hay nhanh hơn? Bình luận cho mình biết nhé."],
 }
