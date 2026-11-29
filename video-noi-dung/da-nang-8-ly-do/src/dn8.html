@@ -112,11 +112,11 @@ function drawVec(t){
   // s3 poles
   zone('lienchieu','gold',w('s3','bắc'),en('s3')+.2,t); zone('haivan','gold',w('s3','bắc')+.3,en('s3')+.2,t);
   zone('nuithanh','orange',w('s3','nam'),en('s3')+.2,t); zone('chulaiair','orange',w('s3','nam')+.3,en('s3')+.2,t);
-  { const a=win(t,w('s3','nam')+1.0,en('s3')+.2,.3,.5); if(a>0)poly([[16.10,108.12],[16.07,108.22],[15.88,108.33],[15.57,108.47],[15.43,108.66]],ease((t-w('s3','nam')-1.0)/1.4),{color:'#fff',glow:'rgba(255,255,255,.9)',width:6,dash:[18,14],alpha:a}); }
+  { const a=0; if(a>0)poly([[16.10,108.12],[16.07,108.22],[15.88,108.33],[15.57,108.47],[15.43,108.66]],ease((t-w('s3','nam')-1.0)/1.4),{color:'#fff',glow:'rgba(255,255,255,.9)',width:6,dash:[18,14],alpha:a}); }
   // s4 sea / mountain / river
   zone('sontra','cyan',w('s4','biển'),w('s4','chín')+.2,t,7); zone('nhs','green',w('s4','núi'),w('s4','chín')+.2,t,7); zone('haichau','gold',w('s4','sông'),w('s4','chín')+.2,t,7);
   // s5 university village, s6 high-tech park, s7 port
-  zone('langdh','gold',st('s5')+1.0,en('s5')+.2,t,9);
+  { const a=win(t,st('s5')+1.0,en('s5')+.2,.4,.5); if(a>0){const ph=(t*1.6)%1; ring(POI.langdh,120,'#F6C34A',a*ease((t-st('s5')-1.0)/.6)); const q=P(POI.langdh[0],POI.langdh[1]); vc.save();vc.globalAlpha=a*(1-ph);vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=20;vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],120+ph*60,0,7);vc.stroke();vc.globalAlpha=a;vc.fillStyle='#FF8A1F';vc.beginPath();vc.arc(q[0],q[1],12,0,7);vc.fill();vc.restore();} }
   zone('cnc','cyan',st('s6')+1.6,en('s6')+.2,t,9);
   { const a=win(t,st('s7')+1.0,en('s7')+.2,.3,.5); if(a>0){D.port.forEach(l=>poly(l,ease((t-st('s7')-1.0)/1.2),{color:'#F6C34A',glow:'rgba(246,195,74,.95)',core:'#FFF2C4',width:11,alpha:a,blur:20})); ring(POI.port,60+6*Math.sin(t*5),'#FF8A1F',a);} }
   // s8 everything lights up
@@ -151,11 +151,11 @@ add('<div class="chip" style="font-size:40px">Dân số <b>3.065.628</b> ngườ
 src('Nghị quyết 202/2025/QH15',w('s2','mười'),en('s2'));
 // s3 poles
 num(3,'Các cực tăng trưởng',st('s3'),en('s3'));
-add('<div class="chip">● <b style="color:#FFD45A">Phía Bắc</b>: Khu thương mại tự do <b>~1.881 ha</b></div>',{left:'60px',top:'1250px'},w('s3','bắc'),en('s3'));
-add('<div class="chip">● <b style="color:#FF8A5B">Phía Nam</b>: KKT mở Chu Lai <b>27.040 ha</b></div>',{left:'60px',top:'1350px'},w('s3','nam'),en('s3'));
+add('<div class="chip">● <b style="color:#FFD45A">Phía Bắc</b>: Khu thương mại tự do <b>~1.881 ha</b></div>',{left:'50%',top:'1030px',transform:X},w('s3','bắc'),w('s3','nam')-.1);
+add('<div class="chip">● <b style="color:#FF8A5B">Phía Nam</b>: KKT mở Chu Lai <b>27.040 ha</b></div>',{left:'50%',top:'1000px',transform:X},w('s3','nam')+.6,en('s3'));
 src('QĐ 1142/QĐ-TTg (2025) · QĐ 108/2003 & 1737/QĐ-TTg · Sơ đồ vị trí Khu TMTD',w('s3','bắc'),en('s3'));
-add('<div class="plan" style="width:720px"><div class="cap2">7 VỊ TRÍ KHU THƯƠNG MẠI TỰ DO</div><img src="img/ftz_plan.jpg"></div>',{left:'50%',top:'510px',transform:X},w('s3','khu'),w('s3','nam')-.1,'pop');
-add('<div class="plan" style="width:860px"><div class="cap2">CẢNG CHU LAI · KKT MỞ CHU LAI</div><img src="img/chulai_port.jpg"></div>',{left:'50%',top:'560px',transform:X},w('s3','nam')+.3,en('s3')+.2,'pop');
+add('<div class="plan" style="width:520px"><div class="cap2">7 VỊ TRÍ KHU TMTD</div><img src="img/ftz_plan.jpg"></div>',{left:'50%',top:'500px',transform:X},w('s3','khu'),w('s3','nam')-.1,'pop');
+add('<div class="plan" style="width:780px"><div class="cap2">CẢNG CHU LAI · KKT MỞ CHU LAI</div><img src="img/chulai_port.jpg"></div>',{left:'50%',top:'520px',transform:X},w('s3','nam')+.6,en('s3')+.2,'pop');
 // s4 quality of life (flycam)
 num(4,'Chất lượng sống',st('s4'),en('s4'));
 pin('sontra','<div class="chip">Biển · Sơn Trà</div>',w('s4','biển')+.3,w('s4','chín')-.1);
@@ -165,10 +165,10 @@ big('~16 TRIỆU','lượt khách lưu trú · 9 tháng 2026',w('s4','chín'),en
 src('VietnamPlus · 10/2026 · Flycam biển Mỹ Khê',w('s4','chín'),en('s4'));
 // s5 education
 num(5,'Giáo dục',st('s5'),en('s5'));
-big('300 HA','Làng Đại học · ~60.000 sinh viên',w('s5','làng'),en('s5'),1300,120);
-add('<div class="chip" style="font-size:24px;border-width:1px">Khu vực Làng Đại học tại Hòa Quý · vùng khoanh minh họa</div>',{left:'50%',top:'540px',transform:X},st('s5')+1.0,en('s5'),'fade');
-src('QĐ 986/QĐ-TTg (2020) · Tư liệu quy hoạch Đại học Đà Nẵng',w('s5','làng'),en('s5'));
-add('<div class="plan" style="width:820px"><div class="cap2">TỔNG MẶT BẰNG</div><img src="img/langdh_plan.jpg"></div>',{left:'50%',top:'510px',transform:X},w('s5','quy'),en('s5'),'pop');
+big('300 HA','Làng Đại học · ~60.000 sinh viên',w('s5','làng'),en('s5'),990,100);
+src('QĐ 986/QĐ-TTg (2020) · Tư liệu quy hoạch ĐH Đà Nẵng · Vị trí minh họa',w('s5','làng'),en('s5'));
+pin('langdh','<div class="chip" style="font-size:28px">Làng Đại học · Hòa Quý</div>',st('s5')+1.4,en('s5'),128);
+add('<div class="plan" style="width:560px"><div class="cap2">TỔNG MẶT BẰNG</div><img src="img/langdh_plan.jpg"></div>',{left:'50%',top:'500px',transform:X},w('s5','làng')+.4,en('s5'),'pop');
 // s6 tech
 num(6,'Công nghệ · Bán dẫn · AI',st('s6'),en('s6'));
 big('1.800 TỶ','Phòng thí nghiệm bán dẫn Fab-Lab · vận hành cuối 2026',w('s6','một'),en('s6'),1220,120);
@@ -176,10 +176,10 @@ add('<div class="chip" style="font-size:30px">Khu công nghệ cao Đà Nẵng</
 src('Tuổi Trẻ, VOV',w('s6','một'),en('s6'));
 // s7 capital
 num(7,'Dòng vốn lớn',st('s7'),en('s7'));
-big('45.268 TỶ','Bến cảng container Liên Chiểu · khởi công 25/4/2026',w('s7','bốn'),en('s7'),1220,120);
-pin('port','<div class="chip" style="font-size:30px">Cảng Liên Chiểu</div>',st('s7')+1.3,en('s7'));
+big('45.268 TỶ','Bến cảng container Liên Chiểu · khởi công 25/4/2026',w('s7','bốn'),en('s7'),990,100);
+pin('port','<div class="chip" style="font-size:30px">Cảng Liên Chiểu</div>',st('s7')+1.3,en('s7'),70);
 src('Bộ Xây dựng, Báo Đầu tư · Phối cảnh quy hoạch bến cảng',w('s7','bốn'),en('s7'));
-add('<div class="plan" style="width:860px"><div class="cap2">PHỐI CẢNH QUY HOẠCH</div><img src="img/port_plan.jpg"></div>',{left:'50%',top:'500px',transform:X},w('s7','container'),en('s7'),'pop');
+add('<div class="plan" style="width:600px"><div class="cap2">PHỐI CẢNH QUY HOẠCH</div><img src="img/port_plan.jpg"></div>',{left:'50%',top:'500px',transform:X},w('s7','container'),en('s7'),'pop');
 // s8 vision (map)
 num(8,'Tầm nhìn dài hạn',st('s8'),en('s8'));
 big('~6 TRIỆU DÂN','Quy hoạch chung đến 2050 · tầm nhìn 2075',w('s8','sáu'),en('s8'),1180,100);
