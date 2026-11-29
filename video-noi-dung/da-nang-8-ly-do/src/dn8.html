@@ -48,7 +48,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=101.71; window.TOTAL=TOTAL;
+const TOTAL=102.28; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -131,7 +131,7 @@ function drawVec(t){
       vc.restore();}}
   // s5 university village, s6 high-tech park, s7 port
   { const a=win(t,st('s5')+1.0,en('s5')+.2,.4,.5); if(a>0){const ph=(t*1.6)%1; ring(POI.langdh,120,'#F6C34A',a*ease((t-st('s5')-1.0)/.6)); const q=P(POI.langdh[0],POI.langdh[1]); vc.save();vc.globalAlpha=a*(1-ph);vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=20;vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],120+ph*60,0,7);vc.stroke();vc.globalAlpha=a;vc.fillStyle='#FF8A1F';vc.beginPath();vc.arc(q[0],q[1],12,0,7);vc.fill();vc.restore();} }
-  zone('cnc','cyan',st('s6')+1.6,en('s6')+.2,t,9);
+  { const a=win(t,st('s6')+1.6,en('s6')+.2,.3,.5); if(a>0){const q=P(POI.fablab[0],POI.fablab[1]),ph=(t*1.4)%1; ring(POI.fablab,85+5*Math.sin(t*5),'#6FE3FF',a*ease((t-st('s6')-1.6)/.5)); vc.save();vc.globalAlpha=a*(1-ph)*.8;vc.strokeStyle='#6FE3FF';vc.shadowColor='#6FE3FF';vc.shadowBlur=18;vc.lineWidth=4;vc.beginPath();vc.arc(q[0],q[1],85+ph*120,0,7);vc.stroke();vc.restore();} }
   { const a=win(t,st('s7')+1.0,en('s7')+.2,.3,.5); if(a>0){{const pr=ease((t-st('s7')-1.0)/1.2); poly(D.portZone,pr,{color:'#F6C34A',glow:'rgba(246,195,74,.95)',core:'#FFF2C4',width:8,alpha:a,blur:20}); if(pr>=.98){vc.save();vc.globalAlpha=.25*a;vc.beginPath();D.portZone.forEach((q,i)=>{const s=P(q[0],q[1]);i?vc.lineTo(s[0],s[1]):vc.moveTo(s[0],s[1]);});vc.closePath();vc.fillStyle='#F6C34A';vc.fill();vc.restore();} poly(D.breakwater,ease((t-st('s7')-1.6)/1.0),{color:'#fff',glow:'rgba(255,255,255,.9)',width:5,dash:[14,10],alpha:a*.9,blur:12});} ring(POI.port,150+8*Math.sin(t*5),'#FF8A1F',a*.9);} }
   // s8 everything lights up
   const z8=st('s8')+1.8;
@@ -186,9 +186,10 @@ pin('langdh','<div class="chip" style="font-size:28px">Làng Đại học · Hò
 add('<div class="plan" style="width:560px"><div class="cap2">TỔNG MẶT BẰNG</div><img src="img/langdh_plan.jpg"></div>',{left:'50%',top:'500px',transform:X},w('s5','làng')+.4,en('s5'),'pop');
 // s6 tech
 num(6,'Công nghệ · Bán dẫn · AI',st('s6'),en('s6'));
-big('1.800 TỶ','Phòng thí nghiệm bán dẫn Fab-Lab · vận hành cuối 2026',w('s6','một'),en('s6'),1220,120);
-add('<div class="chip" style="font-size:30px">Khu công nghệ cao Đà Nẵng</div>',{left:'50%',top:'540px',transform:X},st('s6')+1.8,en('s6'));
-src('Tuổi Trẻ, VOV',w('s6','một'),en('s6'));
+add('<div class="press" style="width:960px"><div class="k">BÁO TUỔI TRẺ</div><div class="t">Đà Nẵng xây phòng thí nghiệm công nghệ <mark>1.800 tỉ</mark>, công suất 10 triệu sản phẩm/năm, <mark>vận hành cuối 2026</mark></div><div class="s">tuoitre.vn · 28/07/2025 · Dự án đặt tại Công viên phần mềm Đà Nẵng số 2, kế bên cầu Thuận Phước</div></div>',{left:'50%',top:'510px',transform:X},w('s6','dự'),en('s6'),'pop');
+big('1.800 TỶ','Fab-Lab đóng gói chip tiên tiến · 10 triệu sản phẩm/năm',w('s6','một'),en('s6'),905,96);
+pin('fablab','<div class="chip" style="font-size:28px">Fab-Lab · Công viên phần mềm số 2</div>',st('s6')+1.9,en('s6'),104);
+src('Tuổi Trẻ (28/7/2025), VOV · Vị trí minh họa',w('s6','dự'),en('s6'));
 // s7 capital
 num(7,'Dòng vốn lớn',st('s7'),en('s7'));
 big('45.268 TỶ','Bến cảng container Liên Chiểu · khởi công 25/4/2026',w('s7','bốn'),en('s7'),990,100);

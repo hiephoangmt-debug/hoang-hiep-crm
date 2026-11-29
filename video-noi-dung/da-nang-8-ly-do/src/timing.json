@@ -1109,143 +1109,168 @@
  },
  {
   "id": "s6",
-  "text": "Sáu: công nghệ. Thành phố đầu tư phòng thí nghiệm bán dẫn Fab Lab một nghìn tám trăm tỷ đồng, dự kiến vận hành cuối năm 2026.",
+  "text": "Sáu: công nghệ. Dự án phòng thí nghiệm bán dẫn Fab Lab một nghìn tám trăm tỷ đồng đã khởi công cạnh cầu Thuận Phước, dự kiến vận hành cuối năm 2026.",
   "start": 56.156,
-  "dur": 7.183673469387755,
+  "dur": 7.758367346938775,
   "words": [
    {
-    "end": 0.4,
-    "start": 0.2,
+    "end": 0.38,
+    "start": 0.16,
     "word": "Sáu:"
    },
    {
-    "end": 1.08,
-    "start": 0.96,
+    "end": 0.8,
+    "start": 0.7,
     "word": "công"
    },
    {
-    "end": 1.26,
-    "start": 1.1,
+    "end": 1.0,
+    "start": 0.84,
     "word": "nghệ."
+   },
+   {
+    "end": 1.62,
+    "start": 1.54,
+    "word": "Dự"
+   },
+   {
+    "end": 1.8,
+    "start": 1.68,
+    "word": "án"
    },
    {
     "end": 1.96,
     "start": 1.84,
-    "word": "Thành"
-   },
-   {
-    "end": 2.1,
-    "start": 2.0,
-    "word": "phố"
-   },
-   {
-    "end": 2.26,
-    "start": 2.16,
-    "word": "đầu"
-   },
-   {
-    "end": 2.4,
-    "start": 2.3,
-    "word": "tư"
-   },
-   {
-    "end": 2.6,
-    "start": 2.46,
     "word": "phòng"
    },
    {
-    "end": 2.74,
-    "start": 2.64,
+    "end": 2.06,
+    "start": 2.0,
     "word": "thí"
    },
    {
-    "end": 2.94,
-    "start": 2.78,
+    "end": 2.28,
+    "start": 2.1,
     "word": "nghiệm"
    },
    {
-    "end": 3.08,
-    "start": 2.98,
+    "end": 2.42,
+    "start": 2.32,
     "word": "bán"
    },
    {
-    "end": 3.26,
-    "start": 3.14,
+    "end": 2.6,
+    "start": 2.48,
     "word": "dẫn"
    },
    {
-    "end": 3.46,
-    "start": 3.32,
+    "end": 2.8,
+    "start": 2.66,
     "word": "Fab"
    },
    {
-    "end": 3.66,
-    "start": 3.5,
+    "end": 3.02,
+    "start": 2.86,
     "word": "Lab"
    },
    {
-    "end": 3.82,
-    "start": 3.7,
+    "end": 3.16,
+    "start": 3.06,
     "word": "một"
    },
    {
-    "end": 4.0,
-    "start": 3.86,
+    "end": 3.32,
+    "start": 3.2,
     "word": "nghìn"
    },
    {
-    "end": 4.16,
-    "start": 4.04,
+    "end": 3.52,
+    "start": 3.4,
     "word": "tám"
    },
    {
-    "end": 4.34,
-    "start": 4.2,
+    "end": 3.72,
+    "start": 3.58,
     "word": "trăm"
    },
    {
-    "end": 4.46,
-    "start": 4.38,
+    "end": 3.84,
+    "start": 3.76,
     "word": "tỷ"
    },
    {
-    "end": 4.68,
-    "start": 4.52,
-    "word": "đồng,"
+    "end": 4.059,
+    "start": 3.88,
+    "word": "đồng"
    },
    {
-    "end": 5.0,
+    "end": 4.18,
+    "start": 4.1,
+    "word": "đã"
+   },
+   {
+    "end": 4.38,
+    "start": 4.22,
+    "word": "khởi"
+   },
+   {
+    "end": 4.54,
+    "start": 4.42,
+    "word": "công"
+   },
+   {
+    "end": 4.74,
+    "start": 4.6,
+    "word": "cạnh"
+   },
+   {
+    "end": 4.88,
+    "start": 4.78,
+    "word": "cầu"
+   },
+   {
+    "end": 5.04,
     "start": 4.92,
+    "word": "Thuận"
+   },
+   {
+    "end": 5.28,
+    "start": 5.1,
+    "word": "Phước,"
+   },
+   {
+    "end": 5.56,
+    "start": 5.48,
     "word": "dự"
    },
    {
-    "end": 5.2,
-    "start": 5.06,
+    "end": 5.74,
+    "start": 5.62,
     "word": "kiến"
    },
    {
-    "end": 5.32,
-    "start": 5.24,
+    "end": 5.88,
+    "start": 5.8,
     "word": "vận"
    },
    {
-    "end": 5.5,
-    "start": 5.36,
+    "end": 6.06,
+    "start": 5.92,
     "word": "hành"
    },
    {
-    "end": 5.68,
-    "start": 5.54,
+    "end": 6.24,
+    "start": 6.12,
     "word": "cuối"
    },
    {
-    "end": 5.86,
-    "start": 5.72,
+    "end": 6.42,
+    "start": 6.28,
     "word": "năm"
    },
    {
-    "end": 6.88,
-    "start": 6.02,
+    "end": 7.46,
+    "start": 6.58,
     "word": "2026."
    }
   ]
@@ -1253,7 +1278,7 @@
  {
   "id": "s7",
   "text": "Bảy: dòng vốn lớn. Riêng bến cảng container Liên Chiểu có tổng vốn hơn bốn mươi lăm nghìn tỷ đồng, khởi công tháng tư năm 2026.",
-  "start": 63.689,
+  "start": 64.264,
   "dur": 8.071836734693878,
   "words": [
    {
@@ -1391,7 +1416,7 @@
  {
   "id": "s8",
   "text": "Tám: tầm nhìn dài hạn. Quy hoạch chung đến năm 2050, tầm nhìn 2075, hướng tới khoảng sáu triệu dân.",
-  "start": 72.111,
+  "start": 72.686,
   "dur": 6.844081632653062,
   "words": [
    {
@@ -1499,7 +1524,7 @@
  {
   "id": "s9",
   "text": "Nhưng không phải bất động sản nào ở Đà Nẵng cũng tăng giá. Thị trường càng phát triển, sự phân hóa càng lớn.",
-  "start": 79.305,
+  "start": 79.88,
   "dur": 5.929795918367347,
   "words": [
    {
@@ -1622,7 +1647,7 @@
  {
   "id": "s10",
   "text": "Ba nhóm bất động sản đáng chú ý: nhà ở thực, nơi dân số và việc làm tăng. Thương mại, khách sạn, căn hộ dịch vụ, nơi kinh doanh thực chất. Và bất động sản gắn với công nghiệp, logistics, hạ tầng.",
-  "start": 85.585,
+  "start": 86.16,
   "dur": 11.180408163265307,
   "words": [
    {
@@ -1840,7 +1865,7 @@
  {
   "id": "s11",
   "text": "Còn bạn, bạn đang quan tâm nhóm nào? Bình luận cho tôi biết.",
-  "start": 97.115,
+  "start": 97.69,
   "dur": 3.3436734693877552,
   "words": [
    {
