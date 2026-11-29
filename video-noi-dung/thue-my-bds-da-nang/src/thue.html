@@ -68,6 +68,13 @@ canvas{position:absolute;left:0;top:0}
 .scn .k{font-weight:900;font-size:28px;letter-spacing:2px}
 .scn .v{font-weight:900;font-size:70px;line-height:1.1}
 .scn .d{font-weight:700;font-size:26px}
+.c3{width:980px;background:rgba(9,24,60,.92);border:3px solid;border-radius:20px;padding:20px 26px 18px;box-shadow:0 14px 36px rgba(0,0,0,.55)}
+.c3 .h{display:flex;align-items:center;gap:14px;font-weight:900;font-size:38px;letter-spacing:1px;margin-bottom:12px}
+.c3 .n{color:#0b1a3a;border-radius:50%;width:54px;height:54px;display:inline-flex;align-items:center;justify-content:center;font-size:34px}
+.c3 .r{font-size:31px;font-weight:600;line-height:1.3;margin:6px 0;display:flex;gap:14px}
+.c3 .r i{font-style:normal;font-weight:900;min-width:120px;color:rgba(255,255,255,.6);font-size:26px;padding-top:3px}
+.c3 .r b{color:#fff;font-weight:900}
+.c3 .r.s{color:#FFD45A;font-weight:800}
 .follow{background:#FE2C55;color:#fff;font-weight:900;font-size:44px;padding:18px 50px;border-radius:60px}
 </style></head><body>
 <canvas id="map" width="1080" height="1920"></canvas>
@@ -80,7 +87,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=127.53; window.TOTAL=TOTAL;
+const TOTAL=145.28; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -219,6 +226,13 @@ title('VÌ SAO ÁP THUẾ?','Thuế là quân bài mặc cả',st('s2'),en('s2')
  <div class="it"><div class="d">② 24/7/2026</div><div class="x">Lao động cưỡng bức<small>Đã áp thuế bổ sung 12,5%</small></div></div>
  <div class="it"><div class="d">③ 29/5/2026</div><div class="x">Sở hữu trí tuệ<small>Điều tra riêng với Việt Nam · chưa có kết luận</small></div></div></div>`,{left:'50%',top:'480px',transform:X},st('s2')+.5,en('s2'),'fade'); stepIn(e,ts);}
 src('EY, TTWTO VCCI, Bộ Công Thương',st('s2')+.5,en('s2'));
+// s2b three points with examples
+title('MỸ SẼ SIẾT GÌ?','3 điểm · ví dụ cụ thể',st('s2b'),en('s2b'));
+[['①','DƯ THỪA CÔNG SUẤT','#FF8A5B','Hàng Trung Quốc chỉ lắp ráp qua Việt Nam rồi gắn mác <b>“Made in Vietnam”</b>','Xuất xứ hàng hóa, chống trung chuyển',470,w('s2b','một')],
+ ['②','LAO ĐỘNG CƯỠNG BỨC','#F6C34A','Áo may từ <b>bông</b>, tấm pin từ <b>silicon</b> không rõ nguồn gốc','Truy xuất nguồn gốc nguyên liệu',825,w('s2b','hai')],
+ ['③','SỞ HỮU TRÍ TUỆ','#6FE3FF','Web <b>phim lậu</b>, <b>hàng giả</b> thương hiệu, phần mềm không bản quyền','Thực thi bản quyền, chặn hàng giả ở cửa khẩu',1180,w('s2b','ba',1)]].forEach(c=>
+ add(`<div class="c3" style="border-color:${c[2]}"><div class="h"><span class="n" style="background:${c[2]}">${c[0]}</span><span style="color:${c[2]}">${c[1]}</span></div><div class="r"><i>Ví dụ</i><span>${c[3]}</span></div><div class="r s"><i>Mỹ siết</i><span>${c[4]}</span></div></div>`,{left:'50%',top:c[5]+'px',transform:X},c[6],en('s2b'),'pop'));
+src('USTR (điều tra Mục 301, báo cáo Special 301 · 2026), Reuters · ví dụ minh họa',st('s2b'),en('s2b'));
 // s3 price example
 title('HIỂU ĐƠN GIẢN','1 món hàng Việt sang Mỹ',st('s3'),en('s3'));
 {const t0=w('s3','hiểu');const cols=[['10 đồng',10,0,'Giá gốc',w('s3','mười')],['≈ 11,25',10,1.25,'+12,5% (hiện tại)',w('s3','đang')],['13,5 đồng',10,3.5,'+35% (đề xuất)',w('s3','giá',1)]];

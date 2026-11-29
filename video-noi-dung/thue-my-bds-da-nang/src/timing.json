@@ -714,9 +714,347 @@
   ]
  },
  {
+  "id": "s2b",
+  "text": "Ba điểm Mỹ sẽ siết. Một: dư thừa công suất, ví dụ hàng Trung Quốc chỉ lắp ráp qua Việt Nam rồi gắn mác Việt Nam. Hai: lao động cưỡng bức, ví dụ áo may từ bông hay tấm pin từ silicon không rõ nguồn gốc. Ba: sở hữu trí tuệ, ví dụ web phim lậu, hàng giả thương hiệu và phần mềm không bản quyền.",
+  "start": 34.338,
+  "dur": 17.841632653061225,
+  "words": [
+   {
+    "end": 0.26,
+    "start": 0.16,
+    "word": "Ba"
+   },
+   {
+    "end": 0.44,
+    "start": 0.3,
+    "word": "điểm"
+   },
+   {
+    "end": 0.62,
+    "start": 0.48,
+    "word": "Mỹ"
+   },
+   {
+    "end": 0.84,
+    "start": 0.7,
+    "word": "sẽ"
+   },
+   {
+    "end": 1.12,
+    "start": 0.88,
+    "word": "siết."
+   },
+   {
+    "end": 2.32,
+    "start": 2.12,
+    "word": "Một:"
+   },
+   {
+    "end": 3.0,
+    "start": 2.9,
+    "word": "dư"
+   },
+   {
+    "end": 3.2,
+    "start": 3.06,
+    "word": "thừa"
+   },
+   {
+    "end": 3.36,
+    "start": 3.24,
+    "word": "công"
+   },
+   {
+    "end": 3.58,
+    "start": 3.4,
+    "word": "suất,"
+   },
+   {
+    "end": 5.7,
+    "start": 5.6,
+    "word": "ví"
+   },
+   {
+    "end": 5.88,
+    "start": 5.74,
+    "word": "dụ"
+   },
+   {
+    "end": 6.1,
+    "start": 5.94,
+    "word": "hàng"
+   },
+   {
+    "end": 6.26,
+    "start": 6.12,
+    "word": "Trung"
+   },
+   {
+    "end": 6.44,
+    "start": 6.3,
+    "word": "Quốc"
+   },
+   {
+    "end": 6.6,
+    "start": 6.5,
+    "word": "chỉ"
+   },
+   {
+    "end": 6.78,
+    "start": 6.66,
+    "word": "lắp"
+   },
+   {
+    "end": 6.96,
+    "start": 6.82,
+    "word": "ráp"
+   },
+   {
+    "end": 7.1,
+    "start": 7.0,
+    "word": "qua"
+   },
+   {
+    "end": 7.28,
+    "start": 7.16,
+    "word": "Việt"
+   },
+   {
+    "end": 7.54,
+    "start": 7.34,
+    "word": "Nam"
+   },
+   {
+    "end": 7.74,
+    "start": 7.62,
+    "word": "rồi"
+   },
+   {
+    "end": 7.88,
+    "start": 7.76,
+    "word": "gắn"
+   },
+   {
+    "end": 8.039,
+    "start": 7.94,
+    "word": "mác"
+   },
+   {
+    "end": 8.2,
+    "start": 8.08,
+    "word": "Việt"
+   },
+   {
+    "end": 8.46,
+    "start": 8.26,
+    "word": "Nam."
+   },
+   {
+    "end": 9.74,
+    "start": 9.52,
+    "word": "Hai:"
+   },
+   {
+    "end": 10.68,
+    "start": 10.56,
+    "word": "lao"
+   },
+   {
+    "end": 10.84,
+    "start": 10.72,
+    "word": "động"
+   },
+   {
+    "end": 11.02,
+    "start": 10.9,
+    "word": "cưỡng"
+   },
+   {
+    "end": 11.2,
+    "start": 11.06,
+    "word": "bức,"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "ví"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "dụ"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "áo"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "may"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "từ"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "bông"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "hay"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "tấm"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "pin"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "từ"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "silicon"
+   },
+   {
+    "end": 11.22,
+    "start": 11.22,
+    "word": "không"
+   },
+   {
+    "end": 11.24,
+    "start": 11.24,
+    "word": "rõ"
+   },
+   {
+    "end": 11.24,
+    "start": 11.24,
+    "word": "nguồn"
+   },
+   {
+    "end": 11.24,
+    "start": 11.24,
+    "word": "gốc."
+   },
+   {
+    "end": 12.8,
+    "start": 12.6,
+    "word": "Ba:"
+   },
+   {
+    "end": 13.6,
+    "start": 13.5,
+    "word": "sở"
+   },
+   {
+    "end": 13.76,
+    "start": 13.64,
+    "word": "hữu"
+   },
+   {
+    "end": 13.94,
+    "start": 13.82,
+    "word": "trí"
+   },
+   {
+    "end": 14.16,
+    "start": 13.98,
+    "word": "tuệ,"
+   },
+   {
+    "end": 14.64,
+    "start": 14.56,
+    "word": "ví"
+   },
+   {
+    "end": 14.82,
+    "start": 14.7,
+    "word": "dụ"
+   },
+   {
+    "end": 15.02,
+    "start": 14.88,
+    "word": "web"
+   },
+   {
+    "end": 15.18,
+    "start": 15.06,
+    "word": "phim"
+   },
+   {
+    "end": 15.4,
+    "start": 15.24,
+    "word": "lậu,"
+   },
+   {
+    "end": 15.86,
+    "start": 15.72,
+    "word": "hàng"
+   },
+   {
+    "end": 16.02,
+    "start": 15.9,
+    "word": "giả"
+   },
+   {
+    "end": 16.18,
+    "start": 16.059,
+    "word": "thương"
+   },
+   {
+    "end": 16.4,
+    "start": 16.219,
+    "word": "hiệu"
+   },
+   {
+    "end": 16.52,
+    "start": 16.44,
+    "word": "và"
+   },
+   {
+    "end": 16.7,
+    "start": 16.58,
+    "word": "phần"
+   },
+   {
+    "end": 16.94,
+    "start": 16.76,
+    "word": "mềm"
+   },
+   {
+    "end": 17.1,
+    "start": 16.98,
+    "word": "không"
+   },
+   {
+    "end": 17.28,
+    "start": 17.16,
+    "word": "bản"
+   },
+   {
+    "end": 17.58,
+    "start": 17.34,
+    "word": "quyền."
+   }
+  ]
+ },
+ {
   "id": "s3",
   "text": "Hiểu đơn giản: một món hàng Việt giá mười đồng. Với mức thuế mười hai phẩy năm phần trăm đang áp dụng, đến tay người Mỹ là hơn mười một đồng. Nếu thuế lên ba mươi lăm phần trăm, giá thành mười ba phẩy năm đồng. Hàng đắt hơn, đơn hàng dễ bị dịch chuyển.",
-  "start": 34.338,
+  "start": 52.53,
   "dur": 13.061224489795919,
   "words": [
    {
@@ -999,7 +1337,7 @@
  {
   "id": "s4",
   "text": "Điều Mỹ nghi ngờ nhất: Việt Nam xuất siêu sang Mỹ khoảng một trăm bốn mươi tỷ đô la, trong khi nhập siêu từ Trung Quốc gần một trăm ba mươi lăm tỷ. Hai con số gần bằng nhau, khiến Mỹ đặt câu hỏi về hàng Trung Quốc đi đường vòng.",
-  "start": 47.749,
+  "start": 65.941,
   "dur": 10.684081632653061,
   "words": [
    {
@@ -1262,7 +1600,7 @@
  {
   "id": "s5",
   "text": "Nhưng Việt Nam vẫn có lợi thế thương lượng: là nơi thay thế sản xuất cho chuỗi cung ứng, và nằm cạnh Biển Đông, tuyến hàng hải chiếm khoảng một phần ba thương mại đường biển thế giới.",
-  "start": 58.783,
+  "start": 76.975,
   "dur": 9.560816326530611,
   "words": [
    {
@@ -1460,7 +1798,7 @@
  {
   "id": "s6",
   "text": "Và Đà Nẵng nằm ngay giữa dải bờ biển ấy. Mười tháng đầu năm nay, vốn FDI vào Đà Nẵng đạt gần tám trăm lẻ bốn triệu đô la, tăng một trăm bốn mươi bảy phần trăm so với cùng kỳ.",
-  "start": 68.694,
+  "start": 86.886,
   "dur": 9.795918367346939,
   "words": [
    {
@@ -1673,7 +2011,7 @@
  {
   "id": "s7",
   "text": "Các khu công nghiệp mới đang được triển khai: Hòa Ninh bốn trăm héc ta đã khởi công, VSIP hai trăm năm mươi héc ta và WHA bốn trăm héc ta được chấp thuận chủ trương, cùng bến cảng Liên Chiểu.",
-  "start": 78.84,
+  "start": 97.032,
   "dur": 11.023673469387756,
   "words": [
    {
@@ -1886,7 +2224,7 @@
  {
   "id": "s8",
   "text": "Với bất động sản, tác động không giống nhau. Bất động sản công nghiệp, kho vận và nhà ở quanh khu công nghiệp được hưởng lợi nếu dòng vốn tiếp tục về. Nhưng nếu thuế cao kéo dài, doanh nghiệp xuất khẩu có thể chậm mở rộng.",
-  "start": 90.214,
+  "start": 108.406,
   "dur": 11.23265306122449,
   "words": [
    {
@@ -2129,7 +2467,7 @@
  {
   "id": "s9",
   "text": "Nhìn lại các mốc: tháng tư năm hai nghìn không trăm hai mươi lăm, Mỹ công bố bốn mươi sáu phần trăm, rồi chốt hai mươi phần trăm. Sau phán quyết của tòa, mức đang áp là mười hai phẩy năm phần trăm. Quyết định cuối cùng dự kiến chậm nhất ngày mười một tháng ba năm sau, với ba kịch bản: mười hai phẩy năm, hai mươi, hoặc ba mươi lăm phần trăm.",
-  "start": 101.797,
+  "start": 119.988,
   "dur": 17.76326530612245,
   "words": [
    {
@@ -2506,9 +2844,9 @@
  },
  {
   "id": "s10",
-  "text": "Theo bạn, thuế cuối cùng sẽ là bao nhiêu, và dòng vốn về Đà Nẵng sẽ chậm lại hay nhanh hơn? Bình luận cho mình biết nhé.",
-  "start": 119.91,
-  "dur": 6.373877551020408,
+  "text": "Theo bạn, thuế cuối cùng sẽ là bao nhiêu, và dòng vốn về Đà Nẵng sẽ chậm lại hay nhanh hơn? Bình luận cho Hiệp biết nhé.",
+  "start": 138.101,
+  "dur": 5.929795918367347,
   "words": [
    {
     "end": 0.26,
@@ -2516,18 +2854,18 @@
     "word": "Theo"
    },
    {
-    "end": 0.46,
-    "start": 0.32,
+    "end": 0.48,
+    "start": 0.34,
     "word": "bạn,"
    },
    {
-    "end": 0.7,
-    "start": 0.54,
+    "end": 0.74,
+    "start": 0.58,
     "word": "thuế"
    },
    {
-    "end": 0.86,
-    "start": 0.74,
+    "end": 0.9,
+    "start": 0.78,
     "word": "cuối"
    },
    {
@@ -2536,113 +2874,113 @@
     "word": "cùng"
    },
    {
-    "end": 1.26,
-    "start": 1.16,
+    "end": 1.28,
+    "start": 1.18,
     "word": "sẽ"
    },
    {
-    "end": 1.38,
-    "start": 1.3,
+    "end": 1.4,
+    "start": 1.32,
     "word": "là"
    },
    {
-    "end": 1.54,
-    "start": 1.42,
+    "end": 1.56,
+    "start": 1.44,
     "word": "bao"
    },
    {
-    "end": 1.8,
-    "start": 1.58,
+    "end": 1.78,
+    "start": 1.6,
     "word": "nhiêu,"
    },
    {
-    "end": 2.42,
-    "start": 2.36,
+    "end": 2.28,
+    "start": 2.18,
     "word": "và"
    },
    {
-    "end": 2.64,
-    "start": 2.5,
+    "end": 2.48,
+    "start": 2.36,
     "word": "dòng"
    },
    {
-    "end": 2.84,
-    "start": 2.68,
+    "end": 2.66,
+    "start": 2.54,
     "word": "vốn"
    },
    {
-    "end": 2.98,
-    "start": 2.88,
+    "end": 2.78,
+    "start": 2.7,
     "word": "về"
    },
    {
-    "end": 3.1,
-    "start": 3.02,
+    "end": 2.9,
+    "start": 2.82,
     "word": "Đà"
    },
    {
-    "end": 3.32,
-    "start": 3.16,
+    "end": 3.1,
+    "start": 2.96,
     "word": "Nẵng"
    },
    {
-    "end": 3.5,
-    "start": 3.4,
+    "end": 3.26,
+    "start": 3.16,
     "word": "sẽ"
    },
    {
-    "end": 3.68,
-    "start": 3.54,
+    "end": 3.44,
+    "start": 3.3,
     "word": "chậm"
    },
    {
-    "end": 3.88,
-    "start": 3.74,
+    "end": 3.62,
+    "start": 3.48,
     "word": "lại"
    },
    {
-    "end": 4.019,
-    "start": 3.92,
+    "end": 3.74,
+    "start": 3.66,
     "word": "hay"
    },
    {
-    "end": 4.2,
-    "start": 4.04,
+    "end": 3.94,
+    "start": 3.78,
     "word": "nhanh"
    },
    {
-    "end": 4.44,
-    "start": 4.24,
+    "end": 4.14,
+    "start": 3.98,
     "word": "hơn?"
    },
    {
-    "end": 5.2,
-    "start": 5.08,
+    "end": 4.68,
+    "start": 4.58,
     "word": "Bình"
    },
    {
-    "end": 5.36,
-    "start": 5.24,
+    "end": 4.88,
+    "start": 4.74,
     "word": "luận"
    },
    {
-    "end": 5.52,
-    "start": 5.4,
+    "end": 5.06,
+    "start": 4.94,
     "word": "cho"
    },
    {
-    "end": 5.66,
-    "start": 5.56,
-    "word": "mình"
+    "end": 5.24,
+    "start": 5.1,
+    "word": "Hiệp"
    },
    {
-    "end": 5.82,
-    "start": 5.7,
+    "end": 5.4,
+    "start": 5.26,
     "word": "biết"
    },
    {
-    "end": 6.06,
-    "start": 5.86,
+    "end": 5.62,
+    "start": 5.44,
     "word": "nhé."
    }
   ]
