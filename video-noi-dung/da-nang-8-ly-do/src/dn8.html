@@ -106,7 +106,7 @@ function drawVec(t){
   // s1 sectors
   zone('hoian','cyan',w('s1','du'),en('s1'),t);
   if(t>w('s1','logistics'))ring(POI.port,30,'#F6C34A',win(t,w('s1','logistics'),en('s1')));
-  if(t>w('s1','khu'))[POI.ftz1,POI.ftz2].forEach(p=>ring(p,26,'#FFD45A',win(t,w('s1','khu'),en('s1'))));
+  if(t>w('s1','khu'))[POI.ftz1].forEach(p=>ring(p,26,'#FFD45A',win(t,w('s1','khu'),en('s1'))));
   zone('haichau','gold',w('s1','trung'),en('s1'),t);
   zone('nuithanh','orange',w('s1','công'),en('s1'),t);
   // s3 poles
@@ -114,7 +114,7 @@ function drawVec(t){
   zone('nuithanh','orange',w('s3','nam'),en('s3')+.2,t); zone('chulaiair','orange',w('s3','nam')+.3,en('s3')+.2,t);
   { const a=win(t,w('s3','nam')+1.0,en('s3')+.2,.3,.5); if(a>0)poly([[16.10,108.12],[16.07,108.22],[15.88,108.33],[15.57,108.47],[15.43,108.66]],ease((t-w('s3','nam')-1.0)/1.4),{color:'#fff',glow:'rgba(255,255,255,.9)',width:6,dash:[18,14],alpha:a}); }
   // s4 sea / mountain / river
-  zone('sontra','cyan',w('s4','biển'),en('s4'),t,7); zone('nhs','green',w('s4','núi'),en('s4'),t,7); zone('haichau','gold',w('s4','sông'),en('s4'),t,7);
+  zone('sontra','cyan',w('s4','biển'),w('s4','chín')+.2,t,7); zone('nhs','green',w('s4','núi'),w('s4','chín')+.2,t,7); zone('haichau','gold',w('s4','sông'),w('s4','chín')+.2,t,7);
   // s5 university village, s6 high-tech park, s7 port
   zone('langdh','gold',st('s5')+1.0,en('s5')+.2,t,9);
   zone('cnc','cyan',st('s6')+1.6,en('s6')+.2,t,9);
@@ -153,14 +153,16 @@ src('Nghị quyết 202/2025/QH15',w('s2','mười'),en('s2'));
 num(3,'Các cực tăng trưởng',st('s3'),en('s3'));
 add('<div class="chip">● <b style="color:#FFD45A">Phía Bắc</b>: Khu thương mại tự do <b>~1.881 ha</b></div>',{left:'60px',top:'1250px'},w('s3','bắc'),en('s3'));
 add('<div class="chip">● <b style="color:#FF8A5B">Phía Nam</b>: KKT mở Chu Lai <b>27.040 ha</b></div>',{left:'60px',top:'1350px'},w('s3','nam'),en('s3'));
-src('QĐ 1142/QĐ-TTg (2025) · QĐ 108/2003 & 1737/QĐ-TTg',w('s3','bắc'),en('s3'));
+src('QĐ 1142/QĐ-TTg (2025) · QĐ 108/2003 & 1737/QĐ-TTg · Sơ đồ vị trí Khu TMTD',w('s3','bắc'),en('s3'));
+add('<div class="plan" style="width:720px"><div class="cap2">7 VỊ TRÍ KHU THƯƠNG MẠI TỰ DO</div><img src="img/ftz_plan.jpg"></div>',{left:'50%',top:'510px',transform:X},w('s3','khu'),w('s3','nam')-.1,'pop');
+add('<div class="plan" style="width:860px"><div class="cap2">CẢNG CHU LAI · KKT MỞ CHU LAI</div><img src="img/chulai_port.jpg"></div>',{left:'50%',top:'560px',transform:X},w('s3','nam')+.3,en('s3')+.2,'pop');
 // s4 quality of life (flycam)
 num(4,'Chất lượng sống',st('s4'),en('s4'));
-pin('sontra','<div class="chip">Biển · Sơn Trà</div>',w('s4','biển')+.3,en('s4'));
-pin('nhs','<div class="chip">Núi · Ngũ Hành Sơn</div>',w('s4','núi')+.3,en('s4'),70);
-pin('haichau','<div class="chip">Sông Hàn · Hải Châu</div>',w('s4','sông')+.3,en('s4'));
+pin('sontra','<div class="chip">Biển · Sơn Trà</div>',w('s4','biển')+.3,w('s4','chín')-.1);
+pin('nhs','<div class="chip">Núi · Ngũ Hành Sơn</div>',w('s4','núi')+.3,w('s4','chín')-.1,70);
+pin('haichau','<div class="chip">Sông Hàn · Hải Châu</div>',w('s4','sông')+.3,w('s4','chín')-.1);
 big('~16 TRIỆU','lượt khách lưu trú · 9 tháng 2026',w('s4','chín'),en('s4'),1300,110);
-src('VietnamPlus · 10/2026',w('s4','chín'),en('s4'));
+src('VietnamPlus · 10/2026 · Flycam biển Mỹ Khê',w('s4','chín'),en('s4'));
 // s5 education
 num(5,'Giáo dục',st('s5'),en('s5'));
 big('300 HA','Làng Đại học · ~60.000 sinh viên',w('s5','làng'),en('s5'),1300,120);
@@ -207,7 +209,7 @@ function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if
 async function getFly(seg,t){const i=Math.min(seg.n,Math.max(1,Math.floor((t-seg.t0)*30)+1));const k=seg.id+'/'+String(i).padStart(5,'0');
   if(!flyImg[k]){const im=new Image();im.src='fly/'+k+'.jpg';flyImg[k]=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)});}
   const im=await flyImg[k]; delete flyImg[k]; return im;}
-const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Hình ảnh Đà Nẵng (minh họa) · Góc nhìn cá nhân, không phải khuyến nghị đầu tư';
+const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Hình ảnh Đà Nẵng · Góc nhìn cá nhân, không phải khuyến nghị đầu tư';
 window.render=async function(t){
   C=cam(t); const F=flyAt(t);
   if(!F||F.a<1){await drawMap(); drawVec(t);} else {vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920);}
