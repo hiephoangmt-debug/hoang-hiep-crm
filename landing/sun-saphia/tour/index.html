@@ -26,7 +26,8 @@ body{margin:0}
 html,body{height:100%}
 [hidden]{display:none!important}
 body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hidden}
-.stage{position:fixed;inset:0;background:var(--ink) url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg") center/cover no-repeat;overflow:hidden}
+.stage{position:fixed;inset:0;background:var(--ink) url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/24afcba2b2c964d7c057cac740752f9d55fb724e/landing/sun-saphia/tour/p/hero-pc.jpg") center/cover no-repeat;overflow:hidden}
+@media (orientation:portrait){.stage{background-image:url("https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/24afcba2b2c964d7c057cac740752f9d55fb724e/landing/sun-saphia/tour/p/hero-pcp.jpg")}}
 .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity .7s ease,transform .9s cubic-bezier(.5,0,.2,1),filter .9s ease}
 .stage video.on{opacity:1}
 .stage video.push-out{opacity:0;transform:scale(1.14);filter:blur(3px)}
@@ -128,7 +129,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <body>
 
 <div class="stage" id="stage">
-  <video id="vA" muted playsinline preload="auto" poster="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg"></video>
+  <video id="vA" muted playsinline preload="auto"></video>
   <video id="vB" muted playsinline preload="auto"></video>
   <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
   <div class="shade"></div>
@@ -151,6 +152,7 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
     <button class="arrow" id="nextT" type="button" aria-label="Loại căn sau">›</button>
   </div>
   <button class="pill blue" id="enter" type="button">Vào căn hộ →</button>
+  <button class="pill glass alt" id="pcb" type="button">Xem phối cảnh</button>
   <button class="pill glass alt" id="amen" type="button">Xem tiện ích</button>
 </section>
 
@@ -182,6 +184,7 @@ const TYPES={
   Studio:{label:"Căn hộ studio",plan:"mb-studio.jpg",entry:[.5,.03],rooms:[
     {id:"st-bed",name:"Phòng ngủ",hx:.62,hy:.5,mx:0.6,my:0.42},
     {id:"st-kitchen",name:"Bếp & tủ",hx:.4,hy:.5,mx:0.12,my:0.8},
+    {id:"pc-studio15",name:"View tầng 15",hx:.5,hy:.5,mx:.5,my:.1},
     {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55,mx:0.75,my:0.84},
     {id:"st-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.5,my:0.14}]},
   "1PN":{label:"1 phòng ngủ",plan:"mb-1pn.jpg",entry:[.4,.08],rooms:[
@@ -195,6 +198,7 @@ const TYPES={
     {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45,mx:0.38,my:0.16},
     {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.58,my:0.36}]}
 };
+const PCS=[{id:"pc-aerial-day",name:"Toàn khu"},{id:"pc-aerial-night",name:"Ban đêm"},{id:"pc-tower",name:"Toà tháp"},{id:"pc-studio15",name:"Studio tầng 15"}];
 const AMEN=[{id:"am-pool",name:"Bể bơi"},{id:"am-gym",name:"Gym & Yoga"},{id:"am-spa",name:"Spa & Sauna"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
 let tIdx=0,mode="hero",room=-1,busy=false;
@@ -208,13 +212,15 @@ const CDN="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/fa
 // Điện thoại cầm dọc dùng bản video dọc 9:16 (v2p), còn lại bản ngang 16:9 (v2)
 const PORT=()=>innerHeight>innerWidth*1.05;
 const VBASE_=()=>CDN+(PORT()?"v2p/":"v2/");
+// cảnh dựng từ ảnh phối cảnh 4K (nét hơn) nằm ở pc/ (ngang) và pcp/ (dọc)
+const clipUrl=n=>/^pc-/.test(n)?CDN.replace(/[0-9a-f]{40}\/landing/,"24afcba2b2c964d7c057cac740752f9d55fb724e/landing")+(PORT()?"pcp/":"pc/")+n.slice(3)+".mp4":VBASE_()+n+".mp4";
 const BLOB={};const bkey=n=>(PORT()?"p:":"l:")+n;
 // Tải sẵn video ngầm để bấm là phát ngay, không chờ mạng: đường bay vào trước, rồi phòng, rồi tiện ích
 const LOADING={};
 // Tải trọn 1 video vào bộ nhớ (blob kiểu video/mp4) – gọi nhiều lần chỉ tải 1 lần
 function getClip(n){
   const key=bkey(n);if(BLOB[key])return Promise.resolve(BLOB[key]);
-  if(!LOADING[key])LOADING[key]=fetch(VBASE_()+n+".mp4").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})
+  if(!LOADING[key])LOADING[key]=fetch(clipUrl(n)).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})
     .then(b=>BLOB[key]=URL.createObjectURL(new Blob([b],{type:"video/mp4"}))).catch(()=>{delete LOADING[key];return null});
   return LOADING[key];
 }
@@ -229,7 +235,7 @@ function preloadFor(key){
 async function play(name,opt={}){
   let url=BLOB[bkey(name)];
   if(!url){const lt=setTimeout(()=>$("loadmsg").classList.add("on"),250);url=await getClip(name);clearTimeout(lt)}
-  return playUrl(name,url||VBASE_()+name+".mp4",opt);
+  return playUrl(name,url||clipUrl(name),opt);
 }
 function playUrl(name,url,{loop=false,push=false}={}){
   return new Promise(res=>{
@@ -282,7 +288,7 @@ function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).lengt
 async function toHero(fromInside){
   lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");$("mini").classList.remove("on");
   if(fromInside)await play("out-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]],{push:room>0});
-  mode="hero";room=-1;await play("hero",{loop:true});
+  mode="hero";room=-1;await play("pc-hero-loop",{loop:true});
   picker.classList.remove("off");lock(false);
 }
 async function enterUnit(){
@@ -315,6 +321,13 @@ function arrived(T,i){document.body.classList.add("inroom");mini(T,T.rooms[i].mx
   setDock(T.rooms,i,goRoom);setBadge("Căn "+typeKeys[tIdx],r.name);
   showHs(r.hx,r.hy,"Sang "+T.rooms[n].name.toLowerCase(),()=>goRoom(n));
 }
+async function goPc(i){
+  if(act(()=>goPc(i)))return;lock(true);hideHs();picker.classList.add("off");mode="pc";$("back").hidden=false;$("mini").classList.remove("on");
+  setDock(PCS,i,goPc);setBadge("Phối cảnh",PCS[i].name);
+  await play(PCS[i].id,{push:true});
+  const n=(i+1)%PCS.length;showHs(.6,.45,"Tiếp: "+PCS[n].name,()=>goPc(n));
+  lock(false);
+}
 async function goAmen(i){
   if(act(()=>goAmen(i)))return;lock(true);hideHs();picker.classList.add("off");mode="amen";$("back").hidden=false;
   setDock(AMEN,i,goAmen);setBadge("Tiện ích",AMEN[i].name);
@@ -324,6 +337,7 @@ async function goAmen(i){
 }
 $("enter").onclick=enterUnit;
 $("amen").onclick=()=>goAmen(0);
+$("pcb").onclick=()=>goPc(0);
 $("back").onclick=()=>{if(act(()=>toHero(mode==="unit")))return;toHero(mode==="unit")};
 $("prev").onclick=()=>{tIdx=(tIdx+typeKeys.length-1)%typeKeys.length;renderType()};
 $("nextT").onclick=()=>{tIdx=(tIdx+1)%typeKeys.length;renderType()};
@@ -349,7 +363,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig
     requestAnimationFrame(tick)}
   requestAnimationFrame(tick)})();
 renderType();
-preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id))},6000);
+getClip("pc-hero-loop");preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},6000);
 toHero(false);
 setTimeout(()=>$("intro").classList.add("gone"),reduce?0:1400);
 </script>
