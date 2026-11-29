@@ -114,7 +114,7 @@ function drawVec(t){
   zone('nuithanh','orange',w('s3','nam'),en('s3')+.2,t); zone('chulaiair','orange',w('s3','nam')+.3,en('s3')+.2,t);
   { const a=0; if(a>0)poly([[16.10,108.12],[16.07,108.22],[15.88,108.33],[15.57,108.47],[15.43,108.66]],ease((t-w('s3','nam')-1.0)/1.4),{color:'#fff',glow:'rgba(255,255,255,.9)',width:6,dash:[18,14],alpha:a}); }
   // s4 sea / mountain / river
-  zone('sontra','cyan',w('s4','biển'),w('s4','chín')+.2,t,7); zone('nhs','green',w('s4','núi'),w('s4','chín')+.2,t,7); zone('haichau','gold',w('s4','sông'),w('s4','chín')+.2,t,7);
+  zone('sontra','cyan',st('s4')+.2,42.9,t,7); zone('nhs','green',st('s4')+.35,42.9,t,7); zone('haichau','gold',st('s4')+.5,42.9,t,7);
   // s5 university village, s6 high-tech park, s7 port
   { const a=win(t,st('s5')+1.0,en('s5')+.2,.4,.5); if(a>0){const ph=(t*1.6)%1; ring(POI.langdh,120,'#F6C34A',a*ease((t-st('s5')-1.0)/.6)); const q=P(POI.langdh[0],POI.langdh[1]); vc.save();vc.globalAlpha=a*(1-ph);vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=20;vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],120+ph*60,0,7);vc.stroke();vc.globalAlpha=a;vc.fillStyle='#FF8A1F';vc.beginPath();vc.arc(q[0],q[1],12,0,7);vc.fill();vc.restore();} }
   zone('cnc','cyan',st('s6')+1.6,en('s6')+.2,t,9);
@@ -158,11 +158,11 @@ add('<div class="plan" style="width:520px"><div class="cap2">7 VỊ TRÍ KHU TMT
 add('<div class="plan" style="width:780px"><div class="cap2">CẢNG CHU LAI · KKT MỞ CHU LAI</div><img src="img/chulai_port.jpg"></div>',{left:'50%',top:'520px',transform:X},w('s3','nam')+.6,en('s3')+.2,'pop');
 // s4 quality of life (flycam)
 num(4,'Chất lượng sống',st('s4'),en('s4'));
-pin('sontra','<div class="chip">Biển · Sơn Trà</div>',w('s4','biển')+.3,w('s4','chín')-.1);
-pin('nhs','<div class="chip">Núi · Ngũ Hành Sơn</div>',w('s4','núi')+.3,w('s4','chín')-.1,70);
-pin('haichau','<div class="chip">Sông Hàn · Hải Châu</div>',w('s4','sông')+.3,w('s4','chín')-.1);
 big('~16 TRIỆU','lượt khách lưu trú · 9 tháng 2026',w('s4','chín'),en('s4'),1300,110);
 src('VietnamPlus · 10/2026 · Flycam biển Mỹ Khê',w('s4','chín'),en('s4'));
+add('<div class="tag" style="font-size:60px">Biển Mỹ Khê</div>',{left:'50%',top:'1180px',transform:X},42.65,43.8,'pop');
+add('<div class="tag" style="font-size:60px">Núi Sơn Trà</div>',{left:'50%',top:'1180px',transform:X},43.8,44.55,'pop');
+add('<div class="tag" style="font-size:60px">Sông Hàn</div>',{left:'50%',top:'1180px',transform:X},44.55,45.4,'pop');
 // s5 education
 num(5,'Giáo dục',st('s5'),en('s5'));
 big('300 HA','Làng Đại học · ~60.000 sinh viên',w('s5','làng'),en('s5'),990,100);
