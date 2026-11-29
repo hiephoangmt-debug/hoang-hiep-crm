@@ -212,7 +212,6 @@
 | 26/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Căn hộ sân vườn FourS Tower – bản ngắn, 1 ảnh | /can-ho-san-vuon-fours-tower/ |
 | 26/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tham quan Casamia Balanca – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 26/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: KCN Tam Anh 3 – Indusvalley được chấp thuận (+0 tin ở bình luận) | /khu-cong-nghiep-tam-anh-3-indusvalley/ |
-| CHỜ | Sun | 27/11 | (bài web 26/11 09:30, dự án Sun Group → trang Sun) Mua biệt thự Premier Village Mỹ Khê | mua-biet-thu-premier-village-my-khe (chờ) |
 | 26/11/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Vị trí Vinhomes Làng Vân – kết nối giao thông (+1 tin ở bình luận) | /vi-tri-vinhomes-lang-van-ket-noi-giao-thong/ /vi-tri-the-legend-da-nang-view-cau-rong/ |
 | 27/11/2026 | Sun | 09:00 | (bài web 26/11, hết CHỜ) Rủi ro khi mua Sun Saphia – 6 rủi ro (1 ảnh – thẻ -fb của web); bình luận kèm Sun Saphia hay căn có sẵn + Sun Saphia cho gia đình | /rui-ro-khi-mua-sun-saphia-residence/ /sun-saphia-residence-hay-can-ho-co-san/ /sun-saphia-residence-cho-gia-dinh/ |
 | 27/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Rủi ro khi mua Sun Saphia – bản ngắn, 1 ảnh | /rui-ro-khi-mua-sun-saphia-residence/ |
@@ -240,9 +239,22 @@
 | 28/11/2026 | Casamia (blogId 8074284) | 19:30 | Sống chậm ven sông Casamia – thẻ nền xanh + 3 ảnh (BBQ sân vườn, dạo bộ thú cưng, thiền bãi cỏ) | /du-an/casamia-balanca-hoi-an/ |
 | 28/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Sống chậm Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 28/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 29/11 | (bài web 28/11 11:30) Từ Sun Saphia đi Cù Lao Chàm | sun-saphia-residence-di-cu-lao-cham (chờ) |
-| CHỜ | Sun | 29/11 | (bài web 28/11 13:30) Sông Cổ Cò gần Sun Saphia | song-co-co-gan-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 29/11 | (bài web 28/11 18:00) Khách Ấn Độ thuê Sun Saphia | khach-an-do-thue-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 29/11 | (bài web 28/11 20:30) Tiện ích Symphony 5 | tien-ich-symphony-5-sun-symphony-residence (chờ) |
 | 28/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Thi tuyển cầu mới qua sông Hàn (+2 tin ở bình luận) | /thi-tuyen-cau-moi-qua-song-han/ /phap-ly-casamia-calm-co-nen-mua/ /thu-tuc-nhan-moc-xay-dung-dat-nen-hoa-xuan/ |
 | 28/11/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Tái khởi động tổ hợp DAP Non Nước (+1 tin ở bình luận) | /tai-khoi-dong-to-hop-dap-non-nuoc/ /co-nen-mua-the-poet-residence/ |
+| 29/11/2026 | Sun | 09:00 | (bài web 26/11, hết CHỜ – ngày cuối) Mua biệt thự Premier Village Mỹ Khê (1 ảnh – thẻ -fb của web) | /mua-biet-thu-premier-village-my-khe/ |
+| 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Premier Village – bản ngắn, 1 ảnh | /mua-biet-thu-premier-village-my-khe/ |
+| 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Premier Village – BỘ 3 ẢNH | /mua-biet-thu-premier-village-my-khe/ |
+| 29/11/2026 | Casamia (blogId 8074284) | 09:30 | Vị trí Casamia – giữa sông, rừng dừa, biển – thẻ nền xanh + 3 ảnh (xe điện cổng, đường nội khu, đạp xe) | /du-an/casamia-balanca-hoi-an/ |
+| 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Vị trí Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Vị trí Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| 29/11/2026 | Sun | 19:00 | (bài web 28/11, hết CHỜ) Khách Ấn Độ thuê Sun Saphia (1 ảnh nền xanh tự làm); bình luận kèm Cù Lao Chàm + sông Cổ Cò | /khach-an-do-thue-sun-saphia-residence/ /sun-saphia-residence-di-cu-lao-cham/ /song-co-co-gan-sun-saphia-residence/ |
+| 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Khách Ấn Độ thuê Sun Saphia – bản ngắn, 1 ảnh | /khach-an-do-thue-sun-saphia-residence/ |
+| 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Khách Ấn Độ thuê Sun Saphia – BỘ 3 ẢNH | /khach-an-do-thue-sun-saphia-residence/ |
+| 29/11/2026 | Casamia (blogId 8074284) | 19:30 | 3 loại sản phẩm Casamia – thẻ nền xanh + 3 ảnh (biệt thự ven kênh, phòng khách gia đình, nhà vườn phố đêm) | /du-an/casamia-balanca-hoi-an/ |
+| 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | 3 loại Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 3 loại Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| CHỜ | Sun | 30/11 | (bài web 29/11 11:30) Sun Saphia ở phường Ngũ Hành Sơn | sun-saphia-residence-phuong-ngu-hanh-son (chờ) |
+| CHỜ | Sun | 30/11 | (bài web 29/11 13:30) Sun Saphia so với An Thượng | sun-saphia-residence-so-voi-an-thuong (chờ) |
+| CHỜ | Sun | 30/11 | (bài web 29/11 18:00) Từ Sun Saphia đi Mỹ Sơn | sun-saphia-residence-di-my-son (chờ) |
+| CHỜ | Sun | 30/11 | (bài web 29/11 20:30) Có nên mua S-Light Tower | co-nen-mua-s-light-tower (chờ) |
