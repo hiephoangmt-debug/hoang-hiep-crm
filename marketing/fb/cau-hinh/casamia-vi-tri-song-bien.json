@@ -1,0 +1,85 @@
+{
+ "tag": "VỊ TRÍ · CASAMIA BALANCA",
+ "title": "CASAMIA BALANCA",
+ "sub": "Giáp trục Võ Chí Công nối Đà Nẵng – Hội An – Chu Lai",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "Cổ Cò",
+   "mặt sông"
+  ],
+  [
+   "Cửa Đại",
+   "hướng vịnh"
+  ],
+  [
+   "Bảy Mẫu",
+   "rừng dừa"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo chủ đầu tư Đạt Phương · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Giữa sông, rừng dừa và biển",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "vị trí ở Hội An",
+     "script"
+    ]
+   ],
+   "dx": 240
+  }
+ ]
+}

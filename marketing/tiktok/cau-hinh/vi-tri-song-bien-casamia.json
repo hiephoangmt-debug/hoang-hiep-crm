@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Giữa sông, rừng dừa, biển",
+  "3",
+  "mặt thiên nhiên"
+ ],
+ "question": "Casamia Balanca nằm ở đâu?",
+ "hook_bg": "/tmp/scratch/c-song-co-co-hoang-hon.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "VỊ TRÍ"
+ ],
+ "rows": [
+  [
+   "Cổ Cò",
+   "Mặt sông",
+   "Một mặt giáp sông"
+  ],
+  [
+   "Cửa Đại",
+   "Hướng vịnh",
+   "Phía biển Hội An"
+  ],
+  [
+   "Bảy Mẫu",
+   "Rừng dừa",
+   "Ngay cạnh dự án"
+  ],
+  [
+   "Võ Chí Công",
+   "Trục kết nối",
+   "Đà Nẵng – Hội An – Chu Lai"
+  ],
+  [
+   "31,1 ha",
+   "Khu đô thị",
+   "Xã Cẩm Thanh cũ"
+  ]
+ ],
+ "note": "Theo chủ đầu tư Đạt Phương. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/c-xe-dien-noi-khu.jpg",
+ "photo_caption": "Xe điện nội khu Casamia",
+ "cta": "Đi xem: Zalo 0904 567 009"
+}

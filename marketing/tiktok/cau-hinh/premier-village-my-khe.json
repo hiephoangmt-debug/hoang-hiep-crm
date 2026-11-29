@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Villa biển Mỹ Khê",
+  "6",
+  "căn trực diện biển"
+ ],
+ "question": "Mua biệt thự Premier Village?",
+ "hook_bg": "/tmp/scratch/pv.jpg",
+ "data_title": [
+  "Premier Village",
+  "CHUYỂN NHƯỢNG"
+ ],
+ "rows": [
+  [
+   "111",
+   "Biệt thự",
+   "Trên khoảng 15 ha"
+  ],
+  [
+   "77",
+   "Hướng vườn",
+   "Khoảng 300 – 330 m²"
+  ],
+  [
+   "28",
+   "Có lối ra biển",
+   "Khoảng 360 – 390 m²"
+  ],
+  [
+   "6",
+   "Trực diện biển",
+   "Khoảng 511 m²"
+  ],
+  [
+   "~39 tỷ",
+   "Giá chào chỉ từ",
+   "Tin rao 2026, tham khảo"
+  ]
+ ],
+ "note": "Theo thông tin khu nghỉ dưỡng, tin rao 2026. Ảnh khu nghỉ dưỡng.",
+ "photo": "/tmp/scratch/pv2.jpg",
+ "photo_caption": "Hồ bơi Nautica ven biển",
+ "cta": "Căn bán: Zalo 0904 567 009"
+}

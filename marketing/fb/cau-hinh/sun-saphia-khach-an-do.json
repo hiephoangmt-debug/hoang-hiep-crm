@@ -1,0 +1,85 @@
+{
+ "tag": "CHO THUÊ · SUN SAPHIA RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Gia đình, đoàn cưới, ở 5 – 7 ngày",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "+45,6%",
+   "khách Ấn Độ 6T/2026"
+  ],
+  [
+   "5–7 ngày",
+   "thời gian ở"
+  ],
+  [
+   "2PN",
+   "60–70 m²"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Thanh Niên 16/7/2026, Cổng TTĐT Đà Nẵng · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Khách Ấn Độ thuê",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "nhóm khách nên để mắt",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}
