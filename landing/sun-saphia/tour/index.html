@@ -79,6 +79,21 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 .dock .pill{flex:none}
 .dock .pill[aria-pressed="true"]{background:#fff;color:#0b1b26}
 .busy .hs,.busy .picker .pill,.busy .arrow{pointer-events:none}
+.mini{position:fixed;z-index:6;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);width:190px;border-radius:16px;padding:8px;display:grid;gap:6px;cursor:zoom-in;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;pointer-events:none;color:#fff;font:500 11px var(--body);text-align:left}
+.mini.on{opacity:1;transform:none;pointer-events:auto}
+.mini .mk{display:flex;justify-content:space-between;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mini .pl{position:relative;border-radius:10px;overflow:hidden;background:#fff}
+.mini img{display:block;width:100%;height:auto;max-height:200px;object-fit:contain}
+.mini .you{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--blue);border:2px solid #fff;box-shadow:0 0 0 0 rgba(47,124,246,.6);animation:you 1.6s infinite;transition:left .7s cubic-bezier(.5,0,.2,1),top .7s cubic-bezier(.5,0,.2,1)}
+@keyframes you{70%{box-shadow:0 0 0 10px rgba(47,124,246,0)}100%{box-shadow:0 0 0 0 rgba(47,124,246,0)}}
+.mini b{font:600 13px var(--body);letter-spacing:0;text-transform:none;color:#fff}
+.planbig{position:fixed;inset:0;z-index:25;background:rgba(4,10,14,.75);display:grid;place-items:center;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.planbig .box{position:relative;max-width:min(720px,100%);border-radius:18px;overflow:hidden;background:#fff}
+.planbig img{display:block;max-width:100%;max-height:80vh}
+.planbig .you{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--blue);border:3px solid #fff;animation:you 1.6s infinite}
+.planbig p{position:absolute;left:10px;bottom:8px;margin:0;font-size:11px;color:#333;background:rgba(255,255,255,.85);padding:3px 8px;border-radius:6px}
+@media (max-width:640px){.mini{left:auto;right:16px;bottom:auto;top:calc(env(safe-area-inset-top,0px) + 66px);width:112px;padding:6px}.mini .mk span:last-child{display:none}.mini img{max-height:150px}}
+@media (prefers-reduced-motion:reduce){.mini .you,.planbig .you{animation:none;transition:none}}
 .skip{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);opacity:0;pointer-events:none;transition:opacity .3s}
 .busy .skip{opacity:1;pointer-events:auto}
 .loadmsg{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none}
@@ -142,6 +157,8 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 <div class="badge glass off" id="badge"><small id="badgeK"></small><b id="badgeT"></b></div>
 <nav class="dock" id="dock" aria-label="Phòng"></nav>
 <button class="pill glass skip" id="skip" type="button">Bỏ qua ⏭</button>
+<button class="mini glass" id="mini" type="button" aria-label="Phóng to mặt bằng căn"><span class="mk"><span>Mặt bằng</span><span>⤢</span></span><span class="pl"><img id="miniImg" alt="Mặt bằng căn"><span class="you" id="miniYou"></span></span><b id="miniRoom"></b></button>
+<div class="planbig" id="planbig" hidden><div class="box"><img id="bigImg" alt="Mặt bằng căn"><span class="you" id="bigYou"></span><p>Bạn đang ở: <span id="bigRoom"></span> · Hình ảnh minh hoạ</p></div></div>
 <div class="pill glass loadmsg" id="loadmsg">Đang tải video…</div>
 
 <div class="sheet" id="sheet" hidden>
@@ -162,21 +179,21 @@ body{background:var(--ink);color:var(--text);font-family:var(--body);overflow:hi
 
 <script>
 const TYPES={
-  Studio:{label:"Căn hộ studio",rooms:[
-    {id:"st-bed",name:"Phòng ngủ",hx:.62,hy:.5},
-    {id:"st-kitchen",name:"Bếp & tủ",hx:.4,hy:.5},
-    {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55},
-    {id:"st-life",name:"Cuộc sống",hx:.5,hy:.5}]},
-  "1PN":{label:"1 phòng ngủ",rooms:[
-    {id:"p1-living",name:"Phòng khách",hx:.35,hy:.55},
-    {id:"p1-bed",name:"Phòng ngủ",hx:.55,hy:.5},
-    {id:"p1-kitchen",name:"Bếp",hx:.4,hy:.5},
-    {id:"p1-life",name:"Cuộc sống",hx:.5,hy:.5}]},
-  "2PN":{label:"2 phòng ngủ",rooms:[
-    {id:"p2-living",name:"Phòng khách",hx:.35,hy:.6},
-    {id:"p2-bed",name:"Phòng ngủ",hx:.6,hy:.45},
-    {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45},
-    {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5}]}
+  Studio:{label:"Căn hộ studio",plan:"mb-studio.jpg",entry:[.5,.03],rooms:[
+    {id:"st-bed",name:"Phòng ngủ",hx:.62,hy:.5,mx:0.6,my:0.42},
+    {id:"st-kitchen",name:"Bếp & tủ",hx:.4,hy:.5,mx:0.12,my:0.8},
+    {id:"st-bath",name:"Phòng tắm",hx:.55,hy:.55,mx:0.75,my:0.84},
+    {id:"st-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.5,my:0.14}]},
+  "1PN":{label:"1 phòng ngủ",plan:"mb-1pn.jpg",entry:[.4,.08],rooms:[
+    {id:"p1-living",name:"Phòng khách",hx:.35,hy:.55,mx:0.21,my:0.3},
+    {id:"p1-bed",name:"Phòng ngủ",hx:.55,hy:.5,mx:0.73,my:0.22},
+    {id:"p1-kitchen",name:"Bếp",hx:.4,hy:.5,mx:0.29,my:0.66},
+    {id:"p1-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.45,my:0.47}]},
+  "2PN":{label:"2 phòng ngủ",plan:"mb-2pn.jpg",entry:[.93,.2],rooms:[
+    {id:"p2-living",name:"Phòng khách",hx:.35,hy:.6,mx:0.7,my:0.18},
+    {id:"p2-bed",name:"Phòng ngủ",hx:.6,hy:.45,mx:0.69,my:0.79},
+    {id:"p2-dining",name:"Góc ăn",hx:.45,hy:.45,mx:0.38,my:0.16},
+    {id:"p2-life",name:"Cuộc sống",hx:.5,hy:.5,mx:0.58,my:0.36}]}
 };
 const AMEN=[{id:"am-pool",name:"Bể bơi"},{id:"am-gym",name:"Gym & Yoga"},{id:"am-spa",name:"Spa & Sauna"},{id:"am-beach",name:"Bãi tắm"}];
 const typeKeys=Object.keys(TYPES);
@@ -263,7 +280,7 @@ stage.addEventListener("click",e=>{if(busy&&e.target===stage||busy&&e.target.tag
 function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).length)preloadFor(typeKeys[tIdx]);const k=typeKeys[tIdx];$("typeName").innerHTML=k+"<small>"+TYPES[k].label+"</small>";$("f-type").value=k}
 
 async function toHero(fromInside){
-  lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");
+  lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");$("mini").classList.remove("on");
   if(fromInside)await play("out-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]],{push:room>0});
   mode="hero";room=-1;await play("hero",{loop:true});
   picker.classList.remove("off");lock(false);
@@ -272,7 +289,7 @@ async function enterUnit(){
   if(busy)return;lock(true);picker.classList.add("off");mode="unit";
   const T=TYPES[typeKeys[tIdx]];
   $("back").hidden=false;setDock(T.rooms,-1,goRoom);
-  setBadge("Căn "+typeKeys[tIdx],"Đang bay vào căn…");
+  setBadge("Căn "+typeKeys[tIdx],"Đang bay vào căn…");mini(T,T.entry[0],T.entry[1],"Ban công");
   await play("enter-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]]);
   room=0;arrived(T,0);
   lock(false);
@@ -280,12 +297,20 @@ async function enterUnit(){
 async function goRoom(i){
   if(act(()=>goRoom(i)))return;lock(true);hideHs();room=i;
   const key=typeKeys[tIdx],T=TYPES[key],r=T.rooms[i];
-  setDock(T.rooms,i,goRoom);setBadge("Căn "+key,r.name);
+  setDock(T.rooms,i,goRoom);setBadge("Căn "+key,r.name);mini(T,r.mx,r.my,r.name);
   await play(r.id,{push:true});
   arrived(T,i);
   lock(false);
 }
-function arrived(T,i){document.body.classList.add("inroom");
+const PIMG=CDN.replace(/[0-9a-f]{40}\/landing/,"843de4cb5375735321bafb3e9d5d57d000c59b98/landing")+"p/";
+function mini(T,x,y,label){
+  const src=PIMG+T.plan;if(!$("miniImg").src.endsWith(T.plan))$("miniImg").src=src;
+  for(const id of ["miniYou","bigYou"]){const e=$(id);e.style.left=x*100+"%";e.style.top=y*100+"%"}
+  $("miniRoom").textContent=label;$("bigRoom").textContent=label;$("mini").classList.add("on");
+}
+$("mini").onclick=()=>{$("bigImg").src=$("miniImg").src;$("planbig").hidden=false};
+$("planbig").onclick=()=>$("planbig").hidden=true;
+function arrived(T,i){document.body.classList.add("inroom");mini(T,T.rooms[i].mx,T.rooms[i].my,T.rooms[i].name);
   const r=T.rooms[i],n=(i+1)%T.rooms.length;
   setDock(T.rooms,i,goRoom);setBadge("Căn "+typeKeys[tIdx],r.name);
   showHs(r.hx,r.hy,"Sang "+T.rooms[n].name.toLowerCase(),()=>goRoom(n));
@@ -310,7 +335,7 @@ $("form").addEventListener("submit",e=>{e.preventDefault();
   const r=window.hhcLead?window.hhcLead({name:$("f-name").value.trim(),phone:$("f-phone").value,interest:"Tour video – căn "+$("f-type").value,form:"Tour video"}):"";
   ok.textContent=r==="ok"?"Cảm ơn anh/chị! Chuyên viên sẽ gửi bảng giá & mặt bằng qua Zalo 0904 567 009 trong ít phút.":r==="dup"?"Số này đã đăng ký trước đó, chuyên viên sẽ liên hệ sớm.":"Số điện thoại chưa đúng, anh/chị kiểm tra lại giúp.";
   ok.hidden=false;});
-addEventListener("keydown",e=>{if(e.key==="Escape")sheet.hidden=true});
+addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig").hidden=true}});
 
 (function(){const c=$("dust"),x=c.getContext("2d");let W,H,P=[];
   function size(){W=c.width=innerWidth*Math.min(devicePixelRatio,2);H=c.height=innerHeight*Math.min(devicePixelRatio,2)}
