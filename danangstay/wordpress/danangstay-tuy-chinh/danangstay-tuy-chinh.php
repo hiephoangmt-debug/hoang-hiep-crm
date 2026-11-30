@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.17.2
+ * * Version: 3.17.3
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2814,7 +2814,7 @@ function dst_o_dai_ngay_html($l) {
     foreach ($rent as $c) { $o .= $card($c, true); }
     $o .= '</div><h3>' . esc_html($t[4]) . '</h3><div class="dsl-grid">';
     foreach ($proj as $c) { $o .= $card($c, false); }
-    $o .= '</div><div class="dsl-cta"><span>' . esc_html($t[6]) . '</span><a class="ds-btn ds-btn--zalo" href="https://zalo.me/0909669325" target="_blank" rel="noopener">Zalo 0909 669 325</a><a class="ds-btn ds-btn--call" href="tel:0909669325">📞 ' . esc_html($t[7]) . '</a><a class="ds-btn ds-btn--wa" href="https://wa.me/84909669325" target="_blank" rel="noopener">WhatsApp</a></div></div></section>';
+    $o .= '</div><div class="dsl-cta"><span>' . esc_html($t[6]) . '</span><a class="ds-btn ds-btn--zalo" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Zalo 0904 567 009</a><a class="ds-btn ds-btn--call" href="tel:0904567009">📞 ' . esc_html($t[7]) . ' 0904 567 009</a><a class="ds-btn ds-btn--wa" href="https://wa.me/84904567009" target="_blank" rel="noopener">WhatsApp</a></div></div></section>';
     return $o;
 }
 add_filter('dst_html', function ($html) {
