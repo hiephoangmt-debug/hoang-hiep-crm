@@ -10,8 +10,8 @@
 <!-- Google tag (gtag.js) – Google Ads AW-872503827 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-872503827"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","AW-872503827");/* Chuyển đổi "Sun Saphia – Gửi form": ghi khi khách gửi form hoặc để lại số trong khung chat (1 lần / số) */window.HHC_ADS_SEND_TO="AW-872503827/BtrxCMasq6QdEJO0haAD";/* Chuyển đổi "Bấm gọi": dán nhãn vào HHC_ADS_CALL_TO khi đã tạo trong Google Ads, ví dụ "AW-872503827/xxxx" */window.HHC_ADS_CALL_TO="";document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.HHC_ADS_CALL_TO&&window.gtag)gtag("event","conversion",{send_to:window.HHC_ADS_CALL_TO});},true);</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fahkwang:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fahkwang:wght@600&display=swap">
 <style>
 /* Layout: full-bleed video stage (two buffered <video>s); light glass UI floats on top: logo centre, back left, register right, picker card right, room label bottom-left, hotspots on the frozen last frame. Single cinematic look. */
 html{padding:0;-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -259,9 +259,10 @@ body.hero .heroP{opacity:1}
 }
 body:not(.hero) #hptext{display:none!important}
 @media (prefers-reduced-motion:reduce){.rays{animation:none}#dust{display:none}.hs .dot{animation:none}.stage video{transition:none}}
+body.hero .stage{background-image:none!important}
 </style>
 </head>
-<body>
+<body class="hero">
 
 <div class="stage" id="stage">
   <canvas id="bgfill" width="96" height="54" aria-hidden="true"></canvas>
@@ -470,7 +471,7 @@ function renderType(){if(typeof preloadFor==="function"&&Object.keys(BLOB).lengt
 async function toHero(fromInside){
   vlab=null;placeVlabel();lock(true);hideHs();setBadge();dock.innerHTML="";$("back").hidden=true;document.body.classList.remove("inroom");$("mini").classList.remove("on");document.body.classList.remove("unitview");
   if(fromInside)await play("out-"+{Studio:"st","1PN":"p1","2PN":"p2"}[typeKeys[tIdx]],{push:room>0});
-  mode="hero";room=-1;document.body.classList.add("hero");await play("pc-hero-loop2",{loop:true});
+  mode="hero";room=-1;document.body.classList.add("hero");setTimeout(()=>vids.forEach(v=>{v.classList.remove("on");v.pause()}),800);
   picker.classList.remove("off");lock(false);
 }
 async function enterUnit(){
@@ -490,7 +491,7 @@ async function goRoom(i){
   arrived(T,i);
   lock(false);
 }
-const PIMG=CDN.replace(/[0-9a-f]{40}\/landing/,"1961e7449393eaf24cfe282418300e5f67778224/landing")+"p/";
+const PIMG=CDN.replace(/[0-9a-f]{40}\/landing/,"e3efc49035f966dbfae7558de87c494abd36ea7a/landing")+"p/";
 function mini(T,x,y,label){
   const src=PIMG+T.plan;if(!$("miniImg").src.endsWith(T.plan))$("miniImg").src=src;
   for(const id of ["miniYou","bigYou"]){const e=$(id);e.style.left=x*100+"%";e.style.top=y*100+"%"}
@@ -562,11 +563,12 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig
   setInterval(()=>{if(!document.body.classList.contains("fit"))return;const v=vids[front];
     if(v&&v.readyState>=2){try{x.drawImage(v,0,0,96,54)}catch(e){}}},120);})();
 renderType();
-getClip("pc-hero-loop2");preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},6000);
+// Chỉ tải ngầm video sau khi trang đã hiện xong, để màn hình đầu lên nhanh
+addEventListener("load",()=>setTimeout(()=>{preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},8000)},1200));
 toHero(false);
 setTimeout(()=>$("intro").classList.add("gone"),reduce?0:1400);
-(function(){const P=CDN.replace(/[0-9a-f]{40}\/landing/,"1961e7449393eaf24cfe282418300e5f67778224/landing")+"p/";
-  $("pimg").src=P+"eb-poster.jpg";$("pbg").style.backgroundImage="url("+P+"eb-blur.jpg)";$("hpimg").src=P+(innerWidth>700?"eb-wide.jpg":"eb-poster2x.jpg");$("hptext").src=P+"eb-text.webp";const pk=()=>document.documentElement.style.setProperty("--pkh",$("picker").offsetHeight+"px");pk();addEventListener("resize",pk);$("hpbg").style.backgroundImage="url("+P+"eb-blur.jpg)";
+(function(){const P=CDN.replace(/[0-9a-f]{40}\/landing/,"e3efc49035f966dbfae7558de87c494abd36ea7a/landing")+"p/";
+  $("pbg").style.backgroundImage="url("+P+"eb-blur.jpg)";$("hpimg").src=P+(innerWidth>700?"eb-wide.webp":"eb-m.webp");$("hpimg").fetchPriority="high";if(innerWidth>700)$("hptext").src=P+"eb-text.webp";const pk=()=>document.documentElement.style.setProperty("--pkh",$("picker").offsetHeight+"px");pk();addEventListener("resize",pk);$("hpbg").style.backgroundImage="url("+P+"eb-blur.jpg)";
   const close=()=>$("poster").classList.add("gone");
   $("pGo").onclick=close;$("pLead").onclick=()=>{close();openLead()};
   $("poster").addEventListener("click",e=>{if(e.target.id==="poster"||e.target.id==="pbg")close()});
