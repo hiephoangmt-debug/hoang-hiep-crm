@@ -243,7 +243,7 @@ function hh_seo_audit() {
 		}
 		if ( $words ) {
 			$occ = mb_substr_count( $text, $kw );
-			$den = 100 * $occ * max( 1, count( preg_split( '/\s+/u', $kw ) ) ) / $words;
+			$den = 100 * $occ / $words; // Cách tính của Rank Math: số lần xuất hiện / tổng số từ.
 			if ( $den < 0.5 ) {
 				$e[] = 'mat_do_thap';
 			} elseif ( $den > 2.5 ) {
