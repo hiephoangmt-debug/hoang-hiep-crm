@@ -55,6 +55,8 @@ var MAC_DINH = {
   NHOM_RIENG: 'fours,saphia', // khách có chữ này (trang / nhu cầu / nguồn) tính lượt FourS–Saphia; còn lại là dự án khác
   DUNG_CHIA: 0,              // 1 = dừng chia khách FourS/Saphia: không tự thu hồi, không giao lại, không nhắc hạn (khách ai đang giữ người đó giữ); quản lý vẫn bấm chia / /them được
   CHIA_KHAC: 0,              // khách dự án khác (DATA CHẠY GOOGLE) khi TU_CHIA=1: 0 = chỉ lưu data, 1 = tự chia luôn
+  DOT_BAT: 0,                // 1 = bot tự chia đợt data trong tab DotChia (gửi đúng buổi, thu hồi 24h/48h)
+  DOT_GIU_DEN: '06/12/2026 17:00', // data báo Có quan tâm trở lên được giữ đến lúc này
   TU_CHIA: 0,                // 1 = khách mới từ web / DATA CHẠY GOOGLE tự chia; 0 = chỉ báo quản lý, bấm "Chia khách này" hoặc /them mới chia
   TELESALE_SHEET_ID: '',     // file báo cáo telesale (tab "Data 01", "Data 02"…): ai báo cáo hết số đang giữ thì tự cấp thêm; để trống = tắt
   TELESALE_THEM: 1,          // mỗi lần giao ngần này số (1 = chia từng số: gọi xong, báo cáo xong mới giao số tiếp)
@@ -329,7 +331,7 @@ function chayMoiPhut() {
   CH_NHO_ = null;   // đọc lại CauHinh mới nhất cho lần chạy này
   /* Nút bấm của sale được xử lý trước và xen giữa các việc nặng, để không phải chờ chia data xong */
   var bd = Date.now();
-  try { capNhatTieuDe_(); xuLyTinNhan_(); nhanKhachMoi_(); xuLyTinNhan_(); nhapData_(bd + 25000); xuLyTinNhan_(); try { capTelesale_(); } catch (e) {} xuLyTinNhan_(); kiemTraHan_(); xuLyTinNhan_(); }
+  try { capNhatTieuDe_(); xuLyTinNhan_(); nhanKhachMoi_(); xuLyTinNhan_(); nhapData_(bd + 25000); xuLyTinNhan_(); try { capTelesale_(); } catch (e) {} xuLyTinNhan_(); try { dotChia_(); } catch (e) { console.error(e); } xuLyTinNhan_(); kiemTraHan_(); xuLyTinNhan_(); }
   finally { lock.releaseLock(); }
 }
 
@@ -929,6 +931,145 @@ function kiemTraHan_() {
   });
 }
 
+/* ======================= ĐỢT CHIA LẠI DATA (tab DotChia) =======================
+   Mỗi dòng 1 data: bot tự gửi sale đúng buổi (slot), sale bấm Nhận (24h) rồi báo cáo (48h).
+   Quá 24h chưa nhận → thu hồi, chia bạn khác (không giao lại người đã chăm), tối đa 2 data/buổi.
+   Quá 48h chưa báo cáo → thu hồi, báo quản lý. Có quan tâm trở lên → giữ đến DOT_GIU_DEN. */
+var T_DOT = ['id', 'slot', 'sale', 'du_an', 'ten', 'sdt', 'uu_tien', 'nhu_cau', 'tinh_trang', 'goi_y', 'cam', 'giao_luc', 'msg_id', 'nhan_luc', 'bao_cao', 'ghi_chu', 'bao_luc', 'ket_qua', 'lich_su'];
+var TT_DOT = ['Có quan tâm', 'Hẹn gặp', 'Đã gặp / đi xem', 'Booking', 'Chốt deal', 'Chưa nghe máy', 'Không quan tâm', 'Số sai'];
+var GIU_DOT = 5;   // 5 trạng thái đầu = được giữ
+function dotGiuDen_() { var v = cfg('DOT_GIU_DEN'); if (v instanceof Date) return v.getTime(); var m = String(v || '').match(/(\d+)\/(\d+)\/(\d+)\s+(\d+):(\d+)/); return m ? Date.UTC(+m[3], +m[2] - 1, +m[1], +m[4] - 7, +m[5]) : 0; }
+/* Buổi giao kế tiếp sau thời điểm t: 9h30 hoặc 14h30, bỏ Chủ nhật */
+function dotBuoiSau_(t) {
+  var d = new Date(t + 7 * 3600000), base = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - 7 * 3600000;
+  for (var i = 0; i < 14; i++) for (var j = 0; j < 2; j++) {
+    var c = base + i * 86400000 + (j ? 14.5 : 9.5) * 3600000;
+    if (c > t && new Date(c + 7 * 3600000).getUTCDay() !== 0) return c;
+  }
+  return t + 86400000;
+}
+function dotTin_(r, mo) {
+  var sdt = esc(normPhone(r.sdt) || r.sdt), giao = ms(r.giao_luc);
+  return '📋 <b>DATA CHIA LẠI – ' + esc(r.du_an) + '</b>' + (r.uu_tien ? ' [' + esc(r.uu_tien) + ']' : '') + ' · <i>' + esc(r.id) + '</i>' +
+    '\n👤 ' + esc(r.ten || '') + ' · 📞 ' + (mo ? '<b>' + sdt + '</b> · <a href="https://zalo.me/' + esc(normPhone(r.sdt)) + '">Mở Zalo</a>' : esc(che(normPhone(r.sdt) || r.sdt))) +
+    (r.nhu_cau ? '\n• Nhu cầu: ' + esc(r.nhu_cau) : '') + (r.tinh_trang ? '\n• Tình trạng trước: ' + esc(r.tinh_trang) : '') + (r.goi_y ? '\n• Gợi ý: ' + esc(r.goi_y) : '') +
+    (r.ghi_chu ? '\n📒 Ghi chú của bạn: ' + esc(r.ghi_chu) : '') +
+    (giao ? '\n\n✅ Bấm <b>Nhận data</b> trước ' + fmt(giao + 24 * 3600000) + ' (24h).\n⏰ Báo cáo trước ' + fmt(giao + 48 * 3600000) + ' (48h). Quá hạn → thu hồi. Khách quan tâm → giữ đến ' + fmt(dotGiuDen_()) + '.' : '');
+}
+function dotNut_(r) {
+  if (!r.nhan_luc) return [[{text: '✅ Nhận data', callback_data: 'dn:' + r.id}]];
+  var o = [], h = [];
+  TT_DOT.forEach(function (t, i) { h.push({text: (r.bao_cao === t ? '✔️ ' : '') + t, callback_data: 'db:' + r.id + ':' + i}); if (h.length === 2) { o.push(h); h = []; } });
+  if (h.length) o.push(h);
+  return o;
+}
+function dotChia_() {
+  if (!Number(cfg('DOT_BAT'))) return;
+  var sh = ss_().getSheetByName('DotChia'); if (!sh) return;
+  var now = Date.now(), han = dotGiuDen_(), list = rows_('DotChia', T_DOT).filter(function (r) { return r.id; });
+  if (!list.length) return;
+  var sales = rows_('Sale', T_SALE), theoTen = {};
+  sales.forEach(function (s) { theoTen[String(s.ten).trim()] = s; });
+  var h = vnHour(now), gioGui = h >= 7 && h < 21;
+  list.forEach(function (r) {
+    if (String(r.ket_qua || '').trim()) return;           // đã xong (giữ / thu hồi)
+    if (han && now >= han) return;
+    var s = theoTen[String(r.sale).trim()];
+    /* 1. Đến buổi giao: gửi data */
+    if (!r.giao_luc) {
+      if (!gioGui || ms(r.slot) > now) return;
+      if (!s || !s.chat_id) { baoQL_('⚠️ Data ' + esc(r.id) + ': không thấy sale "' + esc(r.sale) + '" trong bot.'); r.ket_qua = 'Lỗi: không có sale'; save_('DotChia', T_DOT, r); return; }
+      r.giao_luc = new Date(now); r.msg_id = gui_(s.chat_id, dotTin_(r, false), dotNut_(r));
+      save_('DotChia', T_DOT, r); log_(r.sale, 'giao data đợt', r.id, che(normPhone(r.sdt)));
+      return;
+    }
+    var giao = ms(r.giao_luc);
+    /* 2. Quá 24h chưa nhận: thu hồi, chia bạn khác */
+    if (!r.nhan_luc && now - giao >= 24 * 3600000) {
+      if (s) sua_(s.chat_id, r.msg_id, '⛔ Data ' + esc(r.id) + ' đã thu hồi (quá 24h chưa bấm Nhận).');
+      dotChiaLai_(r, list, theoTen, now, 'quá 24h chưa nhận');
+      return;
+    }
+    /* 3. Quá 48h chưa báo cáo: thu hồi, báo quản lý */
+    if (r.nhan_luc && !r.bao_cao && now - giao >= 48 * 3600000) {
+      r.ket_qua = 'Thu hồi (quá 48h chưa báo cáo)'; r.lich_su = (r.lich_su ? r.lich_su + ' | ' : '') + fmt(now) + ' thu hồi từ ' + r.sale + ' (48h)';
+      save_('DotChia', T_DOT, r); log_(r.sale, 'thu hồi data đợt', r.id, 'quá 48h chưa báo cáo');
+      if (s) sua_(s.chat_id, r.msg_id, '⛔ Data ' + esc(r.id) + ' đã thu hồi (quá 48h chưa báo cáo).');
+      baoQL_('⛔ <b>' + esc(r.sale) + '</b> quá 48h chưa báo cáo data ' + esc(r.id) + ' (' + esc(r.ten || '') + ' · ' + esc(che(normPhone(r.sdt))) + ') → đã thu hồi.');
+    }
+  });
+  dotTongKet_(list, now, han);
+}
+function dotChiaLai_(r, list, theoTen, now, lyDo) {
+  var cam = String(r.cam || '').split(',').map(function (x) { return x.trim(); }).filter(String);
+  if (cam.indexOf(String(r.sale).trim()) < 0) cam.push(String(r.sale).trim());
+  var doi = {}; list.forEach(function (x) { doi[String(x.sale).trim()] = 1; });
+  var ung = Object.keys(doi).filter(function (t) { return cam.indexOf(t) < 0 && theoTen[t] && theoTen[t].trang_thai === 'lam'; });
+  var slot = dotBuoiSau_(now), chon = null;
+  for (var k = 0; k < 8 && !chon; k++) {
+    var dem = {}; list.forEach(function (x) { if (!x.ket_qua && x !== r && ms(x.slot) === slot) dem[String(x.sale).trim()] = (dem[String(x.sale).trim()] || 0) + 1; });
+    var tong = {}; list.forEach(function (x) { tong[String(x.sale).trim()] = (tong[String(x.sale).trim()] || 0) + 1; });
+    var ok = ung.filter(function (t) { return (dem[t] || 0) < 2; }).sort(function (a, b) { return (tong[a] || 0) - (tong[b] || 0); });
+    if (ok.length) chon = ok[0]; else slot = dotBuoiSau_(slot);
+  }
+  var cu = r.sale;
+  r.lich_su = (r.lich_su ? r.lich_su + ' | ' : '') + fmt(now) + ' thu hồi từ ' + cu + ' (' + lyDo + ')';
+  r.cam = cam.join(', ');
+  if (!chon) {
+    r.ket_qua = 'Thu hồi – hết người nhận'; save_('DotChia', T_DOT, r);
+    baoQL_('⚠️ Data ' + esc(r.id) + ' (' + esc(r.ten || '') + ') thu hồi từ ' + esc(cu) + ' nhưng không còn bạn nào chưa chăm khách này → anh xử lý.');
+    return;
+  }
+  r.sale = chon; r.slot = new Date(slot); r.giao_luc = ''; r.msg_id = ''; r.nhan_luc = ''; r.bao_cao = ''; r.bao_luc = '';
+  save_('DotChia', T_DOT, r); log_(cu, 'thu hồi data đợt', r.id, lyDo + ' → ' + chon + ' lúc ' + fmt(slot));
+}
+function bamDot_(q, parts, tl) {
+  var chat = String(q.from.id), list = rows_('DotChia', T_DOT), r = list.filter(function (x) { return x.id === parts[1]; })[0];
+  var s = timSale_(chat);
+  if (!r || !s || String(r.sale).trim() !== String(s.ten).trim()) return tl('Data này không còn giao cho bạn');
+  if (r.ket_qua && !/^Giữ|^Thu hồi$/.test(r.ket_qua)) return tl('Data đã đóng');
+  if (parts[0] === 'dn') {
+    if (!r.nhan_luc) { r.nhan_luc = new Date(); save_('DotChia', T_DOT, r); log_(s.ten, 'nhận data đợt', r.id, ''); }
+    sua_(chat, r.msg_id, dotTin_(r, true) + '\n\n✅ Đã nhận. Gọi xong bấm tình trạng bên dưới.', dotNut_(r));
+    return tl('Đã nhận data');
+  }
+  var tt = TT_DOT[Number(parts[2])]; if (!tt) return tl('');
+  r.bao_cao = tt; r.bao_luc = new Date(); r.ket_qua = Number(parts[2]) < GIU_DOT ? 'Giữ đến 17h 06/12' : 'Thu hồi';
+  save_('DotChia', T_DOT, r); log_(s.ten, 'báo cáo data đợt', r.id, tt);
+  P().setProperty('GHI_DOT_' + chat, r.id);
+  sua_(chat, r.msg_id, dotTin_(r, true) + '\n\n📝 Đã báo: <b>' + esc(tt) + '</b> → ' + esc(r.ket_qua) +
+    '\n✍️ Gõ 1 tin ghi chú (đã làm gì – khách phản hồi – bước tiếp theo) ngay sau tin này.', dotNut_(r));
+  return tl('Đã ghi báo cáo');
+}
+function dotGhiChu_(chat, t) {
+  var id = P().getProperty('GHI_DOT_' + chat); if (!id) return false;
+  P().deleteProperty('GHI_DOT_' + chat);
+  var r = rows_('DotChia', T_DOT).filter(function (x) { return x.id === id; })[0], s = timSale_(chat);
+  if (!r || !s || String(r.sale).trim() !== String(s.ten).trim()) return false;
+  var d = new Date(Date.now() + 7 * 3600000), z = function (n) { return (n < 10 ? '0' : '') + n; };
+  r.ghi_chu = (r.ghi_chu ? r.ghi_chu + ' | ' : '') + z(d.getUTCDate()) + '/' + z(d.getUTCMonth() + 1) + ' ' + String(t).slice(0, 300);
+  save_('DotChia', T_DOT, r); log_(s.ten, 'ghi chú data đợt', r.id, String(t).slice(0, 120));
+  gui_(chat, '📒 Đã lưu ghi chú cho data ' + esc(r.id) + '.');
+  return true;
+}
+/* 17h mỗi ngày (trừ CN) gửi quản lý bảng đếm; 17h ngày hạn giữ gửi tổng kết */
+function dotTongKet_(list, now, han) {
+  var d = new Date(now + 7 * 3600000), h = d.getUTCHours();
+  if (h !== 17 || d.getUTCDay() === 0) return;
+  var key = 'DOT_TK_' + d.getUTCFullYear() + (d.getUTCMonth() + 1) + d.getUTCDate(); if (P().getProperty(key)) return;
+  P().setProperty(key, '1');
+  var bang = {};
+  list.forEach(function (r) {
+    if (!r.giao_luc) return;
+    var b = bang[r.sale] = bang[r.sale] || {g: 0, n: 0, b: 0, giu: 0, th: 0};
+    b.g++; if (r.nhan_luc) b.n++; if (r.bao_cao) b.b++;
+    if (/^Giữ/.test(r.ket_qua)) b.giu++; else if (/^Thu hồi/.test(r.ket_qua)) b.th++;
+  });
+  var dong = Object.keys(bang).map(function (t) { var b = bang[t]; return '• ' + esc(t) + ': giao ' + b.g + ' · nhận ' + b.n + ' · báo cáo ' + b.b + ' · giữ ' + b.giu + ' · thu hồi ' + b.th; });
+  var con = list.filter(function (r) { return !r.giao_luc && !r.ket_qua; }).length;
+  baoQL_('📊 <b>Đợt chia lại data – ' + fmt(now).slice(6) + '</b>' + (han && now >= han ? ' (TỔNG KẾT)' : '') + '\n' + (dong.join('\n') || 'Chưa giao data nào.') + '\nCòn chờ giao: ' + con + ' data.');
+}
+
 /* ======================= TIN NHẮN & NÚT BẤM ======================= */
 function xuLyTinNhan_() {
   var off = Number(P().getProperty('OFFSET') || 0);
@@ -1016,6 +1157,7 @@ function lenh_(m) {
     }
     P().deleteProperty('LYDO_' + chat);
   }
+  if (c.charAt(0) !== '/' && P().getProperty('GHI_DOT_' + chat) && dotGhiChu_(chat, t)) return;
   /* Ghi chú nhu cầu: tin chữ ngay sau khi báo cáo, hoặc /ghi Mã nội dung */
   var choGhi = P().getProperty('GHI_' + chat);
   if (c === '/ghi' || (choGhi && c.charAt(0) !== '/')) {
@@ -1048,6 +1190,7 @@ function lenh_(m) {
 function bam_(q) {
   var chat = String(q.from.id), d = q.data || '', parts = d.split(':'), ok = '';
   function tl(t) { tg_('answerCallbackQuery', {callback_query_id: q.id, text: t || ''}); }
+  if (parts[0] === 'dn' || parts[0] === 'db') return bamDot_(q, parts, tl);
   if (parts[0] === 'dy' || parts[0] === 'tc') {
     if (chat !== String(quanLy_())) return tl('Chỉ quản lý được duyệt');
     var s = timSale_(parts[1]); if (!s) return tl('Không thấy');
