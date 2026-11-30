@@ -4,9 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="ladipage-rules" content="v2">
-<title>Sun Saphia Residence – Tour căn hộ</title>
-<meta name="description" content="Tham quan Sun Saphia Residence: flycam toà tháp ven biển, vào từng căn Studio, 1PN, 2PN và tiện ích.">
-<meta property="og:image" content="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/e115c342d26bd142ba1eada36f2182a6b57a58b3/landing/sun-saphia/tour/p/hero.jpg">
+<title>Bạn đã thấy căn hộ này từ bên trong chưa? – Sun Saphia Residence</title>
+<meta name="description" content="Chạm 1 lần để bay từ biển, qua sảnh, vào tận phòng ngủ căn Studio, 1PN+, 2PN Sun Saphia Đà Nẵng. Có căn nhìn thẳng ra biển.">
+<meta property="og:title" content="Bạn đã thấy căn hộ này từ bên trong chưa? 🌊">
+<meta property="og:description" content="Chạm 1 lần để bay từ biển vào tận phòng ngủ Sun Saphia. Đoán xem căn nào nhìn thẳng ra biển?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sun-saphia-residence.com/tour">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/edb185d23d7bb109c62fb23110986f33f567c48e/landing/sun-saphia/tour/p/og-tour.jpg">
 <!-- Google tag (gtag.js) – Google Ads AW-872503827 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-872503827"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","AW-872503827");/* Chuyển đổi "Sun Saphia – Gửi form": ghi khi khách gửi form hoặc để lại số trong khung chat (1 lần / số) */window.HHC_ADS_SEND_TO="AW-872503827/BtrxCMasq6QdEJO0haAD";/* Chuyển đổi "Bấm gọi": dán nhãn vào HHC_ADS_CALL_TO khi đã tạo trong Google Ads, ví dụ "AW-872503827/xxxx" */window.HHC_ADS_CALL_TO="";document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.HHC_ADS_CALL_TO&&window.gtag)gtag("event","conversion",{send_to:window.HHC_ADS_CALL_TO});},true);</script>
@@ -562,6 +568,10 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig
   fit();addEventListener("resize",fit);
   setInterval(()=>{if(!document.body.classList.contains("fit"))return;const v=vids[front];
     if(v&&v.readyState>=2){try{x.drawImage(v,0,0,96,54)}catch(e){}}},120);})();
+// Link mở thẳng: ?xem=studio | 1pn | 2pn | tienich | phoicanh
+addEventListener("load",()=>{const x=(new URLSearchParams(location.search).get("xem")||"").toLowerCase();
+  const m={studio:0,"1pn":1,"2pn":2};const go=()=>{if(x in m){tIdx=m[x];renderType();enterUnit()}else if(x==="tienich")goAmen(0);else if(x==="phoicanh")goPc(0)};
+  if(x)setTimeout(go,900)});
 renderType();
 // Chỉ tải ngầm video sau khi trang đã hiện xong, để màn hình đầu lên nhanh
 addEventListener("load",()=>setTimeout(()=>{preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},8000)},1200));
