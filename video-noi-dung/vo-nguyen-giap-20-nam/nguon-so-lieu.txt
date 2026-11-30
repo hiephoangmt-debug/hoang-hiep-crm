@@ -1,12 +1,10 @@
-NGUỒN SỐ LIỆU – video Võ Nguyên Giáp 20 năm
-1. Tuyến du lịch ven biển Sơn Trà – Điện Ngọc khởi công 2002, dài ~27 km, rộng 45 m (Người Quan Sát, CADN); vốn gần 400 tỷ đồng (Tuổi Trẻ, 8/5/2005 "Con đường 5 sao"); thông tuyến 29/3/2005 (Thanh Niên); nối Đà Nẵng – Cửa Đại 2007 (SGGP).
-2. Đặt tên Võ Nguyên Giáp: NQ 50/2013/NQ-HĐND, HĐND TP Đà Nẵng thông qua 12/12/2013; gắn biển 28/12/2013 (Tuổi Trẻ, Người Lao Động). Dài hơn 7,3 km (Tuổi Trẻ); ~8.090 m (Người Lao Động).
-3. Furama là khu nghỉ dưỡng duy nhất đạt chuẩn đón khách quốc tế khi đó (Tuổi Trẻ 2005).
-4. Ảnh vệ tinh trước/sau: Esri World Imagery Wayback, bản lưu 20/2/2014 (ngày chụp thực tế có thể sớm hơn) và bản 2026.
-5. Giá đất ở mặt tiền VNG theo bảng giá đất TP Đà Nẵng: NHC – PVĐ 98,8 tr/m² (đến 2024) → 220 tr/m² (2026); PVĐ – VVK 279,6 tr/m² (2026, cao nhất TP).
-6. Mặt đường hiện 4 làn xe (15 m); phương án nghiên cứu nâng lên 6 làn (21 m) – Sở GTVT Đà Nẵng, theo Dân trí 11/2020. Con số làn/bề rộng của dự án 2026 chưa công bố.
-7. 13/3/2026: Chủ tịch UBND TP cơ bản thống nhất hướng tuyến mở rộng trục Hoàng Sa – VNG – Trường Sa – Hội An; giao thiết kế cảnh quan, hầm/cầu đi bộ (Tuổi Trẻ).
-8. 7/10/2026: dự án mở rộng đường Võ Nguyên Giáp – Trường Sa – Lạc Long Quân, tổng mức dự kiến 2.633 tỷ đồng, vào cơ chế "luồng xanh" (Tuổi Trẻ).
-9. Hình dạng tuyến đường: © OpenStreetMap. Ảnh nền: Esri World Imagery. Flycam: clip do anh Hiệp cung cấp (đã cắt bỏ logo trên clip gốc).
-10. Nhạc nền: Summer Express (bản cũ theo yêu cầu – có bản quyền, Facebook có thể cảnh báo).
-Lưu ý: Hyatt Regency và Sheraton Grand nằm trên đường Trường Sa (cùng trục biển), không phải đường VNG.
+NGUỒN SỐ LIỆU – video Võ Nguyên Giáp 20 năm (ảnh chụp báo trong video: thư mục src/press)
+1. Tuyến du lịch ven biển Sơn Trà – Điện Ngọc: khởi công 2002, rộng 45 m (Người Quan Sát, CADN); vốn gần 400 tỷ đồng – Tuổi Trẻ 8/5/2005 "Con đường 5 sao"; thông tuyến 29/3/2005 (Thanh Niên); nối Đà Nẵng – Cửa Đại 2007 (SGGP). Trục Hoàng Sa – VNG – Trường Sa ~27 km.
+2. Đặt tên: HĐND TP thông qua 12/12/2013 (NQ 50/2013/NQ-HĐND); gắn biển tên 28/12/2013 – Tuổi Trẻ 28/12/2013 "Đà Nẵng gắn tên đường Đại tướng Võ Nguyên Giáp" (dài hơn 7,3 km, từ Nguyễn Huy Chương – Hoàng Sa đến Minh Mạng – Trường Sa).
+3. Furama là khu nghỉ dưỡng duy nhất đạt chuẩn quốc tế khi đó – Tuổi Trẻ 8/5/2005.
+4. Giá đất: năm 2020 giá đất ở đô thị cao nhất toàn TP 98,8 triệu/m² (bảng giá hiệu lực 5/5/2020) – Tuổi Trẻ 18/4/2020; từ 7/7/2025 đường VNG (đoạn Nguyễn Huy Chương – Phạm Văn Đồng) cao nhất 220 triệu/m² – Người Lao Động 9/7/2025; năm 2026 Đà Nẵng cũ giữ nguyên bảng giá hiện hành (QĐ 45) – Tuổi Trẻ 30/5/2026. (Đường đắt nhất TP là Bạch Đằng, hơn 340 triệu/m².)
+5. Mặt đường hiện 4 làn (15 m); phương án nghiên cứu 6 làn (21 m) – Sở GTVT Đà Nẵng, Dân trí 11/2020.
+6. 13/3/2026: Chủ tịch UBND TP cơ bản thống nhất hướng tuyến mở rộng Hoàng Sa – VNG – Trường Sa – Hội An; thiết kế cảnh quan, hầm/cầu đi bộ – Tuổi Trẻ 13/3/2026.
+7. 7/10/2026: dự án mở rộng VNG – Trường Sa – Lạc Long Quân, vốn dự kiến 2.633 tỷ đồng, vào cơ chế "luồng xanh" – Tuổi Trẻ 7/10/2026.
+8. Ảnh: chân dung Đại tướng – Wikimedia Commons (public domain); ảnh vệ tinh – Esri World Imagery & Esri Wayback; hình dạng tuyến – © OpenStreetMap; flycam do anh Hiệp cung cấp (đã cắt bỏ logo).
+9. Nhạc nền: Summer Express (bản cũ theo yêu cầu – có bản quyền).
