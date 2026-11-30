@@ -273,3 +273,4 @@
 | CHỜ | Sun | 01/12 | (bài web 30/11 16:30) Từ Sun Saphia đi chợ Hàn | sun-saphia-residence-di-cho-han (chờ) |
 | CHỜ | Sun | 01/12 | (bài web 30/11 18:30) Vui chơi buổi tối gần Sun Saphia | vui-choi-buoi-toi-gan-sun-saphia-residence (chờ) |
 | 30/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Vị trí Capital Square Đà Nẵng (hết CHỜ; 1 link bình luận, không tin phụ) | /vi-tri-capital-square-da-nang-ven-song-han/ |
+| 30/11/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP (không có tin mới → nội dung tự chọn): Giữ chỗ hay đặt cọc căn hộ mới (thẻ nền xanh tự làm; KHÔNG link) | /giu-cho-booking-can-ho-moi-da-nang-can-biet/ |
