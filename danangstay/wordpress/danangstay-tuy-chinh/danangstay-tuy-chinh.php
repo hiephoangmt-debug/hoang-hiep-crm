@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.16.8
+ * * Version: 3.17.2
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2783,3 +2783,65 @@ body .prose li,body main li,body .ds-rules li{text-align:justify!important;text-
 }
 </style>';
 }, 129);
+
+// ===== 50. Trang Chỗ ở: khối "Ở dài ngày" – căn hộ cho thuê & dự án sắp hoàn thiện (hiephoangmt.com) =====
+function dst_o_dai_ngay_html($l) {
+    $H = 'https://hiephoangmt.com/';
+    $U = 'https://danangstay.com.vn/wp-content/uploads/2026/11/';
+    $T = [
+        'vi' => ['Ở dài ngày', 'Thuê căn hộ theo tháng & dự án sắp hoàn thiện', 'Ở Đà Nẵng từ 1 tháng trở lên? Căn hộ full nội thất cạnh sông Hàn, cùng các dự án căn hộ đang hoàn thiện – phù hợp ở dài hạn, làm việc từ xa hoặc tìm mua để ở. Liên hệ để biết chi tiết, căn trống và giá mới nhất.', 'Căn hộ cho thuê theo tháng', 'Dự án căn hộ sắp hoàn thiện', 'Xem chi tiết', 'Liên hệ để biết chi tiết', 'Gọi', '/tháng'],
+        'en' => ['Long stays', 'Monthly apartments & projects nearing completion', 'Staying in Da Nang for a month or more? Fully furnished apartments by the Han River, plus apartment projects nearing completion – ideal for long stays, remote work or buying a home. Contact us for details, availability and latest prices.', 'Monthly rental apartments', 'Apartment projects nearing completion', 'View details', 'Contact us for details', 'Call', '/month'],
+        'ko' => ['장기 체류', '월세 아파트 & 완공 예정 프로젝트', '다낭에 한 달 이상 머무르시나요? 한강변 풀옵션 아파트와 완공을 앞둔 아파트 프로젝트를 소개합니다. 한 달 살기, 원격 근무, 실거주 구매에 적합합니다. 공실과 최신 가격은 문의해 주세요.', '월세 아파트', '완공 예정 아파트 프로젝트', '자세히 보기', '자세한 내용 문의', '전화', '/월'],
+    ];
+    $t = $T[$l] ?? $T['en'];
+    $rent = [
+        ['Sun Ponte Residence – Studio', '26–30 m² · full nội thất', 'từ 14 triệu', 'nha-dat/cho-thue-can-ho-sun-ponte-studio-full-noi-that/', 'ods-sunponte-studio.jpg'],
+        ['Sun Ponte Residence – 1PN+', '49 m² · full nội thất', '22–27 triệu', 'nha-dat/cho-thue-can-ho-sun-ponte-1pn-plus-49m2-full-noi-that/', 'ods-sunponte-1pn.jpg'],
+        ['Sun Ponte Residence – 2PN', '70–76 m² · view sông Hàn, cầu Rồng', '25–38 triệu', 'nha-dat/cho-thue-can-ho-sun-ponte-2pn-70-76m2-full-noi-that/', 'ods-sunponte-2pn.jpg'],
+    ];
+    $proj = [
+        ['Newtown Diamond', 'Ngũ Hành Sơn · gần biển', 'Bàn giao quý 3/2026 (dự kiến)', 'du-an/newtown-diamond-da-nang/', 'ods3-newtown-diamond.jpg'],
+        ['Sun Solar Residence', 'Lê Duẩn · bên sông Hàn', 'Nhận nhà dự kiến 28/04/2027', 'du-an/sun-solar-residence/', 'ods-sun-solar.jpg'],
+        ['The Poet Residence', 'Biển Mỹ Khê – Sơn Trà', 'Bàn giao dự kiến 2027', 'du-an/the-poet-residence-da-nang/', 'ods-the-poet.jpg'],
+        ['Sun Costa Residence', 'Cận biển Mỹ Khê', 'Bàn giao dự kiến 2027', 'du-an/sun-costa-residence/', 'ods3-sun-costa.jpg'],
+        ['FPT Plaza – FPT City', 'Ngũ Hành Sơn · ven sông Cổ Cò', 'Plaza 1–3 đã bàn giao, có sổ', 'du-an/fpt-city-da-nang/', 'ods-fpt-plaza.jpg'],
+    ];
+    $card = function ($c, $price) use ($H, $U, $t) {
+        return '<a class="dsl-card" href="' . esc_url($H . $c[3]) . '" target="_blank" rel="noopener"><span class="dsl-img"><img src="' . esc_url($U . $c[4]) . '" alt="' . esc_attr($c[0]) . '" loading="lazy"></span><span class="dsl-b"><strong>' . esc_html($c[0]) . '</strong><small>' . esc_html($c[1]) . '</small><em>' . esc_html($price ? $c[2] . $t[8] : $c[2]) . '</em><span class="dsl-go">' . esc_html($t[5]) . ' ↗</span></span></a>';
+    };
+    $o = '<section class="ds-longstay" id="o-dai-ngay" translate="no"><div class="wrap"><span class="kicker">' . esc_html($t[0]) . '</span><h2>' . esc_html($t[1]) . '</h2><p class="dsl-lede">' . esc_html($t[2]) . '</p>';
+    $o .= '<h3>' . esc_html($t[3]) . '</h3><div class="dsl-grid">';
+    foreach ($rent as $c) { $o .= $card($c, true); }
+    $o .= '</div><h3>' . esc_html($t[4]) . '</h3><div class="dsl-grid">';
+    foreach ($proj as $c) { $o .= $card($c, false); }
+    $o .= '</div><div class="dsl-cta"><span>' . esc_html($t[6]) . '</span><a class="ds-btn ds-btn--zalo" href="https://zalo.me/0909669325" target="_blank" rel="noopener">Zalo 0909 669 325</a><a class="ds-btn ds-btn--call" href="tel:0909669325">📞 ' . esc_html($t[7]) . '</a><a class="ds-btn ds-btn--wa" href="https://wa.me/84909669325" target="_blank" rel="noopener">WhatsApp</a></div></div></section>';
+    return $o;
+}
+add_filter('dst_html', function ($html) {
+    $uri = $_SERVER['REQUEST_URI'] ?? '';
+    if (!preg_match('#^/(?:[a-z]{2}/)?stays/?(\?|$)#', $uri) || strpos($html, 'class="ds-longstay"') !== false) { return $html; }
+    $l = function_exists('pll_current_language') ? pll_current_language() : 'en';
+    $sec = dst_o_dai_ngay_html($l);
+    $pos = strrpos($html, '<footer class="site-footer"');
+    if ($pos === false) { return $html; }
+    return substr($html, 0, $pos) . $sec . substr($html, $pos);
+}, 65);
+add_action('wp_head', function () {
+    echo '<style id="dst-longstay">
+.ds-longstay{padding:64px 0;background:#f4f7fb;font-family:var(--sans)}
+.ds-longstay>.wrap{width:min(1240px,calc(100% - 48px))!important;margin:0 auto!important}
+.ds-longstay .kicker{color:#e8590c;font:700 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.ds-longstay h2{margin:6px 0 10px}.ds-longstay h3{margin:28px 0 14px;font-size:20px}
+.dsl-lede{max-width:760px;color:var(--ink-2,#41557a);font-size:16.5px;line-height:1.6}
+.dsl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.dsl-card{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none!important;color:inherit;box-shadow:0 10px 26px -20px rgba(11,36,71,.5);transition:transform .2s}
+.dsl-card:hover{transform:translateY(-3px)}
+.dsl-img{display:block;aspect-ratio:4/3;overflow:hidden;background:#e7edf5}.dsl-img img{width:100%;height:100%;object-fit:cover;display:block}
+.dsl-b{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px}
+.dsl-b strong{font-size:16px;color:#0b2447}.dsl-b small{color:#6b7280;font-size:13px}.dsl-b em{font-style:normal;font-weight:700;color:#e8590c;font-size:14.5px}
+.dsl-go{margin-top:6px;font-size:13px;font-weight:600;color:#1f6fb5}
+.dsl-cta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:18px 20px;border-radius:14px;background:#0b2447;color:#fff}
+.dsl-cta span{font-weight:700;font-size:17px;margin-right:auto}
+@media (max-width:760px){.ds-longstay>.wrap{width:calc(100% - 32px)!important}.dsl-grid{grid-template-columns:1fr 1fr;gap:12px}.dsl-b{padding:10px 11px 12px}.dsl-b strong{font-size:14px}.dsl-b small{font-size:12px}.dsl-b em{font-size:13px}.dsl-cta span{width:100%;text-align:center!important;margin:0 0 6px}.dsl-cta{justify-content:center}.ds-longstay .kicker,.ds-longstay h2,.ds-longstay h3{text-align:center}}
+</style>';
+}, 130);
