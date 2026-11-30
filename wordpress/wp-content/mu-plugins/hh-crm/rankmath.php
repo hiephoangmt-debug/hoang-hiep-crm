@@ -26,10 +26,11 @@ function hh_rm_project_overrides() {
 			'kw_old' => array( 'Nobu Residences Đà Nẵng,Nobu Đà Nẵng,giá Nobu Residences Đà Nẵng' ),
 			'title' => 'Nobu Residences Đà Nẵng: Giá bán, tiến độ %s',
 		),
+		// GSC 30/11/2026: người tìm gõ "sun cora tower đà nẵng", "sun cora tower" (vị trí ~15) – thêm "Sun" vào tiêu đề, từ khoá.
 		'cora-tower' => array(
-			'kw'     => 'Cora Tower Đà Nẵng,Cora Tower,bảng giá Cora Tower',
-			'kw_old' => array( 'Cora Tower Đà Nẵng,Cora Tower,giá Cora Tower' ),
-			'title' => 'Cora Tower Đà Nẵng: Giá từ 2,42 tỷ, chính sách %s',
+			'kw'     => 'Cora Tower Đà Nẵng,Sun Cora Tower,Cora Tower,bảng giá Cora Tower',
+			'kw_old' => array( 'Cora Tower Đà Nẵng,Cora Tower,giá Cora Tower', 'Cora Tower Đà Nẵng,Cora Tower,bảng giá Cora Tower' ),
+			'title' => 'Sun Cora Tower Đà Nẵng: Giá từ 2,42 tỷ, chính sách %s',
 		),
 		'the-legend-da-nang' => array(
 			'kw'     => 'The Legend Đà Nẵng,The Legend City Đà Nẵng,bảng giá The Legend Đà Nẵng',
@@ -44,6 +45,11 @@ function hh_rm_project_overrides() {
 		'capital-square-toa-c3' => array(
 			'kw'    => 'Tòa C3 Capital Square,Capital Square 3,C3 Capital Square,bảng giá tòa C3 Capital Square',
 			'title' => 'Tòa C3 Capital Square 3 Đà Nẵng: Giá, chính sách %s',
+		),
+		// GSC 30/11/2026: "hudson place" vị trí ~10, 0 lượt bấm – tiêu đề cũ thiếu "Capital Square", "Đà Nẵng".
+		'capital-square-hudson-place-s4' => array(
+			'kw'    => 'Hudson Place S4,Hudson Place Đà Nẵng,bảng giá Hudson Place S4',
+			'title' => 'Hudson Place S4 Capital Square Đà Nẵng: Giá, CSBH %s',
 		),
 		// GSC 11/2026: "peninsula private", "peninsula private đà nẵng" vị trí ~34 – thêm giá từ vào tiêu đề để tăng tỉ lệ bấm.
 		'peninsula-private-da-nang' => array(

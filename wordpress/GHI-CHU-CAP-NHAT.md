@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.70** + plugin Hoàng Hiệp CRM **2.20.416**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.70** + plugin Hoàng Hiệp CRM **2.20.417**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.417 (giao diện 2.16.70)
+
+- SEO theo Search Console tuần 21 – 27/11: tiêu đề trang Cora Tower thêm "Sun Cora Tower" (người tìm gõ "sun cora tower đà nẵng"); trang Hudson Place S4 có tiêu đề, từ khoá riêng "Hudson Place S4 Capital Square Đà Nẵng" (đang ở vị trí ~10 nhưng chưa có lượt bấm). Tiêu đề tự cập nhật khi anh mở trang quản trị.
 
 ## Có gì mới – 2.20.416 (giao diện 2.16.70)
 
