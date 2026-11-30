@@ -254,12 +254,22 @@
 | 29/11/2026 | Casamia (blogId 8074284) | 19:30 | 3 loại sản phẩm Casamia – thẻ nền xanh + 3 ảnh (biệt thự ven kênh, phòng khách gia đình, nhà vườn phố đêm) | /du-an/casamia-balanca-hoi-an/ |
 | 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | 3 loại Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 3 loại Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 30/11 | (bài web 29/11 11:30) Sun Saphia ở phường Ngũ Hành Sơn | sun-saphia-residence-phuong-ngu-hanh-son (chờ) |
-| CHỜ | Sun | 30/11 | (bài web 29/11 13:30) Sun Saphia so với An Thượng | sun-saphia-residence-so-voi-an-thuong (chờ) |
-| CHỜ | Sun | 30/11 | (bài web 29/11 18:00) Từ Sun Saphia đi Mỹ Sơn | sun-saphia-residence-di-my-son (chờ) |
-| CHỜ | Sun | 30/11 | (bài web 29/11 20:30) Có nên mua S-Light Tower | co-nen-mua-s-light-tower (chờ) |
 | 29/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Triển vọng BĐS Đà Nẵng 10 năm tới (+2 tin ở bình luận) | /trien-vong-bat-dong-san-da-nang-10-nam-toi/ /thue-can-ho-masteri-rivera-danang/ /thue-can-ho-fpt-plaza-da-nang/ |
 | CHỜ | Sun | 30/11 | (bài web 29/11 08:15) Thuê căn hộ Sun Ponte Residence | thue-can-ho-sun-ponte-residence (chờ) |
-| CHỜ | Sun | 30/11 | (bài web 28/11 21:45) Nội thất studio Sun Saphia Modern Asian Luxury | noi-that-studio-sun-saphia-modern-asian-luxury (chờ) |
 | 29/11/2026 | Hoàng Hiệp | 14:05 | (phiên khác, Reel video) Thuế Mỹ 35% – BĐS Đà Nẵng ảnh hưởng ra sao | (Reel) |
 | CHỜ | Hoàng Hiệp | 30/11 | (bài web 29/11 15:30) Vị trí Capital Square Đà Nẵng – lượt 17:00 dừng vì trang đã đủ 2 bài (11:00 + Reel 14:05) | vi-tri-capital-square-da-nang-ven-song-han (chờ) |
+| 30/11/2026 | Sun | 09:00 | (bài web 29/11, hết CHỜ) Có nên mua S-Light Tower (1 ảnh – thẻ -fb của web) | /co-nen-mua-s-light-tower/ |
+| 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Có nên mua S-Light – bản ngắn, 1 ảnh | /co-nen-mua-s-light-tower/ |
+| 30/11/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Có nên mua S-Light – BỘ 3 ẢNH | /co-nen-mua-s-light-tower/ |
+| 30/11/2026 | Casamia (blogId 8074284) | 09:30 | Giá và chính sách Casamia (CSBH 9/9/2026) – thẻ nền xanh + 3 ảnh (bếp, phòng ăn view vườn, nhà vườn ven sông) | /du-an/casamia-balanca-hoi-an/ |
+| 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Giá Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 30/11/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Giá & chính sách Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| 30/11/2026 | Sun | 19:00 | (bài web 29/11, hết CHỜ) Sun Saphia so với An Thượng (1 ảnh nền xanh tự làm); bình luận kèm phường Ngũ Hành Sơn + đi Mỹ Sơn + nội thất studio | /sun-saphia-residence-so-voi-an-thuong/ /sun-saphia-residence-phuong-ngu-hanh-son/ /sun-saphia-residence-di-my-son/ /noi-that-studio-sun-saphia-modern-asian-luxury/ |
+| 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Sun Saphia so với An Thượng – bản ngắn, 1 ảnh | /sun-saphia-residence-so-voi-an-thuong/ |
+| 30/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Sun Saphia vs An Thượng – BỘ 3 ẢNH | /sun-saphia-residence-so-voi-an-thuong/ |
+| 30/11/2026 | Casamia (blogId 8074284) | 19:30 | Pháp lý Casamia – 4 bước kiểm tra trước khi cọc – thẻ nền xanh + 3 ảnh (xe điện cổng, góc đọc sách, đường chạy bộ) | /du-an/casamia-balanca-hoi-an/ |
+| 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Pháp lý Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 30/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Pháp lý Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| CHỜ | Sun | 01/12 | (bài web 30/11 11:30) Mua Sun Saphia đợt mở bán đầu | mua-sun-saphia-residence-dot-mo-ban-dau (chờ) |
+| CHỜ | Sun | 01/12 | (bài web 30/11 16:30) Từ Sun Saphia đi chợ Hàn | sun-saphia-residence-di-cho-han (chờ) |
+| CHỜ | Sun | 01/12 | (bài web 30/11 18:30) Vui chơi buổi tối gần Sun Saphia | vui-choi-buoi-toi-gan-sun-saphia-residence (chờ) |
