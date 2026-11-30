@@ -251,12 +251,13 @@ big('2,45 TRIỆU','giá phòng bình quân/đêm · quý I/2026 · +8,1%',w('s3
 src('Avison Young, Hội Khách sạn Đà Nẵng · 2026',w('s3','quý'),en('s3'));
 // s4 Sun Saphia
 title('NGAY GIỮA CỤM KHÁCH SẠN','Sun Saphia Residence',st('s4'),en('s4'));
-geo(POI.site,'<div class="chip" style="font-size:28px">Sun Saphia · góc VNG – Trường Sa – Nguyễn Đức Thuận</div>',st('s4')+1.2,en('s4'),0,-120);
-add('<div class="big2"><div class="bc" style="border-color:#F6C34A"><div class="k" style="color:#FFD45A">TỔNG</div><div class="v" style="color:#FFD45A">782</div><div class="d">căn hộ</div></div><div class="bc" style="border-color:#6FE3FF"><div class="k" style="color:#9FEFFF">STUDIO</div><div class="v" style="color:#9FEFFF">513</div><div class="d">căn · 30 m²</div></div><div class="bc" style="border-color:#7CF29A"><div class="k" style="color:#9DF5B5">RA BIỂN</div><div class="v" style="color:#9DF5B5">~400 m</div><div class="d">bãi Sơn Thủy</div></div></div>',{left:'50%',top:'480px',transform:X},w('s4','bảy'),en('s4'),'pop');
+geo(POI.site,'<div class="chip" style="font-size:28px">Sun Saphia · góc VNG – Trường Sa – Nguyễn Đức Thuận</div>',st('s4')+1.2,w('s4','xăn')-0.15,0,-120);
+add('<div class="big2"><div class="bc" style="border-color:#F6C34A"><div class="k" style="color:#FFD45A">TỔNG</div><div class="v" style="color:#FFD45A">782</div><div class="d">căn hộ</div></div><div class="bc" style="border-color:#6FE3FF"><div class="k" style="color:#9FEFFF">STUDIO</div><div class="v" style="color:#9FEFFF">513</div><div class="d">căn · 30 m²</div></div><div class="bc" style="border-color:#7CF29A"><div class="k" style="color:#9DF5B5">RA BIỂN</div><div class="v" style="color:#9DF5B5">~400 m</div><div class="d">bãi Sơn Thủy</div></div></div>',{left:'50%',top:'1265px',transform:X},w('s4','bảy'),en('s4'),'pop');
 src('Sun Property, đại lý phân phối · 2026',st('s4')+1,en('s4'));
 // s5 rent comparison
 title('CHO THUÊ ĐƯỢC BAO NHIÊU?','Giá thuê căn hộ gần biển',st('s5'),en('s5'));
-add('<div class="big2"><div class="bc" style="border-color:#6FE3FF;width:470px"><div class="k" style="color:#9FEFFF">THEO THÁNG</div><div class="v" style="color:#9FEFFF">8 – 15 tr</div><div class="d">studio, căn hộ gần biển</div></div><div class="bc" style="border-color:#F6C34A;width:470px"><div class="k" style="color:#FFD45A">THEO ĐÊM</div><div class="v" style="color:#FFD45A">3 – 5 tr</div><div class="d">căn hộ khách sạn có thương hiệu</div></div></div>',{left:'50%',top:'560px',transform:X},w('s5','căn'),en('s5'),'pop');
+add('<div class="bc" style="border-color:#6FE3FF;width:470px"><div class="k" style="color:#9FEFFF">THEO THÁNG</div><div class="v" style="color:#9FEFFF">8 – 15 tr</div><div class="d">studio, căn hộ gần biển</div></div>',{left:'50px',top:'1265px'},w('s5','tháng'),en('s5'),'pop');
+add('<div class="bc" style="border-color:#F6C34A;width:470px"><div class="k" style="color:#FFD45A">THEO ĐÊM</div><div class="v" style="color:#FFD45A">3 – 5 tr</div><div class="d">căn hộ khách sạn có thương hiệu</div></div>',{left:'560px',top:'1265px'},w('s5','đêm'),en('s5'),'pop');
 src('Tin cho thuê Monarchy, Rongbay, The Soleil · 2025–2026',st('s5')+.4,en('s5'));
 // s6 calculation
 title('THỬ TÍNH 1 STUDIO','Ví dụ minh họa',st('s6'),en('s6'));
@@ -278,13 +279,28 @@ src('Bảng giá đất TP Đà Nẵng (UBND TP) · giai đoạn đến 2024 và
 add('<div class="h1" style="font-size:50px">Nếu là bạn, cho thuê</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s8'),TOTAL,'up');
 add('<div class="gold" style="font-size:96px">THEO ĐÊM<br>hay THEO THÁNG?</div>',{left:'50%',top:'410px',transform:X,width:'1040px'},w('s8','theo'),TOTAL);
 add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'720px',transform:X},w('s8','bình'),TOTAL);
-add('<img src="sig/tatiland_logo.png" style="width:250px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.9)) drop-shadow(0 0 2px rgba(0,0,0,.8))">',{right:'40px',top:'64px'},0,st('s8')-.3,'fade');
+add('<div style="background:rgba(255,255,255,.95);padding:10px 16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.45)"><img src="sig/tatiland_logo.png" style="width:220px;display:block"></div>',{right:'36px',top:'56px'},0,st('s8')-.3,'fade');
 add('<div style="background:rgba(255,255,255,.94);padding:26px 40px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.55)"><img src="sig/tatiland_logo.png" style="width:560px;display:block"></div>',{left:'50%',top:'880px',transform:X},st('s8')+.2,TOTAL,'pop');
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;
 const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const FLY=window.FLY, flyImg={};
+const PH=[{s:'ext_2_2',m:'full',t0:w('s4','xăn')-0.3,t1:w('s4','trong')+0.15,lab:'Phối cảnh Sun Saphia Residence'},
+ {s:'view_t15',m:'band',t0:w('s4','trong')-0.2,t1:en('s4')+0.15,lab:'Phối cảnh phòng tầng 15 · view thành phố – biển'},
+ {s:'stu_005',m:'band',t0:st('s5')-0.15,t1:w('s5','căn',1)+0.1,lab:'Phối cảnh nội thất studio'},
+ {s:'sanh_01',m:'band',t0:w('s5','căn',1)-0.25,t1:en('s5')+0.2,lab:'Phối cảnh sảnh Sun Saphia'}];
+PH.forEach(p=>{const im=new Image();im.src='img/saphia/'+p.s+'.jpg';p.im=im;p.ok=new Promise(r=>{im.onload=()=>r(1);im.onerror=()=>r(0)});});
+const phLab=document.createElement('div');phLab.className='chip';phLab.style.cssText='position:absolute;left:28px;font-size:22px;padding:6px 14px;border-width:1px;opacity:0';
+function cover(ctx,im,x,y,W,H,z,px,py){const s=Math.max(W/im.naturalWidth,H/im.naturalHeight)*z;const w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.drawImage(im,x+(W-w)/2+px*(w-W)/2,y+(H-h)/2+py*(h-H)/2,w,h);}
+function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)continue;const a=Math.max(0,Math.min(1,(t-p.t0)/.35,(p.t1-t)/.35));if(a<=0||!p.im.naturalWidth)continue;
+  const u=(t-p.t0)/(p.t1-p.t0);mc.save();mc.globalAlpha=a;
+  if(p.m==='full'){cover(mc,p.im,0,0,1080,1920,1.04+0.08*u,0,-0.4+0.5*u);}
+  else{mc.filter='blur(28px) brightness(.45) saturate(1.1)';cover(mc,p.im,-60,-60,1200,2040,1.0,0,0);mc.filter='none';
+    const Y=420,Hh=820;mc.save();mc.beginPath();mc.rect(0,Y,1080,Hh);mc.clip();cover(mc,p.im,0,Y,1080,Hh,1.02+0.08*u,-0.3+0.6*u,0);mc.restore();
+    const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}
+  mc.restore();if(a>A){A=a;top=p;}}
+  if(top){phLab.textContent=top.lab;phLab.style.top=(top.m==='full'?1180:1185)+'px';phLab.style.opacity=A;}else phLab.style.opacity=0;return A;}
 function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if(!seg)return null;
   const prevAdj=FLY.some(f=>f!==seg&&f.t1>=seg.t0-0.01&&f.t0<seg.t0), nextAdj=FLY.some(f=>f!==seg&&f.t0<=seg.t1+0.01&&f.t0>seg.t0);
   let a=1; if(!prevAdj)a=Math.min(a,(t-seg.t0)/0.3); if(!nextAdj)a=Math.min(a,(seg.t1-t)/0.3);
@@ -292,13 +308,15 @@ function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if
 async function getFly(seg,t){const i=Math.min(seg.n,Math.max(1,Math.floor((t-seg.t0)/(seg.t1-seg.t0)*seg.n)+1));const k=seg.id+'/'+String(i).padStart(5,'0');
   if(!flyImg[k]){const im=new Image();im.src='fly/'+k+'.jpg';flyImg[k]=new Promise(r=>{im.onload=()=>r(im);im.onerror=()=>r(null)});}
   const im=await flyImg[k]; delete flyImg[k]; return im;}
-const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Flycam biển Mỹ Khê · Thông tin tham khảo, không phải khuyến nghị đầu tư';
+const srcEl=document.getElementById('src'), SRC_MAP=srcEl.innerHTML, SRC_FLY='Flycam: Võ Nguyên Giáp – biển Mỹ Khê · Thông tin tham khảo, không phải khuyến nghị đầu tư';
 window.render=async function(t){ T_NOW=t;
   C=cam(t); const F=flyAt(t);
   if(!F||F.a<1){await drawMap(); drawVec(t); applyDim();} else {vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920);}
   if(F&&F.a>0){const im=await getFly(F.seg,t); if(im){mc.save();mc.globalAlpha=F.a;mc.drawImage(im,0,0,1080,1920);mc.globalCompositeOperation='soft-light';mc.fillStyle='rgba(20,60,150,.45)';mc.fillRect(0,0,1080,1920);mc.restore();}
     document.getElementById('vec').style.opacity=1-F.a;} else document.getElementById('vec').style.opacity=1;
-  srcEl.innerHTML=(F&&F.a>0.5)?SRC_FLY:SRC_MAP;
+  await Promise.all(PH.map(p=>p.ok)); const PA=drawPhotos(t); if(!phLab.parentNode)ui.insertBefore(phLab,ui.firstChild);
+  if(PA>0) document.getElementById('vec').style.opacity=Math.min(+document.getElementById('vec').style.opacity||1,1-PA);
+  srcEl.innerHTML=(F&&F.a>0.5)?SRC_FLY:(PA>0.5?'Ảnh phối cảnh dự án Sun Saphia Residence · Thông tin tham khảo, không phải khuyến nghị đầu tư':SRC_MAP);
   for(const e of els){const n=e.n;if(t<e.t0||t>=e.t1){n.style.opacity=0;continue;}
     const p=t-e.t0,fo=Math.min(1,(e.t1-t)/.25);let op=1,tf='';
     if(e.anim==='pop'){const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.6+.4*k})`;}
