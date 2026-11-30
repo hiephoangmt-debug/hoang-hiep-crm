@@ -287,14 +287,18 @@ body.hero .secs{opacity:0;pointer-events:none}
   body:not(.hero) #home .hl,#back .bl{display:none}
   #back::after{content:" Quay lại"}
 }
+.fstip{position:fixed;z-index:9;left:16px;right:16px;top:calc(env(safe-area-inset-top,0px) + 100px);border-radius:16px;padding:12px 40px 12px 14px;display:grid;gap:6px;color:#fff;font:500 13px var(--body)}
+.fstip[hidden]{display:none}.fstip small{color:var(--muted)}.fstip .pill{justify-self:start}
+.fstip .x{position:absolute;right:8px;top:8px;background:none;border:0;color:#fff;font-size:16px;cursor:pointer;padding:6px}
+.stage video::-webkit-media-controls{display:none!important}.stage video::-webkit-media-controls-start-playback-button{display:none!important}
 </style>
 </head>
 <body class="hero">
 
 <div class="stage" id="stage">
   <canvas id="bgfill" width="96" height="54" aria-hidden="true"></canvas>
-  <video id="vA" muted playsinline preload="auto"></video>
-  <video id="vB" muted playsinline preload="auto"></video>
+  <video id="vA" muted playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video>
+  <video id="vB" muted playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny" preload="auto"></video>
   <div class="amb" aria-hidden="true"><div class="rays"></div><canvas id="dust"></canvas></div>
   <div class="shade"></div>
 </div>
@@ -346,6 +350,7 @@ body.hero .secs{opacity:0;pointer-events:none}
   <a class="zl" href="https://zalo.me/0904567009" target="_blank" rel="noopener" data-c="zalo" aria-label="Nhắn Zalo 0904 567 009">Zalo<span class="tip">Zalo 0904 567 009</span></a>
   <a class="tl" href="tel:0904567009" data-c="call" aria-label="Gọi 0904 567 009"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span class="tip">Gọi 0904 567 009</span></a>
 </div>
+<div class="fstip glass" id="fsTip" hidden><b>Xem 3D mượt hơn trên Safari/Chrome</b><small>Bấm ••• góc phải → "Mở bằng trình duyệt"</small><button type="button" class="pill blue">Chép link</button><button type="button" class="x" aria-label="Đóng">✕</button></div>
 <button class="pill glass skip" id="skip" type="button">Bỏ qua ⏭</button>
 <button class="mini glass" id="mini" type="button" aria-label="Phóng to mặt bằng căn"><span class="mk"><span>Mặt bằng</span><span>⤢</span></span><span class="pl"><img id="miniImg" alt="Mặt bằng căn"><span class="you" id="miniYou"></span></span><b id="miniRoom"></b></button>
 <div class="planbig" id="planbig" hidden><div class="box"><img id="bigImg" alt="Mặt bằng căn"><span class="you" id="bigYou"></span><p>Bạn đang ở: <span id="bigRoom"></span> · Hình ảnh minh hoạ</p></div></div>
@@ -722,6 +727,18 @@ setTimeout(()=>$("intro").classList.add("gone"),reduce?0:1400);
   window.hhcLead = lead;
 })();
 
+
+// iPhone trong Zalo/Facebook đôi khi bật trình phát toàn màn hình → che trang. Thoát ngay, phát tiếp trong trang;
+// nếu app không cho phát trong trang thì gợi ý mở bằng Safari.
+(function(){let n=0;const tip=document.getElementById("fsTip");
+  document.querySelectorAll(".stage video").forEach(v=>{v.controls=false;
+    v.addEventListener("webkitbeginfullscreen",()=>{n++;setTimeout(()=>{try{v.webkitExitFullscreen()}catch(e){}},30);if(n>=2&&tip)tip.hidden=false});
+    v.addEventListener("webkitendfullscreen",()=>{setTimeout(()=>{if(v.classList.contains("on")&&v.paused)v.play().catch(()=>{})},60)});
+    v.addEventListener("contextmenu",e=>e.preventDefault())});
+  if(tip){tip.querySelector("button").onclick=()=>{const u=location.href;
+      try{navigator.clipboard.writeText(u);tip.querySelector("small").textContent="Đã chép link – mở Safari và dán vào ô địa chỉ"}catch(e){}};
+    tip.querySelector(".x").onclick=()=>tip.hidden=true}
+})();
 </script>
 </body>
 </html>
