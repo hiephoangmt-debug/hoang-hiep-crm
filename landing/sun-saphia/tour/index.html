@@ -119,7 +119,7 @@ body.hero #home{display:inline-flex}.top .r{justify-self:end}
 .dock .pill{flex:none}
 .dock .pill[aria-pressed="true"]{background:linear-gradient(90deg,var(--blue),var(--blue2));border-color:var(--blue2);color:#fff;font-weight:600}
 .busy .hs,.busy .picker .pill,.busy .arrow{pointer-events:none}
-.mini{position:fixed;z-index:6;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);width:190px;border-radius:16px;padding:8px;display:grid;gap:6px;cursor:zoom-in;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;pointer-events:none;color:#fff;font:500 11px var(--body);text-align:left}
+.mini{position:fixed;z-index:6;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 74px);width:150px;border-radius:16px;padding:8px;display:grid;gap:6px;cursor:zoom-in;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;pointer-events:none;color:#fff;font:500 11px var(--body);text-align:left}
 .mini.on{opacity:1;transform:none;pointer-events:auto}
 .mini .mk{display:flex;justify-content:space-between;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .mini .pl{position:relative;border-radius:10px;overflow:hidden;background:#fff}
@@ -244,6 +244,20 @@ body.hero .heroP{opacity:1}
   .badge b{font-size:21px}
 }
 @media (max-width:380px){.top{gap:6px}.top .pill{padding:7px 9px;font-size:11px}.logo b{font-size:13px;letter-spacing:.22em}#register .full{display:none}}
+/* Bố cục điện thoại: nút liên hệ và Bỏ qua bám ngay trên hàng nút, không đè nội dung giữa màn hình */
+@media (max-width:640px){
+  .top .logo{display:none}
+  .top{grid-template-columns:1fr auto}
+  .fab,body.hero .fab,.unitview .fab{top:auto!important;transform:none!important;bottom:calc(var(--dkh,62px) + 14px)!important}
+  body.hero .fab{bottom:calc(var(--pkh,300px) + 28px)!important}
+  .skip{right:auto!important;left:max(16px,env(safe-area-inset-left,0px))}
+  /* gọn: bỏ phần lặp lại trên điện thoại */
+  #badge,.hs,body.hero .ebr{display:none!important}
+  .fab a{width:42px;height:42px}.fab .zl{font-size:11px}.fab svg{width:20px;height:20px}.fab{gap:8px}
+  .mini{width:96px;padding:5px;gap:3px}.mini img{max-height:120px}.mini .mk{display:none}.mini b{font-size:11px}
+  #hpimg{top:calc(env(safe-area-inset-top,0px) + 58px)!important;height:calc(100% - env(safe-area-inset-top,0px) - 58px)!important;object-position:50% 0!important}
+}
+body:not(.hero) #hptext{display:none!important}
 @media (prefers-reduced-motion:reduce){.rays{animation:none}#dust{display:none}.hs .dot{animation:none}.stage video{transition:none}}
 </style>
 </head>
