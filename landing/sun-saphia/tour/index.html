@@ -64,7 +64,10 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 
 .top{position:fixed;z-index:5;top:0;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;
   padding-top:calc(env(safe-area-inset-top,0px) + 16px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.top .l{justify-self:start}.top .r{justify-self:end}
+.top .l{justify-self:start}
+.logo{color:#fff;text-decoration:none}
+#home{display:none;text-decoration:none}
+body.hero #home{display:inline-flex}.top .r{justify-self:end}
 .logo{text-align:center;line-height:1;letter-spacing:.32em;text-transform:uppercase}
 .logo b{display:block;font:600 20px var(--display);letter-spacing:.34em}
 .logo small{display:block;font:500 9px var(--body);letter-spacing:.42em;color:var(--muted);margin-top:5px}
@@ -268,8 +271,8 @@ body.hero .heroP{opacity:1}
 </div>
 
 <header class="top">
-  <div class="l"><button class="pill glass" id="back" type="button" hidden>← Về toà tháp</button></div>
-  <div class="logo"><b>Sun Saphia</b><small>Residence</small></div>
+  <div class="l"><a class="pill glass" id="home" href="https://www.sun-saphia-residence.com">← Trang chủ</a><button class="pill glass" id="back" type="button" hidden>← Về toà tháp</button></div>
+  <a class="logo" href="https://www.sun-saphia-residence.com" aria-label="Về trang chủ Sun Saphia Residence"><b>Sun Saphia</b><small>Residence</small></a>
   <div class="r"><button class="pill blue" id="register" type="button"><span>Nhận<span class="full"> bảng</span> giá</span></button></div>
 </header>
 
