@@ -7,5 +7,5 @@ S = {
 's5': ['Căn hộ,', ('xờ tiu đi ô', 'studio'), 'gần biển hiện cho thuê theo tháng khoảng', ('tám đến mười lăm triệu.', '8 – 15 triệu.'), 'Căn hộ khách sạn có thương hiệu cho thuê theo đêm khoảng', ('ba đến năm triệu.', '3 – 5 triệu.')],
 's6': ['Thử tính một căn', ('xờ tiu đi ô', 'studio'), 'cho thuê', ('một triệu hai một đêm,', '1,2 triệu/đêm,'), 'lấp đầy', ('sáu mươi lăm phần trăm.', '65%.'), 'Doanh thu khoảng', ('hai mươi ba triệu một tháng,', '23 triệu/tháng,'), 'trừ chi phí vận hành còn khoảng', ('mười lăm triệu.', '15 triệu.')],
 's7': ['Còn đất thì sao? Bảng giá đất nhà nước mặt tiền Võ Nguyên Giáp, đoạn Nguyễn Huy Chương đến Phạm Văn Đồng, tăng từ', ('chín mươi tám phẩy tám triệu', '98,8 triệu'), 'lên', ('hai trăm hai mươi triệu một mét vuông.', '220 triệu/m².'), 'Đoạn đắt nhất đã lên', ('hai trăm bảy mươi chín phẩy sáu triệu,', '279,6 triệu,'), 'cao nhất Đà Nẵng. Đất sát biển chỉ có một, và ngày càng đắt.'],
-'s8': ['Nếu là bạn, bạn sẽ cho thuê theo đêm hay theo tháng? Bình luận cho mình biết nhé.'],
+'s8': ['Nếu sở hữu một căn', ('xờ tiu đi ô Xăn Sa phi a', 'studio Sun Saphia'), 'cách biển', ('bốn trăm mét,', '400 mét,'), 'bạn sẽ cho thuê theo đêm hay theo tháng? Bình luận cho mình biết nhé.'],
 }

@@ -113,7 +113,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=89.47; window.TOTAL=TOTAL;
+const TOTAL=92.31; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -276,11 +276,12 @@ add('<div class="tag" style="font-size:54px;background:linear-gradient(180deg,#F
 add('<div class="tag" style="font-size:42px">ĐẤT SÁT BIỂN CHỈ CÓ MỘT</div>',{left:'50%',top:'1290px',transform:X},w('s7','đất',2),en('s7'),'pop');
 src('Bảng giá đất TP Đà Nẵng (UBND TP) · giai đoạn đến 2024 và năm 2026',st('s7')+.4,en('s7'));
 // s8 CTA
-add('<div class="h1" style="font-size:50px">Nếu là bạn, cho thuê</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s8'),TOTAL,'up');
-add('<div class="gold" style="font-size:96px">THEO ĐÊM<br>hay THEO THÁNG?</div>',{left:'50%',top:'410px',transform:X,width:'1040px'},w('s8','theo'),TOTAL);
-add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'720px',transform:X},w('s8','bình'),TOTAL);
+add('<div class="tag" style="font-size:34px">STUDIO SUN SAPHIA · ~400 M RA BIỂN</div>',{left:'50%',top:'240px',transform:X},st('s8')+.1,TOTAL,'pop');
+add('<div class="h1" style="font-size:50px">Nếu sở hữu, bạn sẽ cho thuê</div>',{left:'50%',top:'320px',transform:X,width:'1040px'},w('s8','bạn')-.3,TOTAL,'up');
+add('<div class="gold" style="font-size:96px">THEO ĐÊM<br>hay THEO THÁNG?</div>',{left:'50%',top:'430px',transform:X,width:'1040px'},w('s8','theo'),TOTAL);
+add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'740px',transform:X},w('s8','bình'),TOTAL);
 add('<div style="background:rgba(255,255,255,.95);padding:10px 16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.45)"><img src="sig/tatiland_logo.png" style="width:220px;display:block"></div>',{right:'36px',top:'56px'},0,st('s8')-.3,'fade');
-add('<div style="background:rgba(255,255,255,.94);padding:26px 40px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.55)"><img src="sig/tatiland_logo.png" style="width:560px;display:block"></div>',{left:'50%',top:'880px',transform:X},st('s8')+.2,TOTAL,'pop');
+add('<div style="background:rgba(255,255,255,.94);padding:26px 40px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.55)"><img src="sig/tatiland_logo.png" style="width:560px;display:block"></div>',{left:'50%',top:'1250px',transform:X},st('s8')+.2,TOTAL,'pop');
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;
@@ -289,13 +290,15 @@ const FLY=window.FLY, flyImg={};
 const PH=[{s:'ext_2_2',m:'full',t0:w('s4','xăn')-0.3,t1:w('s4','trong')+0.15,lab:'Phối cảnh Sun Saphia Residence'},
  {s:'view_t15',m:'band',t0:w('s4','trong')-0.2,t1:en('s4')+0.15,lab:'Phối cảnh phòng tầng 15 · view thành phố – biển'},
  {s:'stu_005',m:'band',t0:st('s5')-0.15,t1:w('s5','căn',1)+0.1,lab:'Phối cảnh nội thất studio'},
- {s:'sanh_01',m:'band',t0:w('s5','căn',1)-0.25,t1:en('s5')+0.2,lab:'Phối cảnh sảnh Sun Saphia'}];
+ {s:'sanh_01',m:'band',t0:w('s5','căn',1)-0.25,t1:en('s5')+0.2,lab:'Phối cảnh sảnh Sun Saphia'},
+ {s:'ext_1_8',m:'full',px:-0.23,t0:st('s8')-0.35,t1:w('s8','bạn')+0.2,lab:'Phối cảnh Sun Saphia Residence · ~400 m ra biển'},
+ {s:'ext_12_4k',m:'full',px:-0.09,t0:w('s8','bạn')-0.2,t1:TOTAL+0.5,lab:'Phối cảnh Sun Saphia Residence · ~400 m ra biển'}];
 PH.forEach(p=>{const im=new Image();im.src='img/saphia/'+p.s+'.jpg';p.im=im;p.ok=new Promise(r=>{im.onload=()=>r(1);im.onerror=()=>r(0)});});
 const phLab=document.createElement('div');phLab.className='chip';phLab.style.cssText='position:absolute;left:28px;font-size:22px;padding:6px 14px;border-width:1px;opacity:0';
 function cover(ctx,im,x,y,W,H,z,px,py){const s=Math.max(W/im.naturalWidth,H/im.naturalHeight)*z;const w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.drawImage(im,x+(W-w)/2+px*(w-W)/2,y+(H-h)/2+py*(h-H)/2,w,h);}
 function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)continue;const a=Math.max(0,Math.min(1,(t-p.t0)/.35,(p.t1-t)/.35));if(a<=0||!p.im.naturalWidth)continue;
   const u=(t-p.t0)/(p.t1-p.t0);mc.save();mc.globalAlpha=a;
-  if(p.m==='full'){cover(mc,p.im,0,0,1080,1920,1.04+0.08*u,0,-0.4+0.5*u);}
+  if(p.m==='full'){cover(mc,p.im,0,0,1080,1920,1.04+0.08*u,p.px||0,-0.4+0.5*u);}
   else{mc.filter='blur(28px) brightness(.45) saturate(1.1)';cover(mc,p.im,-60,-60,1200,2040,1.0,0,0);mc.filter='none';
     const Y=420,Hh=820;mc.save();mc.beginPath();mc.rect(0,Y,1080,Hh);mc.clip();cover(mc,p.im,0,Y,1080,Hh,1.02+0.08*u,-0.3+0.6*u,0);mc.restore();
     const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}

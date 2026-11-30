@@ -1810,98 +1810,173 @@
  },
  {
   "id": "s8",
-  "text": "Nếu là bạn, bạn sẽ cho thuê theo đêm hay theo tháng? Bình luận cho mình biết nhé.",
+  "text": "Nếu sở hữu một căn xờ tiu đi ô Xăn Sa phi a cách biển bốn trăm mét, bạn sẽ cho thuê theo đêm hay theo tháng? Bình luận cho mình biết nhé.",
   "start": 83.736,
-  "dur": 4.83265306122449,
+  "dur": 7.575510204081633,
   "words": [
    {
-    "end": 0.28,
-    "start": 0.18,
+    "end": 0.32,
+    "start": 0.2,
     "word": "Nếu"
    },
    {
-    "end": 0.44,
-    "start": 0.32,
-    "word": "là"
+    "end": 0.52,
+    "start": 0.4,
+    "word": "sở"
    },
    {
-    "end": 0.66,
-    "start": 0.5,
-    "word": "bạn,"
+    "end": 0.74,
+    "start": 0.56,
+    "word": "hữu"
    },
    {
-    "end": 1.18,
-    "start": 1.04,
+    "end": 0.92,
+    "start": 0.8,
+    "word": "một"
+   },
+   {
+    "end": 1.08,
+    "start": 0.96,
+    "word": "căn"
+   },
+   {
+    "end": 1.28,
+    "start": 1.14,
+    "word": "xờ"
+   },
+   {
+    "end": 1.5,
+    "start": 1.36,
+    "word": "tiu"
+   },
+   {
+    "end": 1.66,
+    "start": 1.54,
+    "word": "đi"
+   },
+   {
+    "end": 1.8,
+    "start": 1.72,
+    "word": "ô"
+   },
+   {
+    "end": 1.98,
+    "start": 1.86,
+    "word": "Xăn"
+   },
+   {
+    "end": 2.22,
+    "start": 2.06,
+    "word": "Sa"
+   },
+   {
+    "end": 2.44,
+    "start": 2.3,
+    "word": "phi"
+   },
+   {
+    "end": 2.6,
+    "start": 2.5,
+    "word": "a"
+   },
+   {
+    "end": 2.8,
+    "start": 2.68,
+    "word": "cách"
+   },
+   {
+    "end": 3.02,
+    "start": 2.84,
+    "word": "biển"
+   },
+   {
+    "end": 3.22,
+    "start": 3.08,
+    "word": "bốn"
+   },
+   {
+    "end": 3.42,
+    "start": 3.28,
+    "word": "trăm"
+   },
+   {
+    "end": 3.66,
+    "start": 3.48,
+    "word": "mét,"
+   },
+   {
+    "end": 4.26,
+    "start": 4.1,
     "word": "bạn"
    },
    {
-    "end": 1.34,
-    "start": 1.24,
+    "end": 4.42,
+    "start": 4.32,
     "word": "sẽ"
    },
    {
-    "end": 1.48,
-    "start": 1.38,
+    "end": 4.58,
+    "start": 4.46,
     "word": "cho"
    },
    {
-    "end": 1.74,
-    "start": 1.54,
+    "end": 4.8,
+    "start": 4.64,
     "word": "thuê"
    },
    {
-    "end": 1.92,
-    "start": 1.78,
+    "end": 4.98,
+    "start": 4.84,
     "word": "theo"
    },
    {
-    "end": 2.12,
-    "start": 1.96,
+    "end": 5.2,
+    "start": 5.04,
     "word": "đêm"
    },
    {
-    "end": 2.3,
-    "start": 2.18,
+    "end": 5.36,
+    "start": 5.26,
     "word": "hay"
    },
    {
-    "end": 2.48,
-    "start": 2.36,
+    "end": 5.52,
+    "start": 5.42,
     "word": "theo"
    },
    {
-    "end": 2.78,
-    "start": 2.54,
+    "end": 5.84,
+    "start": 5.58,
     "word": "tháng?"
    },
    {
-    "end": 3.64,
-    "start": 3.52,
+    "end": 6.42,
+    "start": 6.3,
     "word": "Bình"
    },
    {
-    "end": 3.84,
-    "start": 3.68,
+    "end": 6.6,
+    "start": 6.46,
     "word": "luận"
    },
    {
-    "end": 4.0,
-    "start": 3.88,
+    "end": 6.76,
+    "start": 6.64,
     "word": "cho"
    },
    {
-    "end": 4.16,
-    "start": 4.04,
+    "end": 6.92,
+    "start": 6.8,
     "word": "mình"
    },
    {
-    "end": 4.32,
-    "start": 4.18,
+    "end": 7.1,
+    "start": 6.96,
     "word": "biết"
    },
    {
-    "end": 4.54,
-    "start": 4.36,
+    "end": 7.3,
+    "start": 7.14,
     "word": "nhé."
    }
   ]
