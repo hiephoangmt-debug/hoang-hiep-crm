@@ -1,1598 +1,2153 @@
 [
  {
   "id": "s0",
-  "text": "Con đường biển đắt nhất Đà Nẵng, hơn hai mươi năm trước chỉ là bãi cát và xóm chài. Giờ nó đã bắt đầu chật.",
+  "text": "Hơn hai mươi năm trước, đây chỉ là bãi cát và xóm chài. Hôm nay, nó là con đường biển có giá đất cao bậc nhất Đà Nẵng. Và nó đang chật.",
   "start": 0.4,
-  "dur": 6.321633,
+  "dur": 8.803265,
   "words": [
    {
-    "word": "Con",
-    "start": 0.16,
+    "word": "Hơn",
+    "start": 0.18,
     "end": 0.3
    },
    {
-    "word": "đường",
-    "start": 0.36,
-    "end": 0.54
-   },
-   {
-    "word": "biển",
-    "start": 0.58,
-    "end": 0.74
-   },
-   {
-    "word": "đắt",
-    "start": 0.78,
-    "end": 0.88
-   },
-   {
-    "word": "nhất",
-    "start": 0.92,
-    "end": 1.08
-   },
-   {
-    "word": "Đà",
-    "start": 1.12,
-    "end": 1.2
-   },
-   {
-    "word": "Nẵng,",
-    "start": 1.26,
-    "end": 1.44
-   },
-   {
-    "word": "hơn",
-    "start": 1.86,
-    "end": 2.0
-   },
-   {
     "word": "hai",
-    "start": 2.04,
-    "end": 2.18
+    "start": 0.34,
+    "end": 0.46
    },
    {
     "word": "mươi",
-    "start": 2.24,
-    "end": 2.36
+    "start": 0.52,
+    "end": 0.64
    },
    {
     "word": "năm",
-    "start": 2.4,
-    "end": 2.52
+    "start": 0.68,
+    "end": 0.78
    },
    {
-    "word": "trước",
-    "start": 2.56,
-    "end": 2.76
+    "word": "trước,",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "word": "đây",
+    "start": 1.32,
+    "end": 1.44
    },
    {
     "word": "chỉ",
-    "start": 2.8,
-    "end": 2.92
+    "start": 1.5,
+    "end": 1.62
    },
    {
     "word": "là",
-    "start": 2.96,
-    "end": 3.04
+    "start": 1.68,
+    "end": 1.8
    },
    {
     "word": "bãi",
-    "start": 3.1,
-    "end": 3.22
+    "start": 1.84,
+    "end": 1.96
    },
    {
     "word": "cát",
-    "start": 3.3,
-    "end": 3.48
+    "start": 2.04,
+    "end": 2.24
    },
    {
     "word": "và",
-    "start": 3.52,
-    "end": 3.6
+    "start": 2.3,
+    "end": 2.36
    },
    {
     "word": "xóm",
-    "start": 3.66,
-    "end": 3.78
+    "start": 2.44,
+    "end": 2.56
    },
    {
     "word": "chài.",
-    "start": 3.84,
-    "end": 4.1
+    "start": 2.62,
+    "end": 2.92
    },
    {
-    "word": "Giờ",
-    "start": 5.045,
-    "end": 5.185
+    "word": "Hôm",
+    "start": 3.823,
+    "end": 3.943
+   },
+   {
+    "word": "nay,",
+    "start": 3.983,
+    "end": 4.163
    },
    {
     "word": "nó",
-    "start": 5.245,
-    "end": 5.365
+    "start": 4.563,
+    "end": 4.703
    },
    {
-    "word": "đã",
-    "start": 5.405,
-    "end": 5.465
+    "word": "là",
+    "start": 4.743,
+    "end": 4.823
    },
    {
-    "word": "bắt",
-    "start": 5.485,
-    "end": 5.585
+    "word": "con",
+    "start": 4.883,
+    "end": 5.023
    },
    {
-    "word": "đầu",
-    "start": 5.625,
-    "end": 5.765
+    "word": "đường",
+    "start": 5.043,
+    "end": 5.203
+   },
+   {
+    "word": "biển",
+    "start": 5.243,
+    "end": 5.443
+   },
+   {
+    "word": "có",
+    "start": 5.503,
+    "end": 5.603
+   },
+   {
+    "word": "giá",
+    "start": 5.643,
+    "end": 5.763
+   },
+   {
+    "word": "đất",
+    "start": 5.803,
+    "end": 5.923
+   },
+   {
+    "word": "cao",
+    "start": 5.983,
+    "end": 6.103
+   },
+   {
+    "word": "bậc",
+    "start": 6.163,
+    "end": 6.263
+   },
+   {
+    "word": "nhất",
+    "start": 6.323,
+    "end": 6.483
+   },
+   {
+    "word": "Đà",
+    "start": 6.523,
+    "end": 6.583
+   },
+   {
+    "word": "Nẵng.",
+    "start": 6.663,
+    "end": 6.843
+   },
+   {
+    "word": "Và",
+    "start": 7.84,
+    "end": 7.92
+   },
+   {
+    "word": "nó",
+    "start": 7.98,
+    "end": 8.08
+   },
+   {
+    "word": "đang",
+    "start": 8.12,
+    "end": 8.26
    },
    {
     "word": "chật.",
-    "start": 5.825,
-    "end": 6.005
+    "start": 8.3,
+    "end": 8.52
    }
   ]
  },
  {
   "id": "s1",
-  "text": "Đây là đường Võ Nguyên Giáp, dài hơn bảy cây số, khúc giữa của trục biển hai mươi bảy cây số: Hoàng Sa ở phía bắc, Trường Sa ở phía nam.",
-  "start": 7.272,
-  "dur": 8.385306,
+  "text": "Đường Võ Nguyên Giáp dài hơn bảy cây số, nằm giữa trục biển hai mươi bảy cây số. Phía bắc là Hoàng Sa. Phía nam là Trường Sa, nối thẳng về Hội An.",
+  "start": 9.753,
+  "dur": 9.795918,
   "words": [
    {
-    "word": "Đây",
+    "word": "Đường",
     "start": 0.18,
-    "end": 0.3
-   },
-   {
-    "word": "là",
-    "start": 0.36,
-    "end": 0.46
-   },
-   {
-    "word": "đường",
-    "start": 0.5,
-    "end": 0.7
+    "end": 0.36
    },
    {
     "word": "Võ",
-    "start": 0.76,
-    "end": 0.86
+    "start": 0.44,
+    "end": 0.54
    },
    {
     "word": "Nguyên",
-    "start": 0.92,
-    "end": 1.08
+    "start": 0.58,
+    "end": 0.76
    },
    {
-    "word": "Giáp,",
-    "start": 1.14,
-    "end": 1.36
+    "word": "Giáp",
+    "start": 0.82,
+    "end": 0.98
    },
    {
     "word": "dài",
-    "start": 1.8,
-    "end": 1.94
+    "start": 1.06,
+    "end": 1.2
    },
    {
     "word": "hơn",
-    "start": 1.98,
-    "end": 2.14
+    "start": 1.26,
+    "end": 1.4
    },
    {
     "word": "bảy",
-    "start": 2.18,
-    "end": 2.3
+    "start": 1.46,
+    "end": 1.56
    },
    {
     "word": "cây",
-    "start": 2.36,
-    "end": 2.46
+    "start": 1.64,
+    "end": 1.74
    },
    {
     "word": "số,",
-    "start": 2.54,
-    "end": 2.72
+    "start": 1.84,
+    "end": 2.02
    },
    {
-    "word": "khúc",
-    "start": 3.12,
-    "end": 3.24
+    "word": "nằm",
+    "start": 2.5,
+    "end": 2.66
    },
    {
     "word": "giữa",
-    "start": 3.28,
-    "end": 3.46
-   },
-   {
-    "word": "của",
-    "start": 3.52,
-    "end": 3.62
+    "start": 2.72,
+    "end": 2.86
    },
    {
     "word": "trục",
-    "start": 3.66,
-    "end": 3.82
+    "start": 2.9,
+    "end": 3.06
    },
    {
     "word": "biển",
-    "start": 3.86,
-    "end": 4.059
+    "start": 3.1,
+    "end": 3.26
    },
    {
     "word": "hai",
-    "start": 4.12,
-    "end": 4.22
+    "start": 3.3,
+    "end": 3.4
    },
    {
     "word": "mươi",
-    "start": 4.28,
-    "end": 4.4
+    "start": 3.46,
+    "end": 3.58
    },
    {
     "word": "bảy",
-    "start": 4.44,
-    "end": 4.54
+    "start": 3.62,
+    "end": 3.72
    },
    {
     "word": "cây",
-    "start": 4.6,
-    "end": 4.7
+    "start": 3.78,
+    "end": 3.9
    },
    {
-    "word": "số:",
-    "start": 4.78,
-    "end": 4.96
+    "word": "số.",
+    "start": 3.98,
+    "end": 4.2
+   },
+   {
+    "word": "Phía",
+    "start": 5.043,
+    "end": 5.183
+   },
+   {
+    "word": "bắc",
+    "start": 5.223,
+    "end": 5.343
+   },
+   {
+    "word": "là",
+    "start": 5.403,
+    "end": 5.483
    },
    {
     "word": "Hoàng",
-    "start": 5.769,
-    "end": 5.929
+    "start": 5.503,
+    "end": 5.643
    },
    {
-    "word": "Sa",
-    "start": 6.009,
-    "end": 6.169
+    "word": "Sa.",
+    "start": 5.723,
+    "end": 5.903
    },
    {
-    "word": "ở",
-    "start": 6.249,
-    "end": 6.329
+    "word": "Phía",
+    "start": 6.957,
+    "end": 7.097
    },
    {
-    "word": "phía",
-    "start": 6.349,
-    "end": 6.489
+    "word": "nam",
+    "start": 7.137,
+    "end": 7.297
    },
    {
-    "word": "bắc,",
-    "start": 6.529,
-    "end": 6.669
+    "word": "là",
+    "start": 7.357,
+    "end": 7.437
    },
    {
     "word": "Trường",
-    "start": 7.029,
-    "end": 7.209
+    "start": 7.477,
+    "end": 7.657
    },
    {
-    "word": "Sa",
-    "start": 7.289,
-    "end": 7.469
+    "word": "Sa,",
+    "start": 7.737,
+    "end": 7.917
    },
    {
-    "word": "ở",
-    "start": 7.529,
-    "end": 7.609
+    "word": "nối",
+    "start": 8.377,
+    "end": 8.537
    },
    {
-    "word": "phía",
-    "start": 7.629,
-    "end": 7.749
+    "word": "thẳng",
+    "start": 8.597,
+    "end": 8.797
    },
    {
-    "word": "nam.",
-    "start": 7.809,
-    "end": 8.029
+    "word": "về",
+    "start": 8.877,
+    "end": 8.997
+   },
+   {
+    "word": "Hội",
+    "start": 9.037,
+    "end": 9.177
+   },
+   {
+    "word": "An.",
+    "start": 9.217,
+    "end": 9.437
    }
   ]
  },
  {
   "id": "s2",
-  "text": "Năm hai nghìn không trăm lẻ hai, thành phố khởi công tuyến du lịch ven biển Sơn Trà, Điện Ngọc, rộng bốn mươi lăm mét, vốn gần bốn trăm tỷ đồng. Tháng ba năm hai nghìn không trăm lẻ năm, tuyến thông xe.",
-  "start": 16.207,
-  "dur": 11.467755,
+  "text": "Mọi thứ bắt đầu từ năm hai nghìn không trăm lẻ hai. Thành phố khởi công tuyến du lịch ven biển Sơn Trà, Điện Ngọc, rộng bốn mươi lăm mét, vốn gần bốn trăm tỷ đồng. Ngày hai mươi chín tháng ba năm hai nghìn không trăm lẻ năm, tuyến thông xe. Năm hai nghìn không trăm lẻ bảy, đường nối liền tới Hội An.",
+  "start": 20.099,
+  "dur": 16.561633,
   "words": [
    {
-    "word": "Năm",
-    "start": 0.2,
-    "end": 0.34
+    "word": "Mọi",
+    "start": 0.18,
+    "end": 0.32
+   },
+   {
+    "word": "thứ",
+    "start": 0.36,
+    "end": 0.46
+   },
+   {
+    "word": "bắt",
+    "start": 0.5,
+    "end": 0.62
+   },
+   {
+    "word": "đầu",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "word": "từ",
+    "start": 0.88,
+    "end": 0.98
+   },
+   {
+    "word": "năm",
+    "start": 1.02,
+    "end": 1.16
    },
    {
     "word": "hai",
-    "start": 0.4,
-    "end": 0.5
+    "start": 1.2,
+    "end": 1.3
    },
    {
     "word": "nghìn",
-    "start": 0.54,
-    "end": 0.72
-   },
-   {
-    "word": "không",
-    "start": 0.76,
-    "end": 0.9
-   },
-   {
-    "word": "trăm",
-    "start": 0.94,
-    "end": 1.08
-   },
-   {
-    "word": "lẻ",
-    "start": 1.14,
-    "end": 1.28
-   },
-   {
-    "word": "hai,",
     "start": 1.34,
     "end": 1.54
    },
    {
-    "word": "thành",
-    "start": 1.98,
-    "end": 2.12
-   },
-   {
-    "word": "phố",
-    "start": 2.18,
-    "end": 2.34
-   },
-   {
-    "word": "khởi",
-    "start": 2.4,
-    "end": 2.54
-   },
-   {
-    "word": "công",
-    "start": 2.58,
-    "end": 2.7
-   },
-   {
-    "word": "tuyến",
-    "start": 2.76,
-    "end": 2.94
-   },
-   {
-    "word": "du",
-    "start": 2.98,
-    "end": 3.06
-   },
-   {
-    "word": "lịch",
-    "start": 3.12,
-    "end": 3.26
-   },
-   {
-    "word": "ven",
-    "start": 3.3,
-    "end": 3.42
-   },
-   {
-    "word": "biển",
-    "start": 3.46,
-    "end": 3.6
-   },
-   {
-    "word": "Sơn",
-    "start": 3.68,
-    "end": 3.8
-   },
-   {
-    "word": "Trà,",
-    "start": 3.86,
-    "end": 4.1
-   },
-   {
-    "word": "Điện",
-    "start": 4.3,
-    "end": 4.42
-   },
-   {
-    "word": "Ngọc,",
-    "start": 4.48,
-    "end": 4.68
-   },
-   {
-    "word": "rộng",
-    "start": 5.1,
-    "end": 5.24
-   },
-   {
-    "word": "bốn",
-    "start": 5.3,
-    "end": 5.42
-   },
-   {
-    "word": "mươi",
-    "start": 5.48,
-    "end": 5.56
-   },
-   {
-    "word": "lăm",
-    "start": 5.6,
-    "end": 5.72
-   },
-   {
-    "word": "mét,",
-    "start": 5.78,
-    "end": 5.94
-   },
-   {
-    "word": "vốn",
-    "start": 6.36,
-    "end": 6.5
-   },
-   {
-    "word": "gần",
-    "start": 6.56,
-    "end": 6.7
-   },
-   {
-    "word": "bốn",
-    "start": 6.74,
-    "end": 6.88
-   },
-   {
-    "word": "trăm",
-    "start": 6.92,
-    "end": 7.08
-   },
-   {
-    "word": "tỷ",
-    "start": 7.14,
-    "end": 7.22
-   },
-   {
-    "word": "đồng.",
-    "start": 7.28,
-    "end": 7.46
-   },
-   {
-    "word": "Tháng",
-    "start": 8.328,
-    "end": 8.468
-   },
-   {
-    "word": "ba",
-    "start": 8.528,
-    "end": 8.588
-   },
-   {
-    "word": "năm",
-    "start": 8.648,
-    "end": 8.788
-   },
-   {
-    "word": "hai",
-    "start": 8.828,
-    "end": 8.968
-   },
-   {
-    "word": "nghìn",
-    "start": 9.008,
-    "end": 9.188
-   },
-   {
     "word": "không",
-    "start": 9.248,
-    "end": 9.388
+    "start": 1.56,
+    "end": 1.7
    },
    {
     "word": "trăm",
-    "start": 9.428,
-    "end": 9.568
+    "start": 1.76,
+    "end": 1.9
    },
    {
     "word": "lẻ",
-    "start": 9.628,
-    "end": 9.728
+    "start": 1.94,
+    "end": 2.08
    },
    {
-    "word": "năm,",
-    "start": 9.788,
-    "end": 9.928
+    "word": "hai.",
+    "start": 2.14,
+    "end": 2.34
+   },
+   {
+    "word": "Thành",
+    "start": 3.274,
+    "end": 3.414
+   },
+   {
+    "word": "phố",
+    "start": 3.454,
+    "end": 3.614
+   },
+   {
+    "word": "khởi",
+    "start": 3.674,
+    "end": 3.834
+   },
+   {
+    "word": "công",
+    "start": 3.894,
+    "end": 4.034
    },
    {
     "word": "tuyến",
-    "start": 10.508,
-    "end": 10.648
+    "start": 4.074,
+    "end": 4.254
+   },
+   {
+    "word": "du",
+    "start": 4.294,
+    "end": 4.394
+   },
+   {
+    "word": "lịch",
+    "start": 4.434,
+    "end": 4.574
+   },
+   {
+    "word": "ven",
+    "start": 4.614,
+    "end": 4.734
+   },
+   {
+    "word": "biển",
+    "start": 4.774,
+    "end": 4.954
+   },
+   {
+    "word": "Sơn",
+    "start": 5.034,
+    "end": 5.174
+   },
+   {
+    "word": "Trà,",
+    "start": 5.234,
+    "end": 5.494
+   },
+   {
+    "word": "Điện",
+    "start": 5.694,
+    "end": 5.814
+   },
+   {
+    "word": "Ngọc,",
+    "start": 5.874,
+    "end": 6.074
+   },
+   {
+    "word": "rộng",
+    "start": 6.414,
+    "end": 6.554
+   },
+   {
+    "word": "bốn",
+    "start": 6.594,
+    "end": 6.714
+   },
+   {
+    "word": "mươi",
+    "start": 6.774,
+    "end": 6.894
+   },
+   {
+    "word": "lăm",
+    "start": 6.934,
+    "end": 7.034
+   },
+   {
+    "word": "mét,",
+    "start": 7.094,
+    "end": 7.274
+   },
+   {
+    "word": "vốn",
+    "start": 7.474,
+    "end": 7.594
+   },
+   {
+    "word": "gần",
+    "start": 7.654,
+    "end": 7.774
+   },
+   {
+    "word": "bốn",
+    "start": 7.834,
+    "end": 7.934
+   },
+   {
+    "word": "trăm",
+    "start": 7.974,
+    "end": 8.134
+   },
+   {
+    "word": "tỷ",
+    "start": 8.174,
+    "end": 8.274
+   },
+   {
+    "word": "đồng.",
+    "start": 8.334,
+    "end": 8.554
+   },
+   {
+    "word": "Ngày",
+    "start": 9.459,
+    "end": 9.619
+   },
+   {
+    "word": "hai",
+    "start": 9.679,
+    "end": 9.799
+   },
+   {
+    "word": "mươi",
+    "start": 9.859,
+    "end": 9.999
+   },
+   {
+    "word": "chín",
+    "start": 10.039,
+    "end": 10.159
+   },
+   {
+    "word": "tháng",
+    "start": 10.199,
+    "end": 10.359
+   },
+   {
+    "word": "ba",
+    "start": 10.399,
+    "end": 10.479
+   },
+   {
+    "word": "năm",
+    "start": 10.539,
+    "end": 10.679
+   },
+   {
+    "word": "hai",
+    "start": 10.719,
+    "end": 10.839
+   },
+   {
+    "word": "nghìn",
+    "start": 10.879,
+    "end": 11.059
+   },
+   {
+    "word": "không",
+    "start": 11.099,
+    "end": 11.219
+   },
+   {
+    "word": "trăm",
+    "start": 11.259,
+    "end": 11.399
+   },
+   {
+    "word": "lẻ",
+    "start": 11.439,
+    "end": 11.539
+   },
+   {
+    "word": "năm,",
+    "start": 11.599,
+    "end": 11.759
+   },
+   {
+    "word": "tuyến",
+    "start": 12.199,
+    "end": 12.339
    },
    {
     "word": "thông",
-    "start": 10.688,
-    "end": 10.808
+    "start": 12.379,
+    "end": 12.519
    },
    {
     "word": "xe.",
-    "start": 10.908,
-    "end": 11.108
+    "start": 12.599,
+    "end": 12.799
+   },
+   {
+    "word": "Năm",
+    "start": 13.755,
+    "end": 13.855
+   },
+   {
+    "word": "hai",
+    "start": 13.895,
+    "end": 13.995
+   },
+   {
+    "word": "nghìn",
+    "start": 14.055,
+    "end": 14.235
+   },
+   {
+    "word": "không",
+    "start": 14.295,
+    "end": 14.415
+   },
+   {
+    "word": "trăm",
+    "start": 14.455,
+    "end": 14.595
+   },
+   {
+    "word": "lẻ",
+    "start": 14.655,
+    "end": 14.735
+   },
+   {
+    "word": "bảy,",
+    "start": 14.795,
+    "end": 14.955
+   },
+   {
+    "word": "đường",
+    "start": 15.235,
+    "end": 15.375
+   },
+   {
+    "word": "nối",
+    "start": 15.415,
+    "end": 15.535
+   },
+   {
+    "word": "liền",
+    "start": 15.575,
+    "end": 15.735
+   },
+   {
+    "word": "tới",
+    "start": 15.795,
+    "end": 15.875
+   },
+   {
+    "word": "Hội",
+    "start": 15.915,
+    "end": 16.035
+   },
+   {
+    "word": "An.",
+    "start": 16.095,
+    "end": 16.255
    }
   ]
  },
  {
   "id": "s3",
-  "text": "Khi ấy, cả dải biển chỉ có Phu ra ma đạt chuẩn quốc tế. Ảnh vệ tinh cũ cho thấy, khu Pun mần bây giờ vẫn còn là bãi cát.",
-  "start": 28.225,
-  "dur": 7.967347,
+  "text": "Khi ấy, cả dải biển chỉ có một khu nghỉ dưỡng chuẩn quốc tế: Phu ra ma. Nhìn ảnh vệ tinh cũ. Nơi bây giờ là Pun mần, khi ấy vẫn là bãi cát. Và hôm nay.",
+  "start": 37.211,
+  "dur": 12.016327,
   "words": [
    {
     "word": "Khi",
-    "start": 0.16,
-    "end": 0.28
+    "start": 0.14,
+    "end": 0.26
    },
    {
     "word": "ấy,",
-    "start": 0.34,
-    "end": 0.52
+    "start": 0.3,
+    "end": 0.46
    },
    {
     "word": "cả",
-    "start": 0.84,
-    "end": 0.94
+    "start": 0.86,
+    "end": 0.98
    },
    {
     "word": "dải",
-    "start": 1.02,
-    "end": 1.16
+    "start": 1.04,
+    "end": 1.18
    },
    {
     "word": "biển",
-    "start": 1.2,
+    "start": 1.24,
     "end": 1.42
    },
    {
     "word": "chỉ",
-    "start": 1.48,
-    "end": 1.6
+    "start": 1.5,
+    "end": 1.62
    },
    {
     "word": "có",
     "start": 1.66,
-    "end": 1.76
+    "end": 1.74
    },
    {
-    "word": "Phu",
-    "start": 1.8,
-    "end": 1.92
-   },
-   {
-    "word": "ra",
-    "start": 1.98,
-    "end": 2.1
-   },
-   {
-    "word": "ma",
-    "start": 2.16,
-    "end": 2.28
-   },
-   {
-    "word": "đạt",
-    "start": 2.34,
-    "end": 2.48
-   },
-   {
-    "word": "chuẩn",
-    "start": 2.52,
-    "end": 2.72
-   },
-   {
-    "word": "quốc",
-    "start": 2.78,
-    "end": 2.9
-   },
-   {
-    "word": "tế.",
-    "start": 2.94,
-    "end": 3.18
-   },
-   {
-    "word": "Ảnh",
-    "start": 4.137,
-    "end": 4.257
-   },
-   {
-    "word": "vệ",
-    "start": 4.297,
-    "end": 4.397
-   },
-   {
-    "word": "tinh",
-    "start": 4.437,
-    "end": 4.597
-   },
-   {
-    "word": "cũ",
-    "start": 4.657,
-    "end": 4.777
-   },
-   {
-    "word": "cho",
-    "start": 4.837,
-    "end": 4.977
-   },
-   {
-    "word": "thấy,",
-    "start": 5.017,
-    "end": 5.237
+    "word": "một",
+    "start": 1.78,
+    "end": 1.9
    },
    {
     "word": "khu",
-    "start": 5.677,
-    "end": 5.817
+    "start": 1.92,
+    "end": 2.04
    },
    {
-    "word": "Pun",
-    "start": 5.877,
-    "end": 5.997
+    "word": "nghỉ",
+    "start": 2.08,
+    "end": 2.22
    },
    {
-    "word": "mần",
-    "start": 6.057,
-    "end": 6.177
+    "word": "dưỡng",
+    "start": 2.28,
+    "end": 2.42
+   },
+   {
+    "word": "chuẩn",
+    "start": 2.48,
+    "end": 2.62
+   },
+   {
+    "word": "quốc",
+    "start": 2.68,
+    "end": 2.82
+   },
+   {
+    "word": "tế:",
+    "start": 2.86,
+    "end": 3.02
+   },
+   {
+    "word": "Phu",
+    "start": 3.882,
+    "end": 3.982
+   },
+   {
+    "word": "ra",
+    "start": 4.022,
+    "end": 4.142
+   },
+   {
+    "word": "ma.",
+    "start": 4.182,
+    "end": 4.322
+   },
+   {
+    "word": "Nhìn",
+    "start": 5.416,
+    "end": 5.536
+   },
+   {
+    "word": "ảnh",
+    "start": 5.596,
+    "end": 5.756
+   },
+   {
+    "word": "vệ",
+    "start": 5.796,
+    "end": 5.896
+   },
+   {
+    "word": "tinh",
+    "start": 5.956,
+    "end": 6.096
+   },
+   {
+    "word": "cũ.",
+    "start": 6.176,
+    "end": 6.396
+   },
+   {
+    "word": "Nơi",
+    "start": 7.551,
+    "end": 7.651
    },
    {
     "word": "bây",
-    "start": 6.237,
-    "end": 6.337
+    "start": 7.711,
+    "end": 7.811
    },
    {
     "word": "giờ",
-    "start": 6.397,
-    "end": 6.637
-   },
-   {
-    "word": "vẫn",
-    "start": 6.697,
-    "end": 6.817
-   },
-   {
-    "word": "còn",
-    "start": 6.897,
-    "end": 7.057
+    "start": 7.871,
+    "end": 8.071
    },
    {
     "word": "là",
-    "start": 7.097,
-    "end": 7.217
+    "start": 8.131,
+    "end": 8.231
+   },
+   {
+    "word": "Pun",
+    "start": 8.291,
+    "end": 8.411
+   },
+   {
+    "word": "mần,",
+    "start": 8.471,
+    "end": 8.651
+   },
+   {
+    "word": "khi",
+    "start": 9.251,
+    "end": 9.351
+   },
+   {
+    "word": "ấy",
+    "start": 9.411,
+    "end": 9.531
+   },
+   {
+    "word": "vẫn",
+    "start": 9.591,
+    "end": 9.691
+   },
+   {
+    "word": "là",
+    "start": 9.731,
+    "end": 9.811
    },
    {
     "word": "bãi",
-    "start": 7.257,
-    "end": 7.377
+    "start": 9.851,
+    "end": 9.991
    },
    {
     "word": "cát.",
-    "start": 7.457,
-    "end": 7.677
+    "start": 10.031,
+    "end": 10.251
+   },
+   {
+    "word": "Và",
+    "start": 11.156,
+    "end": 11.256
+   },
+   {
+    "word": "hôm",
+    "start": 11.296,
+    "end": 11.436
+   },
+   {
+    "word": "nay.",
+    "start": 11.476,
+    "end": 11.656
    }
   ]
  },
  {
   "id": "s4",
-  "text": "Cuối năm hai nghìn không trăm mười ba, đoạn giữa được đặt tên Đại tướng Võ Nguyên Giáp, nằm giữa tên hai quần đảo Hoàng Sa và Trường Sa.",
-  "start": 36.742,
-  "dur": 6.844082,
+  "text": "Ngày mười hai tháng mười hai năm hai nghìn không trăm mười ba, Hội đồng nhân dân thành phố thông qua. Ngày hai mươi tám tháng mười hai, biển tên Đại tướng Võ Nguyên Giáp được gắn trên đoạn giữa, nằm giữa tên hai quần đảo Hoàng Sa và Trường Sa.",
+  "start": 49.777,
+  "dur": 12.303673,
   "words": [
    {
-    "word": "Cuối",
-    "start": 0.14,
+    "word": "Ngày",
+    "start": 0.18,
     "end": 0.3
    },
    {
-    "word": "năm",
-    "start": 0.34,
+    "word": "mười",
+    "start": 0.36,
     "end": 0.48
    },
    {
     "word": "hai",
-    "start": 0.54,
-    "end": 0.66
+    "start": 0.52,
+    "end": 0.62
    },
    {
-    "word": "nghìn",
-    "start": 0.7,
-    "end": 0.86
-   },
-   {
-    "word": "không",
-    "start": 0.9,
-    "end": 1.06
-   },
-   {
-    "word": "trăm",
-    "start": 1.08,
-    "end": 1.26
+    "word": "tháng",
+    "start": 0.68,
+    "end": 0.94
    },
    {
     "word": "mười",
-    "start": 1.3,
-    "end": 1.44
-   },
-   {
-    "word": "ba,",
-    "start": 1.48,
-    "end": 1.68
-   },
-   {
-    "word": "đoạn",
-    "start": 2.02,
-    "end": 2.2
-   },
-   {
-    "word": "giữa",
-    "start": 2.24,
-    "end": 2.44
-   },
-   {
-    "word": "được",
-    "start": 2.48,
-    "end": 2.6
-   },
-   {
-    "word": "đặt",
-    "start": 2.64,
-    "end": 2.78
-   },
-   {
-    "word": "tên",
-    "start": 2.82,
-    "end": 2.94
-   },
-   {
-    "word": "Đại",
-    "start": 3.0,
-    "end": 3.12
-   },
-   {
-    "word": "tướng",
-    "start": 3.18,
-    "end": 3.34
-   },
-   {
-    "word": "Võ",
-    "start": 3.4,
-    "end": 3.48
-   },
-   {
-    "word": "Nguyên",
-    "start": 3.52,
-    "end": 3.68
-   },
-   {
-    "word": "Giáp,",
-    "start": 3.76,
-    "end": 3.96
-   },
-   {
-    "word": "nằm",
-    "start": 4.24,
-    "end": 4.4
-   },
-   {
-    "word": "giữa",
-    "start": 4.46,
-    "end": 4.64
-   },
-   {
-    "word": "tên",
-    "start": 4.7,
-    "end": 4.82
+    "start": 1.16,
+    "end": 1.28
    },
    {
     "word": "hai",
-    "start": 4.88,
-    "end": 5.0
+    "start": 1.32,
+    "end": 1.4
+   },
+   {
+    "word": "năm",
+    "start": 1.44,
+    "end": 1.58
+   },
+   {
+    "word": "hai",
+    "start": 1.62,
+    "end": 1.74
+   },
+   {
+    "word": "nghìn",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "word": "không",
+    "start": 2.02,
+    "end": 2.14
+   },
+   {
+    "word": "trăm",
+    "start": 2.18,
+    "end": 2.34
+   },
+   {
+    "word": "mười",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "word": "ba,",
+    "start": 2.52,
+    "end": 2.66
+   },
+   {
+    "word": "Hội",
+    "start": 3.26,
+    "end": 3.38
+   },
+   {
+    "word": "đồng",
+    "start": 3.42,
+    "end": 3.54
+   },
+   {
+    "word": "nhân",
+    "start": 3.56,
+    "end": 3.68
+   },
+   {
+    "word": "dân",
+    "start": 3.74,
+    "end": 3.86
+   },
+   {
+    "word": "thành",
+    "start": 3.9,
+    "end": 4.059
+   },
+   {
+    "word": "phố",
+    "start": 4.1,
+    "end": 4.24
+   },
+   {
+    "word": "thông",
+    "start": 4.3,
+    "end": 4.44
+   },
+   {
+    "word": "qua.",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "word": "Ngày",
+    "start": 5.541,
+    "end": 5.701
+   },
+   {
+    "word": "hai",
+    "start": 5.741,
+    "end": 5.861
+   },
+   {
+    "word": "mươi",
+    "start": 5.901,
+    "end": 6.041
+   },
+   {
+    "word": "tám",
+    "start": 6.081,
+    "end": 6.221
+   },
+   {
+    "word": "tháng",
+    "start": 6.261,
+    "end": 6.441
+   },
+   {
+    "word": "mười",
+    "start": 6.481,
+    "end": 6.641
+   },
+   {
+    "word": "hai,",
+    "start": 6.681,
+    "end": 6.881
+   },
+   {
+    "word": "biển",
+    "start": 7.201,
+    "end": 7.381
+   },
+   {
+    "word": "tên",
+    "start": 7.441,
+    "end": 7.561
+   },
+   {
+    "word": "Đại",
+    "start": 7.621,
+    "end": 7.741
+   },
+   {
+    "word": "tướng",
+    "start": 7.801,
+    "end": 7.981
+   },
+   {
+    "word": "Võ",
+    "start": 8.041,
+    "end": 8.121
+   },
+   {
+    "word": "Nguyên",
+    "start": 8.161,
+    "end": 8.301
+   },
+   {
+    "word": "Giáp",
+    "start": 8.361,
+    "end": 8.561
+   },
+   {
+    "word": "được",
+    "start": 8.641,
+    "end": 8.781
+   },
+   {
+    "word": "gắn",
+    "start": 8.801,
+    "end": 8.941
+   },
+   {
+    "word": "trên",
+    "start": 9.001,
+    "end": 9.121
+   },
+   {
+    "word": "đoạn",
+    "start": 9.161,
+    "end": 9.301
+   },
+   {
+    "word": "giữa,",
+    "start": 9.361,
+    "end": 9.541
+   },
+   {
+    "word": "nằm",
+    "start": 9.821,
+    "end": 9.941
+   },
+   {
+    "word": "giữa",
+    "start": 9.981,
+    "end": 10.141
+   },
+   {
+    "word": "tên",
+    "start": 10.201,
+    "end": 10.321
+   },
+   {
+    "word": "hai",
+    "start": 10.361,
+    "end": 10.481
    },
    {
     "word": "quần",
-    "start": 5.04,
-    "end": 5.16
+    "start": 10.541,
+    "end": 10.661
    },
    {
     "word": "đảo",
-    "start": 5.22,
-    "end": 5.36
+    "start": 10.701,
+    "end": 10.841
    },
    {
     "word": "Hoàng",
-    "start": 5.38,
-    "end": 5.56
+    "start": 10.881,
+    "end": 11.021
    },
    {
     "word": "Sa",
-    "start": 5.64,
-    "end": 5.82
+    "start": 11.101,
+    "end": 11.281
    },
    {
     "word": "và",
-    "start": 5.86,
-    "end": 5.98
+    "start": 11.361,
+    "end": 11.441
    },
    {
     "word": "Trường",
-    "start": 6.02,
-    "end": 6.2
+    "start": 11.481,
+    "end": 11.641
    },
    {
     "word": "Sa.",
-    "start": 6.26,
-    "end": 6.42
+    "start": 11.721,
+    "end": 11.921
    }
   ]
  },
  {
   "id": "s5",
-  "text": "Rồi khách sạn mọc kín tuyến. Giá đất nhà nước mặt tiền tăng từ chín mươi tám phẩy tám lên hai trăm hai mươi triệu một mét vuông. Đoạn đắt nhất hai trăm bảy mươi chín phẩy sáu triệu, cao nhất Đà Nẵng.",
-  "start": 44.136,
-  "dur": 10.945306,
+  "text": "Từ đó, khách sạn mọc kín tuyến. Năm hai nghìn không trăm hai mươi, giá đất nhà nước cao nhất toàn Đà Nẵng chỉ chín mươi tám phẩy tám triệu một mét vuông. Từ tháng bảy năm hai nghìn không trăm hai mươi lăm, riêng Võ Nguyên Giáp đã lên hai trăm hai mươi triệu, và giữ nguyên trong năm hai nghìn không trăm hai mươi sáu. Gấp hơn hai lần.",
+  "start": 62.631,
+  "dur": 17.658776,
   "words": [
    {
-    "word": "Rồi",
-    "start": 0.2,
-    "end": 0.36
+    "word": "Từ",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "word": "đó,",
+    "start": 0.3,
+    "end": 0.5
    },
    {
     "word": "khách",
-    "start": 0.4,
-    "end": 0.54
+    "start": 0.68,
+    "end": 0.84
    },
    {
     "word": "sạn",
-    "start": 0.6,
-    "end": 0.74
+    "start": 0.9,
+    "end": 1.04
    },
    {
     "word": "mọc",
-    "start": 0.8,
-    "end": 0.94
+    "start": 1.08,
+    "end": 1.22
    },
    {
     "word": "kín",
-    "start": 0.98,
-    "end": 1.1
+    "start": 1.26,
+    "end": 1.4
    },
    {
     "word": "tuyến.",
-    "start": 1.16,
-    "end": 1.44
+    "start": 1.46,
+    "end": 1.72
    },
    {
-    "word": "Giá",
-    "start": 2.472,
-    "end": 2.572
+    "word": "Năm",
+    "start": 2.583,
+    "end": 2.703
+   },
+   {
+    "word": "hai",
+    "start": 2.743,
+    "end": 2.863
+   },
+   {
+    "word": "nghìn",
+    "start": 2.903,
+    "end": 3.083
+   },
+   {
+    "word": "không",
+    "start": 3.123,
+    "end": 3.263
+   },
+   {
+    "word": "trăm",
+    "start": 3.303,
+    "end": 3.443
+   },
+   {
+    "word": "hai",
+    "start": 3.483,
+    "end": 3.603
+   },
+   {
+    "word": "mươi,",
+    "start": 3.663,
+    "end": 3.843
+   },
+   {
+    "word": "giá",
+    "start": 4.323,
+    "end": 4.443
    },
    {
     "word": "đất",
-    "start": 2.632,
-    "end": 2.752
+    "start": 4.503,
+    "end": 4.623
    },
    {
     "word": "nhà",
-    "start": 2.792,
-    "end": 2.932
+    "start": 4.663,
+    "end": 4.763
    },
    {
     "word": "nước",
-    "start": 2.952,
-    "end": 3.112
-   },
-   {
-    "word": "mặt",
-    "start": 3.152,
-    "end": 3.272
-   },
-   {
-    "word": "tiền",
-    "start": 3.312,
-    "end": 3.532
-   },
-   {
-    "word": "tăng",
-    "start": 3.592,
-    "end": 3.732
-   },
-   {
-    "word": "từ",
-    "start": 3.792,
-    "end": 3.912
-   },
-   {
-    "word": "chín",
-    "start": 3.952,
-    "end": 4.092
-   },
-   {
-    "word": "mươi",
-    "start": 4.132,
-    "end": 4.232
-   },
-   {
-    "word": "tám",
-    "start": 4.272,
-    "end": 4.392
-   },
-   {
-    "word": "phẩy",
-    "start": 4.472,
-    "end": 4.692
-   },
-   {
-    "word": "tám",
-    "start": 4.912,
-    "end": 5.032
-   },
-   {
-    "word": "lên",
-    "start": 5.072,
-    "end": 5.212
-   },
-   {
-    "word": "hai",
-    "start": 5.252,
-    "end": 5.372
-   },
-   {
-    "word": "trăm",
-    "start": 5.432,
-    "end": 5.652
-   },
-   {
-    "word": "hai",
-    "start": 5.712,
-    "end": 5.812
-   },
-   {
-    "word": "mươi",
-    "start": 5.852,
-    "end": 5.952
-   },
-   {
-    "word": "triệu",
-    "start": 5.992,
-    "end": 6.172
-   },
-   {
-    "word": "một",
-    "start": 6.212,
-    "end": 6.332
-   },
-   {
-    "word": "mét",
-    "start": 6.372,
-    "end": 6.512
-   },
-   {
-    "word": "vuông.",
-    "start": 6.552,
-    "end": 6.772
-   },
-   {
-    "word": "Đoạn",
-    "start": 7.715,
-    "end": 7.835
-   },
-   {
-    "word": "đắt",
-    "start": 7.895,
-    "end": 7.995
-   },
-   {
-    "word": "nhất",
-    "start": 8.035,
-    "end": 8.215
-   },
-   {
-    "word": "hai",
-    "start": 8.255,
-    "end": 8.375
-   },
-   {
-    "word": "trăm",
-    "start": 8.415,
-    "end": 8.575
-   },
-   {
-    "word": "bảy",
-    "start": 8.615,
-    "end": 8.735
-   },
-   {
-    "word": "mươi",
-    "start": 8.795,
-    "end": 8.955
-   },
-   {
-    "word": "chín",
-    "start": 9.015,
-    "end": 9.155
-   },
-   {
-    "word": "phẩy",
-    "start": 9.195,
-    "end": 9.315
-   },
-   {
-    "word": "sáu",
-    "start": 9.395,
-    "end": 9.495
-   },
-   {
-    "word": "triệu,",
-    "start": 9.555,
-    "end": 9.775
+    "start": 4.803,
+    "end": 4.963
    },
    {
     "word": "cao",
-    "start": 9.935,
-    "end": 10.035
+    "start": 5.003,
+    "end": 5.123
    },
    {
     "word": "nhất",
-    "start": 10.075,
-    "end": 10.215
+    "start": 5.163,
+    "end": 5.303
+   },
+   {
+    "word": "toàn",
+    "start": 5.343,
+    "end": 5.463
    },
    {
     "word": "Đà",
-    "start": 10.255,
-    "end": 10.335
+    "start": 5.503,
+    "end": 5.603
    },
    {
-    "word": "Nẵng.",
-    "start": 10.415,
-    "end": 10.615
+    "word": "Nẵng",
+    "start": 5.663,
+    "end": 5.823
+   },
+   {
+    "word": "chỉ",
+    "start": 5.883,
+    "end": 6.003
+   },
+   {
+    "word": "chín",
+    "start": 6.063,
+    "end": 6.203
+   },
+   {
+    "word": "mươi",
+    "start": 6.283,
+    "end": 6.503
+   },
+   {
+    "word": "tám",
+    "start": 6.603,
+    "end": 6.723
+   },
+   {
+    "word": "phẩy",
+    "start": 6.783,
+    "end": 6.943
+   },
+   {
+    "word": "tám",
+    "start": 7.023,
+    "end": 7.143
+   },
+   {
+    "word": "triệu",
+    "start": 7.203,
+    "end": 7.383
+   },
+   {
+    "word": "một",
+    "start": 7.423,
+    "end": 7.523
+   },
+   {
+    "word": "mét",
+    "start": 7.563,
+    "end": 7.683
+   },
+   {
+    "word": "vuông.",
+    "start": 7.743,
+    "end": 7.983
+   },
+   {
+    "word": "Từ",
+    "start": 8.897,
+    "end": 8.977
+   },
+   {
+    "word": "tháng",
+    "start": 9.037,
+    "end": 9.177
+   },
+   {
+    "word": "bảy",
+    "start": 9.237,
+    "end": 9.357
+   },
+   {
+    "word": "năm",
+    "start": 9.417,
+    "end": 9.557
+   },
+   {
+    "word": "hai",
+    "start": 9.597,
+    "end": 9.717
+   },
+   {
+    "word": "nghìn",
+    "start": 9.757,
+    "end": 9.917
+   },
+   {
+    "word": "không",
+    "start": 9.957,
+    "end": 10.077
+   },
+   {
+    "word": "trăm",
+    "start": 10.117,
+    "end": 10.257
+   },
+   {
+    "word": "hai",
+    "start": 10.317,
+    "end": 10.417
+   },
+   {
+    "word": "mươi",
+    "start": 10.457,
+    "end": 10.577
+   },
+   {
+    "word": "lăm,",
+    "start": 10.637,
+    "end": 10.777
+   },
+   {
+    "word": "riêng",
+    "start": 11.197,
+    "end": 11.377
+   },
+   {
+    "word": "Võ",
+    "start": 11.417,
+    "end": 11.517
+   },
+   {
+    "word": "Nguyên",
+    "start": 11.557,
+    "end": 11.737
+   },
+   {
+    "word": "Giáp",
+    "start": 11.797,
+    "end": 12.017
+   },
+   {
+    "word": "đã",
+    "start": 12.097,
+    "end": 12.157
+   },
+   {
+    "word": "lên",
+    "start": 12.217,
+    "end": 12.337
+   },
+   {
+    "word": "hai",
+    "start": 12.377,
+    "end": 12.497
+   },
+   {
+    "word": "trăm",
+    "start": 12.557,
+    "end": 12.737
+   },
+   {
+    "word": "hai",
+    "start": 12.777,
+    "end": 12.897
+   },
+   {
+    "word": "mươi",
+    "start": 12.957,
+    "end": 13.077
+   },
+   {
+    "word": "triệu,",
+    "start": 13.137,
+    "end": 13.337
+   },
+   {
+    "word": "và",
+    "start": 13.597,
+    "end": 13.677
+   },
+   {
+    "word": "giữ",
+    "start": 13.737,
+    "end": 13.857
+   },
+   {
+    "word": "nguyên",
+    "start": 13.897,
+    "end": 14.057
+   },
+   {
+    "word": "trong",
+    "start": 14.097,
+    "end": 14.257
+   },
+   {
+    "word": "năm",
+    "start": 14.297,
+    "end": 14.437
+   },
+   {
+    "word": "hai",
+    "start": 14.477,
+    "end": 14.577
+   },
+   {
+    "word": "nghìn",
+    "start": 14.617,
+    "end": 14.777
+   },
+   {
+    "word": "không",
+    "start": 14.817,
+    "end": 14.957
+   },
+   {
+    "word": "trăm",
+    "start": 14.997,
+    "end": 15.157
+   },
+   {
+    "word": "hai",
+    "start": 15.197,
+    "end": 15.297
+   },
+   {
+    "word": "mươi",
+    "start": 15.357,
+    "end": 15.497
+   },
+   {
+    "word": "sáu.",
+    "start": 15.537,
+    "end": 15.757
+   },
+   {
+    "word": "Gấp",
+    "start": 16.601,
+    "end": 16.741
+   },
+   {
+    "word": "hơn",
+    "start": 16.781,
+    "end": 16.941
+   },
+   {
+    "word": "hai",
+    "start": 16.981,
+    "end": 17.101
+   },
+   {
+    "word": "lần.",
+    "start": 17.181,
+    "end": 17.361
    }
   ]
  },
  {
   "id": "s6",
-  "text": "Nhưng mặt đường chỉ có bốn làn xe. Mùa du lịch, xe đưa đón khách và người đi bộ ra biển đổ dồn về đây. Con đường đã chật.",
-  "start": 55.631,
-  "dur": 8.542041,
+  "text": "Nhưng có một vấn đề. Mặt đường chỉ có bốn làn xe. Mùa du lịch, xe đưa đón khách, người đi bộ ra biển, tất cả dồn về một trục. Con đường đã chật.",
+  "start": 80.84,
+  "dur": 10.004898,
   "words": [
    {
     "word": "Nhưng",
-    "start": 0.2,
+    "start": 0.18,
     "end": 0.36
    },
    {
-    "word": "mặt",
+    "word": "có",
     "start": 0.42,
-    "end": 0.54
+    "end": 0.5
+   },
+   {
+    "word": "một",
+    "start": 0.54,
+    "end": 0.66
+   },
+   {
+    "word": "vấn",
+    "start": 0.7,
+    "end": 0.82
+   },
+   {
+    "word": "đề.",
+    "start": 0.86,
+    "end": 1.06
+   },
+   {
+    "word": "Mặt",
+    "start": 2.184,
+    "end": 2.304
    },
    {
     "word": "đường",
-    "start": 0.58,
-    "end": 0.84
+    "start": 2.344,
+    "end": 2.564
    },
    {
     "word": "chỉ",
-    "start": 1.06,
-    "end": 1.2
+    "start": 2.604,
+    "end": 2.724
    },
    {
     "word": "có",
-    "start": 1.26,
-    "end": 1.36
+    "start": 2.764,
+    "end": 2.864
    },
    {
     "word": "bốn",
-    "start": 1.4,
-    "end": 1.54
+    "start": 2.904,
+    "end": 3.024
    },
    {
     "word": "làn",
-    "start": 1.58,
-    "end": 1.74
+    "start": 3.064,
+    "end": 3.184
    },
    {
     "word": "xe.",
-    "start": 1.84,
-    "end": 2.06
+    "start": 3.264,
+    "end": 3.464
    },
    {
     "word": "Mùa",
-    "start": 3.027,
-    "end": 3.167
+    "start": 4.463,
+    "end": 4.563
    },
    {
     "word": "du",
-    "start": 3.227,
-    "end": 3.327
+    "start": 4.603,
+    "end": 4.703
    },
    {
     "word": "lịch,",
-    "start": 3.367,
-    "end": 3.527
+    "start": 4.743,
+    "end": 4.883
    },
    {
     "word": "xe",
-    "start": 3.927,
-    "end": 4.027
+    "start": 5.223,
+    "end": 5.323
    },
    {
     "word": "đưa",
-    "start": 4.087,
-    "end": 4.187
+    "start": 5.363,
+    "end": 5.463
    },
    {
     "word": "đón",
-    "start": 4.227,
-    "end": 4.347
+    "start": 5.483,
+    "end": 5.623
    },
    {
-    "word": "khách",
-    "start": 4.387,
-    "end": 4.587
-   },
-   {
-    "word": "và",
-    "start": 4.687,
-    "end": 4.767
+    "word": "khách,",
+    "start": 5.683,
+    "end": 5.863
    },
    {
     "word": "người",
-    "start": 4.827,
-    "end": 4.967
+    "start": 6.063,
+    "end": 6.203
    },
    {
     "word": "đi",
-    "start": 4.987,
-    "end": 5.087
+    "start": 6.263,
+    "end": 6.343
    },
    {
     "word": "bộ",
-    "start": 5.127,
-    "end": 5.267
+    "start": 6.383,
+    "end": 6.523
    },
    {
     "word": "ra",
-    "start": 5.547,
-    "end": 5.667
+    "start": 6.583,
+    "end": 6.663
    },
    {
-    "word": "biển",
-    "start": 5.707,
-    "end": 5.867
+    "word": "biển,",
+    "start": 6.703,
+    "end": 6.903
    },
    {
-    "word": "đổ",
-    "start": 5.907,
-    "end": 6.047
+    "word": "tất",
+    "start": 7.123,
+    "end": 7.243
+   },
+   {
+    "word": "cả",
+    "start": 7.283,
+    "end": 7.383
    },
    {
     "word": "dồn",
-    "start": 6.107,
-    "end": 6.267
+    "start": 7.463,
+    "end": 7.623
    },
    {
     "word": "về",
-    "start": 6.327,
-    "end": 6.407
+    "start": 7.683,
+    "end": 7.783
    },
    {
-    "word": "đây.",
-    "start": 6.447,
-    "end": 6.627
+    "word": "một",
+    "start": 7.843,
+    "end": 7.943
+   },
+   {
+    "word": "trục.",
+    "start": 7.983,
+    "end": 8.163
    },
    {
     "word": "Con",
-    "start": 7.564,
-    "end": 7.684
+    "start": 9.027,
+    "end": 9.147
    },
    {
     "word": "đường",
-    "start": 7.724,
-    "end": 7.884
+    "start": 9.187,
+    "end": 9.347
    },
    {
     "word": "đã",
-    "start": 7.924,
-    "end": 8.024
+    "start": 9.387,
+    "end": 9.487
    },
    {
     "word": "chật.",
-    "start": 8.064,
-    "end": 8.244
+    "start": 9.527,
+    "end": 9.707
    }
   ]
  },
  {
   "id": "s7",
-  "text": "Năm hai nghìn không trăm hai mươi sáu, thành phố thống nhất hướng mở rộng trục biển nối Hội An, tính làm hầm và cầu cho người đi bộ, và đưa dự án mở rộng Võ Nguyên Giáp, Trường Sa, Lạc Long Quân, vốn dự kiến hai nghìn sáu trăm ba mươi ba tỷ đồng, vào diện ưu tiên.",
-  "start": 64.723,
-  "dur": 13.766531,
+  "text": "Và Đà Nẵng đã ra tay. Tháng ba năm hai nghìn không trăm hai mươi sáu, thành phố thống nhất hướng mở rộng trục biển nối Hội An, tính làm hầm và cầu cho người đi bộ. Tháng mười, dự án mở rộng Võ Nguyên Giáp, Trường Sa, Lạc Long Quân, vốn dự kiến hai nghìn sáu trăm ba mươi ba tỷ đồng, được đưa vào diện ưu tiên.",
+  "start": 91.394,
+  "dur": 17.841633,
   "words": [
    {
-    "word": "Năm",
-    "start": 0.16,
-    "end": 0.28
+    "word": "Và",
+    "start": 0.22,
+    "end": 0.42
    },
    {
-    "word": "hai",
-    "start": 0.34,
-    "end": 0.46
-   },
-   {
-    "word": "nghìn",
+    "word": "Đà",
     "start": 0.5,
-    "end": 0.68
+    "end": 0.62
    },
    {
-    "word": "không",
-    "start": 0.72,
-    "end": 0.86
+    "word": "Nẵng",
+    "start": 0.68,
+    "end": 0.88
    },
    {
-    "word": "trăm",
-    "start": 0.88,
+    "word": "đã",
+    "start": 0.94,
     "end": 1.04
    },
    {
-    "word": "hai",
+    "word": "ra",
     "start": 1.08,
     "end": 1.18
    },
    {
-    "word": "mươi",
-    "start": 1.22,
-    "end": 1.34
+    "word": "tay.",
+    "start": 1.24,
+    "end": 1.44
    },
    {
-    "word": "sáu,",
-    "start": 1.42,
-    "end": 1.62
+    "word": "Tháng",
+    "start": 2.542,
+    "end": 2.722
    },
    {
-    "word": "thành",
-    "start": 2.0,
-    "end": 2.14
+    "word": "ba",
+    "start": 2.782,
+    "end": 2.882
    },
    {
-    "word": "phố",
-    "start": 2.18,
-    "end": 2.3
-   },
-   {
-    "word": "thống",
-    "start": 2.34,
-    "end": 2.48
-   },
-   {
-    "word": "nhất",
-    "start": 2.52,
-    "end": 2.68
-   },
-   {
-    "word": "hướng",
-    "start": 2.72,
-    "end": 2.88
-   },
-   {
-    "word": "mở",
-    "start": 2.92,
-    "end": 3.04
-   },
-   {
-    "word": "rộng",
-    "start": 3.1,
-    "end": 3.24
-   },
-   {
-    "word": "trục",
-    "start": 3.28,
-    "end": 3.42
-   },
-   {
-    "word": "biển",
-    "start": 3.48,
-    "end": 3.64
-   },
-   {
-    "word": "nối",
-    "start": 3.68,
-    "end": 3.8
-   },
-   {
-    "word": "Hội",
-    "start": 3.84,
-    "end": 3.96
-   },
-   {
-    "word": "An,",
-    "start": 4.04,
-    "end": 4.2
-   },
-   {
-    "word": "tính",
-    "start": 4.58,
-    "end": 4.7
-   },
-   {
-    "word": "làm",
-    "start": 4.74,
-    "end": 4.88
-   },
-   {
-    "word": "hầm",
-    "start": 4.94,
-    "end": 5.12
-   },
-   {
-    "word": "và",
-    "start": 5.2,
-    "end": 5.26
-   },
-   {
-    "word": "cầu",
-    "start": 5.34,
-    "end": 5.5
-   },
-   {
-    "word": "cho",
-    "start": 5.54,
-    "end": 5.64
-   },
-   {
-    "word": "người",
-    "start": 5.68,
-    "end": 5.8
-   },
-   {
-    "word": "đi",
-    "start": 5.84,
-    "end": 5.94
-   },
-   {
-    "word": "bộ,",
-    "start": 5.98,
-    "end": 6.12
-   },
-   {
-    "word": "và",
-    "start": 6.56,
-    "end": 6.66
-   },
-   {
-    "word": "đưa",
-    "start": 6.72,
-    "end": 6.84
-   },
-   {
-    "word": "dự",
-    "start": 6.9,
-    "end": 7.0
-   },
-   {
-    "word": "án",
-    "start": 7.08,
-    "end": 7.22
-   },
-   {
-    "word": "mở",
-    "start": 7.28,
-    "end": 7.4
-   },
-   {
-    "word": "rộng",
-    "start": 7.44,
-    "end": 7.58
-   },
-   {
-    "word": "Võ",
-    "start": 7.62,
-    "end": 7.7
-   },
-   {
-    "word": "Nguyên",
-    "start": 7.76,
-    "end": 7.92
-   },
-   {
-    "word": "Giáp,",
-    "start": 7.96,
-    "end": 8.18
-   },
-   {
-    "word": "Trường",
-    "start": 8.46,
-    "end": 8.64
-   },
-   {
-    "word": "Sa,",
-    "start": 8.72,
-    "end": 8.9
-   },
-   {
-    "word": "Lạc",
-    "start": 9.14,
-    "end": 9.26
-   },
-   {
-    "word": "Long",
-    "start": 9.32,
-    "end": 9.44
-   },
-   {
-    "word": "Quân,",
-    "start": 9.5,
-    "end": 9.66
-   },
-   {
-    "word": "vốn",
-    "start": 10.1,
-    "end": 10.24
-   },
-   {
-    "word": "dự",
-    "start": 10.32,
-    "end": 10.4
-   },
-   {
-    "word": "kiến",
-    "start": 10.46,
-    "end": 10.64
+    "word": "năm",
+    "start": 2.942,
+    "end": 3.082
    },
    {
     "word": "hai",
-    "start": 10.68,
-    "end": 10.8
+    "start": 3.142,
+    "end": 3.242
    },
    {
     "word": "nghìn",
-    "start": 10.84,
-    "end": 11.02
+    "start": 3.282,
+    "end": 3.522
    },
    {
-    "word": "sáu",
-    "start": 11.1,
-    "end": 11.22
+    "word": "không",
+    "start": 3.582,
+    "end": 3.722
    },
    {
     "word": "trăm",
-    "start": 11.26,
-    "end": 11.42
+    "start": 3.762,
+    "end": 3.922
    },
    {
-    "word": "ba",
-    "start": 11.46,
-    "end": 11.56
+    "word": "hai",
+    "start": 3.962,
+    "end": 4.062
    },
    {
     "word": "mươi",
-    "start": 11.6,
-    "end": 11.74
+    "start": 4.122,
+    "end": 4.242
+   },
+   {
+    "word": "sáu,",
+    "start": 4.322,
+    "end": 4.542
+   },
+   {
+    "word": "thành",
+    "start": 4.942,
+    "end": 5.082
+   },
+   {
+    "word": "phố",
+    "start": 5.142,
+    "end": 5.262
+   },
+   {
+    "word": "thống",
+    "start": 5.302,
+    "end": 5.442
+   },
+   {
+    "word": "nhất",
+    "start": 5.482,
+    "end": 5.662
+   },
+   {
+    "word": "hướng",
+    "start": 5.702,
+    "end": 5.862
+   },
+   {
+    "word": "mở",
+    "start": 5.902,
+    "end": 6.022
+   },
+   {
+    "word": "rộng",
+    "start": 6.102,
+    "end": 6.222
+   },
+   {
+    "word": "trục",
+    "start": 6.262,
+    "end": 6.421
+   },
+   {
+    "word": "biển",
+    "start": 6.461,
+    "end": 6.602
+   },
+   {
+    "word": "nối",
+    "start": 6.662,
+    "end": 6.762
+   },
+   {
+    "word": "Hội",
+    "start": 6.802,
+    "end": 6.902
+   },
+   {
+    "word": "An,",
+    "start": 7.002,
+    "end": 7.142
+   },
+   {
+    "word": "tính",
+    "start": 7.382,
+    "end": 7.502
+   },
+   {
+    "word": "làm",
+    "start": 7.562,
+    "end": 7.682
+   },
+   {
+    "word": "hầm",
+    "start": 7.742,
+    "end": 7.922
+   },
+   {
+    "word": "và",
+    "start": 8.002,
+    "end": 8.062
+   },
+   {
+    "word": "cầu",
+    "start": 8.142,
+    "end": 8.262
+   },
+   {
+    "word": "cho",
+    "start": 8.322,
+    "end": 8.402
+   },
+   {
+    "word": "người",
+    "start": 8.442,
+    "end": 8.562
+   },
+   {
+    "word": "đi",
+    "start": 8.602,
+    "end": 8.702
+   },
+   {
+    "word": "bộ.",
+    "start": 8.742,
+    "end": 8.922
+   },
+   {
+    "word": "Tháng",
+    "start": 9.81,
+    "end": 9.97
+   },
+   {
+    "word": "mười,",
+    "start": 10.03,
+    "end": 10.25
+   },
+   {
+    "word": "dự",
+    "start": 10.63,
+    "end": 10.73
+   },
+   {
+    "word": "án",
+    "start": 10.79,
+    "end": 10.93
+   },
+   {
+    "word": "mở",
+    "start": 10.99,
+    "end": 11.09
+   },
+   {
+    "word": "rộng",
+    "start": 11.15,
+    "end": 11.31
+   },
+   {
+    "word": "Võ",
+    "start": 11.35,
+    "end": 11.45
+   },
+   {
+    "word": "Nguyên",
+    "start": 11.49,
+    "end": 11.65
+   },
+   {
+    "word": "Giáp,",
+    "start": 11.69,
+    "end": 11.91
+   },
+   {
+    "word": "Trường",
+    "start": 12.17,
+    "end": 12.35
+   },
+   {
+    "word": "Sa,",
+    "start": 12.43,
+    "end": 12.63
+   },
+   {
+    "word": "Lạc",
+    "start": 12.99,
+    "end": 13.11
+   },
+   {
+    "word": "Long",
+    "start": 13.15,
+    "end": 13.27
+   },
+   {
+    "word": "Quân,",
+    "start": 13.33,
+    "end": 13.51
+   },
+   {
+    "word": "vốn",
+    "start": 13.95,
+    "end": 14.11
+   },
+   {
+    "word": "dự",
+    "start": 14.17,
+    "end": 14.29
+   },
+   {
+    "word": "kiến",
+    "start": 14.35,
+    "end": 14.57
+   },
+   {
+    "word": "hai",
+    "start": 14.61,
+    "end": 14.73
+   },
+   {
+    "word": "nghìn",
+    "start": 14.79,
+    "end": 14.97
+   },
+   {
+    "word": "sáu",
+    "start": 15.03,
+    "end": 15.15
+   },
+   {
+    "word": "trăm",
+    "start": 15.19,
+    "end": 15.37
    },
    {
     "word": "ba",
-    "start": 11.78,
-    "end": 11.88
+    "start": 15.43,
+    "end": 15.51
+   },
+   {
+    "word": "mươi",
+    "start": 15.57,
+    "end": 15.69
+   },
+   {
+    "word": "ba",
+    "start": 15.73,
+    "end": 15.81
    },
    {
     "word": "tỷ",
-    "start": 11.96,
-    "end": 12.06
+    "start": 15.89,
+    "end": 15.97
    },
    {
     "word": "đồng,",
-    "start": 12.12,
-    "end": 12.3
+    "start": 16.03,
+    "end": 16.19
+   },
+   {
+    "word": "được",
+    "start": 16.43,
+    "end": 16.59
+   },
+   {
+    "word": "đưa",
+    "start": 16.63,
+    "end": 16.77
    },
    {
     "word": "vào",
-    "start": 12.68,
-    "end": 12.8
+    "start": 16.83,
+    "end": 16.93
    },
    {
     "word": "diện",
-    "start": 12.84,
-    "end": 12.98
+    "start": 16.97,
+    "end": 17.11
    },
    {
     "word": "ưu",
-    "start": 13.04,
-    "end": 13.14
+    "start": 17.15,
+    "end": 17.23
    },
    {
     "word": "tiên.",
-    "start": 13.18,
-    "end": 13.4
+    "start": 17.27,
+    "end": 17.49
    }
   ]
  },
  {
   "id": "s8",
-  "text": "Đường mở rộng, đất ven biển sẽ còn tăng giá? Bình luận cho Hiệp biết nhé.",
-  "start": 79.04,
-  "dur": 4.545306,
+  "text": "Đường sẽ rộng hơn. Nhưng đất ven biển thì không thể nở thêm. Giá sẽ đi về đâu? Bình luận cho Hiệp biết nhé.",
+  "start": 109.786,
+  "dur": 7.706122,
   "words": [
    {
     "word": "Đường",
-    "start": 0.16,
-    "end": 0.32
-   },
-   {
-    "word": "mở",
-    "start": 0.36,
-    "end": 0.48
-   },
-   {
-    "word": "rộng,",
-    "start": 0.56,
-    "end": 0.74
-   },
-   {
-    "word": "đất",
-    "start": 1.08,
-    "end": 1.22
-   },
-   {
-    "word": "ven",
-    "start": 1.26,
-    "end": 1.38
-   },
-   {
-    "word": "biển",
-    "start": 1.42,
-    "end": 1.58
+    "start": 0.2,
+    "end": 0.36
    },
    {
     "word": "sẽ",
-    "start": 1.64,
-    "end": 1.74
+    "start": 0.4,
+    "end": 0.5
    },
    {
-    "word": "còn",
-    "start": 1.78,
-    "end": 1.88
+    "word": "rộng",
+    "start": 0.56,
+    "end": 0.68
    },
    {
-    "word": "tăng",
-    "start": 1.94,
-    "end": 2.06
+    "word": "hơn.",
+    "start": 0.72,
+    "end": 0.92
    },
    {
-    "word": "giá?",
-    "start": 2.1,
-    "end": 2.32
+    "word": "Nhưng",
+    "start": 1.982,
+    "end": 2.122
+   },
+   {
+    "word": "đất",
+    "start": 2.182,
+    "end": 2.322
+   },
+   {
+    "word": "ven",
+    "start": 2.362,
+    "end": 2.482
+   },
+   {
+    "word": "biển",
+    "start": 2.522,
+    "end": 2.682
+   },
+   {
+    "word": "thì",
+    "start": 2.742,
+    "end": 2.862
+   },
+   {
+    "word": "không",
+    "start": 2.902,
+    "end": 3.042
+   },
+   {
+    "word": "thể",
+    "start": 3.082,
+    "end": 3.182
+   },
+   {
+    "word": "nở",
+    "start": 3.222,
+    "end": 3.342
+   },
+   {
+    "word": "thêm.",
+    "start": 3.382,
+    "end": 3.602
+   },
+   {
+    "word": "Giá",
+    "start": 4.521,
+    "end": 4.701
+   },
+   {
+    "word": "sẽ",
+    "start": 4.781,
+    "end": 4.881
+   },
+   {
+    "word": "đi",
+    "start": 4.901,
+    "end": 5.001
+   },
+   {
+    "word": "về",
+    "start": 5.041,
+    "end": 5.141
+   },
+   {
+    "word": "đâu?",
+    "start": 5.181,
+    "end": 5.341
    },
    {
     "word": "Bình",
-    "start": 3.288,
-    "end": 3.408
+    "start": 6.448,
+    "end": 6.568
    },
    {
     "word": "luận",
-    "start": 3.448,
-    "end": 3.608
+    "start": 6.608,
+    "end": 6.768
    },
    {
     "word": "cho",
-    "start": 3.668,
-    "end": 3.768
+    "start": 6.828,
+    "end": 6.928
    },
    {
     "word": "Hiệp",
-    "start": 3.808,
-    "end": 3.928
+    "start": 6.968,
+    "end": 7.088
    },
    {
     "word": "biết",
-    "start": 3.948,
-    "end": 4.068
+    "start": 7.108,
+    "end": 7.228
    },
    {
     "word": "nhé.",
-    "start": 4.108,
-    "end": 4.288
+    "start": 7.268,
+    "end": 7.448
    }
   ]
  }

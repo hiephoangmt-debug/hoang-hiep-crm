@@ -102,6 +102,8 @@ canvas{position:absolute;left:0;top:0}
 .c3 .n{color:#0b1a3a;border-radius:50%;width:54px;height:54px;display:inline-flex;align-items:center;justify-content:center;font-size:32px}
 .c3 .r{font-size:30px;font-weight:600;line-height:1.3}
 .follow{background:#FE2C55;color:#fff;font-weight:900;font-size:44px;padding:18px 50px;border-radius:60px}
+.pcard{background:#fff;padding:6px;border:3px solid #F6C34A;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.6)}.pcard img{display:block;width:100%;border-radius:6px}.pcard .pl{position:absolute;left:-10px;top:-24px;background:#F6C84F;color:#111;font-weight:900;font-size:22px;padding:5px 14px;border-radius:8px;transform:rotate(-3deg);white-space:nowrap}
+.port{background:#fff;padding:6px;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.6)}.port img{display:block;width:100%;border-radius:6px;filter:sepia(.25)}.port .pc{color:#333;font-size:17px;font-weight:700;text-align:center;padding:6px 2px 2px}
 </style></head><body>
 <canvas id="map" width="1080" height="1920"></canvas>
 <canvas id="vec" width="1080" height="1920"></canvas>
@@ -113,7 +115,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=84.89; window.TOTAL=TOTAL;
+const TOTAL=118.79; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -187,8 +189,8 @@ function drawVec(t){
     poly(R.ts,p,{color:'#FF8A5B',glow:'rgba(0,0,0,.6)',core:'#FFE6DA',width:ww,alpha:wide,blur:3});
     [R.hs,R.ts].forEach(L=>L.forEach((q,i)=>{if(i%5===0)SP.push({k:'c',q:P(q[0],q[1]),r:40,a:wide*p});}));
     if(t>st('s7')){const a=win(t,st('s7')+2.2,TOTAL,.4,.5); if(a>0){poly([R.ts[R.ts.length-1],POI.hoian],ease((t-st('s7')-2.2)/1.0),{color:'#FF8A5B',glow:'rgba(0,0,0,.5)',width:6,alpha:a,blur:2,dash:[14,12]}); SP.push({k:'c',q:P(POI.hoian[0],POI.hoian[1]),r:60,a:a});}}}
-  [['fp',0],['pm',1],['fu',2],['hy',3],['sg',4]].forEach(([k,i])=>{const t0=st('s5')+1.0+i*.35;const a=win(t,t0,w('s5','chín')-0.6,.3,.4); if(a>0) ring(POI[k],18+3*Math.sin(t*6+i),'#FF8A5B',a*ease((t-t0)/.4));});
-  {const d=Math.max(win(t,w('s2','năm')-.2,en('s2')+.1,.5,.4)*.85, win(t,w('s4','đại')-.1,en('s4')+.1,.4,.4)*.4, win(t,w('s5','chín')-0.8,en('s5')+.1,.5,.4)*.9, win(t,w('s7','mở')-.2,en('s7')+.2,.5,.5)*.6); if(d>0) SP.push({k:'c',q:[-999,-999],r:1,a:d});}
+  [['fp',0],['pm',1],['fu',2],['hy',3],['sg',4]].forEach(([k,i])=>{const t0=st('s5')+0.4+i*.3;const a=win(t,t0,w('s5','năm')-0.3,.3,.4); if(a>0) ring(POI[k],18+3*Math.sin(t*6+i),'#FF8A5B',a*ease((t-t0)/.4));});
+  {const d=Math.max(win(t,w('s2','năm')-.2,en('s2')+.1,.5,.4)*.85, win(t,st('s4'),en('s4')+.1,.4,.4)*.85, win(t,w('s5','năm')-0.4,en('s5')+.1,.5,.4)*.9, win(t,w('s7','mở')-.2,en('s7')+.2,.5,.5)*.6); if(d>0) SP.push({k:'c',q:[-999,-999],r:1,a:d});}
 }
 function bez(A,B,lift){const mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2,dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);const nx=dy/L,ny=-dx/L;const s=(nx*0+ny*-1)>0?1:-1;return [mx+s*nx*L*lift,my+s*ny*L*lift];}
 function arc(a,b,prog,col,width,al,lift){if(al<=0||prog<=0)return;const A=P(a[0],a[1]),B=P(b[0],b[1]),M=bez(A,B,lift);const N=80,pts=[];
@@ -216,6 +218,7 @@ function pin(key,html,t0,t1,dy=-92){const e=add(`<div class="dot"></div><div cla
 const X='translateX(-50%)';
 function num(n,title,t0,t1){add(`<div class="gold" style="font-size:130px;line-height:1">0${n}</div>`,{left:'50%',top:'250px',transform:X,width:'1040px'},t0,t1);add(`<div class="h1" style="font-size:48px">${title}</div>`,{left:'50%',top:'410px',transform:X,width:'1040px'},t0+.25,t1,'up');}
 function big(txt,sub,t0,t1,top=1060,size=120){add(`<div class="gold" style="font-size:${size}px">${txt}</div>`,{left:'50%',top:top+'px',transform:X,width:'1040px'},t0,t1);if(sub)add(`<div class="tag" style="font-size:38px;white-space:normal;text-align:center;max-width:940px;line-height:1.25">${sub}</div>`,{left:'50%',top:(top+size+40)+'px',transform:X,width:'max-content',maxWidth:'940px'},t0+.3,t1);}
+function press(id,lab,t0,t1,top,wd,left='50%',rot=-2){return add(`<div class="pcard" style="width:${wd}px"><div class="pl">Nguồn: ${lab}</div><img src="img/vng/press/${id}.png"></div>`,{left,top:top+'px',transform:`translateX(-50%) rotate(${rot}deg)`},t0,t1,'pop');}
 function src(t,t0,t1){add(`<div class="chip" style="font-size:22px;border-width:1px;padding:8px 16px">Nguồn: ${t}</div>`,{left:'50%',top:'1780px',transform:X},t0,t1,'fade');}
 
 function title(k,h,t0,t1){add(`<div class="tag" style="font-size:32px">${k}</div>`,{left:'50%',top:'250px',transform:X},t0,t1,'pop');add(`<div class="h1" style="font-size:54px">${h}</div>`,{left:'50%',top:'330px',transform:X,width:'1040px'},t0+.2,t1,'up');}
@@ -231,9 +234,9 @@ function src(t,t0,t1){add(`<div class="chip" style="font-size:22px;border-width:
 function geo(p,html,t0,t1,dx=0,dy=0){const e=add(`<div class="lab2" style="left:${dx}px;top:${dy}px">${html}</div>`,{},t0,t1,'pin');e.n.classList.add('pin');e.poi=p;return e;}
 function stag(e,sel,ts){e.upd=(p,n)=>{n.querySelectorAll(sel).forEach((r,i)=>{const k=ease((p-(ts[i]-e.t0))/.6);r.style.opacity=Math.min(1,k*2);const g=r.querySelector('[data-w]');if(g)g.style.width=(+g.dataset.w*k)+'%';const h=r.querySelector('[data-h]');if(h)h.style.height=(+h.dataset.h*k)+'px';});};}
 // s0 hook (flycam)
-add('<div class="h1" style="font-size:52px">Đường biển đắt nhất Đà Nẵng</div>',{left:'50%',top:'290px',transform:X,width:'1040px'},.2,en('s0'),'up');
-add('<div class="gold" style="font-size:118px">20 NĂM TRƯỚC<br>LÀ BÃI CÁT</div>',{left:'50%',top:'400px',transform:X,width:'1040px'},w('s0','hơn'),en('s0'));
-add('<div class="tag" style="font-size:42px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">Giờ đã bắt đầu chật</div>',{left:'50%',top:'760px',transform:X},w('s0','giờ'),en('s0'));
+add('<div class="h1" style="font-size:52px">Đường biển giá đất cao bậc nhất Đà Nẵng</div>',{left:'50%',top:'290px',transform:X,width:'1040px'},.2,en('s0'),'up');
+add('<div class="gold" style="font-size:118px">20 NĂM TRƯỚC<br>LÀ BÃI CÁT</div>',{left:'50%',top:'460px',transform:X,width:'1040px'},w('s0','hơn'),en('s0'));
+add('<div class="tag" style="font-size:42px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">Và nó đang chật</div>',{left:'50%',top:'820px',transform:X},w('s0','và'),en('s0'));
 // s1 axis
 title('TRỤC BIỂN 27 KM','Hoàng Sa – Võ Nguyên Giáp – Trường Sa',st('s1'),en('s1'));
 geo(POI.vnglab,'<div class="chip" style="font-size:28px">Võ Nguyên Giáp · <b>hơn 7 km</b></div>',st('s1')+1.6,en('s1'),-165,0);
@@ -242,52 +245,61 @@ geo(POI.tslab,'<div class="chip" style="font-size:26px;border-color:#FF8A5B">TR�
 src('OpenStreetMap · Báo Người Quan Sát, SGGP',st('s1')+.5,en('s1'));
 // s2 timeline
 title('20 NĂM TRƯỚC','Tuyến du lịch Sơn Trà – Điện Ngọc',st('s2'),en('s2'));
-{const ts=[w('s2','năm'),w('s2','tháng'),w('s2','thông')+.6];
+{const ts=[w('s2','năm'),w('s2','ngày'),w('s2','nối')-1.0];
  const e=add(`<div class="tl"><div class="it"><div class="d">2002</div><div class="x">Khởi công tuyến du lịch ven biển Sơn Trà – Điện Ngọc<small>rộng 45 m · vốn gần 400 tỷ đồng</small></div></div><div class="it"><div class="d">29/3/2005</div><div class="x">Thông xe tuyến ven biển<small>"Con đường 5 sao" của Đà Nẵng</small></div></div><div class="it"><div class="d">2007</div><div class="x">Nối liền Đà Nẵng – Cửa Đại (Hội An)<small>Quảng Nam làm tiếp đoạn Điện Ngọc – Cửa Đại</small></div></div></div>`,{left:'50%',top:'500px',transform:X},ts[0]-.1,en('s2'),'fade');
  stepIn(e,ts);}
-src('Tuổi Trẻ (2005), Thanh Niên, SGGP, CADN',st('s2')+.4,en('s2'));
+press('p2005','Tuổi Trẻ · 8/5/2005',w('s2','vốn')-.2,en('s2'),1010,470,'50%',-2);
+src('Tuổi Trẻ 8/5/2005 · Thanh Niên · SGGP',st('s2')+.4,en('s2'));
 // s3 before/after
 title('ẢNH VỆ TINH TRƯỚC & SAU','Khu Furama – Pullman',st('s3'),en('s3'));
 // s4 naming
-title('12/12/2013','Nghị quyết 50/2013/NQ-HĐND',st('s4'),en('s4'));
-geo(POI.vnglab,'<div class="chip" style="font-size:28px">Võ Nguyên Giáp · <b>hơn 7 km</b></div>',st('s4')+.2,en('s4'),-165,0);
-geo(POI.hslab,'<div class="chip" style="font-size:26px;border-color:#6FE3FF">HOÀNG SA <b style="color:#9FEFFF">↑ Sơn Trà</b></div>',w('s4','hoàng'),en('s4'),40,-70);
-geo(POI.tslab,'<div class="chip" style="font-size:26px;border-color:#FF8A5B">TRƯỜNG SA <b style="color:#FFB08F">↓ Hội An</b></div>',w('s4','trường'),en('s4'),-150,40);
+title('12/12/2013 · 28/12/2013','Đặt tên đường Võ Nguyên Giáp',st('s4'),en('s4'));
+add('<div class="port" style="width:330px"><img src="img/vng/vng_pd.jpg"><div class="pc">Đại tướng Võ Nguyên Giáp<br><span style="font-weight:500;font-size:14px;color:#777">Ảnh: Wikimedia Commons (public domain)</span></div></div>',{left:'40px',top:'470px',transform:'rotate(-3deg)'},st('s4')+.3,en('s4'),'pop');
+press('p2013','Tuổi Trẻ · 28/12/2013',w('s4','ngày',1)-.2,en('s4'),480,560,'690px',2);
 add('<div class="gold" style="font-size:74px">ĐẠI TƯỚNG<br>VÕ NGUYÊN GIÁP</div>',{left:'50%',top:'1170px',transform:X,width:'1040px'},w('s4','đại'),en('s4'));
 // s5 hotels + land price
 title('KHÁCH SẠN MỌC KÍN TUYẾN','Giá đất tăng mạnh',st('s5'),en('s5'));
-[['fp','Four Points',-150,0],['pm','Pullman',-130,0],['fu','Furama',150,10],['hy','Hyatt Regency',190,0],['sg','Sheraton Grand',200,0]].forEach(([k,n,dx,dy],i)=>geo(POI[k],`<div class="chip" style="font-size:24px">${n}</div>`,st('s5')+1.1+i*.35,w('s5','chín')-0.6,dx,dy));
-{const t0=w('s5','chín')-0.7;const ts=[w('s5','chín'),w('s5','lên'),w('s5','đoạn')];
- const sc=[['98,8','Bảng giá cũ','đến 2024 · NHC–PVĐ',98.8,'#6FE3FF'],['220','Bảng giá 2026','NHC–PVĐ',220,'#F6C34A'],['279,6','Đắt nhất ĐN','2026 · PVĐ–VVK',279.6,'#FF6B4A']];
- const e=add(`<div class="calc"><div style="font-weight:900;font-size:30px;color:#FFD45A;letter-spacing:1px">GIÁ ĐẤT Ở MẶT TIỀN · TRIỆU ĐỒNG/M²</div><div class="sbars" style="height:600px">${sc.map(c=>`<div class="sb2"><div class="v" style="color:${c[4]};font-size:56px">${c[0]}</div><div class="b" style="background:linear-gradient(180deg,${c[4]},rgba(0,0,0,.25));box-shadow:0 0 26px ${c[4]}88" data-h="${Math.round(c[3]*1.6)}"></div><div class="l" style="color:${c[4]}">${c[1]}</div><div class="s">${c[2]}</div></div>`).join('')}</div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s5'),'fade');
+[['fp','Four Points',-150,0],['pm','Pullman',-130,0],['fu','Furama',150,10],['hy','Hyatt Regency',190,0],['sg','Sheraton Grand',200,0]].forEach(([k,n,dx,dy],i)=>geo(POI[k],`<div class="chip" style="font-size:24px">${n}</div>`,st('s5')+0.5+i*.3,w('s5','năm')-0.3,dx,dy));
+{const t0=w('s5','năm')-0.3;const ts=[w('s5','chín'),w('s5','lên')];
+ const sc=[['98,8','Năm 2020','Cao nhất toàn TP Đà Nẵng',98.8,'#6FE3FF'],['220','7/2025 → 2026','Võ Nguyên Giáp (NHC – PVĐ)',220,'#F6C34A']];
+ const e=add(`<div class="calc"><div style="font-weight:900;font-size:30px;color:#FFD45A;letter-spacing:1px">GIÁ ĐẤT Ở NHÀ NƯỚC · TRIỆU ĐỒNG/M²</div><div class="sbars" style="height:560px;justify-content:space-evenly">${sc.map(c=>`<div class="sb2" style="width:300px"><div class="v" style="color:${c[4]};font-size:62px">${c[0]}</div><div class="b" style="width:170px;background:linear-gradient(180deg,${c[4]},rgba(0,0,0,.25));box-shadow:0 0 26px ${c[4]}88" data-h="${Math.round(c[3]*1.6)}"></div><div class="l" style="color:${c[4]};font-size:30px">${c[1]}</div><div class="s" style="font-size:22px">${c[2]}</div></div>`).join('')}</div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s5'),'fade');
  stag(e,'.sb2',ts);}
-add('<div class="tag" style="font-size:54px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">×2,2</div>',{left:'31%',top:'735px',transform:'translateX(-50%) rotate(-6deg)'},w('s5','lên')+.7,en('s5'),'pop');
-src('Bảng giá đất TP Đà Nẵng · đến 2024 và năm 2026',w('s5','giá'),en('s5'));
+add('<div class="tag" style="font-size:54px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">×2,2</div>',{left:'50%',top:'640px',transform:'translateX(-50%) rotate(-6deg)'},w('s5','gấp'),en('s5'),'pop');
+add('<div class="chip" style="font-size:28px">Giữ nguyên trong bảng giá <b>2026</b></div>',{left:'30%',top:'580px',transform:X},w('s5','giữ'),en('s5'),'pop');
+press('p2020','Tuổi Trẻ · 18/4/2020',w('s5','chín')-.3,w('s5','từ',1)-.1,1145,400,'50%',-2);
+press('p2025','Người Lao Động · 9/7/2025',w('s5','từ',1),w('s5','giữ')-.1,1145,420,'50%',2);
+press('p2026a','Tuổi Trẻ · 30/5/2026',w('s5','giữ'),en('s5'),1145,430,'50%',-2);
+src('Tuổi Trẻ 18/4/2020 · Người Lao Động 9/7/2025 · Tuổi Trẻ 30/5/2026',w('s5','năm'),en('s5'));
 // s6 congestion (flycam)
 title('CON ĐƯỜNG ĐÃ CHẬT','Mùa du lịch',st('s6'),en('s6'));
 add('<div class="gold" style="font-size:130px">4 LÀN XE</div>',{left:'50%',top:'520px',transform:X,width:'1040px'},w('s6','bốn'),en('s6'));
-add('<div class="tag" style="font-size:36px;white-space:normal;text-align:center;max-width:900px;line-height:1.3">Xe đưa đón khách + người đi bộ ra biển<br>dồn về một trục đường</div>',{left:'50%',top:'750px',transform:X,width:'max-content'},w('s6','mùa'),en('s6'));
+add('<div class="tag" style="font-size:36px;white-space:normal;text-align:center;max-width:900px;line-height:1.3">Xe đưa đón khách + người đi bộ ra biển<br>dồn về một trục đường</div>',{left:'50%',top:'800px',transform:X,width:'max-content'},w('s6','mùa'),en('s6'));
+add('<div class="chip" style="font-size:26px">Mặt đường 15 m · Sở GTVT Đà Nẵng, <b>11/2020</b></div>',{left:'50%',top:'700px',transform:X},w('s6','bốn')+.4,en('s6'),'pop');
+add('<div class="stamp" style="font-size:70px">ĐÃ CHẬT</div>',{left:'50%',top:'1080px',transform:X},w('s6','chật')-.35,en('s6'),'pop');
 src('Dân trí (11/2020): mặt đường hiện 4 làn xe (15 m)',st('s6')+.4,en('s6'));
 // s7 expansion
-title('KẾ HOẠCH MỞ RỘNG','Trục biển nối Hội An',st('s7'),en('s7'));
-{const e=add(`<div class="rbar"><div class="hd">MẶT ĐƯỜNG (phương án nghiên cứu)</div>
+title('VÀ ĐÀ NẴNG ĐÃ RA TAY','Kế hoạch mở rộng trục biển',st('s7'),en('s7'));
+{const e=add(`<div class="rbar"><div class="hd">MẶT ĐƯỜNG · phương án nghiên cứu 11/2020</div>
  <div class="rw"><div class="nm">Hiện tại</div><div class="tr"><div class="rg" data-w="62" style="left:0;width:0;background:linear-gradient(90deg,#9AA4B2,#5f6b7c)"></div><div class="vl" style="left:12px">4 làn · 15 m</div></div></div>
  <div class="rw"><div class="nm" style="color:#FFD45A">Mở rộng</div><div class="tr"><div class="rg" data-w="88" style="left:0;width:0;background:linear-gradient(90deg,#CC8418,#F6BC3E,#FFEA9A)"></div><div class="vl" style="left:12px;color:#1b1205">6 làn · 21 m</div></div></div></div>`,{left:'50%',top:'470px',transform:X},w('s7','mở')-.1,en('s7'),'fade');
  const ts=[w('s7','mở')+.1,w('s7','mở')+.9];
  e.upd=(p,n)=>n.querySelectorAll('.rw').forEach((r,i)=>{const k=ease((p-(ts[i]-e.t0))/.8);r.style.opacity=Math.min(1,k*2);const g=r.querySelector('.rg');g.style.width=(+g.dataset.w*k)+'%';});}
 add('<div class="chip" style="font-size:30px">🚶 Hầm &amp; cầu cho người đi bộ ra biển</div>',{left:'50%',top:'780px',transform:X},w('s7','hầm'),en('s7'),'pop');
 big('2.633 TỶ','Mở rộng Võ Nguyên Giáp – Trường Sa – Lạc Long Quân · dự án ưu tiên 10/2026',w('s7','kiến')+.2,en('s7'),1010,120);
-src('UBND TP Đà Nẵng (3/2026) · Tuổi Trẻ 7/10/2026 · Dân trí 2020',st('s7')+.4,en('s7'));
+press('p2026b','Tuổi Trẻ · 13/3/2026',w('s7','tháng')+.2,w('s7','tháng',1)-.1,960,440,'50%',-2);
+press('p2026c','Tuổi Trẻ · 7/10/2026',w('s7','tháng',1),w('s7','kiến')+.1,960,440,'50%',2);
+src('Tuổi Trẻ 13/3/2026 & 7/10/2026 · Dân trí 11/2020',st('s7')+.4,en('s7'));
 // s8 CTA (flycam)
-add('<div class="h1" style="font-size:50px">Đường mở rộng,</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s8'),TOTAL,'up');
-add('<div class="gold" style="font-size:92px">ĐẤT VEN BIỂN<br>CÒN TĂNG GIÁ?</div>',{left:'50%',top:'400px',transform:X,width:'1040px'},w('s8','đất'),TOTAL);
-add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'720px',transform:X},w('s8','bình'),TOTAL);
+add('<div class="h1" style="font-size:50px">Đường sẽ rộng hơn,</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s8'),TOTAL,'up');
+add('<div class="gold" style="font-size:92px">ĐẤT VEN BIỂN<br>CÒN TĂNG GIÁ?</div>',{left:'50%',top:'400px',transform:X,width:'1040px'},w('s8','giá'),TOTAL);
+add('<div class="tag" style="font-size:36px">Đất ven biển không thể nở thêm</div>',{left:'50%',top:'650px',transform:X},w('s8','đất'),TOTAL,'pop');
+add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'760px',transform:X},w('s8','bình'),TOTAL);
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;
 const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const FLY=window.FLY, flyImg={};
-const PH=[{s:'vng/new',old:'vng/old',m:'wipe',t0:st('s3')-0.2,t1:en('s3')+0.25,tw:w('s3','bây')-0.25,lab:'Ảnh vệ tinh Esri Wayback: bản lưu cũ (2/2014) → 2026'}];
+const PH=[{s:'vng/new',old:'vng/old',m:'wipe',t0:st('s3')-0.2,t1:en('s3')+0.25,tw:w('s3','hôm')-0.15,lab:'Ảnh vệ tinh Esri Wayback: bản lưu cũ (2/2014) → 2026'}];
 PH.forEach(p=>{const im=new Image();im.src='img/'+p.s+'.jpg';p.im=im;const o=new Image();o.src='img/'+p.old+'.jpg';p.old=o;p.ok=Promise.all([im,o].map(x=>new Promise(r=>{x.onload=()=>r(1);x.onerror=()=>r(0)})));});
 const phLab=document.createElement('div');phLab.className='chip';phLab.style.cssText='position:absolute;left:28px;font-size:22px;padding:6px 14px;border-width:1px;opacity:0';
 function cover(ctx,im,x,y,W,H,z,px,py){const s=Math.max(W/im.naturalWidth,H/im.naturalHeight)*z;const w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.drawImage(im,x+(W-w)/2+px*(w-W)/2,y+(H-h)/2+py*(h-H)/2,w,h);}
