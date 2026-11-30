@@ -113,7 +113,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=89.56; window.TOTAL=TOTAL;
+const TOTAL=89.67; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -177,9 +177,9 @@ function zone(k,c,t0,t1,t,width=6){const a=win(t,t0,t1,.35,.5);if(a<=0)return;co
 function drawVec(t){
   vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920); SP=[];
   // road Vo Nguyen Giap
-  {const a=win(t,st('s1')+.5,en('s2')+.2,.4,.5); if(a>0){const p=ease((t-st('s1')-.5)/2.2); poly(D.road,p,{color:'#F6C34A',glow:'rgba(246,195,74,.95)',core:'#FFF2C4',width:10,alpha:a,blur:22}); D.road.forEach(q=>SP.push({k:'c',q:P(q[0],q[1]),r:70,a:a*p}));}}
+  {const a=win(t,st('s1')+.5,en('s2')+.2,.4,.5); if(a>0){const p=ease((t-st('s1')-.5)/2.2); poly(D.road,p,{color:'#F6C34A',glow:'rgba(0,0,0,.6)',core:'#FFF6D6',width:9,alpha:a,blur:3}); D.road.forEach((q,i)=>{if(i%3===0)SP.push({k:'c',q:P(q[0],q[1]),r:55,a:a*p});});}}
   // hotels in s2
-  [['fp','four'],['pm','pullman'],['sg','sheraton'],['hy','hyatt']].forEach(([k,kw])=>{const t0=w('s2',kw);const a=win(t,t0,en('s2')+.2,.3,.5); if(a>0) ring(POI[k],22+3*Math.sin(t*6),'#FF8A5B',a*ease((t-t0)/.4));});
+  [['fp','pho'],['pm','pun'],['sg','sê'],['hy','hai']].forEach(([k,kw])=>{const t0=w('s2',kw);const a=win(t,t0,en('s2')+.2,.3,.5); if(a>0) ring(POI[k],22+3*Math.sin(t*6),'#FF8A5B',a*ease((t-t0)/.4));});
   // dim levels for chart scenes
   {const d=Math.max(win(t,st('s3')+.2,en('s3')+.1,.5,.4)*.85, win(t,st('s5')+.2,en('s7')+.2,.5,.5)*.9); if(d>0) SP.push({k:'c',q:[-999,-999],r:1,a:d});}
   // Sun Saphia
@@ -236,10 +236,10 @@ geo(POI.mykhe,'<div style="font-weight:900;font-size:34px;letter-spacing:2px;col
 src('Báo Đà Nẵng · NQ 50/2013/NQ-HĐND',st('s1')+.5,en('s1'));
 // s2 hotel prices
 title('GIÁ PHÒNG MỖI ĐÊM','Tham khảo trang đặt phòng',st('s2'),en('s2'));
-geo(POI.fp,'<div class="chip" style="font-size:26px;text-align:right">Four Points<br><b>từ ~1,3 triệu</b></div>',w('s2','four')+.2,en('s2'),-190,0);
-geo(POI.pm,'<div class="chip" style="font-size:26px;text-align:right">Pullman<br><b>~3 – 9 triệu</b></div>',w('s2','pullman')+.2,en('s2'),-180,0);
-geo(POI.sg,'<div class="chip" style="font-size:26px">Sheraton Grand<br><b>từ ~3,3 triệu</b></div>',w('s2','sheraton')+.2,en('s2'),200,0);
-geo(POI.hy,'<div class="chip" style="font-size:26px">Hyatt Regency<br><b>~4 – 12 triệu</b></div>',w('s2','hyatt')+.2,en('s2'),190,0);
+geo(POI.fp,'<div class="chip" style="font-size:26px;text-align:right">Four Points<br><b>từ ~1,3 triệu</b></div>',w('s2','pho')+.2,en('s2'),-190,0);
+geo(POI.pm,'<div class="chip" style="font-size:26px;text-align:right">Pullman<br><b>~3 – 9 triệu</b></div>',w('s2','pun')+.2,en('s2'),-180,0);
+geo(POI.sg,'<div class="chip" style="font-size:26px">Sheraton Grand<br><b>từ ~3,3 triệu</b></div>',w('s2','sê')+.2,en('s2'),200,0);
+geo(POI.hy,'<div class="chip" style="font-size:26px">Hyatt Regency<br><b>~4 – 12 triệu</b></div>',w('s2','hai')+.2,en('s2'),190,0);
 src('Booking, Trip.com, Da Nang Hotel Guide · giá thay đổi theo mùa',st('s2')+.5,en('s2'));
 // s3 occupancy
 title('VẪN GẦN KÍN PHÒNG','Công suất quý III/2026',st('s3'),en('s3'));
@@ -265,17 +265,21 @@ title('THỬ TÍNH 1 STUDIO','Ví dụ minh họa',st('s6'),en('s6'));
  const e=add(`<div class="calc"><div class="ln">1,2 tr/đêm × 30 đêm × <b>65%</b> lấp đầy</div><div class="ln">≈ <b>23 triệu</b> doanh thu/tháng</div><div class="ln">− ~35% chi phí vận hành ≈ <b>15 triệu</b></div><div class="sbars">${sc.map((c,i)=>`<div class="sb2"><div class="v" style="color:${c[4]}">${c[1]}</div><div class="b" style="background:${c[4]}" data-h="${c[3]*13}"></div><div class="l" style="color:${c[4]}">${c[0]}</div><div class="s">${c[2]}</div></div>`).join('')}</div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s6'),'fade');
  e.upd=(p,n)=>{n.querySelectorAll('.ln').forEach((r,i)=>{r.style.opacity=ease((p-(ts[i]-t0))/.5);});n.querySelectorAll('.sb2').forEach((r,i)=>{const k=ease((p-(ts[2]-t0)-.6-i*.35)/.7);r.style.opacity=Math.min(1,k*2);r.querySelector('.b').style.height=(+r.querySelector('.b').dataset.h*k)+'px';});};}
 src('Giả định của Hiệp: giá/đêm, lấp đầy, chi phí ~35%',st('s6')+.4,en('s6'));
-// s7 caveats
-title('NHƯNG HÃY NHỚ','3 điều trước khi xuống tiền',st('s7'),en('s7'));
-[['①','GIÁ BÁN CHƯA CÔNG BỐ','#F6C34A','Chưa đủ dữ liệu để tính tỷ suất cho thuê',470,w('s7','thứ')],
- ['②','ĐẤT THƯƠNG MẠI DỊCH VỤ','#6FE3FF','Cho thuê theo đêm là kinh doanh lưu trú',780,w('s7','thứ',1)],
- ['③','NGUỒN CUNG TĂNG ~1/3','#FF8A5B','Đến 2028 cạnh tranh giá phòng sẽ gắt hơn',1090,w('s7','thứ',2)]].forEach(c=>
- add(`<div class="c3" style="border-color:${c[2]}"><div class="h"><span class="n" style="background:${c[2]}">${c[0]}</span><span style="color:${c[2]}">${c[1]}</span></div><div class="r">${c[3]}</div></div>`,{left:'50%',top:c[4]+'px',transform:X},c[5],en('s7'),'pop'));
-src('The Leader, Hoteljob · nguồn cung khách sạn Đà Nẵng 2026',st('s7')+.4,en('s7'));
+// s7 land price
+title('GIÁ ĐẤT NHÀ NƯỚC','Mặt tiền Võ Nguyên Giáp',st('s7'),en('s7'));
+{const t0=w('s7','bảng');const ts=[w('s7','chín'),w('s7','lên'),w('s7','lên',1)];
+ const sc=[['98,8','Bảng giá cũ','đến 2024 · NHC–PVĐ',98.8,'#6FE3FF'],['220','Bảng giá 2026','NHC–PVĐ',220,'#F6C34A'],['279,6','Đắt nhất ĐN','2026 · PVĐ–VVK',279.6,'#FF6B4A']];
+ const e=add(`<div class="calc"><div class="ch" style="font-weight:900;font-size:30px;color:#FFD45A;letter-spacing:1px">GIÁ ĐẤT Ở MẶT TIỀN · TRIỆU ĐỒNG/M²</div><div class="sbars" style="height:600px">${sc.map(c=>`<div class="sb2"><div class="v" style="color:${c[4]};font-size:56px">${c[0]}</div><div class="b" style="background:linear-gradient(180deg,${c[4]},rgba(0,0,0,.25));box-shadow:0 0 26px ${c[4]}88" data-h="${Math.round(c[3]*1.6)}"></div><div class="l" style="color:${c[4]}">${c[1]}</div><div class="s">${c[2]}</div></div>`).join('')}</div></div>`,{left:'50%',top:'470px',transform:X},t0,en('s7'),'fade');
+ stag(e,'.sb2',ts);}
+add('<div class="tag" style="font-size:54px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">×2,2</div>',{left:'31%',top:'735px',transform:'translateX(-50%) rotate(-6deg)'},w('s7','lên')+.7,en('s7'),'pop');
+add('<div class="tag" style="font-size:42px">ĐẤT SÁT BIỂN CHỈ CÓ MỘT</div>',{left:'50%',top:'1290px',transform:X},w('s7','đất',2),en('s7'),'pop');
+src('Bảng giá đất TP Đà Nẵng (UBND TP) · giai đoạn đến 2024 và năm 2026',st('s7')+.4,en('s7'));
 // s8 CTA
 add('<div class="h1" style="font-size:50px">Nếu là bạn, cho thuê</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},st('s8'),TOTAL,'up');
 add('<div class="gold" style="font-size:96px">THEO ĐÊM<br>hay THEO THÁNG?</div>',{left:'50%',top:'410px',transform:X,width:'1040px'},w('s8','theo'),TOTAL);
 add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'720px',transform:X},w('s8','bình'),TOTAL);
+add('<img src="sig/tatiland_logo.png" style="width:250px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.9)) drop-shadow(0 0 2px rgba(0,0,0,.8))">',{right:'40px',top:'64px'},0,st('s8')-.3,'fade');
+add('<div style="background:rgba(255,255,255,.94);padding:26px 40px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.55)"><img src="sig/tatiland_logo.png" style="width:560px;display:block"></div>',{left:'50%',top:'880px',transform:X},st('s8')+.2,TOTAL,'pop');
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;

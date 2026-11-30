@@ -347,203 +347,233 @@
  },
  {
   "id": "s2",
-  "text": "Giá phòng mỗi đêm, tham khảo trên các trang đặt phòng: Four Points từ khoảng một triệu ba. Pullman khoảng ba đến chín triệu. Sheraton Grand từ khoảng ba triệu ba. Hyatt Regency khoảng bốn đến mười hai triệu.",
+  "text": "Giá phòng mỗi đêm, tham khảo trên các trang đặt phòng: Pho Poin từ khoảng một triệu ba. Pun mần khoảng ba đến chín triệu. Sê ra tần Gren từ khoảng ba triệu ba. Hai ất Ri giần xi khoảng bốn đến mười hai triệu.",
   "start": 17.113,
-  "dur": 11.911836734693878,
+  "dur": 11.023673469387756,
   "words": [
    {
-    "end": 0.28,
-    "start": 0.18,
+    "end": 0.32,
+    "start": 0.2,
     "word": "Giá"
    },
    {
-    "end": 0.48,
-    "start": 0.32,
+    "end": 0.5,
+    "start": 0.36,
     "word": "phòng"
    },
    {
     "end": 0.64,
-    "start": 0.52,
+    "start": 0.54,
     "word": "mỗi"
    },
    {
-    "end": 0.86,
+    "end": 0.84,
     "start": 0.68,
     "word": "đêm,"
    },
    {
-    "end": 1.44,
-    "start": 1.3,
+    "end": 1.3,
+    "start": 1.18,
     "word": "tham"
    },
    {
-    "end": 1.64,
-    "start": 1.48,
+    "end": 1.54,
+    "start": 1.34,
     "word": "khảo"
    },
    {
-    "end": 1.86,
-    "start": 1.68,
+    "end": 1.76,
+    "start": 1.62,
     "word": "trên"
    },
    {
-    "end": 2.0,
-    "start": 1.9,
+    "end": 1.88,
+    "start": 1.8,
     "word": "các"
    },
    {
-    "end": 2.18,
-    "start": 2.04,
+    "end": 2.1,
+    "start": 1.92,
     "word": "trang"
    },
    {
-    "end": 2.34,
-    "start": 2.22,
+    "end": 2.24,
+    "start": 2.12,
     "word": "đặt"
    },
    {
-    "end": 2.58,
-    "start": 2.36,
+    "end": 2.48,
+    "start": 2.28,
     "word": "phòng:"
    },
    {
-    "end": 3.28,
-    "start": 3.16,
-    "word": "Four"
+    "end": 3.04,
+    "start": 2.92,
+    "word": "Pho"
    },
    {
-    "end": 3.64,
-    "start": 3.34,
-    "word": "Points"
+    "end": 3.36,
+    "start": 3.12,
+    "word": "Poin"
    },
    {
-    "end": 3.84,
-    "start": 3.74,
+    "end": 3.52,
+    "start": 3.42,
     "word": "từ"
    },
    {
-    "end": 4.04,
-    "start": 3.88,
+    "end": 3.74,
+    "start": 3.56,
     "word": "khoảng"
    },
    {
-    "end": 4.18,
-    "start": 4.08,
+    "end": 3.88,
+    "start": 3.78,
     "word": "một"
    },
    {
-    "end": 4.36,
-    "start": 4.2,
+    "end": 4.04,
+    "start": 3.9,
     "word": "triệu"
    },
    {
-    "end": 4.58,
-    "start": 4.4,
+    "end": 4.28,
+    "start": 4.08,
     "word": "ba."
    },
    {
-    "end": 5.52,
-    "start": 5.2,
-    "word": "Pullman"
+    "end": 4.86,
+    "start": 4.74,
+    "word": "Pun"
    },
    {
-    "end": 5.72,
-    "start": 5.56,
+    "end": 5.06,
+    "start": 4.92,
+    "word": "mần"
+   },
+   {
+    "end": 5.26,
+    "start": 5.1,
     "word": "khoảng"
    },
    {
-    "end": 5.92,
-    "start": 5.76,
+    "end": 5.44,
+    "start": 5.3,
     "word": "ba"
    },
    {
-    "end": 6.1,
-    "start": 5.98,
+    "end": 5.64,
+    "start": 5.5,
     "word": "đến"
    },
    {
-    "end": 6.26,
-    "start": 6.14,
+    "end": 5.8,
+    "start": 5.68,
     "word": "chín"
    },
    {
-    "end": 6.54,
-    "start": 6.3,
+    "end": 6.08,
+    "start": 5.84,
     "word": "triệu."
    },
    {
-    "end": 7.6,
-    "start": 7.12,
-    "word": "Sheraton"
+    "end": 6.62,
+    "start": 6.5,
+    "word": "Sê"
    },
    {
-    "end": 7.98,
-    "start": 7.66,
-    "word": "Grand"
+    "end": 6.76,
+    "start": 6.66,
+    "word": "ra"
    },
    {
-    "end": 8.18,
-    "start": 8.08,
+    "end": 6.96,
+    "start": 6.82,
+    "word": "tần"
+   },
+   {
+    "end": 7.28,
+    "start": 7.0,
+    "word": "Gren"
+   },
+   {
+    "end": 7.48,
+    "start": 7.38,
     "word": "từ"
    },
    {
-    "end": 8.4,
-    "start": 8.22,
+    "end": 7.7,
+    "start": 7.52,
     "word": "khoảng"
    },
    {
-    "end": 8.54,
-    "start": 8.44,
+    "end": 7.84,
+    "start": 7.76,
     "word": "ba"
    },
    {
-    "end": 8.74,
-    "start": 8.58,
+    "end": 8.039,
+    "start": 7.9,
     "word": "triệu"
    },
    {
-    "end": 8.98,
-    "start": 8.78,
+    "end": 8.26,
+    "start": 8.1,
     "word": "ba."
    },
    {
-    "end": 9.84,
-    "start": 9.6,
-    "word": "Hyatt"
+    "end": 8.82,
+    "start": 8.72,
+    "word": "Hai"
    },
    {
-    "end": 10.48,
-    "start": 9.88,
-    "word": "Regency"
+    "end": 8.96,
+    "start": 8.86,
+    "word": "ất"
    },
    {
-    "end": 10.72,
-    "start": 10.54,
+    "end": 9.2,
+    "start": 9.0,
+    "word": "Ri"
+   },
+   {
+    "end": 9.46,
+    "start": 9.32,
+    "word": "giần"
+   },
+   {
+    "end": 9.66,
+    "start": 9.54,
+    "word": "xi"
+   },
+   {
+    "end": 9.88,
+    "start": 9.7,
     "word": "khoảng"
    },
    {
-    "end": 10.92,
-    "start": 10.8,
+    "end": 10.06,
+    "start": 9.94,
     "word": "bốn"
    },
    {
-    "end": 11.1,
-    "start": 10.96,
+    "end": 10.24,
+    "start": 10.1,
     "word": "đến"
    },
    {
-    "end": 11.24,
-    "start": 11.14,
+    "end": 10.38,
+    "start": 10.28,
     "word": "mười"
    },
    {
-    "end": 11.4,
-    "start": 11.28,
+    "end": 10.52,
+    "start": 10.42,
     "word": "hai"
    },
    {
-    "end": 11.68,
-    "start": 11.44,
+    "end": 10.78,
+    "start": 10.56,
     "word": "triệu."
    }
   ]
@@ -551,7 +581,7 @@
  {
   "id": "s3",
   "text": "Giá cao nhưng phòng vẫn gần kín. Quý ba năm nay, công suất khách sạn bốn sao khoảng tám mươi tám phần trăm, năm sao khoảng chín mươi phần trăm. Giá phòng bình quân toàn thành phố khoảng hai triệu bốn trăm năm mươi nghìn đồng một đêm.",
-  "start": 29.375,
+  "start": 28.487,
   "dur": 10.684081632653061,
   "words": [
    {
@@ -798,9 +828,9 @@
  },
  {
   "id": "s4",
-  "text": "Ngay giữa cụm khách sạn này, ở góc Võ Nguyên Giáp, Trường Sa và Nguyễn Đức Thuận, là Sun Saphia Residence, với bảy trăm tám mươi hai căn, trong đó năm trăm mười ba căn studio rộng ba mươi mét vuông.",
-  "start": 40.409,
-  "dur": 10.919183673469387,
+  "text": "Ngay giữa cụm khách sạn này, ở góc Võ Nguyên Giáp, Trường Sa và Nguyễn Đức Thuận, là Xăn Sa phi a Rê đi dần, với bảy trăm tám mươi hai căn, trong đó năm trăm mười ba căn xờ tiu đi ô rộng ba mươi mét vuông.",
+  "start": 39.521,
+  "dur": 10.997551020408164,
   "words": [
    {
     "end": 0.3,
@@ -808,48 +838,48 @@
     "word": "Ngay"
    },
    {
-    "end": 0.46,
+    "end": 0.48,
     "start": 0.34,
     "word": "giữa"
    },
    {
-    "end": 0.62,
-    "start": 0.5,
+    "end": 0.66,
+    "start": 0.54,
     "word": "cụm"
    },
    {
-    "end": 0.78,
-    "start": 0.66,
+    "end": 0.84,
+    "start": 0.7,
     "word": "khách"
    },
    {
-    "end": 0.96,
-    "start": 0.84,
+    "end": 1.0,
+    "start": 0.88,
     "word": "sạn"
    },
    {
-    "end": 1.16,
-    "start": 1.0,
+    "end": 1.26,
+    "start": 1.06,
     "word": "này,"
    },
    {
-    "end": 1.62,
-    "start": 1.56,
+    "end": 1.68,
+    "start": 1.6,
     "word": "ở"
    },
    {
-    "end": 1.8,
-    "start": 1.66,
+    "end": 1.86,
+    "start": 1.72,
     "word": "góc"
    },
    {
-    "end": 1.94,
-    "start": 1.86,
+    "end": 2.0,
+    "start": 1.9,
     "word": "Võ"
    },
    {
     "end": 2.2,
-    "start": 2.02,
+    "start": 2.04,
     "word": "Nguyên"
    },
    {
@@ -858,162 +888,197 @@
     "word": "Giáp,"
    },
    {
-    "end": 2.84,
-    "start": 2.66,
+    "end": 2.86,
+    "start": 2.7,
     "word": "Trường"
    },
    {
     "end": 3.12,
-    "start": 2.92,
+    "start": 2.94,
     "word": "Sa"
    },
    {
-    "end": 3.32,
-    "start": 3.24,
+    "end": 3.28,
+    "start": 3.2,
     "word": "và"
    },
    {
-    "end": 3.5,
-    "start": 3.38,
+    "end": 3.48,
+    "start": 3.34,
     "word": "Nguyễn"
    },
    {
-    "end": 3.64,
-    "start": 3.54,
+    "end": 3.6,
+    "start": 3.52,
     "word": "Đức"
    },
    {
-    "end": 3.86,
-    "start": 3.7,
+    "end": 3.82,
+    "start": 3.66,
     "word": "Thuận,"
    },
    {
-    "end": 4.48,
-    "start": 4.34,
+    "end": 4.28,
+    "start": 4.18,
     "word": "là"
    },
    {
+    "end": 4.5,
+    "start": 4.36,
+    "word": "Xăn"
+   },
+   {
     "end": 4.74,
-    "start": 4.58,
-    "word": "Sun"
+    "start": 4.56,
+    "word": "Sa"
+   },
+   {
+    "end": 4.94,
+    "start": 4.8,
+    "word": "phi"
+   },
+   {
+    "end": 5.06,
+    "start": 5.0,
+    "word": "a"
    },
    {
     "end": 5.22,
-    "start": 4.84,
-    "word": "Saphia"
+    "start": 5.12,
+    "word": "Rê"
    },
    {
-    "end": 5.8,
-    "start": 5.3,
-    "word": "Residence,"
+    "end": 5.36,
+    "start": 5.28,
+    "word": "đi"
    },
    {
-    "end": 6.66,
-    "start": 6.54,
+    "end": 5.6,
+    "start": 5.42,
+    "word": "dần,"
+   },
+   {
+    "end": 6.12,
+    "start": 5.96,
     "word": "với"
    },
    {
-    "end": 6.8,
-    "start": 6.7,
+    "end": 6.3,
+    "start": 6.18,
     "word": "bảy"
    },
    {
-    "end": 7.0,
-    "start": 6.84,
+    "end": 6.52,
+    "start": 6.36,
     "word": "trăm"
    },
    {
-    "end": 7.2,
-    "start": 7.06,
+    "end": 6.76,
+    "start": 6.62,
     "word": "tám"
    },
    {
-    "end": 7.38,
-    "start": 7.26,
+    "end": 6.96,
+    "start": 6.82,
     "word": "mươi"
    },
    {
-    "end": 7.54,
-    "start": 7.42,
+    "end": 7.12,
+    "start": 7.0,
     "word": "hai"
    },
    {
-    "end": 7.78,
-    "start": 7.62,
+    "end": 7.38,
+    "start": 7.2,
     "word": "căn,"
    },
    {
-    "end": 8.26,
-    "start": 8.119,
+    "end": 7.88,
+    "start": 7.7,
     "word": "trong"
    },
    {
-    "end": 8.4,
-    "start": 8.3,
+    "end": 8.06,
+    "start": 7.92,
     "word": "đó"
    },
    {
-    "end": 8.56,
-    "start": 8.44,
+    "end": 8.24,
+    "start": 8.14,
     "word": "năm"
    },
    {
-    "end": 8.74,
-    "start": 8.6,
+    "end": 8.46,
+    "start": 8.3,
     "word": "trăm"
    },
    {
-    "end": 8.92,
-    "start": 8.78,
+    "end": 8.68,
+    "start": 8.52,
     "word": "mười"
    },
    {
-    "end": 9.04,
-    "start": 8.96,
+    "end": 8.82,
+    "start": 8.72,
     "word": "ba"
    },
    {
-    "end": 9.24,
-    "start": 9.12,
+    "end": 9.04,
+    "start": 8.9,
     "word": "căn"
    },
    {
+    "end": 9.22,
+    "start": 9.12,
+    "word": "xờ"
+   },
+   {
+    "end": 9.42,
+    "start": 9.3,
+    "word": "tiu"
+   },
+   {
+    "end": 9.6,
+    "start": 9.48,
+    "word": "đi"
+   },
+   {
     "end": 9.74,
-    "start": 9.32,
-    "word": "studio"
+    "start": 9.68,
+    "word": "ô"
    },
    {
     "end": 9.94,
-    "start": 9.82,
+    "start": 9.8,
     "word": "rộng"
    },
    {
-    "end": 10.06,
+    "end": 10.08,
     "start": 9.98,
     "word": "ba"
    },
    {
-    "end": 10.22,
-    "start": 10.12,
+    "end": 10.26,
+    "start": 10.14,
     "word": "mươi"
    },
    {
-    "end": 10.4,
-    "start": 10.26,
+    "end": 10.44,
+    "start": 10.3,
     "word": "mét"
    },
    {
-    "end": 10.64,
-    "start": 10.44,
+    "end": 10.7,
+    "start": 10.5,
     "word": "vuông."
    }
   ]
  },
  {
   "id": "s5",
-  "text": "Căn hộ, studio gần biển hiện cho thuê theo tháng khoảng tám đến mười lăm triệu. Căn hộ khách sạn có thương hiệu cho thuê theo đêm khoảng ba đến năm triệu.",
-  "start": 51.678,
-  "dur": 7.079183673469387,
+  "text": "Căn hộ, xờ tiu đi ô gần biển hiện cho thuê theo tháng khoảng tám đến mười lăm triệu. Căn hộ khách sạn có thương hiệu cho thuê theo đêm khoảng ba đến năm triệu.",
+  "start": 50.868,
+  "dur": 7.68,
   "words": [
    {
     "end": 0.28,
@@ -1021,167 +1086,182 @@
     "word": "Căn"
    },
    {
-    "end": 0.48,
+    "end": 0.46,
     "start": 0.32,
     "word": "hộ,"
    },
    {
-    "end": 1.32,
-    "start": 0.9,
-    "word": "studio"
+    "end": 1.12,
+    "start": 1.02,
+    "word": "xờ"
    },
    {
-    "end": 1.52,
-    "start": 1.4,
+    "end": 1.28,
+    "start": 1.16,
+    "word": "tiu"
+   },
+   {
+    "end": 1.44,
+    "start": 1.32,
+    "word": "đi"
+   },
+   {
+    "end": 1.58,
+    "start": 1.5,
+    "word": "ô"
+   },
+   {
+    "end": 1.76,
+    "start": 1.62,
     "word": "gần"
    },
    {
-    "end": 1.68,
-    "start": 1.56,
+    "end": 1.94,
+    "start": 1.8,
     "word": "biển"
    },
    {
-    "end": 1.86,
-    "start": 1.72,
+    "end": 2.12,
+    "start": 1.98,
     "word": "hiện"
    },
    {
-    "end": 2.02,
-    "start": 1.92,
+    "end": 2.3,
+    "start": 2.18,
     "word": "cho"
    },
    {
-    "end": 2.22,
-    "start": 2.06,
+    "end": 2.54,
+    "start": 2.34,
     "word": "thuê"
    },
    {
-    "end": 2.4,
-    "start": 2.26,
+    "end": 2.72,
+    "start": 2.58,
     "word": "theo"
    },
    {
-    "end": 2.6,
-    "start": 2.44,
+    "end": 2.94,
+    "start": 2.76,
     "word": "tháng"
    },
    {
-    "end": 2.8,
-    "start": 2.64,
+    "end": 3.18,
+    "start": 2.98,
     "word": "khoảng"
    },
    {
-    "end": 2.98,
-    "start": 2.86,
+    "end": 3.36,
+    "start": 3.22,
     "word": "tám"
    },
    {
-    "end": 3.14,
-    "start": 3.02,
+    "end": 3.54,
+    "start": 3.4,
     "word": "đến"
    },
    {
-    "end": 3.28,
-    "start": 3.18,
+    "end": 3.68,
+    "start": 3.58,
     "word": "mười"
    },
    {
-    "end": 3.42,
-    "start": 3.32,
+    "end": 3.82,
+    "start": 3.72,
     "word": "lăm"
    },
    {
-    "end": 3.68,
-    "start": 3.46,
+    "end": 4.12,
+    "start": 3.86,
     "word": "triệu."
    },
    {
-    "end": 4.2,
-    "start": 4.1,
+    "end": 4.72,
+    "start": 4.64,
     "word": "Căn"
    },
    {
-    "end": 4.34,
-    "start": 4.24,
-    "word": "hộ"
-   },
-   {
-    "end": 4.5,
-    "start": 4.36,
-    "word": "khách"
-   },
-   {
-    "end": 4.74,
-    "start": 4.56,
-    "word": "sạn"
-   },
-   {
     "end": 4.88,
-    "start": 4.78,
-    "word": "có"
+    "start": 4.76,
+    "word": "hộ"
    },
    {
     "end": 5.04,
     "start": 4.9,
+    "word": "khách"
+   },
+   {
+    "end": 5.3,
+    "start": 5.1,
+    "word": "sạn"
+   },
+   {
+    "end": 5.44,
+    "start": 5.34,
+    "word": "có"
+   },
+   {
+    "end": 5.6,
+    "start": 5.46,
     "word": "thương"
    },
    {
-    "end": 5.22,
-    "start": 5.06,
+    "end": 5.78,
+    "start": 5.62,
     "word": "hiệu"
    },
    {
-    "end": 5.36,
-    "start": 5.26,
+    "end": 5.94,
+    "start": 5.84,
     "word": "cho"
    },
    {
-    "end": 5.58,
-    "start": 5.42,
+    "end": 6.16,
+    "start": 5.98,
     "word": "thuê"
    },
    {
-    "end": 5.74,
-    "start": 5.62,
+    "end": 6.34,
+    "start": 6.22,
     "word": "theo"
    },
    {
-    "end": 5.92,
-    "start": 5.8,
+    "end": 6.5,
+    "start": 6.38,
     "word": "đêm"
    },
    {
-    "end": 6.12,
-    "start": 5.96,
+    "end": 6.72,
+    "start": 6.56,
     "word": "khoảng"
    },
    {
-    "end": 6.28,
-    "start": 6.16,
+    "end": 6.88,
+    "start": 6.76,
     "word": "ba"
    },
    {
-    "end": 6.44,
-    "start": 6.34,
+    "end": 7.02,
+    "start": 6.94,
     "word": "đến"
    },
    {
-    "end": 6.56,
-    "start": 6.48,
+    "end": 7.16,
+    "start": 7.06,
     "word": "năm"
    },
    {
-    "end": 6.84,
-    "start": 6.62,
+    "end": 7.44,
+    "start": 7.22,
     "word": "triệu."
    }
   ]
  },
  {
   "id": "s6",
-  "text": "Thử tính một căn studio cho thuê một triệu hai một đêm, lấp đầy sáu mươi lăm phần trăm. Doanh thu khoảng hai mươi ba triệu một tháng, trừ chi phí vận hành còn khoảng mười lăm triệu.",
-  "start": 59.107,
-  "dur": 9.456326530612245,
+  "text": "Thử tính một căn xờ tiu đi ô cho thuê một triệu hai một đêm, lấp đầy sáu mươi lăm phần trăm. Doanh thu khoảng hai mươi ba triệu một tháng, trừ chi phí vận hành còn khoảng mười lăm triệu.",
+  "start": 58.898,
+  "dur": 8.80326530612245,
   "words": [
    {
     "end": 0.26,
@@ -1189,7 +1269,7 @@
     "word": "Thử"
    },
    {
-    "end": 0.46,
+    "end": 0.48,
     "start": 0.32,
     "word": "tính"
    },
@@ -1199,464 +1279,539 @@
     "word": "một"
    },
    {
-    "end": 0.8,
+    "end": 0.78,
     "start": 0.66,
     "word": "căn"
    },
    {
-    "end": 1.32,
-    "start": 0.84,
-    "word": "studio"
+    "end": 0.98,
+    "start": 0.86,
+    "word": "xờ"
    },
    {
-    "end": 1.8,
-    "start": 1.68,
+    "end": 1.14,
+    "start": 1.04,
+    "word": "tiu"
+   },
+   {
+    "end": 1.28,
+    "start": 1.18,
+    "word": "đi"
+   },
+   {
+    "end": 1.48,
+    "start": 1.38,
+    "word": "ô"
+   },
+   {
+    "end": 1.64,
+    "start": 1.54,
     "word": "cho"
    },
    {
-    "end": 2.02,
-    "start": 1.86,
+    "end": 1.84,
+    "start": 1.68,
     "word": "thuê"
    },
    {
-    "end": 2.2,
-    "start": 2.08,
+    "end": 2.0,
+    "start": 1.9,
     "word": "một"
    },
    {
-    "end": 2.42,
-    "start": 2.22,
+    "end": 2.16,
+    "start": 2.02,
     "word": "triệu"
    },
    {
-    "end": 2.6,
-    "start": 2.46,
+    "end": 2.32,
+    "start": 2.2,
     "word": "hai"
    },
    {
-    "end": 2.78,
-    "start": 2.66,
+    "end": 2.48,
+    "start": 2.36,
     "word": "một"
    },
    {
-    "end": 3.02,
-    "start": 2.82,
+    "end": 2.72,
+    "start": 2.54,
     "word": "đêm,"
+   },
+   {
+    "end": 3.2,
+    "start": 3.08,
+    "word": "lấp"
+   },
+   {
+    "end": 3.38,
+    "start": 3.24,
+    "word": "đầy"
    },
    {
     "end": 3.56,
     "start": 3.44,
-    "word": "lấp"
-   },
-   {
-    "end": 3.72,
-    "start": 3.62,
-    "word": "đầy"
-   },
-   {
-    "end": 3.94,
-    "start": 3.8,
     "word": "sáu"
    },
    {
-    "end": 4.08,
-    "start": 3.98,
+    "end": 3.7,
+    "start": 3.6,
     "word": "mươi"
    },
    {
-    "end": 4.24,
-    "start": 4.12,
+    "end": 3.86,
+    "start": 3.74,
     "word": "lăm"
    },
    {
-    "end": 4.4,
-    "start": 4.28,
+    "end": 4.019,
+    "start": 3.9,
     "word": "phần"
    },
    {
-    "end": 4.66,
-    "start": 4.44,
+    "end": 4.32,
+    "start": 4.08,
     "word": "trăm."
    },
    {
-    "end": 5.34,
-    "start": 5.18,
+    "end": 4.84,
+    "start": 4.7,
     "word": "Doanh"
    },
    {
-    "end": 5.54,
-    "start": 5.38,
+    "end": 5.0,
+    "start": 4.88,
     "word": "thu"
    },
    {
-    "end": 5.84,
-    "start": 5.6,
+    "end": 5.26,
+    "start": 5.08,
     "word": "khoảng"
    },
    {
-    "end": 6.02,
-    "start": 5.88,
+    "end": 5.4,
+    "start": 5.3,
     "word": "hai"
    },
    {
-    "end": 6.18,
-    "start": 6.08,
+    "end": 5.56,
+    "start": 5.46,
     "word": "mươi"
    },
    {
-    "end": 6.32,
-    "start": 6.22,
+    "end": 5.7,
+    "start": 5.6,
     "word": "ba"
    },
    {
-    "end": 6.54,
-    "start": 6.36,
+    "end": 5.9,
+    "start": 5.74,
     "word": "triệu"
    },
    {
-    "end": 6.7,
-    "start": 6.58,
+    "end": 6.06,
+    "start": 5.94,
     "word": "một"
    },
    {
-    "end": 6.96,
-    "start": 6.74,
+    "end": 6.34,
+    "start": 6.1,
     "word": "tháng,"
    },
    {
-    "end": 7.5,
-    "start": 7.38,
+    "end": 6.86,
+    "start": 6.7,
     "word": "trừ"
    },
    {
-    "end": 7.68,
-    "start": 7.56,
+    "end": 7.04,
+    "start": 6.92,
     "word": "chi"
    },
    {
-    "end": 7.86,
-    "start": 7.72,
+    "end": 7.22,
+    "start": 7.08,
     "word": "phí"
    },
    {
-    "end": 8.02,
-    "start": 7.9,
+    "end": 7.4,
+    "start": 7.28,
     "word": "vận"
    },
    {
-    "end": 8.22,
-    "start": 8.06,
+    "end": 7.64,
+    "start": 7.46,
     "word": "hành"
    },
    {
-    "end": 8.38,
-    "start": 8.26,
+    "end": 7.8,
+    "start": 7.68,
     "word": "còn"
    },
    {
-    "end": 8.6,
-    "start": 8.42,
+    "end": 8.02,
+    "start": 7.84,
     "word": "khoảng"
    },
    {
-    "end": 8.76,
-    "start": 8.64,
+    "end": 8.16,
+    "start": 8.06,
     "word": "mười"
    },
    {
-    "end": 8.9,
-    "start": 8.8,
+    "end": 8.3,
+    "start": 8.2,
     "word": "lăm"
    },
    {
-    "end": 9.22,
-    "start": 8.96,
+    "end": 8.56,
+    "start": 8.36,
     "word": "triệu."
    }
   ]
  },
  {
   "id": "s7",
-  "text": "Nhưng hãy nhớ ba điều. Thứ nhất, giá bán Sun Saphia chưa công bố. Thứ hai, đây là đất thương mại dịch vụ, cho thuê theo đêm là kinh doanh lưu trú. Thứ ba, đến năm hai nghìn không trăm hai mươi tám, nguồn cung phòng có thể tăng thêm gần một phần ba.",
-  "start": 68.914,
-  "dur": 14.36734693877551,
+  "text": "Còn đất thì sao? Bảng giá đất nhà nước mặt tiền Võ Nguyên Giáp, đoạn Nguyễn Huy Chương đến Phạm Văn Đồng, tăng từ chín mươi tám phẩy tám triệu lên hai trăm hai mươi triệu một mét vuông. Đoạn đắt nhất đã lên hai trăm bảy mươi chín phẩy sáu triệu, cao nhất Đà Nẵng. Đất sát biển chỉ có một, và ngày càng đắt.",
+  "start": 68.052,
+  "dur": 15.333877551020407,
   "words": [
    {
-    "end": 0.36,
-    "start": 0.18,
-    "word": "Nhưng"
+    "end": 0.28,
+    "start": 0.14,
+    "word": "Còn"
    },
    {
-    "end": 0.52,
-    "start": 0.4,
-    "word": "hãy"
-   },
-   {
-    "end": 0.7,
-    "start": 0.56,
-    "word": "nhớ"
-   },
-   {
-    "end": 0.82,
-    "start": 0.74,
-    "word": "ba"
-   },
-   {
-    "end": 1.12,
-    "start": 0.88,
-    "word": "điều."
-   },
-   {
-    "end": 1.78,
-    "start": 1.66,
-    "word": "Thứ"
-   },
-   {
-    "end": 2.0,
-    "start": 1.82,
-    "word": "nhất,"
-   },
-   {
-    "end": 2.58,
-    "start": 2.44,
-    "word": "giá"
-   },
-   {
-    "end": 2.8,
-    "start": 2.64,
-    "word": "bán"
-   },
-   {
-    "end": 3.02,
-    "start": 2.88,
-    "word": "Sun"
-   },
-   {
-    "end": 3.52,
-    "start": 3.1,
-    "word": "Saphia"
-   },
-   {
-    "end": 3.72,
-    "start": 3.58,
-    "word": "chưa"
-   },
-   {
-    "end": 3.88,
-    "start": 3.76,
-    "word": "công"
-   },
-   {
-    "end": 4.12,
-    "start": 3.92,
-    "word": "bố."
-   },
-   {
-    "end": 4.84,
-    "start": 4.7,
-    "word": "Thứ"
-   },
-   {
-    "end": 5.06,
-    "start": 4.9,
-    "word": "hai,"
-   },
-   {
-    "end": 5.76,
-    "start": 5.64,
-    "word": "đây"
-   },
-   {
-    "end": 5.88,
-    "start": 5.8,
-    "word": "là"
-   },
-   {
-    "end": 6.02,
-    "start": 5.92,
+    "end": 0.44,
+    "start": 0.32,
     "word": "đất"
    },
    {
-    "end": 6.2,
-    "start": 6.06,
-    "word": "thương"
+    "end": 0.58,
+    "start": 0.48,
+    "word": "thì"
+   },
+   {
+    "end": 0.92,
+    "start": 0.68,
+    "word": "sao?"
+   },
+   {
+    "end": 1.72,
+    "start": 1.58,
+    "word": "Bảng"
+   },
+   {
+    "end": 1.9,
+    "start": 1.76,
+    "word": "giá"
+   },
+   {
+    "end": 2.04,
+    "start": 1.94,
+    "word": "đất"
+   },
+   {
+    "end": 2.18,
+    "start": 2.08,
+    "word": "nhà"
+   },
+   {
+    "end": 2.38,
+    "start": 2.22,
+    "word": "nước"
+   },
+   {
+    "end": 2.54,
+    "start": 2.42,
+    "word": "mặt"
+   },
+   {
+    "end": 2.78,
+    "start": 2.58,
+    "word": "tiền"
+   },
+   {
+    "end": 2.92,
+    "start": 2.84,
+    "word": "Võ"
+   },
+   {
+    "end": 3.12,
+    "start": 2.98,
+    "word": "Nguyên"
+   },
+   {
+    "end": 3.36,
+    "start": 3.18,
+    "word": "Giáp,"
+   },
+   {
+    "end": 3.7,
+    "start": 3.56,
+    "word": "đoạn"
+   },
+   {
+    "end": 3.9,
+    "start": 3.74,
+    "word": "Nguyễn"
+   },
+   {
+    "end": 4.059,
+    "start": 3.94,
+    "word": "Huy"
+   },
+   {
+    "end": 4.36,
+    "start": 4.14,
+    "word": "Chương"
+   },
+   {
+    "end": 4.54,
+    "start": 4.42,
+    "word": "đến"
+   },
+   {
+    "end": 4.74,
+    "start": 4.58,
+    "word": "Phạm"
+   },
+   {
+    "end": 4.9,
+    "start": 4.8,
+    "word": "Văn"
+   },
+   {
+    "end": 5.1,
+    "start": 4.96,
+    "word": "Đồng,"
+   },
+   {
+    "end": 5.42,
+    "start": 5.26,
+    "word": "tăng"
+   },
+   {
+    "end": 5.6,
+    "start": 5.48,
+    "word": "từ"
+   },
+   {
+    "end": 5.8,
+    "start": 5.66,
+    "word": "chín"
+   },
+   {
+    "end": 5.96,
+    "start": 5.84,
+    "word": "mươi"
+   },
+   {
+    "end": 6.12,
+    "start": 6.0,
+    "word": "tám"
    },
    {
     "end": 6.38,
-    "start": 6.24,
-    "word": "mại"
+    "start": 6.18,
+    "word": "phẩy"
    },
    {
-    "end": 6.54,
-    "start": 6.42,
-    "word": "dịch"
+    "end": 6.64,
+    "start": 6.5,
+    "word": "tám"
    },
    {
-    "end": 6.72,
-    "start": 6.58,
-    "word": "vụ,"
+    "end": 6.88,
+    "start": 6.68,
+    "word": "triệu"
    },
    {
-    "end": 7.4,
-    "start": 7.26,
-    "word": "cho"
+    "end": 7.08,
+    "start": 6.94,
+    "word": "lên"
+   },
+   {
+    "end": 7.24,
+    "start": 7.12,
+    "word": "hai"
+   },
+   {
+    "end": 7.44,
+    "start": 7.28,
+    "word": "trăm"
    },
    {
     "end": 7.6,
-    "start": 7.44,
-    "word": "thuê"
+    "start": 7.5,
+    "word": "hai"
    },
    {
-    "end": 7.78,
+    "end": 7.76,
     "start": 7.64,
-    "word": "theo"
+    "word": "mươi"
    },
    {
-    "end": 8.0,
-    "start": 7.82,
-    "word": "đêm"
+    "end": 7.98,
+    "start": 7.8,
+    "word": "triệu"
    },
    {
-    "end": 8.18,
-    "start": 8.06,
-    "word": "là"
+    "end": 8.14,
+    "start": 8.02,
+    "word": "một"
    },
    {
-    "end": 8.34,
-    "start": 8.22,
-    "word": "kinh"
+    "end": 8.3,
+    "start": 8.18,
+    "word": "mét"
    },
    {
-    "end": 8.54,
-    "start": 8.38,
-    "word": "doanh"
+    "end": 8.56,
+    "start": 8.34,
+    "word": "vuông."
    },
    {
-    "end": 8.7,
-    "start": 8.58,
-    "word": "lưu"
+    "end": 9.12,
+    "start": 8.96,
+    "word": "Đoạn"
    },
    {
-    "end": 8.96,
-    "start": 8.74,
-    "word": "trú."
+    "end": 9.28,
+    "start": 9.18,
+    "word": "đắt"
    },
    {
-    "end": 9.46,
-    "start": 9.36,
-    "word": "Thứ"
+    "end": 9.54,
+    "start": 9.32,
+    "word": "nhất"
    },
    {
     "end": 9.68,
-    "start": 9.52,
-    "word": "ba,"
+    "start": 9.6,
+    "word": "đã"
+   },
+   {
+    "end": 9.88,
+    "start": 9.74,
+    "word": "lên"
+   },
+   {
+    "end": 10.04,
+    "start": 9.92,
+    "word": "hai"
    },
    {
     "end": 10.22,
-    "start": 10.12,
-    "word": "đến"
+    "start": 10.08,
+    "word": "trăm"
    },
    {
     "end": 10.38,
     "start": 10.26,
-    "word": "năm"
+    "word": "bảy"
    },
    {
-    "end": 10.54,
-    "start": 10.42,
-    "word": "hai"
-   },
-   {
-    "end": 10.78,
-    "start": 10.58,
-    "word": "nghìn"
-   },
-   {
-    "end": 10.94,
-    "start": 10.8,
-    "word": "không"
-   },
-   {
-    "end": 11.12,
-    "start": 10.98,
-    "word": "trăm"
-   },
-   {
-    "end": 11.28,
-    "start": 11.16,
-    "word": "hai"
-   },
-   {
-    "end": 11.44,
-    "start": 11.32,
+    "end": 10.56,
+    "start": 10.44,
     "word": "mươi"
    },
    {
-    "end": 11.7,
-    "start": 11.5,
-    "word": "tám,"
+    "end": 10.76,
+    "start": 10.6,
+    "word": "chín"
    },
    {
-    "end": 12.24,
-    "start": 12.06,
-    "word": "nguồn"
+    "end": 10.96,
+    "start": 10.8,
+    "word": "phẩy"
    },
    {
-    "end": 12.42,
-    "start": 12.28,
-    "word": "cung"
+    "end": 11.14,
+    "start": 11.02,
+    "word": "sáu"
    },
    {
-    "end": 12.66,
-    "start": 12.46,
-    "word": "phòng"
+    "end": 11.38,
+    "start": 11.18,
+    "word": "triệu,"
    },
    {
-    "end": 12.78,
-    "start": 12.7,
+    "end": 11.72,
+    "start": 11.6,
+    "word": "cao"
+   },
+   {
+    "end": 11.9,
+    "start": 11.76,
+    "word": "nhất"
+   },
+   {
+    "end": 12.02,
+    "start": 11.94,
+    "word": "Đà"
+   },
+   {
+    "end": 12.28,
+    "start": 12.08,
+    "word": "Nẵng."
+   },
+   {
+    "end": 13.24,
+    "start": 13.12,
+    "word": "Đất"
+   },
+   {
+    "end": 13.42,
+    "start": 13.28,
+    "word": "sát"
+   },
+   {
+    "end": 13.62,
+    "start": 13.46,
+    "word": "biển"
+   },
+   {
+    "end": 13.78,
+    "start": 13.68,
+    "word": "chỉ"
+   },
+   {
+    "end": 13.9,
+    "start": 13.82,
     "word": "có"
    },
    {
-    "end": 12.96,
-    "start": 12.82,
-    "word": "thể"
+    "end": 14.12,
+    "start": 13.96,
+    "word": "một,"
    },
    {
-    "end": 13.14,
-    "start": 13.0,
-    "word": "tăng"
+    "end": 14.52,
+    "start": 14.4,
+    "word": "và"
    },
    {
-    "end": 13.36,
-    "start": 13.18,
-    "word": "thêm"
+    "end": 14.7,
+    "start": 14.58,
+    "word": "ngày"
    },
    {
-    "end": 13.54,
-    "start": 13.42,
-    "word": "gần"
+    "end": 14.88,
+    "start": 14.76,
+    "word": "càng"
    },
    {
-    "end": 13.68,
-    "start": 13.58,
-    "word": "một"
-   },
-   {
-    "end": 13.84,
-    "start": 13.7,
-    "word": "phần"
-   },
-   {
-    "end": 14.06,
-    "start": 13.88,
-    "word": "ba."
+    "end": 15.08,
+    "start": 14.92,
+    "word": "đắt."
    }
   ]
  },
  {
   "id": "s8",
   "text": "Nếu là bạn, bạn sẽ cho thuê theo đêm hay theo tháng? Bình luận cho Hiệp biết nhé.",
-  "start": 83.631,
+  "start": 83.736,
   "dur": 4.675918367346939,
   "words": [
    {
