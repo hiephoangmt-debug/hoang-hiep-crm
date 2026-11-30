@@ -20,6 +20,7 @@ function hh_rm_project_overrides() {
 			'kw'     => 'Sun Saphia Residence,Sun Saphia Đà Nẵng,bảng giá Sun Saphia Residence,Sun Sapphire Residence',
 			'kw_old' => array( 'Sun Saphia Residence,Sun Saphia Đà Nẵng,bảng giá Sun Saphia Residence' ),
 			'title' => 'Sun Saphia Residence Đà Nẵng: Giá, mặt bằng %s',
+			'lead'  => 'Sun Saphia Residence Đà Nẵng – căn hộ mặt biển đầu tiên của Sun Group tại Đà Nẵng: tòa 30 tầng (114 m) giao lộ Võ Nguyên Giáp – Trường Sa, 782 căn Studio, 1BR+, 2BR, trần 3,5 m. Giá tham khảo, mặt bằng, chính sách cập nhật.',
 		),
 		'nobu-da-nang' => array(
 			'kw'     => 'Nobu Residences Đà Nẵng,Nobu Đà Nẵng,bảng giá Nobu Residences Đà Nẵng',
@@ -68,6 +69,9 @@ function hh_rm_project_overrides() {
 			'kw'     => 'Sun Symphony 5,Symphony 5 Đà Nẵng,bảng giá Sun Symphony 5,Sun Symphony Residence 5',
 			'kw_old' => array( 'Symphony 5 Đà Nẵng,Symphony 5 Sun Symphony Residence,giá Symphony 5', 'Sun Symphony 5,Symphony 5 Đà Nẵng,giá Sun Symphony 5,Sun Symphony Residence 5' ),
 			'title'  => 'Sun Symphony 5 Đà Nẵng: Bảng giá, chính sách %s',
+			// Khách gõ "sun symphony 5" – trang cũ chưa có cụm này liền mạch ở H1, câu mở đầu, mô tả (30/11/2026).
+			'h1'     => 'Sun Symphony 5 Đà Nẵng',
+			'lead'   => 'Sun Symphony 5 (Symphony 5 – Sun Symphony Residence) là tháp 31 tầng, 1.228 căn hộ nghỉ dưỡng bên sông Hàn Đà Nẵng, mảnh ghép cuối của tổ hợp Sun Symphony Residence, dự kiến bàn giao 2028.',
 		),
 		'fours-tower' => array(
 			'kw' => 'FourS Tower,FourS Tower Đà Nẵng,Four S Tower,giá FourS Tower',
@@ -364,4 +368,22 @@ add_action(
 		update_option( 'hh_rm_sitemap_pt', '2', false );
 	},
 	30
+);
+
+// Mô tả tìm kiếm riêng cho dự án có 'lead' (chứa đúng cụm từ khoá chính) – chỉ trang tiếng Việt, không đè mô tả anh sửa tay trong Rank Math.
+add_filter(
+	'rank_math/frontend/description',
+	static function ( $d ) {
+		if ( ! is_singular( 'du-an' ) ) {
+			return $d;
+		}
+		$p  = get_queried_object();
+		$ov = hh_rm_project_overrides()[ $p->post_name ?? '' ] ?? array();
+		if ( empty( $ov['lead'] ) || '' !== trim( (string) get_post_meta( $p->ID, 'rank_math_description', true ) ) ) {
+			return $d;
+		}
+		$l = $ov['lead'];
+		return mb_strlen( $l ) > 160 ? mb_substr( $l, 0, mb_strrpos( mb_substr( $l, 0, 157 ), ' ' ) ) . '…' : $l;
+	},
+	100
 );

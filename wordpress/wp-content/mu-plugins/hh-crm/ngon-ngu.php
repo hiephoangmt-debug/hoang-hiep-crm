@@ -347,23 +347,40 @@ add_action(
 		foreach ( hh_lang_glossary() as $vi => list( $en, $ko ) ) {
 			$map[ $vi ] = array( 'en' => $en, 'ko' => $ko );
 		}
-		foreach ( hh_lang_page_dict() as $vi => $tr ) { // Bảng dịch viết sẵn theo trang (chuẩn hơn bản dịch máy).
+		foreach ( hh_lang_page_dict( 'chung' ) as $vi => $tr ) { // Bảng dịch viết sẵn dùng chung (chuẩn hơn bản dịch máy).
 			if ( ! empty( $tr[0] ) || ! empty( $tr[1] ) ) {
 				$map[ $vi ] = array( 'en' => (string) ( $tr[0] ?? '' ), 'ko' => (string) ( $tr[1] ?? '' ) );
 			}
 		}
+		$pmap = array();
+		foreach ( hh_lang_page_dict( 'trang' ) as $vi => $tr ) { // Bảng riêng của trang – nhỏ, nhúng thẳng, ghi đè bảng chung.
+			if ( ! empty( $tr[0] ) || ! empty( $tr[1] ) ) {
+				$pmap[ $vi ] = array( 'en' => (string) ( $tr[0] ?? '' ), 'ko' => (string) ( $tr[1] ?? '' ) );
+			}
+		}
+		// Bảng dịch (~1 MB) chỉ cần khi mở qua translate.goog: tách ra file tĩnh theo mã băm (trình duyệt/CDN cache được), trang tiếng Việt không phải tải.
+		$hh_dict = 'window.hhTr=' . wp_json_encode( array( 'map' => $map, 'heads' => hh_lang_heading_patterns(), 'phr' => $phr ), JSON_UNESCAPED_UNICODE ) . ';';
+		$hh_src  = hh_lang_dict_file( $hh_dict );
 		?>
+<script>
+<?php if ( $hh_src ) : ?>
+if ( /\.translate\.goog$/.test( location.hostname ) ) { document.write( '<script src="<?php echo esc_js( $hh_src ); ?>"><\/script>' ); }
+<?php else : ?>
+<?php echo $hh_dict; // phpcs:ignore WordPress.Security.EscapeOutput ?>
+<?php endif; ?>
+</script>
 <script>
 (function () {
 	var host = location.hostname;
-	if ( ! /\.translate\.goog$/.test( host ) ) { return; }
+	if ( ! /\.translate\.goog$/.test( host ) || ! window.hhTr ) { return; }
 	var tl = ( new URLSearchParams( location.search ).get( '_x_tr_tl' ) || '' ).slice( 0, 2 );
-	var map = <?php echo wp_json_encode( $map, JSON_UNESCAPED_UNICODE ); ?>;
+	var map = window.hhTr.map, pmap = <?php echo wp_json_encode( (object) $pmap, JSON_UNESCAPED_UNICODE ); ?>;
+	Object.keys( pmap ).forEach( function ( k ) { map[ k ] = pmap[ k ]; } );
 	var norm = function ( s ) { return s.replace( /\s+/g, ' ' ).trim(); };
 	var lock = function ( el ) { el.setAttribute( 'translate', 'no' ); el.classList.add( 'notranslate' ); };
 	if ( tl === 'en' || tl === 'ko' ) {
 		// Tiêu đề dạng "Tổng quan <em>Tên dự án</em>": ghép lại đúng trật tự từng thứ tiếng ("Premier Village at a glance").
-		var heads = <?php echo wp_json_encode( hh_lang_heading_patterns(), JSON_UNESCAPED_UNICODE ); ?>;
+		var heads = window.hhTr.heads;
 		document.querySelectorAll( 'h1, h2, h3' ).forEach( function ( h ) {
 			var em = h.querySelector( 'em' );
 			if ( ! em || h.closest( '[translate="no"]' ) ) { return; }
@@ -403,7 +420,7 @@ add_action(
 			setTimeout( function () { mo.disconnect(); }, 8000 );
 		}
 		// Cụm từ trong câu: thay phần khớp bằng <span translate="no">, phần còn lại để Google dịch.
-		var phr = <?php echo wp_json_encode( $phr, JSON_UNESCAPED_UNICODE ); ?>;
+		var phr = window.hhTr.phr;
 		var keys = Object.keys( phr ).filter( function ( k ) { return phr[ k ][ tl ]; } ).sort( function ( a, b ) { return b.length - a.length; } );
 		if ( keys.length ) {
 			var re = new RegExp( '(' + keys.map( function ( k ) { return k.replace( /[.*+?^${}()|[\]\\]/g, '\\$&' ); } ).join( '|' ) + ')', 'g' );
@@ -465,29 +482,60 @@ add_action(
 	1
 );
 
+/** Ghi bảng dịch ra uploads/hh-tr/<md5>.js (một lần cho mỗi nội dung) – trả URL, hoặc '' nếu không ghi được (khi đó nhúng thẳng). */
+function hh_lang_dict_file( $js ) {
+	$up = wp_upload_dir( null, false );
+	if ( ! empty( $up['error'] ) ) {
+		return '';
+	}
+	$name = md5( $js ) . '.js';
+	$dir  = trailingslashit( $up['basedir'] ) . 'hh-tr';
+	$file = $dir . '/' . $name;
+	if ( ! is_file( $file ) ) {
+		if ( ! wp_mkdir_p( $dir ) ) {
+			return '';
+		}
+		foreach ( (array) glob( $dir . '/*.js' ) as $old ) { // Bản cũ (sau cập nhật) – giữ 2 ngày cho trang còn trong cache.
+			if ( $old && filemtime( $old ) < time() - 2 * DAY_IN_SECONDS ) {
+				@unlink( $old ); // phpcs:ignore
+			}
+		}
+		$tmp = $file . '.' . wp_generate_password( 6, false ) . '.tmp';
+		if ( false === file_put_contents( $tmp, $js ) || ! rename( $tmp, $file ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions
+			@unlink( $tmp ); // phpcs:ignore
+			return is_file( $file ) ? set_url_scheme( trailingslashit( $up['baseurl'] ) . 'hh-tr/' . $name ) : '';
+		}
+	}
+	return set_url_scheme( trailingslashit( $up['baseurl'] ) . 'hh-tr/' . $name );
+}
+
 /**
  * Bảng dịch viết sẵn (tr/chung.json cho nhãn dùng chung + tr/<loại>/<slug>.json theo trang): { "câu tiếng Việt": ["English", "한국어"] }.
  * Nhúng vào chân trang; mã JS chỉ dùng tới khi trang được mở qua bản dịch translate.goog.
  */
-function hh_lang_page_dict() {
+function hh_lang_page_dict( $part = 'all' ) {
 	if ( is_admin() ) {
 		return array();
 	}
 	// tieu-de.json: tiêu đề + mô tả ngắn mọi bài, dự án, tin rao (thẻ bài liên quan, danh sách) – trang nào cũng dùng được.
-	$files = array( HH_CRM_DIR . 'tr/chung.json', HH_CRM_DIR . 'tr/tieu-de.json' );
-	$obj   = get_queried_object();
-	// Bảng dịch theo đường dẫn (trang danh mục, khu vực, chủ đầu tư, trang lọc…): tr/duong-dan/<đường-dẫn với "/" thay bằng "__">.json.
-	$path = function_exists( 'hh_tl_path' ) ? hh_tl_path() : (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH ); // phpcs:ignore
-	$key  = preg_replace( '#[^a-z0-9_-]#', '', str_replace( '/', '__', strtolower( trim( $path, '/' ) ) ) );
-	if ( '' !== $key ) {
-		$files[] = HH_CRM_DIR . 'tr/duong-dan/' . $key . '.json';
-	}
-	if ( $obj instanceof WP_Post ) {
-		$files[] = HH_CRM_DIR . 'tr/' . sanitize_key( $obj->post_type ) . '/' . sanitize_title( $obj->post_name ) . '.json';
-	} elseif ( is_front_page() ) {
-		$files[] = HH_CRM_DIR . 'tr/trang-chu.json';
-	} elseif ( is_post_type_archive() ) {
-		$files[] = HH_CRM_DIR . 'tr/luu-tru-' . sanitize_key( (string) get_query_var( 'post_type' ) ) . '.json';
+	// $part: 'chung' = 2 bảng dùng chung mọi trang; 'trang' = bảng riêng của trang này; 'all' = cả hai.
+	$files = 'trang' === $part ? array() : array( HH_CRM_DIR . 'tr/chung.json', HH_CRM_DIR . 'tr/tieu-de.json' );
+
+	if ( 'chung' !== $part ) {
+		$obj   = get_queried_object();
+		// Bảng dịch theo đường dẫn (trang danh mục, khu vực, chủ đầu tư, trang lọc…): tr/duong-dan/<đường-dẫn với "/" thay bằng "__">.json.
+		$path = function_exists( 'hh_tl_path' ) ? hh_tl_path() : (string) wp_parse_url( (string) ( $_SERVER['REQUEST_URI'] ?? '/' ), PHP_URL_PATH ); // phpcs:ignore
+		$key  = preg_replace( '#[^a-z0-9_-]#', '', str_replace( '/', '__', strtolower( trim( $path, '/' ) ) ) );
+		if ( '' !== $key ) {
+			$files[] = HH_CRM_DIR . 'tr/duong-dan/' . $key . '.json';
+		}
+		if ( $obj instanceof WP_Post ) {
+			$files[] = HH_CRM_DIR . 'tr/' . sanitize_key( $obj->post_type ) . '/' . sanitize_title( $obj->post_name ) . '.json';
+		} elseif ( is_front_page() ) {
+			$files[] = HH_CRM_DIR . 'tr/trang-chu.json';
+		} elseif ( is_post_type_archive() ) {
+			$files[] = HH_CRM_DIR . 'tr/luu-tru-' . sanitize_key( (string) get_query_var( 'post_type' ) ) . '.json';
+		}
 	}
 	$out = array();
 	foreach ( $files as $f ) {

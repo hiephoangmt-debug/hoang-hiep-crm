@@ -1,7 +1,13 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.70** + plugin Hoàng Hiệp CRM **2.20.417**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.418**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.418 (giao diện 2.16.71)
+
+- Tốc độ & SEO: trang tiếng Việt không còn nhúng bảng dịch EN/KO (~1,1 MB) – bảng dịch tách ra file riêng, chỉ tải khi khách mở bản dịch Google. Trang dự án nhẹ đi khoảng 2/3 (Sun Saphia: 1,6 MB → ~0,5 MB HTML).
+- Sun Symphony 5: tiêu đề H1 "Sun Symphony 5 Đà Nẵng", câu mở đầu và mô tả tìm kiếm có đúng cụm "Sun Symphony 5" (khách gõ cụm này, trang đang ở vị trí ~39).
+- Sun Saphia Residence: H1 "Sun Saphia Residence Đà Nẵng", mô tả tìm kiếm mở đầu bằng đúng tên dự án + Đà Nẵng.
 
 ## Có gì mới – 2.20.417 (giao diện 2.16.70)
 

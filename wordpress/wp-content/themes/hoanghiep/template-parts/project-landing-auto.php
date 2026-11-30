@@ -130,7 +130,8 @@ $kids     = get_posts( array( 'post_type' => 'du-an', 'post_status' => 'publish'
 $family   = $kids ? array_merge( array( get_post( $group_id ) ), $kids ) : array(); // Luôn có thẻ dự án tổng thể (kể cả khi đang xem chính nó) để bố cục cân đối.
 
 // Chữ ngắn.
-$sub = $excerpt ?: ( $m( 'hh_p_location_desc' ) ?: '' );
+$hh_ov = function_exists( 'hh_rm_project_overrides' ) ? ( hh_rm_project_overrides()[ get_post_field( 'post_name', $id ) ] ?? array() ) : array();
+$sub   = ( $hh_ov['lead'] ?? '' ) ?: ( $excerpt ?: ( $m( 'hh_p_location_desc' ) ?: '' ) );
 if ( mb_strlen( $sub ) > 300 ) {
 	$sub = mb_substr( $sub, 0, mb_strrpos( mb_substr( $sub, 0, 300 ), ' ' ) ) . '…';
 }
@@ -267,7 +268,7 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
     <div>
       <?php if ( $status || '1' === $m( 'hh_p_sold_out' ) ) : ?><span class="badge-ok">✔ <?php echo $e( '1' === $m( 'hh_p_sold_out' ) ? 'Đã bán hết từ chủ đầu tư' : $status . ( $m( 'hh_p_handover' ) ? ' · bàn giao ' . hh_lcfirst( $short( $m( 'hh_p_handover' ), 30 ) ) : '' ) ); ?></span><?php endif; ?>
       <?php if ( $parent ) : ?><p style="margin:10px 0 0"><a href="<?php echo esc_url( get_permalink( $parent ) ); ?>" style="color:var(--gold2);font-weight:600;text-decoration:none">Thuộc tổ hợp <?php echo $e( get_the_title( $parent ) ); ?> →</a></p><?php endif; ?>
-      <h1 id="h1"><?php echo $name_html( $title ); // phpcs:ignore WordPress.Security.EscapeOutput -- đã escape. ?></h1>
+      <h1 id="h1"><?php echo $name_html( ( $hh_ov['h1'] ?? '' ) ?: $title ); // phpcs:ignore WordPress.Security.EscapeOutput -- đã escape. ?></h1>
       <?php if ( $sub ) : ?><p class="sub"><?php echo $e( $sub ); ?></p><?php endif; ?>
       <?php if ( $stats ) : ?>
       <div class="chips">
