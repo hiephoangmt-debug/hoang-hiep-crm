@@ -1,0 +1,2428 @@
+[
+ {
+  "id": "s0",
+  "text": "Năm hai nghìn không trăm hai mươi sáu, Đà Nẵng đón khách kỷ lục, khách sạn có lúc gần kín phòng. Nhưng condotel vẫn ế, còn căn hộ cho thuê thì cháy hàng. Vì sao?",
+  "start": 0.4,
+  "dur": 8.672653,
+  "words": [
+   {
+    "word": "Năm",
+    "start": 0.2,
+    "end": 0.32
+   },
+   {
+    "word": "hai",
+    "start": 0.36,
+    "end": 0.46
+   },
+   {
+    "word": "nghìn",
+    "start": 0.5,
+    "end": 0.66
+   },
+   {
+    "word": "không",
+    "start": 0.7,
+    "end": 0.84
+   },
+   {
+    "word": "trăm",
+    "start": 0.88,
+    "end": 1.02
+   },
+   {
+    "word": "hai",
+    "start": 1.06,
+    "end": 1.16
+   },
+   {
+    "word": "mươi",
+    "start": 1.2,
+    "end": 1.34
+   },
+   {
+    "word": "sáu,",
+    "start": 1.42,
+    "end": 1.64
+   },
+   {
+    "word": "Đà",
+    "start": 1.9,
+    "end": 1.98
+   },
+   {
+    "word": "Nẵng",
+    "start": 2.04,
+    "end": 2.2
+   },
+   {
+    "word": "đón",
+    "start": 2.26,
+    "end": 2.38
+   },
+   {
+    "word": "khách",
+    "start": 2.42,
+    "end": 2.54
+   },
+   {
+    "word": "kỷ",
+    "start": 2.58,
+    "end": 2.66
+   },
+   {
+    "word": "lục,",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "word": "khách",
+    "start": 3.14,
+    "end": 3.3
+   },
+   {
+    "word": "sạn",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "word": "có",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "word": "lúc",
+    "start": 3.72,
+    "end": 3.84
+   },
+   {
+    "word": "gần",
+    "start": 3.88,
+    "end": 4.019
+   },
+   {
+    "word": "kín",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "word": "phòng.",
+    "start": 4.26,
+    "end": 4.46
+   },
+   {
+    "word": "Nhưng",
+    "start": 4.76,
+    "end": 4.92
+   },
+   {
+    "word": "condotel",
+    "start": 4.96,
+    "end": 5.4
+   },
+   {
+    "word": "vẫn",
+    "start": 5.46,
+    "end": 5.58
+   },
+   {
+    "word": "ế,",
+    "start": 5.66,
+    "end": 5.78
+   },
+   {
+    "word": "còn",
+    "start": 6.02,
+    "end": 6.14
+   },
+   {
+    "word": "căn",
+    "start": 6.2,
+    "end": 6.34
+   },
+   {
+    "word": "hộ",
+    "start": 6.38,
+    "end": 6.54
+   },
+   {
+    "word": "cho",
+    "start": 6.6,
+    "end": 6.7
+   },
+   {
+    "word": "thuê",
+    "start": 6.74,
+    "end": 6.92
+   },
+   {
+    "word": "thì",
+    "start": 6.98,
+    "end": 7.08
+   },
+   {
+    "word": "cháy",
+    "start": 7.14,
+    "end": 7.28
+   },
+   {
+    "word": "hàng.",
+    "start": 7.32,
+    "end": 7.54
+   },
+   {
+    "word": "Vì",
+    "start": 7.9,
+    "end": 8.0
+   },
+   {
+    "word": "sao?",
+    "start": 8.08,
+    "end": 8.28
+   }
+  ]
+ },
+ {
+  "id": "s1",
+  "text": "Chín tháng đầu năm hai nghìn không trăm hai mươi sáu, Đà Nẵng đón gần bảy phẩy bảy triệu lượt khách quốc tế lưu trú, tăng hơn hai mươi tám phần trăm. Nhưng mỗi khách chỉ ở chưa đầy hai ngày, và thành phố đang tìm cách giữ chân họ lâu hơn.",
+  "start": 9.473,
+  "dur": 10.893061,
+  "words": [
+   {
+    "word": "Chín",
+    "start": 0.14,
+    "end": 0.28
+   },
+   {
+    "word": "tháng",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "word": "đầu",
+    "start": 0.52,
+    "end": 0.64
+   },
+   {
+    "word": "năm",
+    "start": 0.7,
+    "end": 0.84
+   },
+   {
+    "word": "hai",
+    "start": 0.88,
+    "end": 0.98
+   },
+   {
+    "word": "nghìn",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "word": "không",
+    "start": 1.3,
+    "end": 1.44
+   },
+   {
+    "word": "trăm",
+    "start": 1.48,
+    "end": 1.64
+   },
+   {
+    "word": "hai",
+    "start": 1.68,
+    "end": 1.78
+   },
+   {
+    "word": "mươi",
+    "start": 1.82,
+    "end": 1.94
+   },
+   {
+    "word": "sáu,",
+    "start": 2.02,
+    "end": 2.22
+   },
+   {
+    "word": "Đà",
+    "start": 2.52,
+    "end": 2.6
+   },
+   {
+    "word": "Nẵng",
+    "start": 2.64,
+    "end": 2.78
+   },
+   {
+    "word": "đón",
+    "start": 2.82,
+    "end": 2.96
+   },
+   {
+    "word": "gần",
+    "start": 3.02,
+    "end": 3.16
+   },
+   {
+    "word": "bảy",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "word": "phẩy",
+    "start": 3.38,
+    "end": 3.52
+   },
+   {
+    "word": "bảy",
+    "start": 3.56,
+    "end": 3.68
+   },
+   {
+    "word": "triệu",
+    "start": 3.739,
+    "end": 3.9
+   },
+   {
+    "word": "lượt",
+    "start": 3.92,
+    "end": 4.06
+   },
+   {
+    "word": "khách",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "word": "quốc",
+    "start": 4.24,
+    "end": 4.38
+   },
+   {
+    "word": "tế",
+    "start": 4.42,
+    "end": 4.54
+   },
+   {
+    "word": "lưu",
+    "start": 4.6,
+    "end": 4.72
+   },
+   {
+    "word": "trú,",
+    "start": 4.76,
+    "end": 4.98
+   },
+   {
+    "word": "tăng",
+    "start": 5.22,
+    "end": 5.34
+   },
+   {
+    "word": "hơn",
+    "start": 5.4,
+    "end": 5.54
+   },
+   {
+    "word": "hai",
+    "start": 5.58,
+    "end": 5.7
+   },
+   {
+    "word": "mươi",
+    "start": 5.74,
+    "end": 5.88
+   },
+   {
+    "word": "tám",
+    "start": 5.92,
+    "end": 6.06
+   },
+   {
+    "word": "phần",
+    "start": 6.08,
+    "end": 6.22
+   },
+   {
+    "word": "trăm.",
+    "start": 6.26,
+    "end": 6.48
+   },
+   {
+    "word": "Nhưng",
+    "start": 6.86,
+    "end": 7.02
+   },
+   {
+    "word": "mỗi",
+    "start": 7.06,
+    "end": 7.16
+   },
+   {
+    "word": "khách",
+    "start": 7.18,
+    "end": 7.36
+   },
+   {
+    "word": "chỉ",
+    "start": 7.4,
+    "end": 7.52
+   },
+   {
+    "word": "ở",
+    "start": 7.6,
+    "end": 7.66
+   },
+   {
+    "word": "chưa",
+    "start": 7.7,
+    "end": 7.8
+   },
+   {
+    "word": "đầy",
+    "start": 7.839,
+    "end": 7.96
+   },
+   {
+    "word": "hai",
+    "start": 8.0,
+    "end": 8.12
+   },
+   {
+    "word": "ngày,",
+    "start": 8.16,
+    "end": 8.4
+   },
+   {
+    "word": "và",
+    "start": 8.78,
+    "end": 8.86
+   },
+   {
+    "word": "thành",
+    "start": 8.9,
+    "end": 9.04
+   },
+   {
+    "word": "phố",
+    "start": 9.06,
+    "end": 9.22
+   },
+   {
+    "word": "đang",
+    "start": 9.26,
+    "end": 9.38
+   },
+   {
+    "word": "tìm",
+    "start": 9.42,
+    "end": 9.54
+   },
+   {
+    "word": "cách",
+    "start": 9.6,
+    "end": 9.72
+   },
+   {
+    "word": "giữ",
+    "start": 9.76,
+    "end": 9.9
+   },
+   {
+    "word": "chân",
+    "start": 9.94,
+    "end": 10.06
+   },
+   {
+    "word": "họ",
+    "start": 10.1,
+    "end": 10.24
+   },
+   {
+    "word": "lâu",
+    "start": 10.28,
+    "end": 10.4
+   },
+   {
+    "word": "hơn.",
+    "start": 10.46,
+    "end": 10.64
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Nhóm khách ở lâu là chuyên gia và doanh nhân nước ngoài. Họ đến làm việc nhiều đợt trong năm, nên thuê căn hộ dài hạn để ở ổn định, tránh cảnh hết phòng khách sạn mùa cao điểm.",
+  "start": 20.766,
+  "dur": 8.359184,
+  "words": [
+   {
+    "word": "Nhóm",
+    "start": 0.16,
+    "end": 0.3
+   },
+   {
+    "word": "khách",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "word": "ở",
+    "start": 0.58,
+    "end": 0.66
+   },
+   {
+    "word": "lâu",
+    "start": 0.72,
+    "end": 0.86
+   },
+   {
+    "word": "là",
+    "start": 0.9,
+    "end": 1.0
+   },
+   {
+    "word": "chuyên",
+    "start": 1.04,
+    "end": 1.18
+   },
+   {
+    "word": "gia",
+    "start": 1.24,
+    "end": 1.42
+   },
+   {
+    "word": "và",
+    "start": 1.48,
+    "end": 1.54
+   },
+   {
+    "word": "doanh",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "word": "nhân",
+    "start": 1.74,
+    "end": 1.86
+   },
+   {
+    "word": "nước",
+    "start": 1.9,
+    "end": 2.02
+   },
+   {
+    "word": "ngoài.",
+    "start": 2.06,
+    "end": 2.28
+   },
+   {
+    "word": "Họ",
+    "start": 2.58,
+    "end": 2.68
+   },
+   {
+    "word": "đến",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "word": "làm",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "word": "việc",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "word": "nhiều",
+    "start": 3.24,
+    "end": 3.38
+   },
+   {
+    "word": "đợt",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "word": "trong",
+    "start": 3.599,
+    "end": 3.74
+   },
+   {
+    "word": "năm,",
+    "start": 3.78,
+    "end": 3.94
+   },
+   {
+    "word": "nên",
+    "start": 4.34,
+    "end": 4.46
+   },
+   {
+    "word": "thuê",
+    "start": 4.5,
+    "end": 4.64
+   },
+   {
+    "word": "căn",
+    "start": 4.7,
+    "end": 4.8
+   },
+   {
+    "word": "hộ",
+    "start": 4.84,
+    "end": 4.98
+   },
+   {
+    "word": "dài",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "word": "hạn",
+    "start": 5.22,
+    "end": 5.38
+   },
+   {
+    "word": "để",
+    "start": 5.42,
+    "end": 5.52
+   },
+   {
+    "word": "ở",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "word": "ổn",
+    "start": 5.72,
+    "end": 5.84
+   },
+   {
+    "word": "định,",
+    "start": 5.88,
+    "end": 6.02
+   },
+   {
+    "word": "tránh",
+    "start": 6.36,
+    "end": 6.52
+   },
+   {
+    "word": "cảnh",
+    "start": 6.58,
+    "end": 6.72
+   },
+   {
+    "word": "hết",
+    "start": 6.76,
+    "end": 6.9
+   },
+   {
+    "word": "phòng",
+    "start": 6.94,
+    "end": 7.06
+   },
+   {
+    "word": "khách",
+    "start": 7.1,
+    "end": 7.24
+   },
+   {
+    "word": "sạn",
+    "start": 7.28,
+    "end": 7.44
+   },
+   {
+    "word": "mùa",
+    "start": 7.48,
+    "end": 7.619
+   },
+   {
+    "word": "cao",
+    "start": 7.68,
+    "end": 7.8
+   },
+   {
+    "word": "điểm.",
+    "start": 7.84,
+    "end": 8.04
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Condotel thì ngược lại. Theo báo cáo thị trường tháng bảy, quý một năm nay, giao dịch condotel giảm khoảng tám mươi bảy phần trăm. Phòng condotel giống phòng khách sạn: không bếp, khó ở lâu, muốn chuyển sang chung cư cũng không dễ.",
+  "start": 29.525,
+  "dur": 11.363265,
+  "words": [
+   {
+    "word": "Condotel",
+    "start": 0.16,
+    "end": 0.66
+   },
+   {
+    "word": "thì",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "word": "ngược",
+    "start": 0.84,
+    "end": 0.98
+   },
+   {
+    "word": "lại.",
+    "start": 1.02,
+    "end": 1.18
+   },
+   {
+    "word": "Theo",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "word": "báo",
+    "start": 1.64,
+    "end": 1.74
+   },
+   {
+    "word": "cáo",
+    "start": 1.8,
+    "end": 1.94
+   },
+   {
+    "word": "thị",
+    "start": 1.98,
+    "end": 2.08
+   },
+   {
+    "word": "trường",
+    "start": 2.12,
+    "end": 2.32
+   },
+   {
+    "word": "tháng",
+    "start": 2.34,
+    "end": 2.48
+   },
+   {
+    "word": "bảy,",
+    "start": 2.54,
+    "end": 2.7
+   },
+   {
+    "word": "quý",
+    "start": 3.08,
+    "end": 3.2
+   },
+   {
+    "word": "một",
+    "start": 3.26,
+    "end": 3.38
+   },
+   {
+    "word": "năm",
+    "start": 3.42,
+    "end": 3.52
+   },
+   {
+    "word": "nay,",
+    "start": 3.56,
+    "end": 3.74
+   },
+   {
+    "word": "giao",
+    "start": 4.02,
+    "end": 4.14
+   },
+   {
+    "word": "dịch",
+    "start": 4.18,
+    "end": 4.32
+   },
+   {
+    "word": "condotel",
+    "start": 4.36,
+    "end": 4.82
+   },
+   {
+    "word": "giảm",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "word": "khoảng",
+    "start": 5.1,
+    "end": 5.28
+   },
+   {
+    "word": "tám",
+    "start": 5.36,
+    "end": 5.48
+   },
+   {
+    "word": "mươi",
+    "start": 5.52,
+    "end": 5.62
+   },
+   {
+    "word": "bảy",
+    "start": 5.66,
+    "end": 5.78
+   },
+   {
+    "word": "phần",
+    "start": 5.82,
+    "end": 5.94
+   },
+   {
+    "word": "trăm.",
+    "start": 5.98,
+    "end": 6.18
+   },
+   {
+    "word": "Phòng",
+    "start": 6.52,
+    "end": 6.66
+   },
+   {
+    "word": "condotel",
+    "start": 6.72,
+    "end": 7.12
+   },
+   {
+    "word": "giống",
+    "start": 7.18,
+    "end": 7.32
+   },
+   {
+    "word": "phòng",
+    "start": 7.36,
+    "end": 7.48
+   },
+   {
+    "word": "khách",
+    "start": 7.5,
+    "end": 7.64
+   },
+   {
+    "word": "sạn:",
+    "start": 7.68,
+    "end": 7.86
+   },
+   {
+    "word": "không",
+    "start": 8.0,
+    "end": 8.14
+   },
+   {
+    "word": "bếp,",
+    "start": 8.18,
+    "end": 8.38
+   },
+   {
+    "word": "khó",
+    "start": 8.62,
+    "end": 8.74
+   },
+   {
+    "word": "ở",
+    "start": 8.82,
+    "end": 8.9
+   },
+   {
+    "word": "lâu,",
+    "start": 8.96,
+    "end": 9.14
+   },
+   {
+    "word": "muốn",
+    "start": 9.48,
+    "end": 9.6
+   },
+   {
+    "word": "chuyển",
+    "start": 9.64,
+    "end": 9.8
+   },
+   {
+    "word": "sang",
+    "start": 9.88,
+    "end": 10.02
+   },
+   {
+    "word": "chung",
+    "start": 10.06,
+    "end": 10.2
+   },
+   {
+    "word": "cư",
+    "start": 10.26,
+    "end": 10.4
+   },
+   {
+    "word": "cũng",
+    "start": 10.46,
+    "end": 10.56
+   },
+   {
+    "word": "không",
+    "start": 10.58,
+    "end": 10.72
+   },
+   {
+    "word": "dễ.",
+    "start": 10.78,
+    "end": 10.98
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Khác biệt nằm ở căn bếp. Ở dài ngày, khách cần nấu ăn, giặt đồ. Căn hộ có bếp cho thuê theo tháng, khảo sát tháng tư năm nay, xờ tiu đi ô khoảng mười tám triệu, một phòng ngủ khoảng hai mươi lăm triệu.",
+  "start": 41.288,
+  "dur": 10.736327,
+  "words": [
+   {
+    "word": "Khác",
+    "start": 0.12,
+    "end": 0.26
+   },
+   {
+    "word": "biệt",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "word": "nằm",
+    "start": 0.54,
+    "end": 0.72
+   },
+   {
+    "word": "ở",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "word": "căn",
+    "start": 0.92,
+    "end": 1.06
+   },
+   {
+    "word": "bếp.",
+    "start": 1.1,
+    "end": 1.32
+   },
+   {
+    "word": "Ở",
+    "start": 1.62,
+    "end": 1.68
+   },
+   {
+    "word": "dài",
+    "start": 1.76,
+    "end": 1.9
+   },
+   {
+    "word": "ngày,",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "word": "khách",
+    "start": 2.42,
+    "end": 2.56
+   },
+   {
+    "word": "cần",
+    "start": 2.62,
+    "end": 2.76
+   },
+   {
+    "word": "nấu",
+    "start": 2.78,
+    "end": 2.92
+   },
+   {
+    "word": "ăn,",
+    "start": 2.98,
+    "end": 3.12
+   },
+   {
+    "word": "giặt",
+    "start": 3.34,
+    "end": 3.5
+   },
+   {
+    "word": "đồ.",
+    "start": 3.56,
+    "end": 3.76
+   },
+   {
+    "word": "Căn",
+    "start": 4.06,
+    "end": 4.18
+   },
+   {
+    "word": "hộ",
+    "start": 4.22,
+    "end": 4.36
+   },
+   {
+    "word": "có",
+    "start": 4.42,
+    "end": 4.52
+   },
+   {
+    "word": "bếp",
+    "start": 4.58,
+    "end": 4.74
+   },
+   {
+    "word": "cho",
+    "start": 4.78,
+    "end": 4.9
+   },
+   {
+    "word": "thuê",
+    "start": 4.92,
+    "end": 5.12
+   },
+   {
+    "word": "theo",
+    "start": 5.18,
+    "end": 5.3
+   },
+   {
+    "word": "tháng,",
+    "start": 5.36,
+    "end": 5.6
+   },
+   {
+    "word": "khảo",
+    "start": 5.86,
+    "end": 6.02
+   },
+   {
+    "word": "sát",
+    "start": 6.08,
+    "end": 6.24
+   },
+   {
+    "word": "tháng",
+    "start": 6.26,
+    "end": 6.42
+   },
+   {
+    "word": "tư",
+    "start": 6.5,
+    "end": 6.58
+   },
+   {
+    "word": "năm",
+    "start": 6.64,
+    "end": 6.74
+   },
+   {
+    "word": "nay,",
+    "start": 6.8,
+    "end": 6.98
+   },
+   {
+    "word": "xờ",
+    "start": 7.3,
+    "end": 7.399
+   },
+   {
+    "word": "tiu",
+    "start": 7.46,
+    "end": 7.62
+   },
+   {
+    "word": "đi",
+    "start": 7.66,
+    "end": 7.76
+   },
+   {
+    "word": "ô",
+    "start": 7.84,
+    "end": 7.94
+   },
+   {
+    "word": "khoảng",
+    "start": 7.98,
+    "end": 8.16
+   },
+   {
+    "word": "mười",
+    "start": 8.2,
+    "end": 8.34
+   },
+   {
+    "word": "tám",
+    "start": 8.38,
+    "end": 8.5
+   },
+   {
+    "word": "triệu,",
+    "start": 8.56,
+    "end": 8.74
+   },
+   {
+    "word": "một",
+    "start": 8.96,
+    "end": 9.06
+   },
+   {
+    "word": "phòng",
+    "start": 9.1,
+    "end": 9.22
+   },
+   {
+    "word": "ngủ",
+    "start": 9.26,
+    "end": 9.44
+   },
+   {
+    "word": "khoảng",
+    "start": 9.48,
+    "end": 9.68
+   },
+   {
+    "word": "hai",
+    "start": 9.72,
+    "end": 9.86
+   },
+   {
+    "word": "mươi",
+    "start": 9.9,
+    "end": 10.04
+   },
+   {
+    "word": "lăm",
+    "start": 10.08,
+    "end": 10.18
+   },
+   {
+    "word": "triệu.",
+    "start": 10.22,
+    "end": 10.44
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "Còn thuê theo đêm, căn hộ view biển lúc thấp điểm vẫn có giá hai phẩy hai đến hai phẩy chín triệu cho xờ tiu đi ô, ba phẩy bốn đến ba phẩy bảy triệu cho căn một phòng ngủ.",
+  "start": 52.424,
+  "dur": 8.045714,
+  "words": [
+   {
+    "word": "Còn",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "word": "thuê",
+    "start": 0.34,
+    "end": 0.48
+   },
+   {
+    "word": "theo",
+    "start": 0.52,
+    "end": 0.64
+   },
+   {
+    "word": "đêm,",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "word": "căn",
+    "start": 1.14,
+    "end": 1.24
+   },
+   {
+    "word": "hộ",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "word": "view",
+    "start": 1.42,
+    "end": 1.54
+   },
+   {
+    "word": "biển",
+    "start": 1.58,
+    "end": 1.76
+   },
+   {
+    "word": "lúc",
+    "start": 1.8,
+    "end": 1.92
+   },
+   {
+    "word": "thấp",
+    "start": 1.96,
+    "end": 2.08
+   },
+   {
+    "word": "điểm",
+    "start": 2.12,
+    "end": 2.3
+   },
+   {
+    "word": "vẫn",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "word": "có",
+    "start": 2.52,
+    "end": 2.62
+   },
+   {
+    "word": "giá",
+    "start": 2.66,
+    "end": 2.82
+   },
+   {
+    "word": "hai",
+    "start": 2.86,
+    "end": 2.96
+   },
+   {
+    "word": "phẩy",
+    "start": 3.02,
+    "end": 3.18
+   },
+   {
+    "word": "hai",
+    "start": 3.22,
+    "end": 3.34
+   },
+   {
+    "word": "đến",
+    "start": 3.38,
+    "end": 3.5
+   },
+   {
+    "word": "hai",
+    "start": 3.56,
+    "end": 3.66
+   },
+   {
+    "word": "phẩy",
+    "start": 3.7,
+    "end": 3.82
+   },
+   {
+    "word": "chín",
+    "start": 3.88,
+    "end": 4.0
+   },
+   {
+    "word": "triệu",
+    "start": 4.059,
+    "end": 4.24
+   },
+   {
+    "word": "cho",
+    "start": 4.28,
+    "end": 4.4
+   },
+   {
+    "word": "xờ",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "word": "tiu",
+    "start": 4.66,
+    "end": 4.76
+   },
+   {
+    "word": "đi",
+    "start": 4.82,
+    "end": 4.92
+   },
+   {
+    "word": "ô,",
+    "start": 5.0,
+    "end": 5.12
+   },
+   {
+    "word": "ba",
+    "start": 5.38,
+    "end": 5.46
+   },
+   {
+    "word": "phẩy",
+    "start": 5.54,
+    "end": 5.68
+   },
+   {
+    "word": "bốn",
+    "start": 5.74,
+    "end": 5.88
+   },
+   {
+    "word": "đến",
+    "start": 5.94,
+    "end": 6.08
+   },
+   {
+    "word": "ba",
+    "start": 6.12,
+    "end": 6.22
+   },
+   {
+    "word": "phẩy",
+    "start": 6.28,
+    "end": 6.44
+   },
+   {
+    "word": "bảy",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "word": "triệu",
+    "start": 6.66,
+    "end": 6.84
+   },
+   {
+    "word": "cho",
+    "start": 6.9,
+    "end": 7.0
+   },
+   {
+    "word": "căn",
+    "start": 7.06,
+    "end": 7.18
+   },
+   {
+    "word": "một",
+    "start": 7.22,
+    "end": 7.32
+   },
+   {
+    "word": "phòng",
+    "start": 7.36,
+    "end": 7.5
+   },
+   {
+    "word": "ngủ.",
+    "start": 7.54,
+    "end": 7.7
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Giữa xu hướng đó là Xăn Sa phi a Rê đi dần, góc Võ Nguyên Giáp, Trường Sa, Nguyễn Đức Thuận. Ba mươi tầng, bảy trăm tám mươi hai căn, theo chủ đầu tư là dự án căn hộ mặt biển đầu tiên của Xăn Grúp tại Đà Nẵng.",
+  "start": 60.87,
+  "dur": 10.762449,
+  "words": [
+   {
+    "word": "Giữa",
+    "start": 0.2,
+    "end": 0.34
+   },
+   {
+    "word": "xu",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "word": "hướng",
+    "start": 0.58,
+    "end": 0.74
+   },
+   {
+    "word": "đó",
+    "start": 0.78,
+    "end": 0.9
+   },
+   {
+    "word": "là",
+    "start": 0.94,
+    "end": 1.04
+   },
+   {
+    "word": "Xăn",
+    "start": 1.1,
+    "end": 1.22
+   },
+   {
+    "word": "Sa",
+    "start": 1.28,
+    "end": 1.38
+   },
+   {
+    "word": "phi",
+    "start": 1.42,
+    "end": 1.56
+   },
+   {
+    "word": "a",
+    "start": 1.62,
+    "end": 1.7
+   },
+   {
+    "word": "Rê",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "word": "đi",
+    "start": 1.98,
+    "end": 2.08
+   },
+   {
+    "word": "dần,",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "word": "góc",
+    "start": 2.66,
+    "end": 2.8
+   },
+   {
+    "word": "Võ",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "word": "Nguyên",
+    "start": 3.0,
+    "end": 3.16
+   },
+   {
+    "word": "Giáp,",
+    "start": 3.22,
+    "end": 3.44
+   },
+   {
+    "word": "Trường",
+    "start": 3.6,
+    "end": 3.78
+   },
+   {
+    "word": "Sa,",
+    "start": 3.86,
+    "end": 4.059
+   },
+   {
+    "word": "Nguyễn",
+    "start": 4.26,
+    "end": 4.4
+   },
+   {
+    "word": "Đức",
+    "start": 4.44,
+    "end": 4.54
+   },
+   {
+    "word": "Thuận.",
+    "start": 4.58,
+    "end": 4.8
+   },
+   {
+    "word": "Ba",
+    "start": 5.16,
+    "end": 5.26
+   },
+   {
+    "word": "mươi",
+    "start": 5.32,
+    "end": 5.44
+   },
+   {
+    "word": "tầng,",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "word": "bảy",
+    "start": 5.9,
+    "end": 6.0
+   },
+   {
+    "word": "trăm",
+    "start": 6.06,
+    "end": 6.22
+   },
+   {
+    "word": "tám",
+    "start": 6.3,
+    "end": 6.42
+   },
+   {
+    "word": "mươi",
+    "start": 6.46,
+    "end": 6.56
+   },
+   {
+    "word": "hai",
+    "start": 6.6,
+    "end": 6.7
+   },
+   {
+    "word": "căn,",
+    "start": 6.78,
+    "end": 6.94
+   },
+   {
+    "word": "theo",
+    "start": 7.28,
+    "end": 7.42
+   },
+   {
+    "word": "chủ",
+    "start": 7.46,
+    "end": 7.56
+   },
+   {
+    "word": "đầu",
+    "start": 7.6,
+    "end": 7.7
+   },
+   {
+    "word": "tư",
+    "start": 7.76,
+    "end": 7.9
+   },
+   {
+    "word": "là",
+    "start": 7.96,
+    "end": 8.039
+   },
+   {
+    "word": "dự",
+    "start": 8.1,
+    "end": 8.2
+   },
+   {
+    "word": "án",
+    "start": 8.26,
+    "end": 8.38
+   },
+   {
+    "word": "căn",
+    "start": 8.42,
+    "end": 8.54
+   },
+   {
+    "word": "hộ",
+    "start": 8.58,
+    "end": 8.68
+   },
+   {
+    "word": "mặt",
+    "start": 8.72,
+    "end": 8.84
+   },
+   {
+    "word": "biển",
+    "start": 8.88,
+    "end": 9.02
+   },
+   {
+    "word": "đầu",
+    "start": 9.08,
+    "end": 9.18
+   },
+   {
+    "word": "tiên",
+    "start": 9.24,
+    "end": 9.42
+   },
+   {
+    "word": "của",
+    "start": 9.46,
+    "end": 9.56
+   },
+   {
+    "word": "Xăn",
+    "start": 9.6,
+    "end": 9.72
+   },
+   {
+    "word": "Grúp",
+    "start": 9.76,
+    "end": 9.92
+   },
+   {
+    "word": "tại",
+    "start": 9.98,
+    "end": 10.1
+   },
+   {
+    "word": "Đà",
+    "start": 10.14,
+    "end": 10.2
+   },
+   {
+    "word": "Nẵng.",
+    "start": 10.26,
+    "end": 10.46
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Khác biệt thứ nhất: căn hộ có bếp. Căn một phòng ngủ cộng có bếp, bàn ăn và lô gia đặt máy giặt. Xờ tiu đi ô cũng có khu bếp riêng.",
+  "start": 72.033,
+  "dur": 7.262041,
+  "words": [
+   {
+    "word": "Khác",
+    "start": 0.14,
+    "end": 0.28
+   },
+   {
+    "word": "biệt",
+    "start": 0.32,
+    "end": 0.46
+   },
+   {
+    "word": "thứ",
+    "start": 0.48,
+    "end": 0.6
+   },
+   {
+    "word": "nhất:",
+    "start": 0.64,
+    "end": 0.82
+   },
+   {
+    "word": "căn",
+    "start": 1.14,
+    "end": 1.28
+   },
+   {
+    "word": "hộ",
+    "start": 1.32,
+    "end": 1.46
+   },
+   {
+    "word": "có",
+    "start": 1.52,
+    "end": 1.62
+   },
+   {
+    "word": "bếp.",
+    "start": 1.68,
+    "end": 1.86
+   },
+   {
+    "word": "Căn",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "word": "một",
+    "start": 2.34,
+    "end": 2.44
+   },
+   {
+    "word": "phòng",
+    "start": 2.48,
+    "end": 2.62
+   },
+   {
+    "word": "ngủ",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "word": "cộng",
+    "start": 2.86,
+    "end": 2.98
+   },
+   {
+    "word": "có",
+    "start": 3.02,
+    "end": 3.14
+   },
+   {
+    "word": "bếp,",
+    "start": 3.18,
+    "end": 3.36
+   },
+   {
+    "word": "bàn",
+    "start": 3.58,
+    "end": 3.72
+   },
+   {
+    "word": "ăn",
+    "start": 3.78,
+    "end": 3.88
+   },
+   {
+    "word": "và",
+    "start": 3.94,
+    "end": 4.019
+   },
+   {
+    "word": "lô",
+    "start": 4.059,
+    "end": 4.18
+   },
+   {
+    "word": "gia",
+    "start": 4.22,
+    "end": 4.38
+   },
+   {
+    "word": "đặt",
+    "start": 4.42,
+    "end": 4.56
+   },
+   {
+    "word": "máy",
+    "start": 4.6,
+    "end": 4.72
+   },
+   {
+    "word": "giặt.",
+    "start": 4.78,
+    "end": 4.94
+   },
+   {
+    "word": "Xờ",
+    "start": 5.34,
+    "end": 5.44
+   },
+   {
+    "word": "tiu",
+    "start": 5.5,
+    "end": 5.64
+   },
+   {
+    "word": "đi",
+    "start": 5.68,
+    "end": 5.8
+   },
+   {
+    "word": "ô",
+    "start": 5.88,
+    "end": 6.0
+   },
+   {
+    "word": "cũng",
+    "start": 6.06,
+    "end": 6.18
+   },
+   {
+    "word": "có",
+    "start": 6.2,
+    "end": 6.32
+   },
+   {
+    "word": "khu",
+    "start": 6.36,
+    "end": 6.48
+   },
+   {
+    "word": "bếp",
+    "start": 6.54,
+    "end": 6.68
+   },
+   {
+    "word": "riêng.",
+    "start": 6.74,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Thứ hai: toàn bộ tầng một là mười tám shop thương mại dịch vụ, ngay dưới thềm nhà.",
+  "start": 79.695,
+  "dur": 4.362449,
+  "words": [
+   {
+    "word": "Thứ",
+    "start": 0.12,
+    "end": 0.24
+   },
+   {
+    "word": "hai:",
+    "start": 0.3,
+    "end": 0.48
+   },
+   {
+    "word": "toàn",
+    "start": 0.78,
+    "end": 0.92
+   },
+   {
+    "word": "bộ",
+    "start": 0.98,
+    "end": 1.08
+   },
+   {
+    "word": "tầng",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "word": "một",
+    "start": 1.3,
+    "end": 1.46
+   },
+   {
+    "word": "là",
+    "start": 1.52,
+    "end": 1.62
+   },
+   {
+    "word": "mười",
+    "start": 1.66,
+    "end": 1.82
+   },
+   {
+    "word": "tám",
+    "start": 1.88,
+    "end": 2.0
+   },
+   {
+    "word": "shop",
+    "start": 2.06,
+    "end": 2.22
+   },
+   {
+    "word": "thương",
+    "start": 2.26,
+    "end": 2.38
+   },
+   {
+    "word": "mại",
+    "start": 2.42,
+    "end": 2.56
+   },
+   {
+    "word": "dịch",
+    "start": 2.6,
+    "end": 2.74
+   },
+   {
+    "word": "vụ,",
+    "start": 2.78,
+    "end": 2.92
+   },
+   {
+    "word": "ngay",
+    "start": 3.28,
+    "end": 3.42
+   },
+   {
+    "word": "dưới",
+    "start": 3.48,
+    "end": 3.6
+   },
+   {
+    "word": "thềm",
+    "start": 3.64,
+    "end": 3.78
+   },
+   {
+    "word": "nhà.",
+    "start": 3.82,
+    "end": 4.04
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "text": "Thứ ba: tầng hai có hồ bơi nhìn ra biển và phòng tập ba trăm bốn mươi sáu mét vuông. Thứ tư: hai tầng hầm đỗ xe, trần căn hộ cao ba mét rưỡi.",
+  "start": 84.457,
+  "dur": 8.359184,
+  "words": [
+   {
+    "word": "Thứ",
+    "start": 0.12,
+    "end": 0.22
+   },
+   {
+    "word": "ba:",
+    "start": 0.28,
+    "end": 0.46
+   },
+   {
+    "word": "tầng",
+    "start": 0.76,
+    "end": 0.9
+   },
+   {
+    "word": "hai",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "word": "có",
+    "start": 1.22,
+    "end": 1.32
+   },
+   {
+    "word": "hồ",
+    "start": 1.34,
+    "end": 1.46
+   },
+   {
+    "word": "bơi",
+    "start": 1.52,
+    "end": 1.66
+   },
+   {
+    "word": "nhìn",
+    "start": 1.7,
+    "end": 1.86
+   },
+   {
+    "word": "ra",
+    "start": 1.92,
+    "end": 2.02
+   },
+   {
+    "word": "biển",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "word": "và",
+    "start": 2.4,
+    "end": 2.5
+   },
+   {
+    "word": "phòng",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "word": "tập",
+    "start": 2.78,
+    "end": 2.94
+   },
+   {
+    "word": "ba",
+    "start": 3.0,
+    "end": 3.08
+   },
+   {
+    "word": "trăm",
+    "start": 3.14,
+    "end": 3.32
+   },
+   {
+    "word": "bốn",
+    "start": 3.38,
+    "end": 3.52
+   },
+   {
+    "word": "mươi",
+    "start": 3.56,
+    "end": 3.72
+   },
+   {
+    "word": "sáu",
+    "start": 3.78,
+    "end": 3.899
+   },
+   {
+    "word": "mét",
+    "start": 3.94,
+    "end": 4.06
+   },
+   {
+    "word": "vuông.",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "word": "Thứ",
+    "start": 4.62,
+    "end": 4.74
+   },
+   {
+    "word": "tư:",
+    "start": 4.82,
+    "end": 5.0
+   },
+   {
+    "word": "hai",
+    "start": 5.38,
+    "end": 5.5
+   },
+   {
+    "word": "tầng",
+    "start": 5.58,
+    "end": 5.72
+   },
+   {
+    "word": "hầm",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "word": "đỗ",
+    "start": 5.92,
+    "end": 6.06
+   },
+   {
+    "word": "xe,",
+    "start": 6.14,
+    "end": 6.3
+   },
+   {
+    "word": "trần",
+    "start": 6.7,
+    "end": 6.88
+   },
+   {
+    "word": "căn",
+    "start": 6.94,
+    "end": 7.06
+   },
+   {
+    "word": "hộ",
+    "start": 7.1,
+    "end": 7.22
+   },
+   {
+    "word": "cao",
+    "start": 7.28,
+    "end": 7.42
+   },
+   {
+    "word": "ba",
+    "start": 7.46,
+    "end": 7.56
+   },
+   {
+    "word": "mét",
+    "start": 7.599,
+    "end": 7.74
+   },
+   {
+    "word": "rưỡi.",
+    "start": 7.78,
+    "end": 8.02
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "text": "Bên ngoài, tháng mười năm hai nghìn không trăm hai mươi sáu, dự án mở rộng trục biển Võ Nguyên Giáp, Trường Sa, Lạc Long Quân, vốn dự kiến hai nghìn sáu trăm ba mươi ba tỷ đồng, đã vào diện ưu tiên.",
+  "start": 93.216,
+  "dur": 9.325714,
+  "words": [
+   {
+    "word": "Bên",
+    "start": 0.16,
+    "end": 0.26
+   },
+   {
+    "word": "ngoài,",
+    "start": 0.3,
+    "end": 0.5
+   },
+   {
+    "word": "tháng",
+    "start": 0.72,
+    "end": 0.86
+   },
+   {
+    "word": "mười",
+    "start": 0.92,
+    "end": 1.04
+   },
+   {
+    "word": "năm",
+    "start": 1.08,
+    "end": 1.2
+   },
+   {
+    "word": "hai",
+    "start": 1.24,
+    "end": 1.34
+   },
+   {
+    "word": "nghìn",
+    "start": 1.38,
+    "end": 1.56
+   },
+   {
+    "word": "không",
+    "start": 1.6,
+    "end": 1.74
+   },
+   {
+    "word": "trăm",
+    "start": 1.78,
+    "end": 1.92
+   },
+   {
+    "word": "hai",
+    "start": 1.98,
+    "end": 2.08
+   },
+   {
+    "word": "mươi",
+    "start": 2.12,
+    "end": 2.24
+   },
+   {
+    "word": "sáu,",
+    "start": 2.3,
+    "end": 2.5
+   },
+   {
+    "word": "dự",
+    "start": 2.8,
+    "end": 2.9
+   },
+   {
+    "word": "án",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "word": "mở",
+    "start": 3.12,
+    "end": 3.22
+   },
+   {
+    "word": "rộng",
+    "start": 3.28,
+    "end": 3.42
+   },
+   {
+    "word": "trục",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "word": "biển",
+    "start": 3.64,
+    "end": 3.8
+   },
+   {
+    "word": "Võ",
+    "start": 3.859,
+    "end": 3.96
+   },
+   {
+    "word": "Nguyên",
+    "start": 4.0,
+    "end": 4.14
+   },
+   {
+    "word": "Giáp,",
+    "start": 4.2,
+    "end": 4.38
+   },
+   {
+    "word": "Trường",
+    "start": 4.52,
+    "end": 4.68
+   },
+   {
+    "word": "Sa,",
+    "start": 4.76,
+    "end": 4.92
+   },
+   {
+    "word": "Lạc",
+    "start": 5.14,
+    "end": 5.26
+   },
+   {
+    "word": "Long",
+    "start": 5.3,
+    "end": 5.42
+   },
+   {
+    "word": "Quân,",
+    "start": 5.48,
+    "end": 5.66
+   },
+   {
+    "word": "vốn",
+    "start": 5.9,
+    "end": 6.02
+   },
+   {
+    "word": "dự",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "word": "kiến",
+    "start": 6.22,
+    "end": 6.36
+   },
+   {
+    "word": "hai",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "word": "nghìn",
+    "start": 6.56,
+    "end": 6.7
+   },
+   {
+    "word": "sáu",
+    "start": 6.8,
+    "end": 6.94
+   },
+   {
+    "word": "trăm",
+    "start": 6.98,
+    "end": 7.14
+   },
+   {
+    "word": "ba",
+    "start": 7.2,
+    "end": 7.3
+   },
+   {
+    "word": "mươi",
+    "start": 7.36,
+    "end": 7.48
+   },
+   {
+    "word": "ba",
+    "start": 7.54,
+    "end": 7.62
+   },
+   {
+    "word": "tỷ",
+    "start": 7.68,
+    "end": 7.78
+   },
+   {
+    "word": "đồng,",
+    "start": 7.84,
+    "end": 8.0
+   },
+   {
+    "word": "đã",
+    "start": 8.22,
+    "end": 8.32
+   },
+   {
+    "word": "vào",
+    "start": 8.36,
+    "end": 8.48
+   },
+   {
+    "word": "diện",
+    "start": 8.52,
+    "end": 8.66
+   },
+   {
+    "word": "ưu",
+    "start": 8.72,
+    "end": 8.8
+   },
+   {
+    "word": "tiên.",
+    "start": 8.86,
+    "end": 9.1
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "text": "Condotel bán một phòng khách sạn. Căn hộ có bếp bán một nơi ở được, cho thuê được cả ngày lẫn tháng. Nếu là bạn, bạn chọn loại nào? Bình luận cho mình biết nhé.",
+  "start": 102.942,
+  "dur": 8.724898,
+  "words": [
+   {
+    "word": "Condotel",
+    "start": 0.14,
+    "end": 0.64
+   },
+   {
+    "word": "bán",
+    "start": 0.7,
+    "end": 0.86
+   },
+   {
+    "word": "một",
+    "start": 0.9,
+    "end": 1.02
+   },
+   {
+    "word": "phòng",
+    "start": 1.04,
+    "end": 1.18
+   },
+   {
+    "word": "khách",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "word": "sạn.",
+    "start": 1.38,
+    "end": 1.6
+   },
+   {
+    "word": "Căn",
+    "start": 1.9,
+    "end": 2.02
+   },
+   {
+    "word": "hộ",
+    "start": 2.06,
+    "end": 2.22
+   },
+   {
+    "word": "có",
+    "start": 2.26,
+    "end": 2.36
+   },
+   {
+    "word": "bếp",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "word": "bán",
+    "start": 2.62,
+    "end": 2.78
+   },
+   {
+    "word": "một",
+    "start": 2.82,
+    "end": 2.96
+   },
+   {
+    "word": "nơi",
+    "start": 3.0,
+    "end": 3.16
+   },
+   {
+    "word": "ở",
+    "start": 3.24,
+    "end": 3.3
+   },
+   {
+    "word": "được,",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "word": "cho",
+    "start": 3.879,
+    "end": 4.0
+   },
+   {
+    "word": "thuê",
+    "start": 4.04,
+    "end": 4.2
+   },
+   {
+    "word": "được",
+    "start": 4.26,
+    "end": 4.36
+   },
+   {
+    "word": "cả",
+    "start": 4.4,
+    "end": 4.5
+   },
+   {
+    "word": "ngày",
+    "start": 4.54,
+    "end": 4.68
+   },
+   {
+    "word": "lẫn",
+    "start": 4.72,
+    "end": 4.86
+   },
+   {
+    "word": "tháng.",
+    "start": 4.88,
+    "end": 5.14
+   },
+   {
+    "word": "Nếu",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "word": "là",
+    "start": 5.6,
+    "end": 5.72
+   },
+   {
+    "word": "bạn,",
+    "start": 5.78,
+    "end": 5.96
+   },
+   {
+    "word": "bạn",
+    "start": 6.26,
+    "end": 6.38
+   },
+   {
+    "word": "chọn",
+    "start": 6.44,
+    "end": 6.58
+   },
+   {
+    "word": "loại",
+    "start": 6.62,
+    "end": 6.76
+   },
+   {
+    "word": "nào?",
+    "start": 6.8,
+    "end": 7.02
+   },
+   {
+    "word": "Bình",
+    "start": 7.32,
+    "end": 7.46
+   },
+   {
+    "word": "luận",
+    "start": 7.5,
+    "end": 7.68
+   },
+   {
+    "word": "cho",
+    "start": 7.74,
+    "end": 7.86
+   },
+   {
+    "word": "mình",
+    "start": 7.9,
+    "end": 8.02
+   },
+   {
+    "word": "biết",
+    "start": 8.04,
+    "end": 8.18
+   },
+   {
+    "word": "nhé.",
+    "start": 8.22,
+    "end": 8.4
+   }
+  ]
+ }
+]
