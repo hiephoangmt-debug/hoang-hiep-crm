@@ -71,6 +71,11 @@ body:not(.inroom):not(.unitview) .shade{opacity:.35}
 .top{position:fixed;z-index:5;top:0;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;
   padding-top:calc(env(safe-area-inset-top,0px) + 16px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .top .l{justify-self:start}
+.top .r{display:flex;gap:8px;align-items:center}
+.snd{width:38px;height:38px;padding:0;justify-content:center;font-size:16px}
+.snd[aria-pressed="false"]{opacity:.55;text-decoration:line-through}
+.snd.playing{animation:sndp 2.4s ease-in-out infinite}
+@keyframes sndp{50%{box-shadow:0 0 0 6px rgba(255,170,1,.18)}}
 .logo{color:#fff;text-decoration:none}
 #home{display:none;text-decoration:none}
 body.hero #home{display:inline-flex}.top .r{justify-self:end}
@@ -294,7 +299,7 @@ body.hero .stage{background-image:none!important}
 <header class="top">
   <div class="l"><a class="pill glass" id="home" href="https://www.sun-saphia-residence.com">← Trang chủ</a><button class="pill glass" id="back" type="button" hidden>← Về toà tháp</button></div>
   <a class="logo" href="https://www.sun-saphia-residence.com" aria-label="Về trang chủ Sun Saphia Residence"><b>Sun Saphia</b><small>Residence</small></a>
-  <div class="r"><button class="pill blue" id="register" type="button"><span>Nhận<span class="full"> bảng</span> giá</span></button></div>
+  <div class="r"><button class="pill glass snd" id="snd" type="button" aria-label="Tắt nhạc" aria-pressed="true">♪</button><button class="pill blue" id="register" type="button"><span>Nhận<span class="full"> bảng</span> giá</span></button></div>
 </header>
 
 <section class="picker glass" id="picker" aria-label="Chọn căn hộ">
@@ -572,6 +577,43 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){sheet.hidden=true;$("planbig
 addEventListener("load",()=>{const x=(new URLSearchParams(location.search).get("xem")||"").toLowerCase();
   const m={studio:0,"1pn":1,"2pn":2};const go=()=>{if(x in m){tIdx=m[x];renderType();enterUnit()}else if(x==="tienich")goAmen(0);else if(x==="phoicanh")goPc(0)};
   if(x)setTimeout(go,900)});
+// Nhạc nền ambient tự tạo (Web Audio, không dùng file nhạc → không vướng bản quyền).
+// Trình duyệt chặn tự phát có tiếng, nên nhạc bật ở lần chạm/bấm đầu tiên và nhỏ dần lên.
+(function(){let ctx,master,on=true,started=false;
+  try{if(localStorage.getItem("ssMusic")==="0")on=false}catch(e){}
+  const btn=$("snd");const ui=()=>{btn.setAttribute("aria-pressed",on);btn.setAttribute("aria-label",on?"Tắt nhạc":"Bật nhạc");btn.classList.toggle("playing",on&&started)};ui();
+  function start(){if(started||!on)return;started=true;
+    const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=new AC();
+    master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+    // vang nhẹ
+    const len=ctx.sampleRate*3,ir=ctx.createBuffer(2,len,ctx.sampleRate);
+    for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.6)}
+    const rev=ctx.createConvolver();rev.buffer=ir;const wet=ctx.createGain();wet.gain.value=.55;rev.connect(wet);wet.connect(master);
+    const lp=ctx.createBiquadFilter();lp.type="lowpass";lp.frequency.value=1800;lp.connect(master);lp.connect(rev);
+    // tiếng sóng rất nhỏ
+    const nb=ctx.createBuffer(1,ctx.sampleRate*4,ctx.sampleRate),nd=nb.getChannelData(0);let l=0;for(let i=0;i<nd.length;i++){l=(l+.02*(Math.random()*2-1))/1.02;nd[i]=l*3.5}
+    const ns=ctx.createBufferSource();ns.buffer=nb;ns.loop=true;const nf=ctx.createBiquadFilter();nf.type="lowpass";nf.frequency.value=500;
+    const ng=ctx.createGain();ng.gain.value=.05;const lfo=ctx.createOscillator();lfo.frequency.value=.09;const lg=ctx.createGain();lg.gain.value=.04;lfo.connect(lg);lg.connect(ng.gain);
+    ns.connect(nf);nf.connect(ng);ng.connect(master);ns.start();lfo.start();
+    // vòng hợp âm êm: Cmaj9 – Am9 – Fmaj7 – G6sus
+    const CH=[[48,55,64,67,71],[45,52,60,64,71],[41,48,57,60,64],[43,50,59,62,64]];const f=m=>440*Math.pow(2,(m-69)/12);
+    let k=0;const bar=7;
+    function chord(t){CH[k%4].forEach((m,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type=i?"sine":"triangle";o.frequency.value=f(m);o.detune.value=(Math.random()-.5)*8;
+        g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(i?.045:.06,t+2.2);g.gain.linearRampToValueAtTime(0,t+bar+1.8);o.connect(g);g.connect(lp);o.start(t);o.stop(t+bar+2)});
+      // nốt "piano" lấp lánh
+      for(let j=0;j<3;j++){const m=CH[k%4][2+((j+k)%3)]+12,tt=t+1+j*2.1+Math.random()*.4,o=ctx.createOscillator(),g=ctx.createGain();o.type="sine";o.frequency.value=f(m);
+        g.gain.setValueAtTime(0,tt);g.gain.linearRampToValueAtTime(.05,tt+.02);g.gain.exponentialRampToValueAtTime(.0008,tt+3);o.connect(g);g.connect(lp);o.start(tt);o.stop(tt+3.1)}
+      k++}
+    let next=ctx.currentTime+.1;(function sched(){while(next<ctx.currentTime+bar*1.5){chord(next);next+=bar}setTimeout(sched,2000)})();
+    master.gain.linearRampToValueAtTime(.0001,ctx.currentTime+.05);master.gain.linearRampToValueAtTime(.55,ctx.currentTime+4);ui()}
+  function setOn(v){on=v;try{localStorage.setItem("ssMusic",v?"1":"0")}catch(e){}
+    if(v){if(!started)start();else{ctx.resume();master.gain.setTargetAtTime(.55,ctx.currentTime,.6)}}
+    else if(ctx){master.gain.setTargetAtTime(0,ctx.currentTime,.3)}ui()}
+  btn.addEventListener("click",e=>{e.stopPropagation();setOn(!on)});
+  const first=()=>{start();["pointerdown","keydown","touchstart"].forEach(t=>removeEventListener(t,first,true))};
+  ["pointerdown","keydown","touchstart"].forEach(t=>addEventListener(t,first,true));
+  document.addEventListener("visibilitychange",()=>{if(!ctx)return;document.hidden?ctx.suspend():on&&ctx.resume()});
+})();
 renderType();
 // Chỉ tải ngầm video sau khi trang đã hiện xong, để màn hình đầu lên nhanh
 addEventListener("load",()=>setTimeout(()=>{preloadFor("Studio");setTimeout(()=>{preloadFor("1PN");preloadFor("2PN");preload(AMEN.map(a=>a.id));preload(PCS.map(a=>a.id))},8000)},1200));
