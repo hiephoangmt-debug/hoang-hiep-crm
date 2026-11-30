@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Cùng phường Ngũ Hành Sơn",
+  "2",
+  "nhịp sống khác hẳn"
+ ],
+ "question": "Sun Saphia hay An Thượng?",
+ "hook_bg": "/tmp/scratch/saphia.jpg",
+ "data_title": [
+  "Sun Saphia",
+  "SO VỚI AN THƯỢNG"
+ ],
+ "rows": [
+  [
+   "30 tầng",
+   "Sun Saphia, 782 căn",
+   "Bàn giao dự kiến 11/2028"
+  ],
+  [
+   "2,45 ha",
+   "Công viên bãi tắm",
+   "Trước dự án"
+  ],
+  [
+   "50 năm",
+   "Thời hạn Sun Saphia",
+   "Đất thương mại dịch vụ"
+  ],
+  [
+   "<5 phút",
+   "An Thượng ra biển",
+   "Phố Tây, chợ đêm"
+  ],
+  [
+   "Đang chạy",
+   "An Thượng",
+   "Có khách ngay, cạnh tranh dày"
+  ]
+ ],
+ "note": "Theo tài liệu chủ đầu tư, Thanh Niên. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/saphia2.jpg",
+ "photo_caption": "Sun Saphia Residence – phối cảnh",
+ "cta": "So sánh: Zalo 0904 567 009"
+}

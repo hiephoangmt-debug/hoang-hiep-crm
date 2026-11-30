@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Sun NeO City Hòa Xuân",
+  "58 tr/m²",
+  "giá thấp nhất 3 tòa"
+ ],
+ "question": "Có nên mua S-Light Tower?",
+ "hook_bg": "/tmp/scratch/hx.jpg",
+ "data_title": [
+  "S-Light Tower",
+  "CÂN NHẮC"
+ ],
+ "rows": [
+  [
+   "58–69 tr",
+   "Đơn giá/m² S-Light",
+   "Bảng hàng 10/2026"
+  ],
+  [
+   "65–73 tr",
+   "Đơn giá/m² Spana",
+   "Cùng bảng hàng"
+  ],
+  [
+   "48 tháng",
+   "Giãn thanh toán",
+   "Dài nhất 3 tòa (CSBH 01/SL)"
+  ],
+  [
+   "30/6/2028",
+   "Nhận nhà dự kiến",
+   "Khi thanh toán 70%"
+  ],
+  [
+   "~2 tỷ",
+   "Studio chỉ từ",
+   "Tham khảo"
+  ]
+ ],
+ "note": "Theo bảng hàng 10/2026, CSBH 01/SL, CafeLand. Ảnh flycam Hòa Xuân.",
+ "photo": "/tmp/scratch/hx2.jpg",
+ "photo_caption": "Ven sông Hòa Xuân nhìn về cầu Rồng",
+ "cta": "Bảng hàng: Zalo 0904 567 009"
+}

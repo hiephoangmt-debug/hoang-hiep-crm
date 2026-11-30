@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Trước khi đặt cọc",
+  "4",
+  "bước kiểm tra"
+ ],
+ "question": "Pháp lý Casamia thế nào?",
+ "hook_bg": "/tmp/scratch/c-biet-thu-ven-kenh.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "PHÁP LÝ"
+ ],
+ "rows": [
+  [
+   "Sổ đỏ",
+   "Sở hữu lâu dài",
+   "Theo chủ đầu tư"
+  ],
+  [
+   "Bước 1",
+   "Hợp đồng mua bán",
+   "Đọc kỹ tiến độ, phạt chậm"
+  ],
+  [
+   "Bước 2",
+   "Bảo lãnh ngân hàng",
+   "Đúng căn mình mua"
+  ],
+  [
+   "Bước 3",
+   "Mốc bàn giao",
+   "Thô 12/2026, nội thất 2027"
+  ],
+  [
+   "Bước 4",
+   "Phí, thuế",
+   "Phí quản lý, lệ phí cấp sổ"
+  ]
+ ],
+ "note": "Theo chủ đầu tư. Thông tin tham khảo, không thay thế tư vấn pháp lý.",
+ "photo": "/tmp/scratch/c-ban-cong-day-nha.jpg",
+ "photo_caption": "Phối cảnh biệt thự Casamia",
+ "cta": "Pháp lý: Zalo 0904 567 009"
+}

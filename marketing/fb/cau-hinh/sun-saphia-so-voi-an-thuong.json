@@ -1,0 +1,85 @@
+{
+ "tag": "SO SÁNH · SUN SAPHIA RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Cùng phường Ngũ Hành Sơn, nhịp sống khác hẳn",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "782",
+   "căn, tòa 30 tầng"
+  ],
+  [
+   "2,45 ha",
+   "công viên bãi tắm"
+  ],
+  [
+   "11/2028",
+   "bàn giao dự kiến"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo tài liệu chủ đầu tư, Thanh Niên · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Dải biển yên tĩnh hay phố Tây?",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "so với An Thượng",
+     "script"
+    ]
+   ],
+   "dx": 240
+  }
+ ]
+}

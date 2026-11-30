@@ -1,0 +1,85 @@
+{
+ "tag": "GIÁ · CASAMIA BALANCA",
+ "title": "CASAMIA BALANCA",
+ "sub": "Áp dụng đến khi có chính sách thay thế",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "13,86 tỷ",
+   "Park Home từ"
+  ],
+  [
+   "300 tr",
+   "đặt cọc"
+  ],
+  [
+   "70%",
+   "vay, HTLS 0% 24 tháng"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo CSBH chủ đầu tư từ 9/9/2026 · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Giá và chính sách",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "cập nhật cuối tháng 11",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}

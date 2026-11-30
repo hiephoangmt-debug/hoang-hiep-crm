@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Park Home Casamia",
+  "13,86 tỷ",
+  "giá từ, full nội thất"
+ ],
+ "question": "Mua Casamia cần bao nhiêu?",
+ "hook_bg": "/tmp/scratch/c-toan-canh.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "GIÁ & CHÍNH SÁCH"
+ ],
+ "rows": [
+  [
+   "13,86 tỷ",
+   "Park Home từ",
+   "Full nội thất, gồm VAT"
+  ],
+  [
+   "300 tr",
+   "Đặt cọc",
+   "Theo CSBH 9/9/2026"
+  ],
+  [
+   "70%",
+   "Hỗ trợ vay",
+   "HTLS 0% 24 tháng"
+  ],
+  [
+   "5%",
+   "Thanh toán sớm 95%",
+   "Park Home"
+  ],
+  [
+   "2 năm",
+   "Miễn phí quản lý",
+   "Khu đô thị"
+  ]
+ ],
+ "note": "Theo CSBH chủ đầu tư từ 9/9/2026. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/c-phong-khach-cay-ru.jpg",
+ "photo_caption": "Phối cảnh phòng khách Casamia",
+ "cta": "Bảng giá: Zalo 0904 567 009"
+}
