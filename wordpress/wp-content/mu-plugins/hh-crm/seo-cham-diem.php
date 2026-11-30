@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const HH_SEO_KW_V   = 1;
+const HH_SEO_KW_V   = 2; // 2: thêm ứng viên (thực thể trong từ khoá chính, cụm tìm kiếm Đà Nẵng phổ biến) + trang dự án.
 const HH_SEO_KW_MAX = 5;
 
 /** Từ khoá liên quan cho 1 bài (đã gồm các từ khoá đang có, từ khoá chính đứng đầu). */
@@ -19,7 +19,7 @@ function hh_seo_kw_expand_list( $post ) {
 	if ( ! $cur || count( $cur ) >= HH_SEO_KW_MAX ) {
 		return $cur;
 	}
-	$hay  = hh_seo_lc( $post->post_title . ' ' . $post->post_content );
+	$hay  = hh_seo_lc( $post->post_title . ' ' . $post->post_content . ( 'du-an' === $post->post_type && function_exists( 'hh_rm_project_text' ) ? ' ' . hh_rm_project_text( $post->ID ) : '' ) );
 	$have = array_map( 'mb_strtolower', $cur );
 	$cand = array();
 	foreach ( (array) wp_get_post_tags( $post->ID, array( 'fields' => 'names' ) ) as $t ) {
@@ -39,7 +39,22 @@ function hh_seo_kw_expand_list( $post ) {
 	} else {
 		$cand[] = $main . ' Đà Nẵng';
 	}
-	foreach ( wp_get_post_categories( $post->ID, array( 'fields' => 'names' ) ) as $c ) {
+	// Thực thể trong từ khoá chính (bỏ phần ý định: "mua", "chính sách bán hàng", "cho thuê"…) → "{thực thể}", "căn hộ {thực thể}", "dự án {thực thể}".
+	$ent = trim( preg_replace( '/^(có nên mua|kinh nghiệm mua|chính sách bán hàng|bảng giá|giá bán|giá|mua|bán|cho thuê|thuê|mặt bằng|tiến độ|pháp lý|nội thất|review|đánh giá|đầu tư|tiện ích|vị trí|chủ đầu tư|căn hộ|dự án)\s+/iu', '', $main ) );
+	$ent = trim( preg_replace( '/\s+(tháng\s+\d+.*|\d{4}.*|có nên.*|ở đâu.*|bao nhiêu.*)$/iu', '', $ent ) );
+	if ( '' !== $ent && mb_strtolower( $ent ) !== mb_strtolower( $main ) && preg_match( '/\p{Lu}/u', $ent ) ) {
+		array_push( $cand, $ent, 'căn hộ ' . $ent, 'dự án ' . $ent, 'mặt bằng ' . $ent, 'tiến độ ' . $ent );
+	}
+	if ( $proj && ! empty( $name ) ) {
+		array_push( $cand, 'căn hộ ' . $name, 'dự án ' . $name, 'chính sách bán hàng ' . $name, 'mặt bằng ' . $name );
+	}
+	if ( 'du-an' === $post->post_type ) {
+		$pn = trim( preg_replace( '/\s+(Đà Nẵng|Hội An|Quảng Nam)$/u', '', preg_replace( '/\s*\([^)]*\)/u', '', html_entity_decode( $post->post_title, ENT_QUOTES, 'UTF-8' ) ) ) );
+		array_push( $cand, $pn . ' Đà Nẵng', 'căn hộ ' . $pn, 'dự án ' . $pn, 'mặt bằng ' . $pn, 'chính sách bán hàng ' . $pn, 'chủ đầu tư ' . $pn, 'tiến độ ' . $pn );
+	}
+	// Cụm tìm kiếm phổ biến – chỉ nhận khi bài thật sự có cụm đó.
+	array_push( $cand, 'căn hộ ven biển Đà Nẵng', 'căn hộ ven sông Hàn', 'căn hộ Sun Group Đà Nẵng', 'cho thuê căn hộ Đà Nẵng', 'đất nền Đà Nẵng', 'nhà phố Đà Nẵng', 'biệt thự Đà Nẵng', 'căn hộ Đà Nẵng', 'bất động sản Đà Nẵng', 'nhà đất Đà Nẵng', 'quy hoạch Đà Nẵng', 'hạ tầng Đà Nẵng' );
+	foreach ( 'post' === $post->post_type ? wp_get_post_categories( $post->ID, array( 'fields' => 'names' ) ) : array() as $c ) {
 		if ( 'Uncategorized' !== $c && 'Chưa phân loại' !== $c ) {
 			$cand[] = false !== mb_stripos( $c, 'Đà Nẵng' ) ? $c : $c . ' Đà Nẵng';
 		}
@@ -62,7 +77,7 @@ function hh_seo_kw_expand_list( $post ) {
 /** Nối từ khoá liên quan vào ô Rank Math của 1 bài. Trả về số từ khoá đã thêm. */
 function hh_seo_kw_expand( $id ) {
 	$post = get_post( $id );
-	if ( ! $post || 'post' !== $post->post_type ) {
+	if ( ! $post || ! in_array( $post->post_type, array( 'post', 'du-an' ), true ) ) {
 		return 0;
 	}
 	$old  = (string) get_post_meta( $id, 'rank_math_focus_keyword', true );
@@ -104,7 +119,7 @@ function hh_seo_kw_run( $seconds = 10 ) {
 	set_transient( 'hh_seo_kw_lock', 1, 60 );
 	$ids   = get_posts(
 		array(
-			'post_type'      => 'post',
+			'post_type'      => array( 'post', 'du-an' ),
 			'post_status'    => array( 'publish', 'future' ),
 			'posts_per_page' => 100,
 			'fields'         => 'ids',

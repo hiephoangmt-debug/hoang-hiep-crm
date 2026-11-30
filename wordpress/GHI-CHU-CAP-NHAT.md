@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.419**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.420**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.420 (giao diện 2.16.71)
+
+- Rank Math: thêm nhiều từ khoá liên quan hơn cho từ khoá chính (đủ 5 ô): tên dự án/thực thể trong từ khoá chính, "căn hộ …", "dự án …", "mặt bằng …", "tiến độ …" và cụm tìm kiếm phổ biến ở Đà Nẵng – chỉ thêm cụm có thật trong bài. Áp dụng cả trang dự án. Chẩn đoán mật độ từ khoá tính đúng cách Rank Math.
 
 ## Có gì mới – 2.20.419 (giao diện 2.16.71)
 
