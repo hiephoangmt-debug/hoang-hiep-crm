@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const HH_SEO_POST_FIX_V = 3; // 3: chạy lại sau khi viết lại toàn bộ bài chuẩn 100/100 (đợt 2).
+const HH_SEO_POST_FIX_V = 4; // 4 (30/11/2026): bài đã sửa tay cũng được sửa dạng cộng thêm; tiêu đề SEO có số (năm).
 
 /** Nguồn uy tín được để dofollow: cổng nhà nước, báo chí lớn, văn bản pháp luật, chủ đầu tư. */
 function hh_seo_trusted_host( $host ) {
@@ -200,6 +200,17 @@ function hh_seo_post_fix( $id ) {
 		hh_seo_mark_auto( $id, 'rank_math_title', $new );
 		$done[] = 'title';
 	}
+	// Tiêu đề SEO chưa có con số (Rank Math: tiêu đề có số) → thêm năm nếu còn chỗ.
+	$t = (string) get_post_meta( $id, 'rank_math_title', true );
+	if ( '' !== $t && ! preg_match( '/\d/u', $t ) && mb_strlen( $t ) <= 54 && hh_seo_has( $t, $kw ) ) {
+		$new = $t . ' (' . wp_date( 'Y' ) . ')';
+		update_post_meta( $id, 'rank_math_title', $new );
+		$auto_m = (array) get_post_meta( $id, '_hh_news_meta_hash', true );
+		if ( isset( $auto_m['rank_math_title'] ) && md5( $t ) === $auto_m['rank_math_title'] ) {
+			hh_seo_mark_auto( $id, 'rank_math_title', $new );
+		}
+		$done[] = 'title_so';
+	}
 	// 2. Mô tả SEO.
 	$desc = (string) get_post_meta( $id, 'rank_math_description', true );
 	if ( '' === $desc ) {
@@ -211,11 +222,12 @@ function hh_seo_post_fix( $id ) {
 		hh_seo_mark_auto( $id, 'rank_math_description', $nd );
 		$done[] = 'desc';
 	}
-	// 3 – 4. Nội dung: chỉ bài web tự tạo, chưa sửa tay.
+	// 3 – 4. Nội dung. Bài anh đã sửa tay: chỉ sửa dạng cộng thêm (từ khoá đầu bài, alt ảnh, mục Đọc thêm, bỏ nofollow nguồn uy tín),
+	// không tách đoạn và vẫn giữ nhận diện "đã sửa tay" (không ghi lại _hh_news_hash) – anh Hiệp 30/11/2026.
 	$c      = (string) $post->post_content;
 	$hash   = (string) get_post_meta( $id, '_hh_news_hash', true );
 	$auto   = '' !== $hash && md5( $c ) === $hash;
-	if ( $auto ) {
+	if ( '' !== trim( $c ) ) {
 		$nc   = $c;
 		$text = hh_seo_lc( $nc );
 		$head = mb_substr( $text, 0, max( 120, (int) ( mb_strlen( $text ) * 0.1 ) ) );
@@ -234,8 +246,8 @@ function hh_seo_post_fix( $id ) {
 			$nc     = preg_replace( '/' . preg_quote( $first, '/' ) . '/', str_replace( array( '\\', '$' ), array( '\\\\', '\\$' ), $repl ), $nc, 1 );
 			$done[] = 'alt';
 		}
-		// Tách đoạn văn dài.
-		$nc2 = preg_replace_callback(
+		// Tách đoạn văn dài (chỉ bài web tự tạo).
+		$nc2 = ! $auto ? $nc : preg_replace_callback(
 			'/<p>((?:(?!<\/?p\b).)*)<\/p>/su',
 			static function ( $m ) {
 				$plain = trim( wp_strip_all_tags( $m[1] ) );
@@ -271,7 +283,9 @@ function hh_seo_post_fix( $id ) {
 		}
 		if ( $nc !== $c ) {
 			wp_update_post( wp_slash( array( 'ID' => $id, 'post_content' => $nc ) ) );
-			update_post_meta( $id, '_hh_news_hash', md5( get_post_field( 'post_content', $id ) ) );
+			if ( $auto ) {
+				update_post_meta( $id, '_hh_news_hash', md5( get_post_field( 'post_content', $id ) ) );
+			}
 			clean_post_cache( $id );
 			do_action( 'litespeed_purge_post', $id );
 		}

@@ -1,7 +1,14 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.418**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.419**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.419 (giao diện 2.16.71)
+
+- SEO bài viết (Rank Math): ô từ khoá của mọi bài được nối thêm từ khoá liên quan cho đủ 5 (thẻ bài, tên dự án, "… Đà Nẵng", chuyên mục) – chỉ lấy cụm có thật trong bài, giữ nguyên từ khoá chính và từ khoá anh đã nhập; không lấy "giá / bảng giá {dự án}" để trang dự án giữ các từ khoá đó.
+- Bài anh đã sửa tay giờ cũng được sửa chuẩn Rank Math dạng cộng thêm: từ khoá ở đầu bài, alt ảnh, mục "Đọc thêm về {từ khoá}" (tiêu đề phụ có từ khoá + liên kết nội bộ), bỏ nofollow nguồn báo chí/nhà nước. Tiêu đề SEO chưa có con số được thêm năm (2026) nếu còn chỗ.
+- Thêm công cụ khôi phục đăng nhập một lần.
+- Điểm Rank Math hiển thị trong danh sách bài chỉ tính lại khi anh mở bài trong trình soạn thảo (hoặc dùng công cụ cập nhật điểm của Rank Math nếu bản đang dùng có).
 
 ## Có gì mới – 2.20.418 (giao diện 2.16.71)
 

