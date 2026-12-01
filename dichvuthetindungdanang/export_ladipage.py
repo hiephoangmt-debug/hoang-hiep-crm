@@ -82,17 +82,32 @@ NEEDS = ["Rút tiền thẻ tín dụng", "Đáo hạn thẻ tín dụng", "Rút
 AMOUNTS = ["Dưới 10 triệu", "10 – 50 triệu", "50 – 100 triệu", "Trên 100 triệu"]
 
 
-def lead_form(n, title="Để lại số – nhận báo phí ngay"):
+def lead_form(n, title="Thẻ sắp đến hạn? Để lại số – báo phí trong 5 phút"):
+    """Form ngắn: 2 ô gõ + 2 ô chọn (bấm là xong), xếp 2 cột trên máy tính."""
     opt = lambda ph, xs: f'<option value="" disabled selected>{ph}</option>' + "".join(f"<option>{x}</option>" for x in xs)
     return (f'<form class="qform lead-form" id="lead{n}">'
             f'<h3>{title}</h3>'
-            '<p class="sub">Nhân viên gọi lại trong ít phút (7h30 – 21h00). Không cần cung cấp số thẻ.</p>'
-            f'<label for="ten{n}">Họ và tên</label><input id="ten{n}" name="name" type="text" placeholder="Nguyễn Văn A">'
-            f'<label for="sdt{n}">Số điện thoại</label><input id="sdt{n}" name="phone" type="tel" placeholder="09xx xxx xxx">'
-            f'<label for="nc{n}">Nhu cầu</label><select id="nc{n}" name="nhu_cau">{opt("Chọn nhu cầu", NEEDS)}</select>'
-            f'<label for="st{n}">Số tiền</label><select id="st{n}" name="so_tien">{opt("Chọn số tiền", AMOUNTS)}</select>'
-            '<button type="submit" class="btn btn-zalo">Gửi – nhận báo phí</button>'
+            '<p class="sub">⏱ Chỉ 15 giây · Không cần số thẻ · Gọi lại 1 lần duy nhất để báo phí</p>'
+            '<div class="lf-row">'
+            f'<div><label for="ten{n}">Tên của bạn</label><input id="ten{n}" name="name" type="text" placeholder="VD: Anh Nam"></div>'
+            f'<div><label for="sdt{n}">Số điện thoại</label><input id="sdt{n}" name="phone" type="tel" placeholder="09xx xxx xxx"></div>'
+            '</div><div class="lf-row">'
+            f'<div><label for="nc{n}">Bạn cần</label><select id="nc{n}" name="nhu_cau">{opt("Chọn nhu cầu", NEEDS)}</select></div>'
+            f'<div><label for="st{n}">Số tiền khoảng</label><select id="st{n}" name="so_tien">{opt("Chọn số tiền", AMOUNTS)}</select></div>'
+            '</div>'
+            '<button type="submit" class="btn btn-zalo">Nhận báo phí miễn phí →</button>'
+            '<p class="lf-note">🔒 Thông tin chỉ dùng để gọi báo phí, không chia sẻ cho bên thứ ba.</p>'
             '</form>')
+
+
+LEAD_CSS = """
+.lead-form .lf-row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.lead-form label{margin:10px 0 5px}
+.lead-form .btn{margin-top:16px}
+.lead-form .lf-note{font-size:.8rem;color:var(--muted);text-align:center;margin:10px 0 0}
+.side-card .lead-form .lf-row{grid-template-columns:1fr}
+@media(max-width:520px){.lead-form .lf-row{grid-template-columns:1fr}}
+"""
 
 
 TEXT_SWAPS = [
@@ -131,17 +146,18 @@ def hide_contact(s, home=False):
     head = re.sub(r'"email": "[^"]*", ', "", head)
     head = re.sub(r'"contactPoint": \[.*?\], ', "", head, flags=re.S)
     head = head.replace('"https://zalo.me/0909669325", ', "")
+    head = head.replace("</style>", LEAD_CSS + "</style>", 1)
     b = body
     b = re.sub(r'<div class="topbar">.*?</div>',
-               '<div class="topbar">⚡ Thẻ sắp đến hạn? Để lại số điện thoại – nhân viên gọi lại báo phí trong ít phút.</div>', b, count=1, flags=re.S)
+               '<div class="topbar">⚡ Thẻ sắp đến hạn? Để lại số – chúng tôi gọi lại báo phí trong 5 phút, tránh phí phạt trễ hạn.</div>', b, count=1, flags=re.S)
     if home:  # trang chủ đã có form báo phí cạnh hero: thay bằng form 4 ô, bỏ nút ở hero
         b = re.sub(r'<form class="qform" id="qform".*?</form>', lead_form(1), b, count=1, flags=re.S)
         b = re.sub(r'<div class="hero-cta">.*?</div>', "", b, count=1, flags=re.S)
     else:
         b = re.sub(r'<div class="hero-cta">.*?</div>', lambda m: '<div class="hero-form" style="max-width:520px;margin-top:8px">' + lead_form(1) + "</div>", b, count=1, flags=re.S)
-    b = re.sub(r'<div class="side-card">.*?</div>', '<div class="side-card" style="padding:0;border:0;box-shadow:none">' + lead_form(2, "Nhận báo phí trong 1 phút") + "</div>", b, count=1, flags=re.S)
+    b = re.sub(r'<div class="side-card">.*?</div>', '<div class="side-card" style="padding:0;border:0;box-shadow:none">' + lead_form(2, "Để lại số – nhận báo phí ngay") + "</div>", b, count=1, flags=re.S)
     b = re.sub(r'<div class="inline-cta"><p>.*?</p>.*?</div>',
-               '<div class="inline-cta"><p>📲 Thẻ sắp đến hạn? Để lại số điện thoại ở form trên trang – nhân viên gọi lại báo phí chính xác trong ít phút.</p></div>', b, flags=re.S)
+               '<div class="inline-cta"><p>💡 Không cần tự tính phí: để lại số ở form trên trang, chúng tôi tính giúp và gọi lại trong 5 phút.</p></div>', b, flags=re.S)
     b = re.sub(r'<!-- Floating \(desktop\) -->\s*', "", b)
     b = re.sub(r'<div class="float">.*?</div>\s*', "", b, flags=re.S)
     b = re.sub(r'<!-- Sticky bar \(mobile\) -->\s*<div class="mbar">.*?</div>\s*', "", b, flags=re.S)

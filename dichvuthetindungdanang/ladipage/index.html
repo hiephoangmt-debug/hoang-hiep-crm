@@ -401,11 +401,18 @@ header.nav{position:relative!important;backdrop-filter:none}
   .btn{white-space:normal;max-width:100%;text-align:center}
   .center .btn,.calc .btn,.inline-cta .btn{width:100%;margin:6px 0}
 }
+
+.lead-form .lf-row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.lead-form label{margin:10px 0 5px}
+.lead-form .btn{margin-top:16px}
+.lead-form .lf-note{font-size:.8rem;color:var(--muted);text-align:center;margin:10px 0 0}
+.side-card .lead-form .lf-row{grid-template-columns:1fr}
+@media(max-width:520px){.lead-form .lf-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
-<div class="topbar">⚡ Thẻ sắp đến hạn? Để lại số điện thoại – nhân viên gọi lại báo phí trong ít phút.</div>
+<div class="topbar">⚡ Thẻ sắp đến hạn? Để lại số – chúng tôi gọi lại báo phí trong 5 phút, tránh phí phạt trễ hạn.</div>
 
 <header class="nav">
   <div class="container nav-in">
@@ -506,7 +513,7 @@ header.nav{position:relative!important;backdrop-filter:none}
 <section id="bao-phi" aria-labelledby="bp" style="padding-top:64px">
   <div class="container quote-grid">
     <div>
-      <form class="qform lead-form" id="lead1"><h3>Để lại số – nhận báo phí ngay</h3><p class="sub">Nhân viên gọi lại trong ít phút (7h30 – 21h00). Không cần cung cấp số thẻ.</p><label for="ten1">Họ và tên</label><input id="ten1" name="name" type="text" placeholder="Nguyễn Văn A"><label for="sdt1">Số điện thoại</label><input id="sdt1" name="phone" type="tel" placeholder="09xx xxx xxx"><label for="nc1">Nhu cầu</label><select id="nc1" name="nhu_cau"><option value="" disabled selected>Chọn nhu cầu</option><option>Rút tiền thẻ tín dụng</option><option>Đáo hạn thẻ tín dụng</option><option>Rút tiền ví trả sau</option><option>Tư vấn khác</option></select><label for="st1">Số tiền</label><select id="st1" name="so_tien"><option value="" disabled selected>Chọn số tiền</option><option>Dưới 10 triệu</option><option>10 – 50 triệu</option><option>50 – 100 triệu</option><option>Trên 100 triệu</option></select><button type="submit" class="btn btn-zalo">Gửi – nhận báo phí</button></form>
+      <form class="qform lead-form" id="lead1"><h3>Thẻ sắp đến hạn? Để lại số – báo phí trong 5 phút</h3><p class="sub">⏱ Chỉ 15 giây · Không cần số thẻ · Gọi lại 1 lần duy nhất để báo phí</p><div class="lf-row"><div><label for="ten1">Tên của bạn</label><input id="ten1" name="name" type="text" placeholder="VD: Anh Nam"></div><div><label for="sdt1">Số điện thoại</label><input id="sdt1" name="phone" type="tel" placeholder="09xx xxx xxx"></div></div><div class="lf-row"><div><label for="nc1">Bạn cần</label><select id="nc1" name="nhu_cau"><option value="" disabled selected>Chọn nhu cầu</option><option>Rút tiền thẻ tín dụng</option><option>Đáo hạn thẻ tín dụng</option><option>Rút tiền ví trả sau</option><option>Tư vấn khác</option></select></div><div><label for="st1">Số tiền khoảng</label><select id="st1" name="so_tien"><option value="" disabled selected>Chọn số tiền</option><option>Dưới 10 triệu</option><option>10 – 50 triệu</option><option>50 – 100 triệu</option><option>Trên 100 triệu</option></select></div></div><button type="submit" class="btn btn-zalo">Nhận báo phí miễn phí →</button><p class="lf-note">🔒 Thông tin chỉ dùng để gọi báo phí, không chia sẻ cho bên thứ ba.</p></form>
     </div>
     <div aria-hidden="true">
       <div class="chat">
