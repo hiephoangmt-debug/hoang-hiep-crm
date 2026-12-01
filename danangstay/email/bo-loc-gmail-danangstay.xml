@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+  <title>Bộ lọc DanangStay</title>
+  <entry>
+    <category term='filter'></category>
+    <title>DanangStay - không bao giờ vào Spam</title>
+    <content></content>
+    <apps:property name='from' value='booking@danangstay.com.vn'/>
+    <apps:property name='shouldNeverSpam' value='true'/>
+    <apps:property name='shouldAlwaysMarkAsImportant' value='true'/>
+    <apps:property name='label' value='DanangStay'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mọi thư từ danangstay.com.vn - không vào Spam</title>
+    <content></content>
+    <apps:property name='from' value='@danangstay.com.vn'/>
+    <apps:property name='shouldNeverSpam' value='true'/>
+  </entry>
+</feed>
