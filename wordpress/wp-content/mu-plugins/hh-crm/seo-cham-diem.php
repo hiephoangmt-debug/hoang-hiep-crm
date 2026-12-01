@@ -10,8 +10,23 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const HH_SEO_KW_V   = 3; // 3 (1/12/2026): giữ tổng mật độ (từ khoá chính + phụ, cách Rank Math tính) ≤ 2,4% – bỏ từ khoá phụ làm vượt ngưỡng.
+const HH_SEO_KW_V   = 4; // 4 (1/12/2026): mật độ ≤ 2,4% (chính + phụ); từ khoá chỉ định cho vài bài mật độ thấp / trùng từ khoá chính.
 const HH_SEO_KW_MAX = 5;
+
+/**
+ * Từ khoá chỉ định theo bài (1/12/2026): 'from' + 'main' = đổi từ khoá chính trùng bài khác (chỉ khi ô đang đúng 'from');
+ * 'extra' = từ khoá phụ ưu tiên (cụm có thật, lặp nhiều trong bài) để mật độ đạt 1 – 2,4%.
+ */
+function hh_seo_kw_force() {
+	return array(
+		'gia-nha-dat-da-nang-tuan-5-11-10-2026'        => array( 'extra' => array( 'giá rao', 'giá căn hộ', 'đất nền' ) ),
+		'du-an-nguoi-nuoc-ngoai-duoc-mua-da-nang-2026' => array( 'extra' => array( 'người nước ngoài' ) ),
+		'da-nang-de-xuat-7-du-an-cap-bach-2026-2030'   => array( 'extra' => array( 'cơ chế đặc thù', 'cao tốc nội thị' ) ),
+		'hai-minh-tower-truong-sa-thoi-han-dat-50-nam' => array( 'extra' => array( 'thời hạn sử dụng đất' ) ),
+		'thi-truong-bat-dong-san-da-nang-2026'         => array( 'from' => 'thị trường bất động sản Đà Nẵng', 'main' => 'thị trường bất động sản Đà Nẵng 2026' ),
+		'thi-truong-bat-dong-san-da-nang-quy-3-2026'   => array( 'from' => 'thị trường bất động sản Đà Nẵng', 'main' => 'thị trường bất động sản Đà Nẵng quý 3', 'extra' => array( 'quý 3/2026' ) ),
+	);
+}
 
 /** Từ khoá liên quan cho 1 bài (đã gồm các từ khoá đang có, từ khoá chính đứng đầu). */
 function hh_seo_kw_expand_list( $post ) {
@@ -24,7 +39,12 @@ function hh_seo_kw_expand_list( $post ) {
 	$nword = '' === $body ? 0 : count( preg_split( '/\s+/u', $body ) );
 	$cap   = 0.024 * $nword;
 	$occ   = mb_substr_count( $body, mb_strtolower( $cur[0] ) );
-	$prev  = array_slice( $cur, 1 );
+	$force = hh_seo_kw_force()[ $post->post_name ] ?? array();
+	if ( ! empty( $force['main'] ) && mb_strtolower( $cur[0] ) === mb_strtolower( $force['from'] ) ) {
+		$cur[0] = $force['main'];
+		$occ    = mb_substr_count( $body, mb_strtolower( $cur[0] ) );
+	}
+	$prev  = array_merge( (array) ( $force['extra'] ?? array() ), array_slice( $cur, 1 ) );
 	$cur   = array( $cur[0] );
 	$hay  = hh_seo_lc( $post->post_title . ' ' . $post->post_content . ( 'du-an' === $post->post_type && function_exists( 'hh_rm_project_text' ) ? ' ' . hh_rm_project_text( $post->ID ) : '' ) );
 	$have = array_map( 'mb_strtolower', $cur );

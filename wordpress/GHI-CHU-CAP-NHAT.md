@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.424**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.425**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.425 (giao diện 2.16.71)
+
+- Rank Math: thêm từ khoá phụ có sẵn trong bài cho 4 bài mật độ thấp (giá nhà đất tuần 5 – 11/10, dự án người nước ngoài được mua, 7 dự án cấp bách, Hải Minh Tower); tách từ khoá chính trùng giữa 2 bài thị trường bất động sản Đà Nẵng (2026 / quý 3).
 
 ## Có gì mới – 2.20.424 (giao diện 2.16.71)
 
