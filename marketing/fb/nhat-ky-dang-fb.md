@@ -285,3 +285,4 @@
 | CHỜ | Sun | 02/12 | (bài web 01/12 11:30) Sun Saphia – Lonely Planet 2027 | sun-saphia-residence-lonely-planet-2027 (chờ) |
 | CHỜ | Sun | 02/12 | (bài web 01/12 16:30) Bảo dưỡng căn hộ ven biển Sun Saphia | bao-duong-can-ho-ven-bien-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 02/12 | (bài web 01/12 18:30) Chạy bộ ven biển gần Sun Saphia | chay-bo-ven-bien-gan-sun-saphia-residence (chờ) |
+| 01/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP (không có tin mới → tự chọn): Mua căn hộ Đà Nẵng từ xa (thẻ nền xanh tự làm; 1 link bình luận) | /mua-can-ho-da-nang-tu-xa-kinh-nghiem/ |
