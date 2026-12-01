@@ -83,7 +83,7 @@ AMOUNTS = ["Dưới 10 triệu", "10 – 50 triệu", "50 – 100 triệu", "Tr�
 
 
 def lead_form(n, title="Thẻ sắp đến hạn? Để lại số – báo phí trong 5 phút"):
-    """Form ngắn: 2 ô gõ + 2 ô chọn (bấm là xong), xếp 2 cột trên máy tính."""
+    """Form ngắn 4 ô (tên, số điện thoại, nhu cầu, số tiền), xếp 2 cột trên máy tính."""
     opt = lambda ph, xs: f'<option value="" disabled selected>{ph}</option>' + "".join(f"<option>{x}</option>" for x in xs)
     return (f'<form class="qform lead-form" id="lead{n}">'
             f'<h3>{title}</h3>'
@@ -93,7 +93,7 @@ def lead_form(n, title="Thẻ sắp đến hạn? Để lại số – báo phí
             f'<div><label for="sdt{n}">Số điện thoại</label><input id="sdt{n}" name="phone" type="tel" placeholder="09xx xxx xxx"></div>'
             '</div><div class="lf-row">'
             f'<div><label for="nc{n}">Bạn cần</label><select id="nc{n}" name="nhu_cau">{opt("Chọn nhu cầu", NEEDS)}</select></div>'
-            f'<div><label for="st{n}">Số tiền khoảng</label><select id="st{n}" name="so_tien">{opt("Chọn số tiền", AMOUNTS)}</select></div>'
+            f'<div><label for="st{n}">Số tiền cần</label><input id="st{n}" name="so_tien" type="text" inputmode="decimal" placeholder="VD: 20 triệu"></div>'
             '</div>'
             '<button type="submit" class="btn btn-zalo">Nhận báo phí miễn phí →</button>'
             '<p class="lf-note">🔒 Thông tin chỉ dùng để gọi báo phí, không chia sẻ cho bên thứ ba.</p>'
