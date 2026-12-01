@@ -1,0 +1,20 @@
+# Nguồn số liệu – video "Trước mặt Sun Saphia là gì? Công viên biển 2,45 ha"
+
+| Thông tin trong video | Mốc thời gian | Nguồn |
+|---|---|---|
+| Khu du lịch Hòn Ngọc Á Châu ~12 ha, cấp giấy chứng nhận từ hơn 15 năm trước, vốn đăng ký 4.800 tỉ | 15/1/2025 | [Tuổi Trẻ](https://tuoitre.vn/thu-hoi-mot-phan-hon-ngoc-a-chau-lam-cong-vien-cong-cong-20250115161404767.htm) |
+| Một mặt giáp biển, một mặt giáp đường Trường Sa; cỏ dại, hạng mục xây dở | 14/7/2025 | [Tuổi Trẻ](https://tuoitre.vn/hien-trang-hon-ngoc-a-chau-bi-thu-hoi-mot-phan-de-mo-cong-vien-cong-cong-20250714161102055.htm) |
+| Thu hồi ~2,45 ha phía Nam dự án, dải rộng 90 m, làm công viên công cộng | 8/7 & 14/7/2025 | Tuổi Trẻ (2 bài trên) và [bài 8/7/2025](https://tuoitre.vn/thu-hoi-mot-phan-hon-ngoc-a-chau-da-nang-dau-tu-47-ti-dong-lam-cong-vien-cong-cong-20250708065249329.htm) |
+| Tổng mức đầu tư sơ bộ hơn 47,2 tỉ đồng | 8/7/2025 | Tuổi Trẻ 8/7/2025 |
+| UBND TP phê duyệt dự án (QĐ 2958/QĐ-UBND), ~47,234 tỉ, thực hiện 2025–2027 | 6/7/2026 | Báo Thể thao & Văn hóa (dulich.thethaovanhoa.vn) – chưa chụp được ảnh bài vì trang bị chặn trong môi trường dựng |
+| Hạng mục: bãi đỗ xe, đường đi bộ, sân chơi trẻ em, quảng trường biển, nhà vệ sinh, khu tắm nước ngọt | 2025 | Tổng hợp báo chí (VietnamPlus, Tiền Phong, bnews) |
+| Đã mở 5 lối xuống biển dọc ven biển Ngũ Hành Sơn | 14/7/2025 | Tuổi Trẻ 14/7/2025 |
+| Sun Saphia 30 tầng / 114 m | 10/2026 | Tài liệu chủ đầu tư |
+| ~400 m từ sảnh ra cát, khoảng cách tới các resort | 12/2026 | Đo trên ảnh vệ tinh Esri + tọa độ OpenStreetMap (đường chim bay, ước tính) |
+
+## Lưu ý về bản đồ
+- Ranh khu Hòn Ngọc Á Châu vẽ theo ảnh vệ tinh (khu đất xanh "cỏ mọc um tùm" phía Đông đường Trường Sa, giữa cụm Crowne Plaza và khu biệt thự phía Nam). Diện tích đo được ~12,9 ha, khớp với con số ~12 ha của báo.
+- Dải công viên 90 m vẽ theo mô tả "phía Nam dự án, chiều rộng 90 m"; **là vị trí minh họa, không phải bản đồ địa chính**. Bản vẽ 1/500 chính thức chưa công bố trên báo.
+- Vị trí Sun Saphia: khối đất phía Nam nút Nguyễn Đức Thuận – Trường Sa, theo mặt bằng tổng thể của chủ đầu tư.
+- Báo bnews có nêu "khởi công 18/5/2026" nhưng thông tin lẫn với dự án khác, nên video **không** nói đã khởi công.
+- Phần còn lại (~9,5 ha) của Hòn Ngọc Á Châu chưa có thông tin chính thức.
