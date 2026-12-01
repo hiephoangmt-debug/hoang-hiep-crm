@@ -282,3 +282,6 @@
 | 01/12/2026 | Casamia (blogId 8074284) | 19:30 | So sánh biệt thự Hội An – ven sông hay mặt biển – thẻ nền xanh + 3 ảnh (biệt thự ven kênh, gia đình trước nhà, ban công) | /du-an/casamia-balanca-hoi-an/ |
 | 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | So sánh biệt thự Hội An – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | So sánh biệt thự Hội An – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| CHỜ | Sun | 02/12 | (bài web 01/12 11:30) Sun Saphia – Lonely Planet 2027 | sun-saphia-residence-lonely-planet-2027 (chờ) |
+| CHỜ | Sun | 02/12 | (bài web 01/12 16:30) Bảo dưỡng căn hộ ven biển Sun Saphia | bao-duong-can-ho-ven-bien-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 02/12 | (bài web 01/12 18:30) Chạy bộ ven biển gần Sun Saphia | chay-bo-ven-bien-gan-sun-saphia-residence (chờ) |
