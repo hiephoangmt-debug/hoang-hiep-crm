@@ -12,10 +12,16 @@
 | Sun Saphia 30 tầng / 114 m | 10/2026 | Tài liệu chủ đầu tư |
 | ~550 m đi bộ từ lô Sun Saphia qua công viên ra cát, khoảng cách tới các resort | 12/2026 | Đo trên ảnh vệ tinh Esri + tọa độ OpenStreetMap (ước tính) |
 
+## Hồ sơ quy hoạch công viên (ảnh anh Hiệp cung cấp)
+- Bản vẽ "Phương án điều chỉnh" QH 1/500 công viên công cộng: khu điều chỉnh quy hoạch **24.488 m²**, khớp nối hạ tầng 1.722 m²; kích thước ~89 m × ~272 m; phía Bắc giáp dự án KDL ven biển Hòn Ngọc Á Châu (đang nghiên cứu điều chỉnh QH), phía Nam giáp lối xuống biển KDL The Song (đã thi công).
+- Hạng mục theo chú thích bản vẽ: quảng trường biển – không gian tổ chức sự kiện (7), gian lam che nắng có ghế ngồi (8), bãi đỗ xe (P), vịnh dừng xe (A), ghế ngồi (B), thiết bị trò chơi trẻ em (C), thiết bị tập thể dục (D), bậc cấp – ghế ngồi (E); khu vui chơi thiếu nhi (5), nhà vệ sinh công cộng (6).
+- Sơ đồ "Vị trí quy hoạch" (X) trên nền quy hoạch phân khu và 2 phối cảnh quảng trường công viên.
+- Khu biệt thự mái đỏ phía Nam công viên là KDL The Song.
+
 ## Lưu ý về bản đồ
 - Ranh khu Hòn Ngọc Á Châu vẽ theo bản đồ QH SDĐ 2030: **tờ 85 thửa 1, 176.680 m², đất TMD** (ảnh chụp bản đồ do anh Hiệp cung cấp, khớp vào ảnh vệ tinh; diện tích đo lại ~173.950 m²). Báo nêu dự án ~12 ha; thửa đất gồm cả phần bãi cát.
 - Lô Sun Saphia: **tờ 95 thửa 6, 2.399 m², TMD** – lô góc bo tròn nút Nguyễn Đức Thuận – Trường Sa (đo lại ~2.381 m²).
-- Dải công viên 90 m × ~272 m (= 2,45 ha) vẽ sát cạnh Nam thửa 1 theo mô tả "phía Nam dự án, chiều rộng 90 m"; **vị trí minh họa**, bản vẽ 1/500 chính thức chưa công bố trên báo.
+- Dải công viên 90 m × ~272 m (= 2,45 ha) vẽ sát cạnh Nam thửa 1, khớp bản vẽ phương án điều chỉnh (24.488 m², ~89 × 272 m, giáp The Song).
 - Báo bnews có nêu "khởi công 18/5/2026" nhưng thông tin lẫn với dự án khác, nên video **không** nói đã khởi công.
 - Phần còn lại của thửa chưa có thông tin chính thức.
 - Ảnh kiểm tra ranh: src/ranh-thua-ve-tinh.jpg
