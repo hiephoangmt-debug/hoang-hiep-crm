@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.423**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.424**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.424 (giao diện 2.16.71)
+
+- Rank Math tính mật độ gộp cả từ khoá phụ: web xét lại ô từ khoá mọi bài, chỉ giữ / thêm từ khoá phụ khi tổng mật độ ≤ 2,4% (tránh lỗi "mật độ quá cao").
 
 ## Có gì mới – 2.20.423 (giao diện 2.16.71)
 

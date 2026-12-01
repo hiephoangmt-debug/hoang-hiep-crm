@@ -10,15 +10,22 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const HH_SEO_KW_V   = 2; // 2: thêm ứng viên (thực thể trong từ khoá chính, cụm tìm kiếm Đà Nẵng phổ biến) + trang dự án.
+const HH_SEO_KW_V   = 3; // 3 (1/12/2026): giữ tổng mật độ (từ khoá chính + phụ, cách Rank Math tính) ≤ 2,4% – bỏ từ khoá phụ làm vượt ngưỡng.
 const HH_SEO_KW_MAX = 5;
 
 /** Từ khoá liên quan cho 1 bài (đã gồm các từ khoá đang có, từ khoá chính đứng đầu). */
 function hh_seo_kw_expand_list( $post ) {
 	$cur  = array_values( array_filter( array_map( 'trim', explode( ',', (string) get_post_meta( $post->ID, 'rank_math_focus_keyword', true ) ) ) ) );
-	if ( ! $cur || count( $cur ) >= HH_SEO_KW_MAX ) {
+	if ( ! $cur ) {
 		return $cur;
 	}
+	// Rank Math cộng cả từ khoá phụ vào mật độ ("Focus Keyword and combinations"): giữ tổng ≤ 2,4% số từ.
+	$body  = trim( preg_replace( '/\s+/u', ' ', hh_seo_lc( $post->post_content ) ) );
+	$nword = '' === $body ? 0 : count( preg_split( '/\s+/u', $body ) );
+	$cap   = 0.024 * $nword;
+	$occ   = mb_substr_count( $body, mb_strtolower( $cur[0] ) );
+	$prev  = array_slice( $cur, 1 );
+	$cur   = array( $cur[0] );
 	$hay  = hh_seo_lc( $post->post_title . ' ' . $post->post_content . ( 'du-an' === $post->post_type && function_exists( 'hh_rm_project_text' ) ? ' ' . hh_rm_project_text( $post->ID ) : '' ) );
 	$have = array_map( 'mb_strtolower', $cur );
 	$cand = array();
@@ -59,12 +66,18 @@ function hh_seo_kw_expand_list( $post ) {
 			$cand[] = false !== mb_stripos( $c, 'Đà Nẵng' ) ? $c : $c . ' Đà Nẵng';
 		}
 	}
-	foreach ( $cand as $c ) {
+	foreach ( array_merge( $prev, $cand ) as $i => $c ) {
 		$c  = trim( preg_replace( '/\s+/u', ' ', str_replace( ',', ' ', (string) $c ) ) );
 		$lc = mb_strtolower( $c );
-		if ( mb_strlen( $c ) < 3 || in_array( $lc, $have, true ) || preg_match( '/^(bảng )?giá\s/u', $lc ) || false === mb_strpos( $hay, $lc ) ) {
+		$old = $i < count( $prev );
+		if ( mb_strlen( $c ) < 3 || in_array( $lc, $have, true ) || ( ! $old && preg_match( '/^(bảng )?giá\s/u', $lc ) ) || ( ! $old && false === mb_strpos( $hay, $lc ) ) ) {
 			continue;
 		}
+		$n = mb_substr_count( $body, $lc );
+		if ( $nword && $occ + $n > $cap ) {
+			continue; // Thêm cụm này làm mật độ vượt 2,4% → bỏ.
+		}
+		$occ   += $n;
 		$cur[]  = $c;
 		$have[] = $lc;
 		if ( count( $cur ) >= HH_SEO_KW_MAX ) {
