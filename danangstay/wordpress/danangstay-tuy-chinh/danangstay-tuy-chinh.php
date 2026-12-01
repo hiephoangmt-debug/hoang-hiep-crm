@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.17.3
+ * * Version: 3.17.4
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2845,3 +2845,18 @@ add_action('wp_head', function () {
 @media (max-width:760px){.ds-longstay>.wrap{width:calc(100% - 32px)!important}.dsl-grid{grid-template-columns:1fr 1fr;gap:12px}.dsl-b{padding:10px 11px 12px}.dsl-b strong{font-size:14px}.dsl-b small{font-size:12px}.dsl-b em{font-size:13px}.dsl-cta span{width:100%;text-align:center!important;margin:0 0 6px}.dsl-cta{justify-content:center}.ds-longstay .kicker,.ds-longstay h2,.ds-longstay h3{text-align:center}}
 </style>';
 }, 130);
+
+// ===== 51. Email thông báo bớt bị vào spam: người gửi rõ ràng, envelope-sender khớp tên miền, bỏ emoji, thêm bản HTML gọn =====
+add_filter('wp_mail_from', function ($f) { return (strpos($f, 'wordpress@') === 0) ? 'lienhe@danangstay.com.vn' : $f; });
+add_filter('wp_mail_from_name', function ($n) { return ($n === 'WordPress') ? 'DanangStay' : $n; });
+add_action('phpmailer_init', function ($m) {
+    if (empty($m->Sender)) { $m->Sender = $m->From; }
+    $m->XMailer = ' ';
+});
+add_filter('wp_mail', function ($a) {
+    if (strpos((string) $a['subject'], 'Khách mới DanangStay') !== 0) { return $a; }
+    $strip = function ($t) { return trim(preg_replace('/[\x{1F000}-\x{1FAFF}\x{2600}-\x{27BF}\x{FE0F}]\s?/u', '', $t)); };
+    $a['subject'] = 'Yêu cầu đặt phòng mới từ ' . preg_replace('/^Khách mới DanangStay:\s*/u', '', $strip($a['subject']));
+    $a['message'] = "Xin chào,\n\nWebsite DanangStay vừa nhận một yêu cầu mới:\n\n" . $strip($a['message']) . "\n\n--\nDanangStay · danangstay.com.vn";
+    return $a;
+});
