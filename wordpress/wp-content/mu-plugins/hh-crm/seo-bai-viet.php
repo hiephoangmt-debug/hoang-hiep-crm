@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const HH_SEO_POST_FIX_V = 4; // 4 (30/11/2026): bài đã sửa tay cũng được sửa dạng cộng thêm; tiêu đề SEO có số (năm).
+const HH_SEO_POST_FIX_V = 5; // 5 (1/12/2026): alt ảnh đại diện có từ khoá khi trong bài chưa ảnh nào có.
 
 /** Nguồn uy tín được để dofollow: cổng nhà nước, báo chí lớn, văn bản pháp luật, chủ đầu tư. */
 function hh_seo_trusted_host( $host ) {
@@ -288,6 +288,20 @@ function hh_seo_post_fix( $id ) {
 			}
 			clean_post_cache( $id );
 			do_action( 'litespeed_purge_post', $id );
+		}
+	}
+	// Alt ảnh đại diện (Rank Math tính cả ảnh đại diện): trong bài chưa ảnh nào có từ khoá → thêm từ khoá vào alt ảnh đại diện,
+	// chỉ khi ảnh này không làm ảnh đại diện cho bài khác.
+	$cur   = (string) get_post_field( 'post_content', $id );
+	$thumb = (int) get_post_thumbnail_id( $id );
+	$has   = preg_match_all( '/<img\b[^>]*\balt="([^"]*)"/i', $cur, $am ) && array_filter( $am[1], static fn( $a ) => hh_seo_has( $a, $kw ) );
+	if ( $thumb && ! $has && false === strpos( $cur, '<!--hh-img:' ) ) {
+		$talt = (string) get_post_meta( $thumb, '_wp_attachment_image_alt', true );
+		$used = get_posts( array( 'post_type' => 'any', 'post_status' => 'any', 'fields' => 'ids', 'numberposts' => 2, 'meta_key' => '_thumbnail_id', 'meta_value' => $thumb ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
+		if ( ! hh_seo_has( $talt, $kw ) && count( $used ) <= 1 ) {
+			$base = '' !== trim( $talt ) ? $talt : $post->post_title;
+			update_post_meta( $thumb, '_wp_attachment_image_alt', hh_seo_cut( hh_seo_ucfirst( $kw_raw ) . ' – ' . $base, 200 ) );
+			$done[] = 'thumb_alt';
 		}
 	}
 	update_post_meta( $id, '_hh_seo_fix_v', HH_SEO_POST_FIX_V );

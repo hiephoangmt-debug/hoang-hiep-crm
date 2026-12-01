@@ -480,7 +480,7 @@ add_action(
 							hh_seo_kw_run( 15 );
 							hh_seo_post_fix_run( 15 );
 						}
-						return hh_seo_audit();
+						return hh_seo_audit( '1' === (string) $req->get_param( 'day_du' ) );
 					}
 					if ( ! hh_su_enabled() ) {
 						return array( 'ok' => false, 'msg' => 'Tự cập nhật đang tắt.', 'v' => HH_CRM_VERSION );

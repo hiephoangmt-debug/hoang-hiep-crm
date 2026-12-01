@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.422**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.423**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.423 (giao diện 2.16.71)
+
+- SEO Rank Math: bài chưa có ảnh nào mang từ khoá trong alt → web thêm từ khoá vào alt ảnh đại diện (chỉ ảnh dùng riêng cho bài đó). Chẩn đoán SEO tính mật độ như Rank Math (cộng cả từ khoá phụ) và tính cả alt ảnh đại diện.
+- 5 bài chính sách bán hàng tháng 11/2026 (Spana, Cora, S-Light, FourS F1-F5, F2) được đẩy bản đầy đủ có nguồn lên web.
 
 ## Có gì mới – 2.20.422 (giao diện 2.16.71)
 

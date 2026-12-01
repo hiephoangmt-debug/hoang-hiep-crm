@@ -123,6 +123,7 @@ function hh_posts_chinh_sach_ban_hang( $posts ) {
 			'keyword'  => 'chính sách bán hàng ' . $name,
 			'project'  => $project,
 			'schedule' => $when,
+			'rev'      => 2, // 1/12/2026: đẩy bản đầy đủ (≥ 800 từ, có nguồn) lên web – bản trên web còn bản ngắn cũ.
 			'category' => 'Chính sách bán hàng',
 			'tags'     => array( $name, 'Chính sách bán hàng', 'Sun Group' ),
 			'image'    => 'plugin:img/tin-tuc/' . $img . '.jpg',

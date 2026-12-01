@@ -187,7 +187,7 @@ add_action(
 );
 
 /** Chẩn đoán kiểu Rank Math trên toàn bộ bài đã đăng (chỉ dữ liệu công khai: slug, từ khoá, lỗi). */
-function hh_seo_audit() {
+function hh_seo_audit( $all = false ) {
 	$ids   = get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => -1, 'fields' => 'ids', 'no_found_rows' => true ) );
 	$home  = (string) wp_parse_url( home_url(), PHP_URL_HOST );
 	$count = array();
@@ -253,13 +253,18 @@ function hh_seo_audit() {
 				$alt = $alt || hh_seo_has( $a, $kw );
 			}
 		}
+		$thumb = (int) get_post_thumbnail_id( $id ); // Rank Math tính cả alt ảnh đại diện.
+		$alt   = $alt || ( $thumb && hh_seo_has( (string) get_post_meta( $thumb, '_wp_attachment_image_alt', true ), $kw ) );
 		if ( ! $alt && false === strpos( $html, '<!--hh-img:' ) ) { // Ảnh chèn bằng hh-img: alt do web sinh lúc hiển thị.
 			$e[] = 'anh_alt_thieu_tu_khoa';
 		}
 		if ( $words ) {
-			$occ = mb_substr_count( $text, $kw );
-			$den = 100 * $occ / $words; // Cách tính của Rank Math: số lần xuất hiện / tổng số từ.
-			if ( $den < 0.5 ) {
+			$occ = 0;
+			foreach ( $kws as $k ) { // Rank Math: "Focus Keyword and combinations" – cộng cả từ khoá phụ.
+				$occ += mb_substr_count( $text, mb_strtolower( $k ) );
+			}
+			$den = 100 * $occ / $words; // Số lần xuất hiện / tổng số từ.
+			if ( $den < 1 ) {
 				$e[] = 'mat_do_thap';
 			} elseif ( $den > 2.5 ) {
 				$e[] = 'mat_do_cao';
@@ -295,7 +300,7 @@ function hh_seo_audit() {
 		foreach ( $e as $k ) {
 			$count[ $k ] = ( $count[ $k ] ?? 0 ) + 1;
 		}
-		$rows[] = array( 'slug' => $p->post_name, 'kw' => $kws[0], 'so_tu_khoa' => count( $kws ), 'tu' => $words, 'diem_rm' => '' === $sc ? null : (int) $sc, 'loi' => $e );
+		$rows[] = array( 'slug' => $p->post_name, 'kw' => $kws[0], 'so_tu_khoa' => count( $kws ), 'tu' => $words, 'mat_do' => $words ? round( $den, 2 ) : 0, 'diem_rm' => '' === $sc ? null : (int) $sc, 'loi' => $e );
 	}
 	arsort( $count );
 	usort( $rows, static fn( $a, $b ) => count( $b['loi'] ) <=> count( $a['loi'] ) ?: $a['tu'] <=> $b['tu'] );
@@ -309,6 +314,6 @@ function hh_seo_audit() {
 		'tu_khoa_da_them' => (int) get_option( 'hh_seo_kw_added', 0 ),
 		'chua_xet_tu_khoa' => count( get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => -1, 'fields' => 'ids', 'no_found_rows' => true, 'meta_query' => array( array( 'key' => '_hh_seo_kw_v', 'compare' => 'NOT EXISTS' ) ) ) ) ), // phpcs:ignore WordPress.DB.SlowDBQuery
 		'chua_sua_noi_dung' => count( get_posts( array( 'post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => -1, 'fields' => 'ids', 'no_found_rows' => true, 'meta_query' => array( 'relation' => 'OR', array( 'key' => '_hh_seo_fix_v', 'compare' => 'NOT EXISTS' ), array( 'key' => '_hh_seo_fix_v', 'value' => defined( 'HH_SEO_POST_FIX_V' ) ? HH_SEO_POST_FIX_V : 0, 'compare' => '<', 'type' => 'NUMERIC' ) ) ) ) ), // phpcs:ignore WordPress.DB.SlowDBQuery
-		'te_nhat'         => array_slice( $rows, 0, 30 ),
+		'te_nhat'         => $all ? array_values( array_filter( $rows, static fn( $r ) => array_diff( $r['loi'], array( 'url_thieu_tu_khoa' ) ) ) ) : array_slice( $rows, 0, 30 ),
 	);
 }
