@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.17.8
+ * * Version: 3.17.9
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2915,3 +2915,20 @@ add_action('rest_api_init', function () {
         },
     ]);
 });
+
+// ===== 54. Thư thông báo đặt phòng: thêm bản HTML (giữ bản chữ thường) =====
+add_action('phpmailer_init', function ($m) {
+    if (strpos((string) $m->Subject, 'Yêu cầu đặt phòng mới') !== 0 || $m->ContentType === 'text/html') { return; }
+    $txt = (string) $m->Body;
+    $rows = '';
+    foreach (preg_split('/\R/u', $txt) as $ln) {
+        $ln = trim($ln);
+        if ($ln === '' || $ln === '--') { $rows .= '<div style="height:8px"></div>'; continue; }
+        $e = esc_html($ln);
+        $e = preg_replace('#(https?://[^\s<]+)#', '<a href="$1" style="color:#1f6fb5">$1</a>', $e);
+        $rows .= '<p style="margin:0 0 6px;font:15px/1.5 Arial,sans-serif;color:#1f2937">' . $e . '</p>';
+    }
+    $m->isHTML(true);
+    $m->Body = '<!doctype html><html><body style="margin:0;background:#f4f7fb"><div style="max-width:560px;margin:0 auto;padding:24px"><div style="background:#0b2447;color:#fff;padding:14px 18px;border-radius:10px 10px 0 0;font:bold 17px Arial,sans-serif">DanangStay</div><div style="background:#fff;padding:18px;border-radius:0 0 10px 10px">' . $rows . '</div></div></body></html>';
+    $m->AltBody = $txt;
+}, 20);
