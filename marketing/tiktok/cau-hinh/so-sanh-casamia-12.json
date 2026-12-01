@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Biệt thự Hội An",
+  "VEN SÔNG",
+  "hay mặt biển?"
+ ],
+ "question": "Casamia Balanca hợp với ai?",
+ "hook_bg": "/tmp/scratch/c-biet-thu-ho-boi-ven-song.jpg",
+ "data_title": [
+  "Biệt thự Hội An",
+  "SO SÁNH"
+ ],
+ "rows": [
+  [
+   "Casamia",
+   "Ven sông Cổ Cò",
+   "Yên tĩnh, gần phố cổ, sổ lâu dài"
+  ],
+  [
+   "Resort",
+   "Biệt thự mặt biển",
+   "Nghỉ dưỡng, vận hành theo resort"
+  ],
+  [
+   "31,1 ha",
+   "Quy mô Casamia",
+   "363 sản phẩm thấp tầng"
+  ],
+  [
+   "13,86 tỷ",
+   "Park Home từ",
+   "Full nội thất, gồm VAT"
+  ]
+ ],
+ "note": "Casamia theo CSBH chủ đầu tư 9/9/2026; mô tả chung, tham khảo.",
+ "photo": "/tmp/scratch/c-don-khach-biet-thu.jpg",
+ "photo_caption": "Phối cảnh biệt thự Casamia Balanca",
+ "cta": "Tư vấn: Zalo 0904 567 009"
+}

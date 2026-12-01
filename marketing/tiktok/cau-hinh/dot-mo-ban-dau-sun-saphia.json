@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Sự kiện 05/12/2026",
+  "938",
+  "booking đợt giới thiệu"
+ ],
+ "question": "Mua Sun Saphia đợt đầu?",
+ "hook_bg": "/tmp/scratch/saphia2.jpg",
+ "data_title": [
+  "Sun Saphia",
+  "ĐỢT MỞ BÁN ĐẦU"
+ ],
+ "rows": [
+  [
+   "3%",
+   "Early Bird",
+   "Theo chủ đầu tư"
+  ],
+  [
+   "782",
+   "Căn, tòa 30 tầng",
+   "513 studio, 108 1BR+, 133 2BR"
+  ],
+  [
+   "5%",
+   "Cọc tối đa",
+   "Luật KD BĐS 2023"
+  ],
+  [
+   "30%",
+   "Thanh toán lần đầu tối đa",
+   "Theo luật"
+  ],
+  [
+   "+12%",
+   "VAT 10% + bảo trì 2%",
+   "Tính vào tổng tiền"
+  ]
+ ],
+ "note": "Theo chủ đầu tư 11/2026, Luật Kinh doanh BĐS 2023. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/saphia.jpg",
+ "photo_caption": "Sun Saphia Residence – phối cảnh",
+ "cta": "Chọn căn: Zalo 0904 567 009"
+}

@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Sun Symphony Residence",
+  "19.000 m²",
+  "3 công viên quanh tòa"
+ ],
+ "question": "Symphony 5 có tiện ích gì?",
+ "hook_bg": "/tmp/scratch/s5b.jpg",
+ "data_title": [
+  "Symphony 5",
+  "TIỆN ÍCH"
+ ],
+ "rows": [
+  [
+   "450 m²",
+   "Bể bơi ngoài trời",
+   "Giữa khối đế"
+  ],
+  [
+   "Tầng 27",
+   "Sân yoga",
+   "Nhìn về phía biển"
+  ],
+  [
+   "10.000 m²",
+   "Công viên thể thao",
+   "Pickleball, bóng rổ, BBQ"
+  ],
+  [
+   "5.000 m²",
+   "Central Park",
+   "Quảng trường, đài ngắm cảnh"
+  ],
+  [
+   "4.000 m²",
+   "Công viên ven sông",
+   "Xem pháo hoa DIFF"
+  ]
+ ],
+ "note": "Theo tổng mặt bằng chủ đầu tư. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/s5a.jpg",
+ "photo_caption": "Bể bơi Symphony 5 – phối cảnh",
+ "cta": "Tiện ích: Zalo 0904 567 009"
+}

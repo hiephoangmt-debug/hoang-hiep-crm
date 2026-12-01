@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Biệt thự Hội An",
+  "12/2026",
+  "bàn giao thô"
+ ],
+ "question": "Casamia Balanca khi nào nhận nhà?",
+ "hook_bg": "/tmp/scratch/c-flycam-toan-canh-thi-cong.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "LỊCH BÀN GIAO"
+ ],
+ "rows": [
+  [
+   "12/2026",
+   "Park Home thô",
+   "Phương án không vay"
+  ],
+  [
+   "3/2027",
+   "Park Home nội thất",
+   "Gói nội thất"
+  ],
+  [
+   "12/2026",
+   "Forestside thô",
+   "Phương án không vay"
+  ],
+  [
+   "6/2027",
+   "Forestside nội thất",
+   "Gói nội thất"
+  ]
+ ],
+ "note": "Theo CSBH chủ đầu tư 9/9/2026, áp dụng đến khi có chính sách thay thế.",
+ "photo": "/tmp/scratch/c-nha-vuon-duong-noi-khu.jpg",
+ "photo_caption": "Phối cảnh đường nội khu Casamia",
+ "cta": "Xem thực tế: Zalo 0904 567 009"
+}
