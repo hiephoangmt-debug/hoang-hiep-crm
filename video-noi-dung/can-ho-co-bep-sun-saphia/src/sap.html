@@ -108,14 +108,14 @@ canvas{position:absolute;left:0;top:0}
 <canvas id="map" width="1080" height="1920"></canvas>
 <canvas id="vec" width="1080" height="1920"></canvas>
 <div id="vig"></div>
-<img id="wm" src="sig/watermark.png" style="display:none;position:absolute;left:50%;top:50%;width:560px;transform:translate(-50%,-50%);opacity:.18;pointer-events:none">
+<img id="wm" src="sig/tatiland_logo.png" style="position:absolute;left:50%;top:50%;width:640px;transform:translate(-50%,-50%);opacity:.12;filter:brightness(0) invert(1);pointer-events:none;z-index:5">
 <img id="sig" style="display:none;position:absolute;left:50%;top:1250px;width:440px;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 0 10px rgba(0,0,0,.6))">
 <div id="ui"></div>
 <div class="src" id="src">Ảnh vệ tinh: Esri World Imagery · Ranh giới: © OpenStreetMap · Thông tin tham khảo, không phải khuyến nghị đầu tư</div>
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=113.54; window.TOTAL=TOTAL;
+const TOTAL=116.65; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -179,7 +179,7 @@ function zone(k,c,t0,t1,t,width=6){const a=win(t,t0,t1,.35,.5);if(a<=0)return;co
 function drawVec(t){
   vc.setTransform(1,0,0,1,0,0);vc.clearRect(0,0,1080,1920); SP=[];
   const R=D.roads;
-  {const a=win(t,st('s6')+.6,en('s6')+.2,.4,.5); if(a>0){poly(R.vng,1,{color:'#F6C34A',glow:'rgba(0,0,0,.6)',core:'#FFF6D6',width:8,alpha:a*.8,blur:3}); const t0=st('s6')+1.0,q=P(POI.site[0],POI.site[1]),ph=((t-t0)*1.2)%1; ring(POI.site,60+4*Math.sin(t*5),'#F6C34A',a*ease((t-t0)/.5)); vc.save();vc.globalAlpha=a*(1-ph)*.8;vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=18;vc.lineWidth=4;vc.beginPath();vc.arc(q[0],q[1],60+ph*130,0,7);vc.stroke();vc.restore();}}
+  {const a=win(t,st('s6')+.6,en('s6')+.2,.4,.5); if(a>0){poly(R.vng,1,{color:'#F6C34A',glow:'rgba(0,0,0,.6)',core:'#FFF6D6',width:8,alpha:a*.8,blur:3}); const t0=st('s6')+1.0,q=P(POI.site[0],POI.site[1]),ph=Math.max(0,((t-t0)*1.2)%1); ring(POI.site,60+4*Math.sin(t*5),'#F6C34A',a*ease((t-t0)/.5)); vc.save();vc.globalAlpha=a*(1-ph)*.8;vc.strokeStyle='#F6C34A';vc.shadowColor='#F6C34A';vc.shadowBlur=18;vc.lineWidth=4;vc.beginPath();vc.arc(q[0],q[1],60+ph*130,0,7);vc.stroke();vc.restore();}}
   {const a=win(t,st('s10'),TOTAL,.4,.5); if(a>0){const p=ease((t-st('s10')-.3)/1.6); const wv=9+6*ease((t-st('s10')-1.5)/1.2)*(0.85+0.15*Math.sin(t*4));
     poly(R.vng,p,{color:'#F6C34A',glow:'rgba(0,0,0,.6)',core:'#FFF6D6',width:wv,alpha:a,blur:3});
     poly(R.hs,p,{color:'#6FE3FF',glow:'rgba(0,0,0,.6)',core:'#E6FBFF',width:wv*.85,alpha:a,blur:3});
@@ -231,21 +231,22 @@ function geo(p,html,t0,t1,dx=0,dy=0){const e=add(`<div class="lab2" style="left:
 function stag(e,sel,ts){e.upd=(p,n)=>{n.querySelectorAll(sel).forEach((r,i)=>{const k=ease((p-(ts[i]-e.t0))/.6);r.style.opacity=Math.min(1,k*2);const g=r.querySelector('[data-w]');if(g)g.style.width=(+g.dataset.w*k)+'%';const h=r.querySelector('[data-h]');if(h)h.style.height=(+h.dataset.h*k)+'px';});};}
 // s0 hook (flycam)
 add('<div class="h1" style="font-size:50px">Đà Nẵng 2026: khách kỷ lục</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},.2,en('s0'),'up');
-add('<div class="gold" style="font-size:80px">CONDOTEL Ế<br>CĂN HỘ CHÁY HÀNG?</div>',{left:'50%',top:'1060px',transform:X,width:'1040px'},w('s0','nhưng'),en('s0'));
+add('<div class="gold" style="font-size:62px">CONDOTEL CHỮNG LẠI<br>CĂN HỘ CÓ BẾP HÚT KHÁCH?</div>',{left:'50%',top:'1060px',transform:X,width:'1040px'},w('s0','nhưng'),en('s0'));
 add('<div class="tag" style="font-size:46px;background:linear-gradient(180deg,#FF8A5B,#E5484D);color:#fff">Vì sao?</div>',{left:'50%',top:'1290px',transform:X},w('s0','vì'),en('s0'));
 // s1
 title('9 THÁNG ĐẦU NĂM 2026','Khách quốc tế lưu trú',st('s1'),en('s1'));
 add('<div class="gold" style="font-size:130px">7,7 TRIỆU</div>',{left:'50%',top:'440px',transform:X,width:'1040px'},w('s1','bảy'),en('s1'));
-add('<div class="tag" style="font-size:36px">lượt khách · +28% · ở chưa đầy 2 ngày</div>',{left:'50%',top:'630px',transform:X},w('s1','tăng')-.2,en('s1'),'pop');
-press('t1018','Tuổi Trẻ · 18/10/2026',w('s1','nhưng')-.3,en('s1'),800,500,'50%',-2);
+add('<div class="tag" style="font-size:36px">lượt khách · +28%</div>',{left:'50%',top:'630px',transform:X},w('s1','tăng')-.2,en('s1'),'pop');
+add('<div class="chip" style="font-size:32px;border-color:#7CF29A">Xu hướng: khách muốn <b style="color:#9DF5B5">ở dài ngày hơn</b></div>',{left:'50%',top:'720px',transform:X},w('s1','và')-.1,en('s1'),'pop');
+press('t1018','Tuổi Trẻ · 18/10/2026',w('s1','và')+.6,en('s1'),830,500,'50%',-2);
 src('Tuổi Trẻ 18/10/2026',st('s1')+.4,en('s1'));
 // s2
-title('KHÁCH Ở LÂU LÀ AI?','Chuyên gia, doanh nhân ngoại',st('s2'),en('s2'));
-[['Làm việc nhiều đợt trong năm','họ',470],['Thuê căn hộ dài hạn','thuê',550],['Tránh hết phòng mùa cao điểm','tránh',630]].forEach(([t,k,y])=>add(`<div class="chip" style="font-size:32px">${t}</div>`,{left:'50%',top:y+'px',transform:X},w('s2',k)-.1,en('s2'),'pop'));
+title('KHÁCH Ở LÂU LÀ AI?','Chuyên gia · làm việc từ xa',st('s2'),en('s2'));
+[['Chuyên gia, doanh nhân, làm việc từ xa','chuyên',470],['Thuê căn hộ 6 – 12 tháng','thuê',550],['Tránh hết phòng mùa cao điểm','tránh',630]].forEach(([t,k,y])=>add(`<div class="chip" style="font-size:32px">${t}</div>`,{left:'50%',top:y+'px',transform:X},w('s2',k)-.1,en('s2'),'pop'));
 press('t0723','Tuổi Trẻ · 23/7/2026',st('s2')+.6,en('s2'),740,520,'50%',2);
-src('Tuổi Trẻ 23/7/2026 · Sở VH-TT-DL Đà Nẵng',st('s2')+.4,en('s2'));
+src('Tuổi Trẻ 23/7/2026 · Dân trí 25/4/2026',st('s2')+.4,en('s2'));
 // s3 condotel
-title('CONDOTEL ĐANG Ế','Giao dịch quý I/2026',st('s3'),en('s3'));
+title('CONDOTEL CHỮNG LẠI','Giao dịch quý I/2026',st('s3'),en('s3'));
 {const t0=st('s3')+.6;const ts=[st('s3')+1.0,w('s3','tám')];
  const sc=[['100','Quý IV/2025','mốc so sánh',100,'#9AA4B2'],['≈13','Quý I/2026','giảm ~87%',13,'#FF6B4A']];
  const e=add(`<div class="calc"><div style="font-weight:900;font-size:28px;color:#FFD45A">GIAO DỊCH CONDOTEL ĐÀ NẴNG (chỉ số)</div><div class="sbars" style="height:430px;justify-content:space-evenly">${sc.map(c=>`<div class="sb2" style="width:300px"><div class="v" style="color:${c[4]};font-size:60px">${c[0]}</div><div class="b" style="width:170px;background:linear-gradient(180deg,${c[4]},rgba(0,0,0,.25))" data-h="${Math.round(c[3]*3)}"></div><div class="l" style="color:${c[4]};font-size:30px">${c[1]}</div><div class="s" style="font-size:22px">${c[2]}</div></div>`).join('')}</div></div>`,{left:'50%',top:'440px',transform:X},t0,en('s3'),'fade');
@@ -255,7 +256,7 @@ add('<div class="tag" style="font-size:32px;white-space:normal;text-align:center
 press('tplo','Tuổi Trẻ PLO · 10/1/2024',w('s3','muốn')-.2,en('s3'),1110,420,'50%',-2);
 src('DKRA (7/2026) qua báo Thương Trường · Tuổi Trẻ PLO',st('s3')+.4,en('s3'));
 // s4 kitchen + monthly
-title('BÍ MẬT NẰM Ở CĂN BẾP','Thuê theo tháng · 4/2026',st('s4'),en('s4'));
+title('XU HƯỚNG: CĂN HỘ CÓ BẾP','Thuê theo tháng · 4/2026',st('s4'),en('s4'));
 add('<div class="bc" style="border-color:#6FE3FF;width:470px"><div class="k" style="color:#9FEFFF">STUDIO</div><div class="v" style="color:#9FEFFF">~18 tr</div><div class="d">/tháng</div></div>',{left:'50px',top:'1265px'},w('s4','xtiu'),en('s4'),'pop');
 add('<div class="bc" style="border-color:#F6C34A;width:470px"><div class="k" style="color:#FFD45A">1 PHÒNG NGỦ</div><div class="v" style="color:#FFD45A">~25 tr</div><div class="d">/tháng</div></div>',{left:'560px',top:'1265px'},w('s4','một'),en('s4'),'pop');
 src('Dân trí 25/4/2026 · căn hộ mới cho chuyên gia thuê ven sông Hàn',st('s4')+.4,en('s4'));
@@ -348,10 +349,10 @@ window.render=async function(t){ T_NOW=t;
     else if(e.anim==='pin'){const q=P(e.poi[0],e.poi[1]);n.style.left=q[0]+'px';n.style.top=q[1]+'px';const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.5+.5*k})`;}
     if(e.upd)e.upd(p,n); n.style.opacity=Math.max(0,Math.min(op,fo));n.style.transform=(e.cx?e.cx+' ':'')+tf;
     const gs=n.querySelectorAll('.gold'); if(gs.length){const f=((t-e.t0)/2.4)%1, tri=1-Math.abs(2*f-1); const pos=(100-tri*100).toFixed(1); gs.forEach(g=>g.style.backgroundPosition=pos+'% 0, 0 0');}}
-  {const S0=st('s8')-0.6, el=document.getElementById('sig'), wm=document.getElementById('wm');
+  {const S0=TOTAL+5, el=document.getElementById('sig'), wm=document.getElementById('wm');
    if(t>=S0){const i=Math.min(243,Math.floor((t-S0)*54)+1);const src='sig/w/'+String(i).padStart(5,'0')+'.png';
      if(el.dataset.s!==src){el.src=src;el.dataset.s=src;await new Promise(r=>{if(el.complete&&el.naturalWidth)r();else{el.onload=r;el.onerror=r;}});}
-     el.style.opacity=Math.min(1,(t-S0)/0.3); wm.style.opacity=.18*Math.max(0,1-(t-S0)/0.5);} else {el.style.opacity=0; wm.style.opacity=.18;}}
+     el.style.opacity=Math.min(1,(t-S0)/0.3); wm.style.opacity=.12*Math.max(0,1-(t-S0)/0.5);} else {el.style.opacity=0; wm.style.opacity=.12;}}
   const c=chunks.find(c=>t>=c.t0&&t<c.t1);
   if(c){capEl.style.opacity=1;capEl.innerHTML=c.ws.map(x=>`<span class="w${t>=x.t?' on':''}">${x.w}</span>`).join(' ');}else capEl.style.opacity=0;
 };
