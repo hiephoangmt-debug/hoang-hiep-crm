@@ -6,7 +6,7 @@ Mỗi sáng, lịch tự động lấy dòng `[ ]` đầu tiên, viết bản VI
 
 Cột chuyên mục dùng: plan, places, food, culture.
 
-**Ưu tiên bài "Top 5 … nhất"** (người dùng yêu cầu 1/12/2026): các dòng "Top 5" ở đầu bảng được viết trước. Mỗi bài đúng 5 mục, tiêu đề có chữ "Top 5" và "nhất/đẹp nhất/ngon nhất", có bảng so sánh 5 mục ở đầu bài, mỗi mục một ảnh thật.
+**Ưu tiên bài "Top 5 … nhất"** (người dùng yêu cầu 1/12/2026): các dòng "Top 5" ở đầu bảng được viết trước, khách sạn – resort cao cấp đi đầu. Bài khách sạn: chỉ nêu khách sạn thật, đang hoạt động; không ghi giá phòng cụ thể nếu không có nguồn tin cậy – ghi "liên hệ để nhận giá tốt"; mỗi mục kèm nút đặt phòng qua Vân Trần 0909 669 325. Mỗi bài đúng 5 mục, tiêu đề có chữ "Top 5" và "nhất/đẹp nhất/ngon nhất", có bảng so sánh 5 mục ở đầu bài, mỗi mục một ảnh thật.
 
 **Bài dạng "Top N"** (điểm check-in, quán ăn): mỗi mục là một h3 có số thứ tự và tên. Bên dưới mỗi mục ghi:
 - 2–3 câu vì sao nên đến;
@@ -18,6 +18,14 @@ Cột chuyên mục dùng: plan, places, food, culture.
 
 | Trạng thái | Từ khóa chính (VI) | Tiêu đề gợi ý | Chuyên mục | Từ khóa KO |
 |---|---|---|---|---|
+| [x] | resort 5 sao Đà Nẵng | Top 5 resort 5 sao sang nhất Đà Nẵng – Hội An 2026 | plan | 다낭 5성급 리조트 | https://danangstay.com.vn/vi/top-5-resort-5-sao-da-nang/
+| [ ] | khách sạn 5 sao trung tâm Đà Nẵng | Top 5 khách sạn 5 sao tốt nhất trung tâm Đà Nẵng, gần sông Hàn | plan | 다낭 5성급 호텔 |
+| [ ] | khách sạn view biển Mỹ Khê | Top 5 khách sạn view biển Mỹ Khê đẹp nhất, giá hợp lý | plan | 미케비치 오션뷰 호텔 |
+| [ ] | khách sạn 4 sao Đà Nẵng | Top 5 khách sạn 4 sao đáng tiền nhất Đà Nẵng | plan | 다낭 4성급 호텔 |
+| [ ] | villa hồ bơi riêng Đà Nẵng | Top 5 villa hồ bơi riêng đẹp nhất Đà Nẵng – Hội An | plan | 다낭 풀빌라 |
+| [ ] | resort 5 sao Hội An | Top 5 resort cao cấp nhất Hội An: biển An Bàng, Cửa Đại, ven sông | plan | 호이안 5성급 리조트 |
+| [ ] | khách sạn cao cấp Huế | Top 5 khách sạn cao cấp nhất Huế bên sông Hương | plan | 후에 고급 호텔 |
+| [ ] | khách sạn gia đình Đà Nẵng | Top 5 khách sạn tốt nhất cho gia đình có trẻ nhỏ ở Đà Nẵng | plan | 다낭 가족 호텔 |
 | [ ] | bãi biển đẹp nhất Đà Nẵng | Top 5 bãi biển đẹp nhất Đà Nẵng 2026: tắm, ngắm bình minh, vắng người | places | 다낭 해변 추천 |
 | [ ] | món ăn phải thử ở Đà Nẵng | Top 5 món ăn nhất định phải thử ở Đà Nẵng (và quán người địa phương ăn) | food | 다낭 꼭 먹어야 할 음식 |
 | [ ] | khách sạn view biển đẹp nhất Đà Nẵng | Top 5 khu nghỉ dưỡng, khách sạn view biển đẹp nhất Đà Nẵng | plan | 다낭 오션뷰 호텔 |
