@@ -6,6 +6,8 @@ Mỗi sáng, lịch tự động lấy dòng `[ ]` đầu tiên, viết bản VI
 
 Cột chuyên mục dùng: plan, places, food, culture.
 
+**Ưu tiên bài "Top 5 … nhất"** (người dùng yêu cầu 1/12/2026): các dòng "Top 5" ở đầu bảng được viết trước. Mỗi bài đúng 5 mục, tiêu đề có chữ "Top 5" và "nhất/đẹp nhất/ngon nhất", có bảng so sánh 5 mục ở đầu bài, mỗi mục một ảnh thật.
+
 **Bài dạng "Top N"** (điểm check-in, quán ăn): mỗi mục là một h3 có số thứ tự và tên. Bên dưới mỗi mục ghi:
 - 2–3 câu vì sao nên đến;
 - địa chỉ hoặc khu vực, giờ mở cửa và giá tham khảo;
@@ -16,15 +18,30 @@ Cột chuyên mục dùng: plan, places, food, culture.
 
 | Trạng thái | Từ khóa chính (VI) | Tiêu đề gợi ý | Chuyên mục | Từ khóa KO |
 |---|---|---|---|---|
+| [ ] | bãi biển đẹp nhất Đà Nẵng | Top 5 bãi biển đẹp nhất Đà Nẵng 2026: tắm, ngắm bình minh, vắng người | places | 다낭 해변 추천 |
+| [ ] | món ăn phải thử ở Đà Nẵng | Top 5 món ăn nhất định phải thử ở Đà Nẵng (và quán người địa phương ăn) | food | 다낭 꼭 먹어야 할 음식 |
+| [ ] | khách sạn view biển đẹp nhất Đà Nẵng | Top 5 khu nghỉ dưỡng, khách sạn view biển đẹp nhất Đà Nẵng | plan | 다낭 오션뷰 호텔 |
+| [ ] | điểm ngắm hoàng hôn Đà Nẵng | Top 5 điểm ngắm hoàng hôn đẹp nhất Đà Nẵng – Hội An | places | 다낭 일몰 명소 |
+| [ ] | chùa đẹp nhất Đà Nẵng | Top 5 ngôi chùa đẹp nhất Đà Nẵng – Hội An nên ghé | culture | 다낭 사원 |
+| [ ] | trải nghiệm miễn phí Đà Nẵng | Top 5 trải nghiệm miễn phí hay nhất ở Đà Nẵng | plan | 다낭 무료 여행지 |
+| [ ] | đặc sản mua về Đà Nẵng | Top 5 đặc sản Đà Nẵng nên mua làm quà (và mua ở đâu) | food | 다낭 기념품 |
+| [ ] | quán cà phê đẹp nhất Hội An | Top 5 quán cà phê đẹp nhất Hội An: view phố cổ, sông Hoài, đồng lúa | food | 호이안 카페 추천 |
+| [ ] | điểm vui chơi trẻ em Đà Nẵng | Top 5 nơi vui chơi cho trẻ em ở Đà Nẵng – Hội An | plan | 다낭 아이와 여행 |
+| [ ] | chợ đêm Đà Nẵng | Top 5 chợ đêm, phố ăn đêm vui nhất Đà Nẵng – Hội An | food | 다낭 야시장 |
+| [ ] | lăng tẩm đẹp nhất Huế | Top 5 lăng tẩm, di tích đẹp nhất Huế nên đi | culture | 후에 황릉 추천 |
+| [ ] | cung đường đẹp nhất Đà Nẵng | Top 5 cung đường đẹp nhất quanh Đà Nẵng: Hải Vân, Sơn Trà, ven biển | places | 다낭 드라이브 코스 |
+| [ ] | khu nghỉ dưỡng sang nhất Đà Nẵng | Top 5 resort sang nhất Đà Nẵng – Hội An cho kỳ nghỉ đặc biệt | plan | 다낭 럭셔리 리조트 |
+| [ ] | món ăn phải thử ở Hội An | Top 5 món ăn phải thử ở Hội An: cao lầu, cơm gà, bánh mì… | food | 호이안 음식 |
+| [ ] | điểm du lịch mùa mưa Đà Nẵng | Top 5 nơi chơi đẹp nhất khi Đà Nẵng mưa | plan | 다낭 비 오는 날 |
 | [x] | chèo SUP Đà Nẵng | Chèo SUP ở Đà Nẵng – Hội An: điểm chèo đẹp, giờ, giá, an toàn | places | 다낭 패들보드 | https://danangstay.com.vn/vi/cheo-sup-da-nang/
 | [x] | lặn ngắm san hô Sơn Trà | Lặn ngắm san hô Sơn Trà, Cù Lao Chàm: mùa, giá tour, quy định bảo tồn | places | 다낭 스노클링 | https://danangstay.com.vn/vi/lan-ngam-san-ho-da-nang/
-| [ ] | lướt sóng Đà Nẵng | Lướt sóng (surf) ở Đà Nẵng: mùa sóng, bãi tập, học surf cho người mới | places | 다낭 서핑 |
-| [ ] | dù lượn Sơn Trà | Bay dù lượn Sơn Trà: điều kiện bay, giá, an toàn | places | 다낭 패러글라이딩 |
-| [ ] | kayak Đà Nẵng | Chèo kayak ở Đà Nẵng – Hội An: sông Hàn, rừng dừa, hồ Hòa Trung | places | 다낭 카약 |
+| [x] | lướt sóng Đà Nẵng | Lướt sóng (surf) ở Đà Nẵng: mùa sóng, bãi tập, học surf cho người mới | places | 다낭 서핑 | https://danangstay.com.vn/vi/luot-song-da-nang/
+| [x] | dù lượn Sơn Trà | Bay dù lượn Sơn Trà: điều kiện bay, giá, an toàn | places | 다낭 패러글라이딩 | https://danangstay.com.vn/vi/du-luon-son-tra/
+| [x] | kayak Đà Nẵng | Chèo kayak ở Đà Nẵng – Hội An: sông Hàn, rừng dừa, hồ Hòa Trung | places | 다낭 카약 | https://danangstay.com.vn/vi/cheo-kayak-da-nang/
 | [x] | kinh nghiệm du lịch Huế | Kinh nghiệm du lịch Huế: Đại Nội, lăng tẩm, ăn gì, đi từ Đà Nẵng | places | 후에 여행 | https://danangstay.com.vn/vi/kinh-nghiem-du-lich-hue/
 | [x] | kinh nghiệm du lịch Hội An | Kinh nghiệm du lịch Hội An: đi gì, ăn gì, vé phố cổ | places | 호이안 여행 | https://danangstay.com.vn/vi/kinh-nghiem-du-lich-hoi-an/
 | [x] | bán đảo Sơn Trà | Bán đảo Sơn Trà: chùa Linh Ứng, đỉnh Bàn Cờ, cung đường, voọc | places | 선짜반도 | https://danangstay.com.vn/vi/son-tra-ban-dao-hoang-so-cach-pho-muoi-phut-vi/ (viết lại bài cũ)
-| [ ] | điểm check in Đà Nẵng | Top 20 điểm check-in đẹp nhất Đà Nẵng 2026 (kèm giờ chụp đẹp) | places | 다낭 사진 명소 |
+| [x] | điểm check in Đà Nẵng | Top 20 điểm check-in đẹp nhất Đà Nẵng 2026 (kèm giờ chụp đẹp) | places | 다낭 사진 명소 | https://danangstay.com.vn/vi/diem-check-in-da-nang/
 | [ ] | quán ăn ngon Đà Nẵng | Top 25 quán ăn ngon ở Đà Nẵng người địa phương hay ăn | food | 다낭 현지 맛집 |
 | [x] | giao thừa Đà Nẵng 2027 | Đón giao thừa 2027 ở Đà Nẵng: countdown, pháo hoa, nơi xem đẹp | plan | 다낭 새해 카운트다운 | https://danangstay.com.vn/vi/giao-thua-da-nang-2027/
 | [ ] | điểm check in Hội An | Top 15 điểm check-in đẹp ở Hội An: phố cổ, làng quê, biển | places | 호이안 사진 명소 |
