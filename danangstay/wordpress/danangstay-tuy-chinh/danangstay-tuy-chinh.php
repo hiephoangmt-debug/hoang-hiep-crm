@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.17.9
+ * * Version: 3.18.0
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2931,4 +2931,17 @@ add_action('phpmailer_init', function ($m) {
     $m->isHTML(true);
     $m->Body = '<!doctype html><html><body style="margin:0;background:#f4f7fb"><div style="max-width:560px;margin:0 auto;padding:24px"><div style="background:#0b2447;color:#fff;padding:14px 18px;border-radius:10px 10px 0 0;font:bold 17px Arial,sans-serif">DanangStay</div><div style="background:#fff;padding:18px;border-radius:0 0 10px 10px">' . $rows . '</div></div></body></html>';
     $m->AltBody = $txt;
+}, 20);
+
+// ===== 55. Thư đặt phòng: gửi về hộp thư booking@danangstay.com.vn, đồng thời CC hiephoangmt@gmail.com =====
+add_filter('wp_mail', function ($a) {
+    if (strpos((string) $a['subject'], 'Yêu cầu đặt phòng mới') !== 0) { return $a; }
+    $main = 'booking@danangstay.com.vn'; $cc = 'hiephoangmt@gmail.com';
+    $to = is_array($a['to']) ? $a['to'] : array_map('trim', explode(',', (string) $a['to']));
+    $to = array_values(array_unique(array_filter(array_merge([$main], array_diff(array_map('strtolower', $to), [$cc])))));
+    $a['to'] = $to;
+    $h = is_array($a['headers']) ? $a['headers'] : array_filter(preg_split('/\R/', (string) $a['headers']));
+    $h[] = 'Cc: ' . $cc;
+    $a['headers'] = $h;
+    return $a;
 }, 20);
