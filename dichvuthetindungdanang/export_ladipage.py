@@ -173,6 +173,32 @@ def hide_contact(s, home=False):
     return s
 
 
+
+# ===== Ẩn tên thương hiệu "Vân Trần" (chỉ dùng tên chung "Thẻ Tín Dụng Đà Nẵng") =====
+HIDE_BRAND = True
+BRAND_SWAPS = [
+    ("Dịch Vụ Thẻ Tín Dụng Đà Nẵng – Vân Trần (VT)", "Dịch Vụ Thẻ Tín Dụng Đà Nẵng"),
+    ("Dịch Vụ Thẻ Tín Dụng Đà Nẵng (VT – Vân Trần)", "Dịch Vụ Thẻ Tín Dụng Đà Nẵng"),
+    ("Về Vân Trần (VT) – dịch vụ thẻ tín dụng Đà Nẵng", "Về dịch vụ thẻ tín dụng Đà Nẵng"),
+    ("<strong>Vân Trần (VT)</strong> là thương hiệu của Dịch Vụ Thẻ Tín Dụng Đà Nẵng,", "<strong>Dịch Vụ Thẻ Tín Dụng Đà Nẵng</strong> là đơn vị"),
+    ("Vì sao chọn dịch vụ thẻ tín dụng Đà Nẵng Vân Trần?", "Vì sao chọn dịch vụ thẻ tín dụng Đà Nẵng của chúng tôi?"),
+    ("Cam kết của dịch vụ thẻ tín dụng Vân Trần", "Cam kết của dịch vụ thẻ tín dụng Đà Nẵng"),
+    ("Vân Trần · Uy tín · Bảo mật tại Đà Nẵng", "Uy tín · Bảo mật tại Đà Nẵng"),
+    ('<span class="av">VT</span>', '<span class="av">TD</span>'),
+    ('"VT – Vân Trần", "Vân Trần", "Thẻ Tín Dụng Vân Trần", ', ""),
+    ('"Vân Trần", "Thẻ Tín Dụng Vân Trần"', '"Thẻ Tín Dụng Đà Nẵng"'),
+    (" | Vân Trần", ""), (" – Vân Trần", ""), ("VT – Vân Trần", "Thẻ Tín Dụng Đà Nẵng"),
+    ("Thẻ Tín Dụng Vân Trần", "Thẻ Tín Dụng Đà Nẵng"), ("thẻ tín dụng Vân Trần", "thẻ tín dụng Đà Nẵng"),
+    (", Vân Trần", ""), ("Vân Trần (VT)", "chúng tôi"), ("Vân Trần", "chúng tôi"),
+]
+
+
+def hide_brand(s):
+    for a, c in BRAND_SWAPS:
+        s = s.replace(a, c)
+    return s
+
+
 def convert(s, slug):
     # CSS inline + marker LadiPage
     s = re.sub(r'<link rel="stylesheet" href="[./]*assets/site.css">',
@@ -281,6 +307,8 @@ def main():
     for name, s in files:
         if HIDE_CONTACT:
             s = hide_contact(s, home=(name == "index.html"))
+        if HIDE_BRAND:
+            s = hide_brand(s)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         bad = s.count("<use ") + len(re.findall(r'<script(?! type="application/ld\+json")(?! src="https://script\.google\.com/)', s))
         print(f"{name:52s} {len(s)//1024:4d} KB{'  !! use/script: ' + str(bad) if bad else ''}")
