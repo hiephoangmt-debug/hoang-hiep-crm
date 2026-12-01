@@ -10,11 +10,12 @@
 | Hạng mục: bãi đỗ xe, đường đi bộ, sân chơi trẻ em, quảng trường biển, nhà vệ sinh, khu tắm nước ngọt | 2025 | Tổng hợp báo chí (VietnamPlus, Tiền Phong, bnews) |
 | Đã mở 5 lối xuống biển dọc ven biển Ngũ Hành Sơn | 14/7/2025 | Tuổi Trẻ 14/7/2025 |
 | Sun Saphia 30 tầng / 114 m | 10/2026 | Tài liệu chủ đầu tư |
-| ~400 m từ sảnh ra cát, khoảng cách tới các resort | 12/2026 | Đo trên ảnh vệ tinh Esri + tọa độ OpenStreetMap (đường chim bay, ước tính) |
+| ~550 m đi bộ từ lô Sun Saphia qua công viên ra cát, khoảng cách tới các resort | 12/2026 | Đo trên ảnh vệ tinh Esri + tọa độ OpenStreetMap (ước tính) |
 
 ## Lưu ý về bản đồ
-- Ranh khu Hòn Ngọc Á Châu vẽ theo ảnh vệ tinh (khu đất xanh "cỏ mọc um tùm" phía Đông đường Trường Sa, giữa cụm Crowne Plaza và khu biệt thự phía Nam). Diện tích đo được ~12,9 ha, khớp với con số ~12 ha của báo.
-- Dải công viên 90 m vẽ theo mô tả "phía Nam dự án, chiều rộng 90 m"; **là vị trí minh họa, không phải bản đồ địa chính**. Bản vẽ 1/500 chính thức chưa công bố trên báo.
-- Vị trí Sun Saphia: khối đất phía Nam nút Nguyễn Đức Thuận – Trường Sa, theo mặt bằng tổng thể của chủ đầu tư.
+- Ranh khu Hòn Ngọc Á Châu vẽ theo bản đồ QH SDĐ 2030: **tờ 85 thửa 1, 176.680 m², đất TMD** (ảnh chụp bản đồ do anh Hiệp cung cấp, khớp vào ảnh vệ tinh; diện tích đo lại ~173.950 m²). Báo nêu dự án ~12 ha; thửa đất gồm cả phần bãi cát.
+- Lô Sun Saphia: **tờ 95 thửa 6, 2.399 m², TMD** – lô góc bo tròn nút Nguyễn Đức Thuận – Trường Sa (đo lại ~2.381 m²).
+- Dải công viên 90 m × ~272 m (= 2,45 ha) vẽ sát cạnh Nam thửa 1 theo mô tả "phía Nam dự án, chiều rộng 90 m"; **vị trí minh họa**, bản vẽ 1/500 chính thức chưa công bố trên báo.
 - Báo bnews có nêu "khởi công 18/5/2026" nhưng thông tin lẫn với dự án khác, nên video **không** nói đã khởi công.
-- Phần còn lại (~9,5 ha) của Hòn Ngọc Á Châu chưa có thông tin chính thức.
+- Phần còn lại của thửa chưa có thông tin chính thức.
+- Ảnh kiểm tra ranh: src/ranh-thua-ve-tinh.jpg

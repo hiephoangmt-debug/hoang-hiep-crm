@@ -120,7 +120,7 @@ canvas{position:absolute;left:0;top:0}
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=98.88; window.TOTAL=TOTAL;
+const TOTAL=98.95; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -283,15 +283,15 @@ add('<div class="stamp" style="font-size:54px">BỎ HOANG 15 NĂM</div>',{left:'
 add('<div class="gold" style="font-size:76px">SẮP THÀNH<br>CÔNG VIÊN BIỂN</div>',{left:'50%',top:'1210px',transform:X,width:'1040px'},w('s0','sắp'),en('s0'));
 // s1
 title('HÒN NGỌC Á CHÂU','Khu du lịch ven biển · ~12 ha',st('s1'),en('s1'));
-geo([16.0222,108.2600],'<div class="tag" style="font-size:34px;background:linear-gradient(180deg,#FF9B6E,#E5653F);color:#fff">≈ 12 ha</div>',st('s1')+1.4,en('s1'),0,0);
+geo([16.0218,108.2597],'<div class="tag" style="font-size:32px;background:linear-gradient(180deg,#FF9B6E,#E5653F);color:#fff;text-align:center;line-height:1.25">Dự án ~12 ha<br><span style="font-size:24px">thửa đất 17,7 ha</span></div>',st('s1')+1.4,en('s1'),0,0);
 add('<div class="big2"><div class="bc" style="border-color:#6FE3FF;width:470px"><div class="k" style="color:#9FEFFF">MẶT TIỀN 1</div><div class="v" style="color:#9FEFFF;font-size:46px">Giáp biển</div></div><div class="bc" style="border-color:#F6C34A;width:470px"><div class="k" style="color:#FFD45A">MẶT TIỀN 2</div><div class="v" style="color:#FFD45A;font-size:46px">Đường Trường Sa</div></div></div>',{left:'50%',top:'1290px',transform:X},w('s1','một'),w('s1','được')-.1,'pop');
 press('hnac15','Tuổi Trẻ · 15/1/2025',w('s1','được')-.1,en('s1'),1150,440,'50%',-2);
-src('Tuổi Trẻ 15/1/2025 & 14/7/2025 · ranh khu đất vẽ minh họa trên ảnh vệ tinh',st('s1')+.4,en('s1'));
+src('Tuổi Trẻ 15/1/2025 & 14/7/2025 · ranh thửa: tờ 85 thửa 1, bản đồ QH SDĐ 2030',st('s1')+.4,en('s1'));
 // s2
 title('THÁNG 7/2025','Thu hồi phần phía Nam',st('s2'),en('s2'));
-geo([16.02,108.2604],'<div class="tag" style="font-size:36px;background:linear-gradient(180deg,#9DF5B5,#3FBF6A);color:#06240f">≈ 2,45 ha · rộng 90 m</div>',w('s2','một')+1.2,en('s2'),0,-10);
+geo([16.01985,108.26035],'<div class="tag" style="font-size:36px;background:linear-gradient(180deg,#9DF5B5,#3FBF6A);color:#06240f">≈ 2,45 ha · rộng 90 m</div>',w('s2','một')+1.2,en('s2'),0,-10);
 press('hnac14','Tuổi Trẻ · 14/7/2025',w('s2','chạy')-.2,en('s2'),1120,420,'50%',2);
-src('Tuổi Trẻ 14/7/2025 · vị trí dải 90 m vẽ minh họa theo mô tả báo chí',st('s2')+.4,en('s2'));
+src('Tuổi Trẻ 14/7/2025 · dải 90 m vẽ minh họa theo mô tả báo chí',st('s2')+.4,en('s2'));
 // s3
 title('THÁNG 7/2026','Phê duyệt dự án công viên',st('s3'),w('s3','bên')-.1);
 big('47 TỶ','Vốn đầu tư · thực hiện đến 2027',w('s3','vốn')+.3,w('s3','bên')-.1,1250,120);
@@ -300,8 +300,8 @@ big('47 TỶ','Vốn đầu tư · thực hiện đến 2027',w('s3','vốn')+.3
 src('Thể thao & Văn hóa 6/7/2026 (QĐ 2958/QĐ-UBND) · Tuổi Trẻ 8/7/2025',st('s3')+.4,en('s3'));
 // s4
 title('SUN SAPHIA RESIDENCE','Ngay bên kia đường',st('s4'),en('s4'));
-add('<div class="chip" style="font-size:36px">🚶 ~400 m · khoảng 5 phút đi bộ</div>'.replace('🚶 ',''),{left:'50%',top:'440px',transform:X},w('s4','bốn'),en('s4'),'pop');
-src('Tài liệu chủ đầu tư · khoảng cách đo trên ảnh vệ tinh (ước tính)',st('s4')+.4,en('s4'));
+add('<div class="chip" style="font-size:36px">🚶 ~550 m · khoảng 7 phút đi bộ</div>'.replace('🚶 ',''),{left:'50%',top:'440px',transform:X},w('s4','năm'),en('s4'),'pop');
+src('Lô đất: tờ 95 thửa 6 (QH SDĐ 2030) · khoảng cách đo trên ảnh vệ tinh, ước tính',st('s4')+.4,en('s4'));
 // s5
 title('LỐI XUỐNG BIỂN','Chuyện cả thành phố quan tâm',st('s5'),en('s5'));
 press('loi5','Tuổi Trẻ · 14/7/2025',w('s5','đến')-.1,w('s5','công')-.2,1150,440,'50%',-2);
@@ -331,7 +331,7 @@ add('<div class="stamp" style="font-size:60px;border-color:#F6C34A;color:#F6C34A
 add('<div class="h1" style="font-size:46px">Nhìn cả thứ ngay trước cửa</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},w('s8','nhưng'),TOTAL,'up');
 add('<div class="gold" style="font-size:70px">VIEW CÔNG VIÊN BIỂN<br>HAY VIEW RESORT?</div>',{left:'50%',top:'1080px',transform:X,width:'1040px'},w('s8','bạn'),w('s8','bình')-.1);
 add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'1370px',transform:X},w('s8','bình'),TOTAL);
-add('<div class="chip" style="font-size:20px;border-width:1px;padding:6px 14px">Ranh khu đất & công viên vẽ minh họa · thông tin tham khảo, không phải khuyến nghị đầu tư</div>',{left:'50%',top:'1450px',transform:X},w('s8','bạn'),TOTAL,'fade');
+add('<div class="chip" style="font-size:20px;border-width:1px;padding:6px 14px">Ranh thửa theo bản đồ QH SDĐ 2030 · dải công viên vẽ minh họa · thông tin tham khảo, không phải khuyến nghị đầu tư</div>',{left:'50%',top:'1450px',transform:X},w('s8','bạn'),TOTAL,'fade');
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;
