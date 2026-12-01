@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.421**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.71** + plugin Hoàng Hiệp CRM **2.20.422**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.422 (giao diện 2.16.71)
+
+- The Legend: ảnh và mốc tiến độ 1/12/2026 được bổ sung trực tiếp vào trang (ô dữ liệu trên web đã khác bản nhập nên bản trước chưa tự thay) – chỉ cộng thêm, không xoá nội dung anh đã sửa.
 
 ## Có gì mới – 2.20.421 (giao diện 2.16.71)
 

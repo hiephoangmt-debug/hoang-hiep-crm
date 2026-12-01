@@ -36,3 +36,50 @@ add_filter(
 	},
 	99
 );
+
+/**
+ * Ô đã bị đổi so với bản web nhập (không khớp bản cũ) thì bộ nhập bỏ qua → bổ sung kiểu cộng thêm, một lần:
+ * nối 3 dòng ảnh tiến độ nếu chưa có, chèn mốc 1/12/2026 vào ô tiến độ (trước mốc cất nóc) nếu chưa có. Không xoá gì của anh.
+ */
+function hh_legend_1226_append() {
+	if ( get_option( 'hh_legend_1226' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'the-legend-da-nang', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$f    = static fn( $n ) => "plugin:img/the-legend/the-legend-da-nang-tien-do-12-2026-$n.jpg";
+	$adds = array(
+		$f( 'flycam-cau-rong-song-han' ) . ' | Tiến độ The Legend Đà Nẵng 12/2026 – flycam công trường bên cầu Rồng và sông Hàn, kết cấu thân đã lên trên tầng 11 | tiến độ | Thực tế 12/2026',
+		$f( 'flycam-mat-tien-vo-van-kiet' ) . ' | Tiến độ The Legend 12/2026 – khối công trình mặt tiền Võ Văn Kiệt, hướng cầu Rồng | tiến độ | Thực tế 12/2026',
+		$f( 'flycam-nhin-ve-hai-chau' ) . ' | Tiến độ The Legend 12/2026 – công trường bên cầu Rồng, nhìn qua sông Hàn về trung tâm Hải Châu | tiến độ | Thực tế 12/2026',
+	);
+	$links = (string) get_post_meta( $p->ID, 'hh_p_image_links', true );
+	$add   = array_filter( $adds, static fn( $l ) => false === strpos( $links, explode( ' | ', $l )[0] ) );
+	if ( $add ) {
+		update_post_meta( $p->ID, 'hh_p_image_links', trim( $links . "\n" . implode( "\n", $add ) ) );
+		if ( function_exists( 'hh_img_links_requeue_all' ) ) {
+			hh_img_links_requeue_all();
+		}
+	}
+	$prog = (string) get_post_meta( $p->ID, 'hh_p_progress', true );
+	$line = '1/12/2026 | Kết cấu thân đã lên trên tầng 11 (ảnh flycam thực tế)';
+	if ( false === strpos( $prog, '1/12/2026' ) ) {
+		$rows = '' === trim( $prog ) ? array() : explode( "\n", $prog );
+		$pos  = count( $rows );
+		foreach ( $rows as $k => $r ) {
+			if ( false !== mb_stripos( $r, 'cất nóc' ) || false !== mb_stripos( $r, 'dự kiến' ) ) {
+				$pos = $k;
+				break;
+			}
+		}
+		array_splice( $rows, $pos, 0, array( $line ) );
+		update_post_meta( $p->ID, 'hh_p_progress', implode( "\n", $rows ) );
+	}
+	update_post_meta( $p->ID, '_hh_data_touched', time() );
+	update_option( 'hh_legend_1226', 1, true );
+	clean_post_cache( $p->ID );
+	do_action( 'litespeed_purge_post', $p->ID );
+}
+add_action( 'init', 'hh_legend_1226_append', 99 );
