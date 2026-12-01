@@ -113,14 +113,14 @@ canvas{position:absolute;left:0;top:0}
 <canvas id="map" width="1080" height="1920"></canvas>
 <canvas id="vec" width="1080" height="1920"></canvas>
 <div id="vig"></div>
-<img id="wm" src="sig/watermark.png" style="position:absolute;left:50%;top:50%;width:560px;transform:translate(-50%,-50%);opacity:.18;pointer-events:none;z-index:5">
+<img id="wm" src="sig/tatiland_logo.png" style="position:absolute;left:50%;top:50%;width:640px;transform:translate(-50%,-50%);opacity:.12;filter:brightness(0) invert(1);pointer-events:none;z-index:5">
 <img id="sig" style="position:absolute;left:50%;top:1060px;z-index:6;width:440px;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 0 10px rgba(0,0,0,.6))">
 <div id="ui"></div><div id="cmp" style="position:absolute;right:40px;top:470px;width:84px;height:84px;border-radius:50%;background:rgba(9,24,60,.75);border:2px solid rgba(246,195,74,.8);display:flex;align-items:center;justify-content:center;z-index:4"><svg viewBox="0 0 40 40" width="64" height="64"><path d="M20 3 L26 21 L20 18 L14 21 Z" fill="#F6C34A"/><path d="M20 37 L14 19 L20 22 L26 19 Z" fill="rgba(255,255,255,.5)"/><text x="20" y="13" font-size="0" fill="#000">N</text></svg><div style="position:absolute;top:-30px;font-weight:900;font-size:22px;color:#F6C34A">B</div></div>
 <div class="src" id="src">Ảnh vệ tinh: Esri World Imagery · Vị trí: © OpenStreetMap · Thông tin tham khảo, không phải khuyến nghị đầu tư</div>
 <script src="data.js"></script><script src="fly.js"></script>
 <script>
 const D=window.DATA, T=D.timing, S={}; T.forEach(s=>S[s.id]=s);
-const TOTAL=98.95; window.TOTAL=TOTAL;
+const TOTAL=99.68; window.TOTAL=TOTAL;
 const nrm=w=>w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 function w(id,k,n=0){const s=S[id];const h=s.words.map((x,i)=>[x,i]).filter(([x])=>nrm(x.word).startsWith(k));const x=(h[Math.min(n,h.length-1)]||[s.words[0]])[0];return s.start+x.start;}
 const st=id=>S[id].start, en=id=>S[id].start+S[id].dur+0.45;
@@ -328,10 +328,9 @@ geo(D.parkbeach[0],'<div class="chip" style="font-size:24px;border-color:#7CF29A
 src('Minh họa · vùng bãi biển vẽ tượng trưng',st('s7')+.4,en('s7'));
 // s8
 add('<div class="stamp" style="font-size:60px;border-color:#F6C34A;color:#F6C34A">PHẦN CÒN LẠI: ?</div>',{left:'50%',top:'1290px',transform:X},st('s8')+.3,w('s8','nhưng')-.2,'pop');
-add('<div class="h1" style="font-size:46px">Nhìn cả thứ ngay trước cửa</div>',{left:'50%',top:'300px',transform:X,width:'1040px'},w('s8','nhưng'),TOTAL,'up');
-add('<div class="gold" style="font-size:70px">VIEW CÔNG VIÊN BIỂN<br>HAY VIEW RESORT?</div>',{left:'50%',top:'1080px',transform:X,width:'1040px'},w('s8','bạn'),w('s8','bình')-.1);
-add('<div class="follow">+ FOLLOW</div>',{left:'50%',top:'1370px',transform:X},w('s8','bình'),TOTAL);
-add('<div class="chip" style="font-size:20px;border-width:1px;padding:6px 14px">Ranh thửa theo bản đồ QH SDĐ 2030 · dải công viên vẽ minh họa · thông tin tham khảo, không phải khuyến nghị đầu tư</div>',{left:'50%',top:'1450px',transform:X},w('s8','bạn'),TOTAL,'fade');
+add('<div class="gold" style="font-size:60px">VIEW CÔNG VIÊN BIỂN<br>HAY VIEW RESORT?</div>',{left:'50%',top:'1375px',transform:X,width:'1040px'},w('s8','bạn'),w('s8','bình')-.1);
+add('<div style="background:rgba(255,255,255,.95);padding:22px 36px;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.55)"><img src="sig/tatiland_logo.png" style="width:520px;display:block"></div>',{left:'50%',top:'1370px',transform:X},w('s8','bình'),TOTAL,'pop');
+add('<div style="background:rgba(255,255,255,.95);padding:10px 16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.45)"><img src="sig/tatiland_logo.png" style="width:220px;display:block"></div>',{right:'36px',top:'56px'},0,w('s8','bình')-.2,'fade');
 // captions
 const capEl=document.createElement('div');capEl.className='cap';ui.appendChild(capEl);
 const chunks=D.caps;
@@ -339,8 +338,9 @@ const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math
 const FLY=window.FLY, flyImg={};
 const PH=[
  {s:'park/plan',m:'fit',t0:w('s3','bên')-0.3,t1:en('s3')+0.1,lab:'Phối cảnh minh họa · tài liệu chủ đầu tư Sun Saphia'},
+ {s:'park/poster',m:'poster',t0:w('s8','nhưng')-0.3,t1:TOTAL+1,lab:'Phối cảnh & chương trình bán hàng · chủ đầu tư Sun Saphia'},
  {s:'park/venbien',m:'band',t0:w('s7','họ')-0.3,t1:w('s7','có')-0.1,lab:'Phối cảnh biển Sơn Thủy · tài liệu chủ đầu tư'}];
-PH.forEach(p=>{const im=new Image();im.src='img/'+p.s+'.jpg';p.im=im;p.ok=new Promise(r=>{im.onload=()=>r(1);im.onerror=()=>r(0)});});
+PH.forEach(p=>{const im=new Image();im.src='img/'+p.s+(p.m==='poster'?'.png':'.jpg');p.im=im;p.ok=new Promise(r=>{im.onload=()=>r(1);im.onerror=()=>r(0)});});
 const phLab=document.createElement('div');phLab.className='chip';phLab.style.cssText='position:absolute;left:28px;font-size:22px;padding:6px 14px;border-width:1px;opacity:0';
 function cover(ctx,im,x,y,W,H,z,px,py){const s=Math.max(W/im.naturalWidth,H/im.naturalHeight)*z;const w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.drawImage(im,x+(W-w)/2+px*(w-W)/2,y+(H-h)/2+py*(h-H)/2,w,h);}
 function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)continue;const a=Math.max(0,Math.min(1,(t-p.t0)/.35,(p.t1-t)/.35));if(a<=0||!p.im.naturalWidth)continue;
@@ -349,6 +349,9 @@ function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)co
   else if(p.m==='fit'){mc.filter='blur(30px) brightness(.35)';cover(mc,p.im,-60,-60,1200,2040,1.0,0,0);mc.filter='none';
     const Y=420,Hh=820;mc.fillStyle='#fff';mc.fillRect(20,Y,1040,Hh);const s=Math.min(1020/p.im.naturalWidth,800/p.im.naturalHeight)*(1+0.03*u);const iw=p.im.naturalWidth*s,ih=p.im.naturalHeight*s;mc.save();mc.beginPath();mc.rect(20,Y,1040,Hh);mc.clip();mc.drawImage(p.im,540-iw/2,Y+Hh/2-ih/2,iw,ih);mc.restore();
     const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}
+  else if(p.m==='poster'){mc.filter='blur(34px) brightness(.45)';cover(mc,p.im,-80,-80,1240,2080,1.0,0,0);mc.filter='none';
+    const Wd=900*(1+0.025*u),Hd=Wd*p.im.naturalHeight/p.im.naturalWidth,x=540-Wd/2,y=780-Hd/2;mc.save();mc.shadowColor='rgba(0,0,0,.6)';mc.shadowBlur=40;mc.fillStyle='#fff';mc.fillRect(540-454,780-Hd/2-4,908,Hd+8);mc.restore();
+    mc.save();mc.beginPath();mc.rect(540-450,780-Hd/2,900,Hd);mc.clip();mc.drawImage(p.im,x,y,Wd,Hd);mc.restore();}
   else if(p.m==='wipe'){mc.filter='blur(28px) brightness(.42)';cover(mc,p.im,-60,-60,1200,2040,1.0,0,0);mc.filter='none';
     const Y=430,Hh=820,k=ease((t-p.tw)/1.6),wx=1080*(1-k),z=1.0+0.04*u;
     mc.save();mc.beginPath();mc.rect(0,Y,1080,Hh);mc.clip();cover(mc,p.im,0,Y,1080,Hh,z,0,0);mc.restore();
@@ -362,7 +365,7 @@ function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)co
     const Y=420,Hh=820;mc.save();mc.beginPath();mc.rect(0,Y,1080,Hh);mc.clip();cover(mc,p.im,0,Y,1080,Hh,1.02+0.08*u,-0.3+0.6*u,0);mc.restore();
     const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}
   mc.restore();if(a>A){A=a;top=p;}}
-  if(top){phLab.textContent=top.lab;phLab.style.top=(top.m==='full'?1180:1185)+'px';phLab.style.opacity=A;}else phLab.style.opacity=0;return A;}
+  if(top){phLab.textContent=top.lab;phLab.style.top=(top.m==='full'?1180:top.m==='poster'?1310:1185)+'px';phLab.style.opacity=A;}else phLab.style.opacity=0;return A;}
 function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if(!seg)return null;
   const prevAdj=FLY.some(f=>f!==seg&&f.t1>=seg.t0-0.01&&f.t0<seg.t0), nextAdj=FLY.some(f=>f!==seg&&f.t0<=seg.t1+0.01&&f.t0>seg.t0);
   let a=1; if(!prevAdj)a=Math.min(a,(t-seg.t0)/0.3); if(!nextAdj)a=Math.min(a,(seg.t1-t)/0.3);
@@ -388,10 +391,10 @@ window.render=async function(t){ T_NOW=t;
     else if(e.anim==='pin'){const q=P(e.poi[0],e.poi[1]);n.style.left=q[0]+'px';n.style.top=q[1]+'px';const k=back(p/.45);op=Math.min(1,p/.15);tf=`scale(${.5+.5*k})`;}
     if(e.upd)e.upd(p,n); n.style.opacity=Math.max(0,Math.min(op,fo));n.style.transform=(e.cx?e.cx+' ':'')+tf;
     const gs=n.querySelectorAll('.gold'); if(gs.length){const f=((t-e.t0)/2.4)%1, tri=1-Math.abs(2*f-1); const pos=(100-tri*100).toFixed(1); gs.forEach(g=>g.style.backgroundPosition=pos+'% 0, 0 0');}}
-  {const S0=w('s8','bình')-0.3, el=document.getElementById('sig'), wm=document.getElementById('wm');
+  {const S0=TOTAL+5, el=document.getElementById('sig'), wm=document.getElementById('wm');
    if(t>=S0){const i=Math.min(243,Math.floor((t-S0)*54)+1);const src='sig/w/'+String(i).padStart(5,'0')+'.png';
      if(el.dataset.s!==src){el.src=src;el.dataset.s=src;await new Promise(r=>{if(el.complete&&el.naturalWidth)r();else{el.onload=r;el.onerror=r;}});}
-     el.style.opacity=Math.min(1,(t-S0)/0.3); wm.style.opacity=.18*Math.max(0,1-(t-S0)/0.5);} else {el.style.opacity=0; wm.style.opacity=.18;}}
+     el.style.opacity=Math.min(1,(t-S0)/0.3); wm.style.opacity=.12*Math.max(0,1-(t-S0)/0.5);} else {el.style.opacity=0; wm.style.opacity=(t>w('s8','bình')-.2?.12*Math.max(0,1-(t-w('s8','bình')+.2)/.4):.12);}}
   {const cm=document.getElementById('cmp');cm.style.transform='rotate('+C.r+'deg)';cm.style.opacity=(F&&F.a>.5)||PA>.5?0:1;}
   const c=chunks.find(c=>t>=c.t0&&t<c.t1);
   if(c){capEl.style.opacity=1;capEl.innerHTML=c.ws.map(x=>`<span class="w${t>=x.t?' on':''}">${x.w}</span>`).join(' ');}else capEl.style.opacity=0;
