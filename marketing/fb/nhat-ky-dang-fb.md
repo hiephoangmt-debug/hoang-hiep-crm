@@ -239,7 +239,6 @@
 | 28/11/2026 | Casamia (blogId 8074284) | 19:30 | Sống chậm ven sông Casamia – thẻ nền xanh + 3 ảnh (BBQ sân vườn, dạo bộ thú cưng, thiền bãi cỏ) | /du-an/casamia-balanca-hoi-an/ |
 | 28/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Sống chậm Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 28/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 29/11 | (bài web 28/11 20:30) Tiện ích Symphony 5 | tien-ich-symphony-5-sun-symphony-residence (chờ) |
 | 28/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Thi tuyển cầu mới qua sông Hàn (+2 tin ở bình luận) | /thi-tuyen-cau-moi-qua-song-han/ /phap-ly-casamia-calm-co-nen-mua/ /thu-tuc-nhan-moc-xay-dung-dat-nen-hoa-xuan/ |
 | 28/11/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Tái khởi động tổ hợp DAP Non Nước (+1 tin ở bình luận) | /tai-khoi-dong-to-hop-dap-non-nuoc/ /co-nen-mua-the-poet-residence/ |
 | 29/11/2026 | Sun | 09:00 | (bài web 26/11, hết CHỜ – ngày cuối) Mua biệt thự Premier Village Mỹ Khê (1 ảnh – thẻ -fb của web) | /mua-biet-thu-premier-village-my-khe/ |
@@ -269,8 +268,17 @@
 | 30/11/2026 | Casamia (blogId 8074284) | 19:30 | Pháp lý Casamia – 4 bước kiểm tra trước khi cọc – thẻ nền xanh + 3 ảnh (xe điện cổng, góc đọc sách, đường chạy bộ) | /du-an/casamia-balanca-hoi-an/ |
 | 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Pháp lý Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 30/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Pháp lý Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 01/12 | (bài web 30/11 11:30) Mua Sun Saphia đợt mở bán đầu | mua-sun-saphia-residence-dot-mo-ban-dau (chờ) |
-| CHỜ | Sun | 01/12 | (bài web 30/11 16:30) Từ Sun Saphia đi chợ Hàn | sun-saphia-residence-di-cho-han (chờ) |
-| CHỜ | Sun | 01/12 | (bài web 30/11 18:30) Vui chơi buổi tối gần Sun Saphia | vui-choi-buoi-toi-gan-sun-saphia-residence (chờ) |
 | 30/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Vị trí Capital Square Đà Nẵng (hết CHỜ; 1 link bình luận, không tin phụ) | /vi-tri-capital-square-da-nang-ven-song-han/ |
 | 30/11/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP (không có tin mới → nội dung tự chọn): Giữ chỗ hay đặt cọc căn hộ mới (thẻ nền xanh tự làm; KHÔNG link) | /giu-cho-booking-can-ho-moi-da-nang-can-biet/ |
+| 01/12/2026 | Sun | 09:00 | (bài web 30/11, hết CHỜ) Mua Sun Saphia đợt mở bán đầu (1 ảnh nền xanh tự làm); bình luận kèm chợ Hàn + vui chơi buổi tối | /mua-sun-saphia-residence-dot-mo-ban-dau/ /sun-saphia-residence-di-cho-han/ /vui-choi-buoi-toi-gan-sun-saphia-residence/ |
+| 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Sun Saphia đợt mở bán đầu – bản ngắn, 1 ảnh | /mua-sun-saphia-residence-dot-mo-ban-dau/ |
+| 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Sun Saphia đợt mở bán đầu – BỘ 3 ẢNH | /mua-sun-saphia-residence-dot-mo-ban-dau/ |
+| 01/12/2026 | Casamia (blogId 8074284) | 09:30 | Tiến độ Casamia tháng 12 – lịch bàn giao – thẻ nền xanh (flycam) + 3 ảnh (đường nội khu, hồ bơi ven sông, phòng khách view vườn) | /du-an/casamia-balanca-hoi-an/ |
+| 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Tiến độ Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Tiến độ Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| 01/12/2026 | Sun | 19:00 | (bài web 28/11, hết CHỜ – ngày cuối) Tiện ích Symphony 5 (1 ảnh – thẻ -fb của web) | /tien-ich-symphony-5-sun-symphony-residence/ |
+| 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Tiện ích Symphony 5 – bản ngắn, 1 ảnh | /tien-ich-symphony-5-sun-symphony-residence/ |
+| 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Tiện ích Symphony 5 – BỘ 3 ẢNH | /tien-ich-symphony-5-sun-symphony-residence/ |
+| 01/12/2026 | Casamia (blogId 8074284) | 19:30 | So sánh biệt thự Hội An – ven sông hay mặt biển – thẻ nền xanh + 3 ảnh (biệt thự ven kênh, gia đình trước nhà, ban công) | /du-an/casamia-balanca-hoi-an/ |
+| 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | So sánh biệt thự Hội An – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | So sánh biệt thự Hội An – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
