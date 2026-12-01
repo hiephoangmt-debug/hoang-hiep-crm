@@ -108,6 +108,7 @@ canvas{position:absolute;left:0;top:0}
 .npc .av{width:58px;height:58px;border-radius:50%;background:#0b1a3a;border:3px solid;display:flex;align-items:center;justify-content:center}
 .npc .nm{font-weight:900;font-size:24px;color:#FFD45A;white-space:nowrap}.npc .nm span{font-size:19px;color:rgba(255,255,255,.7);font-weight:700}
 .npc .say{font-weight:700;font-size:23px;white-space:nowrap}
+.col1{display:flex;flex-direction:column;gap:16px;width:450px}.col1 .g6{text-align:left;font-size:30px;padding:14px 16px;display:flex;align-items:center;gap:14px}.col1 .g6 b{color:#0b1a3a;border-radius:50%;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;font-size:26px;flex:none}
 .grid6{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:980px}.g6{background:rgba(9,24,60,.92);border:2px solid #7CF29A;border-radius:14px;padding:14px 18px;font-weight:800;font-size:32px;opacity:0;text-align:center}
 </style></head><body>
 <canvas id="map" width="1080" height="1920"></canvas>
@@ -224,7 +225,7 @@ function drawVec(t){
   {const t0=w('s4','từ');const a=win(t,t0,en('s4')+.1,.3,.4); if(a>0){const p=ease((t-t0-.2)/2.6);poly(D.walk,p,{color:'#F6C34A',glow:'rgba(0,0,0,.6)',core:'#fff',width:9,alpha:a,blur:4,dash:[2,18]});
      const q=along(D.walk,p);vc.save();vc.globalAlpha=a;vc.fillStyle='#fff';vc.strokeStyle='#F6C34A';vc.lineWidth=5;vc.beginPath();vc.arc(q[0],q[1],13,0,7);vc.fill();vc.stroke();vc.restore();D.walk.forEach(q=>SP.push({k:'c',q:P(q[0],q[1]),r:90,a}));}}
   // beach access Son Thuy + park access
-  {const a=win(t,w('s5','công'),en('s5')+.1,.4,.4); if(a>0){poly(D.acc,ease((t-w('s5','công'))/1),{color:'#6FE3FF',glow:'rgba(0,0,0,.6)',core:'#fff',width:10,alpha:a,blur:4});D.acc.forEach(q=>SP.push({k:'c',q:P(q[0],q[1]),r:70,a}));
+  {const a=win(t,w('s5','công'),en('s5')+.1,.4,.4); if(a>0){poly(D.song,ease((t-w('s5','công')-.3)/1),{color:'#6FE3FF',glow:'rgba(0,0,0,.6)',core:'#fff',width:10,alpha:a,blur:4});D.song.forEach(q=>SP.push({k:'c',q:P(q[0],q[1]),r:60,a}));poly(D.acc,ease((t-w('s5','công'))/1),{color:'#6FE3FF',glow:'rgba(0,0,0,.6)',core:'#fff',width:10,alpha:a,blur:4});D.acc.forEach(q=>SP.push({k:'c',q:P(q[0],q[1]),r:70,a}));
      const b=win(t,w('s5','công'),en('s5')+.1,.3,.4); if(b>0){const L=[P(...D.walk[2]),P(...D.walk[4])];vc.save();vc.globalAlpha=b;vc.strokeStyle='#7CF29A';vc.lineWidth=10;vc.lineCap='round';vc.shadowColor='#7CF29A';vc.shadowBlur=20;vc.beginPath();vc.moveTo(...L[0]);vc.lineTo(...L[1]);vc.stroke();vc.restore();}}}
   // neighbours rings
   {const a=win(t,st('s6')+.6,en('s6')+.1,.4,.4); if(a>0){[['crowne','phía'],['tia','tia'],['furama','furama'],['hyatt','hyatt'],['marriott','marriott'],['sheraton','sheraton']].forEach(([k,kw])=>{const tt=w('s6',kw,0);const b=a*ease((t-tt)/.4);if(b>0)ring(D.poi[k],26,'#F6C34A',b);});ring(D.poi.site,30,'#7CF29A',a);}}
@@ -283,21 +284,21 @@ add('<div class="stamp" style="font-size:54px">BỎ HOANG 15 NĂM</div>',{left:'
 add('<div class="gold" style="font-size:76px">SẮP THÀNH<br>CÔNG VIÊN BIỂN</div>',{left:'50%',top:'1210px',transform:X,width:'1040px'},w('s0','sắp'),en('s0'));
 // s1
 title('HÒN NGỌC Á CHÂU','Khu du lịch ven biển · ~12 ha',st('s1'),en('s1'));
-geo([16.0218,108.2597],'<div class="tag" style="font-size:32px;background:linear-gradient(180deg,#FF9B6E,#E5653F);color:#fff;text-align:center;line-height:1.25">Dự án ~12 ha<br><span style="font-size:24px">thửa đất 17,7 ha</span></div>',st('s1')+1.4,en('s1'),0,0);
+geo([16.0218,108.2597],'<div class="tag" style="font-size:32px;background:linear-gradient(180deg,#FF9B6E,#E5653F);color:#fff;text-align:center;line-height:1.25">Dự án ~12 ha<br><span style="font-size:24px">thửa đất 17,7 ha</span></div>',st('s1')+1.4,w('s1','nhưng')-.2,0,0);
 add('<div class="big2"><div class="bc" style="border-color:#6FE3FF;width:470px"><div class="k" style="color:#9FEFFF">MẶT TIỀN 1</div><div class="v" style="color:#9FEFFF;font-size:46px">Giáp biển</div></div><div class="bc" style="border-color:#F6C34A;width:470px"><div class="k" style="color:#FFD45A">MẶT TIỀN 2</div><div class="v" style="color:#FFD45A;font-size:46px">Đường Trường Sa</div></div></div>',{left:'50%',top:'1290px',transform:X},w('s1','một'),w('s1','được')-.1,'pop');
 press('hnac15','Tuổi Trẻ · 15/1/2025',w('s1','được')-.1,en('s1'),1150,440,'50%',-2);
 src('Tuổi Trẻ 15/1/2025 & 14/7/2025 · ranh thửa: tờ 85 thửa 1, bản đồ QH SDĐ 2030',st('s1')+.4,en('s1'));
 // s2
 title('THÁNG 7/2025','Thu hồi phần phía Nam',st('s2'),en('s2'));
-geo([16.01985,108.26035],'<div class="tag" style="font-size:36px;background:linear-gradient(180deg,#9DF5B5,#3FBF6A);color:#06240f">≈ 2,45 ha · rộng 90 m</div>',w('s2','một')+1.2,en('s2'),0,-10);
-press('hnac14','Tuổi Trẻ · 14/7/2025',w('s2','chạy')-.2,en('s2'),1120,420,'50%',2);
+geo([16.01985,108.26035],'<div class="tag" style="font-size:36px;background:linear-gradient(180deg,#9DF5B5,#3FBF6A);color:#06240f">≈ 2,45 ha · rộng 90 m</div>',w('s2','một')+1.0,w('s2','chạy')-.2,0,-10);
+press('hnac14','Tuổi Trẻ · 14/7/2025',w('s2','đà')-.1,w('s2','một')-.1,1120,420,'50%',2);
 src('Tuổi Trẻ 14/7/2025 · dải 90 m vẽ minh họa theo mô tả báo chí',st('s2')+.4,en('s2'));
 // s3
 title('THÁNG 7/2026','Phê duyệt dự án công viên',st('s3'),w('s3','bên')-.1);
 big('47 TỶ','Vốn đầu tư · thực hiện đến 2027',w('s3','vốn')+.3,w('s3','bên')-.1,1250,120);
-{const items=[['Bãi đỗ xe','bãi'],['Đường đi bộ','đường'],['Sân chơi trẻ em','sân'],['Quảng trường biển','quảng'],['Nhà vệ sinh','nhà'],['Khu tắm nước ngọt','khu']];
- const e=add(`<div class="grid6">${items.map(x=>`<div class="g6">${x[0]}</div>`).join('')}</div>`,{left:'50%',top:'1260px',transform:X},w('s3','bên')-.1,en('s3'),'fade');stag(e,'.g6',items.map(x=>w('s3',x[1],x[1]==='đường'?0:0)));}
-src('Thể thao & Văn hóa 6/7/2026 (QĐ 2958/QĐ-UBND) · Tuổi Trẻ 8/7/2025',st('s3')+.4,en('s3'));
+{const items=[['P','Bãi đỗ xe','bãi','#F6C34A'],['2','Đường đi bộ','đường','#6FE3FF'],['5','Sân chơi trẻ em','sân','#FF8A5B'],['7','Quảng trường biển','quảng','#7CF29A'],['6','Nhà vệ sinh','nhà','#FFFFFF'],['+','Khu tắm nước ngọt','khu','#9FEFFF']];
+ const e=add(`<div class="col1">${items.map(x=>`<div class="g6" style="border-color:${x[3]}"><b style="background:${x[3]}">${x[0]}</b>${x[1]}</div>`).join('')}<div class="g6" style="border-color:#F6C34A;font-size:26px;background:rgba(246,195,74,.18)">24.488 m² · ~89 × 272 m</div></div>`,{left:'600px',top:'430px'},w('s3','bên')-.1,en('s3'),'fade');stag(e,'.g6',[...items.map(x=>w('s3',x[2])),w('s3','bên')+.3]);}
+src('Thể thao & Văn hóa 6/7/2026 (QĐ 2958/QĐ-UBND) · bản vẽ phương án điều chỉnh QH 1/500',st('s3')+.4,en('s3'));
 // s4
 title('SUN SAPHIA RESIDENCE','Ngay bên kia đường',st('s4'),en('s4'));
 add('<div class="chip" style="font-size:36px">🚶 ~550 m · khoảng 7 phút đi bộ</div>'.replace('🚶 ',''),{left:'50%',top:'440px',transform:X},w('s4','năm'),en('s4'),'pop');
@@ -306,6 +307,7 @@ src('Lô đất: tờ 95 thửa 6 (QH SDĐ 2030) · khoảng cách đo trên ả
 title('LỐI XUỐNG BIỂN','Chuyện cả thành phố quan tâm',st('s5'),en('s5'));
 press('loi5','Tuổi Trẻ · 14/7/2025',w('s5','đến')-.1,w('s5','công')-.2,1150,440,'50%',-2);
 geo(D.acc[1],'<div class="chip" style="font-size:24px;border-color:#6FE3FF">Lối xuống biển Sơn Thủy (đã có)</div>',w('s5','công'),en('s5'),-60,70);
+geo(D.song[1],'<div class="chip" style="font-size:24px;border-color:#6FE3FF">Lối xuống biển The Song (đã thi công)</div>',w('s5','công')+.3,en('s5'),-40,64);
 geo(D.walk[4],'<div class="chip" style="font-size:26px;border-color:#7CF29A">Lối ra biển qua công viên</div>',w('s5','công'),en('s5'),-40,-80);
 add('<div class="tag" style="font-size:38px;background:linear-gradient(180deg,#9DF5B5,#3FBF6A);color:#06240f">+1 cửa ra biển công cộng</div>',{left:'50%',top:'1300px',transform:X},w('s5','công')+.3,en('s5'),'pop');
 src('Tuổi Trẻ 14/7/2025',st('s5')+.4,en('s5'));
@@ -322,9 +324,9 @@ src('Vị trí: OpenStreetMap · khoảng cách đường chim bay, ước tính
 // s7
 title('RESORT VS CÔNG VIÊN','Ai được ra biển?',st('s7'),en('s7'));
 add('<div class="cols"><div class="col" style="border-color:#FF8A5B"><h3 style="color:#FFB08F">Bãi trước resort</h3><div>Chủ yếu phục vụ khách lưu trú</div></div><div class="col" style="border-color:#7CF29A"><h3 style="color:#9DF5B5">Công viên công cộng</h3><div>Ai cũng ra biển được</div></div></div>',{left:'50%',top:'1270px',transform:X},w('s7','có'),en('s7'),'pop');
-geo([16.0272,108.2598],'<div class="chip" style="font-size:24px;border-color:#FF8A5B">Bãi trước Crowne Plaza</div>',w('s7','có')+.2,en('s7'),-200,0);
-geo([16.0127,108.2652],'<div class="chip" style="font-size:24px;border-color:#FF8A5B">Bãi trước Hyatt Regency</div>',w('s7','có')+.4,en('s7'),-210,0);
-geo(D.parkbeach[0],'<div class="chip" style="font-size:24px;border-color:#7CF29A">Công viên → biển</div>',w('s7','còn'),en('s7'),-190,0);
+geo([16.0272,108.2598],'<div class="chip" style="font-size:24px;border-color:#FF8A5B">Bãi trước Crowne Plaza</div>',w('s7','có')+.2,w('s7','trước')-.3,-200,0);
+geo([16.0127,108.2652],'<div class="chip" style="font-size:24px;border-color:#FF8A5B">Bãi trước Hyatt Regency</div>',w('s7','có')+.4,w('s7','trước')-.3,-210,0);
+geo(D.parkbeach[0],'<div class="chip" style="font-size:24px;border-color:#7CF29A">Công viên → biển</div>',w('s7','còn'),w('s7','trước')-.3,-190,0);
 src('Minh họa · vùng bãi biển vẽ tượng trưng',st('s7')+.4,en('s7'));
 // s8
 add('<div class="stamp" style="font-size:60px;border-color:#F6C34A;color:#F6C34A">PHẦN CÒN LẠI: ?</div>',{left:'50%',top:'1290px',transform:X},st('s8')+.3,w('s8','nhưng')-.2,'pop');
@@ -337,9 +339,13 @@ const chunks=D.caps;
 const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const FLY=window.FLY, flyImg={};
 const PH=[
- {s:'park/plan',m:'fit',t0:w('s3','bên')-0.3,t1:en('s3')+0.1,lab:'Phối cảnh minh họa · tài liệu chủ đầu tư Sun Saphia'},
- {s:'park/poster',m:'poster',t0:w('s8','nhưng')-0.3,t1:TOTAL+1,lab:'Phối cảnh & chương trình bán hàng · chủ đầu tư Sun Saphia'},
- {s:'park/venbien',m:'band',t0:w('s7','họ')-0.3,t1:w('s7','có')-0.1,lab:'Phối cảnh biển Sơn Thủy · tài liệu chủ đầu tư'}];
+ {s:'park/loc_qh',m:'card',box:[155,420,770,1042],t0:w('s2','chạy')-0.2,t1:en('s2')+0.1,lab:'Vị trí quy hoạch công viên (X) · hồ sơ điều chỉnh QH',marks:[[0.562,0.509,'#FF3FD0',w('s2','chạy')+0.4]]},
+ {s:'park/plan_qh',m:'card',box:[40,420,510,1040],t0:w('s3','bên')-0.3,t1:en('s3')+0.1,lab:'Phương án điều chỉnh QH 1/500 · công viên công cộng',marks:[[0.31,0.88,'#F6C34A',w('s3','bãi')],[0.735,0.88,'#F6C34A',w('s3','bãi')],[0.46,0.75,'#6FE3FF',w('s3','đường')],[0.35,0.54,'#FF8A5B',w('s3','sân')],[0.51,0.135,'#7CF29A',w('s3','quảng')],[0.735,0.67,'#FFFFFF',w('s3','nhà')]]},
+ {s:'park/d_aerial',m:'card',box:[40,430,1000,534],t0:w('s1','nhưng')-0.2,t1:en('s1')+0.1,lab:'Hiện trạng khu đất Hòn Ngọc Á Châu · ảnh báo Tuổi Trẻ (tài liệu CĐT)'},
+ {s:'park/d_accph',m:'card',box:[140,440,800,524],t0:w('s5','đến')-0.2,t1:w('s5','công')-0.05,lab:'Lối xuống biển công cộng ven biển · tài liệu CĐT'},
+ {s:'park/d_chuoi',m:'fit',t0:w('s7','trước')-0.3,t1:w('s7','ai')-0.05,lab:'Phối cảnh công viên bãi tắm đối diện dự án · tài liệu CĐT (minh họa)'},
+ {s:'park/render1',m:'fit',t0:w('s7','ai')-0.05,t1:en('s7')+0.1,lab:'Phối cảnh công viên · hồ sơ quy hoạch'},
+ {s:'park/poster',m:'poster',t0:w('s8','nhưng')-0.3,t1:TOTAL+1,lab:'Phối cảnh & chương trình bán hàng · chủ đầu tư Sun Saphia'}];
 PH.forEach(p=>{const im=new Image();im.src='img/'+p.s+(p.m==='poster'?'.png':'.jpg');p.im=im;p.ok=new Promise(r=>{im.onload=()=>r(1);im.onerror=()=>r(0)});});
 const phLab=document.createElement('div');phLab.className='chip';phLab.style.cssText='position:absolute;left:28px;font-size:22px;padding:6px 14px;border-width:1px;opacity:0';
 function cover(ctx,im,x,y,W,H,z,px,py){const s=Math.max(W/im.naturalWidth,H/im.naturalHeight)*z;const w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.drawImage(im,x+(W-w)/2+px*(w-W)/2,y+(H-h)/2+py*(h-H)/2,w,h);}
@@ -349,6 +355,10 @@ function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)co
   else if(p.m==='fit'){mc.filter='blur(30px) brightness(.35)';cover(mc,p.im,-60,-60,1200,2040,1.0,0,0);mc.filter='none';
     const Y=420,Hh=820;mc.fillStyle='#fff';mc.fillRect(20,Y,1040,Hh);const s=Math.min(1020/p.im.naturalWidth,800/p.im.naturalHeight)*(1+0.03*u);const iw=p.im.naturalWidth*s,ih=p.im.naturalHeight*s;mc.save();mc.beginPath();mc.rect(20,Y,1040,Hh);mc.clip();mc.drawImage(p.im,540-iw/2,Y+Hh/2-ih/2,iw,ih);mc.restore();
     const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}
+  else if(p.m==='card'){mc.filter='blur(34px) brightness(.4)';cover(mc,p.im,-80,-80,1240,2080,1.0,0,0);mc.filter='none';
+    const [bx,by,bw,bh]=p.box;mc.save();mc.shadowColor='rgba(0,0,0,.6)';mc.shadowBlur=36;mc.fillStyle='#fff';mc.fillRect(bx-6,by-6,bw+12,bh+12);mc.restore();
+    const sc=Math.min(bw/p.im.naturalWidth,bh/p.im.naturalHeight),iw=p.im.naturalWidth*sc,ih=p.im.naturalHeight*sc,ix=bx+(bw-iw)/2,iy=by+(bh-ih)/2;mc.drawImage(p.im,ix,iy,iw,ih);
+    (p.marks||[]).forEach(([fx,fy,col,tm])=>{const k=Math.max(0,Math.min(1,(t-tm)/.35));if(k<=0)return;const x=ix+fx*iw,y=iy+fy*ih,r=34+4*Math.sin(t*6);mc.save();mc.globalAlpha*=k;mc.strokeStyle=col;mc.lineWidth=6;mc.shadowColor='#000';mc.shadowBlur=10;mc.beginPath();mc.arc(x,y,r,0,7);mc.stroke();mc.globalAlpha*=.25;mc.fillStyle=col;mc.fill();mc.restore();});}
   else if(p.m==='poster'){mc.filter='blur(34px) brightness(.45)';cover(mc,p.im,-80,-80,1240,2080,1.0,0,0);mc.filter='none';
     const Wd=900*(1+0.025*u),Hd=Wd*p.im.naturalHeight/p.im.naturalWidth,x=540-Wd/2,y=780-Hd/2;mc.save();mc.shadowColor='rgba(0,0,0,.6)';mc.shadowBlur=40;mc.fillStyle='#fff';mc.fillRect(540-454,780-Hd/2-4,908,Hd+8);mc.restore();
     mc.save();mc.beginPath();mc.rect(540-450,780-Hd/2,900,Hd);mc.clip();mc.drawImage(p.im,x,y,Wd,Hd);mc.restore();}
@@ -365,7 +375,7 @@ function drawPhotos(t){let A=0,top=null;for(const p of PH){if(t<p.t0||t>=p.t1)co
     const Y=420,Hh=820;mc.save();mc.beginPath();mc.rect(0,Y,1080,Hh);mc.clip();cover(mc,p.im,0,Y,1080,Hh,1.02+0.08*u,-0.3+0.6*u,0);mc.restore();
     const g=mc.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(246,195,74,0)');g.addColorStop(.5,'rgba(246,195,74,.95)');g.addColorStop(1,'rgba(246,195,74,0)');mc.fillStyle=g;mc.fillRect(0,Y-3,1080,3);mc.fillRect(0,Y+Hh,1080,3);}
   mc.restore();if(a>A){A=a;top=p;}}
-  if(top){phLab.textContent=top.lab;phLab.style.top=(top.m==='full'?1180:top.m==='poster'?1310:1185)+'px';phLab.style.opacity=A;}else phLab.style.opacity=0;return A;}
+  if(top){phLab.textContent=top.lab;phLab.style.top=(top.m==='full'?1180:top.m==='poster'?1310:top.m==='card'?(top.box[1]+top.box[3]+14):1185)+'px';phLab.style.opacity=A;}else phLab.style.opacity=0;return A;}
 function flyAt(t){let seg=null;for(const f of FLY){if(t>=f.t0&&t<f.t1)seg=f;} if(!seg)return null;
   const prevAdj=FLY.some(f=>f!==seg&&f.t1>=seg.t0-0.01&&f.t0<seg.t0), nextAdj=FLY.some(f=>f!==seg&&f.t0<=seg.t1+0.01&&f.t0>seg.t0);
   let a=1; if(!prevAdj)a=Math.min(a,(t-seg.t0)/0.3); if(!nextAdj)a=Math.min(a,(seg.t1-t)/0.3);
