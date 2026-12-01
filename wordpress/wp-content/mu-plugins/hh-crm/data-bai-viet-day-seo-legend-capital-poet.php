@@ -7,18 +7,19 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 	/* ================= 1. The Legend – Tiến độ (22/11) ================= */
 	$posts[] = array(
 		'slug'     => 'tien-do-the-legend-da-nang-cat-noc-ban-giao',
-		'title'    => 'Tiến độ The Legend Đà Nẵng: từ khởi công 2/2025 đến cất nóc và bàn giao 2028',
-		'excerpt'  => 'Tiến độ The Legend Đà Nẵng qua từng mốc: khởi công 28/2/2025, thi công 3 tầng hầm, cất nóc dự kiến 31/12/2026, bàn giao dự kiến 31/3/2028 – và mỗi mốc gắn với đợt thanh toán nào.',
+		'title'    => 'Tiến độ The Legend Đà Nẵng 12/2026: thân tháp vượt tầng 11, cất nóc và bàn giao 2028',
+		'excerpt'  => 'Tiến độ The Legend Đà Nẵng mới nhất 1/12/2026: kết cấu thân đã lên trên tầng 11 (ảnh flycam thực tế). Các mốc: khởi công 28/2/2025, xong 3 tầng hầm, cất nóc dự kiến 31/12/2026, bàn giao dự kiến 31/3/2028 – và mỗi mốc gắn với đợt thanh toán nào.',
 		'keyword'  => 'tiến độ The Legend Đà Nẵng',
 		'keywords_extra' => array( 'tiến độ The Legend City', 'The Legend bao giờ bàn giao', 'The Legend cất nóc' ),
 		'project'  => 'the-legend-da-nang',
 		'schedule' => '2026-11-22 15:30',
+		'rev'      => 2, // 1/12/2026: ảnh flycam mới, kết cấu thân trên tầng 11.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'The Legend Đà Nẵng', 'Tiến độ', 'Sơn Trà' ),
-		'image'    => 'plugin:img/the-legend/the-legend-da-nang-tien-do-6-2025-flycam-cong-truong.jpg',
-		'image_alt' => 'Tiến độ The Legend Đà Nẵng – công trường tháng 6/2025, phía xa là cầu Rồng (ảnh thực tế)',
+		'image'    => 'plugin:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-cau-rong-song-han.jpg',
+		'image_alt' => 'Tiến độ The Legend Đà Nẵng 12/2026 – kết cấu thân đã lên trên tầng 11, bên cầu Rồng và sông Hàn (ảnh flycam thực tế)',
 		'content'  => <<<'HTML'
-<p><strong>Tiến độ The Legend Đà Nẵng</strong> là câu hỏi đầu tiên của nhiều người mua căn hộ ngay chân cầu Rồng: dự án khởi công ngày 28/2/2025, đang trong giai đoạn thi công phần thân, chính sách bán hàng ghi mốc cất nóc dự kiến 31/12/2026 và bàn giao căn hộ dự kiến 31/3/2028. Bài viết tổng hợp các mốc đã đi qua, các mốc sắp tới và cách mỗi mốc tiến độ gắn với dòng tiền thanh toán.</p>
+<p><strong>Tiến độ The Legend Đà Nẵng</strong> là câu hỏi đầu tiên của nhiều người mua căn hộ ngay chân cầu Rồng: dự án khởi công ngày 28/2/2025, đến ngày 1/12/2026 kết cấu thân đã lên trên tầng 11 (ảnh flycam thực tế), chính sách bán hàng ghi mốc cất nóc dự kiến 31/12/2026 và bàn giao căn hộ dự kiến 31/3/2028. Bài viết tổng hợp các mốc đã đi qua, các mốc sắp tới và cách mỗi mốc tiến độ gắn với dòng tiền thanh toán.</p>
 <!--hh-featured-->
 <h2>Các mốc tiến độ The Legend Đà Nẵng</h2>
 <p>Bảng dưới tổng hợp theo hồ sơ pháp lý, chính sách bán hàng của chủ đầu tư (ban hành 17/7/2025) và các bài báo cập nhật công trường. Mốc tương lai là <em>dự kiến</em>, mốc chính thức theo hợp đồng mua bán từng căn.</p>
@@ -31,6 +32,7 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 <tr><td>Tháng 6/2025</td><td>Thi công tầng hầm</td><td>Có ảnh thực tế công trường</td></tr>
 <tr><td>Tháng 10/2025</td><td>Hoàn thành khoảng 70% dầm, sàn, cột, vách hầm B2; đào hầm B3</td><td>Theo cập nhật công trường</td></tr>
 <tr><td>Khoảng 1/2026</td><td>800 căn hộ đủ điều kiện bán</td><td>Thông báo của Sở Xây dựng</td></tr>
+<tr><td>1/12/2026</td><td>Kết cấu thân đã lên trên tầng 11</td><td>Ảnh flycam thực tế</td></tr>
 <tr><td>31/12/2026</td><td>Cất nóc</td><td>Dự kiến theo chính sách bán hàng</td></tr>
 <tr><td>Quý IV/2027</td><td>Hoàn thành công trình</td><td>Dự kiến</td></tr>
 <tr><td>31/3/2028</td><td>Bàn giao căn hộ</td><td>Dự kiến</td></tr>
@@ -41,8 +43,15 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 <p>Khu đất 11.487 m² có 4 mặt tiền Võ Văn Kiệt – Ngô Quyền – Mai Hắc Đế – Lý Nam Đế, nên phần ngầm 3 tầng hầm là hạng mục tốn thời gian nhất. Ảnh tháng 6/2025 cho thấy công trường đã đổ bê tông, dựng cẩu, tường vây chạy dọc mặt đường. Đến tháng 10/2025, phần dầm, sàn, cột, vách hầm B2 đạt khoảng 70% và bắt đầu đào hầm B3.</p>
 <p>Báo <a href="https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm">Dân trí</a> (11/2025) và <a href="https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html">Báo Đầu tư</a> cũng có bài cập nhật việc chủ đầu tư đẩy nhanh tiến độ thi công. Với một dự án ven sông, xong phần ngầm là đã qua giai đoạn rủi ro kỹ thuật lớn nhất.</p>
 <!--hh-img:img/the-legend/the-legend-da-nang-tien-do-6-2025-thi-cong-tang-ham.jpg|Thi công tầng hầm – tiến độ The Legend Đà Nẵng tháng 6/2025, mặt tiền Võ Văn Kiệt (ảnh thực tế)-->
+<h2>Tiến độ The Legend Đà Nẵng tháng 12/2026: thân tháp vượt tầng 11</h2>
+<p>Bộ ảnh flycam chụp công trường ngày 1/12/2026 cho thấy phần thân đã lên cao: lưới che xanh bọc kín thân công trình, các mốc số tầng 6, 8, 11 sơn trên lưới, phía trên là sàn đang thi công và các cẩu tháp vẫn hoạt động. Tính theo số tầng đánh dấu trên lưới che, kết cấu thân đã lên trên tầng 11.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-cau-rong-song-han.jpg|Tiến độ The Legend Đà Nẵng 12/2026: kết cấu thân đã lên trên tầng 11, ngay chân cầu Rồng và sông Hàn (ảnh flycam thực tế)-->
+<p>Góc nhìn từ phía Võ Văn Kiệt cho thấy rõ vị trí 4 mặt tiền: một bên là trục đường lên cầu Rồng, bên kia là khu dân cư An Hải. Khối công trình mặt tiền đã định hình chiều cao khối đế, phần tháp đang tiếp tục lên tầng.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-mat-tien-vo-van-kiet.jpg|Tiến độ The Legend 12/2026 – khối công trình mặt tiền Võ Văn Kiệt, hướng cầu Rồng (ảnh flycam thực tế)-->
+<p>Ảnh thứ ba nhìn qua sông Hàn về trung tâm Hải Châu, đúng hướng view mà các căn phía sông của tháp căn hộ sẽ có sau khi hoàn thiện. So với ảnh tầng hầm tháng 6/2025 ở trên, tiến độ The Legend Đà Nẵng đã chuyển hẳn sang giai đoạn thi công phần thân.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-nhin-ve-hai-chau.jpg|Công trường The Legend bên cầu Rồng, nhìn qua sông Hàn về trung tâm Hải Châu – ảnh tháng 12/2026-->
 <h2>Tiến độ The Legend Đà Nẵng sắp tới: cất nóc dự kiến cuối 2026</h2>
-<p>Tháp căn hộ cao 29 tầng, tháp khách sạn 25 tầng. Chính sách bán hàng đặt mốc cất nóc dự kiến ngày 31/12/2026 – tức chỉ còn khoảng hơn một tháng tính từ thời điểm viết bài. Đây là mốc người mua nên theo dõi sát nhất trong tiến độ The Legend Đà Nẵng vì nó kích hoạt một đợt thanh toán. Hoàng Hiệp sẽ cập nhật ảnh công trường mới khi có; anh/chị cần ảnh tiến độ The Legend Đà Nẵng mới nhất có thể nhắn trực tiếp.</p>
+<p>Tháp căn hộ cao 29 tầng, tháp khách sạn 25 tầng. Chính sách bán hàng đặt mốc cất nóc dự kiến ngày 31/12/2026. Với thân tháp mới ở khoảng trên tầng 11 vào đầu tháng 12/2026, người mua nên hỏi chủ đầu tư lịch cất nóc cập nhật, vì đây là mốc kích hoạt một đợt thanh toán; mốc chính thức luôn theo thông báo của chủ đầu tư và hợp đồng. Hoàng Hiệp sẽ cập nhật ảnh công trường khi có; anh/chị cần ảnh tiến độ The Legend Đà Nẵng mới nhất có thể nhắn trực tiếp.</p>
 <h2>Tiến độ The Legend Đà Nẵng gắn với lịch thanh toán</h2>
 <p>Lịch thanh toán theo tiến độ của chủ đầu tư được chia thành các đợt rõ ràng. Phần lớn tiền đóng trước khi cất nóc, phần còn lại dồn vào lúc nhận nhà và nhận sổ:</p>
 <table>
@@ -62,22 +71,23 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 <h2>Cuối tiến độ The Legend Đà Nẵng: nhận gì khi nhận nhà</h2>
 <p>Căn hộ bàn giao hoàn thiện cao cấp, tích hợp smarthome: sàn gỗ kỹ thuật sồi châu Âu, gạch nhập khẩu Florim / Porcelanosa, điều hòa Multi Daikin hoặc Mitsubishi, bếp từ và máy rửa bát Teka/Smeg, thiết bị vệ sinh Bagnodesign/Axent, khóa thông minh. Chủ đầu tư miễn phí quản lý vận hành 24 tháng từ khi nhận nhà. Chi tiết loại căn xem bài <a href="/mat-bang-can-ho-the-legend-da-nang/">mặt bằng The Legend Đà Nẵng</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
-<p>Theo dõi tiến độ The Legend Đà Nẵng, Hiệp thấy dự án đã qua phần khó nhất là 3 tầng hầm sát sông Hàn, hồ sơ pháp lý đủ (đủ điều kiện huy động vốn 3/2025, 800 căn đủ điều kiện bán đầu 2026 – xem bài <a href="/phap-ly-the-legend-da-nang-so-huu-lau-dai/">pháp lý The Legend</a>). Mốc cần kiểm chứng tiếp là cất nóc cuối 2026: nếu đạt, khả năng bàn giao đầu 2028 khá rõ.</p>
+<p>Theo dõi tiến độ The Legend Đà Nẵng, Hiệp thấy dự án đã qua phần khó nhất là 3 tầng hầm sát sông Hàn, hồ sơ pháp lý đủ (đủ điều kiện huy động vốn 3/2025, 800 căn đủ điều kiện bán đầu 2026 – xem bài <a href="/phap-ly-the-legend-da-nang-so-huu-lau-dai/">pháp lý The Legend</a>). Nhìn ảnh 1/12/2026, Hiệp thấy công trường vẫn chạy đều với nhiều cẩu tháp; mốc cần theo dõi tiếp là lịch cất nóc chính thức của chủ đầu tư so với mốc 31/12/2026 trong chính sách.</p>
 <p>Với người mua để ở, chọn thanh toán bám theo tiến độ The Legend Đà Nẵng giúp "trả theo công trình", không ôm vốn quá sớm. Với người muốn tối ưu giá, phương án thanh toán sớm 95% có chiết khấu đến 12% (chính sách 17/7/2025, áp dụng đến khi có chính sách thay thế) – xem bài <a href="/gia-the-legend-da-nang-bao-nhieu/">giá The Legend bao nhiêu</a>.</p>
 <p>Cần ảnh công trường mới, lịch thanh toán và phiếu tính giá từng căn <a href="/du-an/the-legend-da-nang/">The Legend Đà Nẵng</a>, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
-<p class="src">Nguồn: chính sách bán hàng chủ đầu tư ban hành 17/7/2025; Công văn 674/SXD-QLN của Sở Xây dựng Đà Nẵng; <a href="https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm">Dân trí</a>; <a href="https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html">Báo Đầu tư</a>. Ảnh công trường thực tế 6/2025; mốc tương lai là dự kiến, cập nhật 11/2026.</p>
+<p class="src">Nguồn: chính sách bán hàng chủ đầu tư ban hành 17/7/2025; Công văn 674/SXD-QLN của Sở Xây dựng Đà Nẵng; <a href="https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm">Dân trí</a>; <a href="https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html">Báo Đầu tư</a>. Ảnh công trường thực tế 6/2025 và flycam 1/12/2026; mốc tương lai là dự kiến, cập nhật 12/2026.</p>
 HTML
 		,
 		'seo'      => array(
-			'seo_title' => 'Tiến độ The Legend Đà Nẵng 2026: cất nóc, bàn giao 2028',
-			'desc'      => 'Tiến độ The Legend Đà Nẵng: khởi công 28/2/2025, xong phần hầm, cất nóc dự kiến 31/12/2026, bàn giao dự kiến 31/3/2028 – lịch thanh toán theo từng mốc.',
+			'seo_title' => 'Tiến độ The Legend Đà Nẵng 12/2026: thân tháp vượt tầng 11',
+			'desc'      => 'Tiến độ The Legend Đà Nẵng 1/12/2026: thân tháp đã lên trên tầng 11 (ảnh flycam). Cất nóc dự kiến 31/12/2026, bàn giao dự kiến 31/3/2028.',
 			'points'    => array(
-				'Tiến độ The Legend Đà Nẵng: khởi công 28/2/2025; tháng 10/2025 xong khoảng 70% kết cấu hầm B2, đào hầm B3',
+				'Tiến độ The Legend Đà Nẵng 1/12/2026: kết cấu thân đã lên trên tầng 11 (ảnh flycam thực tế)',
+				'Khởi công 28/2/2025; tháng 10/2025 xong khoảng 70% kết cấu hầm B2, đào hầm B3',
 				'Cất nóc dự kiến 31/12/2026, hoàn thành quý IV/2027, bàn giao dự kiến 31/3/2028',
 				'Thanh toán theo tiến độ: 5% khi cất nóc, 25% khi nhận nhà, 5% khi nhận sổ',
 			),
 			'faq'       => array(
-				array( 'Tiến độ The Legend Đà Nẵng hiện đến đâu?', 'Dự án khởi công 28/2/2025, đã qua phần 3 tầng hầm (tháng 10/2025 đạt khoảng 70% kết cấu hầm B2, đào hầm B3) và đang thi công phần thân; cất nóc dự kiến 31/12/2026.' ),
+				array( 'Tiến độ The Legend Đà Nẵng hiện đến đâu?', 'Theo ảnh flycam ngày 1/12/2026, kết cấu thân đã lên trên tầng 11. Dự án khởi công 28/2/2025, đã xong phần 3 tầng hầm; cất nóc dự kiến 31/12/2026 theo chính sách bán hàng.' ),
 				array( 'The Legend bao giờ bàn giao?', 'Theo tiến độ The Legend Đà Nẵng trong chính sách bán hàng, bàn giao căn hộ dự kiến ngày 31/3/2028; công trình dự kiến hoàn thành quý IV/2027. Mốc chính thức ghi trong hợp đồng mua bán.' ),
 				array( 'Tiến độ The Legend Đà Nẵng ảnh hưởng thế nào tới thanh toán?', 'Khi cất nóc khách đóng 5%, khi nhận nhà đóng 25% cộng kinh phí bảo trì, khi nhận sổ đóng 5% cuối.' ),
 				array( 'Xem ảnh tiến độ The Legend mới nhất ở đâu?', 'Nhắn Hoàng Hiệp – 0904 567 009 (gọi/Zalo) để nhận ảnh công trường mới nhất và lịch thanh toán từng căn.' ),
