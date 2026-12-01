@@ -1,0 +1,85 @@
+{
+ "tag": "KINH NGHIỆM · CHO THUÊ CĂN HỘ",
+ "title": "CASAMIA BALANCA",
+ "sub": "Mỗi % hoa hồng kênh đặt phòng đều đáng tiền",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "15–18%",
+   "Booking.com"
+  ],
+  [
+   "12–20%",
+   "Agoda"
+  ],
+  [
+   "3%",
+   "Airbnb chia phí"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Tổng hợp từ các trang quản lý khách sạn 2026 · Ảnh thực tế ven biển",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Phí kênh đặt phòng",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "BOOKING · AGODA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "và Airbnb",
+     "script"
+    ]
+   ],
+   "dx": 300
+  }
+ ]
+}
