@@ -2160,6 +2160,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ FPT City Đà Nẵng', 'giá thuê FPT Plaza 3', 'thuê căn hộ Ngũ Hành Sơn' ),
 		'project'        => 'fpt-plaza-3',
 		'schedule'       => '2026-11-28 17:45',
+		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'FPT City', 'Ngũ Hành Sơn', 'FPT Plaza' ),
 		'image'          => 'plugin:img/fpt-plaza-3/fpt-plaza-3-flycam-cac-toa-fpt-plaza.jpg',
@@ -2190,14 +2191,14 @@ HTML
 </table>
 <p>Nếu cần căn 1PN giá mềm, FPT Plaza 3 có nhiều lựa chọn nhất vì cơ cấu căn đa dạng (1PN, 1PN+1, 2PN+1, 3PN+1). Muốn căn đã ở ổn định, nội thất sẵn, FPT Plaza 1 và 2 thường có nhiều căn hơn.</p>
 <!--hh-img:img/fpt-plaza-3/fpt-plaza-3-flycam-quang-truong-fpt-city.jpg|Quảng trường trung tâm FPT City cạnh FPT Plaza 3 – không gian đi bộ, sinh hoạt cho cư dân thuê căn hộ-->
-<h2>Ở FPT City tiện những gì?</h2>
+<h2>Thuê căn hộ FPT Plaza: ở FPT City tiện những gì?</h2>
 <ul>
 <li><strong>Trường học:</strong> hệ thống trường FPT từ mầm non đến đại học ngay trong khu – thuận cho gia đình có con và người làm việc tại trường.</li>
 <li><strong>Đi lại:</strong> trục Lê Văn Hiến, Trường Sa nối trung tâm và Hội An; khoảng 10 phút tới sân bay; bãi tắm Tân Trà khoảng 800 m từ FPT Plaza 3.</li>
 <li><strong>Không gian xanh:</strong> công viên, quảng trường, đường dạo ven sông Cổ Cò; khu BBQ, sân thể thao.</li>
 <li><strong>Tiện ích tòa:</strong> bể bơi trong nhà, gym, sân chơi trẻ em, shophouse khối đế; hầm xe ô tô, xe máy.</li>
 </ul>
-<h2>Ngoài tiền nhà cần tính thêm gì?</h2>
+<h2>Thuê căn hộ FPT Plaza: ngoài tiền nhà cần tính thêm gì?</h2>
 <ul>
 <li><strong>Phí quản lý:</strong> FPT Plaza 3 dự kiến 13.000 đồng/m²/tháng (chưa VAT) – hỏi rõ bên nào trả, thường chủ nhà chịu khi thuê dài hạn.</li>
 <li><strong>Điện, nước, internet:</strong> tính theo đồng hồ riêng từng căn.</li>
@@ -2214,7 +2215,8 @@ HTML
 </ul>
 <h2>Cần thuê căn hộ FPT Plaza?</h2>
 <p>Hiệp đang nhận căn cho thuê ở cả ba tòa FPT Plaza từ chủ nhà. Anh chị nhắn ngân sách, số phòng ngủ và ngày dọn vào, Hiệp gửi danh sách căn phù hợp kèm ảnh thật, hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/fpt-plaza-3/#giao-dich">mục Thuê · Mua bán FPT Plaza 3</a>. Chủ nhà muốn gửi cho thuê cũng liên hệ cùng số.</p>
-<p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
+<p>Khu FPT City vẫn đang mở rộng: báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a> đã đưa tin khởi công tòa chung cư FPT Plaza 4, nghĩa là nguồn căn để thuê căn hộ FPT Plaza sẽ còn tăng trong vài năm tới.</p>
+<p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a>; thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
 HTML
 		,
 		'seo'            => array(
@@ -2233,7 +2235,7 @@ HTML
 			),
 		),
 		'sources'        => array(
-			'https://thuecanho123.com/cho-thue-can-ho-chung-cu-fpt-plaza.html',
+			'https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm',
 			'https://hiephoangmt.com/du-an/fpt-plaza-3/',
 		),
 	);
@@ -2246,6 +2248,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
+		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2275,7 +2278,7 @@ HTML
 <li><strong>Khách thuê ngắn hạn vài tháng:</strong> công tác, dự án – hỏi Hiệp căn nhận thuê theo quý.</li>
 </ul>
 <!--hh-img:img/sun-ponte/sun-ponte-ve-dem-phao-hoa.jpg|Sun Ponte về đêm mùa pháo hoa – lợi thế view sông Hàn khi thuê căn hộ (phối cảnh chủ đầu tư)-->
-<h2>Tiện ích khi ở Sun Ponte</h2>
+<h2>Tiện ích khi thuê căn hộ Sun Ponte</h2>
 <ul>
 <li>Hồ bơi vô cực nhìn toàn cảnh thành phố, bể jacuzzi, phòng gym – yoga, spa, xông hơi.</li>
 <li>Kids club, khu thể thao, BBQ ngoài trời; công viên ven sông, đường chạy bộ.</li>
@@ -2292,7 +2295,8 @@ HTML
 <p>So sánh thêm giá thuê các dự án ven sông Hàn khác trong bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a>.</p>
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
-<p class="src">Nguồn: bảng căn cho thuê Sun Ponte Residence tháng 11/2026 do Hoàng Hiệp tổng hợp (khoảng 40 căn, full nội thất); thông tin dự án theo chủ đầu tư Sun Group. Giá tham khảo, không ghi mã căn.</p>
+<p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
+<p class="src">Nguồn: bảng căn cho thuê Sun Ponte Residence tháng 11/2026 do Hoàng Hiệp tổng hợp (khoảng 40 căn, full nội thất); <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a>; thông tin dự án theo chủ đầu tư Sun Group. Giá tham khảo, không ghi mã căn.</p>
 HTML
 		,
 		'seo'            => array(
@@ -2312,6 +2316,7 @@ HTML
 		),
 		'sources'        => array(
 			'https://hiephoangmt.com/du-an/sun-ponte-residence/',
+			'https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html',
 		),
 	);
 
@@ -2323,6 +2328,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Masteri Đà Nẵng', 'thuê căn hộ Hải Châu view sông', 'giá thuê Masteri Đà Nẵng' ),
 		'project'        => 'masteri-da-nang',
 		'schedule'       => '2026-11-29 10:15',
+		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Masteri Rivera Danang', 'Hải Châu', 'Sông Cẩm Lệ' ),
 		'image'          => 'plugin:img/masteri-rivera-danang/masteri-rivera-danang-phoi-canh-tren-cao-song-cam-le.jpg',
@@ -2341,17 +2347,18 @@ HTML
 </tbody>
 </table>
 <p>Đây là <strong>mức ước tính theo khu vực</strong>, chưa phải giá giao dịch thực tế vì dự án mới bàn giao. Giá thật sẽ phụ thuộc mức nội thất chủ nhà làm, tầng, hướng nhìn sông và thời điểm. Những tháng đầu thường có nhiều căn ra cùng lúc, người thuê sớm có lợi thế chọn căn và thương lượng.</p>
-<!--hh-img:img/masteri-rivera-danang/masteri-rivera-danang-le-ban-giao-29-11-2026.jpg|Masteri Rivera Danang tổ chức lễ bàn giao căn hộ ngày 29/11/2026 – mốc mở nguồn căn cho thuê (ảnh chủ đầu tư)-->
-<h2>Vị trí: ở trung tâm Hải Châu, nhìn sông</h2>
+<p>Dự án đã <a href="https://cafef.vn/masterise-homes-chinh-thuc-cat-noc-du-an-masteri-rivera-danang-188251202103820178.chn">cất nóc từ tháng 12/2025</a> theo CafeF, nên khi bàn giao, người thuê căn hộ Masteri Rivera Danang nhận căn trong tòa nhà đã hoàn thiện phần kết cấu từ khá sớm.</p>
+<!--hh-img:img/masteri-rivera-danang/masteri-rivera-danang-le-ban-giao-29-11-2026.jpg|Thuê căn hộ Masteri Rivera Danang: lễ bàn giao căn hộ ngày 29/11/2026 – mốc mở nguồn căn cho thuê (ảnh chủ đầu tư)-->
+<h2>Thuê căn hộ Masteri Rivera Danang: vị trí trung tâm Hải Châu, nhìn sông</h2>
 <ul>
 <li>Khoảng 1 phút tới Lotte Mart; 5 phút tới Asia Park, Cung thể thao Tiên Sơn, Quảng trường 2/9.</li>
 <li>Khoảng 10 phút ra biển Mỹ Khê, cầu Rồng, Vinmec; 15 phút tới sân bay, chợ Hàn, chợ Cồn (theo chủ đầu tư).</li>
 <li>3 mặt tiền Quy Mỹ – Trần Đăng Ninh – Nguyễn Lộ Trạch, khu dân cư hiện hữu, trường học, chợ có sẵn.</li>
 </ul>
-<h2>31 tiện ích nội khu</h2>
+<h2>Tiện ích khi thuê căn hộ Masteri Rivera Danang: 31 hạng mục nội khu</h2>
 <p>Tầng 4 là "công viên trên cao" với bể bơi resort, bể bơi trẻ em, sân pickleball, vườn BBQ, vườn yoga; trong nhà có gym – yoga, không gian làm việc chung (business hub), khu vui chơi trẻ em; tầng 1 – 3 là khối đế thương mại. Với người thuê làm việc từ xa hoặc gia đình có con nhỏ, đây là điểm cộng lớn so với nhiều tòa căn hộ cũ ở Hải Châu.</p>
 <!--hh-img:img/masteri-rivera-danang/masteri-rivera-danang-ho-boi-resort-huong-song.jpg|Hồ bơi resort hướng sông của Masteri Rivera Danang (phối cảnh chủ đầu tư)-->
-<h2>Thuê căn mới bàn giao: cần lưu ý gì?</h2>
+<h2>Thuê căn hộ Masteri Rivera Danang mới bàn giao: cần lưu ý gì?</h2>
 <ul>
 <li><strong>Hỏi rõ tình trạng nội thất:</strong> căn bàn giao có hoàn thiện cơ bản; nội thất rời (giường, sofa, máy giặt…) do chủ nhà bổ sung – ghi danh sách vào hợp đồng.</li>
 <li><strong>Thời gian hoàn thiện:</strong> nhiều căn cần 1 – 2 tháng làm nội thất; nếu cần dọn vào ngay, nên chọn căn chủ nhà đã làm xong.</li>
@@ -2359,16 +2366,16 @@ HTML
 <li><strong>Tạm trú:</strong> chủ nhà cần hỗ trợ đăng ký tạm trú hoặc khai báo lưu trú với khách nước ngoài.</li>
 </ul>
 <p>Muốn so sánh với các khu khác, xem <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a> và <a href="/thue-can-ho-sun-ponte-residence/">giá thuê căn hộ Sun Ponte</a>.</p>
-<h2>Muốn thuê sớm căn Masteri?</h2>
+<h2>Muốn thuê căn hộ Masteri Rivera Danang sớm?</h2>
 <p>Hiệp đang ghi danh khách thuê và nhận căn từ chủ nhà Masteri Rivera Danang. Anh chị nhắn loại căn, ngân sách và tháng muốn dọn vào, Hiệp báo ngay khi có căn phù hợp: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/masteri-da-nang/#giao-dich">mục Thuê · Mua bán Masteri</a>. Chủ nhà vừa nhận căn muốn cho thuê, Hiệp hỗ trợ định giá và tìm khách.</p>
 <p class="src">Nguồn: thông tin dự án và lễ bàn giao 29/11/2026 theo chủ đầu tư Masterise Homes; giá thuê ước tính theo mặt bằng khu vực và tin cho thuê công khai, chưa phải giá giao dịch thực tế.</p>
 HTML
 		,
 		'seo'            => array(
-			'seo_title' => 'Thuê căn hộ Masteri Rivera Danang: giá dự kiến, bàn giao',
+			'seo_title' => 'Thuê căn hộ Masteri Rivera Danang 2026: giá thuê dự kiến',
 			'desc'      => 'Thuê căn hộ Masteri Rivera Danang (50 Quy Mỹ, Hải Châu) bàn giao từ 29/11/2026: giá thuê ước tính 1PN+ 18 – 25 triệu, 2PN 20 – 25 triệu/tháng, 31 tiện ích.',
 			'points'    => array(
-				'Masteri Rivera Danang bàn giao căn hộ từ 29/11/2026 – nguồn căn cho thuê đầu tiên sắp ra thị trường',
+				'Thuê căn hộ Masteri Rivera Danang: chủ đầu tư bàn giao từ 29/11/2026 – nguồn căn cho thuê đầu tiên sắp ra thị trường',
 				'Giá thuê ước tính: 1PN+ khoảng 18 – 25 triệu, 2PN khoảng 20 – 25 triệu/tháng (chưa phải giá giao dịch)',
 				'2 tháp 39 tầng, gần 1.200 căn, 31 tiện ích nội khu, nhìn sông Cẩm Lệ, trung tâm Hải Châu',
 			),
@@ -2376,12 +2383,12 @@ HTML
 				array( 'Khi nào thuê được căn hộ Masteri Rivera Danang?', 'Chủ đầu tư bàn giao căn hộ từ 29/11/2026. Sau khi chủ nhà nhận căn và làm nội thất, căn cho thuê sẽ ra dần trong các tháng tiếp theo.' ),
 				array( 'Thuê căn hộ Masteri Rivera Danang giá bao nhiêu?', 'Ước tính theo khu vực: 1PN+ khoảng 18 – 25 triệu/tháng, 2PN khoảng 20 – 25 triệu/tháng. Giá thực tế tùy nội thất, tầng và hướng.' ),
 				array( 'Masteri Rivera Danang có những tiện ích gì?', 'Dự án có 31 tiện ích nội khu: bể bơi resort, sân pickleball, vườn BBQ, vườn yoga, gym – yoga, không gian làm việc chung, khu vui chơi trẻ em và khối đế thương mại.' ),
-				array( 'Làm sao để thuê sớm căn Masteri?', 'Liên hệ Hoàng Hiệp – 0904 567 009 để ghi danh nhu cầu; Hiệp báo khi có căn phù hợp từ chủ nhà.' ),
+				array( 'Làm sao để thuê căn hộ Masteri Rivera Danang sớm?', 'Muốn thuê căn hộ Masteri Rivera Danang sớm, liên hệ Hoàng Hiệp – 0904 567 009 để ghi danh nhu cầu; Hiệp báo khi có căn phù hợp từ chủ nhà.' ),
 			),
 		),
 		'sources'        => array(
-			'https://masterisehomes.com/masteri-rivera-danang/',
-			'https://batdongsan.com.vn/cho-thue-can-ho-chung-cu-masteri-rivera-danang',
+			'https://cafef.vn/masterise-homes-chinh-thuc-cat-noc-du-an-masteri-rivera-danang-188251202103820178.chn',
+			'https://cafef.vn/masterise-homes-cong-bo-masteri-rivera-danang-du-an-dau-tien-tai-da-nang-188250521110118437.chn',
 		),
 	);
 
@@ -2394,6 +2401,7 @@ HTML
 		'keywords_extra' => array( 'Modern Asian Luxury', 'thiết kế studio 30m2 cho thuê', 'nội thất căn hộ nghỉ dưỡng Đà Nẵng' ),
 		'project'        => 'sun-saphia-residence',
 		'schedule'       => '2026-11-28 20:15',
+		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Tin dự án',
 		'tags'           => array( 'Sun Saphia Residence', 'Nội thất', 'Studio', 'Cho thuê' ),
 		'image'          => 'plugin:img/sun-saphia/noi-that/sun-saphia-studio-modern-asian-luxury-giuong-tivi.jpg',
@@ -2402,7 +2410,7 @@ HTML
 <p><strong>Nội thất studio Sun Saphia</strong> theo phong cách <strong>Modern Asian Luxury</strong> – sang trọng đương đại pha nét ấm áp Á Đông – đang được nhiều chủ căn quan tâm khi chuẩn bị làm nội thất để ở hoặc cho thuê nghỉ dưỡng. Đây là một ý tưởng thiết kế cho căn studio khoảng 30 m² của Sun Saphia Residence: gỗ tự nhiên, gam be – kem, điểm nhấn xanh navy và các chi tiết vải dệt.</p>
 <!--hh-featured-->
 <p>Sun Saphia Residence có 513 căn studio trong tổng số 782 căn, trần cao 3,5 m, <strong>bàn giao hoàn thiện cơ bản</strong> – nghĩa là chủ căn tự chọn phong cách nội thất. Bài dưới đây phân tích ý tưởng Modern Asian Luxury qua từng góc của căn: khu ngủ, vách tivi, bếp, tủ áo và góc cửa sổ.</p>
-<h2>Modern Asian Luxury là gì?</h2>
+<h2>Nội thất studio Sun Saphia kiểu Modern Asian Luxury là gì?</h2>
 <p>Phong cách lấy nền hiện đại, tối giản (đường nét gọn, ít đồ rời) rồi thêm chất liệu và họa tiết Á Đông: gỗ sáng màu, vải dệt thô, mây tre, họa tiết hình học. Mục tiêu là không gian <strong>tinh tế, có gu nhưng không phô trương</strong> – hợp với căn hộ nghỉ dưỡng ven biển, nơi khách thuê cần cảm giác thư thái hơn là xa hoa.</p>
 <table>
 <thead><tr><th>Thành phần</th><th>Gợi ý trong ý tưởng</th></tr></thead>
@@ -2413,22 +2421,23 @@ HTML
 <tr><td>Họa tiết</td><td>Tranh treo đầu giường họa tiết Á Đông, thảm vân sóng, gối thổ cẩm</td></tr>
 </tbody>
 </table>
-<h2>Khu ngủ và vách tivi: một mặt tường làm hai việc</h2>
+<h2>Nội thất studio Sun Saphia: khu ngủ và vách tivi chung một mặt tường</h2>
 <p>Trong căn 30 m², giường và tivi thường đối diện nhau. Ý tưởng dùng một mảng vách bọc vải xám xanh làm nền tivi, kết hợp hộc gỗ trang trí và bàn tròn nhỏ – vừa là kệ, vừa là bàn làm việc nhanh. Trần thạch cao có hắt đèn giúp căn trông cao và mềm hơn, tận dụng lợi thế trần 3,5 m.</p>
 <!--hh-img:img/sun-saphia/noi-that/sun-saphia-studio-modern-asian-luxury-phong-ngu.jpg|Đầu giường gỗ, tranh họa tiết Á Đông, đèn ngủ đôi – nội thất studio Sun Saphia phong cách Modern Asian Luxury (phối cảnh ý tưởng)-->
-<h2>Bếp và tủ áo: gọn một mặt tường</h2>
+<h2>Bếp và tủ áo trong nội thất studio Sun Saphia</h2>
 <p>Bếp chữ I với tủ dưới gỗ sáng, tủ trên xanh navy, mặt đá và gạch ốp thẻ dọc màu kem; tủ lạnh âm vào hốc tủ để không lấn diện tích. Ngay cạnh là tủ áo cửa kẻ caro xanh – trắng, tay nắm gỗ tròn – một chi tiết vải dệt "Á Đông" làm căn khác hẳn kiểu căn cho thuê đại trà.</p>
 <!--hh-img:img/sun-saphia/noi-that/sun-saphia-studio-modern-asian-luxury-bep-tu-ao.jpg|Bếp chữ I tủ trên xanh navy, tủ dưới gỗ sáng, tủ áo cửa kẻ caro – ý tưởng nội thất studio Sun Saphia (phối cảnh ý tưởng)-->
-<h2>Góc cửa sổ: để view biển và thành phố làm chủ</h2>
+<h2>Góc cửa sổ: để view biển dẫn dắt nội thất studio Sun Saphia</h2>
 <p>Ý tưởng giữ khu cửa sổ thoáng, chỉ đặt ghế dài hoặc đệm ngồi, rèm hai lớp màu kem. Studio Sun Saphia có nhiều hướng nhìn (biển, cánh bên, phía sau nhìn thành phố – sân bay), nên khoảng trống cạnh cửa sổ là "điểm bán" khi chụp ảnh cho thuê.</p>
 <!--hh-img:img/sun-saphia/noi-that/sun-saphia-studio-modern-asian-luxury-cua-so-view.jpg|Góc cửa sổ studio với giường, vách tivi bọc vải và rèm hai lớp – phong cách Modern Asian Luxury (phối cảnh ý tưởng)-->
-<h2>Nhận định của Hoàng Hiệp: có nên chọn phong cách này để cho thuê?</h2>
+<h2>Nhận định của Hoàng Hiệp: có nên làm nội thất studio Sun Saphia kiểu này để cho thuê?</h2>
 <ul>
 <li><strong>Hợp cho thuê nghỉ dưỡng:</strong> khách du lịch, nhất là khách Hàn Quốc, Nhật, khách gia đình, thích không gian ấm, sạch, có chi tiết riêng để chụp ảnh – dễ nổi bật trên Booking, Airbnb.</li>
 <li><strong>Chi phí:</strong> vách vải, hộc gỗ, tủ áo cửa vải là hạng mục làm riêng nên cao hơn gói nội thất phổ thông; tham khảo các gói 80 – 300 triệu trong bài <a href="/noi-that-studio-sun-saphia-residence-30m2/">làm nội thất studio 30 m² hết bao nhiêu</a>.</li>
 <li><strong>Bền và dễ vệ sinh:</strong> căn cho thuê ngắn ngày nên chọn vải bọc chống bám bẩn, gỗ công nghiệp phủ chống ẩm (căn ven biển), tránh quá nhiều đồ trang trí rời dễ hỏng, thất lạc.</li>
 <li><strong>Đúng tiêu chuẩn tòa nhà:</strong> phần thay đổi trần, điện, nước cần theo quy định của ban quản lý; nên chốt bản vẽ trước khi nhận bàn giao.</li>
 </ul>
+<p>Nếu làm nội thất studio Sun Saphia để cho thuê ngắn ngày, lưu ý thêm quy định mới: theo <a href="https://vnexpress.net/cho-thue-can-ho-ngan-ngay-trong-chung-cu-phai-dang-ky-hoat-dong-5062683.html">VnExpress</a>, cho thuê căn hộ ngắn ngày trong chung cư phải đăng ký hoạt động, nên tính khoản này vào kế hoạch trước khi trang trí.</p>
 <p>Xem thêm: <a href="/studio-hay-1pn-sun-saphia-residence/">studio hay 1PN+ Sun Saphia Residence</a> và <a href="/dau-tu-sun-saphia-residence-cho-thue-dong-tien/">3 kịch bản dòng tiền cho thuê studio</a>.</p>
 <h2>Cần tư vấn chọn căn và nội thất Sun Saphia?</h2>
 <p>Hiệp hỗ trợ chọn căn theo hướng nhìn, tính chi phí nội thất vào dòng tiền và kết nối đơn vị thi công: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc xem <a href="/du-an/sun-saphia-residence/">trang dự án Sun Saphia Residence</a>.</p>
@@ -2436,7 +2445,7 @@ HTML
 HTML
 		,
 		'seo'            => array(
-			'seo_title' => 'Nội thất studio Sun Saphia phong cách Modern Asian Luxury',
+			'seo_title' => 'Nội thất studio Sun Saphia 30 m² kiểu Modern Asian Luxury',
 			'desc'      => 'Ý tưởng nội thất studio Sun Saphia Residence 30 m² phong cách Modern Asian Luxury: gỗ tự nhiên, be – kem, xanh navy, vải dệt – để ở hay cho thuê nghỉ dưỡng.',
 			'points'    => array(
 				'Nội thất studio Sun Saphia phong cách Modern Asian Luxury: gỗ tự nhiên, gam be – kem, điểm nhấn xanh navy, vải dệt',
@@ -2445,11 +2454,12 @@ HTML
 			),
 			'faq'       => array(
 				array( 'Studio Sun Saphia Residence bàn giao nội thất gì?', 'Sun Saphia Residence bàn giao hoàn thiện cơ bản; nội thất rời và các hạng mục trang trí như trong ý tưởng Modern Asian Luxury do chủ căn tự làm.' ),
-				array( 'Phong cách Modern Asian Luxury có hợp căn cho thuê không?', 'Hợp với cho thuê nghỉ dưỡng vì không gian ấm, có chi tiết riêng để chụp ảnh; nên chọn vật liệu chống ẩm, dễ vệ sinh cho căn ven biển.' ),
+				array( 'Nội thất studio Sun Saphia kiểu Modern Asian Luxury có hợp cho thuê không?', 'Nội thất studio Sun Saphia theo phong cách này hợp với cho thuê nghỉ dưỡng vì không gian ấm, có chi tiết riêng để chụp ảnh; nên chọn vật liệu chống ẩm, dễ vệ sinh cho căn ven biển.' ),
 				array( 'Làm nội thất studio Sun Saphia hết bao nhiêu tiền?', 'Tùy mức đầu tư; tham khảo các gói khoảng 80 – 300 triệu cho studio 30 m² trong bài phân tích chi phí nội thất của Hoàng Hiệp. Thiết kế riêng như vách vải, tủ áo cửa vải thường ở mức cao hơn gói phổ thông.' ),
 			),
 		),
 		'sources'        => array(
+			'https://vnexpress.net/cho-thue-can-ho-ngan-ngay-trong-chung-cu-phai-dang-ky-hoat-dong-5062683.html',
 			'https://hiephoangmt.com/du-an/sun-saphia-residence/',
 		),
 	);
@@ -2463,6 +2473,7 @@ HTML
 		'keywords_extra' => array( 'đầu tư bất động sản Đà Nẵng 10 năm tới', 'thị trường bất động sản Đà Nẵng sau hợp nhất', 'Đà Nẵng trung tâm tài chính quốc tế' ),
 		'project'        => 'sun-saphia-residence',
 		'schedule'       => '2026-11-28 16:30',
+		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Thị trường', 'Đầu tư', 'Quy hoạch', 'Đà Nẵng' ),
 		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',
@@ -2470,7 +2481,7 @@ HTML
 		'content'        => <<<HTML
 <p>Nếu phải chọn một địa phương có tiềm năng phát triển mạnh về kinh tế và bất động sản trong 10 năm tới, Hiệp nghiêng về <strong>Đà Nẵng</strong>. Đánh giá <strong>triển vọng bất động sản Đà Nẵng</strong> ở đây không dựa vào vẻ đẹp thành phố biển, sức hút du lịch hay kỳ vọng tăng giá, mà dựa vào sự thay đổi trong cấu trúc kinh tế, quy mô dân số, không gian đô thị và vị thế của Đà Nẵng trên bản đồ kinh tế Việt Nam.</p>
 <!--hh-featured-->
-<p>Có ít nhất 8 luận điểm cho nhận định này.</p>
+<p>Có ít nhất 8 luận điểm cho triển vọng bất động sản Đà Nẵng như vậy.</p>
 <h2>1. Nhiều ngành kinh tế cùng hội tụ, không phụ thuộc một động lực</h2>
 <p>Đây là yếu tố quan trọng nhất. Thị trường bất động sản muốn bền vững cần nhiều nguồn tạo ra thu nhập, việc làm và nhu cầu sử dụng thực tế. Đà Nẵng đang có cơ hội hội tụ đồng thời:</p>
 <ul>
@@ -2481,6 +2492,7 @@ HTML
 <li><strong>Công nghiệp và sản xuất:</strong> không gian công nghiệp rộng từ Quảng Nam cũ; Chu Lai – Núi Thành với nền tảng cơ khí, ô tô, công nghiệp hỗ trợ, logistics là sự kế thừa năng lực có sẵn.</li>
 </ul>
 <p>Các ngành này bổ trợ nhau: du lịch tạo nhu cầu lưu trú, công nghiệp tạo việc làm và dân cư, logistics thúc đẩy thương mại, tài chính hút vốn và chuyên gia. Thị trường bất động sản vì thế có <strong>nhiều chân đế</strong>, ít phụ thuộc một nguồn cầu.</p>
+<p>Đó là nền móng đầu tiên cho triển vọng bất động sản Đà Nẵng: nhiều nguồn thu nhập thì nhu cầu nhà ở, văn phòng, lưu trú cùng tăng, không lệ thuộc một ngành.</p>
 <h2>2. Dân số có thể tăng mạnh nhờ mở rộng không gian và làn sóng di dân</h2>
 <p>Sau hợp nhất với Quảng Nam, Đà Nẵng không còn là đô thị nhỏ về địa lý và dân số. Một thành phố nhiều việc làm, môi trường sống tốt, hạ tầng hoàn thiện dần sẽ thu hút:</p>
 <ul>
@@ -2492,6 +2504,7 @@ HTML
 </ul>
 <p>Bất động sản không chỉ tăng nhờ dòng tiền đầu cơ. <strong>Dân số thực tăng</strong> mới tạo nhu cầu thực về nhà ở, căn hộ, trường học, bệnh viện, mặt bằng kinh doanh và dịch vụ cho thuê.</p>
 <!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Trung tâm Đà Nẵng hai bờ sông Hàn – khu vực đô thị lõi, tài chính, thương mại-->
+<p>Với triển vọng bất động sản Đà Nẵng, dân số thực là biến số quan trọng nhất cần theo dõi, vì nó quyết định nhu cầu thuê và mua để ở.</p>
 <h2>3. Hạ tầng giao thông và các cực đô thị mới</h2>
 <p>Sau hợp nhất, Đà Nẵng có điều kiện tổ chức lại không gian phát triển trên quy mô rộng hơn, hình thành các cực với chức năng khác nhau:</p>
 <table>
@@ -2504,15 +2517,20 @@ HTML
 </tbody>
 </table>
 <p>Khi các cực được nối bằng giao thông đồng bộ, bất động sản không còn bó hẹp trong trung tâm cũ. Cảng Liên Chiểu, đường sắt, các tuyến liên vùng, hạ tầng sân bay và trục giao thông chiến lược sẽ tái định hình giá trị đất – lịch sử đô thị cho thấy khu vực hưởng lợi từ hạ tầng thường hình thành <strong>mặt bằng giá mới</strong>. Xem thêm <a href="/bat-dong-san-lien-chieu-cang-lien-chieu/">bất động sản Liên Chiểu và cảng Liên Chiểu</a>.</p>
+<p>Hạ tầng nối các cực vì vậy mở rộng bản đồ triển vọng bất động sản Đà Nẵng ra ngoài trung tâm cũ, tới các khu đô thị mới phía Bắc, phía Nam và phía Tây.</p>
 <h2>4. Chất lượng sống thu hút dòng người có tài sản</h2>
 <p>Biển, núi, sông, khí hậu ven biển và khoảng cách thuận tiện giữa các khu chức năng giúp Đà Nẵng đáp ứng cùng lúc nhu cầu sống, làm việc, kinh doanh và nghỉ dưỡng. Khi nhiều đô thị lớn chịu áp lực mật độ, giao thông, ô nhiễm và chi phí sinh hoạt, thành phố sống tốt sẽ ngày càng hút tầng lớp trung lưu, thượng lưu. Xu hướng làm việc từ xa, kinh doanh độc lập tạo thêm nhóm khách mua <strong>căn nhà thứ hai</strong>, bất động sản nghỉ dưỡng, căn hộ cho thuê và tài sản tích lũy dài hạn.</p>
 <!--hh-img:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg|Bờ biển Mỹ Khê – trục Võ Nguyên Giáp: lợi thế chất lượng sống hiếm đô thị lớn nào có-->
+<p>Chất lượng sống cũng là lý do triển vọng bất động sản Đà Nẵng không chỉ đến từ người địa phương mà còn từ người ở xa chọn nơi sống thứ hai.</p>
 <h2>5. Giáo dục, y tế, dịch vụ chất lượng cao lớn lên theo quy mô đô thị</h2>
 <p>Một trung tâm kinh tế lớn cần trường học, bệnh viện, đại học, trung tâm nghiên cứu. Đà Nẵng có Đại học Đà Nẵng, các cơ sở đào tạo ở khu vực Quảng Nam và định hướng y tế chất lượng cao. Khi dân số, lực lượng lao động tăng, các ngành này mở rộng theo – tạo nhu cầu bất động sản ổn định hơn: nhà ở, căn hộ cho thuê, nhà phố thương mại, lưu trú cho chuyên gia.</p>
+<p>Khi trường học, bệnh viện tốt hơn, triển vọng bất động sản Đà Nẵng mở rộng sang nhóm gia đình trẻ cần định cư lâu dài.</p>
 <h2>6. Ngành kinh tế mới: công nghệ, bán dẫn, AI, đổi mới sáng tạo</h2>
 <p>Đà Nẵng định hướng phát triển công nghệ thông tin, vi mạch bán dẫn, trí tuệ nhân tạo và công nghiệp công nghệ cao. Đây là những ngành tạo lao động chất lượng cao, thu nhập tốt, kéo theo nhu cầu văn phòng hiện đại, căn hộ chất lượng cao, không gian nghiên cứu, trung tâm dữ liệu. Nếu thành công, thành phố sẽ có một tầng lớp cư dân mới với khả năng chi trả tốt hơn – nâng chất lượng cầu của thị trường.</p>
+<p>Nhóm việc làm công nghệ thu nhập cao là phần cầu mới cho triển vọng bất động sản Đà Nẵng ở phân khúc căn hộ cho thuê và nhà ở chất lượng.</p>
 <h2>7. Dòng vốn có thêm lý do dịch chuyển về Đà Nẵng</h2>
 <p>Không chỉ nhà đầu tư bất động sản, mà cả doanh nghiệp sản xuất, nhà đầu tư hạ tầng, tổ chức tài chính, doanh nghiệp logistics, tập đoàn du lịch và dịch vụ quốc tế. Đà Nẵng có thể trở thành điểm nối dòng vốn trong nước với hoạt động kinh doanh quốc tế ở miền Trung. Vốn doanh nghiệp tăng thì nhu cầu thuê đất công nghiệp, kho bãi, văn phòng, nhà ở, mặt bằng thương mại tăng – thị trường phát triển <strong>theo chiều sâu</strong>, không chỉ tăng giá nhờ kỳ vọng quy hoạch.</p>
+<p>Dòng vốn đi trước, nhu cầu mặt bằng và nhà ở đi sau – đó là cách triển vọng bất động sản Đà Nẵng chuyển từ kỳ vọng thành giao dịch thực.</p>
 <h2>8. Một chu kỳ phát triển đô thị hoàn toàn mới</h2>
 <p>Những thị trường bất động sản bứt phá thường gắn với thay đổi lớn về vị thế kinh tế, quy hoạch, hạ tầng và dân số. Đà Nẵng đang có nhiều điều kiện cùng lúc:</p>
 <ul>
@@ -2522,34 +2540,40 @@ HTML
 <li>Nền tảng công nghiệp, sản xuất từ Quảng Nam cũ.</li>
 <li>Du lịch quốc tế, hệ sinh thái dịch vụ, công nghệ cao, giáo dục, y tế.</li>
 </ul>
-<p><a href="/quy-hoach-chung-da-nang-2050/">Quy hoạch chung thành phố đến năm 2050</a> đặt mục tiêu rất lớn về dân số, kinh tế và không gian đô thị – một định hướng dài hạn, không phải câu chuyện vài năm.</p>
-<h2>Góc nhìn nhà đầu tư: thị trường mạnh nhưng phân hóa mạnh</h2>
+<p><a href="/quy-hoach-chung-da-nang-2050/">Quy hoạch chung thành phố đến năm 2050</a> đặt mục tiêu rất lớn về dân số, kinh tế và không gian đô thị – một định hướng dài hạn cho triển vọng bất động sản Đà Nẵng, không phải câu chuyện vài năm.</p>
+<p>Đặt cạnh các bước đã triển khai như <a href="https://tuoitre.vn/ra-mat-trung-tam-tai-chinh-quoc-te-viet-nam-tai-da-nang-20260109161629181.htm">ra mắt Trung tâm tài chính quốc tế Việt Nam tại Đà Nẵng</a> (Tuổi Trẻ) hay <a href="https://tuoitre.vn/lo-dien-nha-dau-tu-rot-3525-ti-dong-vao-khu-thuong-mai-tu-do-da-nang-100261019115924845.htm">nhà đầu tư rót vốn vào khu thương mại tự do</a>, triển vọng bất động sản Đà Nẵng có cơ sở là việc đã làm, không chỉ là định hướng.</p>
+<h2>Triển vọng bất động sản Đà Nẵng: mạnh nhưng phân hóa</h2>
 <p>Trong 10 năm tới, Hiệp cho rằng Đà Nẵng có cơ hội trở thành một trong những thị trường bất động sản phát triển mạnh nhất Việt Nam. Nhưng <strong>không phải bất động sản nào ở Đà Nẵng cũng tăng giá</strong>: thị trường càng phát triển thì phân hóa giữa khu vực, loại hình và chất lượng sản phẩm càng lớn. Hiệp đặc biệt quan tâm 3 nhóm:</p>
 <ol>
 <li><strong>Bất động sản phục vụ ở thực</strong> tại khu vực dân số và việc làm tăng nhanh – căn hộ trung tâm đã bàn giao như <a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a>, <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>, hay khu đô thị công nghệ như <a href="/du-an/fpt-plaza-3/">FPT Plaza 3</a> (FPT City).</li>
 <li><strong>Bất động sản thương mại, khách sạn, căn hộ dịch vụ</strong> ở khu có hoạt động kinh doanh và du lịch thực chất – dải biển Mỹ Khê – Sơn Thủy – Non Nước, như <a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a>.</li>
 <li><strong>Bất động sản gắn với cực công nghiệp, logistics, hạ tầng giao thông</strong> – phía Bắc quanh cảng Liên Chiểu và phía Nam Chu Lai – Núi Thành.</li>
 </ol>
+<p>Tóm lại, triển vọng bất động sản Đà Nẵng 10 năm tới là tích cực nhưng không đồng đều giữa các khu vực và loại hình.</p>
 <p>Chọn đúng nhóm, đúng vị trí, đúng sản phẩm quan trọng hơn chọn "đúng thành phố". Cần Hiệp lọc dự án theo mục tiêu ở, cho thuê hay tích lũy dài hạn, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
-<p class="src">Bài nhận định của Hoàng Hiệp (28/11/2026) – quan điểm cá nhân, không phải khuyến nghị đầu tư. Các định hướng quy hoạch, khu thương mại tự do, trung tâm tài chính quốc tế theo văn bản và thông tin công bố của TP Đà Nẵng.</p>
+<p class="src">Bài nhận định về triển vọng bất động sản Đà Nẵng của Hoàng Hiệp (28/11/2026) – quan điểm cá nhân, không phải khuyến nghị đầu tư. Các định hướng quy hoạch, khu thương mại tự do, trung tâm tài chính quốc tế theo văn bản và thông tin công bố của TP Đà Nẵng.</p>
 HTML
 		,
 		'seo'            => array(
 			'seo_title' => 'Triển vọng bất động sản Đà Nẵng 10 năm tới: 8 luận điểm',
-			'desc'      => 'Triển vọng bất động sản Đà Nẵng 10 năm tới: 8 luận điểm – nhiều ngành kinh tế hội tụ, dân số tăng, cực đô thị mới, chất lượng sống – và 3 nhóm tài sản đáng quan tâm.',
+			'desc'      => 'Triển vọng bất động sản Đà Nẵng 10 năm tới: 8 luận điểm – kinh tế đa ngành, dân số tăng, cực đô thị mới, chất lượng sống – và 3 nhóm tài sản đáng chú ý.',
 			'points'    => array(
 				'Triển vọng bất động sản Đà Nẵng đến từ nhiều ngành cùng lúc: du lịch, logistics, khu thương mại tự do, tài chính quốc tế, công nghiệp',
-				'Sau hợp nhất, không gian và dân số mở rộng; các cực đô thị Bắc – Nam – Tây – ven biển được nối bằng hạ tầng',
-				'Thị trường mạnh nhưng phân hóa: ưu tiên nhà ở thực, bất động sản du lịch – dịch vụ thực chất, tài sản gắn công nghiệp – logistics',
+				'Sau hợp nhất, triển vọng bất động sản Đà Nẵng có thêm không gian và dân số; các cực đô thị Bắc – Nam – Tây – ven biển được nối bằng hạ tầng',
+				'Triển vọng bất động sản Đà Nẵng mạnh nhưng phân hóa: ưu tiên nhà ở thực, bất động sản du lịch – dịch vụ thực chất, tài sản gắn công nghiệp – logistics',
 			),
 			'faq'       => array(
 				array( 'Vì sao triển vọng bất động sản Đà Nẵng được đánh giá cao trong 10 năm tới?', 'Vì Đà Nẵng hội tụ nhiều động lực cùng lúc: du lịch quốc tế, logistics và cảng biển, khu thương mại tự do, trung tâm tài chính quốc tế, công nghiệp Chu Lai – Núi Thành, cùng dân số và không gian mở rộng sau hợp nhất.' ),
-				array( 'Có phải bất động sản nào ở Đà Nẵng cũng tăng giá?', 'Không. Thị trường càng phát triển càng phân hóa theo khu vực, loại hình và chất lượng sản phẩm; cần chọn đúng vị trí và sản phẩm có nhu cầu thực.' ),
-				array( 'Nên quan tâm nhóm bất động sản nào ở Đà Nẵng?', 'Hoàng Hiệp quan tâm 3 nhóm: nhà ở thực ở khu dân số, việc làm tăng; bất động sản thương mại, khách sạn, căn hộ dịch vụ ở khu du lịch thực chất; tài sản gắn cực công nghiệp, logistics, hạ tầng.' ),
+				array( 'Có phải bất động sản nào ở Đà Nẵng cũng tăng giá?', 'Không. Triển vọng bất động sản Đà Nẵng tích cực nhưng thị trường càng phát triển càng phân hóa theo khu vực, loại hình và chất lượng sản phẩm; cần chọn đúng vị trí và sản phẩm có nhu cầu thực.' ),
+				array( 'Triển vọng bất động sản Đà Nẵng có rủi ro gì?', 'Rủi ro của triển vọng bất động sản Đà Nẵng nằm ở tiến độ hạ tầng, quy hoạch chậm hơn kỳ vọng và nguồn cung dồn vào một thời điểm; nên ưu tiên dự án pháp lý rõ, vị trí có nhu cầu thực.' ),
+				array( 'Theo dõi gì để đánh giá triển vọng bất động sản Đà Nẵng?', 'Theo dõi tiến độ cảng Liên Chiểu, khu thương mại tự do, trung tâm tài chính quốc tế, các tuyến giao thông liên vùng và số liệu dân số, việc làm hằng năm.' ),
+				array( 'Nên quan tâm nhóm bất động sản nào ở Đà Nẵng?', 'Theo triển vọng bất động sản Đà Nẵng, Hoàng Hiệp quan tâm 3 nhóm: nhà ở thực ở khu dân số, việc làm tăng; bất động sản thương mại, khách sạn, căn hộ dịch vụ ở khu du lịch thực chất; tài sản gắn cực công nghiệp, logistics, hạ tầng.' ),
 			),
 		),
 		'sources'        => array(
 			'https://hiephoangmt.com/quy-hoach-chung-da-nang-2050/',
+			'https://tuoitre.vn/ra-mat-trung-tam-tai-chinh-quoc-te-viet-nam-tai-da-nang-20260109161629181.htm',
+			'https://tuoitre.vn/lo-dien-nha-dau-tu-rot-3525-ti-dong-vao-khu-thuong-mai-tu-do-da-nang-100261019115924845.htm',
 		),
 	);
 

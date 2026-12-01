@@ -542,7 +542,7 @@
             "title": "Làm nội thất studio 30 m² để cho thuê hết bao nhiêu? Gói 80 – 300 triệu và cách tính vào dòng tiền Sun Saphia Residence",
             "publish": "2026-11-11 08:00",
             "file": "bai/noi-that-studio-sun-saphia-residence-30m2.txt",
-            "rev": 3,
+            "rev": 4,
             "old_slug": [
                 "chi-phi-noi-that-studio-30m2-cho-thue-sun-saphia"
             ]
@@ -1534,31 +1534,36 @@
             "slug": "thue-can-ho-fpt-plaza-da-nang",
             "title": "Thuê căn hộ FPT Plaza Đà Nẵng 2026: giá thuê 1PN – 3PN, so sánh FPT Plaza 1, 2, 3 và ai nên thuê",
             "publish": "2026-11-28 17:45",
-            "file": "bai/thue-can-ho-fpt-plaza-da-nang.txt"
+            "file": "bai/thue-can-ho-fpt-plaza-da-nang.txt",
+            "rev": 2
         },
         {
             "slug": "thue-can-ho-sun-ponte-residence",
             "title": "Thuê căn hộ Sun Ponte Residence 2026: giá thuê studio đến 3PN full nội thất bên sông Hàn, cạnh cầu Rồng",
             "publish": "2026-11-29 08:15",
-            "file": "bai/thue-can-ho-sun-ponte-residence.txt"
+            "file": "bai/thue-can-ho-sun-ponte-residence.txt",
+            "rev": 2
         },
         {
             "slug": "thue-can-ho-masteri-rivera-danang",
             "title": "Thuê căn hộ Masteri Rivera Danang: bàn giao từ 29/11/2026, giá thuê dự kiến và những điều người thuê đầu tiên cần biết",
             "publish": "2026-11-29 10:15",
-            "file": "bai/thue-can-ho-masteri-rivera-danang.txt"
+            "file": "bai/thue-can-ho-masteri-rivera-danang.txt",
+            "rev": 2
         },
         {
             "slug": "noi-that-studio-sun-saphia-modern-asian-luxury",
             "title": "Nội thất studio Sun Saphia Residence phong cách Modern Asian Luxury: gỗ tự nhiên, be – kem, xanh navy cho căn 30 m²",
             "publish": "2026-11-28 21:45",
-            "file": "bai/noi-that-studio-sun-saphia-modern-asian-luxury.txt"
+            "file": "bai/noi-that-studio-sun-saphia-modern-asian-luxury.txt",
+            "rev": 2
         },
         {
             "slug": "trien-vong-bat-dong-san-da-nang-10-nam-toi",
             "title": "Triển vọng bất động sản Đà Nẵng 10 năm tới: 8 luận điểm để tin đây là thị trường hàng đầu Việt Nam",
             "publish": "2026-11-28 16:30",
-            "file": "bai/trien-vong-bat-dong-san-da-nang-10-nam-toi.txt"
+            "file": "bai/trien-vong-bat-dong-san-da-nang-10-nam-toi.txt",
+            "rev": 2
         },
         {
             "slug": "mua-sun-saphia-residence-dot-mo-ban-dau",

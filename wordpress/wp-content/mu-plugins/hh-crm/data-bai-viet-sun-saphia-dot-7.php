@@ -337,7 +337,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'noi-that-studio-sun-saphia-residence-30m2',
 		'old_slug' => array( 'chi-phi-noi-that-studio-30m2-cho-thue-sun-saphia' ),
-		'rev'      => 3, // 28/11: thêm phối cảnh nội thất ý tưởng Modern Asian Luxury. 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 4, // 1/12: thêm từ khoá ở tiêu đề phụ (đủ mật độ). 28/11: thêm phối cảnh nội thất ý tưởng Modern Asian Luxury. 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
 		'title'    => 'Làm nội thất studio 30 m² để cho thuê hết bao nhiêu? Gói 80 – 300 triệu và cách tính vào dòng tiền Sun Saphia Residence',
 		'excerpt'  => 'Sun Saphia Residence bàn giao hoàn thiện cơ bản, chủ căn tự làm nội thất. Báo giá thị trường 2026 cho studio: gói cơ bản 80 – 130 triệu, tiêu chuẩn 130 – 180 triệu, cao cấp 180 – 300 triệu. Cách khấu hao vào lợi nhuận cho thuê.',
 		'keyword'  => 'nội thất studio Sun Saphia Residence',
@@ -369,7 +369,7 @@ HTML
 <li><strong>Rèm cản sáng, điều hòa, khóa cửa điện tử</strong> – giúp tự nhận phòng, giảm chi phí vận hành.</li>
 <li><strong>Vật liệu chịu ẩm, chịu muối</strong> – căn ven biển, xem bài <a href="/bao-tri-can-ho-ven-bien-hoi-muoi-mua-bao/">hơi muối, mùa mưa bão và bảo trì</a>.</li>
 </ul>
-<h2>Bố trí studio 3,8 × 9 m sao cho gọn?</h2>
+<h2>Bố trí nội thất studio Sun Saphia Residence 3,8 × 9 m sao cho gọn?</h2>
 <p>Căn studio có mặt tiền khoảng 3,8 m, sâu khoảng 9 m – dạng căn hẹp và dài. Với nội thất studio Sun Saphia Residence, Hoàng Hiệp gợi ý chia theo chiều sâu: khu vệ sinh và bếp nhỏ sát cửa vào, khu ngủ ở giữa, khu ngồi – bàn làm việc sát logia để tận dụng ánh sáng và view. Tránh vách ngăn kín giữa các khu vì làm căn tối và chật; nếu cần tách, dùng rèm hoặc kệ thấp. Tủ âm tường dọc một bên giúp có chỗ cất đồ mà không chiếm lối đi.</p>
 <p>Trần cao 3,5 m (sàn – sàn) là lợi thế: có thể làm tủ cao kịch trần, hoặc treo đèn để căn trông rộng hơn. Màu sáng, sàn và vật liệu dễ lau chùi phù hợp căn cho thuê có nhiều lượt khách.</p>
 <h2>Phối cảnh nội thất studio: ý tưởng Modern Asian Luxury</h2>
