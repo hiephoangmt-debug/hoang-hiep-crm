@@ -27,7 +27,7 @@ SITE = {
     "maps2": "https://www.google.com/maps/search/?api=1&query=L%C3%AA+H%E1%BB%AFu+Tr%C3%A1c+%C4%90%C3%A0+N%E1%BA%B5ng",
     "maps": "https://www.google.com/maps/search/?api=1&query=Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai+%C4%90%C3%A0+N%E1%BA%B5ng",
     # Ảnh chính (đã có trên LadiPage, dùng cho ảnh chia sẻ + dữ liệu Google)
-    "image": "https://static.ladipage.net/5f03d62c83e96d333758e1a6/dich-vu-the-tin-dung-da-nang-20250607094115-lh3ye.png",
+    "image": "https://w.ladicdn.com/ladisales/20845/dich-vu-the-tin-dung-da-nang-og-20261201234128522-KMVQ6.jpg",
     "image_alt": "Dịch vụ thẻ tín dụng Đà Nẵng – rút tiền, đáo hạn, mở thẻ nhanh",
 }
 
