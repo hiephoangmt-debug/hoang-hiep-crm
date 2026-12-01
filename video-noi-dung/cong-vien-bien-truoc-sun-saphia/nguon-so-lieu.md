@@ -18,6 +18,12 @@
 - Sơ đồ "Vị trí quy hoạch" (X) trên nền quy hoạch phân khu và 2 phối cảnh quảng trường công viên.
 - Khu biệt thự mái đỏ phía Nam công viên là KDL The Song.
 
+## Ảnh từ tài liệu chủ đầu tư (Drive dự án: "2026.10.23 SLIDE ĐÀO TẠO ĐL.pdf")
+- Trang 25: ảnh hiện trạng khu đất Hòn Ngọc Á Châu (ảnh báo Tuổi Trẻ) – dùng ở cảnh "chỉ có cỏ dại".
+- Trang 46: phối cảnh "Công viên bãi tắm đối diện" trong chuỗi 3 công viên bãi tắm (ảnh minh họa).
+- Trang 47: ảnh lối xuống biển công cộng (Public beach access).
+- Ảnh có chữ HOÀNG HIỆP (mặt bằng tổng thể, phối cảnh ven biển) đã bỏ khỏi bản Collection.
+
 ## Lưu ý về bản đồ
 - Ranh khu Hòn Ngọc Á Châu vẽ theo bản đồ QH SDĐ 2030: **tờ 85 thửa 1, 176.680 m², đất TMD** (ảnh chụp bản đồ do anh Hiệp cung cấp, khớp vào ảnh vệ tinh; diện tích đo lại ~173.950 m²). Báo nêu dự án ~12 ha; thửa đất gồm cả phần bãi cát.
 - Lô Sun Saphia: **tờ 95 thửa 6, 2.399 m², TMD** – lô góc bo tròn nút Nguyễn Đức Thuận – Trường Sa (đo lại ~2.381 m²).
