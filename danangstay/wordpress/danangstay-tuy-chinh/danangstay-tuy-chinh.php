@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.17.4
+ * * Version: 3.17.8
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2859,4 +2859,59 @@ add_filter('wp_mail', function ($a) {
     $a['subject'] = 'Yêu cầu đặt phòng mới từ ' . preg_replace('/^Khách mới DanangStay:\s*/u', '', $strip($a['subject']));
     $a['message'] = "Xin chào,\n\nWebsite DanangStay vừa nhận một yêu cầu mới:\n\n" . $strip($a['message']) . "\n\n--\nDanangStay · danangstay.com.vn";
     return $a;
+});
+
+// ===== 52. Kiểm tra cấu hình gửi mail (chỉ quản trị, không trả mật khẩu) =====
+add_action('rest_api_init', function () {
+    register_rest_route('danangstay/v1', '/mail-check', [
+        'methods' => 'GET',
+        'permission_callback' => function () { return current_user_can('manage_options'); },
+        'callback' => function () {
+            $d = 'danangstay.com.vn';
+            $txt = function ($h) { $r = @dns_get_record($h, DNS_TXT); return $r ? array_map(function ($x) { return $x['txt'] ?? ''; }, $r) : []; };
+            $mx = @dns_get_record($d, DNS_MX) ?: [];
+            $ns = @dns_get_record($d, DNS_NS) ?: [];
+            $a = @dns_get_record($d, DNS_A) ?: [];
+            $dk = [];
+            foreach (['default', 'google', 'mail', 'dkim', 'x', 's1', 'k1'] as $sel) { $t = $txt($sel . '._domainkey.' . $d); if ($t) { $dk[$sel] = $t; } }
+            $smtp = get_option('wp_mail_smtp', []);
+            $mailer = is_array($smtp) ? ($smtp['mail']['mailer'] ?? '') : '';
+            $from = is_array($smtp) ? ($smtp['mail']['from_email'] ?? '') : '';
+            $lead = get_option('dsl_options', get_option('dsl_opts', []));
+            return [
+                'server_ip' => $_SERVER['SERVER_ADDR'] ?? '', 'hostname' => gethostname(),
+                'a' => array_map(function ($x) { return $x['ip']; }, $a),
+                'ns' => array_map(function ($x) { return $x['target']; }, $ns),
+                'mx' => array_map(function ($x) { return $x['pri'] . ' ' . $x['target']; }, $mx),
+                'spf' => array_values(array_filter($txt($d), function ($t) { return stripos($t, 'v=spf1') === 0; })),
+                'dmarc' => $txt('_dmarc.' . $d), 'dkim' => $dk,
+                'wp_mail_smtp_mailer' => $mailer, 'wp_mail_smtp_from' => $from,
+                'sendmail_path' => ini_get('sendmail_path'),
+                'notify_to_domain' => function_exists('dsl_opts') ? array_map(function ($e) { return substr(strrchr(trim($e), '@'), 1); }, explode(',', (string) dsl_opts()['notify_email'])) : null,
+                'smtp' => is_array($smtp) && isset($smtp['smtp']) ? ['host' => $smtp['smtp']['host'] ?? '', 'port' => $smtp['smtp']['port'] ?? '', 'enc' => $smtp['smtp']['encryption'] ?? '', 'auth' => !empty($smtp['smtp']['auth']), 'user_domain' => substr(strrchr((string) ($smtp['smtp']['user'] ?? ''), '@'), 1), 'has_pass' => !empty($smtp['smtp']['pass'])] : null,
+                'force_from' => is_array($smtp) ? !empty($smtp['mail']['from_email_force']) : null,
+                'debug_last' => get_option('wp_mail_smtp_debug', ''),
+                'mail_host_a' => array_map(function ($x) { return $x['ip']; }, @dns_get_record('mail.danangstay.com.vn', DNS_A) ?: []),
+                'mail_host_cname' => array_map(function ($x) { return $x['target']; }, @dns_get_record('mail.danangstay.com.vn', DNS_CNAME) ?: []),
+                'oxmail_spf' => $txt('_spf.oxmail.vn'),
+                'gw_oxmail_a' => array_map(function ($x) { return $x['ip']; }, @dns_get_record('gw.oxmail.vn', DNS_A) ?: []),
+            ];
+        },
+    ]);
+});
+
+// ===== 53. Gửi thư thử để kiểm tra (chỉ quản trị) =====
+add_action('rest_api_init', function () {
+    register_rest_route('danangstay/v1', '/mail-test', [
+        'methods' => 'POST',
+        'permission_callback' => function () { return current_user_can('manage_options'); },
+        'callback' => function ($r) {
+            $to = sanitize_email((string) $r->get_param('to'));
+            if (!$to) { return new WP_Error('bad', 'to', ['status' => 400]); }
+            $err = '';
+            add_action('wp_mail_failed', function ($e) use (&$err) { $err = $e->get_error_message(); });
+            $ok = wp_mail($to, 'Yêu cầu đặt phòng mới từ Khách thử – 0900000000', "Xin chào,\n\nWebsite DanangStay vừa nhận một yêu cầu mới:\n\nKhách thử · 0900000000 (Zalo, vi)\n2026-12-20 → 2026-12-22 (2 đêm)\n2 khách · 1 phòng · 1-2 triệu\n\n--\nDanangStay · danangstay.com.vn");
+            return ['ok' => $ok, 'error' => $err];
+        },
+    ]);
 });
