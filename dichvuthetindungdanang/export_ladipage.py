@@ -75,6 +75,88 @@ def facts_to_list(m):
     return '<ul class="tlist">' + "".join(f"<li><strong>{d}</strong>: {v}</li>" for d, v in pairs) + "</ul>"
 
 
+
+# ===== Ẩn số điện thoại / Zalo / email – khách để lại thông tin qua form (lead về Telegram) =====
+HIDE_CONTACT = True
+NEEDS = ["Rút tiền thẻ tín dụng", "Đáo hạn thẻ tín dụng", "Rút tiền ví trả sau", "Tư vấn khác"]
+AMOUNTS = ["Dưới 10 triệu", "10 – 50 triệu", "50 – 100 triệu", "Trên 100 triệu"]
+
+
+def lead_form(n, title="Để lại số – nhận báo phí ngay"):
+    opt = lambda ph, xs: f'<option value="" disabled selected>{ph}</option>' + "".join(f"<option>{x}</option>" for x in xs)
+    return (f'<form class="qform lead-form" id="lead{n}">'
+            f'<h3>{title}</h3>'
+            '<p class="sub">Nhân viên gọi lại trong ít phút (7h30 – 21h00). Không cần cung cấp số thẻ.</p>'
+            f'<label for="ten{n}">Họ và tên</label><input id="ten{n}" name="name" type="text" placeholder="Nguyễn Văn A">'
+            f'<label for="sdt{n}">Số điện thoại</label><input id="sdt{n}" name="phone" type="tel" placeholder="09xx xxx xxx">'
+            f'<label for="nc{n}">Nhu cầu</label><select id="nc{n}" name="nhu_cau">{opt("Chọn nhu cầu", NEEDS)}</select>'
+            f'<label for="st{n}">Số tiền</label><select id="st{n}" name="so_tien">{opt("Chọn số tiền", AMOUNTS)}</select>'
+            '<button type="submit" class="btn btn-zalo">Gửi – nhận báo phí</button>'
+            '</form>')
+
+
+TEXT_SWAPS = [
+    ("Zalo/điện thoại <strong>0909 669 325</strong>", "để lại số điện thoại trên trang, nhân viên gọi lại"),
+    ("Nhắn vị trí qua Zalo <strong>0909 669 325</strong>", "Để lại số điện thoại"),
+    ("Nhắn Zalo <strong>0909 669 325</strong>: ", "Để lại số điện thoại, nhân viên gọi lại hỏi: "),
+    ("Báo phí trước qua Zalo 0909 669 325", "Báo phí trước khi làm"),
+    ("Báo phí chính xác qua Zalo 0909 669 325", "Báo phí chính xác trước khi làm"),
+    ("Số điện thoại và Zalo duy nhất của chúng tôi là <b data-phone-text>0909 669 325</b>. ",
+     "Chúng tôi chỉ gọi lại khách đã để lại thông tin trên website. "),
+    ("liên hệ Zalo 0909 669 325", "để lại số điện thoại trên trang"),
+    ("qua Zalo 0909 669 325", "qua form trên trang"),
+    ("Zalo 0909 669 325", "form trên trang"),
+    ("Nhắn vị trí qua Zalo", "Để lại số điện thoại"), ("nhắn vị trí qua Zalo", "để lại số điện thoại"),
+    ("Nhắn vị trí ở", "Để lại số điện thoại và khu vực ở"),
+    ("Trả lời Zalo trong 5 phút", "Gọi lại trong 5 phút"), ("Phản hồi Zalo trong", "Gọi lại trong"),
+    ("chúng tôi gọi/nhắn Zalo báo phí ngay", "chúng tôi gọi lại báo phí ngay"),
+    ("Minh hoạ một cuộc trò chuyện báo phí qua Zalo", "Minh hoạ một cuộc trao đổi báo phí"),
+    ("<h3>Nhắn Zalo</h3>", "<h3>Để lại số</h3>"),
+    ("Nhắn Zalo ngay", "Để lại số ngay"), ("Nhắn Zalo", "Để lại số"), ("nhắn Zalo", "để lại số"),
+    ("qua Zalo", "qua điện thoại"),
+    (" Gọi/Zalo 0909 669 325.", ""),
+    ("– Liên Hệ 0909 669 325", "– Liên Hệ Tư Vấn"),
+    (", email Km.camvan@gmail.com", ""), (" · Email Km.camvan@gmail.com", ""),
+    ("liên hệ duy nhất qua <strong>0909 669 325</strong>", "chỉ gọi lại khách đã để lại thông tin trên website"),
+    ("chúng tôi chỉ liên hệ qua số 0909 669 325.", "chúng tôi chỉ gọi lại khách đã để lại thông tin trên website."),
+    ("báo trước qua điện thoại <strong>0909 669 325</strong>", "báo trước khi làm"),
+]
+
+
+def hide_contact(s, home=False):
+    """Bỏ mọi số điện thoại / Zalo / email hiển thị; thay nút liên hệ bằng form để lại thông tin."""
+    head, body = s.split("<body", 1)
+    # dữ liệu cấu trúc + meta: bỏ số điện thoại, email, link Zalo
+    head = re.sub(r'"telephone": "[^"]*", ', "", head)
+    head = re.sub(r'"email": "[^"]*", ', "", head)
+    head = re.sub(r'"contactPoint": \[.*?\], ', "", head, flags=re.S)
+    head = head.replace('"https://zalo.me/0909669325", ', "")
+    b = body
+    b = re.sub(r'<div class="topbar">.*?</div>',
+               '<div class="topbar">⚡ Thẻ sắp đến hạn? Để lại số điện thoại – nhân viên gọi lại báo phí trong ít phút.</div>', b, count=1, flags=re.S)
+    if home:  # trang chủ đã có form báo phí cạnh hero: thay bằng form 4 ô, bỏ nút ở hero
+        b = re.sub(r'<form class="qform" id="qform".*?</form>', lead_form(1), b, count=1, flags=re.S)
+        b = re.sub(r'<div class="hero-cta">.*?</div>', "", b, count=1, flags=re.S)
+    else:
+        b = re.sub(r'<div class="hero-cta">.*?</div>', lambda m: '<div class="hero-form" style="max-width:520px;margin-top:8px">' + lead_form(1) + "</div>", b, count=1, flags=re.S)
+    b = re.sub(r'<div class="side-card">.*?</div>', '<div class="side-card" style="padding:0;border:0;box-shadow:none">' + lead_form(2, "Nhận báo phí trong 1 phút") + "</div>", b, count=1, flags=re.S)
+    b = re.sub(r'<div class="inline-cta"><p>.*?</p>.*?</div>',
+               '<div class="inline-cta"><p>📲 Thẻ sắp đến hạn? Để lại số điện thoại ở form trên trang – nhân viên gọi lại báo phí chính xác trong ít phút.</p></div>', b, flags=re.S)
+    b = re.sub(r'<!-- Floating \(desktop\) -->\s*', "", b)
+    b = re.sub(r'<div class="float">.*?</div>\s*', "", b, flags=re.S)
+    b = re.sub(r'<!-- Sticky bar \(mobile\) -->\s*<div class="mbar">.*?</div>\s*', "", b, flags=re.S)
+    b = re.sub(r'<div class="mbar">.*?</div>\s*', "", b, flags=re.S)
+    b = re.sub(r'\s*<li>(📞|💬|✉️)[^\n]*</li>', "", b)
+    b = re.sub(r'<p class="qhint">.*?</p>', "", b, flags=re.S)
+    # mọi nút / link còn lại trỏ tới Zalo, gọi điện, email
+    b = re.sub(r'\s*<a [^>]*href="(?:https://zalo\.me/[^"]*|tel:[^"]*|mailto:[^"]*)"[^>]*>.*?</a>', "", b, flags=re.S)
+    b = re.sub(r'<li><strong>Điện thoại / Zalo</strong>:.*?</li><li><strong>Email</strong>:.*?</li>', "", b, flags=re.S)
+    s = head + "<body" + b
+    for a, c in TEXT_SWAPS:
+        s = s.replace(a, c)
+    return s
+
+
 def convert(s, slug):
     # CSS inline + marker LadiPage
     s = re.sub(r'<link rel="stylesheet" href="[./]*assets/site.css">',
@@ -181,6 +263,8 @@ def main():
         src = open(os.path.join(HERE, p["slug"], "index.html"), encoding="utf-8").read()
         files.append((flat(p["slug"]) + ".html", convert(src, p["slug"])))
     for name, s in files:
+        if HIDE_CONTACT:
+            s = hide_contact(s, home=(name == "index.html"))
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         bad = s.count("<use ") + len(re.findall(r'<script(?! type="application/ld\+json")(?! src="https://script\.google\.com/)', s))
         print(f"{name:52s} {len(s)//1024:4d} KB{'  !! use/script: ' + str(bad) if bad else ''}")
