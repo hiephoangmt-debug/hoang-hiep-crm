@@ -27,5 +27,6 @@
 | /dao-han-the-tin-dung-hai-chau | 6b0f83df22cfa600122150cc | 6ac50c5cca092700120a25f3 |
 | /dao-han-the-tin-dung-thanh-khe | 6b0f83e122cfa60012215126 | 6ac50c5e94096600133df755 |
 | /dao-han-the-tin-dung-son-tra | 6b0f83e25290e90012aee1a7 | 6ac50c5fca092700120a2631 |
+| /ngay-sao-ke-va-ngay-den-han | 6b0f84eb5290e90012af1910 | 6ac519b3ca092700120ae95f (chưa từng chạy, lỗi 404) |
 
 Sửa nội dung: sửa export_ladipage.py / build.py → python3 export_ladipage.py && python3 export_basic.py → update_landing_page (html_url file basic/*.html, keep_html) → xuất bản.
