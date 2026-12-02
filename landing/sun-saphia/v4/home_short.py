@@ -51,6 +51,13 @@ def body(ctx='Trang chủ'):
     s += ('<section class="sec alt" id="tai-chinh"><div class="wrap"><div class="hs-h"><span>LỊCH THANH TOÁN</span>'
           '<h2>Vốn ban đầu <b>bao nhiêu</b> là sở hữu?</h2><p>Con số có thể khiến anh/chị bất ngờ. Bảng tính đúng căn mình chọn chỉ gửi qua Zalo.</p></div>'
           '<div class="hs-pay"><div><b>???</b><span>vốn đến khi nhận nhà</span></div><div><b>Có</b><span>ngân hàng hỗ trợ lãi suất</span></div><div><b>3%%</b><span>chiết khấu Early Bird</span></div></div>'
+          '<div class="hs-cf"><div class="hs-cfh"><span>💰 ƯỚC TÍNH DÒNG TIỀN · STUDIO CHO THUÊ NGÀY</span><b>~30 triệu<small>/tháng</small></b><em>~356 triệu/năm sau chi phí vận hành</em></div>'
+          '<ul><li><b>2,5tr</b>giá thuê/đêm</li><li><b>60%%</b>công suất lấp đầy</li><li><b>35%%</b>chi phí vận hành</li></ul>'
+          '<p>Ước tính theo giả định, không phải cam kết lợi nhuận. Bảng tính đúng căn, đúng tầng gửi qua Zalo.</p></div>'
+          '<style>.hs-cf{display:grid;grid-template-columns:1.1fr 1.4fr;gap:10px 18px;align-items:center;margin:0 0 18px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#0A2540,#134A8E);color:#fff}'
+          '.hs-cfh span{display:block;font-size:12px;letter-spacing:.12em;color:#FFC27A;font-weight:800}.hs-cfh b{display:block;font-size:clamp(34px,5vw,48px);line-height:1.05;margin:6px 0 2px}.hs-cfh b small{font-size:.45em;font-weight:600;opacity:.85}.hs-cfh em{font-style:normal;color:#DCE6EF;font-size:14px}'
+          '.hs-cf ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hs-cf li{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 6px;text-align:center;font-size:12.5px;color:#DCE6EF}.hs-cf li b{display:block;font-size:20px;color:#fff}'
+          '.hs-cf p{grid-column:1/-1;margin:0;font-size:12.5px;color:#9FB8CC;text-align:left!important}@media(max-width:700px){.hs-cf{grid-template-columns:1fr}}</style>'
           '<p style="text-align:center!important"><button type="button" class="btn" data-pop data-interest="%s – lịch thanh toán">Xem con số qua Zalo</button></p>'
           '<p class="src" style="text-align:center!important">Giá và chính sách dự kiến, theo công bố chính thức của chủ đầu tư.</p></div></section>') % ctx
     return s
