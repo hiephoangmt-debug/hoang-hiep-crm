@@ -1,0 +1,85 @@
+{
+ "tag": "PHÁP LÝ NHÀ ĐẤT · ĐẤT NỀN",
+ "title": "CASAMIA BALANCA",
+ "sub": "Giấy tờ mang theo, lưu ý lô vay ngân hàng",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "02",
+   "bản sao mỗi giấy"
+  ],
+  [
+   "6 tháng",
+   "hạn bản sao"
+  ],
+  [
+   "Đúng hạn",
+   "ký và giải ngân"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo hướng dẫn ký hợp đồng chuyển nhượng · Ảnh flycam Hòa Xuân",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Ký hợp đồng chuyển nhượng",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐẤT NỀN",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "chuẩn bị đủ hồ sơ",
+     "script"
+    ]
+   ],
+   "dx": 220
+  }
+ ]
+}
