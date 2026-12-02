@@ -41,22 +41,31 @@ def sh(num, ey, title, ring='o'):
     return ('<div class="sh"><span class="ring r-%s" aria-hidden="true">%s</span><div><span class="ey">%s</span>'
             '<h2 class="dp">%s</h2></div></div>') % (ring, num, ey, title)
 
+import datetime as _dt
+EVENT_MODE = _dt.date.today() <= _dt.date(2026, 12, 5)
+EV_TITLE = 'Giữ chỗ miễn phí sự kiện 05/12'
+EV_NOTE = 'Để lại số Zalo: nhận thư mời, giỏ căn view đẹp và bảng giá dự kiến trong 15 phút. Không thu tiền giữ chỗ.'
+EV_BTN = 'GIỮ CHỖ 05/12 QUA ZALO →'
+EV_CTA = '🎟 Giữ chỗ 05/12 – nhận giỏ căn'
+
 def form(fid, label, title='Nhận bảng giá Sun Saphia Residence',
          note='Bảng giá, mặt bằng tầng, chính sách – gửi qua Zalo ngay khi chủ đầu tư công bố.',
          btn='Nhận bảng giá qua Zalo', pick=True, h='h3'):
     sel = ''
+    if EVENT_MODE:   # đến hết 05/12: một lời mời duy nhất, form chỉ 1 ô số điện thoại
+        title, note, btn, pick = EV_TITLE, EV_NOTE, EV_BTN, False
     if pick:
         sel = ('<label for="lc-%s">Anh/chị quan tâm</label><select id="lc-%s" name="loai_can">'
                '<option value="">Chưa chọn</option><option>Studio 30 m²</option><option>1BR+ 50 m²</option>'
                '<option>2BR 60–70 m²</option><option>Căn góc / view đẹp nhất</option></select>') % (fid, fid)
+    nm = '' if EVENT_MODE else '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">' % (fid, fid)
     return ('<div class="fc"><%s class="fct">%s</%s><p class="fcn">%s</p>'
-            '<form class="hm-form" data-form="%s">'
-            '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">'
+            '<form class="hm-form" data-form="%s">%s'
             '<label for="p-%s">Số điện thoại / Zalo</label><input id="p-%s" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" required>'
             '%s<p class="urg">⚡ Người đăng ký trước được ưu tiên chọn căn và nhận chính sách sớm nhất</p><button class="btn" type="submit">%s</button>'
             '<span class="alt">Hoặc <a href="%s" target="_blank" rel="noopener">nhắn Zalo</a> · <a href="tel:%s">gọi %s</a></span>'
             '</form><p class="fcs">✔ Không thu tiền giữ chỗ · ✔ Đại lý phân phối chính thức</p></div>') % (
-        h, title, h, note, label, fid, fid, fid, fid, sel, btn, ZALO, TEL, TEL_S)
+        h, title, h, note, label, nm, fid, fid, sel, btn, ZALO, TEL, TEL_S)
 
 def faq(items):
     html = '<div class="faq">' + ''.join(
@@ -110,9 +119,8 @@ def footer(base, pages=True):
             '<p class="fl">%s</p>'
             '<p class="fsm" style="font-size:12.5px;line-height:1.55;opacity:.85">Trang thông tin do Hoàng Hiệp – TATILAND, <a href="' + MAIN + '/phap-ly#dai-ly">đại lý phân phối chính thức</a> thực hiện; không phải website chủ đầu tư. Hình ảnh minh họa. '
             'Hotline/Zalo <a href="tel:%s">%s</a> · <a href="' + MAIN + '/chinh-sach-bao-mat">Bảo mật</a></p></div></footer>'
-            '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>'
             '<script>(function(){var H=document.documentElement,t=0;function f(){t=0;H.classList.toggle("scl",scrollY>innerHeight*.55)}addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(f)},{passive:true});f()})();</script>'
-) % (links, TEL, TEL_S)
+) % (links, TEL, TEL_S) + ('<a class="pill" href="#" data-pop data-interest="Thanh nổi – giữ chỗ 05/12">🎟 Giữ chỗ 05/12 · <span id="pillD">còn vài ngày</span></a><script>(function(){var d=Math.ceil((Date.parse("2026-12-05T00:00:00+07:00")-Date.now())/864e5),e=document.getElementById("pillD");if(e)e.textContent=d>1?"còn "+d+" ngày":d===1?"ngày mai":"hôm nay"})();</script>' if EVENT_MODE else '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>')
 
 MIENTRU = ('<p style="margin-top:16px;font-size:13.5px;color:#557585">Trang thông tin dự án do Hoàng Phạm Đình Hiệp – Giám đốc kinh doanh TATILAND (Công ty CP Đầu tư Địa ốc TATI) thực hiện, không phải website của chủ đầu tư. '
            'Thông tin, hình ảnh tổng hợp từ tài liệu giới thiệu dự án và nguồn công khai, mang tính tham khảo; bảng giá, chính sách và thông tin chính thức theo công bố của Chủ đầu tư và Hợp đồng mua bán. Hình ảnh phối cảnh, tiện ích là minh họa.</p>')

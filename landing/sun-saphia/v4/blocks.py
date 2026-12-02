@@ -338,13 +338,15 @@ def cta_band(title, sub, btn, interest, link=None):
         title, sub, esc(interest), btn, ZALO, TEL_S, lk)
 
 def popup():
+    return _popup0().replace('@@NM@@', '' if EVENT_MODE else '<input name="name" type="text" autocomplete="name" placeholder="Họ và tên" aria-label="Họ và tên">')
+
+def _popup0():
     return ('<div id="leadPop" class="lp" role="dialog" aria-modal="true" aria-labelledby="lp-t" hidden><div class="lpb">'
             '<button type="button" class="lpx" aria-label="Đóng">×</button>'
             '<img src="%sthap-bien-hoang-hon-900.webp" alt="" width="900" height="503" loading="lazy">'
             '<div class="lpc"><b class="ey">Ưu tiên người đăng ký sớm</b><h2 id="lp-t" class="dp">Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp</h2>'
             '<ul class="ck"><li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li><li>Không thu tiền giữ chỗ</li></ul>'
-            '<form class="hm-form" id="popForm" data-form="Popup">'
-            '<input name="name" type="text" autocomplete="name" placeholder="Họ và tên" aria-label="Họ và tên">'
+            '<form class="hm-form" id="popForm" data-form="Popup">@@NM@@'
             '<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Số điện thoại / Zalo" aria-label="Số điện thoại / Zalo" required>'
             '<button class="btn" type="submit">Nhận thông tin ngay</button></form></div></div></div>'
             '<script>(function(){var p=document.getElementById("leadPop");if(!p)return;var f=document.getElementById("popForm"),base=f.getAttribute("data-form"),shown=false;'

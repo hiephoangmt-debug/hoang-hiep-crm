@@ -120,7 +120,32 @@ def _evreg(h):
     return _EVREG.get('v')
 
 
+TRACK = '<script src="https://script.google.com/macros/s/AKfycbyChbG-uvItjVlRk7JgLrwpUS6Cgah4nIA6BWHuEwgbXBqSlvAPJNSdZdp6pQ91d_rN/exec?js=1" data-key="kGYgRtNhbHZr" async></script>'
+
+def _event_mode(h):
+    """Đến hết 05/12: gom các nút mở popup về một lời mời, thêm form 1 ô sau ảnh đầu trang và sau tiện ích."""
+    import parts
+    if not parts.EVENT_MODE:
+        return h
+    h = re.sub(r'(<(a|button)\b[^>]*\bdata-pop\b[^>]*>)(?!🎟)[^<]+(</\2>)', lambda m: m.group(1) + parts.EV_CTA + m.group(3), h)
+    h = h.replace('Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp', 'Giữ chỗ <b>miễn phí</b> sự kiện 05/12')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li>', '<li>Nhận thư mời, giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · Royal Lotus Đà Nẵng</li>')
+    h = h.replace('<button class="btn" type="submit">Nhận thông tin ngay</button>', '<button class="btn" type="submit">GIỮ CHỖ QUA ZALO →</button>')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Hướng dẫn chọn căn và đặt chỗ theo quy trình chính thức</li><li>Đăng ký nhận thông tin miễn phí</li>', '<li>Nhận thư mời và giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · tầng 2 Royal Lotus Đà Nẵng</li><li>Ca sĩ Tùng Dương · 8 giải quay số · không thu tiền giữ chỗ</li>')
+    h = h.replace('Bảng giá gốc · gửi qua Zalo', 'Sự kiện 05/12 · còn ít suất')
+    for anchor, fid, lab in (('id="tong-quan"', 'q1', 'Web – form nhanh sau ảnh đầu'), ('id="tam-view"', 'q2', 'Web – form nhanh sau tiện ích')):
+        i = h.find(anchor)
+        if i < 0 or 'data-form="%s"' % lab in h:
+            continue
+        i = h.rfind('<section', 0, i)
+        blk = ('<section class="sec qf"><div class="wrap" style="max-width:560px">' + parts.form(fid, lab, h='h2') + '</div></section>')
+        h = h[:i] + blk + h[i:]
+    return h
+
 def finish(h):
+    if 'exec?js=1' not in h and '</head>' in h and 'noindex' not in h[:4000]:
+        h = h.replace('</head>', TRACK + '\n</head>', 1)
+    h = _event_mode(h)
     for a, b in TEXT:
         h = h.replace(a, b)
     h = PAT.sub(lambda m: m.group(0) if _big(m.group(3), m.group(4)) else
