@@ -20,7 +20,7 @@
 | **Đông** | Đường **Trường Sa** | Bên kia đường là dải mặt biển: công viên biển 2,45 ha, KDL The Song, bãi tắm Sơn Thủy, Hyatt Regency, Marriott, rồi tới biển. |
 | **Tây** | Đường **Lê Văn Hiến** (48 m, trục chính đi Hội An) | Bên kia đường là cụm Sơn Thủy 1–12, rồi tới sông Cổ Cò. Qua sông là Hòa Quý, nơi có Sun Riverpolis / FourS Tower. |
 
-Khu dài khoảng 1,8 km theo hướng Bắc – Nam, rộng khoảng 0,5–0,6 km theo hướng Đông – Tây, tổng cộng khoảng 90 ha. **Minh Mạng** cắt ngang giữa khu và chạm Trường Sa đúng mép Nam công viên biển 2,45 ha.
+Khu dài khoảng 1,8 km theo hướng Bắc – Nam, rộng khoảng 0,5–0,6 km theo hướng Đông – Tây, tổng cộng khoảng 92 ha. **Minh Mạng** cắt ngang giữa khu và chạm Trường Sa đúng mép Nam công viên biển 2,45 ha.
 
 ## 3. Cấu trúc bên trong khu
 
