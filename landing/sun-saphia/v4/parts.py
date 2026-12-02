@@ -96,17 +96,23 @@ def header(cur, base, logo, cta='#dang-ky', menu=True, toc=None):
         h += ('<style>@media(min-width:761px){.mnav.ptoc{flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;margin:0 8px;gap:0}.mnav.ptoc a:first-child{margin-left:auto}.mnav.ptoc a:last-child{margin-right:auto}.mnav.ptoc::-webkit-scrollbar{display:none}.mnav.ptoc a{font-size:13px;padding:7px 8px}}</style>'
               '<nav class="mnav ptoc" aria-label="Mục lục trang">' + ''.join('<a href="#%s">%s</a>' % t for t in toc) + '</nav>'
               '<script>(function(){var n=document.currentScript.previousElementSibling,L=[].slice.call(n.querySelectorAll("a"));if(!("IntersectionObserver" in window))return;function go(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){L.forEach(function(a){var on=a.getAttribute("href")==="#"+e.target.id;a.classList.toggle("on",on);if(on&&a.scrollIntoView&&n.scrollWidth>n.clientWidth)n.scrollTo({left:a.offsetLeft-20,behavior:"smooth"})})}})},{rootMargin:"-30% 0px -60% 0px"});L.forEach(function(a){var t=document.getElementById(a.getAttribute("href").slice(1));if(t)io.observe(t)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script>')
-    M = [('/#tong-quan', '🌊', 'Tổng quan'), ('/quy-hoach', '📍', 'Vị trí'), ('/mat-bang', '📐', 'Mặt bằng')]
+    # Menu điện thoại: cùng các mục với menu máy tính
+    if toc:
+        M = [('#' + i, t, False) for i, t in toc]
+    elif menu:
+        M = [(base + (p if p != '/' else '/'), t, p == cur) for p, t in PAGES]
+    else:
+        M = [(base + '/#tong-quan', 'Tổng quan', False), (base + '/quy-hoach', 'Vị trí', False), (base + '/mat-bang', 'Mặt bằng', False)]
     hb = ('<button type="button" class="hbg" aria-label="Mở menu" aria-expanded="false"><i></i><i></i><i></i></button>'
-          '<div class="mdr" hidden><div class="mdg">' + ''.join('<a href="%s%s"><span>%s</span>%s</a>' % (base if p[0] == '/' else '', p, ic, t) for p, ic, t in M) + '</div>'
-          '<div class="mdc"><a class="btn" href="#" data-pop data-interest="Menu – giữ chỗ 05/12">🎟 Giữ chỗ 05/12</a><a class="mdz" href="' + ZALO + '" target="_blank" rel="noopener">💬 Nhắn Zalo</a></div></div>'
+          '<div class="mdr" hidden><div class="mdg">' + ''.join('<a href="%s"%s>%s</a>' % (u, ' class="on" aria-current="page"' if on else '', t) for u, t, on in M) + '</div>'
+          '<div class="mdc"><a class="btn" href="#" data-pop data-keep data-interest="Menu – giữ chỗ 05/12">Giữ chỗ 05/12</a><a class="mdz" href="' + ZALO + '" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>'
           '<style>.hbg,.mdr{display:none}@media(max-width:760px){header.top .wrap.tb{flex-wrap:nowrap!important;position:relative}header.top .mnav{display:none!important}'
           '.hbg{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:8px;border:0;border-radius:12px;background:rgba(255,255,255,.12);cursor:pointer;flex:none}'
           '.hbg i{display:block;width:22px;height:2.5px;margin:0 auto;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}'
           'header.top.mo .hbg i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}header.top.mo .hbg i:nth-child(2){opacity:0}header.top.mo .hbg i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}'
           'header.top.mo .mdr{display:block;position:absolute;left:0;right:0;top:100%;padding:14px 14px 16px;background:#0A2540;box-shadow:0 22px 40px rgba(0,0,0,.45);border-radius:0 0 22px 22px}'
-          '.mdg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mdg a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 6px;border-radius:14px;background:rgba(255,255,255,.07);color:#fff;font-weight:700;font-size:15px;text-decoration:none}'
-          '.mdg a span{font-size:19px}.mdg a:active{background:rgba(255,255,255,.16)}'
+          '.mdg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.mdg a{display:flex;align-items:center;justify-content:center;padding:13px 8px;border-radius:14px;background:rgba(255,255,255,.06);border:1.5px solid rgba(246,213,139,.55);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none;text-align:center}'
+          '.mdg a:last-child:nth-child(odd){grid-column:1/-1}.mdg a.on,.mdg a:active{border-color:#F28C38;background:rgba(242,140,56,.16);color:#FFD9B8}'
           '.mdc{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;margin-top:12px}.mdc a{display:flex!important;align-items:center;justify-content:center;padding:13px 8px!important;margin:0!important;line-height:1.2!important;white-space:nowrap;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none}'
           '.mdc .mdz{background:#0068FF;color:#fff}}</style>'
           '<script>(function(){var s=document.currentScript,d=s.previousElementSibling.previousElementSibling,b=d.previousElementSibling,t=b.closest("header");'
