@@ -48,6 +48,9 @@ EV_NOTE = 'Để lại số Zalo: nhận thư mời, giỏ căn view đẹp và 
 EV_BTN = 'GIỮ CHỖ 05/12 QUA ZALO →'
 EV_CTA = '🎟 Giữ chỗ 05/12 – nhận giỏ căn'
 
+NHU_CAU_OPTS = ('<option value="">Chọn nhu cầu</option><option>Mua để ở</option><option>Đầu tư cho thuê</option>'
+                '<option>Nghỉ dưỡng cho gia đình</option><option>Tham dự sự kiện 05/12</option><option>Tìm hiểu thêm</option>')
+
 def form(fid, label, title='Nhận bảng giá Sun Saphia Residence',
          note='Bảng giá, mặt bằng tầng, chính sách – gửi qua Zalo ngay khi chủ đầu tư công bố.',
          btn='Nhận bảng giá qua Zalo', pick=True, h='h3'):
@@ -58,7 +61,9 @@ def form(fid, label, title='Nhận bảng giá Sun Saphia Residence',
         sel = ('<label for="lc-%s">Anh/chị quan tâm</label><select id="lc-%s" name="loai_can">'
                '<option value="">Chưa chọn</option><option>Studio 30 m²</option><option>1BR+ 50 m²</option>'
                '<option>2BR 60–70 m²</option><option>Căn góc / view đẹp nhất</option></select>') % (fid, fid)
-    nm = '' if EVENT_MODE else '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">' % (fid, fid)
+    if EVENT_MODE:
+        sel = ('<label for="nc-%s">Nhu cầu</label><select id="nc-%s" name="muc_dich">' % (fid, fid)) + NHU_CAU_OPTS + '</select>'
+    nm = '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">' % (fid, fid)
     return ('<div class="fc"><%s class="fct">%s</%s><p class="fcn">%s</p>'
             '<form class="hm-form" data-form="%s">%s'
             '<label for="p-%s">Số điện thoại / Zalo</label><input id="p-%s" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" required>'

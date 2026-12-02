@@ -338,7 +338,10 @@ def cta_band(title, sub, btn, interest, link=None):
         title, sub, esc(interest), btn, ZALO, TEL_S, lk)
 
 def popup():
-    return _popup0().replace('@@NM@@', '' if EVENT_MODE else '<input name="name" type="text" autocomplete="name" placeholder="Họ và tên" aria-label="Họ và tên">')
+    from parts import NHU_CAU_OPTS
+    nm = '<input name="name" type="text" autocomplete="name" placeholder="Họ và tên" aria-label="Họ và tên">'
+    h = _popup0().replace('@@NM@@', nm)
+    return h.replace('aria-label="Số điện thoại / Zalo" required>', 'aria-label="Số điện thoại / Zalo" required><select name="muc_dich" aria-label="Nhu cầu" class="lpsel">' + NHU_CAU_OPTS + '</select>', 1)
 
 def _popup0():
     return ('<div id="leadPop" class="lp" role="dialog" aria-modal="true" aria-labelledby="lp-t" hidden><div class="lpb">'
