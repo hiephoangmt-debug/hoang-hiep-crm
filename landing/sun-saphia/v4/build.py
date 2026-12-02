@@ -162,7 +162,7 @@ QHM_CSS = ('<style>.qhm-t{display:flex;gap:8px;margin:0 0 10px}.qhm-t button{bor
  '<script>(function(){if(window.__qhm)return;window.__qhm=1;var J="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/";'
  'function load(cb){if(window.L)return cb();var c=document.createElement("link");c.rel="stylesheet";c.href=J+"leaflet.css";document.head.appendChild(c);var s=document.createElement("script");s.src=J+"leaflet.js";s.onload=cb;document.head.appendChild(s)}'
  'function km(d){return d<1000?"~"+Math.round(d/10)*10+" m":"~"+(d/1000).toFixed(1).replace(".",",")+" km"}'
- 'function init(el){if(el.__m)return;el.__m=1;load(function(){el.innerHTML="";var S=[16.020966,108.257804],P=[[16.020387,108.26146],[16.019655,108.261781],[16.018695,108.259441],[16.019427,108.25912]],N=[16.001732,108.259615],B=[16.022797,108.262199],V=[16.025208,108.256044];'
+ 'function init(el){if(el.__m)return;el.__m=1;load(function(){el.innerHTML="";var S=[16.02053,108.257904],P=[[16.019668,108.259183],[16.019941,108.259947],[16.017658,108.260831],[16.017385,108.260066]],N=[16.0045,108.262],B=[16.021561,108.26118],V=[16.024242,108.256778];'
  'var m=L.map(el,{scrollWheelZoom:false});L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,attribution:"&copy; OpenStreetMap &copy; CARTO"}).addTo(m);'
  'var pc=L.polygon(P).getBounds().getCenter();'
  'L.polygon(P,{color:"#2f9e6a",weight:2,fillColor:"#2f9e6a",fillOpacity:.45}).addTo(m).bindTooltip((innerWidth<760?"Công viên 2,45 ha · "+km(m.distance(S,pc)):"Công viên 2,45 ha<small>Ngay trước mặt · "+km(m.distance(S,pc))+" · QĐ 2958</small>"),{permanent:true,direction:(innerWidth<760?"bottom":"right"),offset:(innerWidth<760?[0,8]:[8,0]),className:"qtip g"});'
