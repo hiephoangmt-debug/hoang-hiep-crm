@@ -254,14 +254,20 @@ function hh_slide_lesson( $slug ) {
 		$group = 'Bài của anh Hiệp';
 		$body  = apply_filters( 'the_content', $p->post_content ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals
 	}
+	// Bài viết sẵn trong mã (tin cậy): bỏ <style>/<script> và khung bước, giữ hình minh hoạ SVG.
+	$trusted = isset( $core[ $slug ] );
+	if ( $trusted ) {
+		$body = preg_replace( array( '#<(style|script)\b[^>]*>.*?</\1>#is', '#<!--mko-->.*?<!--/mko-->#s', '#<!--mkc-->.*?<!--/mkc-->#s' ), '', (string) $body );
+	}
+	$clean = static fn( $h ) => $trusted ? force_balance_tags( $h ) : wp_kses_post( $h );
 	$S     = array( array( 'cover', $title, '<p class="eyb">Đào tạo sale · ' . esc_html( $group ) . '</p><h1>' . esc_html( $title ) . '</h1><p class="by">Hoàng Hiệp</p>', '' ) );
 	$parts = preg_split( '#<h[23][^>]*>(.*?)</h[23]>#isu', (string) $body, -1, PREG_SPLIT_DELIM_CAPTURE );
 	$intro = trim( (string) array_shift( $parts ) );
 	if ( '' !== wp_strip_all_tags( $intro ) ) {
-		$S[] = array( 'sec', $title, '<div class="rich">' . wp_kses_post( $intro ) . '</div>' );
+		$S[] = array( 'sec', $title, '<div class="rich">' . $clean( $intro ) . '</div>' );
 	}
 	for ( $i = 0; $i + 1 < count( $parts ); $i += 2 ) {
-		$S[] = array( 'sec', wp_strip_all_tags( $parts[ $i ] ), '<div class="rich">' . wp_kses_post( $parts[ $i + 1 ] ) . '</div>' );
+		$S[] = array( 'sec', wp_strip_all_tags( $parts[ $i ] ), '<div class="rich">' . $clean( $parts[ $i + 1 ] ) . '</div>' );
 	}
 	if ( function_exists( 'hh_sale_core_questions' ) ) {
 		$qs = array_values( array_filter( hh_sale_core_questions(), static fn( $q ) => ( $q[4] ?? '' ) === $slug ) );

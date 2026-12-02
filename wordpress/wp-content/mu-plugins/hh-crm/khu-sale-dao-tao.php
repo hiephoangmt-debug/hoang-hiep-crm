@@ -20,7 +20,7 @@ const HH_SALE_QUESTION_TYPE = 'hh-cau-hoi';
  * ====================================================================== */
 
 function hh_sale_core_lessons() {
-	return array(
+	return apply_filters( 'hh_sale_core_lessons', array(
 		'quy-trinh-cham-soc-khach' => array(
 			'Quy trình chăm sóc khách 6 bước',
 			'Bắt đầu từ đây',
@@ -248,7 +248,7 @@ HTML
 <p class="note">Tài liệu nội bộ – không gửi ra ngoài. Chính sách thay đổi theo từng thời điểm, luôn hỏi lại PKD trước khi tư vấn khách.</p>
 HTML
 		),
-	);
+	) );
 }
 
 /* =========================================================================
@@ -257,6 +257,7 @@ HTML
  * ====================================================================== */
 
 function hh_sale_core_questions() {
+	// Bài khác (VD khoá Marketing BĐS) thêm câu qua bộ lọc 'hh_sale_core_questions'.
 	$l = 'phap-ly-nha-hinh-thanh-trong-tuong-lai';
 	$t = 'thue-phi-mua-ban';
 	$v = 'tinh-von-tu-co-khoan-vay';
@@ -264,7 +265,7 @@ function hh_sale_core_questions() {
 	$q = 'quy-trinh-cham-soc-khach';
 	$x = 'xu-ly-tu-choi';
 	$m = 'marketing-ca-nhan';
-	return array(
+	return apply_filters( 'hh_sale_core_questions', array(
 		array( 'Tiền đặt cọc khi mua nhà ở hình thành trong tương lai tối đa bao nhiêu?', '5% giá bán', array( '10% giá bán', '15% giá bán', '30% giá bán' ), 'Luật KDBĐS 2023: đặt cọc tối đa 5% giá bán và chỉ khi dự án đã đủ điều kiện kinh doanh.', $l ),
 		array( 'Khi nào chủ đầu tư được nhận tiền đặt cọc căn hộ hình thành trong tương lai?', 'Khi dự án đã đủ điều kiện đưa vào kinh doanh', array( 'Ngay khi có quyết định chủ trương đầu tư', 'Khi đã khởi công móng', 'Bất cứ lúc nào nếu khách đồng ý' ), 'Đặt cọc chỉ được thực hiện khi nhà ở đã đủ điều kiện đưa vào kinh doanh theo Luật KDBĐS 2023.', $l ),
 		array( 'Thanh toán lần đầu (đã gồm tiền cọc) tối đa bao nhiêu % giá trị hợp đồng?', '30%', array( '20%', '50%', '70%' ), 'Thanh toán lần đầu không quá 30% giá trị hợp đồng, kể cả tiền đặt cọc.', $l ),
@@ -313,7 +314,7 @@ function hh_sale_core_questions() {
 		array( 'Khách mua căn hộ Sun đã ký HĐMB và đang chờ làm sổ, có được chuyển nhượng không?', 'Không – trong thời gian chờ làm sổ không được chuyển nhượng', array( 'Được, chủ đầu tư thu phí 1%', 'Được nếu có 2 người làm chứng', 'Chỉ được chuyển cho người thân' ), 'Theo quy định, thời gian chờ làm sổ không được chuyển nhượng; trước đó chuyển nhượng HĐMB qua công chứng, CĐT không thu phí.', 'hoi-dap-thu-tuc-hdmb-sun-property' ),
 		array( 'Khách bao nhiêu tuổi thì được ký HĐMB căn hộ Sun?', 'Từ 16 tuổi (dưới 18 cần phụ huynh ký xác nhận)', array( 'Từ 18 tuổi', 'Từ 21 tuổi', 'Không giới hạn tuổi' ), 'Khách từ 16 tuổi đủ quyền ký HĐMB; dưới 18 tuổi cần phụ huynh ký xác nhận và bổ sung người giám hộ trên booking portal.', 'hoi-dap-thu-tuc-hdmb-sun-property' ),
 		array( 'Ủy quyền ký HĐMB nên ghi thế nào để không bị từ chối?', 'Ghi rõ: ủy quyền ký HĐMB căn XX dự án YY và các hồ sơ đi kèm', array( 'Ghi chung: ủy quyền ký hồ sơ căn hộ', 'Chỉ cần tin nhắn Zalo đồng ý', 'Ghi: ủy quyền toàn bộ tài sản' ), 'Ủy quyền ký HĐMB, nhận bàn giao làm tại văn phòng công chứng và phải ghi cụ thể căn, dự án, hồ sơ đi kèm.', 'hoi-dap-thu-tuc-hdmb-sun-property' ),
-	);
+	) );
 }
 
 /* =========================================================================
@@ -717,8 +718,14 @@ function hh_sale_view_training( $slug = '' ) {
 		}
 		echo '<p style="margin:16px 0 0"><a href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">← Tất cả bài học</a></p>';
 		echo '<section class="hero" style="padding:20px 22px"><p style="color:#ffb38a;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">' . esc_html( $group ) . '</p><h1 style="margin-top:4px">' . esc_html( $title ) . '</h1>' . ( function_exists( 'hh_sale_slide' ) ? '<div class="acts"><a class="hl" href="' . esc_url( hh_sale_url( 'slide/bai-' . $slug ) ) . '" target="_blank" rel="noopener">▶ Trình chiếu bài này</a></div>' : '' ) . '</section>';
-		echo '<div class="box lesson">' . wp_kses_post( $body ) . '</div>';
-		echo '<div class="box" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><b>Đọc xong?</b> <a class="btn" href="' . esc_url( hh_sale_url( 'kiem-tra' ) ) . '">Làm bài kiểm tra 10 câu</a> <a class="btn g" href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Bài khác</a></div>';
+		// Bài viết sẵn trong mã (tin cậy) giữ nguyên hình minh hoạ SVG / ô tính thử; bài anh tự thêm vẫn lọc an toàn.
+		echo '<div class="box lesson">' . ( isset( $core[ $slug ] ) ? $body : wp_kses_post( $body ) ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput
+		$nq   = count( hh_sale_lesson_questions( $slug ) );
+		$best = hh_sale_lesson_best( get_current_user_id(), $slug );
+		echo '<div class="box" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><b>Đọc xong?</b> '
+			. ( $nq ? '<a class="btn" href="' . esc_url( add_query_arg( 'bai', $slug, hh_sale_url( 'kiem-tra' ) ) ) . '">Kiểm tra bài này (' . (int) $nq . ' câu, xáo thứ tự mỗi lần)</a> ' : '' )
+			. '<a class="btn g" href="' . esc_url( hh_sale_url( 'kiem-tra' ) ) . '">Kiểm tra tổng hợp 10 câu</a> <a class="btn g" href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Bài khác</a>'
+			. ( null !== $best ? ' <span class="pill ' . ( $best >= 80 ? 'g' : 'o' ) . '">Điểm cao nhất bài này: ' . (int) $best . '%</span>' : '' ) . '</div>';
 		return $title;
 	}
 	$done   = (array) get_user_meta( get_current_user_id(), 'hh_sale_lessons_read', true );
@@ -744,7 +751,7 @@ function hh_sale_view_training( $slug = '' ) {
 				(int) $i,
 				esc_html( $it[1] ),
 				esc_html( $it[2] ),
-				isset( $done[ $it[0] ] ) ? '<span class="pill g">Đã đọc</span>' : '<span class="pill o">Chưa đọc</span>'
+				( isset( $done[ $it[0] ] ) ? '<span class="pill g">Đã đọc</span>' : '<span class="pill o">Chưa đọc</span>' ) . ( null !== ( $bs = hh_sale_lesson_best( get_current_user_id(), $it[0] ) ) ? ' <span class="pill ' . ( $bs >= 80 ? 'g' : 'o' ) . '">Kiểm tra ' . (int) $bs . '%</span>' : '' )
 			);
 		}
 		echo '</div></div>';
@@ -769,7 +776,7 @@ function hh_sale_view_quiz() {
 		if ( $res ) {
 			$pct = $res['total'] ? (int) round( 100 * $res['score'] / $res['total'] ) : 0;
 			$msg = $pct >= 90 ? 'Xuất sắc! Bạn nắm rất chắc.' : ( $pct >= 70 ? 'Khá tốt – xem lại các câu sai bên dưới.' : 'Cần ôn thêm – đọc lại bài học / trang dự án ở link dưới mỗi câu sai.' );
-			echo '<section class="hero"><h1>' . (int) $res['score'] . '/' . (int) $res['total'] . ' câu đúng (' . (int) $pct . '%)</h1><p>' . esc_html( $msg ) . '</p><div class="acts"><a class="hl" href="' . esc_url( hh_sale_url( 'kiem-tra' ) . ( $res['project'] ? '?du-an=' . rawurlencode( $res['project'] ) : '' ) ) . '">Làm lượt mới (câu hỏi khác)</a><a href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Ôn bài học</a></div></section>';
+			echo '<section class="hero"><h1>' . (int) $res['score'] . '/' . (int) $res['total'] . ' câu đúng (' . (int) $pct . '%)</h1><p>' . esc_html( $msg ) . '</p><div class="acts"><a class="hl" href="' . esc_url( hh_sale_url( 'kiem-tra' ) . ( 0 === strpos( (string) $res['project'], 'bai:' ) ? '?bai=' . rawurlencode( substr( $res['project'], 4 ) ) : ( $res['project'] ? '?du-an=' . rawurlencode( $res['project'] ) : '' ) ) ) . '">Làm lại (câu hỏi xáo thứ tự mới)</a><a href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Ôn bài học</a></div></section>';
 			foreach ( $res['items'] as $i => $it ) {
 				$ok = $it['ok'];
 				echo '<div class="box" style="border-left:4px solid ' . ( $ok ? '#16a34a' : '#dc2626' ) . '"><p style="margin:0 0 6px"><b>' . (int) ( $i + 1 ) . '. ' . esc_html( $it['q'] ) . '</b> <span class="pill">' . esc_html( $it['topic'] ) . '</span></p>';
@@ -788,14 +795,16 @@ function hh_sale_view_quiz() {
 		$p   = get_page_by_path( $slug, OBJECT, 'du-an' );
 		$pid = $p ? $p->ID : 0;
 	}
-	$qs = hh_sale_build_quiz( 10, $pid );
+	$bai = sanitize_title( wp_unslash( $_GET['bai'] ?? '' ) ); // phpcs:ignore WordPress.Security.NonceVerification
+	$qs  = $bai ? hh_sale_lesson_quiz( $bai ) : hh_sale_build_quiz( 10, $pid );
 	if ( ! $qs ) {
 		echo '<div class="box"><p class="note">Chưa đủ dữ liệu để tạo đề.</p></div>';
 		return;
 	}
 	$key   = strtolower( wp_generate_password( 12, false ) );
-	$store = array( 'project' => $slug, 'items' => array() );
-	echo '<section class="hero" style="padding:20px 22px"><h1>' . ( $pid ? 'Kiểm tra: ' . esc_html( get_the_title( $pid ) ) : 'Kiểm tra kiến thức' ) . '</h1><p>10 câu bốc ngẫu nhiên – mỗi lượt một đề khác, câu hỏi dự án tự cập nhật theo dữ liệu mới nhất. Chọn 1 đáp án mỗi câu rồi bấm Nộp bài.</p></section>';
+	$store = array( 'project' => $bai ? 'bai:' . $bai : $slug, 'items' => array() );
+	$lt    = $bai ? ( hh_sale_core_lessons()[ $bai ][0] ?? $bai ) : '';
+	echo '<section class="hero" style="padding:20px 22px"><h1>' . ( $bai ? 'Kiểm tra bài: ' . esc_html( $lt ) : ( $pid ? 'Kiểm tra: ' . esc_html( get_the_title( $pid ) ) : 'Kiểm tra kiến thức' ) ) . '</h1><p>' . ( $bai ? count( $qs ) . ' câu của bài học – thứ tự câu hỏi và đáp án xáo lại mỗi lần làm. Đạt từ 80% là qua bài.' : '10 câu bốc ngẫu nhiên – mỗi lượt một đề khác, câu hỏi dự án tự cập nhật theo dữ liệu mới nhất.' ) . ' Chọn 1 đáp án mỗi câu rồi bấm Nộp bài.</p></section>';
 	echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 	wp_nonce_field( 'hh_quiz_' . $key, 'n' );
 	echo '<input type="hidden" name="action" value="hh_sale_quiz"><input type="hidden" name="k" value="' . esc_attr( $key ) . '">';
@@ -893,3 +902,34 @@ add_action(
 		echo '<div class="box" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><b>Nắm chắc dự án này chưa?</b> <a class="btn" href="' . esc_url( add_query_arg( 'du-an', $slug, hh_sale_url( 'kiem-tra' ) ) ) . '">Kiểm tra dự án này</a></div>';
 	}
 );
+
+/* =========================================================================
+ * Kiểm tra theo từng bài học (anh Hiệp 02/12/2026: "từng bước có câu hỏi đảo")
+ * ====================================================================== */
+
+/** Câu hỏi thuộc 1 bài học (cột cuối = slug bài). */
+function hh_sale_lesson_questions( $slug ) {
+	return array_values( array_filter( hh_sale_core_questions(), static fn( $q ) => ( $q[4] ?? '' ) === $slug ) );
+}
+
+/** Đề kiểm tra 1 bài: toàn bộ câu của bài (tối đa 10), xáo thứ tự câu; đáp án được xáo khi hiển thị. */
+function hh_sale_lesson_quiz( $slug ) {
+	$out = array();
+	foreach ( hh_sale_lesson_questions( $slug ) as $q ) {
+		$out[] = array( $q[0], $q[1], $q[2], $q[3], hh_sale_url( 'dao-tao/' . $slug ), 'Bài học' );
+	}
+	shuffle( $out );
+	return array_slice( $out, 0, 10 );
+}
+
+/** Điểm cao nhất (%) của 1 sale ở bài kiểm tra theo bài học, null nếu chưa làm. */
+function hh_sale_lesson_best( $uid, $slug ) {
+	$best = null;
+	foreach ( (array) get_user_meta( $uid, 'hh_sale_quiz_log', true ) as $r ) {
+		if ( is_array( $r ) && ( $r[3] ?? '' ) === 'bai:' . $slug && ! empty( $r[2] ) ) {
+			$best = max( (int) $best, (int) round( 100 * $r[1] / $r[2] ) );
+		}
+	}
+	return $best;
+}
+

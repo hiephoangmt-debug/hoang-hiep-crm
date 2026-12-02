@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.430**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.431**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.431 (giao diện 2.16.72)
+
+- Khu Sale → Đào tạo: thêm khoá "Marketing BĐS" 10 bài (cơ bản → nâng cao: phễu khách, nội dung, Fanpage/Zalo, Facebook Ads từng bước, đọc số liệu, Google Tìm kiếm, TikTok, Pixel/UTM, tệp khách nâng cao, kế hoạch tuần), mỗi bài chia bước có hình minh hoạ.
+- Mỗi bài học có nút "Kiểm tra bài này": câu hỏi và đáp án xáo thứ tự mỗi lần làm, lưu điểm cao nhất từng bài; danh sách bài hiện điểm kiểm tra.
 
 ## Có gì mới – 2.20.430 (giao diện 2.16.72)
 
