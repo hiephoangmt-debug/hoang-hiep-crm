@@ -252,8 +252,8 @@ function hh_sale_layout( $title, $view, $body ) {
 		'kiem-tra'   => array( 'Kiểm tra', hh_sale_url( 'kiem-tra' ) ),
 		'bao-cao'    => array( 'Báo cáo', hh_sale_url( 'bao-cao' ) ),
 	);
-	if ( hh_sale_leads_off() && ! hh_sale_is_admin() ) {
-		unset( $tabs['khach-hang'] );
+	if ( hh_sale_leads_off() ) {
+		unset( $tabs['khach-hang'] ); // Kể cả quản trị: khách xem ở wp-admin → Khách hàng.
 	}
 	?><!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
@@ -326,7 +326,7 @@ add_action(
 
 function hh_sale_view_home() {
 	$u     = wp_get_current_user();
-	$nol   = hh_sale_leads_off() && ! hh_sale_is_admin(); // Không chia khách cho sale: trang chủ sale chỉ còn học.
+	$nol   = hh_sale_leads_off(); // Không bỏ khách vào khu Sale (kể cả quản trị): trang chủ chỉ còn học.
 	$leads = $nol ? array() : hh_sale_leads_query( hh_sale_is_admin() ? 0 : $u->ID, 200 );
 	$count = array_fill_keys( array_keys( HH_LEAD_STATUSES ), 0 );
 	foreach ( $leads as $l ) {
@@ -337,7 +337,7 @@ function hh_sale_view_home() {
 	}
 	$hour = (int) wp_date( 'G' );
 	$hi   = $hour < 11 ? 'Chào buổi sáng' : ( $hour < 14 ? 'Chào buổi trưa' : ( $hour < 18 ? 'Chào buổi chiều' : 'Chào buổi tối' ) );
-	echo '<section class="hero"><h1>' . esc_html( $hi . ', ' . $u->display_name ) . ' 👋</h1><p>' . ( hh_sale_is_admin() ? 'Bạn đang xem với quyền quản trị – thấy khách của tất cả sale.' : ( $nol ? 'Học dự án, làm bài đào tạo và kiểm tra mỗi ngày để nắm chắc sản phẩm.' : ( $count['moi'] ? 'Bạn có <b>' . (int) $count['moi'] . ' khách mới</b> đang chờ gọi – gọi sớm trong 15 phút để chốt cao hơn.' : 'Chưa có khách mới chờ gọi. Dành thời gian học dự án và chuẩn bị tài liệu nhé.' ) ) ) . '</p>'
+	echo '<section class="hero"><h1>' . esc_html( $hi . ', ' . $u->display_name ) . ' 👋</h1><p>' . ( hh_sale_is_admin() ? ( $nol ? 'Bạn đang xem với quyền quản trị. Khu Sale chỉ dùng để học – khách xem ở trang quản trị.' : 'Bạn đang xem với quyền quản trị – thấy khách của tất cả sale.' ) : ( $nol ? 'Học dự án, làm bài đào tạo và kiểm tra mỗi ngày để nắm chắc sản phẩm.' : ( $count['moi'] ? 'Bạn có <b>' . (int) $count['moi'] . ' khách mới</b> đang chờ gọi – gọi sớm trong 15 phút để chốt cao hơn.' : 'Chưa có khách mới chờ gọi. Dành thời gian học dự án và chuẩn bị tài liệu nhé.' ) ) ) . '</p>'
 		. '<div class="acts">' . ( $nol ? '<a class="hl" href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Đào tạo</a>' : '<a class="hl" href="' . esc_url( hh_sale_url( 'khach-hang' ) ) . '">Khách của tôi</a>' ) . '<a href="' . esc_url( hh_sale_url( 'du-an' ) ) . '">Học dự án</a><a href="' . esc_url( hh_sale_url( 'tai-lieu' ) ) . '">Tài liệu</a></div></section>';
 	echo $nol ? '<div class="stats" hidden>' : '<div class="stats">';
 	foreach ( HH_LEAD_STATUSES as $k => $label ) {
@@ -1164,7 +1164,11 @@ function hh_sale_leads_query( $owner = 0, $limit = 300, $status = '' ) {
 
 function hh_sale_view_leads() {
 	$admin  = hh_sale_is_admin();
-	if ( hh_sale_leads_off() && ! $admin ) {
+	if ( hh_sale_leads_off() ) {
+		if ( $admin ) {
+			echo '<section class="hero"><h1>Khách hàng</h1><p>Khu Sale không còn chứa khách. Xem và chăm sóc khách ở trang quản trị.</p><div class="acts"><a class="hl" href="' . esc_url( admin_url( 'edit.php?post_type=khach-hang' ) ) . '">Mở Khách hàng trong quản trị</a></div></section>';
+			return;
+		}
 		echo '<section class="hero"><h1>Khu Sale dùng để học</h1><p>Khách để lại số trên web do anh Hiệp trực tiếp xử lý, không chia qua khu Sale. Bạn vào <b>Học dự án</b>, <b>Đào tạo</b>, <b>Kiểm tra</b> để nắm dự án.</p></section>';
 		return;
 	}
@@ -1699,7 +1703,7 @@ function hh_sale_view_report() {
 	if ( ! $admin ) {
 		$args['meta_query'][] = array( 'key' => 'hh_sale_owner', 'value' => get_current_user_id() );
 	}
-	$leads = ( ! $admin && hh_sale_leads_off() ) ? array() : get_posts( $args ); // Không chia khách cho sale.
+	$leads = hh_sale_leads_off() ? array() : get_posts( $args ); // Không bỏ khách vào khu Sale.
 
 	echo '<h1>Báo cáo</h1><form method="get" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 4px"><select name="ky" onchange="this.form.submit()">';
 	foreach ( $opts as $k => $l ) {
