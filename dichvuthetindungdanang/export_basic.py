@@ -108,13 +108,16 @@ def set_seo(s, name):
     return head + "</head>" + body
 
 
+CHAT = open(os.path.join(HERE, "chatbox.js"), encoding="utf-8").read()
+
+
 def convert(s):
     s = s.replace("header.nav{position:relative!important;backdrop-filter:none}", "")
     s = re.sub(r'<script src="https://script\.google\.com/macros/s/AKfycbyMW[^"]*"[^>]*></script>\s*', "", s)  # script cũ cần đăng nhập Google, không chạy
     s = s.replace('<meta name="ladipage-rules" content="v2">\n', "")
     s = s.replace("</style>", CSS + "</style>", 1)
     links = "".join(f'<a href="{SITE}{u}">{t}</a>' for t, u in LINKS)
-    s = s.replace("</body>", "<script>" + JS % (CRM_URL, repr(links)) + "</script>\n</body>", 1)
+    s = s.replace("</body>", "<script>" + JS % (CRM_URL, repr(links)) + "</script>\n<script>" + CHAT + "</script>\n</body>", 1)
     return s
 
 
