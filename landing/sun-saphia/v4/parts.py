@@ -171,7 +171,7 @@ def motion():
            'html.pgfx main{animation:pgIn .6s cubic-bezier(.16,1,.3,1) backwards}@keyframes pgIn{from{opacity:0;transform:translateY(24px)}}'
            'html.pgfx main{transition:opacity .22s ease,transform .22s ease}html.pgout main{opacity:0!important;transform:translateY(-16px)!important}'
            '#pgbar{position:fixed;left:0;top:0;height:3px;width:0;z-index:2147483600;background:linear-gradient(90deg,#F7A13A,#EE7B1E);box-shadow:0 0 10px rgba(238,123,30,.7);transition:width .9s cubic-bezier(.1,.7,.2,1),opacity .3s}'
-           '.rv{opacity:0;transform:translateY(42px);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s)}'
+           '.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s);will-change:opacity,transform}.rv.in{will-change:auto}'
            '.rv.in{opacity:1;transform:none}'
            '@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}html.pgfx main{animation:none}.rv{opacity:1!important;transform:none!important;transition:none!important}}</style>')
     js = ('<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var H=document.documentElement,VT="onpagereveal" in window;H.classList.add("pgfx");'
@@ -192,7 +192,7 @@ def motion():
           'addEventListener("pageshow",function(){H.classList.remove("pgout");done()});'
           # hiện dần khi cuộn
           'if(!("IntersectionObserver" in window))return;'
-          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details";'
+          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details,.hs-h,.hz>*,.hk2>div,.hcdt,.smw,.htab,.ht4>figure,.hlc>div,.hgh,.hgal,.hs-pay>div,.hs-cf,.hnw>a,.hcc,.qfg>*,.hs-off>*";'
           'var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -6% 0px",threshold:.06});'
           'var vh=innerHeight;[].slice.call(document.querySelectorAll(S)).forEach(function(el){if(el.closest(".rv")||el.closest("#ss4d,.mbx,.cdv,[role=dialog]"))return;'
           'var r=el.getBoundingClientRect();if(r.top<vh*.92||!r.height)return;var i=0,p=el.previousElementSibling;while(p&&i<3){if(p.classList.contains("rv"))i++;p=p.previousElementSibling}'
