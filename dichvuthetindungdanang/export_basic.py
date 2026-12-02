@@ -78,6 +78,14 @@ for _v in SEO.values():
     _f = "index" if _u == SITE else "old-home" if "dichvuthetindungdanang.com" in _u else _u.rsplit("/", 1)[1]
     SEO_BY_FILE[_f + ".html"] = _v
 
+# Trang chưa từng chạy được (không có trong bản lưu SEO) – SEO đặt tại đây
+SEO_BY_FILE["ngay-sao-ke-va-ngay-den-han.html"] = {
+    "title": "Ngày Sao Kê Và Ngày Đến Hạn Thẻ Tín Dụng: Cách Tính Để Không Bị Phạt",
+    "description": "Phân biệt ngày sao kê, ngày đến hạn thanh toán thẻ tín dụng, cách tính 45–55 ngày miễn lãi và mẹo chọn thời điểm chi tiêu thông minh.",
+    "keywords": "ngày sao kê thẻ tín dụng, ngày đến hạn thẻ tín dụng, ngày sao kê là gì, cách tính ngày miễn lãi thẻ tín dụng, ngày thanh toán thẻ tín dụng",
+    "og_image": "https://w.ladicdn.com/ladisales/20845/dich-vu-the-tin-dung-da-nang-og-20261201234128522-KMVQ6.jpg",
+}
+
 
 def set_seo(s, name):
     """Giữ đúng SEO đang chạy (tiêu đề, mô tả, từ khoá, ảnh chia sẻ) như trước khi chuyển trang."""
