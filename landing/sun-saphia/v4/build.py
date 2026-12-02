@@ -162,7 +162,7 @@ QHM_CSS = ('<style>.qhm-t{display:flex;gap:8px;margin:0 0 10px}.qhm-t button{bor
  '<script>(function(){if(window.__qhm)return;window.__qhm=1;var J="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/";'
  'function load(cb){if(window.L)return cb();var c=document.createElement("link");c.rel="stylesheet";c.href=J+"leaflet.css";document.head.appendChild(c);var s=document.createElement("script");s.src=J+"leaflet.js";s.onload=cb;document.head.appendChild(s)}'
  'function km(d){return d<1000?"~"+Math.round(d/10)*10+" m":"~"+(d/1000).toFixed(1).replace(".",",")+" km"}'
- 'function init(el){if(el.__m)return;el.__m=1;load(function(){el.innerHTML="";var S=[16.021148,108.257818],P=[[16.018893,108.259593],[16.01957,108.259224],[16.020786,108.261614],[16.02011,108.261984]],N=[16.0045,108.262],B=[16.023005,108.260479],V=[16.024242,108.256778];'
+ 'function init(el){if(el.__m)return;el.__m=1;load(function(){el.innerHTML="";var S=[16.021148,108.257818],P=[[16.018846,108.25946],[16.01949,108.259109],[16.02077,108.261624],[16.020126,108.261974]],N=[16.0045,108.262],B=[16.023005,108.260479],V=[16.024242,108.256778];'
  'var m=L.map(el,{scrollWheelZoom:false});L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,attribution:"&copy; OpenStreetMap &copy; CARTO"}).addTo(m);'
  'var pc=L.polygon(P).getBounds().getCenter();'
  'L.polygon(P,{color:"#2f9e6a",weight:2,fillColor:"#2f9e6a",fillOpacity:.5}).addTo(m).bindTooltip((innerWidth<760?"Công viên 2,45 ha · ngay trước mặt":"Công viên 2,45 ha<small>Ngay trước mặt, bên kia đường · QĐ 2958</small>"),{permanent:true,direction:"bottom",offset:[0,6],className:"qtip g"});'
