@@ -2,7 +2,7 @@
 menu dính trên đầu khi cuộn, nút ☰ trên điện thoại, form gửi thẳng về CRM (→ Telegram + email).
 Nguồn: các file ladipage/*.html (đã ẩn số/brand, có ảnh minh hoạ và form) + lp-extra/old-home.html.
 Chạy: python3 export_ladipage.py && python3 export_basic.py  -> basic/*.html"""
-import os, re
+import os, re, json, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CRM_URL = "https://script.google.com/macros/s/AKfycbzJxDXzFGBt0fZi-18p5ZIYFtMJtRSSidJWFyIL0AHC1RezxptJ2ZbAxfgFb_DColkX/exec"
@@ -71,6 +71,35 @@ JS = """
 """
 
 
+SEO = json.load(open(os.path.join(HERE, "seo-backup", "live-seo-2026-12-02.json"), encoding="utf-8"))
+SEO_BY_FILE = {}
+for _v in SEO.values():
+    _u = _v["url"]
+    _f = "index" if _u == SITE else "old-home" if "dichvuthetindungdanang.com" in _u else _u.rsplit("/", 1)[1]
+    SEO_BY_FILE[_f + ".html"] = _v
+
+
+def set_seo(s, name):
+    """Giữ đúng SEO đang chạy (tiêu đề, mô tả, từ khoá, ảnh chia sẻ) như trước khi chuyển trang."""
+    v = SEO_BY_FILE.get(name)
+    if not v:
+        return s
+    e = lambda x: html.escape(x, quote=True)
+    head, body = s.split("</head>", 1)
+    head = re.sub(r"<title>.*?</title>", "<title>" + e(v["title"]) + "</title>", head, count=1, flags=re.S)
+    for attr, key, val in [("name", "description", v["description"]), ("name", "keywords", v["keywords"]),
+                           ("property", "og:title", v["title"]), ("property", "og:description", v["description"]),
+                           ("property", "og:image", v["og_image"]), ("name", "twitter:title", v["title"]),
+                           ("name", "twitter:description", v["description"]), ("name", "twitter:image", v["og_image"])]:
+        tag = f'<meta {attr}="{key}" content="{e(val)}">'
+        pat = rf'<meta {attr}="{re.escape(key)}" content="[^"]*"\s*/?>'
+        if re.search(pat, head):
+            head = re.sub(pat, lambda m: tag, head, count=1)
+        else:
+            head += tag + "\n"
+    return head + "</head>" + body
+
+
 def convert(s):
     s = s.replace("header.nav{position:relative!important;backdrop-filter:none}", "")
     s = re.sub(r'<script src="https://script\.google\.com/macros/s/AKfycbyMW[^"]*"[^>]*></script>\s*', "", s)  # script cũ cần đăng nhập Google, không chạy
@@ -86,7 +115,7 @@ def main():
     srcs = [(os.path.join(HERE, "ladipage", f), f) for f in sorted(os.listdir(os.path.join(HERE, "ladipage")))]
     srcs.append((os.path.join(HERE, "lp-extra", "old-home.html"), "old-home.html"))
     for path, name in srcs:
-        s = convert(open(path, encoding="utf-8").read())
+        s = set_seo(convert(open(path, encoding="utf-8").read()), name)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         print(name, len(s) // 1024, "KB")
 
