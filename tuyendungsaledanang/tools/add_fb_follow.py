@@ -22,8 +22,12 @@ def apply(s):
         if m > 0:
             e = s.index('</p>', m) + 4
             s = s[:e] + FOOT + s[e:]
-    z = s.find('<a class="hhf-zalo"')
-    if z > 0:
+    z = s.find('<!--/hhc-launch-->')
+    if z > 0 and 'class="hhf-chat hhc-open"' in s:
+        z += len('<!--/hhc-launch-->\n  ')
+        s = s[:z] + NHS + WID + s[z:]
+    elif s.find('<a class="hhf-zalo"') > 0:
+        z = s.find('<a class="hhf-zalo"')
         s = s[:z] + NHS + WID + s[z:]
     return s
 

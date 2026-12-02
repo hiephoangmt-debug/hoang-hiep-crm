@@ -281,12 +281,104 @@ section[id],nav[id]{scroll-margin-top:100px}html{scroll-behavior:smooth}
 @keyframes hhftip{0%{opacity:0;transform:translateY(10px) scale(.96);visibility:hidden}3%,45%{opacity:1;transform:none;visibility:visible}50%,100%{opacity:0;transform:translateY(10px) scale(.96);visibility:hidden}}
 </style>
 <div class="hhf" id="hhf-lien-he">
-  <a class="hhf-tip" href="https://zalo.me/0904567009" target="_blank" rel="noopener"><b>Chào bạn 👋 Mình là Hiệp</b>Hỏi lương, thưởng hay lịch phỏng vấn? <i>Nhắn mình ngay nhé!</i></a>
+  <a class="hhf-tip hhc-open" href="#hoi-dap-nhanh"><b>Chào bạn 👋 Mình là trợ lý của Hiệp</b>Hỏi lương, thưởng, đào tạo… mình trả lời ngay. <i>Bấm để hỏi nhé!</i></a>
+  <!--hhc-launch--><a class="hhf-chat hhc-open" href="#hoi-dap-nhanh" aria-label="Hỏi đáp tuyển dụng"><span class="hhf-lb">Hỏi đáp <b>tuyển dụng</b></span><span class="hhf-ic"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.6 1.4 5 3.7 6.5L5 21.5l3.8-2.1c1 .3 2.1.4 3.2.4 5.5 0 10-3.9 10-8.6S17.5 3 12 3zm-4.5 9.9a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z"/></svg></span></a><!--/hhc-launch-->
   <!--nhs--><a class="hhf-nhs" href="https://www.tuyendungsaledanang.com/ung-tuyen" aria-label="Nộp hồ sơ ứng tuyển" style="background:#FF6B1A;color:#fff;font-weight:900;font-size:15px;padding:12px 16px;border-radius:999px;border:3px solid #fff;box-shadow:0 8px 20px rgba(21,36,90,.28);white-space:nowrap;gap:6px">📄 Nộp hồ sơ</a><!--/nhs-->
   <!--fbw--><a class="hhf-fb" href="https://www.facebook.com/profile.php?id=1509370688917506" target="_blank" rel="noopener" aria-label="Theo dõi Fanpage Tuyển Sale BĐS Đà Nẵng"><span class="hhf-lb">Theo dõi <b>Fanpage</b></span><span class="hhf-ic" style="background:#1877F2"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" style="fill:#fff;flex:none"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v1.9H8v3.2h2.6V21h3.4v-9.3h2.6l.4-3.2H14z"/></svg></span></a><!--/fbw-->
-  <a class="hhf-zalo" href="https://zalo.me/0904567009" target="_blank" rel="noopener" aria-label="Chat Zalo với anh Hiệp"><span class="hhf-lb">Chat Zalo với <b>Hiệp</b></span><span class="hhf-ic">Zalo</span></a>
-  <a class="hhf-call" href="tel:0904567009" aria-label="Gọi 0904 567 009"><span class="hhf-lb">Gọi <b>0904 567 009</b></span><span class="hhf-ic"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span></a>
-</div>
+  </div>
 
+<!--hhchat-->
+<style>
+.hhc,.hhc *{box-sizing:border-box;font-family:"Be Vietnam Pro",Arial,sans-serif}
+.hhc{position:fixed;right:16px;bottom:16px;width:380px;max-width:calc(100vw - 32px);height:600px;max-height:calc(100vh - 32px);background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(21,36,90,.35);z-index:2147483600;display:none;flex-direction:column;overflow:hidden;border:1px solid #e3e8f1}
+.hhc.on{display:flex}
+@media(max-width:600px){.hhc{right:0;bottom:0;width:100vw;max-width:100vw;height:88vh;max-height:88vh;border-radius:18px 18px 0 0}}
+.hhc-hd{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#1B2D6B;color:#fff}
+.hhc-hd img{width:40px;height:40px;border-radius:50%;border:2px solid #f47c20;object-fit:cover;flex:none}
+.hhc-hd b{display:block;font-size:15px;line-height:1.3}.hhc-hd span{font-size:12.5px;color:#c9d2ea}
+.hhc-hd span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#22C55E;margin-right:6px}
+.hhc-x{margin-left:auto;background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:4px 6px}
+.hhc-body{flex:1;overflow-y:auto;padding:14px 12px;background:#f4f6fb;display:flex;flex-direction:column;gap:8px}
+.hhc-m{max-width:86%;padding:10px 13px;border-radius:16px;font-size:14.5px;line-height:1.5;color:#1d2433;background:#fff;box-shadow:0 1px 3px rgba(21,36,90,.08);align-self:flex-start;border-bottom-left-radius:4px;text-align:left}
+.hhc-m.me{align-self:flex-end;background:#1B2D6B;color:#fff;border-radius:16px 16px 4px 16px}
+.hhc-m a{color:#f47c20;font-weight:700}
+.hhc-m ul{margin:6px 0 0;padding-left:18px}.hhc-m li{margin:2px 0}
+.hhc-chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px 4px;background:#fff;border-top:1px solid #e3e8f1}
+.hhc-chips button{border:1px solid #cfd6e4;background:#fff;color:#1B2D6B;border-radius:999px;padding:6px 11px;font-size:13px;font-weight:600;cursor:pointer}
+.hhc-chips button.hot{background:#f47c20;border-color:#f47c20;color:#fff}
+.hhc-in{display:flex;gap:8px;padding:8px 12px 12px;background:#fff}
+.hhc-in input{flex:1;min-width:0;border:1px solid #cfd6e4;border-radius:999px;padding:10px 14px;font-size:16px;outline:none}
+.hhc-in input:focus{border-color:#1B2D6B}
+.hhc-in button{border:0;background:#1B2D6B;color:#fff;border-radius:999px;padding:0 16px;font-weight:800;font-size:14px;cursor:pointer}
+.hhc-ap{display:none;background:#fff;border-radius:14px;padding:12px;box-shadow:0 1px 3px rgba(21,36,90,.1);border-top:4px solid #f47c20}
+.hhc-ap.on{display:block}
+.hhc-ap h4{margin:0 0 2px;color:#1B2D6B;font-size:15px}.hhc-ap p{margin:0 0 6px;font-size:13px;color:#4a5878}
+.hhc-ap label{display:block;font-size:13px;font-weight:700;color:#1B2D6B;margin:8px 0 4px}
+.hhc-ap input,.hhc-ap select{width:100%;border:1px solid #cfd6e4;border-radius:10px;padding:10px 12px;font-size:16px;background:#f8f9fc;color:#1d2433}
+.hhc-ap button{width:100%;margin-top:12px;border:0;background:#f47c20;color:#fff;border-radius:12px;padding:13px;font-size:15.5px;font-weight:800;cursor:pointer}
+.hhc-ap small{display:block;text-align:center;color:#6b7896;font-size:12px;margin-top:6px}
+</style>
+<div class="hhc" id="hoi-dap-nhanh" role="dialog" aria-label="Hỏi đáp tuyển dụng">
+  <div class="hhc-hd"><img src="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/tuyen-dung-sale-da-nang/tuyendungsaledanang/img/hoang-hiep-avatar.jpg" alt="Hoàng Hiệp" width="40" height="40"><div><b>Trợ lý tuyển dụng của Hiệp</b><span>Trả lời ngay, cả ngoài giờ</span></div><button class="hhc-x" type="button" aria-label="Đóng">×</button></div>
+  <div class="hhc-body">
+    <div class="hhc-ap">
+      <h4>📄 Nộp hồ sơ ứng tuyển</h4>
+      <p>Chỉ cần tên và số điện thoại. Hoàng Hiệp gọi lại tư vấn 1:1 trong ngày.</p>
+      <form id="FORM_CHAT_UNG_TUYEN" data-config-id="6ad9d8f206fc060013e2b07d" data-data-leads="1" data-form-actions='[{"type":"form_thankyou","text_thankyou_value":"Cảm ơn bạn! Hồ sơ đã gửi tới Hoàng Hiệp, Hiệp sẽ gọi lại cho bạn trong ngày."}]'>
+        <label for="hhc-name">Họ và tên *</label><input id="hhc-name" name="name" type="text" placeholder="Nguyễn Văn A" required>
+        <label for="hhc-phone">Số điện thoại *</label><input id="hhc-phone" name="phone" type="tel" placeholder="09xx xxx xxx" pattern="[0-9 .+]{9,14}" required>
+        <label for="hhc-pos">Vị trí quan tâm</label><select id="hhc-pos" name="position"><option value="" disabled selected>-- Chọn vị trí --</option><option>Sale mới ra trường</option><option>Nhân viên kinh doanh</option><option>Chuyên viên kinh doanh</option><option>Chuyên gia kinh doanh (Pro Sales)</option><option>Trưởng nhóm / Trưởng phòng</option><option>Chưa rõ, cần tư vấn</option></select>
+        <label for="hhc-cv">Link CV (nếu có)</label><input id="hhc-cv" name="cv_link" type="text" placeholder="Google Drive, Canva...">
+        <input type="hidden" name="nguon" value="Chatbox web">
+        <button type="submit">Gửi hồ sơ →</button>
+        <small>✓ Miễn phí · Không cần CV · Bảo mật thông tin</small>
+      </form>
+    </div>
+  </div>
+  <div class="hhc-chips"></div>
+  <form class="hhc-in" autocomplete="off"><input type="text" placeholder="Nhập câu hỏi, ví dụ: lương bao nhiêu?" aria-label="Câu hỏi"><button type="submit">Gửi</button></form>
+</div>
+<script>
+(function(){
+var S='https://www.tuyendungsaledanang.com/';
+function L(p,t){return '<a href="'+S+p+'">'+t+'</a>';}
+var KB=[
+{k:['kinh nghiem','chua co kinh nghiem','khong co kinh nghiem','chua lam','chua tung','nguoi moi','moi vao nghe','trai nganh','khong biet gi','tu so 0','tu con so'],q:'Chưa có kinh nghiệm được không?',a:'Được bạn nhé! Vị trí <b>Nhân viên kinh doanh</b> không yêu cầu kinh nghiệm, ngành học nào cũng được. Bạn được đào tạo từ con số 0 (sản phẩm, pháp lý, tìm khách, chốt) và có người kèm khi bắt đầu làm thật.<br>Đọc thêm: '+L('lo-trinh-sale-moi-60-ngay-dau','Lộ trình 60 ngày đầu')},
+{k:['sinh vien','moi ra truong','tot nghiep','ra truong','sv'],q:'Sinh viên mới ra trường?',a:'Có. Đội nhận <b>sinh viên mới ra trường</b>, ngành nào cũng được. Bạn được đào tạo từ đầu, có người kèm và được phân bổ lead. Có HĐLĐ, BHYT, BHXH đầy đủ ngay từ đầu, 03 tháng xét lương & cấp bậc.<br>Xem trang riêng: '+L('tuyen-sale-moi-ra-truong','Tuyển Sale mới ra trường')},
+{k:['luong','thu nhap','bao nhieu tien','kiem duoc','muc luong','luong cung','co luong'],q:'Lương, thu nhập thế nào?',a:'Thu nhập xếp tầng:<ul><li><b>Lương</b>: Pro Sales 7–10 triệu/tháng, Trưởng phòng 10–20 triệu/tháng</li><li><b>Hoa hồng</b> trên từng giao dịch thành công</li><li><b>Thưởng marketing</b> đến 10 triệu mỗi giao dịch</li><li><b>Thưởng nóng</b> cho deal nhanh, deal lớn</li></ul>03 tháng xét lương & cấp bậc. Mọi chính sách được ghi rõ khi ký hợp đồng.<br>Đọc thêm: '+L('luong-sale-bat-dong-san','Lương sale BĐS')},
+{k:['hoa hong','phan tram','commission','chia hoa hong'],q:'Hoa hồng tính sao?',a:'Hoa hồng tính trên <b>từng giao dịch thành công</b>, cộng thêm thưởng marketing đến 10 triệu/giao dịch và thưởng nóng. Mức cụ thể tùy dự án và được trao đổi, ghi rõ khi ký hợp đồng.<br>Đọc thêm: '+L('hoa-hong-moi-gioi-bat-dong-san','Hoa hồng môi giới BĐS')},
+{k:['quang cao','marketing','chay ads','tu bo tien','chi phi','ngan sach','lead','data','khach o dau','nguon khach'],q:'Có phải tự bỏ tiền chạy quảng cáo?',a:'Không. Marketing đầu tổng chạy quảng cáo và <b>phân lead cho toàn đội</b>, người mới cũng có khách thật để tư vấn. Nếu bạn tự chạy, công ty <b>hỗ trợ 50–100% chi phí</b>, giải ngân ngay khi đề xuất.<br>Đọc thêm: '+L('tu-data-thanh-deal-nguon-marketing','Từ data thành deal')},
+{k:['dao tao','hoc gi','day gi','nguoi kem','huong dan','training','kem cap'],q:'Được đào tạo những gì?',a:'Đào tạo từ con số 0:<ul><li>Kiến thức sản phẩm & pháp lý</li><li>Tìm kiếm khách hàng</li><li>Tư vấn & chăm sóc khách</li><li>Dẫn khách đi dự án</li><li>Xử lý từ chối & chốt giao dịch</li></ul>Có người kèm trong giao dịch đầu tiên.<br>Đọc thử tài liệu: '+L('sale-bat-dong-san-la-gi','Sale BĐS là gì')+' · '+L('kich-ban-telesale-bat-dong-san','Kịch bản telesale')},
+{k:['du an','san pham','ban gi','gio hang','sun','vinhomes','casamia','dat phuong'],q:'Sẽ bán dự án nào?',a:'Các dự án đang phân phối tại Đà Nẵng – Hội An như <b>Sun FourS Tower</b>, <b>Casamia Balanca</b>, <b>Vinhomes Hải Vân Bay</b> và các dự án Sun Group khác. Giỏ hàng cụ thể được cập nhật khi bạn vào làm.'},
+{k:['hop dong','bao hiem','bhxh','bhyt','hdld'],q:'Có hợp đồng, bảo hiểm không?',a:'Có. <b>Hợp đồng lao động, BHYT và BHXH đầy đủ</b>, chuyên nghiệp và minh bạch.'},
+{k:['dia chi','o dau','van phong','lam viec o','cho lam','nguyen phuoc lan'],q:'Làm việc ở đâu?',a:'Văn phòng <b>23–25 Nguyễn Phước Lan, Đà Nẵng</b>.'},
+{k:['gio lam','may gio','di lam','gio giac','mot ngay','lich lam','thoi gian','ca lam','lam may gio','sang may gio'],q:'Một ngày làm việc ra sao?',a:'Một ngày tham khảo của Sale:<ul><li>08:30 Họp đầu ngày, cập nhật giỏ hàng</li><li>09:00 Nhận lead & chăm khách</li><li>10:30 Làm nội dung, xây thương hiệu cá nhân</li><li>13:30 Tư vấn khách</li><li>15:00 Dẫn khách đi dự án</li><li>17:00 Follow-up, cập nhật CRM</li></ul>'},
+{k:['vi tri','tuyen gi','tuyen vi tri','cong viec nao','truong nhom','truong phong','pro sales','chuyen vien','nhan vien'],q:'Đang tuyển vị trí nào?',a:'5 vị trí đang mở tại Đà Nẵng:<ul><li>'+L('tuyen-nhan-vien-kinh-doanh-bds-da-nang','Nhân viên kinh doanh')+' (nhận SV mới ra trường)</li><li>'+L('tuyen-chuyen-vien-kinh-doanh-bds-da-nang','Chuyên viên kinh doanh')+'</li><li>'+L('tuyen-chuyen-gia-kinh-doanh-pro-sales-da-nang','Pro Sales')+' (lương 7–10tr)</li><li>'+L('tuyen-truong-nhom-truong-phong-kinh-doanh-bds-da-nang','Trưởng nhóm / Trưởng phòng')+' (TP 10–20tr)</li></ul>'},
+{k:['thang tien','len chuc','cap bac','lo trinh','phat trien'],q:'Lộ trình thăng tiến?',a:'Nhân viên KD → Chuyên viên KD → Trưởng nhóm → Trưởng phòng (lương 10–20 triệu/tháng) → Giám đốc. <b>03 tháng xét lương & cấp bậc</b>, thăng tiến bằng kết quả, không bằng thâm niên.'},
+{k:['chung chi','thi chung chi','giay phep','moi gioi','on thi','thi thu'],q:'Có cần chứng chỉ môi giới?',a:'Bạn xem kỹ ở bài '+L('chung-chi-moi-gioi-bat-dong-san','Chứng chỉ môi giới BĐS')+'. Muốn ôn thi thì có sẵn '+L('on-thi-chung-chi-moi-gioi-bat-dong-san','10 bài ôn thi')+' và '+L('thi-thu-chung-chi-moi-gioi','đề thi thử tự đảo câu')+'.'},
+{k:['cv','ho so can gi','can nop gi','giay to'],q:'Có cần CV không?',a:'Không bắt buộc. Chỉ cần <b>họ tên và số điện thoại</b>. Có CV thì dán link vào form. Bấm <b>Nộp hồ sơ</b> bên dưới là xong trong 30 giây.'},
+{k:['phong van','quy trinh','ung tuyen the nao','cac buoc','bao lau'],q:'Quy trình ứng tuyển?',a:'4 bước:<ul><li>01 · Để lại thông tin (30 giây, không cần CV)</li><li>02 · Hoàng Hiệp gọi tư vấn 1:1, chọn vị trí hợp với bạn</li><li>03 · Gặp mặt trao đổi tại 23–25 Nguyễn Phước Lan</li><li>04 · Ký HĐLĐ & ra trận</li></ul>Bạn gặp thẳng Giám đốc kinh doanh, không qua HR.'},
+{k:['sale nganh khac','chuyen nganh','da lam sale','chuyen sang','da co kinh nghiem'],q:'Đã làm sale ngành khác?',a:'Bạn đã có lợi thế tìm khách, nói chuyện và chốt. Phần cần học là sản phẩm và thị trường BĐS, phần này được đào tạo. Người có kinh nghiệm hợp với vị trí '+L('tuyen-chuyen-vien-kinh-doanh-bds-da-nang','Chuyên viên')+' hoặc '+L('tuyen-chuyen-gia-kinh-doanh-pro-sales-da-nang','Pro Sales')+'.'},
+{k:['ap luc','kho khong','co kho','nan','that bai','chiu duoc'],q:'Nghề này có khó không?',a:'Nói thật: có ngày gọi nhiều mà chưa có khách, có tháng chưa ra giao dịch. Nhưng bạn sẽ không phải đi một mình: có người kèm, có data phân bổ mỗi ngày.<br>Đọc thêm: '+L('co-nen-lam-sale-bat-dong-san','Có nên làm sale BĐS?')}
+];
+var HOT=['Lương, thu nhập thế nào?','Chưa có kinh nghiệm được không?','Có phải tự bỏ tiền chạy quảng cáo?','Được đào tạo những gì?','Đang tuyển vị trí nào?'];
+function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
+var box=document.getElementById('hoi-dap-nhanh');if(!box)return;
+var body=box.querySelector('.hhc-body'),ap=box.querySelector('.hhc-ap'),chips=box.querySelector('.hhc-chips'),inp=box.querySelector('.hhc-in input'),started=false;
+function msg(h,me){var d=document.createElement('div');d.className='hhc-m'+(me?' me':'');if(me)d.textContent=h;else d.innerHTML=h;body.insertBefore(d,ap.classList.contains('on')?ap:null);body.scrollTop=body.scrollHeight;return d;}
+function setChips(list){chips.innerHTML='';list.forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;if(t.indexOf('Nộp hồ sơ')>=0)b.className='hot';b.onclick=function(){ask(t)};chips.appendChild(b);});}
+function apply(){ap.classList.add('on');body.appendChild(ap);body.scrollTop=Math.max(0,ap.offsetTop-body.offsetTop-60);try{document.getElementById('hhc-name').focus({preventScroll:true})}catch(e){}}
+function answer(t){var n=' '+norm(t)+' ';if(/nop ho so|ung tuyen|dang ky|de lai so|gui ho so|apply/.test(n))return null;var best=null,sc=0;KB.forEach(function(e){var s=0;e.k.forEach(function(k){if(n.indexOf(' '+k+' ')>=0||n.indexOf(k)>=0)s+=k.split(' ').length;});if(norm(e.q)===norm(t))s+=99;if(s>sc){sc=s;best=e;}});return best||false;}
+function ask(t){msg(t,true);var e=answer(t);setTimeout(function(){if(e===null){msg('Tuyệt! Bạn điền nhanh form bên dưới nhé, Hoàng Hiệp sẽ gọi lại tư vấn trong ngày 👇');apply();setChips(HOT);return;}
+if(e){msg(e.a);var rest=HOT.filter(function(q){return q!==e.q}).slice(0,3);setChips(['📄 Nộp hồ sơ ngay'].concat(rest));}
+else{msg('Câu này Hoàng Hiệp trả lời trực tiếp sẽ chính xác hơn. Bạn để lại tên và số điện thoại, Hiệp gọi lại tư vấn 1:1 trong ngày nhé. Hoặc chọn một câu hỏi thường gặp bên dưới.');setChips(['📄 Nộp hồ sơ ngay'].concat(HOT.slice(0,4)));}},350);}
+function open(goApply){box.classList.add('on');if(!started){started=true;msg('Chào bạn 👋 Mình là trợ lý tuyển dụng của <b>Hoàng Hiệp</b>. Bạn hỏi gì về lương, thưởng, đào tạo, vị trí… mình trả lời ngay. Muốn ứng tuyển thì bấm <b>Nộp hồ sơ</b>, chỉ 30 giây.');setChips(['📄 Nộp hồ sơ ngay'].concat(HOT));}if(goApply)apply();}
+box.querySelector('.hhc-x').onclick=function(){box.classList.remove('on')};
+box.querySelector('.hhc-in').addEventListener('submit',function(e){e.preventDefault();var t=inp.value.trim();if(!t)return;inp.value='';ask(t);});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.hhc-open,.hhf-nhs');if(!a)return;e.preventDefault();open(a.classList.contains('hhf-nhs'));});
+if(location.hash==='#hoi-dap-nhanh')open(false);
+})();
+</script>
+<!--/hhchat-->
 </body>
 </html>
