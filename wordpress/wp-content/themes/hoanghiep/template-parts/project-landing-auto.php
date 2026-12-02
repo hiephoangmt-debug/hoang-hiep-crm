@@ -617,6 +617,21 @@ if ( ! $parent ) {
       <?php if ( ! empty( $pex[3] ) ) : ?><p><?php echo $e( $pex[3] ); ?></p><?php endif; ?>
     </div>
     <?php endif; ?>
+    <?php
+    // Giỏ hàng đang mở bán (anh Hiệp 02/12/2026): chỉ các dòng sản phẩm tiêu biểu + "giá chỉ từ", KHÔNG hiện mã căn – dòng bắt đầu bằng mã căn (VD "VU8-18") bị bỏ qua.
+    $gio = array_values( array_filter( hh_table( 'hh_p_hot_units', 5 ), static fn( $r ) => '' !== trim( (string) ( $r[0] ?? '' ) ) && ! preg_match( '/^[A-ZĐ]{1,5}\d*-\d+/u', trim( (string) $r[0] ) ) ) );
+    ?>
+    <?php if ( $gio ) : ?>
+    <div class="gio-hang rv" id="gio-hang" style="margin-top:28px">
+      <h3 style="margin:0 0 6px"><?php echo $e( $m( 'hh_p_hot_title' ) ?: 'Giỏ hàng đang mở bán' ); ?></h3>
+      <p class="note" style="margin:0 0 12px">Một số dòng sản phẩm tiêu biểu trong giỏ hàng – mã căn, vị trí và giá từng căn Hiệp gửi riêng qua Zalo.</p>
+      <div class="tbl-wrap"><table class="tbl">
+        <thead><tr><th>Dòng sản phẩm</th><th>Khu</th><th>Diện tích đất</th><th>Ghi chú</th></tr></thead>
+        <tbody><?php foreach ( $gio as $r ) : ?><tr><td><?php echo $e( $r[0] ?? '' ); ?></td><td><?php echo $e( $r[1] ?? '' ); ?></td><td class="num"><?php echo $e( $r[3] ?? '' ); ?></td><td class="ghi-chu"><?php echo $e( $r[4] ?? '' ); ?></td></tr><?php endforeach; ?></tbody>
+      </table></div>
+      <p style="margin:12px 0 0"><a class="btn btn-gold" href="#dang-ky">Nhận bảng hàng đầy đủ qua Zalo</a></p>
+    </div>
+    <?php endif; ?>
     <p class="note">Giá tham khảo, chưa trừ chiết khấu; giá và căn còn trống thay đổi theo đợt – để lại số, Hoàng Hiệp gửi bảng giá cập nhật qua Zalo.</p>
   </div>
 </section>
