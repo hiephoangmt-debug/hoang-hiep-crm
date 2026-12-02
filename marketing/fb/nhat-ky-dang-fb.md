@@ -298,3 +298,4 @@
 | CHỜ | Sun | 03/12 | (bài web 02/12 11:30) Căn hộ thứ hai Sun Saphia cho người Hà Nội, TP.HCM | can-ho-thu-hai-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 03/12 | (bài web 02/12 16:30) Cho thuê Sun Saphia dịp Tết và năm mới | cho-thue-sun-saphia-residence-dip-tet (chờ) |
 | CHỜ | Sun | 03/12 | (bài web 02/12 18:30) Khai báo lưu trú Sun Saphia khi cho thuê | khai-bao-luu-tru-sun-saphia-residence (chờ) |
+| 02/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP (không có tin mới → tự chọn): Đầu tư cho thuê Đà Nẵng – so sánh 4 loại hình (thẻ nền xanh tự làm; 1 link bình luận) | /dau-tu-cho-thue-da-nang-so-sanh-loai-hinh/ |
