@@ -153,12 +153,7 @@ def body(ctx='Trang chủ'):
           + fig(noi, 'noi') + fig(ngoai, 'ngoai')
           + '<div class="hcc">' + _pop(ctx, 'tiện ích', 'Nhận trọn bộ ảnh tiện ích') + '</div></div></section>')
     # 5. Mặt bằng
-    s += ('<section class="sec" id="mat-bang-3d"><div class="wrap"><div class="hz rr"><figure>' + _img('mat-bang-tang-3a-28-900', 900, 663, 'Mặt bằng tầng điển hình Sun Saphia Residence') + '<span class="ma">Mặt bằng minh họa</span></figure><div>'
-          '<div class="hs-h" style="text-align:left;margin:0 0 10px"><span>MẶT BẰNG</span></div>'
-          '<h3>Chọn căn trên <b>mô hình 3D</b> – thấy ngay hướng view</h3>'
-          '<p>Xoay tòa tháp, bấm vào từng tầng, xem nắng theo giờ và đứng tại căn nhìn ra biển. Biết căn nào view biển, căn nào view pháo hoa trước khi đi xem.</p>'
-          '<div class="hq">🔥 Căn view biển tầng cao thường hết đầu tiên</div>'
-          '<div class="hcta"><button type="button" class="btn" data-4d>🏙 Mở mô hình 3D</button><a class="nx" href="' + MAIN + '/mat-bang">Xem mặt bằng từng tầng</a></div></div></div>' + '<div class="hgh"><b>Tầm view theo tầng</b><span>Mỗi tầng một khung cảnh · ảnh minh họa</span></div>' + _gal([('view-tang-05', 'Tầng 5 · Phòng khách', 'View biển lúc bình minh'), ('view-tang-10', 'Tầng 10 · Ban công', 'View biển, đón bình minh'), ('view-tang-15', 'Tầng 15 · Phòng ngủ Studio', 'View sân bay, thành phố và biển'), ('view-tang-20', 'Tầng 20 · Ban công', 'View Ngũ Hành Sơn, sông Cổ Cò'), ('view-tang-25', 'Tầng 25 · Phòng ngủ', 'View sông và thành phố')]) + '</div></section>')
+    s += ('<section class="sec" id="mat-bang-3d"><div class="wrap">' + '<div id="ss4d-slot" style="border-radius:20px;overflow:hidden;min-height:200px"></div>' + '<div class="hcc">' + _pop(ctx, 'mặt bằng', 'Hỏi căn còn trống tầng đẹp →') + '<a class="nx" href="' + MAIN + '/mat-bang">Xem bản vẽ từng tầng</a></div>' + '<div class="hgh"><b>Tầm view theo tầng</b><span>Mỗi tầng một khung cảnh · ảnh minh họa</span></div>' + _gal([('view-tang-05', 'Tầng 5 · Phòng khách', 'View biển lúc bình minh'), ('view-tang-10', 'Tầng 10 · Ban công', 'View biển, đón bình minh'), ('view-tang-15', 'Tầng 15 · Phòng ngủ Studio', 'View sân bay, thành phố và biển'), ('view-tang-20', 'Tầng 20 · Ban công', 'View Ngũ Hành Sơn, sông Cổ Cò'), ('view-tang-25', 'Tầng 25 · Phòng ngủ', 'View sông và thành phố')]) + '</div></section>')
     # 6. Loại căn
     L = [('Studio', 'studio', 'mb-can-studio', 'NTR:ntr-studio-1', '30 m² · hợp cho thuê ngày'), ('1BR+', '1br', 'mb-can-1br', 'NTR:ntr-1br-7', '50 m² · ở hoặc cho thuê'), ('2BR', '2br', 'mb-can-2br', 'nt-2br-0', '60–70 m² · cho gia đình')]
     cards = ''.join('<div data-tabs><div class="im">' + _img(a2, 960, 641, 'Mặt bằng 2D căn ' + t) .replace('<img', '<img data-pane="2d"')
