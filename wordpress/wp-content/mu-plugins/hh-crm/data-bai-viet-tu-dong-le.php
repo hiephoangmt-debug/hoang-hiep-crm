@@ -2661,5 +2661,91 @@ HTML
 		'sources'  => array( 'https://thongtinbds.moc.gov.vn/' ),
 	);
 
+	/* ---------------- 02/12 12:00 – Hồ sơ ký hợp đồng chuyển nhượng đất nền (anh Hiệp gửi lưu ý ký HĐCN 02/12; bỏ phần nội bộ) ---------------- */
+	$posts[] = array(
+		'slug'     => 'ho-so-chuyen-nhuong-dat-nen',
+		'title'    => 'Hồ sơ chuyển nhượng đất nền 2026: giấy tờ cần mang khi ký hợp đồng, lưu ý lô vay ngân hàng',
+		'excerpt'  => 'Nhận thông báo mời ký hợp đồng chuyển nhượng đất nền cần chuẩn bị gì? Danh sách giấy tờ cho người đã kết hôn và độc thân, hạn 6 tháng của bản sao công chứng, lưu ý ký đúng hạn và giải ngân trong ngày với lô vay ngân hàng.',
+		'keyword'  => 'hồ sơ chuyển nhượng đất nền',
+		'keywords_extra' => array( 'ký hợp đồng chuyển nhượng đất nền', 'thông báo mời ký', 'giải ngân lô đất vay ngân hàng' ),
+		'project'  => 'dat-nen-vo-chi-cong',
+		'schedule' => '2026-12-02 12:00',
+		'category' => 'Pháp lý nhà đất',
+		'tags'     => array( 'Đất nền', 'Pháp lý', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/vo-chi-cong/dat-nen-vo-chi-cong-02-dai-lo-vo-chi-cong.jpg',
+		'image_alt' => 'Hồ sơ chuyển nhượng đất nền – đất nền mặt tiền đại lộ Võ Chí Công, Đà Nẵng (ảnh thực tế)',
+		'content'  => <<<HTML
+<p>Chuẩn bị <strong>hồ sơ chuyển nhượng đất nền</strong> đầy đủ trước ngày ký là việc nhiều khách hay để sát giờ mới lo, dẫn tới phải hẹn lại, ký trễ hạn và có thể phát sinh lãi phạt. Bài này tổng hợp giấy tờ cần mang khi ký hợp đồng chuyển nhượng (HĐCN) đất nền với chủ đầu tư, chia theo người đã kết hôn và người độc thân, kèm các lưu ý riêng cho lô đất mua bằng vốn vay ngân hàng.</p>
+<!--hh-featured-->
+<h2>Khi nào cần chuẩn bị hồ sơ chuyển nhượng đất nền?</h2>
+<p>Sau khi thanh toán đủ các đợt theo hợp đồng mua bán, chủ đầu tư gửi <strong>thông báo mời ký (TBMK)</strong> hợp đồng chuyển nhượng quyền sử dụng đất, kèm thời hạn ký. Ngay khi nhận TBMK, anh chị nên liên hệ người tư vấn để kiểm tra lô đã đủ điều kiện đặt lịch ký chưa, rồi bắt tay chuẩn bị hồ sơ chuyển nhượng đất nền theo danh sách bên dưới.</p>
+<p>Nguyên tắc quan trọng nhất: <strong>ký đúng hạn</strong> ghi trong TBMK. Ký trễ hạn có thể phát sinh lãi phạt chậm ký theo hợp đồng, nhất là với lô vay ngân hàng.</p>
+<h2>Hồ sơ chuyển nhượng đất nền cho người đã kết hôn</h2>
+<p>Đất mua trong thời kỳ hôn nhân thường là tài sản chung, nên cả hai vợ chồng cùng đứng tên và cùng có mặt ký. Hồ sơ gồm:</p>
+<table>
+<thead><tr><th>Giấy tờ</th><th>Chồng</th><th>Vợ</th></tr></thead>
+<tbody>
+<tr><td>Căn cước công dân (CCCD)</td><td>Bản gốc + 02 bản sao y công chứng</td><td>Bản gốc + 02 bản sao y công chứng</td></tr>
+<tr><td>Thông tin cư trú trên VNeID</td><td>02 bản photo</td><td>02 bản photo</td></tr>
+<tr><td>Giấy chứng nhận đăng ký kết hôn</td><td colspan="2">Bản gốc + 02 bản sao y công chứng</td></tr>
+</tbody>
+</table>
+<p>Hồ sơ chuyển nhượng đất nền của vợ chồng cần đủ giấy tờ của cả hai người, thiếu một bản là chưa ký được.</p>
+<p>Trường hợp muốn đứng tên lô đất là tài sản riêng của một người, cần thêm văn bản thỏa thuận tài sản riêng – anh chị nên hỏi trước để được hướng dẫn mẫu giấy tờ cụ thể.</p>
+<!--hh-img:img/vo-chi-cong/dat-nen-vo-chi-cong-08-toan-canh-hai-ben-duong.jpg|Hồ sơ chuyển nhượng đất nền chuẩn bị sẵn giúp ký đúng hạn – toàn cảnh đất nền hai bên đại lộ Võ Chí Công (ảnh thực tế)-->
+<h2>Hồ sơ chuyển nhượng đất nền cho người độc thân</h2>
+<table>
+<thead><tr><th>Giấy tờ</th><th>Số lượng</th></tr></thead>
+<tbody>
+<tr><td>Căn cước công dân (CCCD)</td><td>Bản gốc + 02 bản sao y công chứng</td></tr>
+<tr><td>Thông tin cư trú trên VNeID</td><td>02 bản photo</td></tr>
+<tr><td>Giấy xác nhận tình trạng hôn nhân (độc thân)</td><td>Bản gốc + 02 bản sao y công chứng</td></tr>
+</tbody>
+</table>
+<p>Giấy xác nhận tình trạng hôn nhân xin tại UBND phường, xã nơi cư trú; nên xin sớm vì thường mất vài ngày làm việc. Hồ sơ chuyển nhượng đất nền của người độc thân gọn hơn, nhưng giấy xác nhận độc thân phải đúng thời điểm ký nên đừng dùng lại giấy đã xin cho việc khác từ lâu.</p>
+<h2>Lưu ý: bản sao công chứng phải còn hạn 6 tháng</h2>
+<p>Khi ký HĐCN, tất cả bản sao y công chứng trong hồ sơ chuyển nhượng đất nền cần còn trong vòng 6 tháng kể từ ngày chứng thực. Bản sao cũ hơn sẽ phải làm lại, nên anh chị kiểm tra ngày trên dấu công chứng trước khi đi ký. Theo Luật Đất đai 2024, hợp đồng chuyển nhượng quyền sử dụng đất được công chứng hoặc chứng thực theo quy định (xem giải thích của <a href="https://thuvienphapluat.vn/phap-luat-nha-dat/hop-dong-chuyen-nhuong-quyen-su-dung-dat-la-gi-co-bat-buoc-phai-cong-chung-chung-thuc-khong-5072.html">Thư viện Pháp luật</a>).</p>
+<h2>Lô đất vay ngân hàng: thêm 3 việc phải làm</h2>
+<ol>
+<li><strong>Ký đúng hạn TBMK:</strong> lô vay càng cần ký đúng hạn, vì trễ hạn sẽ phát sinh lãi phạt chậm ký.</li>
+<li><strong>Giải ngân trong ngày ký HĐCN:</strong> ngân hàng cần giải ngân ngay trong ngày ký hợp đồng chuyển nhượng; giải ngân trễ sẽ bị tính lãi phạt trên số tiền giải ngân chậm. Anh chị giữ lại chứng từ giải ngân để đối chiếu.</li>
+<li><strong>Làm việc với ngân hàng trước ngày ký:</strong> đề nghị cán bộ tín dụng cập nhật thông tin, hình ảnh sổ mới nhất của lô đất và rà lại hồ sơ vay, để đủ điều kiện giải ngân ngay khi ký xong HĐCN.</li>
+</ol>
+<p>Với lô vay, hồ sơ chuyển nhượng đất nền và hồ sơ vay phải khớp nhau về tên người đứng tên, tình trạng hôn nhân và thông tin lô đất – lệch một chi tiết là ngân hàng có thể chưa giải ngân trong ngày.</p>
+<h2>Nên tự làm thủ tục sang sổ hay nhờ dịch vụ?</h2>
+<p>Sau khi ký HĐCN, người mua làm thủ tục đăng ký biến động để được cấp sổ đứng tên mình. Hiệp thường khuyên khách đăng ký tự làm sổ: anh chị chủ động theo dõi hồ sơ tại văn phòng đăng ký đất đai và biết rõ từng khoản phí, thuế phải nộp. Khách bận hoặc ở xa có thể hỏi thêm phương án hỗ trợ.</p>
+<h2>Checklist trước ngày ký</h2>
+<ul>
+<li>Đã nhận TBMK và xác nhận lịch ký.</li>
+<li>CCCD gốc, bản sao y công chứng còn hạn 6 tháng.</li>
+<li>Bản photo thông tin cư trú VNeID.</li>
+<li>Giấy đăng ký kết hôn hoặc giấy xác nhận độc thân (gốc + sao y).</li>
+<li>Lô vay: ngân hàng đã xác nhận đủ điều kiện giải ngân trong ngày ký.</li>
+</ul>
+<p>Đánh dấu đủ 5 mục trên là hồ sơ chuyển nhượng đất nền của anh chị đã sẵn sàng; Hiệp vẫn khuyên chụp lại toàn bộ giấy tờ gửi người tư vấn xem trước một ngày cho chắc.</p>
+<p>Các trường hợp khác như ký tài sản riêng, ủy quyền cho người khác ký thay cần hồ sơ riêng – anh chị liên hệ để được hướng dẫn trước, tránh đến nơi mới thiếu giấy tờ. Xem thêm các lô đất nền đang có sổ: <a href="/du-an/dat-nen-vo-chi-cong/">đất nền Võ Chí Công</a>, <a href="/du-an/dat-nen-con-dau-hoa-xuan/">đất nền Cồn Dầu Hòa Xuân</a>.</p>
+<p>Cần kiểm tra hồ sơ chuyển nhượng đất nền trước ngày ký hoặc nhờ rà hồ sơ vay: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Hồ sơ chuyển nhượng đất nền 2026: giấy tờ cần mang khi ký',
+			'desc'      => 'Hồ sơ chuyển nhượng đất nền gồm CCCD, VNeID, giấy kết hôn hoặc xác nhận độc thân, bản sao công chứng còn hạn 6 tháng; lưu ý ký đúng hạn và giải ngân lô vay.',
+			'points'    => array(
+				'Nhận thông báo mời ký (TBMK) là kiểm tra lịch ký ngay – ký trễ hạn có thể phát sinh lãi phạt',
+				'Đã kết hôn: CCCD vợ và chồng (gốc + 02 sao y), 02 photo VNeID mỗi người, giấy đăng ký kết hôn (gốc + 02 sao y)',
+				'Độc thân: CCCD (gốc + 02 sao y), 02 photo VNeID, giấy xác nhận độc thân (gốc + 02 sao y)',
+				'Bản sao công chứng phải còn trong 6 tháng',
+				'Lô vay: giải ngân trong ngày ký HĐCN, làm việc trước với ngân hàng',
+			),
+			'faq'       => array(
+				array( 'Hồ sơ chuyển nhượng đất nền gồm những gì?', 'Người đã kết hôn: CCCD của vợ và chồng (bản gốc + 02 bản sao y công chứng mỗi người), 02 bản photo VNeID mỗi người, giấy đăng ký kết hôn (gốc + 02 sao y). Người độc thân: CCCD (gốc + 02 sao y), 02 bản photo VNeID, giấy xác nhận độc thân (gốc + 02 sao y).' ),
+				array( 'Bản sao công chứng trong hồ sơ chuyển nhượng đất nền có thời hạn không?', 'Khi ký hợp đồng chuyển nhượng, các bản sao y công chứng cần còn trong vòng 6 tháng kể từ ngày chứng thực.' ),
+				array( 'Lô đất vay ngân hàng cần lưu ý gì khi ký hợp đồng chuyển nhượng?', 'Ký đúng hạn thông báo mời ký, ngân hàng giải ngân ngay trong ngày ký hợp đồng chuyển nhượng (trễ sẽ bị tính lãi phạt), và làm việc trước với ngân hàng để hồ sơ vay đủ điều kiện giải ngân.' ),
+				array( 'Ủy quyền hoặc ký tài sản riêng cần hồ sơ gì?', 'Các trường hợp này cần giấy tờ riêng như hợp đồng ủy quyền hoặc văn bản thỏa thuận tài sản riêng; nên liên hệ trước để được hướng dẫn cụ thể.' ),
+			),
+		),
+		'sources'  => array( 'https://thuvienphapluat.vn/phap-luat-nha-dat/hop-dong-chuyen-nhuong-quyen-su-dung-dat-la-gi-co-bat-buoc-phai-cong-chung-chung-thuc-khong-5072.html' ),
+	);
+
 	return $posts;
 }
