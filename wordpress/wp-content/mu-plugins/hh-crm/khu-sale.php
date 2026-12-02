@@ -1966,3 +1966,24 @@ function hh_sale_maillink_consume( $raw ) {
 	wp_safe_redirect( hh_sale_url() );
 	exit;
 }
+
+/**
+ * Một lần (anh Hiệp 02/12/2026 "Gỡ luôn"): tắt tự chia vòng và gỡ tên sale phụ trách khỏi các khách đã chia trước đây.
+ * Chỉ xoá ô "người phụ trách" – khách, số điện thoại, ghi chú chăm sóc, trạng thái giữ nguyên trong wp-admin → Khách hàng.
+ */
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'hh_sale_owner_cleared' ) || ! hh_sale_leads_off() ) {
+			return;
+		}
+		update_option( 'hh_sale_autoassign', '0', false );
+		$ids = get_posts( array( 'post_type' => 'khach-hang', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids', 'meta_key' => 'hh_sale_owner' ) ); // phpcs:ignore WordPress.DB.SlowDBQuery
+		foreach ( $ids as $id ) {
+			delete_post_meta( $id, 'hh_sale_owner' );
+			hh_sale_log( $id, 'Gỡ người phụ trách (khu Sale không chia khách)' );
+		}
+		update_option( 'hh_sale_owner_cleared', (string) count( $ids ), false );
+	},
+	30
+);
