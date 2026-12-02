@@ -299,3 +299,6 @@
 | CHỜ | Sun | 03/12 | (bài web 02/12 16:30) Cho thuê Sun Saphia dịp Tết và năm mới | cho-thue-sun-saphia-residence-dip-tet (chờ) |
 | CHỜ | Sun | 03/12 | (bài web 02/12 18:30) Khai báo lưu trú Sun Saphia khi cho thuê | khai-bao-luu-tru-sun-saphia-residence (chờ) |
 | 02/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP (không có tin mới → tự chọn): Đầu tư cho thuê Đà Nẵng – so sánh 4 loại hình (thẻ nền xanh tự làm; 1 link bình luận) | /dau-tu-cho-thue-da-nang-so-sanh-loai-hinh/ |
+| 02/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Hồ sơ chuyển nhượng đất nền 2026 (thẻ nền xanh tự làm; KHÔNG link, không tin phụ) | /ho-so-chuyen-nhuong-dat-nen/ |
+| CHỜ | Sun | 03/12 | (bài web 02/12 11:15) Sự kiện Sun Saphia 05/12/2026 – ưu tiên đăng sáng 03/12 | su-kien-sun-saphia-residence-05-12-2026 (chờ) |
+| CHỜ | Sun | 03/12 | (bài web 02/12 15:30) Tiến độ S-Light Tower 11/2026 | tien-do-s-light-tower-11-2026 (chờ) |
