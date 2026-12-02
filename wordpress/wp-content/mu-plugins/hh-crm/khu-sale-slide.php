@@ -120,6 +120,20 @@ function hh_slide_project( $p ) {
 	if ( $usp ) {
 		$S[] = array( 'key', 'Key – điểm bán hàng chính', hh_slide_ul( $usp, 6, 130, true ) );
 	}
+	// Giới thiệu dự án trong 30 giây (ghép từ dữ liệu dự án) – sale tập nói theo.
+	$pf    = (float) $m( 'hh_p_price_from' );
+	$pitch = array_filter(
+		array(
+			$title . ( $m( 'hh_p_type' ) ? ' là ' . mb_strtolower( hh_slide_cut( $m( 'hh_p_type' ), 60 ) ) : '' ) . ( $m( 'hh_p_developer' ) ? ' của ' . hh_slide_cut( $m( 'hh_p_developer' ), 70 ) : '' ) . '.',
+			$m( 'hh_p_address' ) ? 'Vị trí: ' . hh_slide_cut( $m( 'hh_p_address' ), 110 ) . '.' : '',
+			trim( ( $m( 'hh_p_units' ) ? hh_slide_cut( $m( 'hh_p_units' ), 60 ) : '' ) . ( $m( 'hh_p_unit_area' ) ? ', diện tích ' . hh_slide_cut( $m( 'hh_p_unit_area' ), 50 ) : '' ), ', ' ) ? trim( ( $m( 'hh_p_units' ) ? hh_slide_cut( $m( 'hh_p_units' ), 60 ) : '' ) . ( $m( 'hh_p_unit_area' ) ? ', diện tích ' . hh_slide_cut( $m( 'hh_p_unit_area' ), 50 ) : '' ), ', ' ) . '.' : '',
+			$usp ? 'Điểm mạnh nhất: ' . hh_slide_cut( $usp[0], 120 ) . '.' : '',
+			$pf > 0 ? 'Giá chỉ từ khoảng ' . rtrim( rtrim( number_format( $pf / 1000, 2, ',', '.' ), '0' ), ',' ) . ' tỷ (tham khảo).' : ( $m( 'hh_p_price_m2' ) ? 'Giá tham khảo: ' . hh_slide_cut( $m( 'hh_p_price_m2' ), 90 ) . '.' : '' ),
+			$m( 'hh_p_handover' ) ? 'Bàn giao: ' . hh_slide_cut( $m( 'hh_p_handover' ), 80 ) . '.' : '',
+			'Anh/chị đang tìm căn để ở hay đầu tư để em lọc căn phù hợp ạ?',
+		)
+	);
+	$S[] = array( 'sec', 'Giới thiệu dự án trong 30 giây', hh_slide_ul( $pitch, 7, 170, true ) . '<p class="note">Tập nói trôi chảy đoạn này khi gọi điện lần đầu – luôn kết thúc bằng một câu hỏi.</p>' );
 
 	// Tổng quan.
 	$h = hh_slide_kv(
@@ -138,6 +152,21 @@ function hh_slide_project( $p ) {
 	);
 	if ( $h ) {
 		$S[] = array( 'sec', 'Tổng quan dự án', $h );
+	}
+	if ( $m( 'hh_p_design_desc' ) ) {
+		$S[] = array( 'sec', 'Thiết kế', '<p class="lead">' . esc_html( hh_slide_cut( $m( 'hh_p_design_desc' ), 420 ) ) . '</p>' );
+	}
+	$zones = $tbl( 'hh_p_zones', 4 );
+	if ( $zones ) {
+		$S[] = array( 'sec', 'Các phân khu', hh_slide_table( array( 'Phân khu', 'Loại sản phẩm', 'Quy mô', 'Tình trạng' ), $zones, 7 ) );
+	}
+	$gal = array_slice( array_filter( array_map( static fn( $a ) => hh_slide_img_url( $a, 'large' ), $ids( 'hh_p_gallery' ) ) ), 0, 4 );
+	if ( count( $gal ) >= 2 ) {
+		$g = '<div class="gal g' . count( $gal ) . ' ph">';
+		foreach ( $gal as $u ) {
+			$g .= '<img src="' . esc_url( $u ) . '" alt="">';
+		}
+		$S[] = array( 'sec', 'Hình ảnh dự án', $g . '</div><p class="note">Ảnh phối cảnh / thực tế – khi gửi khách ghi rõ ảnh nào là phối cảnh.</p>' );
 	}
 
 	// Vị trí + liên kết vùng.
@@ -172,6 +201,33 @@ function hh_slide_project( $p ) {
 	if ( $types ) {
 		$S[] = array( 'sec', 'Các loại sản phẩm', hh_slide_table( array( 'Loại', 'Diện tích', 'Phòng ngủ', 'Giá tham khảo' ), $types, 8 ) );
 	}
+	$gio = array_values( array_filter( $tbl( 'hh_p_hot_units', 5 ), static fn( $r ) => '' !== trim( (string) $r[0] ) && ! preg_match( '/^[A-ZĐ]{1,5}\d*-\d+/u', trim( (string) $r[0] ) ) ) );
+	if ( $gio ) {
+		$S[] = array( 'sec', $m( 'hh_p_hot_title' ) ? hh_slide_cut( $m( 'hh_p_hot_title' ), 60 ) : 'Giỏ hàng đang mở bán', hh_slide_table( array( 'Dòng sản phẩm', 'Khu', 'Diện tích', 'Ghi chú' ), array_map( static fn( $r ) => array( $r[0], $r[1], $r[3], $r[4] ), $gio ), 7 ) . '<p class="note">Không gửi mã căn cho khách khi chưa được phép – gửi bảng hàng đầy đủ qua Zalo sau khi khách để lại số.</p>' );
+	}
+	// Khách phù hợp: suy ra từ loại sản phẩm + hình thức sở hữu.
+	$tx  = mb_strtolower( implode( ' ', array_map( static fn( $r ) => $r[0], $types ) ) . ' ' . $m( 'hh_p_type' ) . ' ' . $m( 'hh_p_ownership' ) );
+	$fit = array();
+	if ( preg_match( '/studio|1pn|1 pn|1 phòng/u', $tx ) ) {
+		$fit[] = 'Nhà đầu tư vốn vừa phải, mua cho thuê: studio, 1PN – tổng tiền thấp, dễ cho thuê.';
+	}
+	if ( preg_match( '/2pn|3pn|2 phòng|3 phòng|liền kề|biệt thự|nhà phố/u', $tx ) ) {
+		$fit[] = 'Gia đình mua để ở / nghỉ dưỡng: căn 2PN, 3PN hoặc nhà thấp tầng – hỏi trường học, chợ, hướng nắng.';
+	}
+	if ( preg_match( '/shophouse|khối đế|kinh doanh/u', $tx ) ) {
+		$fit[] = 'Khách kinh doanh: shophouse, khối đế thương mại – hỏi lưu lượng khách, mặt tiền.';
+	}
+	if ( preg_match( '/penthouse|sky villa|duplex/u', $tx ) ) {
+		$fit[] = 'Khách tài chính mạnh, mua sản phẩm hiếm: penthouse, sky villa.';
+	}
+	if ( preg_match( '/50 năm|thương mại dịch vụ|tmdv/u', $tx ) ) {
+		$fit[] = 'Lưu ý: căn hộ trên đất thương mại dịch vụ, thời hạn theo dự án – nói rõ với khách mua để ở lâu dài.';
+	} elseif ( preg_match( '/lâu dài/u', $tx ) ) {
+		$fit[] = 'Sở hữu lâu dài – điểm cộng với khách mua để ở, để lại cho con.';
+	}
+	if ( $fit ) {
+		$S[] = array( 'sec', 'Khách hàng phù hợp', hh_slide_ul( $fit, 5, 160, true ) );
+	}
 	$lay = array_slice( array_filter( array_map( static fn( $a ) => hh_slide_img_url( $a, 'medium_large' ), $ids( 'hh_p_unit_layouts' ) ) ), 0, 4 );
 	if ( $lay ) {
 		$g = '<div class="gal g' . count( $lay ) . '">';
@@ -204,6 +260,12 @@ function hh_slide_project( $p ) {
 		$S[] = array( 'sec', 'Lịch thanh toán', hh_slide_table( array( 'Đợt', 'Thời điểm', 'Tỷ lệ' ), $pay, 9 ) );
 	}
 	$h = hh_slide_kv( array( 'Hỗ trợ vay' => $m( 'hh_p_loan' ), 'Ngân hàng' => $m( 'hh_p_loan_bank' ), 'Tỷ lệ vay tối đa' => $m( 'hh_p_loan_ratio' ) ? $m( 'hh_p_loan_ratio' ) . '%' : '', 'Thời hạn' => $m( 'hh_p_loan_years' ) ? $m( 'hh_p_loan_years' ) . ' năm' : '', 'Hỗ trợ lãi 0%' => $m( 'hh_p_loan_zero_months' ) ? $m( 'hh_p_loan_zero_months' ) . ' tháng' : '', 'Ân hạn gốc' => $m( 'hh_p_loan_grace' ) ? $m( 'hh_p_loan_grace' ) . ' tháng' : '' ) );
+	$h .= hh_slide_kv( array( 'Hỗ trợ lãi 0%' => (int) $m( 'hh_p_loan_zero_months' ) ? (int) $m( 'hh_p_loan_zero_months' ) . ' tháng' : '', 'Ân hạn nợ gốc' => (int) $m( 'hh_p_loan_grace' ) ? (int) $m( 'hh_p_loan_grace' ) . ' tháng' : '' ) );
+	$lr  = (float) $m( 'hh_p_loan_ratio' );
+	if ( $pf > 0 && $lr > 0 && $lr < 100 ) {
+		$fmt = static fn( $tr ) => $tr >= 1000 ? rtrim( rtrim( number_format( $tr / 1000, 2, ',', '.' ), '0' ), ',' ) . ' tỷ' : number_format( $tr, 0, ',', '.' ) . ' triệu';
+		$h  .= '<p class="lead frag">Ví dụ căn giá từ <b>' . esc_html( $fmt( $pf ) ) . '</b>, vay ' . (int) $lr . '% → khoản vay khoảng <b>' . esc_html( $fmt( $pf * $lr / 100 ) ) . '</b>, vốn tự có khoảng <b>' . esc_html( $fmt( $pf * ( 100 - $lr ) / 100 ) ) . '</b> (chưa tính phí, VAT theo từng căn).</p>';
+	}
 	if ( $h ) {
 		$S[] = array( 'sec', 'Vay ngân hàng', $h );
 	}
@@ -217,6 +279,9 @@ function hh_slide_project( $p ) {
 
 	// Q&A: câu hỏi hiện trước, bấm tiếp mới hiện câu trả lời.
 	$faq = function_exists( 'hh_sale_pairs' ) ? hh_sale_pairs( $m( '_hh_sale_faq' ) ) : array();
+	if ( ! $faq ) {
+		$faq = array_values( array_filter( $tbl( 'hh_p_faq', 2 ), static fn( $r ) => '' !== $r[0] && '' !== $r[1] ) ); // Chưa có Q&A riêng cho sale: dùng câu hỏi thường gặp trên trang dự án.
+	}
 	foreach ( array_chunk( array_slice( $faq, 0, 12 ), 3 ) as $i => $chunk ) {
 		$h = '<dl class="qa">';
 		foreach ( $chunk as $q ) {
@@ -224,9 +289,25 @@ function hh_slide_project( $p ) {
 		}
 		$S[] = array( 'sec', 'Khách hay hỏi' . ( $i ? ' (tiếp)' : '' ), $h . '</dl>' );
 	}
+	// Xử lý băn khoăn thường gặp – câu trả lời ghép từ dữ liệu chính dự án.
+	$obj = array_filter(
+		array(
+			array( '"Giá cao quá"', trim( ( $m( 'hh_p_offer_title' ) ? 'Nêu ưu đãi đang có: ' . hh_slide_cut( $m( 'hh_p_offer_title' ), 90 ) . '. ' : '' ) . ( $pay ? 'Chia nhỏ theo lịch thanh toán ' . count( $pay ) . ' đợt – không phải trả hết ngay. ' : '' ) . 'So đơn giá/m² cùng loại căn, cùng khu vực.' ) ),
+			array( '"Để anh/chị suy nghĩ thêm"', trim( ( $m( 'hh_p_offer_deadline' ) ? 'Ưu đãi có hạn tới ' . hh_slide_cut( $m( 'hh_p_offer_deadline' ), 40 ) . '. ' : '' ) . 'Hẹn lịch xem dự án / nhà mẫu cụ thể; gửi 1–2 căn hợp nhất thay vì cả bảng hàng.' ) ),
+			array( '"Pháp lý thế nào?"', trim( ( $m( 'hh_p_legal' ) ? hh_slide_cut( $m( 'hh_p_legal' ), 110 ) . '. ' : '' ) . ( $m( 'hh_p_ownership' ) ? 'Sở hữu: ' . hh_slide_cut( $m( 'hh_p_ownership' ), 70 ) . '. ' : '' ) . 'Hướng dẫn khách tra cứu trên thongtinbds.moc.gov.vn.' ) ),
+			array( '"Vay có nặng không?"', $m( 'hh_p_loan' ) || $lr ? trim( ( $lr ? 'Vay tối đa ' . (int) $lr . '%. ' : '' ) . ( (int) $m( 'hh_p_loan_zero_months' ) ? 'Chủ đầu tư hỗ trợ lãi ' . (int) $m( 'hh_p_loan_zero_months' ) . ' tháng. ' : '' ) . 'Tính cho khách tiền trả hằng tháng sau ưu đãi để khách chủ động.' ) : '' ),
+		),
+		static fn( $r ) => '' !== $r[1]
+	);
+	$h = '<dl class="qa">';
+	foreach ( array_slice( $obj, 0, 4 ) as $o ) {
+		$h .= '<dt>' . esc_html( $o[0] ) . '</dt><dd class="frag">' . esc_html( hh_slide_cut( $o[1], 170 ) ) . '</dd>';
+	}
+	$S[] = array( 'sec', 'Xử lý băn khoăn thường gặp', $h . '</dl>' );
 	if ( $m( '_hh_sale_notes' ) ) {
 		$S[] = array( 'warn', 'Lưu ý khi tư vấn', hh_slide_ul( $own( '_hh_sale_notes' ), 6, 150, true ) );
 	}
+	$S[] = array( 'key', 'Sau buổi học, làm ngay', hh_slide_ul( array( 'Nói được phần "Giới thiệu dự án trong 30 giây" không cần nhìn slide.', 'Thuộc 3 điểm bán hàng chính và giá chỉ từ.', 'Gửi thử link trang dự án hiephoangmt.com cho 1 khách cũ.', 'Làm bài "Kiểm tra dự án này" trong Khu Sale, đạt từ 80%.' ), 4, 140, true ) );
 
 	// Câu hỏi kiểm tra tự sinh từ dữ liệu dự án (đổi mỗi lần mở).
 	if ( function_exists( 'hh_sale_build_quiz' ) ) {
@@ -235,6 +316,19 @@ function hh_slide_project( $p ) {
 		foreach ( $qs as $i => $q ) {
 			$S[] = hh_slide_quiz( $q, $i + 1, count( $qs ) );
 		}
+	}
+	// Mục lục (chèn sau trang bìa): các phần có trong bộ slide.
+	$secs = array();
+	foreach ( $S as $x ) {
+		if ( in_array( $x[0], array( 'sec', 'key', 'split', 'img', 'warn' ), true ) ) {
+			$secs[ preg_replace( '/ \(tiếp\)$/u', '', $x[1] ) ] = 1;
+		}
+	}
+	$secs = array_keys( $secs );
+	if ( count( $secs ) > 3 ) {
+		$half = (int) ceil( count( $secs ) / 2 );
+		$col  = static fn( $a, $o ) => '<ol class="toc" start="' . ( $o + 1 ) . '">' . implode( '', array_map( static fn( $t ) => '<li>' . esc_html( $t ) . '</li>', $a ) ) . '</ol>';
+		array_splice( $S, 1, 0, array( array( 'sec', 'Nội dung buổi học', '<div class="cols">' . $col( array_slice( $secs, 0, $half ), 0 ) . $col( array_slice( $secs, $half ), $half ) . '</div>' ) ) );
 	}
 	$S[] = array( 'end', 'Kết thúc', '<h1>Cảm ơn cả nhà!</h1><p class="sub">Làm bài kiểm tra ' . esc_html( $title ) . ' trong Khu Sale để chốt kiến thức.</p><p class="by">' . esc_html( hh_sale_url( 'du-an/' . $p->post_name ) ) . '</p>', $cov );
 	return array( $title, $S );
@@ -268,6 +362,15 @@ function hh_slide_lesson( $slug ) {
 	}
 	for ( $i = 0; $i + 1 < count( $parts ); $i += 2 ) {
 		$S[] = array( 'sec', wp_strip_all_tags( $parts[ $i ] ), '<div class="rich">' . $clean( $parts[ $i + 1 ] ) . '</div>' );
+	}
+	// Tóm tắt: các bước / ý chính của bài + việc thực hành.
+	$heads = array();
+	for ( $i = 0; $i + 1 < count( $parts ); $i += 2 ) {
+		$heads[] = wp_strip_all_tags( $parts[ $i ] );
+	}
+	if ( count( $heads ) >= 2 ) {
+		$S[] = array( 'key', 'Tóm tắt bài', hh_slide_ul( $heads, 8, 110, true ) );
+		$S[] = array( 'sec', 'Thực hành ngay', hh_slide_ul( array( 'Chọn 1 dự án đang bán, áp dụng lần lượt từng bước vừa học.', 'Làm xong gửi kết quả (bài đăng, ảnh chụp màn hình, số liệu) vào nhóm để anh Hiệp góp ý.', 'Vào Khu Sale → bài học này → "Kiểm tra bài này", đạt từ 80%.' ), 3, 150, true ) );
 	}
 	if ( function_exists( 'hh_sale_core_questions' ) ) {
 		$qs = array_values( array_filter( hh_sale_core_questions(), static fn( $q ) => ( $q[4] ?? '' ) === $slug ) );
@@ -342,6 +445,8 @@ h3{font-size:24px;color:var(--o);margin:4px 0 8px}.cols{display:grid;grid-templa
 .qa dt{font-weight:700;color:var(--n);font-size:24px;margin-top:10px}.qa dt:before{content:"Hỏi: ";color:var(--o)}.qa dd{margin:4px 0 12px;font-size:22px;color:#334;background:#fff;border-radius:10px;padding:8px 14px}.qa dd:before{content:"Đáp: ";font-weight:700;color:#167a3e}
 .qq{font-size:32px;font-weight:700;color:var(--n);margin:0 0 22px;line-height:1.3}.opts{margin:0;padding-left:44px;font-size:26px}.opts li{margin:0 0 12px;padding:8px 16px;background:#fff;border-radius:10px;border:2px solid transparent}
 .opts.show li.ok{border-color:#16a34a;background:#e8f7ee;font-weight:700}.ans{font-size:22px;color:#334;background:#e8f7ee;border-radius:10px;padding:10px 16px}
+.toc{margin:0;padding-left:36px;font-size:25px;font-weight:600;color:var(--n)}.toc li{margin:0 0 12px;padding-left:6px}.toc li::marker{color:var(--o);font-weight:800}
+.gal.ph img{object-fit:cover;background:#ddd}.rich figure{margin:6px 0;background:#fff;border-radius:12px;padding:10px}.rich figure svg{display:block;width:100%;max-height:430px}.rich figcaption{font-size:16px;color:var(--mut);text-align:center}.rich .mk-goal{background:var(--n);color:#fff;border-radius:12px;padding:14px 18px}.rich .mk-goal b{color:var(--o2)}.rich .mk-tip{background:#fff7f2;border-left:6px solid var(--o);border-radius:10px;padding:10px 16px;font-size:22px}.rich .mk-no{background:#fdecea;border-left:6px solid #dc2626;border-radius:10px;padding:10px 16px;font-size:22px}
 .rich{font-size:25px}.rich p{margin:0 0 14px}.rich ol,.rich ul{margin:0 0 12px;padding-left:34px}.rich li{margin:0 0 8px}.rich table{font-size:19px}
 .frag{visibility:hidden}.frag.vis{visibility:visible;animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
 #ui{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;align-items:center;justify-content:center;padding:8px;opacity:.15;transition:opacity .2s;z-index:5}#ui:hover{opacity:1}

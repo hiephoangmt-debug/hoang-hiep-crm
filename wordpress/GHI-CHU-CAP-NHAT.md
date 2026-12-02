@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.434**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.435**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.435 (giao diện 2.16.72)
+
+- Slide đào tạo dự án đủ ý hơn: mục lục buổi học, "Giới thiệu dự án trong 30 giây" (sale tập nói), thiết kế, phân khu, hình ảnh dự án, giỏ hàng đang mở bán (ẩn mã căn), khách hàng phù hợp, vay ngân hàng kèm ví dụ vốn tự có, hỏi đáp (lấy từ trang dự án khi chưa có Q&A riêng), xử lý băn khoăn thường gặp, việc cần làm sau buổi học.
+- Slide bài học: giữ hình minh hoạ từng bước, thêm "Tóm tắt bài" và "Thực hành ngay" trước phần câu hỏi.
 
 ## Có gì mới – 2.20.434 (giao diện 2.16.72)
 
