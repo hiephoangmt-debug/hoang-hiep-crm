@@ -2096,5 +2096,79 @@ HTML
 		),
 	);
 
+	/* ---------------- 03/12 06:30 – Đường Nguyễn Sinh Sắc nối dài (Ban Đô thị HĐND thẩm tra 2/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'duong-nguyen-sinh-sac-noi-dai',
+		'title'          => 'Đường Nguyễn Sinh Sắc nối dài hơn 9.400 tỷ đồng: HĐND thẩm tra, trục 60 m nối Đông – Tây Liên Chiểu',
+		'excerpt'        => 'Sáng 2/12/2026, Ban Đô thị HĐND TP Đà Nẵng thẩm tra dự án đường Nguyễn Sinh Sắc nối dài (phường Hòa Khánh): dài khoảng 2,5 km, nền đường 60 m, tổng mức đầu tư sơ bộ hơn 9.400 tỷ đồng, thực hiện 2026 – 2032, trình kỳ họp HĐND cuối năm.',
+		'keyword'        => 'đường Nguyễn Sinh Sắc nối dài',
+		'keywords_extra' => array( 'dự án giao thông Hòa Khánh', 'hạ tầng Liên Chiểu 2026', 'trục Đông Tây Đà Nẵng' ),
+		'project'        => 'vinhomes-hai-van-bay',
+		'schedule'       => '2026-12-03 06:30',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Liên Chiểu', 'Hòa Khánh', 'Giao thông', 'HĐND' ),
+		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt'      => 'Đường Nguyễn Sinh Sắc nối dài – hạ tầng giao thông Đà Nẵng nhìn từ trên cao (ảnh tư liệu)',
+		'content'        => <<<HTML
+<p>Dự án <strong>đường Nguyễn Sinh Sắc nối dài</strong> tại phường Hòa Khánh tiếp tục được đưa ra bàn: sáng 2/12/2026, Ban Đô thị HĐND thành phố Đà Nẵng thẩm tra nội dung dự án để trình Kỳ họp cuối năm 2026 của HĐND thành phố khóa XI (theo Báo Đà Nẵng). Đây là tuyến giao thông có tổng mức đầu tư sơ bộ hơn 9.400 tỷ đồng, nền đường rộng 60 m, dự kiến thực hiện từ năm 2026 đến 2032.</p>
+<!--hh-featured-->
+<h2>Đường Nguyễn Sinh Sắc nối dài: thông tin chính</h2>
+<table>
+<tbody>
+<tr><th>Vị trí</th><td>Phường Hòa Khánh, TP Đà Nẵng</td></tr>
+<tr><th>Điểm đầu</th><td>Ngã ba giao cắt đường Tôn Đức Thắng và đường Nguyễn Sinh Sắc</td></tr>
+<tr><th>Điểm cuối</th><td>Giao với đường Hoàng Văn Thái</td></tr>
+<tr><th>Chiều dài</th><td>Hơn 2,5 km (khoảng 2,52 km theo nội dung trình HĐND)</td></tr>
+<tr><th>Nền đường</th><td>Rộng 60 m</td></tr>
+<tr><th>Tổng mức đầu tư</th><td>Sơ bộ hơn 9.400 tỷ đồng (khoảng 9.407 tỷ đồng)</td></tr>
+<tr><th>Thời gian thực hiện</th><td>2026 – 2032</td></tr>
+<tr><th>Đất rừng chuyển mục đích</th><td>Khoảng 25,73 ha</td></tr>
+</tbody>
+</table>
+<p>Theo Báo Đà Nẵng (8/9/2026), tuyến dự kiến đi qua các khu dân cư Chơn Tâm 1 đến 6, Đà Sơn 5, Đà Sơn 6, Khánh Sơn 1, 2 và 3. UBND phường Hòa Khánh đã tổ chức hội nghị công bố dự án và triển khai điều tra, khảo sát, ghi nhận hiện trạng.</p>
+<h2>Vì sao cần đường Nguyễn Sinh Sắc nối dài?</h2>
+<p>Định hướng của dự án là tạo trục giao thông xuyên suốt từ đường Nguyễn Tất Thành (phân khu Ven vịnh) đến đường Hoàng Văn Thái (phân khu Lõi xanh), kết nối với Vành đai phía Tây 1, Vành đai phía Tây 2 và cao tốc Hòa Liên – Túy Loan, tăng liên kết giữa khu vực phía Đông và phía Tây thành phố. Tại buổi thẩm tra, mục tiêu được nêu thêm là giảm áp lực cho đường Hoàng Văn Thái hiện nay, hạn chế nguy cơ ùn tắc.</p>
+<p>Nói đơn giản, đường Nguyễn Sinh Sắc nối dài sẽ là một "trục ngang" mới của Liên Chiểu: từ vùng ven vịnh đi thẳng lên phía tây, nơi có các tuyến vành đai và cao tốc, thay vì dồn xe vào vài tuyến hiện hữu.</p>
+<!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Đường Nguyễn Sinh Sắc nối dài góp thêm một trục kết nối Đông – Tây cho mạng lưới giao thông Đà Nẵng (ảnh tư liệu toàn cảnh thành phố)-->
+<h2>HĐND thẩm tra ngày 2/12/2026 – bước tiếp theo</h2>
+<p>Việc Ban Đô thị HĐND thẩm tra là bước trước khi HĐND thành phố xem xét tại kỳ họp cuối năm 2026. Dự án có diện tích dự kiến chuyển mục đích sử dụng rừng khoảng 25,73 ha, nên ngoài chủ trương đầu tư còn liên quan thủ tục chuyển mục đích sử dụng rừng theo quy định. Cùng đợt, Ban Đô thị cũng thẩm tra một dự án giao thông trọng điểm khác liên quan các tuyến quốc lộ phía tây.</p>
+<p>Các con số hiện là <strong>sơ bộ</strong>; tổng mức đầu tư, quy mô giải phóng mặt bằng có thể thay đổi sau thẩm định. Hiệp sẽ cập nhật khi HĐND có nghị quyết chính thức về đường Nguyễn Sinh Sắc nối dài.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<ul>
+<li><b>Liên Chiểu thêm một trục lớn:</b> nền đường 60 m là quy mô trục chính. Khi hình thành, các khu dân cư dọc tuyến ở Hòa Khánh dễ kết nối ra vành đai, cao tốc và vùng ven vịnh hơn.</li>
+<li><b>Giá đất dọc tuyến:</b> khu vực có hạ tầng mới thường được quan tâm sớm. Tuy vậy dự án mới ở bước trình HĐND, thời gian thực hiện tới 2032 – người mua nên kiểm tra quy hoạch, tình trạng giải tỏa từng thửa, tránh mua theo tin đồn "đất mặt tiền đường 60 m".</li>
+<li><b>Hệ hạ tầng phía bắc:</b> cùng với cảng Liên Chiểu và các tuyến vành đai phía tây, tuyến này làm rõ hơn vai trò phía bắc Đà Nẵng là vùng logistics, công nghiệp và đô thị mới (xem thêm <a href="/bat-dong-san-lien-chieu-cang-lien-chieu/">bất động sản Liên Chiểu và cảng Liên Chiểu</a>).</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/vinhomes-hai-van-bay/">Vinhomes Hải Vân Bay</a> – khu đô thị phía bắc Đà Nẵng; mạng lưới trục Đông – Tây và vành đai phía tây giúp kết nối với khu vực Hòa Khánh, Liên Chiểu thuận hơn.</li>
+<li><a href="/du-an/dragon-smart-city/">Dragon Smart City</a> – khu đô thị tại Liên Chiểu, cùng vùng hưởng lợi khi hạ tầng giao thông phía bắc được mở rộng.</li>
+<li><a href="/du-an/the-ori-garden/">The Ori Garden</a> – căn hộ tại khu đô thị Bàu Tràm (Liên Chiểu), khu vực dân cư đông, cần thêm trục giao thông giảm tải.</li>
+</ul>
+<p>Muốn xem bất động sản khu Liên Chiểu – Hòa Khánh có pháp lý rõ, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: <a href="https://baodanang.vn/phuong-hoa-khanh-sap-co-du-an-duong-nguyen-sinh-sac-noi-dai-hon-9-400-ty-dong-3351397.html">Báo Đà Nẵng (8/9/2026) – "Phường Hòa Khánh sắp có dự án đường Nguyễn Sinh Sắc nối dài hơn 9.400 tỷ đồng"</a>; Báo Đà Nẵng (2/12/2026) – Ban Đô thị HĐND thành phố thẩm tra dự án đường Nguyễn Sinh Sắc nối dài trình Kỳ họp cuối năm 2026. Số liệu là sơ bộ theo nội dung trình, có thể thay đổi.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Đường Nguyễn Sinh Sắc nối dài 9.400 tỷ: HĐND thẩm tra',
+			'desc'      => 'Đường Nguyễn Sinh Sắc nối dài (Hòa Khánh, Đà Nẵng): dài khoảng 2,5 km, nền 60 m, sơ bộ hơn 9.400 tỷ đồng, thực hiện 2026 – 2032, HĐND thẩm tra 2/12.',
+			'points'    => array(
+				'Sáng 2/12/2026, Ban Đô thị HĐND TP Đà Nẵng thẩm tra dự án đường Nguyễn Sinh Sắc nối dài, trình kỳ họp cuối năm 2026',
+				'Tuyến dài khoảng 2,5 km, từ ngã ba Tôn Đức Thắng – Nguyễn Sinh Sắc tới đường Hoàng Văn Thái, nền đường 60 m',
+				'Tổng mức đầu tư sơ bộ hơn 9.400 tỷ đồng, thực hiện 2026 – 2032; dự kiến chuyển mục đích khoảng 25,73 ha rừng',
+				'Mục tiêu: trục Đông – Tây từ Nguyễn Tất Thành tới Hoàng Văn Thái, nối vành đai phía Tây và cao tốc Hòa Liên – Túy Loan',
+			),
+			'faq'       => array(
+				array( 'Đường Nguyễn Sinh Sắc nối dài đi từ đâu đến đâu?', 'Điểm đầu tại ngã ba giao cắt đường Tôn Đức Thắng – Nguyễn Sinh Sắc, điểm cuối giao đường Hoàng Văn Thái, thuộc phường Hòa Khánh, dài hơn 2,5 km (theo Báo Đà Nẵng).' ),
+				array( 'Đường Nguyễn Sinh Sắc nối dài rộng bao nhiêu?', 'Nền đường rộng 60 m.' ),
+				array( 'Tổng vốn đường Nguyễn Sinh Sắc nối dài là bao nhiêu?', 'Tổng mức đầu tư sơ bộ hơn 9.400 tỷ đồng (khoảng 9.407 tỷ đồng), thực hiện 2026 – 2032; con số có thể thay đổi sau thẩm định.' ),
+				array( 'Khi nào đường Nguyễn Sinh Sắc nối dài được quyết định đầu tư?', 'Dự án được Ban Đô thị HĐND thẩm tra ngày 2/12/2026 để trình Kỳ họp HĐND thành phố cuối năm 2026.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/phuong-hoa-khanh-sap-co-du-an-duong-nguyen-sinh-sac-noi-dai-hon-9-400-ty-dong-3351397.html',
+		),
+	);
+
 	return $posts;
 }
