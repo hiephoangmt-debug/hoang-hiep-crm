@@ -68,9 +68,9 @@ CSS2 = ('<style>.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
 I3 = RAW + '3eb3cee4369a04e633ea292c0c37fdf3dc32e60b/landing/sun-saphia/v4/img/'
 
 GAL_CSS = ('<style>.hsl{display:grid;gap:10px}.hsm{position:relative;border-radius:18px;overflow:hidden;background:#EFE7DA;aspect-ratio:16/9;box-shadow:0 22px 44px -30px rgba(10,37,64,.7)}'
-           '.hsm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease}.hsl.fc .hsm img{object-fit:contain}.hsm img.o{opacity:0}'
+           '.hsm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease}.hsl.hfit .hsm{aspect-ratio:4/3}.hsm img.o{opacity:0}'
            '.hsm .z{all:unset;position:absolute;inset:0;cursor:zoom-in}'
-           '.hsm .cp{position:absolute;left:12px;bottom:12px;background:rgba(10,37,64,.78);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;font-size:14.5px;max-width:calc(100% - 120px);pointer-events:none;text-align:left}.hsm .cp small{display:block;font-weight:500;font-size:12px;color:#DCE6EF}'
+           '.hsm .cp{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,transparent,rgba(10,37,64,.85));color:#fff;padding:28px 16px 12px;font-weight:800;font-size:15px;pointer-events:none;text-align:left}.hsm .cp small{display:inline;font-weight:500;font-size:13px;color:#DCE6EF;margin-left:8px}'
            '.hsm .ma{left:auto;right:10px;top:10px}.hsm .ar{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#0A2540;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.2)}.hsm .ar.l{left:10px}.hsm .ar.r{right:10px}'
            '.hst{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px}.hst button{all:unset;cursor:pointer;border-radius:10px;overflow:hidden;outline:2px solid transparent;outline-offset:1px;opacity:.7;transition:opacity .3s,outline-color .3s}'
            '.hst button.on{outline-color:#E96118;opacity:1}.hst button:hover{opacity:1}.hst img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}'
@@ -78,7 +78,7 @@ GAL_CSS = ('<style>.hsl{display:grid;gap:10px}.hsm{position:relative;border-radi
            '.hlb{position:fixed;inset:0;z-index:99999;background:rgba(5,15,30,.92);display:flex;align-items:center;justify-content:center;padding:18px}.hlb img{max-width:100%;max-height:84vh;border-radius:12px;box-shadow:0 30px 60px rgba(0,0,0,.5)}'
            '.hlb p{position:absolute;left:0;right:0;bottom:14px;text-align:center!important;color:#fff;font-weight:700;margin:0;font-size:14.5px}.hlb p small{display:block;font-weight:500;color:#9FB3C8;font-size:12px}'
            '.hlb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:24px;cursor:pointer}.hlb .x{top:14px;right:14px}.hlb .pv{left:12px;top:50%}.hlb .nx2{right:12px;top:50%}'
-           '@media(max-width:760px){.hsm .ar{width:36px;height:36px;font-size:19px}.hst{gap:5px}.hsm .cp{font-size:13px;padding:6px 10px}}</style>'
+           '@media(max-width:760px){.hsm .ar{width:30px;height:30px;font-size:17px;background:rgba(255,255,255,.7)}.hsm .ar.l{left:6px}.hsm .ar.r{right:6px}.hsm .ma{font-size:10px;padding:2px 7px}.hst{gap:5px}.hsm .cp{font-size:13px;padding:22px 12px 9px}.hsm .cp small{font-size:12px;margin-left:6px}}</style>'
            '<script>(function(){'
            # trình chiếu: 1 ảnh chính tự chuyển, hàng ảnh nhỏ bấm chọn
            'function init(R){var T=[].slice.call(R.querySelectorAll(".hst button")),M=R.querySelector(".hsm img"),C=R.querySelector(".hsm .cp"),i=0,tm=null,vis=false,hov=false;'
@@ -110,7 +110,7 @@ def _gal(items, fit=False):
     return ('<div class="hsl%s"><div class="hsm"><img src="%s%s.webp" width="1600" height="900" loading="lazy" decoding="async" alt="%s – ảnh minh họa">'
             '<button type="button" class="z" aria-label="Xem ảnh lớn"></button><span class="cp">%s<small>%s</small></span><span class="ma">Ảnh minh họa</span>'
             '<button type="button" class="ar l" aria-label="Ảnh trước">‹</button><button type="button" class="ar r" aria-label="Ảnh sau">›</button></div>'
-            '<div class="hst" style="grid-template-columns:repeat(%d,minmax(0,1fr))">%s</div></div>') % (' fc' if fit else '', I3, n0, t0, t0, d0, (len(items) if len(items) <= 8 else (len(items) + 1) // 2), th)
+            '<div class="hst" style="grid-template-columns:repeat(%d,minmax(0,1fr))">%s</div></div>') % (' hfit' if fit else '', I3, n0, t0, t0, d0, (len(items) if len(items) <= 8 else (len(items) + 1) // 2), th)
 
 
 def _h(k, t, p=''):
