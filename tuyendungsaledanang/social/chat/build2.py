@@ -11,10 +11,12 @@ CHATS=[
 ]
 TEXTS=[('x01','Người ta sợ thứ Hai.<br>Sale sợ khách nói “để anh suy nghĩ thêm” :))'),
        ('x02','Làm sale BĐS:<br>lương cứng để sống,<br>hoa hồng để sống sót :))')]
+NAMES={'z01':('Mẹ ❤️','Vừa truy cập'),'z02':('Anh Khách Xem Căn 2PN','Truy cập 3 ngày trước'),'z03':('Trưởng nhóm','Vừa truy cập'),'z04':('Em iu 💕','Vừa truy cập'),'z05':('Thằng bạn cty cũ','Vừa truy cập'),'z06':('Hội cà phê sáng ☕','5 thành viên')}
 CSS='''*{margin:0;box-sizing:border-box}body{font-family:'Be Vietnam Pro',-apple-system,sans-serif;background:#888}
 .c{width:1080px;min-height:1080px;background:#dfe6ef;position:relative;overflow:hidden;padding:40px 40px 50px;display:flex;flex-direction:column;gap:18px;margin-bottom:20px}
+.hd{margin:-40px -40px 10px;background:linear-gradient(90deg,#0068ff,#0a8cff);color:#fff;display:flex;align-items:center;gap:20px;padding:30px 36px}.hd .bk{font-size:60px;font-weight:300;line-height:1}.hd .av{width:84px;height:84px;border-radius:50%;background:#dbe3f0;display:flex;align-items:center;justify-content:center;font-size:44px;flex:none}.hd .nm{flex:1}.hd .nm b{display:block;font-size:36px;font-weight:700}.hd .nm span{font-size:24px;opacity:.85}.hd .ic{font-size:36px;letter-spacing:24px}
 .wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);font-size:92px;font-weight:900;color:rgba(27,45,107,.06);white-space:nowrap;text-align:center;line-height:1.1;pointer-events:none}
-.logo{position:absolute;top:34px;right:40px;text-align:right;line-height:1;font-weight:900;color:#f47c20;font-size:44px;opacity:.85}.logo small{display:block;font-size:17px;letter-spacing:2px;color:#1B2D6B;margin-top:4px}
+.logo{position:absolute;top:190px;right:40px;text-align:right;line-height:1;font-weight:900;color:#f47c20;font-size:44px;opacity:.85}.logo small{display:block;font-size:17px;letter-spacing:2px;color:#1B2D6B;margin-top:4px}
 .d{align-self:center;background:rgba(80,90,110,.35);color:#fff;font-size:28px;font-weight:600;padding:10px 26px;border-radius:99px;margin:10px 0}
 .m{position:relative;max-width:74%;font-size:38px;line-height:1.35;padding:22px 28px 16px;border-radius:22px;border:2px solid rgba(0,0,0,.05)}
 .m .t{display:block;font-size:24px;color:#8a94a6;margin-top:10px}
@@ -27,7 +29,8 @@ CSS='''*{margin:0;box-sizing:border-box}body{font-family:'Be Vietnam Pro',-apple
 '''
 o=['<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;900&display=swap" rel="stylesheet"><style>'+CSS+'</style></head><body>']
 for cid,ava,msgs in CHATS:
-    o.append(f'<div class="c" id="{cid}"><div class="wm">Tuyển Sale<br>Đà Nẵng</div><div class="logo">HIỆP<small>TUYỂN SALE ĐN</small></div>')
+    nm,st=NAMES[cid]
+    o.append(f'<div class="c" id="{cid}"><div class="hd"><span class="bk">‹</span><div class="av">{ava if cid!="z06" else "👥"}</div><div class="nm"><b>{e(nm)}</b><span>{e(st)}</span></div><span class="ic">📞 📹 ☰</span></div><div class="wm">Tuyển Sale<br>Đà Nẵng</div><div class="logo">HIỆP<small>TUYỂN SALE ĐN</small></div>')
     for m in msgs:
         k=m[0]
         if k=='D': o.append(f'<div class="d">{e(m[1])}</div>')
