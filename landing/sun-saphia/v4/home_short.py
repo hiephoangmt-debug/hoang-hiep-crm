@@ -1,3 +1,4 @@
+import os
 """Trang chủ gọn: chỉ các điểm hấp dẫn nhất + lời mời để lại số; chi tiết nằm ở các trang phụ."""
 from parts import RAW, form, MAIN, TEL, TEL_S, ZALO
 
@@ -38,7 +39,7 @@ I2 = RAW + 'd21012477c4b92571f5838844cde7774e5e1ad5d/landing/sun-saphia/v4/img/'
 
 CSS2 = ('<style>.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}.hz.rr>:first-child{order:2}'
         '.hz figure{margin:0;position:relative}.hz figure img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 26px 50px -30px rgba(10,37,64,.7)}'
-        '.ma{position:absolute;left:10px;top:10px;font-size:11px;background:rgba(0,0,0,.5);color:#fff;padding:3px 9px;border-radius:999px}'
+        '.hmap svg{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 26px 50px -30px rgba(10,37,64,.7);background:#0A2540}.ma{position:absolute;left:10px;top:10px;font-size:11px;background:rgba(0,0,0,.5);color:#fff;padding:3px 9px;border-radius:999px}'
         '.hz h3{margin:0 0 10px;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:#0A2540}.hz h3 b{color:#E96118}.hz p{color:#36506a;font-size:16px;line-height:1.65;text-align:left!important}'
         '.hcta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}.hcta a.nx{color:#0A2540;font-weight:800;text-decoration:none;border-bottom:2px solid #E96118}'
         '.hq{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#9a4a12;background:#FFF1E4;border:1px dashed #F2A46B;border-radius:12px;padding:8px 12px;margin-top:12px}'
@@ -49,9 +50,9 @@ CSS2 = ('<style>.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
         '.hd{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.hd li{display:flex;justify-content:space-between;gap:12px;background:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 8px 18px -16px rgba(10,37,64,.6);font-size:15px;color:#0A2540}.hd li b{color:#E96118;white-space:nowrap}'
         '.htab{display:flex;gap:8px;justify-content:center;margin:0 0 16px}.htab button{border:1.5px solid #0A2540;background:#fff;color:#0A2540;border-radius:999px;padding:9px 16px;font:800 14px/1 "Be Vietnam Pro",Arial,sans-serif;cursor:pointer}'
         '.htab button.on{background:#0A2540;color:#fff}.hpn[hidden],[data-pane][hidden]{display:none!important}.hcc{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:center;align-items:center;margin-top:18px}.hcc a.nx{color:#0A2540;font-weight:800;text-decoration:none;border-bottom:2px solid #E96118}'
-        '.ht4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.ht4 figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#0A2540}'
-        '.ht4 img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.ht4 figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-weight:800;font-size:14.5px;background:linear-gradient(180deg,transparent,rgba(10,37,64,.9))}'
-        '.ht4 figcaption small{display:block;font-weight:500;font-size:12.5px;color:#DCE6EF}'
+        '.ht4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.ht4 figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#fff;border:1px solid #eadfcb;box-shadow:0 14px 28px -22px rgba(10,37,64,.6)}'
+        '.ht4 img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.ht4 figcaption{padding:11px 13px 13px;color:#0A2540;font-weight:800;font-size:15px}'
+        '.ht4 figcaption small{display:block;font-weight:500;font-size:13px;color:#557585;margin-top:2px}'
         '.hlc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hlc>div{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eadfcb;display:flex;flex-direction:column}'
         '.hlc .im{position:relative;background:#f7f3ec}.hlc .im img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}.hlc .im img.v3{object-fit:cover}'
         '.hlc .sw{position:absolute;right:8px;bottom:8px;display:flex;background:rgba(10,37,64,.85);border-radius:999px;padding:3px}.hlc .sw button{border:0;background:transparent;color:#fff;font:800 12px/1 "Be Vietnam Pro",Arial,sans-serif;padding:6px 10px;border-radius:999px;cursor:pointer}.hlc .sw button.on{background:#E96118}'
@@ -93,7 +94,7 @@ def body(ctx='Trang chủ'):
           '<div class="hcdt"><i>🏢</i><div><b>Chủ đầu tư Sun Group</b><p>Nhà phát triển của Bà Nà Hills, Cầu Vàng, InterContinental Sơn Trà – thương hiệu đứng sau những biểu tượng du lịch của Đà Nẵng.</p></div></div>'
           '<div class="hcc">' + _pop(ctx, 'tổng quan', 'Nhận hồ sơ dự án qua Zalo') + '</div></div></section>')
     # 3. Vị trí
-    s += ('<section class="sec" id="vi-tri"><div class="wrap"><div class="hz"><figure>' + _img('so-do-vi-tri-ve-tinh-1030', 1030, 900, 'Sơ đồ vị trí Sun Saphia Residence trên trục Võ Nguyên Giáp') + '<span class="ma">Ảnh minh họa</span></figure><div>'
+    s += ('<section class="sec" id="vi-tri"><div class="wrap"><div class="hz"><figure class="hmap">' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'qh-map.svg'), encoding='utf8').read().strip() + '<span class="ma" style="left:auto;right:10px">Sơ đồ minh họa</span></figure><div>'
           '<div class="hs-h" style="text-align:left;margin:0 0 10px"><span>VỊ TRÍ</span></div>'
           '<h3>Mặt tiền <b>Võ Nguyên Giáp</b> – giữa dải resort nổi tiếng</h3>'
           '<p>Vị trí không thể nhân bản: trước mặt là biển, cạnh bên là công viên ven biển 2,45 ha, xung quanh là các resort 5 sao.</p>'
