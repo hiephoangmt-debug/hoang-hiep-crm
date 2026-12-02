@@ -9,18 +9,18 @@
 - **Tên gọi:** "Sơn Thủy" là chữ Hán-Việt của "Non Nước", tên gọi theo bãi tắm Sơn Thủy và các tuyến Sơn Thủy Đông, Thủy Sơn.
 - **Địa giới:** thuộc phường Hòa Hải cũ, nay là phường Ngũ Hành Sơn sau sắp xếp năm 2025.
 - **Vị trí trên trục biển:** đoạn giữa biển Mỹ Khê ở phía Bắc và Non Nước – Ngũ Hành Sơn ở phía Nam, ngay đầu đường Trường Sa.
-- **Ranh dùng trong bài (theo khoanh của Hoàng Hiệp):** dải đô thị nằm giữa **Lê Văn Hiến** và **Trường Sa**, từ **Nguyễn Đức Thuận** xuống tới **chân núi Ngũ Hành Sơn**. Đây là ranh theo cách gọi thị trường, không phải ranh hành chính.
+- **Ranh dùng trong bài (theo khoanh của Hoàng Hiệp):** dải đô thị nằm giữa **Lê Văn Hiến** và **Trường Sa**, từ **Nguyễn Đức Thuận** xuống tới đường **Phạm Hữu Nhật** (chân núi Ngũ Hành Sơn). Đây là ranh theo cách gọi thị trường, không phải ranh hành chính.
 
 ## 2. Ranh giới 4 phía
 
 | Phía | Giáp | Ghi chú |
 |---|---|---|
 | **Bắc** | Đường **Nguyễn Đức Thuận** | **Sun Saphia Residence** nằm ở góc Đông Bắc của khu, là lô góc Nguyễn Đức Thuận – Võ Nguyên Giáp/Trường Sa. Bên kia đường là khu Mỹ An – Khuê Mỹ, Crowne Plaza và khu đất Hòn Ngọc Á Châu. |
-| **Nam** | **Chân núi Ngũ Hành Sơn** – khu Danang Marriott | Xa hơn là Huyền Trân Công Chúa, Non Nước và làng đá mỹ nghệ. |
+| **Nam** | Đường **Phạm Hữu Nhật** (chân núi Ngũ Hành Sơn) – khu Danang Marriott | Xa hơn là Huyền Trân Công Chúa, Non Nước và làng đá mỹ nghệ. |
 | **Đông** | Đường **Trường Sa** | Bên kia đường là dải mặt biển: công viên biển 2,45 ha, KDL The Song, bãi tắm Sơn Thủy, Hyatt Regency, Marriott, rồi tới biển. |
 | **Tây** | Đường **Lê Văn Hiến** (48 m, trục chính đi Hội An) | Bên kia đường là cụm Sơn Thủy 1–12, rồi tới sông Cổ Cò. Qua sông là Hòa Quý, nơi có Sun Riverpolis / FourS Tower. |
 
-Khu dài khoảng 1,8 km theo hướng Bắc – Nam, rộng khoảng 0,5–0,6 km theo hướng Đông – Tây, tổng cộng khoảng 100 ha. **Minh Mạng** cắt ngang giữa khu và chạm Trường Sa đúng mép Nam công viên biển 2,45 ha.
+Khu dài khoảng 1,8 km theo hướng Bắc – Nam, rộng khoảng 0,5–0,6 km theo hướng Đông – Tây, tổng cộng khoảng 98 ha (ranh bám tim đường theo OpenStreetMap). **Minh Mạng** cắt ngang giữa khu và chạm Trường Sa đúng mép Nam công viên biển 2,45 ha.
 
 ## 3. Cấu trúc bên trong khu
 
