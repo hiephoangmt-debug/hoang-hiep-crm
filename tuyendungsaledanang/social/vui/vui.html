@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:'Be Vietnam Pro',sans-serif;background:#ddd}
+.c{width:1080px;height:1350px;position:relative;overflow:hidden;background:#1B2D6B;color:#fff;margin-bottom:20px}
+.top{position:absolute;top:48px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:25px;z-index:3}
+.top b{color:#f47c20}.top .h{background:rgba(255,255,255,.12);padding:8px 18px;border-radius:99px}
+.cta{position:absolute;left:0;right:0;bottom:0;height:150px;background:#f47c20;display:flex;align-items:center;justify-content:space-between;padding:0 64px;z-index:3}
+.cta .l{font-size:25px;font-weight:700;line-height:1.35}.cta .l b{display:block;font-size:31px;font-weight:900}
+.cta .r{background:#fff;color:#1B2D6B;font-weight:900;font-size:30px;padding:18px 26px;border-radius:16px}
+h1{font-size:68px;line-height:1.12;font-weight:900}h1 em{font-style:normal;color:#f47c20}
+/* 1 phỏng vấn */
+.chat{position:absolute;top:290px;left:64px;right:64px;display:flex;flex-direction:column;gap:18px}
+.m{display:flex;gap:16px;align-items:flex-end;max-width:84%}
+.m img{width:66px;height:66px;border-radius:50%;border:3px solid #f47c20;flex:none}
+.m .b{background:#fff;color:#1B2D6B;font-size:33px;font-weight:700;padding:18px 26px;border-radius:28px 28px 28px 6px;line-height:1.3}
+.m.me{align-self:flex-end;flex-direction:row-reverse}
+.m.me .b{background:#2c448f;color:#fff;border-radius:28px 28px 6px 28px}
+.m.me .av{width:66px;height:66px;border-radius:50%;background:#f47c20;display:flex;align-items:center;justify-content:center;font-size:36px;flex:none}
+.m .b.p{background:#f47c20;color:#fff;font-weight:900;font-size:36px}
+/* 2 kỳ vọng */
+.half{position:absolute;left:0;right:0}
+.kv{top:0;height:560px;background:url(../../img/ky-ket-casamia-1.jpg) center 40%/cover}
+.kv:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,45,107,.55) 0%,rgba(27,45,107,.2) 30%,rgba(27,45,107,.2) 55%,rgba(27,45,107,.95) 100%)}
+.lab{position:absolute;z-index:2;font-weight:900;font-size:40px;padding:10px 26px;border-radius:14px}
+.tt{top:560px;bottom:150px;background:#fff;color:#1B2D6B;padding:46px 64px}
+.call{display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:700;padding:16px 0;border-bottom:2px dashed #d6dcec}
+.call span{font-size:40px}.call b{font-weight:900}
+.call.win{color:#f47c20;border:0;font-size:38px}
+.note{margin-top:20px;font-size:31px;font-weight:800;line-height:1.35}
+/* 3 dấu hiệu */
+.list{position:absolute;top:400px;left:64px;right:64px;display:flex;flex-direction:column;gap:20px}
+.it{display:flex;gap:22px;align-items:center;background:rgba(255,255,255,.08);border-radius:22px;padding:20px 24px;font-size:31px;font-weight:700;line-height:1.3}
+.it i{font-style:normal;flex:none;width:52px;height:52px;border-radius:12px;background:#f47c20;display:flex;align-items:center;justify-content:center;font-size:32px}
+.score{position:absolute;left:64px;right:64px;bottom:178px;font-size:30px;font-weight:800;line-height:1.4;color:#ffd2ad}
+/* 4 thứ hai */
+.cols{position:absolute;top:400px;left:64px;right:64px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.col{border-radius:28px;padding:30px 28px}
+.col.a{background:#2a3a73}.col.b{background:#fff;color:#1B2D6B}
+.col h3{font-size:32px;font-weight:900;margin-bottom:18px}
+.st{font-size:29px;font-weight:700;padding:14px 0;line-height:1.3}
+.st+.st:before{content:'↓';display:block;font-size:30px;opacity:.5;margin:-6px 0 8px}
+.col.b .st.last{color:#f47c20;font-weight:900}
+.road{position:absolute;left:64px;right:64px;bottom:182px;font-size:28px;font-weight:700;line-height:1.45;color:#dfe5f5}
+.road b{color:#f47c20}
+/* 5 hỏi đáp */
+.qa{position:absolute;top:360px;left:64px;right:64px;display:flex;flex-direction:column;gap:22px}
+.q{background:#fff;color:#1B2D6B;border-radius:24px;padding:24px 28px}
+.q b{display:block;font-size:31px;font-weight:900;margin-bottom:8px}
+.q span{font-size:28px;font-weight:600;line-height:1.35;color:#33405c}.q span em{font-style:normal;color:#f47c20;font-weight:800}
+.strip{position:absolute;left:0;right:0;bottom:150px;height:200px;background-size:cover;z-index:1}.strip:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#1B2D6B,rgba(27,45,107,.15) 55%)}.strip span{position:absolute;right:64px;bottom:16px;font-size:22px;font-weight:700;background:rgba(27,45,107,.75);padding:6px 14px;border-radius:99px}
+.big{position:absolute;font-size:340px;font-weight:900;color:rgba(255,255,255,.05);line-height:1}
+</style></head><body>
+
+<!-- 1 -->
+<div class="c" id="v1">
+<div class="top"><span>TUYỂN SALE BĐS ĐÀ NẴNG <b>· Hoàng Hiệp</b></span><span class="h">#ĐiLàmVui</span></div>
+<h1 style="position:absolute;top:130px;left:64px;right:64px">Phỏng vấn sale,<br><em>bản không diễn</em> 😅</h1>
+<div class="chat">
+ <div class="m"><img src="../../img/hoang-hiep-avatar.jpg"><div class="b">Em có kinh nghiệm chưa?</div></div>
+ <div class="m me"><div class="av">🙋</div><div class="b">Dạ… chưa ạ.</div></div>
+ <div class="m"><img src="../../img/hoang-hiep-avatar.jpg"><div class="b">Có điện thoại không?</div></div>
+ <div class="m me"><div class="av">🙋</div><div class="b">Dạ có.</div></div>
+ <div class="m"><img src="../../img/hoang-hiep-avatar.jpg"><div class="b">Có thích nói chuyện không?</div></div>
+ <div class="m me"><div class="av">🙋</div><div class="b">Mẹ em bảo em nói nhiều quá 🙈</div></div>
+ <div class="m"><img src="../../img/hoang-hiep-avatar.jpg"><div class="b p">Đủ 2/3 rồi. 1/3 còn lại<br>bên anh đào tạo!</div></div>
+</div>
+<div class="strip" style="background-image:url(../../img/hop-dau-ngay.jpg);background-position:center 40%"><span>Họp đầu ngày của đội Hiệp</span></div>
+<div class="cta"><div class="l"><b>Nhận cả người chưa có kinh nghiệm</b>Pro Sales 7–10tr/tháng + hoa hồng</div><div class="r">Nộp hồ sơ →</div></div>
+</div>
+
+<!-- 2 -->
+<div class="c" id="v2">
+<div class="half kv"></div>
+<div class="top"><span>TUYỂN SALE BĐS ĐÀ NẴNG <b>· Hoàng Hiệp</b></span><span class="h">#ĐiLàmVui</span></div>
+<div class="lab" style="top:300px;left:64px;background:#fff;color:#1B2D6B">KỲ VỌNG ✨</div>
+<div style="position:absolute;z-index:2;top:385px;left:64px;right:64px;font-size:38px;font-weight:900;line-height:1.25;text-shadow:0 3px 14px rgba(0,0,0,.5)">Mặc vest, cà phê view biển,<br>sáng chốt một căn, chiều chốt căn nữa.</div>
+<div class="lab" style="top:530px;left:64px;background:#f47c20;color:#fff">THỰC TẾ THÁNG ĐẦU 📞</div>
+<div class="half tt">
+ <div class="call" style="margin-top:22px"><span>📞 Gọi</span><b>50 cuộc</b></div>
+ <div class="call"><span>😐 "Em đang bận"</span><b>40</b></div>
+ <div class="call"><span>🙅 "Không có nhu cầu"</span><b>9</b></div>
+ <div class="call win"><span>🎉 "Cuối tuần dẫn anh đi xem"</span><b>1</b></div>
+ <div class="note">…và chính cuộc số 1 đó trả lương cho 49 cuộc kia. Hỗ trợ <span style="color:#f47c20">50–100% chi phí marketing</span> để có khách hỏi thật.</div>
+</div>
+<div class="cta"><div class="l"><b>Thưởng marketing đến 10tr/giao dịch</b>Không hứa giàu nhanh, hứa đường đi rõ</div><div class="r">Nộp hồ sơ →</div></div>
+</div>
+
+<!-- 3 -->
+<div class="c" id="v3">
+<div class="big" style="right:-30px;top:120px">5</div>
+<div class="top"><span>TUYỂN SALE BĐS ĐÀ NẴNG <b>· Hoàng Hiệp</b></span><span class="h">#ĐiLàmVui</span></div>
+<h1 style="position:absolute;top:140px;left:64px;right:64px">5 dấu hiệu bạn đang<br><em>phí tài năng sale</em></h1>
+<div class="list">
+ <div class="it"><i>✓</i>Đi ăn cả nhóm, lần nào cũng chốt quán bạn chọn.</div>
+ <div class="it"><i>✓</i>Đi chợ được bớt giá chỉ vì nói chuyện hợp cô bán hàng.</div>
+ <div class="it"><i>✓</i>Tư vấn đồng nghiệp 15 phút, họ mua luôn. Bạn: 0đ hoa hồng.</div>
+ <div class="it"><i>✓</i>Lương cố định, tài ăn nói thì… làm không công.</div>
+ <div class="it"><i>✓</i>Bạn đang đọc tới đây và gật gù.</div>
+</div>
+<div class="score">Đủ 3/5: nhắn Hiệp. Đủ 5/5: nộp hồ sơ luôn, tài năng cũng có hạn sử dụng đó 😄</div>
+<div class="cta"><div class="l"><b>Đào tạo từ 0 · Có người kèm</b>HĐLĐ, BHYT, BHXH đầy đủ</div><div class="r">Nộp hồ sơ →</div></div>
+</div>
+
+<!-- 4 -->
+<div class="c" id="v4">
+<div class="top"><span>TUYỂN SALE BĐS ĐÀ NẴNG <b>· Hoàng Hiệp</b></span><span class="h">#ĐiLàmVui</span></div>
+<h1 style="position:absolute;top:140px;left:64px;right:64px">Sáng <em>thứ Hai</em><br>của mỗi người 😴</h1>
+<div class="cols">
+ <div class="col a"><h3>Dân công sở</h3>
+  <div class="st">⏰ Mở mắt</div><div class="st">📅 Nhìn lịch</div><div class="st">😮‍💨 Thở dài</div><div class="st">💸 Nhìn lương</div><div class="st">😮‍💨 Thở dài lần 2</div></div>
+ <div class="col b"><h3>Sale BĐS</h3>
+  <div class="st">⏰ Mở mắt</div><div class="st">📅 Nhìn lịch hẹn khách</div><div class="st">📊 Nhìn bảng hoa hồng</div><div class="st last">💪 "Ừ thôi, dậy!"</div></div>
+</div>
+<div class="road">Lộ trình: Nhân viên → Chuyên viên → Pro Sales → <b>Trưởng nhóm/Trưởng phòng 10–20tr/tháng</b> + hoa hồng.<br><b>3 tháng</b> xét lương một lần, không phải chờ "cuối năm tính".</div>
+<div class="cta"><div class="l"><b>Làm nhiều thì được nhiều</b>23–25 Nguyễn Phước Lan, Đà Nẵng</div><div class="r">Nộp hồ sơ →</div></div>
+</div>
+
+<!-- 5 -->
+<div class="c" id="v5">
+<div class="big" style="right:-10px;top:90px">?</div>
+<div class="top"><span>TUYỂN SALE BĐS ĐÀ NẴNG <b>· Hoàng Hiệp</b></span><span class="h">#ĐiLàmVui</span></div>
+<h1 style="position:absolute;top:140px;left:64px;right:64px">Hỏi thật,<br><em>đáp thật</em> 🤝</h1>
+<div class="qa">
+ <div class="q"><b>❓ Làm sale có áp lực không?</b><span>Có. Việc không áp lực thì lương thường cũng… <em>không áp lực</em>.</span></div>
+ <div class="q"><b>❓ Chưa có chứng chỉ môi giới?</b><span>Vào rồi học. Web có sẵn <em>bộ ôn thi và thi thử miễn phí</em>.</span></div>
+ <div class="q"><b>❓ Phải tự bỏ tiền chạy quảng cáo?</b><span>Công ty hỗ trợ <em>50–100%</em>. Ví của bạn được bảo vệ.</span></div>
+ <div class="q"><b>❓ Có hợp đồng, bảo hiểm không?</b><span><em>HĐLĐ, BHYT, BHXH</em> đầy đủ. Không làm kiểu "cộng tác cho vui".</span></div>
+</div>
+<div class="strip" style="background-image:url(../../img/doi-23-11/doi-03.jpg);background-position:center 45%"><span>Đội Hiệp · 23/11/2026</span></div>
+<div class="cta"><div class="l"><b>Còn thắc mắc? Gọi thẳng Hiệp</b>📞 0904 567 009</div><div class="r">Nộp hồ sơ →</div></div>
+</div>
+</body></html>
