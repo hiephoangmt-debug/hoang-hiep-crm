@@ -25,6 +25,31 @@ html{scroll-padding-top:84px}
 @media(max-width:900px){.vt-burger{display:flex}}
 .lead-form .lf-ok{text-align:center;padding:18px 6px}
 .lead-form .lf-ok b{display:block;font-size:1.15rem;margin-bottom:6px}
+.hero-side{display:none}
+@media(min-width:1100px){
+.phero .container{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:48px}
+.phero .container>*{grid-column:1}
+.phero .container>.hero-side{display:block;grid-column:2;grid-row:1/span 8;align-self:start;margin-top:34px}
+}
+.hero-side .hs-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px 20px;margin-bottom:14px;color:#dbe4f5}
+.hero-side .hs-t{font-weight:800;color:#fff;font-size:1.05rem;margin:0 0 10px}
+.hero-side table{width:100%;border-collapse:collapse;font-size:.95rem}
+.hero-side th{font-weight:600;color:#9fb0d4;text-align:right;padding:4px 0 8px;font-size:.85rem}
+.hero-side th:first-child,.hero-side td:first-child{text-align:left}
+.hero-side td{padding:8px 0;border-top:1px solid rgba(255,255,255,.12);text-align:right}
+.hero-side td b{color:#ffb15c}
+.hero-side tr.hl td{color:#fff;font-weight:700}
+.hero-side .hs-n{font-size:.85rem;color:#9fb0d4;margin:10px 0 0}
+.hero-side ol{list-style:none;margin:0;padding:0;counter-reset:hs}
+.hero-side ol li{counter-increment:hs;position:relative;padding:0 0 12px 40px;line-height:1.45}
+.hero-side ol li:last-child{padding-bottom:0}
+.hero-side ol li:before{content:counter(hs);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#ff7a00;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.hero-side ol li b{color:#fff}
+.hero-side ul.hs-w{margin:0;padding:0 0 0 18px}.hero-side ul.hs-w li{margin:0 0 6px}
+.hero-side .hs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.hero-side .hs-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 6px;text-align:center;font-size:.8rem;color:#c9d4ec}
+.hero-side .hs-stats b{display:block;color:#ffb15c;font-size:1.15rem}
+.hero-side .hs-safe{font-size:.88rem;color:#c9d4ec;margin:0}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 """
 
@@ -111,6 +136,28 @@ def set_seo(s, name):
     return head + "</head>" + body
 
 
+def hero_side(name):
+    """Cột phải phần đầu trang (máy tính): biểu phí, 3 bước, cam kết – không để trống khoảng bên phải."""
+    if "vi-tra-sau" in name:
+        first = ('<div class="hs-card"><p class="hs-t">Ví trả sau hỗ trợ</p><ul class="hs-w">'
+                 '<li><b>MoMo</b> Ví Trả Sau</li><li><b>SPayLater</b> (Shopee)</li><li><b>Kredivo</b></li><li><b>Home PayLater</b></li></ul>'
+                 '<p class="hs-n">Phí tuỳ ví và hạn mức – báo trước, đồng ý mới làm.</p></div>')
+    else:
+        hl = 2 if ("sacombank" in name or "vpbank" in name) else 0
+        rows = [("Visa", "1,9%", "1,8%"), ("JCB, Mastercard", "2,0%", "1,9%"), ("Sacombank, VPBank", "2,1%", "1,9%")]
+        cls = ' class="hl"'
+        tr = "".join(f'<tr{cls if i == hl else ""}><td>{a}</td><td><b>{b}</b></td><td><b>{c}</b></td></tr>' for i, (a, b, c) in enumerate(rows))
+        first = ('<div class="hs-card"><p class="hs-t">Biểu phí tham khảo 2026</p><table><tr><th>Loại thẻ</th><th>Đáo hạn</th><th>Rút tiền</th></tr>'
+                 + tr + '</table><p class="hs-n">Báo phí trước, đồng ý mới làm, có hoá đơn từng giao dịch.</p></div>')
+    steps = ('<div class="hs-card"><p class="hs-t">Làm thế nào? 3 bước</p><ol>'
+             '<li><b>Để lại số hoặc chat</b> – nhận báo phí trong 5 phút.</li>'
+             '<li><b>Chọn làm tại chỗ hoặc tận nơi</b> – nhân viên có mặt sau 20–30 phút.</li>'
+             '<li><b>Giao dịch trước mặt bạn</b> – khoảng 15 phút, tiền mặt hoặc chuyển khoản.</li></ol></div>')
+    stats = ('<div class="hs-stats"><div><b>15\'</b>mỗi giao dịch</div><div><b>7h30–21h</b>tất cả các ngày</div><div><b>30+</b>ngân hàng</div></div>')
+    safe = '<p class="hs-safe">🔒 Không hỏi OTP, CVV, mật khẩu · Không yêu cầu chuyển cọc trước.</p>'
+    return '<aside class="hero-side" aria-label="Tóm tắt dịch vụ">' + first + steps + stats + safe + '</aside>'
+
+
 CHAT = open(os.path.join(HERE, "chatbox.js"), encoding="utf-8").read()
 
 
@@ -130,6 +177,7 @@ def main():
     srcs.append((os.path.join(HERE, "lp-extra", "old-home.html"), "old-home.html"))
     for path, name in srcs:
         s = set_seo(convert(open(path, encoding="utf-8").read()), name)
+        s = re.sub(r'(<section class="phero">\s*<div class="container">)', lambda m: m.group(1) + hero_side(name), s, count=1)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         print(name, len(s) // 1024, "KB")
 

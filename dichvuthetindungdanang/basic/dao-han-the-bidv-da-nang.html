@@ -409,6 +409,31 @@ html{scroll-padding-top:84px}
 @media(max-width:900px){.vt-burger{display:flex}}
 .lead-form .lf-ok{text-align:center;padding:18px 6px}
 .lead-form .lf-ok b{display:block;font-size:1.15rem;margin-bottom:6px}
+.hero-side{display:none}
+@media(min-width:1100px){
+.phero .container{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:48px}
+.phero .container>*{grid-column:1}
+.phero .container>.hero-side{display:block;grid-column:2;grid-row:1/span 8;align-self:start;margin-top:34px}
+}
+.hero-side .hs-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px 20px;margin-bottom:14px;color:#dbe4f5}
+.hero-side .hs-t{font-weight:800;color:#fff;font-size:1.05rem;margin:0 0 10px}
+.hero-side table{width:100%;border-collapse:collapse;font-size:.95rem}
+.hero-side th{font-weight:600;color:#9fb0d4;text-align:right;padding:4px 0 8px;font-size:.85rem}
+.hero-side th:first-child,.hero-side td:first-child{text-align:left}
+.hero-side td{padding:8px 0;border-top:1px solid rgba(255,255,255,.12);text-align:right}
+.hero-side td b{color:#ffb15c}
+.hero-side tr.hl td{color:#fff;font-weight:700}
+.hero-side .hs-n{font-size:.85rem;color:#9fb0d4;margin:10px 0 0}
+.hero-side ol{list-style:none;margin:0;padding:0;counter-reset:hs}
+.hero-side ol li{counter-increment:hs;position:relative;padding:0 0 12px 40px;line-height:1.45}
+.hero-side ol li:last-child{padding-bottom:0}
+.hero-side ol li:before{content:counter(hs);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#ff7a00;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.hero-side ol li b{color:#fff}
+.hero-side ul.hs-w{margin:0;padding:0 0 0 18px}.hero-side ul.hs-w li{margin:0 0 6px}
+.hero-side .hs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.hero-side .hs-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 6px;text-align:center;font-size:.8rem;color:#c9d4ec}
+.hero-side .hs-stats b{display:block;color:#ffb15c;font-size:1.15rem}
+.hero-side .hs-safe{font-size:.88rem;color:#c9d4ec;margin:0}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://www.the-tin-dung-da-nang.com/"}, {"@type": "ListItem", "position": 2, "name": "Đáo hạn thẻ tín dụng Đà Nẵng", "item": "https://www.the-tin-dung-da-nang.com/dao-han-the-tin-dung-da-nang"}, {"@type": "ListItem", "position": 3, "name": "Đáo hạn thẻ BIDV", "item": "https://www.the-tin-dung-da-nang.com/dao-han-the-bidv-da-nang"}]}</script>
@@ -442,7 +467,7 @@ html{scroll-padding-top:84px}
 
 <main>
 <section class="phero">
-  <div class="container">
+  <div class="container"><aside class="hero-side" aria-label="Tóm tắt dịch vụ"><div class="hs-card"><p class="hs-t">Biểu phí tham khảo 2026</p><table><tr><th>Loại thẻ</th><th>Đáo hạn</th><th>Rút tiền</th></tr><tr class="hl"><td>Visa</td><td><b>1,9%</b></td><td><b>1,8%</b></td></tr><tr><td>JCB, Mastercard</td><td><b>2,0%</b></td><td><b>1,9%</b></td></tr><tr><td>Sacombank, VPBank</td><td><b>2,1%</b></td><td><b>1,9%</b></td></tr></table><p class="hs-n">Báo phí trước, đồng ý mới làm, có hoá đơn từng giao dịch.</p></div><div class="hs-card"><p class="hs-t">Làm thế nào? 3 bước</p><ol><li><b>Để lại số hoặc chat</b> – nhận báo phí trong 5 phút.</li><li><b>Chọn làm tại chỗ hoặc tận nơi</b> – nhân viên có mặt sau 20–30 phút.</li><li><b>Giao dịch trước mặt bạn</b> – khoảng 15 phút, tiền mặt hoặc chuyển khoản.</li></ol></div><div class="hs-stats"><div><b>15'</b>mỗi giao dịch</div><div><b>7h30–21h</b>tất cả các ngày</div><div><b>30+</b>ngân hàng</div></div><p class="hs-safe">🔒 Không hỏi OTP, CVV, mật khẩu · Không yêu cầu chuyển cọc trước.</p></aside>
     <p class="crumbs" style="display:block"><a href="https://www.the-tin-dung-da-nang.com/">Trang chủ</a> › <a href="https://www.the-tin-dung-da-nang.com/dao-han-the-tin-dung-da-nang">Đáo hạn thẻ tín dụng Đà Nẵng</a> › Đáo hạn thẻ BIDV</p>
     <h1>Đáo Hạn Thẻ Tín Dụng BIDV Tại Đà Nẵng</h1>
     <p class="intro">Thẻ BIDV sắp đến hạn? Hỗ trợ đáo hạn và rút tiền thẻ tín dụng BIDV (Visa, Mastercard, JCB…) trong 15 phút, tại cửa hàng hoặc tận nơi khắp Đà Nẵng.</p>
