@@ -2577,5 +2577,89 @@ HTML
 		),
 	);
 
+	/* ---------------- 02/12 11:15 – Sự kiện Sun Saphia Residence 05/12/2026 "Nâng tầm phong vị sống" tại Royal Lotus (anh Hiệp gửi thư mời 02/12) ---------------- */
+	$posts[] = array(
+		'slug'     => 'su-kien-sun-saphia-residence-05-12-2026',
+		'title'    => 'Sự kiện Sun Saphia Residence 05/12/2026 "Nâng tầm phong vị sống": ca sĩ Tùng Dương, 8 phần quà quay số, đăng ký tham dự',
+		'excerpt'  => 'Sự kiện giới thiệu dự án Sun Saphia Residence "Nâng tầm phong vị sống" diễn ra 08:30 thứ Bảy 05/12/2026 tại Royal Lotus Đà Nẵng, 120A Nguyễn Văn Thoại: ca sĩ Tùng Dương biểu diễn, 8 phần quà quay số may mắn. Thông tin và cách đăng ký.',
+		'keyword'  => 'sự kiện Sun Saphia Residence',
+		'keywords_extra' => array( 'Nâng tầm phong vị sống', 'Sun Saphia Residence Royal Lotus', 'Sun Saphia Residence Tùng Dương' ),
+		'project'  => 'sun-saphia-residence',
+		'schedule' => '2026-12-02 11:15',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Saphia Residence', 'Sự kiện dự án', 'Sun Group' ),
+		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-hoang-hon-bien-tren-cao.jpg',
+		'image_alt' => 'Sự kiện Sun Saphia Residence 05/12/2026 – phối cảnh tòa tháp bên biển Sơn Thủy lúc hoàng hôn',
+		'content'  => <<<HTML
+<p><strong>Sự kiện Sun Saphia Residence</strong> với chủ đề <em>"Nâng tầm phong vị sống"</em> diễn ra lúc <strong>08:30 thứ Bảy, ngày 05/12/2026</strong> tại <strong>Royal Lotus Đà Nẵng – 120A Nguyễn Văn Thoại, Ngũ Hành Sơn</strong>. Theo thư mời, đây là sự kiện giới thiệu dự án kết hợp biểu diễn âm nhạc của ca sĩ <strong>Tùng Dương</strong> và chương trình quay số may mắn với 8 phần quà cho khách tham dự.</p>
+<!--hh-featured-->
+<p>Sau buổi giới thiệu đầu tiên ngày 15/11 tại Sun Gallery, sự kiện Sun Saphia Residence lần này dời về khách sạn ven biển Mỹ Khê, gần dự án hơn, để khách vừa nghe giới thiệu vừa hình dung được khu bãi tắm Sơn Thủy nơi tòa tháp đang hình thành.</p>
+<h2>Thông tin sự kiện Sun Saphia Residence 05/12/2026</h2>
+<table>
+<tbody>
+<tr><th>Chủ đề</th><td>Nâng tầm phong vị sống – Thăng hoa cùng âm nhạc, đón lộc cùng Saphia</td></tr>
+<tr><th>Thời gian</th><td>08:30, thứ Bảy 05/12/2026</td></tr>
+<tr><th>Địa điểm</th><td>Royal Lotus Đà Nẵng – 120A Nguyễn Văn Thoại, phường Ngũ Hành Sơn</td></tr>
+<tr><th>Khách mời</th><td>Ca sĩ Tùng Dương</td></tr>
+<tr><th>Quà tặng</th><td>8 phần quà quay số may mắn cho khách tham dự</td></tr>
+<tr><th>Đăng ký</th><td>Gọi/Zalo Hoàng Hiệp 0904 567 009 để giữ chỗ và nhận tài liệu trước</td></tr>
+</tbody>
+</table>
+<p>Royal Lotus nằm trên đường Nguyễn Văn Thoại, đoạn gần biển Mỹ Khê. Từ đây đi về phía Nam theo Võ Nguyên Giáp – Trường Sa khoảng vài km là tới khu bãi tắm Sơn Thủy, vị trí của dự án.</p>
+<h2>Ca sĩ Tùng Dương tại sự kiện Sun Saphia Residence</h2>
+<p>Điểm nhấn nghệ thuật của sự kiện Sun Saphia Residence ngày 05/12 là phần biểu diễn của Tùng Dương – một trong những giọng ca nội lực hàng đầu làng nhạc Việt. Ban tổ chức đặt tên phần này là "Thăng hoa cùng âm nhạc", kết hợp phần giới thiệu dự án với không khí một buổi hòa nhạc buổi sáng cuối tuần.</p>
+<p>Với khách đi cùng gia đình, đây là dịp vừa nghe nhạc vừa tìm hiểu dự án mà không mang cảm giác một buổi chào bán khô cứng. Hiệp gợi ý anh chị đến sớm khoảng 15 – 20 phút để làm thủ tục, nhận số quay thưởng và có chỗ ngồi gần sân khấu.</p>
+<h2>8 phần quà quay số may mắn</h2>
+<ul>
+<li><strong>01 giải Nhất:</strong> Smart Tivi LG UHD 4K 75 inch.</li>
+<li><strong>02 giải Nhì:</strong> máy lọc không khí kết hợp quạt Dyson Pure Cool Tower.</li>
+<li><strong>05 giải Ba:</strong> nồi chiên không dầu Philips.</li>
+</ul>
+<p>Quà dành cho khách tham dự sự kiện Sun Saphia Residence, quay số trong chương trình – nên ở lại đến cuối buổi để không lỡ phần quay thưởng. Thể lệ chi tiết do ban tổ chức công bố tại sự kiện.</p>
+<!--hh-img:img/sun-saphia/sun-saphia-cdt-toa-thap-ngay.jpg|Phối cảnh tòa tháp 30 tầng được giới thiệu tại sự kiện Sun Saphia Residence 05/12/2026, bên biển Sơn Thủy (ảnh chủ đầu tư)-->
+<h2>Dự án được giới thiệu tại sự kiện Sun Saphia Residence</h2>
+<p>Theo tài liệu chủ đầu tư đã công bố, đây là những thông tin chính của dự án anh chị sẽ được nghe tại sự kiện:</p>
+<ul>
+<li><strong>Vị trí:</strong> giao lộ Võ Nguyên Giáp – Nguyễn Đức Thuận – Trường Sa, khu bãi tắm Sơn Thủy, phường Ngũ Hành Sơn; đối diện công viên, bãi tắm 2,45 ha thành phố đang đầu tư.</li>
+<li><strong>Quy mô:</strong> 1 tòa 30 tầng, cao 114 m, 2 tầng hầm, 782 căn – 513 studio, 108 căn 1PN+, 133 căn 2PN; tầng 30 penthouse.</li>
+<li><strong>Pháp lý:</strong> căn hộ thương mại dịch vụ, thời hạn 50 năm kể từ 17/09/2026.</li>
+<li><strong>Bàn giao:</strong> dự kiến 11/2028, liền tường trừ tủ bếp và thiết bị bếp; chiều cao tầng 3,5 m.</li>
+<li><strong>Tiện ích:</strong> bể bơi view biển, gym, yoga, pilates, kid club, khối đế thương mại.</li>
+</ul>
+<p>Xem đầy đủ mặt bằng, loại căn và mô hình 4D trên trang <a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a>; chương trình buổi giới thiệu trước ở bài <a href="/su-kien-gioi-thieu-sun-saphia-residence-15-11-2026/">sự kiện giới thiệu ngày 15/11</a>.</p>
+<!--hh-img:img/sun-saphia/sun-saphia-tien-ich-ho-boi-1.jpg|Hồ bơi nhìn biển – tiện ích được trình bày tại sự kiện Sun Saphia Residence (phối cảnh chủ đầu tư)-->
+<h2>Nên chuẩn bị gì trước sự kiện Sun Saphia Residence?</h2>
+<ol>
+<li><strong>Xác định mục đích mua</strong>: để ở, nghỉ dưỡng gia đình hay cho thuê – mỗi mục đích hợp loại căn và dãy căn khác nhau (xem <a href="/chon-can-sun-saphia-residence-day-mat-bien/">chọn dãy căn</a>, <a href="/tang-cao-hay-tang-thap-sun-saphia-residence/">chọn tầng</a>).</li>
+<li><strong>Tính trước ngân sách</strong>: tổng tiền gồm VAT, 2% bảo trì, nội thất; nếu vay, hỏi trước hạn mức với ngân hàng (xem <a href="/vay-mua-sun-saphia-residence-tra-gop-hang-thang/">vay mua Sun Saphia Residence</a>).</li>
+<li><strong>Ghi sẵn câu hỏi</strong>: phí quản lý, chính sách cho thuê, tiến độ thanh toán, điều kiện hoàn tiền giữ chỗ (xem <a href="/hoi-dap-sun-saphia-residence-ban-giao-cho-thue/">hỏi đáp Sun Saphia Residence</a>).</li>
+<li><strong>Tra cứu thông tin dự án</strong> trên <a href="https://thongtinbds.moc.gov.vn/">hệ thống thông tin bất động sản của Bộ Xây dựng</a> trước khi đặt chỗ hay ký giấy tờ.</li>
+</ol>
+<p>Chuẩn bị kỹ giúp anh chị tận dụng phần tư vấn ở sự kiện Sun Saphia Residence, hỏi đúng chỗ mình còn băn khoăn thay vì chỉ nghe giới thiệu chung.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Sự kiện Sun Saphia Residence ngày 05/12 là dịp tốt để cả gia đình cùng nghe giới thiệu dự án trong không khí thoải mái, có âm nhạc và quà tặng. Anh chị chưa cần quyết định ngay tại buổi này; nên ghi lại thông tin, so sánh dòng tiền và chọn trước 2 – 3 căn ưng ý. Khách hay hỏi Hiệp nên chọn studio hay 2PN: nếu mục tiêu là cho thuê du lịch, studio và 1PN+ dễ lấp phòng hơn; nếu để gia đình nghỉ dưỡng, căn 2PN hướng biển đáng cân nhắc.</p>
+<p>Đăng ký tham dự, nhận tài liệu và bảng tính trước sự kiện: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: thư mời sự kiện của chủ đầu tư (thời gian, địa điểm, khách mời, quà tặng); thông tin dự án theo tài liệu chủ đầu tư 10 – 11/2026. Chương trình có thể thay đổi theo thông báo của ban tổ chức.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Sự kiện Sun Saphia Residence 05/12/2026: Tùng Dương, 8 quà',
+			'desc'      => 'Sự kiện Sun Saphia Residence 08:30 thứ Bảy 05/12/2026 tại Royal Lotus Đà Nẵng: ca sĩ Tùng Dương, 8 phần quà quay số may mắn, cách đăng ký tham dự.',
+			'points'    => array(
+				'Sự kiện Sun Saphia Residence "Nâng tầm phong vị sống": 08:30 thứ Bảy 05/12/2026 tại Royal Lotus Đà Nẵng, 120A Nguyễn Văn Thoại',
+				'Ca sĩ Tùng Dương biểu diễn',
+				'8 phần quà quay số: 1 Smart Tivi LG 75 inch, 2 máy lọc không khí Dyson, 5 nồi chiên không dầu Philips',
+				'Đăng ký giữ chỗ qua Hoàng Hiệp 0904 567 009',
+			),
+			'faq'       => array(
+				array( 'Sự kiện Sun Saphia Residence ngày 05/12 diễn ra ở đâu?', '08:30 thứ Bảy 05/12/2026 tại Royal Lotus Đà Nẵng, 120A Nguyễn Văn Thoại, phường Ngũ Hành Sơn.' ),
+				array( 'Sự kiện Sun Saphia Residence có ca sĩ nào?', 'Theo thư mời, ca sĩ khách mời là Tùng Dương.' ),
+				array( 'Tham dự sự kiện Sun Saphia Residence có quà gì?', '8 phần quà quay số may mắn: 1 Smart Tivi LG UHD 4K 75 inch, 2 máy lọc không khí kết hợp quạt Dyson Pure Cool Tower, 5 nồi chiên không dầu Philips.' ),
+				array( 'Đăng ký tham dự sự kiện Sun Saphia Residence thế nào?', 'Gọi hoặc nhắn Zalo Hoàng Hiệp 0904 567 009 để giữ chỗ và nhận tài liệu dự án trước sự kiện.' ),
+			),
+		),
+		'sources'  => array( 'https://thongtinbds.moc.gov.vn/' ),
+	);
+
 	return $posts;
 }

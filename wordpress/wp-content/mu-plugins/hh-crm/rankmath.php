@@ -73,6 +73,10 @@ function hh_rm_project_overrides() {
 			'h1'     => 'Sun Symphony 5 Đà Nẵng',
 			'lead'   => 'Sun Symphony 5 (Symphony 5 – Sun Symphony Residence) là tháp 31 tầng, 1.228 căn hộ nghỉ dưỡng bên sông Hàn Đà Nẵng, mảnh ghép cuối của tổ hợp Sun Symphony Residence, dự kiến bàn giao 2028.',
 		),
+		'futa-kim-an-da-nang' => array(
+			'kw' => 'FUTA Kim An,FUTA Kim An Đà Nẵng,H&A Residence,căn hộ Võ Văn Kiệt',
+			'h1' => 'FUTA Kim An Đà Nẵng',
+		),
 		'fours-tower' => array(
 			'kw' => 'FourS Tower,FourS Tower Đà Nẵng,Four S Tower,giá FourS Tower',
 		),

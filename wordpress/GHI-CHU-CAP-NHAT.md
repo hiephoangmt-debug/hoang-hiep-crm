@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.428**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.429**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.429 (giao diện 2.16.72)
+
+- FUTA Kim An Đà Nẵng: tiêu đề trang gọn "FUTA Kim An Đà Nẵng", thêm từ khoá FUTA Kim An / H&A Residence.
+- Bài mới: Sự kiện Sun Saphia Residence 05/12/2026 "Nâng tầm phong vị sống" tại Royal Lotus Đà Nẵng (ca sĩ Tùng Dương, 8 phần quà quay số).
 
 ## Có gì mới – 2.20.428 (giao diện 2.16.72)
 
