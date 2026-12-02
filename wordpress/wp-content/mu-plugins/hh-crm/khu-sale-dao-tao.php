@@ -171,8 +171,9 @@ HTML
 			'Dùng khu Sale và website hiệu quả',
 			'Bắt đầu từ đây',
 			<<<HTML
-<ul><li><b>Tổng quan</b>: nối Telegram để có khách là điện thoại báo ngay; làm "Câu hỏi hôm nay".</li>
-<li><b>Khách của tôi</b>: sau mỗi cuộc gọi đổi trạng thái + ghi chú (đã gọi, hẹn xem nhà, ngân sách…). Báo cáo tính tốc độ gọi lại và tỷ lệ chốt từ đây.</li>
+<p>Khu Sale là nơi <b>học</b>: nắm dự án, tài liệu, đào tạo và tự kiểm tra. Khách để lại số trên web do anh Hiệp trực tiếp xử lý, không chia qua khu Sale.</p>
+<ul><li><b>Tổng quan</b>: làm "Câu hỏi hôm nay" mỗi sáng, xem dự án trọng điểm đang có chính sách.</li>
+<li><b>Đào tạo</b>: học lần lượt các bài, mỗi bài có slide trình chiếu và "Kiểm tra bài này".</li>
 <li><b>Học dự án</b>: đọc "Điểm bán hàng", "Khách hay hỏi", "Lưu ý khi tư vấn" trước khi gọi khách của dự án đó.</li>
 <li><b>Tài liệu</b>: file tải về được ghi tên người tải – không chuyển tiếp ra ngoài.</li>
 <li><b>Kiểm tra</b>: làm ít nhất 1 lượt mỗi ngày; câu hỏi đổi liên tục theo dữ liệu dự án.</li>

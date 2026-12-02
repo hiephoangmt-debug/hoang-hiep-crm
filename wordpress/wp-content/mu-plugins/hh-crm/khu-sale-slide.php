@@ -317,6 +317,41 @@ function hh_slide_project( $p ) {
 			$S[] = hh_slide_quiz( $q, $i + 1, count( $qs ) );
 		}
 	}
+	// Bộ slide dự án còn ngắn: thêm từng ảnh lớn (thư viện ảnh, ảnh tiến độ) cho đủ khoảng 20 trang.
+	$more = array_slice( array_filter( array_map( static fn( $a ) => hh_slide_img_url( $a, 'full' ), array_merge( array_slice( $ids( 'hh_p_gallery' ), 4 ), array_slice( array_reverse( $ids( 'hh_p_progress_gallery' ) ), 1, 3 ) ) ) ), 0, 8 );
+	$at   = 0;
+	foreach ( $S as $k => $x ) {
+		if ( 'Hình ảnh dự án' === $x[1] || 'Tiến độ' === $x[1] ) {
+			$at = $k + 1;
+		}
+	}
+	$add = array();
+	foreach ( $more as $u ) {
+		if ( count( $S ) + count( $add ) + 2 >= 20 ) {
+			break;
+		}
+		$add[] = array( 'img', 'Hình ảnh dự án', '', $u );
+	}
+	if ( $add ) {
+		array_splice( $S, $at ?: count( $S ), 0, $add );
+	}
+	// Quá dài (trên 25 trang): bớt câu hỏi kiểm tra cuối, giữ tối thiểu 3 câu.
+	while ( count( $S ) > 24 ) {
+		$qi = array_keys( array_filter( $S, static fn( $x ) => 'q' === $x[0] ) );
+		if ( count( $qi ) <= 3 ) {
+			break;
+		}
+		array_splice( $S, end( $qi ), 1 );
+	}
+	$qi = array_keys( array_filter( $S, static fn( $x ) => 'q' === $x[0] ) );
+	foreach ( array_values( $qi ) as $j => $k ) {
+		$S[ $k ][1] = 'Câu hỏi ' . ( $j + 1 ) . '/' . count( $qi );
+	}
+	foreach ( $S as $k => $x ) {
+		if ( 'part' === $x[0] && 'Kiểm tra nhanh' === $x[1] ) {
+			$S[ $k ][2] = preg_replace( '/\d+ câu/u', count( $qi ) . ' câu', $x[2], 1 );
+		}
+	}
 	// Mục lục (chèn sau trang bìa): các phần có trong bộ slide.
 	$secs = array();
 	foreach ( $S as $x ) {
@@ -392,7 +427,7 @@ function hh_sale_slide( $id ) {
 	$deck = null;
 	$back = hh_sale_url( 'du-an' );
 	if ( 0 === strpos( $id, 'bai-' ) ) {
-		$deck = hh_slide_lesson( substr( $id, 4 ) );
+		$deck = ( function_exists( 'hh_slide_lesson_v2' ) ? hh_slide_lesson_v2( substr( $id, 4 ) ) : null ) ?: hh_slide_lesson( substr( $id, 4 ) );
 		$back = hh_sale_url( 'dao-tao/' . substr( $id, 4 ) );
 	} else {
 		$p = get_page_by_path( $id, OBJECT, 'du-an' );
@@ -447,6 +482,10 @@ h3{font-size:24px;color:var(--o);margin:4px 0 8px}.cols{display:grid;grid-templa
 .opts.show li.ok{border-color:#16a34a;background:#e8f7ee;font-weight:700}.ans{font-size:22px;color:#334;background:#e8f7ee;border-radius:10px;padding:10px 16px}
 .toc{margin:0;padding-left:36px;font-size:25px;font-weight:600;color:var(--n)}.toc li{margin:0 0 12px;padding-left:6px}.toc li::marker{color:var(--o);font-weight:800}
 .gal.ph img{object-fit:cover;background:#ddd}.rich figure{margin:6px 0;background:#fff;border-radius:12px;padding:10px}.rich figure svg{display:block;width:100%;max-height:430px}.rich figcaption{font-size:16px;color:var(--mut);text-align:center}.rich .mk-goal{background:var(--n);color:#fff;border-radius:12px;padding:14px 18px}.rich .mk-goal b{color:var(--o2)}.rich .mk-tip{background:#fff7f2;border-left:6px solid var(--o);border-radius:10px;padding:10px 16px;font-size:22px}.rich .mk-no{background:#fdecea;border-left:6px solid #dc2626;border-radius:10px;padding:10px 16px;font-size:22px}
+.ill .bd{right:470px}.ico-wrap{position:absolute;right:64px;top:160px;width:360px;height:360px}.ico-wrap svg{width:100%;height:100%}
+.part .ico-wrap{top:50%;right:110px;width:400px;height:400px;transform:translateY(-50%)}.part .bd{right:560px}.part .eyb{color:var(--o2)}
+.fig .bd{top:118px;bottom:46px;display:flex;flex-direction:column;align-items:center;justify-content:center}.fig .in{width:100%;display:flex;flex-direction:column;align-items:center}.figbox{background:#fff;border-radius:16px;padding:16px 22px;width:100%;display:flex;justify-content:center;box-shadow:0 10px 30px -18px rgba(14,34,58,.5)}.figbox svg{width:100%;height:auto;max-height:470px}.figcap{font-size:20px;color:var(--mut);margin:12px 0 0;text-align:center}
+.big{font-size:36px;font-weight:600;color:var(--n);line-height:1.4;margin:40px 0 0}.rich .mk-tip,.rich p.mk-tip{background:#fff7f2;border-left:6px solid var(--o);border-radius:10px;padding:10px 16px;font-size:22px}
 .rich{font-size:25px}.rich p{margin:0 0 14px}.rich ol,.rich ul{margin:0 0 12px;padding-left:34px}.rich li{margin:0 0 8px}.rich table{font-size:19px}
 .frag{visibility:hidden}.frag.vis{visibility:visible;animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
 #ui{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;align-items:center;justify-content:center;padding:8px;opacity:.15;transition:opacity .2s;z-index:5}#ui:hover{opacity:1}
@@ -466,6 +505,7 @@ h3{font-size:24px;color:var(--o);margin:4px 0 8px}.cols{display:grid;grid-templa
 <section class="s <?php echo esc_attr( $cls ); ?>"<?php echo $full && $bg ? ' style="background-image:url(\'' . esc_url( $bg ) . '\')"' : ''; ?>>
 	<?php if ( ! $full ) : ?><div class="hd"><h2><?php echo esc_html( $s[1] ); ?></h2></div><?php endif; ?>
 	<?php if ( 'split' === $kind && $bg ) : ?><div class="pic" style="background-image:url('<?php echo esc_url( $bg ); ?>')"></div><?php endif; ?>
+	<?php if ( ! empty( $s[4] ) ) : ?><div class="ico-wrap"><?php echo $s[4]; // phpcs:ignore WordPress.Security.EscapeOutput -- SVG tự vẽ. ?></div><?php endif; ?>
 	<div class="bd"><?php echo 'img' === $kind ? '<img src="' . esc_url( $bg ) . '" alt="">' : '<div class="in">' . $s[2] . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput -- từng phần đã escape. ?></div>
 	<div class="ft"><span><?php echo esc_html( $title ); ?> · Hoàng Hiệp – tài liệu nội bộ</span><span><?php echo (int) ( $i + 1 ) . ' / ' . (int) $n; ?></span></div>
 </section>

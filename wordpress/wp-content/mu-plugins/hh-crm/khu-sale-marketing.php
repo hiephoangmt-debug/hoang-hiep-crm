@@ -289,6 +289,27 @@ add_filter(
 			array( 'Vì sao cần "nuôi khách" nhiều lần chạm?', 'Phần lớn khách không mua ở lần gọi đầu', array( 'Để khách bực mà mua', 'Vì quy định bắt buộc', 'Không cần, gọi 1 lần là đủ' ), 'Lịch chạm: gọi + link → video tiến độ → mời xem nhà → tin mới hằng tháng.', 'mkt-10-ke-hoach' ),
 			array( 'Quảng cáo, bài đăng nên dẫn khách về đâu?', 'Trang dự án / bài viết trên hiephoangmt.com', array( 'Trang của đơn vị khác', 'Không dẫn đi đâu', 'File Drive nội bộ' ), 'Khách tin hơn, đo được bằng Pixel, giúp web lên Google.', 'mkt-10-ke-hoach' ),
 		);
+		$add = array_merge(
+			$add,
+			array(
+				array( 'Giờ chụp ảnh dự án đẹp nhất bằng điện thoại?', '7 – 9h sáng hoặc 15 – 17h chiều', array( '12h trưa nắng gắt', '22h đêm không đèn', 'Giờ nào cũng như nhau' ), 'Ánh sáng mềm buổi sáng, chiều cho ảnh đẹp, ít chói.', 'mkt-2-noi-dung' ),
+				array( 'Mỗi tuần tối thiểu nên làm bao nhiêu nội dung?', '3 bài đăng, 2 video ngắn, 1 bài chia sẻ link web', array( '1 bài mỗi tháng', '20 bài mỗi ngày', 'Chỉ đăng khi có khách hỏi' ), 'Đều đặn quan trọng hơn nhiều.', 'mkt-2-noi-dung' ),
+				array( 'Xin số Zalo khách khéo nhất là?', 'Đưa lý do có lợi cho khách: gửi bảng giá theo tầng qua Zalo cho dễ xem', array( 'Bắt buộc khách cho số mới tư vấn', 'Không cần xin số', 'Hỏi số ngay câu đầu tiên' ), 'Khách cho số khi thấy lợi ích rõ ràng.', 'mkt-3-fanpage-zalo' ),
+				array( 'Gắn nhãn khách trên Zalo để làm gì?', 'Biết khách đang ở bước nào: mới, đang chăm, đã xem nhà, đã cọc', array( 'Để khách thấy nhãn', 'Để chặn khách', 'Không có tác dụng' ), 'Nhãn giúp chăm đúng khách, đúng lúc.', 'mkt-3-fanpage-zalo' ),
+				array( 'Ảnh bìa trang Facebook bán BĐS nên có gì?', 'Dự án đang bán và số Zalo', array( 'Ảnh phong cảnh không liên quan', 'Logo đơn vị khác', 'Để trống' ), 'Ảnh bìa là "biển hiệu" – nói rõ bán gì, liên hệ ở đâu.', 'mkt-3-fanpage-zalo' ),
+				array( 'Quảng cáo Google Tìm kiếm nên dẫn khách về đâu?', 'Trang dự án trên hiephoangmt.com có form, nút Zalo', array( 'Trang chủ Google', 'File PDF nặng', 'Trang của đối thủ' ), 'Trang đích phù hợp từ khoá thì khách dễ để lại số.', 'mkt-6-google-ads' ),
+				array( 'Tiện ích cuộc gọi trong Google Ads giúp gì?', 'Khách bấm gọi thẳng từ quảng cáo', array( 'Tăng số tiêu đề', 'Giảm giá thầu', 'Ẩn quảng cáo' ), 'Rất hợp với khách tìm trên điện thoại.', 'mkt-6-google-ads' ),
+				array( 'Chỉ số nào cho biết video giữ chân người xem?', 'Tỉ lệ xem hết', array( 'Số người theo dõi trang', 'Độ dài tên video', 'Số hashtag' ), 'Video nào giữ người xem lâu thì làm thêm cùng chủ đề.', 'mkt-7-tiktok-video' ),
+				array( 'Livestream mở bán nên có thêm ai?', 'Người thứ 2 trả lời bình luận và ghi số khách', array( 'Không cần ai', 'Người phát nhạc to', 'Người đọc thơ' ), 'Một người nói, một người trả lời bình luận và ghi lại khách.', 'mkt-7-tiktok-video' ),
+				array( 'Quảng cáo TikTok thu số điện thoại khách tương tự Facebook dùng gì?', 'Mục tiêu thu khách hàng tiềm năng với biểu mẫu tức thì', array( 'Chỉ mục tiêu lượt xem', 'Không thu số được', 'Gửi email cho từng người' ), 'Cùng nguyên tắc: ít ô, có câu hỏi lọc, gọi trong 15 phút.', 'mkt-7-tiktok-video' ),
+				array( 'Số lead trên Facebook lệch nhiều so với khách thật trong sổ, nên làm gì?', 'Kiểm tra lại biểu mẫu, số điện thoại ảo, cách đo', array( 'Bỏ qua', 'Tăng ngân sách ngay', 'Xoá tài khoản quảng cáo' ), 'Đối chiếu hằng tuần: lead nền tảng ↔ khách thật ↔ nghe máy ↔ cọc.', 'mkt-8-do-luong' ),
+				array( 'Không có Pixel báo về thì máy quảng cáo tối ưu theo gì?', 'Chỉ theo lượt bấm – dễ tối ưu sai', array( 'Theo số khách đặt cọc', 'Theo số lượt thích trang', 'Theo màu ảnh' ), 'Có báo về chuyển đổi thì máy mới tìm đúng người hay để lại số.', 'mkt-8-do-luong' ),
+				array( 'Nội dung quảng cáo cho tệp nóng nên khác gì?', 'Thông tin mới: chính sách, tiến độ thật, lịch sự kiện', array( 'Lặp lại y nguyên quảng cáo cũ', 'Giới thiệu chung chung', 'Không cần nội dung' ), 'Tệp nóng đã biết dự án – cần lý do mới để hành động.', 'mkt-9-tep-khach' ),
+				array( 'Dùng danh sách khách cũ để tạo đối tượng tương tự cần lưu ý?', 'Đúng quy định bảo vệ dữ liệu, chỉ dùng trong tài khoản quảng cáo của công ty', array( 'Bán danh sách cho bên khác', 'Đăng công khai lên nhóm', 'Gửi cho đối thủ' ), 'Dữ liệu khách là thông tin cá nhân – không chia sẻ ra ngoài.', 'mkt-9-tep-khach' ),
+				array( 'Lịch chạm khách gợi ý sau cuộc gọi đầu?', 'Ngày 3 gửi video tiến độ, ngày 7 mời xem nhà / sự kiện, hằng tháng gửi tin mới', array( 'Gọi 10 lần trong ngày đầu', 'Không liên lạc lại', 'Chỉ nhắn khi khách hỏi' ), 'Nhiều lần chạm có giá trị, không làm phiền.', 'mkt-10-ke-hoach' ),
+				array( 'Vì sao phải đặt trước mức "chi phí 1 khách cọc" chấp nhận được?', 'Để biết khi nào dừng, xem lại kênh hoặc mẫu quảng cáo', array( 'Để khoe với khách', 'Vì nền tảng bắt buộc', 'Không cần đặt' ), 'Vượt mức đã đặt → dừng, xem lại trước khi tiêu thêm.', 'mkt-10-ke-hoach' ),
+			)
+		);
 		return array_merge( $qs, $add );
 	}
 );

@@ -1,7 +1,14 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.435**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.436**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.436 (giao diện 2.16.72)
+
+- Slide bài học dựng lại: mỗi bài khoảng 20 – 25 trang – bìa, mục tiêu, nội dung buổi học, trang mở từng phần có hình, hình minh hoạ lớn từng bước, trang nội dung có hình minh hoạ bên cạnh (bộ 16 biểu tượng tự vẽ chọn theo nội dung), tóm tắt, thực hành, kiểm tra, kết thúc. Bài không chia tiêu đề nhỏ thì mỗi mục danh sách là 1 phần.
+- Thêm 16 câu hỏi cho khoá Marketing BĐS (mỗi bài 5 – 6 câu).
+- Slide dự án: thêm ảnh lớn từ thư viện / tiến độ khi bộ slide còn ngắn; quá 25 trang thì bớt câu hỏi cuối.
+- Bài "Dùng khu Sale và website" cập nhật: khu Sale chỉ để học, không còn mục khách.
 
 ## Có gì mới – 2.20.435 (giao diện 2.16.72)
 
