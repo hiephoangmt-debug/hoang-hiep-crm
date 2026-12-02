@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Biệt thự Hội An cho thuê",
+  "50 TR/THÁNG",
+  "theo chính sách CĐT"
+ ],
+ "question": "Thuê lại hay ủy thác Casamia – khác nhau thế nào?",
+ "hook_bg": "/tmp/scratch/c-nha-vuon-ven-song.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "THUÊ LẠI / ỦY THÁC"
+ ],
+ "rows": [
+  [
+   "50 tr",
+   "Thuê lại Park Home thô",
+   "Mỗi tháng, hợp đồng 3 năm"
+  ],
+  [
+   "45%",
+   "Ủy thác vận hành",
+   "Doanh thu thuần, tối thiểu 50 tr"
+  ],
+  [
+   "5 năm",
+   "Thời hạn ủy thác",
+   "10 đêm ở miễn phí/năm"
+  ],
+  [
+   "60 tr",
+   "Forestside thuê lại",
+   "Mỗi tháng, hợp đồng 3 năm"
+  ]
+ ],
+ "note": "Theo CSBH chủ đầu tư 9/9/2026; có điều kiện, quỹ căn; không phải lợi nhuận đảm bảo.",
+ "photo": "/tmp/scratch/c-bbq-tiec-dem.jpg",
+ "photo_caption": "Phối cảnh sân vườn Casamia",
+ "cta": "Bảng tính: Zalo 0904 567 009"
+}

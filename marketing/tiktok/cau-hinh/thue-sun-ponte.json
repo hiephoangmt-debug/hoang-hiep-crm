@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Cạnh cầu Rồng",
+  "11 tr",
+  "studio mỗi tháng"
+ ],
+ "question": "Thuê căn hộ Sun Ponte giá bao nhiêu?",
+ "hook_bg": "/tmp/scratch/ponte1.jpg",
+ "data_title": [
+  "Sun Ponte",
+  "GIÁ THUÊ"
+ ],
+ "rows": [
+  [
+   "11–17 tr",
+   "Studio 26–30 m²",
+   "Mỗi tháng"
+  ],
+  [
+   "18–27 tr",
+   "1PN+ 49–50 m²",
+   "Mỗi tháng"
+  ],
+  [
+   "25–38 tr",
+   "2PN 68–78 m²",
+   "Mỗi tháng"
+  ],
+  [
+   "45–50 tr",
+   "2PN lớn 91 m²",
+   "View sông Hàn"
+  ],
+  [
+   "26 tầng",
+   "Tháp The Ponte",
+   "Bàn giao từ 3/2026"
+  ]
+ ],
+ "note": "Bảng căn cho thuê Hiệp tổng hợp 11/2026, tham khảo.",
+ "photo": "/tmp/scratch/ponte2.jpg",
+ "photo_caption": "Sun Ponte – hoàng hôn sông Hàn",
+ "cta": "Thuê căn: Zalo 0904 567 009"
+}

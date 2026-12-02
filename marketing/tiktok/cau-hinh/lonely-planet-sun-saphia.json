@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Best in Travel 2027",
+  "1",
+  "đại diện Việt Nam"
+ ],
+ "question": "Lonely Planet chọn Đà Nẵng, Sun Saphia được gì?",
+ "hook_bg": "/tmp/scratch/saphia2.jpg",
+ "data_title": [
+  "Đà Nẵng",
+  "LONELY PLANET 2027"
+ ],
+ "rows": [
+  [
+   "50",
+   "Điểm đến thế giới",
+   "Best in Travel 2027"
+  ],
+  [
+   "1",
+   "Đại diện Việt Nam",
+   "Đà Nẵng"
+  ],
+  [
+   "Cầu Vàng",
+   "Ảnh đại diện",
+   "Bà Nà Hills"
+  ],
+  [
+   "5–10 ngày",
+   "Khách tự túc",
+   "Hợp studio có bếp"
+  ],
+  [
+   "Gián tiếp",
+   "Tác động giá thuê",
+   "Không kỳ vọng giá bán tăng"
+  ]
+ ],
+ "note": "Theo Báo Văn hóa, VOV 9/2026. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/saphia.jpg",
+ "photo_caption": "Sun Saphia Residence – phối cảnh",
+ "cta": "Cho thuê: Zalo 0904 567 009"
+}

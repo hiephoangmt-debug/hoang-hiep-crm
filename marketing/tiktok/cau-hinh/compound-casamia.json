@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Biệt thự compound Hội An",
+  "~12",
+  "sản phẩm mỗi ha"
+ ],
+ "question": "Casamia khác gì nhà phố chia lô?",
+ "hook_bg": "/tmp/scratch/c-toan-canh.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "COMPOUND"
+ ],
+ "rows": [
+  [
+   "31,1 ha",
+   "Khu đô thị",
+   "Chỉ 363 sản phẩm"
+  ],
+  [
+   "173",
+   "Đơn lập",
+   "Nhà vườn riêng"
+  ],
+  [
+   "116",
+   "Song lập",
+   "Hai căn chung tường"
+  ],
+  [
+   "74",
+   "Shophouse",
+   "Nhà phố kinh doanh"
+  ],
+  [
+   "1 cổng",
+   "Xe điện nội khu",
+   "Có bảo vệ"
+  ]
+ ],
+ "note": "Theo chủ đầu tư Đạt Phương. Phối cảnh dự án.",
+ "photo": "/tmp/scratch/c-dao-bo-thu-cung.jpg",
+ "photo_caption": "Phối cảnh đường dạo Casamia",
+ "cta": "Tham quan: Zalo 0904 567 009"
+}

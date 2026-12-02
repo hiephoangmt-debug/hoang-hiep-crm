@@ -1,0 +1,85 @@
+{
+ "tag": "DU LỊCH · SUN SAPHIA RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Đà Nẵng là điểm đến duy nhất của Việt Nam",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "50",
+   "điểm đến"
+  ],
+  [
+   "2027",
+   "Best in Travel"
+  ],
+  [
+   "5–10",
+   "ngày khách tự túc"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Báo Văn hóa, VOV · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Lonely Planet chọn Đà Nẵng",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "hưởng lợi gì?",
+     "script"
+    ]
+   ],
+   "dx": 280
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "tag": "CHO THUÊ · SUN PONTE RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Full nội thất, dọn vào ở ngay",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "11–17 tr",
+   "studio/tháng"
+  ],
+  [
+   "18–27 tr",
+   "1PN+/tháng"
+  ],
+  [
+   "25–38 tr",
+   "2PN/tháng"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Bảng căn cho thuê Hiệp tổng hợp 11/2026 · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Thuê căn hộ",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN PONTE",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "bên sông Hàn",
+     "script"
+    ]
+   ],
+   "dx": 260
+  }
+ ]
+}
