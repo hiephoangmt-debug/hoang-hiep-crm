@@ -395,7 +395,9 @@ a.bank{transition:.2s;text-decoration:none!important}a.bank:hover{border-color:v
 .final .lead-form .btn-zalo{background:var(--orange);color:#fff}
 .final .lead-form h3{color:var(--navy)}
 
-header.nav{position:sticky!important;top:0;z-index:900;backdrop-filter:blur(8px)}
+header.nav{position:relative!important;top:auto;z-index:900}
+header.nav.vt-fixed{position:fixed!important;top:0;left:0;right:0;width:100%;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+body{overflow-x:clip}
 .vt-burger{display:none;align-items:center;justify-content:center;width:44px;height:40px;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer;flex:0 0 auto}
 .vt-mnav{display:none;position:absolute;left:0;right:0;top:100%;background:#12264a;padding:6px 16px 12px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 .vt-mnav a{display:block;padding:13px 4px;color:#fff;text-decoration:none;font-weight:600;font-size:16px;border-bottom:1px solid rgba(255,255,255,.12)}
@@ -503,6 +505,18 @@ header.nav{position:sticky!important;top:0;z-index:900;backdrop-filter:blur(8px)
     nav.appendChild(b); nav.parentNode.appendChild(m);
     b.addEventListener('click', function(e){ e.stopPropagation(); var o = m.classList.toggle('open'); b.innerHTML = o ? '&#10005;' : '&#9776;'; b.setAttribute('aria-expanded', o); });
     document.addEventListener('click', function(e){ if (!m.contains(e.target)) { m.classList.remove('open'); b.innerHTML = '&#9776;'; } });
+  }
+  /* Menu dính trên đầu khi cuộn (position:fixed – chạy cả Safari/điện thoại) */
+  var hd = document.querySelector('header.nav');
+  if (hd) {
+    var ph = document.createElement('div'); ph.style.display = 'none'; hd.parentNode.insertBefore(ph, hd);
+    var fx = false;
+    var onS = function(){
+      var top = (fx ? ph : hd).getBoundingClientRect().top;
+      if (!fx && top < 0) { ph.style.height = hd.offsetHeight + 'px'; ph.style.display = 'block'; hd.classList.add('vt-fixed'); fx = true; }
+      else if (fx && top >= 0) { ph.style.display = 'none'; hd.classList.remove('vt-fixed'); fx = false; }
+    };
+    window.addEventListener('scroll', onS, {passive: true}); window.addEventListener('resize', onS); onS();
   }
   /* Form để lại số -> CRM (lưu Google Sheet + báo Telegram + email) */
   document.querySelectorAll('form.lead-form').forEach(function(f){
