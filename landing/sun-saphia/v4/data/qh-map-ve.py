@@ -1,5 +1,6 @@
 # Sơ đồ vị trí minh hoạ – vẽ theo ảnh vệ tinh (toạ độ pixel z17, khung 1280×1280), cắt khung 250..1280 × 230..1130
 def P(pts):return ' '.join('%d,%d'%p for p in pts)
+def Lp(pts):return 'M'+' L'.join('%d,%d'%p for p in pts)
 def C(pts):  # đường cong mượt qua các điểm
     d='M%d,%d'%pts[0]
     for i in range(1,len(pts)):
@@ -7,12 +8,12 @@ def C(pts):  # đường cong mượt qua các điểm
     return d+' L%d,%d'%pts[-1]
 shore=[(735,0),(880,200),(960,400),(1000,560),(1100,700),(1180,900),(1240,1100),(1280,1280)]
 sandin=[(680,0),(800,200),(900,400),(960,600),(1000,700),(1130,900),(1200,1100),(1250,1280)]
-vng=[(400,0),(460,130),(600,430),(700,640),(780,830),(840,960),(930,1160),(975,1280)]
-ndt=[(612,575),(480,632),(330,700),(150,770),(0,830)]
-mm=[(790,900),(640,950),(470,1000),(320,1060),(150,1120),(0,1170)]
+vng=[(395,0),(470,150),(560,330),(612,450),(725,740),(795,890),(970,1280)]
+ndt=[(632,568),(475,635),(250,740),(0,857)]
+mm=[(790,887),(640,935),(550,970),(320,1055),(150,1118),(0,1172)]
 lvh=[(0,490),(160,780),(330,1080),(430,1280)]
-nkv=[(545,700),(600,820),(660,930)]
-loc=[(470,640),(540,800),(600,960)]
+nkv=[(588,600),(635,710),(700,865),(722,900)]
+loc=[(500,640),(545,770),(610,950)]
 park=[(785,823),(752,761),(987,637),(1019,699)]
 VB='250 230 1030 900'
 s=['<svg class="qsv" viewBox="%s" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ vị trí Sun Saphia Residence: ngay mặt đường Võ Nguyên Giáp – Trường Sa, đối diện công viên 2,45 ha, cách bãi tắm Sơn Thủy khoảng 350 m">'%VB,
@@ -30,10 +31,10 @@ for k,(off,op,w) in enumerate([(14,.95,4),(34,.8,3),(58,.6,2.5),(88,.45,2),(124,
     s.append('<path d="%s" fill="none" stroke="#fff" stroke-width="%s" stroke-linecap="round" stroke-dasharray="%s" opacity="%s"/>'%(C(pts),w,'38 16' if k else '0',op))
 s.append('<path d="%s" fill="none" stroke="#fff" stroke-width="6" opacity=".9"/>'%C(shore))
 # đường
-for pts,w in ((lvh,10),(ndt,12),(mm,12),(nkv,6),(loc,6)):
-    s.append('<path d="%s" fill="none" stroke="#2C4F82" stroke-width="%d" stroke-linecap="round"/>'%(C(pts),w))
-s.append('<path d="%s" fill="none" stroke="#E9C46A" stroke-width="22" stroke-linecap="round" opacity=".95"/>'%C(vng))
-s.append('<path d="%s" fill="none" stroke="#0B2447" stroke-width="2" stroke-dasharray="14 12"/>'%C(vng))
+for pts,w in ((lvh,10),(ndt,12),(mm,12),(nkv,7),(loc,6),([(545,770),(640,730)],6),([(645,950),(690,1050),(720,1130)],7)):
+    s.append('<path d="%s" fill="none" stroke="#2C4F82" stroke-width="%d" stroke-linecap="round" stroke-linejoin="round"/>'%(Lp(pts),w))
+s.append('<path d="%s" fill="none" stroke="#E9C46A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>'%Lp(vng))
+s.append('<path d="%s" fill="none" stroke="#0B2447" stroke-width="2" stroke-dasharray="14 12" stroke-linejoin="round"/>'%Lp(vng))
 # khu biệt thự resort
 s.append('<path d="M830,860 L1015,740 L1120,900 L1170,1050 L960,1130 Z" fill="#163A6B" opacity=".9"/>')
 # công viên
