@@ -2749,3 +2749,705 @@ HTML
 
 	return $posts;
 }
+
+/* ---------- Bài vệ tinh 12/2026 nhóm A (đẩy trang dự án lên top 10 theo GSC 02/12/2026) ---------- */
+/**
+ * Bài vệ tinh đẩy trang dự án Cora Tower và The Legend Đà Nẵng lên top 10 (GSC 11/2026: Cora vị trí ~13,7, The Legend ~10,8).
+ * Mỗi bài dẫn ≥ 3 lần về trang dự án với anchor khác nhau, kèm liên kết nội bộ tới bài cùng cụm và 1 nguồn báo uy tín.
+ * Số liệu lấy từ dữ liệu dự án trên web (giỏ hàng, chính sách 11/2026 của Cora Tower; CSBH 17/7/2025 và bảng vật liệu bàn giao của The Legend).
+ */
+
+add_filter( 'hh_news_posts', 'hh_posts_ve_tinh_a' );
+function hh_posts_ve_tinh_a( $posts ) {
+
+	/* ---------------- 03/12 09:30 – Vay mua Cora Tower ---------------- */
+	$posts[] = array(
+		'slug'     => 'vay-mua-cora-tower-ho-tro-lai-suat',
+		'title'    => 'Vay mua Cora Tower 2026: vay 70%, hỗ trợ lãi suất 24 tháng, Sun Early Key nhận nhà khi đóng 70%',
+		'excerpt'  => 'Vay mua Cora Tower (Sun NeO City, Hòa Xuân) theo chính sách 11/2026: đặt cọc 100 triệu, vay tối đa 70%, chủ đầu tư hỗ trợ lãi suất và ân hạn gốc 24 tháng, nhận nhà khi thanh toán đủ 70%. Ví dụ tính với căn studio chỉ từ khoảng 2,42 tỷ.',
+		'keyword'  => 'vay mua Cora Tower',
+		'keywords_extra' => array( 'hỗ trợ lãi suất Cora Tower', 'Sun Early Key Cora Tower' ),
+		'project'  => 'cora-tower',
+		'schedule' => '2026-12-03 09:30',
+		'category' => 'Kinh nghiệm mua nhà',
+		'tags'     => array( 'Cora Tower', 'Sun NeO City', 'Vay mua nhà' ),
+		'image'    => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-toan-canh-ven-song-cam-le.jpg',
+		'image_alt' => 'Vay mua Cora Tower – toàn cảnh khu Hòa Xuân ven sông Cẩm Lệ, nơi có Cora Tower Sun NeO City (ảnh thực tế)',
+		'content'  => <<<HTML
+<p><strong>Vay mua Cora Tower</strong> là phương án nhiều khách chọn khi muốn sở hữu căn hộ Sun Group ở Hòa Xuân mà không phải bỏ hết vốn một lần. Theo chính sách 11/2026 của <a href="/du-an/cora-tower/">dự án Cora Tower Đà Nẵng</a>, người mua được vay tối đa 70%, chủ đầu tư hỗ trợ lãi suất 24 tháng và cho nhận nhà sớm khi đã thanh toán đủ 70%. Bài này tóm tắt cách vay, các mốc cần đóng tiền và một ví dụ tính cụ thể.</p>
+<!--hh-featured-->
+<h2>Vay mua Cora Tower: chính sách chính theo 11/2026</h2>
+<table>
+<tbody>
+<tr><th>Đặt cọc</th><td>100 triệu/căn (3PN 150 triệu, penthouse 300 triệu)</td></tr>
+<tr><th>Tỷ lệ vay</th><td>Tối đa 70% giá trị căn hộ</td></tr>
+<tr><th>Hỗ trợ lãi suất</th><td>24 tháng, không muộn hơn 30/9/2028; ân hạn gốc cùng thời gian</td></tr>
+<tr><th>Giãn tiến độ</th><td>Phần vốn tự có đóng giãn đến 40 tháng</td></tr>
+<tr><th>Nhận nhà</th><td>Sun Early Key: thanh toán đủ 70% là nhận nhà sử dụng</td></tr>
+<tr><th>Bàn giao dự kiến</th><td>30/07/2027, hoàn thiện trần, tường, sàn</td></tr>
+</tbody>
+</table>
+<p>Giá giỏ hàng đã gồm VAT và phí bảo trì. Ngoài vay mua Cora Tower, khách không vay được chiết khấu thêm 5% trên giá chưa VAT và phí bảo trì, nên cần so cả hai phương án trước khi chọn.</p>
+<!--hh-img:img/hoa-xuan/hoa-xuan-flycam-8-2025-song-cam-le-nhin-ve-trung-tam.jpg|Vay mua Cora Tower để ở hoặc cho thuê – khu Hòa Xuân ven sông Cẩm Lệ nhìn về trung tâm Đà Nẵng (ảnh thực tế)-->
+<h2>Ví dụ vay mua Cora Tower với căn studio</h2>
+<p>Hoàng Hiệp tự tính theo chính sách 11/2026 để anh chị hình dung, chưa phải phiếu tính giá của chủ đầu tư. Căn studio 32,3 m² có giá chỉ từ khoảng 2,42 tỷ (gồm VAT và phí bảo trì):</p>
+<ul>
+<li><strong>Đặt cọc:</strong> 100 triệu.</li>
+<li><strong>Phần vay tối đa 70%:</strong> khoảng 1,69 tỷ; 24 tháng đầu được chủ đầu tư hỗ trợ lãi suất và ân hạn gốc.</li>
+<li><strong>Vốn tự có 30%:</strong> khoảng 0,73 tỷ, đóng theo tiến độ giãn đến 40 tháng.</li>
+<li><strong>Nhận nhà:</strong> khi đã thanh toán đủ 70% theo Sun Early Key.</li>
+</ul>
+<p>Với căn 1PN+ 53,2 – 54,2 m² giá khoảng 3,45 – 3,84 tỷ, cách tính tương tự: vay mua Cora Tower 70% thì phần vốn tự có khoảng 1,04 – 1,15 tỷ. Bảng giá từng loại căn xem tại bài <a href="/gia-cora-tower-da-nang-bao-nhieu/">giá Cora Tower bao nhiêu</a>.</p>
+<h2>Các mốc đóng tiền khi vay mua Cora Tower</h2>
+<ol>
+<li><strong>Đặt cọc 100 triệu</strong> để giữ căn đã chọn.</li>
+<li><strong>Ký hợp đồng mua bán</strong> và đóng phần vốn tự có theo từng đợt, giãn đến 40 tháng.</li>
+<li><strong>Ngân hàng giải ngân</strong> phần vay theo tiến độ; trong 24 tháng hỗ trợ, chủ đầu tư trả lãi thay và người mua chưa phải trả gốc.</li>
+<li><strong>Đủ 70%</strong>: nhận nhà sử dụng (Sun Early Key), có thể vào ở hoặc cho thuê sớm.</li>
+<li><strong>Hết thời gian hỗ trợ</strong> (không muộn hơn 30/9/2028): người mua bắt đầu trả lãi và gốc theo hợp đồng tín dụng.</li>
+</ol>
+<p>Ai trả trước hạn từng đợt (từ 10 ngày) được hưởng 8%/năm trên số tiền trả trước; 5% cuối đóng khi bàn giao và chủ đầu tư trả lãi 8%/năm. Đây là điểm cộng khi vay mua Cora Tower mà vẫn có dòng tiền nhàn rỗi.</p>
+<!--hh-dimg:1v4t7lNiDJAClwLbcoTY1637kgnKRUGsC|Phối cảnh hai tòa A1, A2 Cora Tower (ảnh chủ đầu tư)-->
+<h2>Nên vay hay không vay khi mua Cora Tower?</h2>
+<table>
+<thead><tr><th>Phương án</th><th>Ưu điểm</th><th>Lưu ý</th></tr></thead>
+<tbody>
+<tr><td>Vay 70%</td><td>Vốn ban đầu thấp, 24 tháng chưa trả lãi, gốc; nhận nhà khi đủ 70%</td><td>Sau hỗ trợ trả lãi theo ngân hàng; cần chứng minh thu nhập</td></tr>
+<tr><td>Không vay</td><td>Chiết khấu thêm 5%; không lo lãi suất sau ân hạn</td><td>Cần dòng tiền lớn hơn trong 40 tháng</td></tr>
+<tr><td>Thanh toán sớm 95% (đợt 12/2026)</td><td>Chiết khấu thêm 7%, hạn 25/12/2026</td><td>Phù hợp khách có sẵn vốn</td></tr>
+</tbody>
+</table>
+<p>Khách hay hỏi Hiệp nên chọn cách nào: nếu căn mua để cho thuê và tiền thuê đủ trả lãi sau ân hạn, vay mua Cora Tower giúp giữ vốn cho việc khác; nếu đã có sẵn tiền, chiết khấu 5% khi không vay thường lợi hơn.</p>
+<h2>Giấy tờ chuẩn bị khi vay mua Cora Tower</h2>
+<ul>
+<li>CCCD, giấy đăng ký kết hôn hoặc xác nhận độc thân.</li>
+<li>Chứng minh thu nhập: hợp đồng lao động, sao kê lương, hoặc giấy tờ kinh doanh, cho thuê tài sản.</li>
+<li>Hợp đồng mua bán căn hộ và các chứng từ đã thanh toán.</li>
+</ul>
+<p>Hồ sơ đủ sớm thì ngân hàng giải ngân đúng mốc, không ảnh hưởng tiến độ và quyền lợi hỗ trợ lãi suất. Xem thêm so sánh lãi suất các ngân hàng ở bài <a href="/vay-mua-can-ho-da-nang-2026-lai-suat/">vay mua căn hộ Đà Nẵng 2026</a> và thông tin tổng quan dự án trên <a href="https://cafeland.vn/du-an/sun-cora-tower-du-an-can-ho-tai-da-nang-4728.html">CafeLand</a>.</p>
+<h2>Cora Tower có gì để yên tâm vay dài hạn?</h2>
+<p>Cora Tower gồm hai tòa A1, A2 tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân). Mỗi tòa 616 căn hộ điển hình, căn hộ sở hữu lâu dài, bàn giao dự kiến 30/07/2027. Mặt bằng từng tầng, loại căn và tiện ích có trên <a href="/du-an/cora-tower/">trang Cora Tower Sun NeO City</a>; mốc bàn giao chi tiết ở bài <a href="/cora-tower-spana-tower-khi-nao-ban-giao/">Cora Tower khi nào bàn giao</a>.</p>
+<p>Muốn nhận phiếu tính vay mua Cora Tower cho đúng căn mình chọn (vay và không vay), anh chị nhắn <a href="/du-an/cora-tower/">Hoàng Hiệp – tư vấn Cora Tower</a> hoặc gọi/Zalo <strong>0904 567 009</strong>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vay mua Cora Tower 2026: vay 70%, hỗ trợ lãi 24 tháng',
+			'desc'      => 'Vay mua Cora Tower theo chính sách 11/2026: cọc 100 triệu, vay tối đa 70%, hỗ trợ lãi suất và ân hạn gốc 24 tháng, nhận nhà khi đóng 70%.',
+			'points'    => array(
+				'Vay mua Cora Tower tối đa 70%, chủ đầu tư hỗ trợ lãi suất 24 tháng (không muộn hơn 30/9/2028), ân hạn gốc cùng thời gian',
+				'Đặt cọc 100 triệu, vốn tự có giãn đến 40 tháng',
+				'Sun Early Key: thanh toán đủ 70% là nhận nhà',
+				'Không vay được chiết khấu thêm 5%',
+			),
+			'faq'       => array(
+				array( 'Vay mua Cora Tower được tối đa bao nhiêu?', 'Theo chính sách 11/2026, người mua vay tối đa 70% giá trị căn hộ, chủ đầu tư hỗ trợ lãi suất 24 tháng (không muộn hơn 30/9/2028) và ân hạn gốc cùng thời gian.' ),
+				array( 'Vay mua Cora Tower thì khi nào được nhận nhà?', 'Theo chương trình Sun Early Key, khi đã thanh toán đủ 70% là được nhận nhà sử dụng. Bàn giao dự kiến 30/07/2027.' ),
+				array( 'Không vay mua Cora Tower có lợi hơn không?', 'Khách không vay được chiết khấu thêm 5% trên giá chưa VAT và phí bảo trì; nên so phiếu tính giá vay và không vay cho căn cụ thể.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/sun-cora-tower-du-an-can-ho-tai-da-nang-4728.html' ),
+	);
+
+	/* ---------------- 04/12 09:30 – Căn studio Cora Tower ---------------- */
+	$posts[] = array(
+		'slug'     => 'can-studio-cora-tower-32-m2',
+		'title'    => 'Căn studio Cora Tower 32,3 m²: giá chỉ từ 2,42 tỷ, 132 căn mỗi tòa, hợp ở một mình hay cho thuê?',
+		'excerpt'  => 'Căn studio Cora Tower tại Sun NeO City (Hòa Xuân) rộng 32,3 m², giá chỉ từ khoảng 2,42 tỷ đã gồm VAT và phí bảo trì; mỗi tầng 6 căn, mỗi tòa 132 căn. Ai hợp mua studio, cách chọn căn và chính sách áp dụng.',
+		'keyword'  => 'căn studio Cora Tower',
+		'keywords_extra' => array( 'studio Cora Tower giá', 'studio Sun NeO City' ),
+		'project'  => 'cora-tower',
+		'schedule' => '2026-12-04 09:30',
+		'category' => 'Dự án',
+		'tags'     => array( 'Cora Tower', 'Sun NeO City', 'Căn hộ studio' ),
+		'image'    => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-song-cam-le-va-trung-tam-da-nang.jpg',
+		'image_alt' => 'Căn studio Cora Tower – khu Hòa Xuân bên sông Cẩm Lệ và trung tâm Đà Nẵng (ảnh thực tế)',
+		'content'  => <<<HTML
+<p><strong>Căn studio Cora Tower</strong> là loại căn có giá vào thấp nhất của <a href="/du-an/cora-tower/">Cora Tower Đà Nẵng</a> – tòa căn hộ Sun Group tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân). Theo giỏ hàng 11/2026, studio rộng 32,3 m², giá chỉ từ khoảng 2,42 tỷ, đã gồm VAT và phí bảo trì. Bài này giúp anh chị xem căn studio có hợp nhu cầu của mình không.</p>
+<!--hh-featured-->
+<h2>Căn studio Cora Tower: thông số chính</h2>
+<table>
+<tbody>
+<tr><th>Diện tích</th><td>32,3 m²</td></tr>
+<tr><th>Giá tham khảo</th><td>Khoảng 2,42 – 2,74 tỷ (gồm VAT, phí bảo trì; chưa trừ chiết khấu)</td></tr>
+<tr><th>Số lượng</th><td>6 căn mỗi tầng, 132 căn mỗi tòa (2 tòa A1, A2)</td></tr>
+<tr><th>Sở hữu</th><td>Lâu dài</td></tr>
+<tr><th>Bàn giao</th><td>Dự kiến 30/07/2027, hoàn thiện trần, tường, sàn (chưa gồm nội thất rời)</td></tr>
+</tbody>
+</table>
+<p>Mỗi tầng điển hình có 28 căn: 6 studio, 16 căn 1PN+, 5 căn 2PN và 1 căn 3PN. Như vậy căn studio Cora Tower chiếm khoảng một phần năm số căn mỗi tòa – đủ nhiều để chọn hướng, nhưng các căn tầng đẹp thường hết sớm.</p>
+<!--hh-dimg:1oulS9J32GRh9HDGp4mcH3_OhQejkCP1s|Layout căn Studio Cora Tower (bản vẽ chủ đầu tư)-->
+<h2>Ai hợp mua căn studio Cora Tower?</h2>
+<ul>
+<li><strong>Người trẻ, người đi làm ở một mình</strong> cần căn hộ sở hữu lâu dài với vốn ban đầu thấp.</li>
+<li><strong>Nhà đầu tư cho thuê</strong> muốn tổng tiền vừa phải, dễ xoay vòng.</li>
+<li><strong>Gia đình mua thêm một căn nhỏ</strong> cho con đi học, cho người thân hoặc để dành.</li>
+</ul>
+<p>Hiệp thấy khách mua căn studio Cora Tower để cho thuê thường ưu tiên tầng trung, hướng thoáng; khách mua để ở lại chọn căn gần thang máy để tiện đi lại.</p>
+<h2>Chính sách áp dụng cho căn studio Cora Tower</h2>
+<ul>
+<li><strong>Đặc quyền hoàn thiện nội thất 7%</strong> cho căn hộ tòa A1, A2.</li>
+<li><strong>Không vay ngân hàng:</strong> chiết khấu thêm 5% trên giá chưa VAT và phí bảo trì.</li>
+<li><strong>Thanh toán sớm đợt 12/2026</strong> (hạn 25/12): 95% chiết khấu 7%; 70% chiết khấu 1%.</li>
+<li><strong>Đặt cọc 100 triệu</strong>, giãn tiến độ đến 40 tháng; vay tối đa 70%, hỗ trợ lãi suất 24 tháng.</li>
+<li><strong>Sun Early Key:</strong> thanh toán đủ 70% là nhận nhà; miễn phí quản lý 1 năm.</li>
+</ul>
+<p>Cách tính vay cho căn studio Cora Tower có ví dụ chi tiết ở bài <a href="/vay-mua-cora-tower-ho-tro-lai-suat/">vay mua Cora Tower</a>.</p>
+<!--hh-img:img/hoa-xuan/hoa-xuan-flycam-8-2025-bo-song-hoa-xuan-asia-park.jpg|Căn studio Cora Tower ở khu Hòa Xuân – bờ sông Cẩm Lệ nhìn về phía Asia Park (ảnh thực tế)-->
+<h2>So căn studio Cora Tower với căn 1PN+</h2>
+<table>
+<thead><tr><th>Tiêu chí</th><th>Studio</th><th>1PN+</th></tr></thead>
+<tbody>
+<tr><td>Diện tích</td><td>32,3 m²</td><td>53,2 – 54,2 m²</td></tr>
+<tr><td>Giá tham khảo</td><td>Khoảng 2,42 – 2,74 tỷ</td><td>Khoảng 3,45 – 3,84 tỷ</td></tr>
+<tr><td>Số căn mỗi tầng</td><td>6</td><td>16</td></tr>
+<tr><td>Hợp với</td><td>1 người, cho thuê ngắn – trung hạn</td><td>Cặp vợ chồng trẻ, gia đình nhỏ</td></tr>
+</tbody>
+</table>
+<p>Chênh khoảng 1 tỷ, căn 1PN+ có thêm không gian đa năng; căn studio Cora Tower lợi thế ở tổng tiền thấp và dễ tìm khách thuê một người. Layout các loại căn xem ở bài <a href="/mat-bang-can-ho-cora-tower/">mặt bằng căn hộ Cora Tower</a>.</p>
+<h2>Kinh nghiệm chọn căn studio Cora Tower</h2>
+<ol>
+<li><strong>Xem hướng và tầng</strong> trên mặt bằng tầng điển hình trước khi đặt cọc.</li>
+<li><strong>Hỏi rõ phần bàn giao</strong>: hoàn thiện trần, tường, sàn, chưa gồm nội thất rời; đặc quyền nội thất 7% dùng thế nào.</li>
+<li><strong>So phiếu tính giá</strong> vay và không vay vì chiết khấu khác nhau.</li>
+<li><strong>Tính chi phí sau nhận nhà</strong>: phí quản lý từ năm thứ hai, nội thất rời nếu cho thuê.</li>
+</ol>
+<h2>Vị trí căn studio Cora Tower trong Sun NeO City</h2>
+<p>Hai tòa Cora Tower nằm hai bên đường 29/3, sát vòng xoay giao Nguyễn Phước Lan, giữa khu đô thị Sun NeO City (Nam Hòa Xuân). Sun Group giới thiệu các tháp căn hộ khu Nam Đà Nẵng trong đợt ra mắt được <a href="https://tuoitre.vn/bon-thap-can-ho-thuoc-du-an-sun-group-nam-da-nang-ra-mat-20260319112111814.htm">Tuổi Trẻ</a> đưa tin. Xem thêm vị trí, tiện ích và giỏ hàng mới trên <a href="/du-an/cora-tower/">trang dự án Cora Tower Sun NeO City</a>.</p>
+<p>Cần danh sách căn studio Cora Tower còn trống theo tầng, hướng: <a href="/du-an/cora-tower/">Hoàng Hiệp – tư vấn Cora Tower</a>, gọi/Zalo <strong>0904 567 009</strong>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Căn studio Cora Tower 32,3 m²: giá chỉ từ 2,42 tỷ (2026)',
+			'desc'      => 'Căn studio Cora Tower 32,3 m² giá chỉ từ khoảng 2,42 tỷ gồm VAT, phí bảo trì; 6 căn mỗi tầng, 132 căn mỗi tòa, sở hữu lâu dài, bàn giao 7/2027.',
+			'points'    => array(
+				'Căn studio Cora Tower rộng 32,3 m², giá khoảng 2,42 – 2,74 tỷ (gồm VAT, phí bảo trì)',
+				'Mỗi tầng 6 studio, mỗi tòa 132 studio; sở hữu lâu dài',
+				'Đặc quyền nội thất 7%, không vay chiết khấu thêm 5%, vay tối đa 70%',
+				'Bàn giao dự kiến 30/07/2027',
+			),
+			'faq'       => array(
+				array( 'Căn studio Cora Tower rộng bao nhiêu, giá bao nhiêu?', 'Theo giỏ hàng 11/2026, căn studio Cora Tower rộng 32,3 m², giá khoảng 2,42 – 2,74 tỷ, đã gồm VAT và phí bảo trì, chưa trừ chiết khấu.' ),
+				array( 'Mỗi tòa Cora Tower có bao nhiêu căn studio?', 'Mỗi tầng điển hình có 6 căn studio; mỗi tòa có 132 căn studio trong tổng 616 căn hộ.' ),
+				array( 'Căn studio Cora Tower bàn giao thế nào?', 'Dự kiến bàn giao 30/07/2027, hoàn thiện trần, tường, sàn (chưa gồm nội thất rời); có đặc quyền hoàn thiện nội thất 7%.' ),
+			),
+		),
+		'sources'  => array( 'https://tuoitre.vn/bon-thap-can-ho-thuoc-du-an-sun-group-nam-da-nang-ra-mat-20260319112111814.htm' ),
+	);
+
+	/* ---------------- 03/12 15:30 – Vay mua The Legend Đà Nẵng ---------------- */
+	$posts[] = array(
+		'slug'     => 'vay-mua-the-legend-da-nang-lai-suat-0',
+		'title'    => 'Vay mua The Legend Đà Nẵng: vay 70%, lãi suất 0% 24 tháng, ân hạn gốc đến 36 tháng – ví dụ căn 1PN',
+		'excerpt'  => 'Vay mua The Legend Đà Nẵng (chân cầu Rồng) theo chính sách 17/7/2025: vay đến 70% tại MSB, Vietcombank, MB, hỗ trợ lãi suất 0% 24 tháng, ân hạn gốc đến 36 tháng, vốn tự có tối thiểu 25% trước giải ngân. Tiến độ đóng tiền và ví dụ căn 1PN.',
+		'keyword'  => 'vay mua The Legend Đà Nẵng',
+		'keywords_extra' => array( 'lãi suất 0% The Legend', 'tiến độ thanh toán The Legend' ),
+		'project'  => 'the-legend-da-nang',
+		'schedule' => '2026-12-03 15:30',
+		'category' => 'Kinh nghiệm mua nhà',
+		'tags'     => array( 'The Legend Đà Nẵng', 'Vay mua nhà', 'Căn hộ cầu Rồng' ),
+		'image'    => 'plugin:img/the-legend/the-legend-da-nang-toan-canh-hoang-hon-song-han-cau-rong.jpg',
+		'image_alt' => 'Vay mua The Legend Đà Nẵng – hai tòa tháp bên sông Hàn, chân cầu Rồng lúc hoàng hôn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Vay mua The Legend Đà Nẵng</strong> giúp người mua chỉ cần chuẩn bị khoảng 30% vốn tự có cho một căn hộ sở hữu lâu dài ngay chân cầu Rồng. Theo chính sách chủ đầu tư ban hành 17/7/2025, <a href="/du-an/the-legend-da-nang/">dự án The Legend Đà Nẵng</a> liên kết MSB, Vietcombank và MB cho vay đến 70%, hỗ trợ lãi suất 0% trong 24 tháng. Dưới đây là các điều kiện chính, tiến độ đóng tiền và ví dụ tính với căn 1PN.</p>
+<!--hh-featured-->
+<h2>Vay mua The Legend Đà Nẵng: điều kiện chính</h2>
+<table>
+<tbody>
+<tr><th>Ngân hàng</th><td>MSB, Vietcombank, MB</td></tr>
+<tr><th>Tỷ lệ vay</th><td>Đến 70% giá trị căn hộ (gồm VAT)</td></tr>
+<tr><th>Hỗ trợ lãi suất</th><td>0% trong 24 tháng do chủ đầu tư hỗ trợ</td></tr>
+<tr><th>Ân hạn nợ gốc</th><td>36 tháng (MSB) hoặc 24 tháng (Vietcombank, MB)</td></tr>
+<tr><th>Vốn tự có</th><td>Tối thiểu 25% trước khi ngân hàng giải ngân</td></tr>
+<tr><th>Sau hỗ trợ</th><td>Lãi suất theo ngân hàng từng thời điểm</td></tr>
+</tbody>
+</table>
+<p>Chính sách áp dụng đến khi chủ đầu tư ban hành chính sách thay thế, nên trước khi vay mua The Legend Đà Nẵng anh chị nên hỏi lại bản mới nhất.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-ban-cong-nhin-cau-rong-song-han.jpg|Vay mua The Legend Đà Nẵng – ban công căn hộ nhìn thẳng cầu Rồng và sông Hàn (phối cảnh chủ đầu tư)-->
+<h2>Tiến độ đóng tiền khi vay mua The Legend Đà Nẵng</h2>
+<table>
+<thead><tr><th>Mốc</th><th>Tỷ lệ</th><th>Thời điểm</th></tr></thead>
+<tbody>
+<tr><td>Giữ chỗ</td><td>200 triệu/căn</td><td>Ký thỏa thuận giữ chỗ</td></tr>
+<tr><td>Ký HĐ nguyên tắc</td><td>10% (gồm tiền giữ chỗ)</td><td>Trong 15 ngày từ ngày giữ chỗ</td></tr>
+<tr><td>Đợt 2</td><td>15%</td><td>Trong 90 ngày từ ngày ký HĐ nguyên tắc</td></tr>
+<tr><td>Ký HĐ mua bán</td><td>Bổ sung đủ 30%</td><td>Theo thông báo của chủ đầu tư</td></tr>
+<tr><td>Các đợt tiếp</td><td>5%/đợt, mỗi 30 ngày (7 đợt)</td><td>Từ ngày ký HĐ mua bán</td></tr>
+<tr><td>Cất nóc</td><td>5%</td><td>Dự kiến 31/12/2026</td></tr>
+<tr><td>Nhận nhà</td><td>25% + kinh phí bảo trì</td><td>Dự kiến 31/3/2028</td></tr>
+<tr><td>Nhận sổ</td><td>5%</td><td>Khi bàn giao giấy chứng nhận</td></tr>
+</tbody>
+</table>
+<p>Khi vay mua The Legend Đà Nẵng, phần ngân hàng giải ngân sẽ đóng thay các đợt sau khi anh chị đã thanh toán tối thiểu 25% bằng vốn tự có.</p>
+<h2>Ví dụ vay mua The Legend Đà Nẵng với căn 1PN</h2>
+<p>Hiệp tự tính để anh chị hình dung, chưa phải phiếu tính giá của chủ đầu tư. Căn 1PN 54,4 – 60,3 m² có giá chỉ từ khoảng 7,65 tỷ (gồm VAT và kinh phí bảo trì, chưa trừ ưu đãi):</p>
+<ul>
+<li><strong>Quà nội thất 1PN:</strong> 300 triệu trừ thẳng vào giá.</li>
+<li><strong>Phần vay tối đa 70%:</strong> khoảng 5,36 tỷ trên giá 7,65 tỷ; 24 tháng đầu lãi suất 0%.</li>
+<li><strong>Vốn tự có:</strong> khoảng 2,3 tỷ, trong đó tối thiểu 25% đóng trước khi giải ngân.</li>
+<li><strong>Chiết khấu thanh toán theo tiến độ:</strong> 3%.</li>
+</ul>
+<p>Với căn 2PN 74,9 – 84,5 m² giá khoảng 8,96 – 14,60 tỷ, quà nội thất là 500 triệu. Bảng giá đầy đủ ở bài <a href="/gia-the-legend-da-nang-bao-nhieu/">giá The Legend bao nhiêu</a>.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-cau-rong-song-han.jpg|Công trường The Legend tháng 12/2026 – kết cấu thân đã lên trên tầng 11 (ảnh flycam thực tế)-->
+<h2>Vay hay thanh toán sớm khi mua The Legend?</h2>
+<table>
+<thead><tr><th>Phương án</th><th>Chiết khấu</th></tr></thead>
+<tbody>
+<tr><td>Thanh toán theo tiến độ (có thể vay)</td><td>3%</td></tr>
+<tr><td>Thanh toán sớm 50%</td><td>6%</td></tr>
+<tr><td>Thanh toán sớm 70%</td><td>8%</td></tr>
+<tr><td>Thanh toán sớm 95% linh hoạt</td><td>9%</td></tr>
+<tr><td>Thanh toán sớm 95%</td><td>12%</td></tr>
+</tbody>
+</table>
+<p>Người có sẵn vốn được chiết khấu cao hơn; người muốn giữ dòng tiền thì vay mua The Legend Đà Nẵng với 24 tháng lãi suất 0%. Ngoài ra, trả từng đợt sớm hơn hạn được chiết khấu thêm 6,5%/năm trên số tiền trả trước.</p>
+<h2>Vì sao ngân hàng cho vay mua The Legend Đà Nẵng?</h2>
+<p>Dự án có giấy chứng nhận quyền sử dụng đất (25/9/2020), Sở Xây dựng Đà Nẵng xác nhận đủ điều kiện huy động vốn (công văn 674/SXD-QLN ngày 19/3/2025) và thông báo 800 căn hộ đủ điều kiện bán nhà ở hình thành trong tương lai. Chi tiết pháp lý ở bài <a href="/phap-ly-the-legend-da-nang-so-huu-lau-dai/">pháp lý The Legend Đà Nẵng</a>. Tiến độ thi công được <a href="https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm">Dân trí</a> đưa tin; tháng 12/2026 kết cấu thân đã lên trên tầng 11.</p>
+<p>Muốn nhận phiếu tính vay mua The Legend Đà Nẵng cho đúng căn (vay và thanh toán sớm), xem giỏ hàng trên <a href="/du-an/the-legend-da-nang/">trang The Legend Đà Nẵng chân cầu Rồng</a> hoặc nhắn <a href="/du-an/the-legend-da-nang/">Hoàng Hiệp – tư vấn The Legend</a>, gọi/Zalo <strong>0904 567 009</strong>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vay mua The Legend Đà Nẵng: vay 70%, lãi 0% 24 tháng',
+			'desc'      => 'Vay mua The Legend Đà Nẵng: vay đến 70% tại MSB, Vietcombank, MB, lãi suất 0% 24 tháng, ân hạn gốc đến 36 tháng; tiến độ đóng tiền, ví dụ căn 1PN.',
+			'points'    => array(
+				'Vay mua The Legend Đà Nẵng đến 70% giá trị căn hộ tại MSB, Vietcombank, MB',
+				'Lãi suất 0% trong 24 tháng; ân hạn gốc 36 tháng (MSB) hoặc 24 tháng',
+				'Vốn tự có tối thiểu 25% trước khi ngân hàng giải ngân; giữ chỗ 200 triệu',
+				'Cất nóc dự kiến 31/12/2026, nhận nhà dự kiến 31/3/2028',
+			),
+			'faq'       => array(
+				array( 'Vay mua The Legend Đà Nẵng được bao nhiêu phần trăm?', 'Theo chính sách 17/7/2025, ngân hàng MSB, Vietcombank, MB cho vay đến 70% giá trị căn hộ (gồm VAT); chủ đầu tư hỗ trợ lãi suất 0% trong 24 tháng.' ),
+				array( 'Vay mua The Legend Đà Nẵng cần vốn tự có bao nhiêu?', 'Người mua thanh toán tối thiểu 25% bằng vốn tự có trước khi ngân hàng giải ngân; với mức vay 70%, tổng vốn tự có khoảng 30% giá căn.' ),
+				array( 'Ân hạn nợ gốc khi vay mua The Legend Đà Nẵng bao lâu?', 'Ân hạn gốc 36 tháng nếu vay MSB, 24 tháng nếu vay Vietcombank hoặc MB.' ),
+			),
+		),
+		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm' ),
+	);
+
+	/* ---------------- 04/12 15:30 – Bàn giao căn hộ The Legend ---------------- */
+	$posts[] = array(
+		'slug'     => 'ban-giao-can-ho-the-legend-tieu-chuan',
+		'title'    => 'Bàn giao căn hộ The Legend Đà Nẵng: tiêu chuẩn hoàn thiện cao cấp, smarthome, nhận nhà dự kiến 31/3/2028',
+		'excerpt'  => 'Bàn giao căn hộ The Legend Đà Nẵng theo bảng vật liệu của chủ đầu tư: sàn gỗ kỹ thuật sồi châu Âu, gạch nhập khẩu, thiết bị bếp Teka/Smeg, vệ sinh Bagnodesign/Axent, điều hòa Daikin/Mitsubishi, smarthome. Mốc cất nóc, nhận nhà và việc cần kiểm tra khi nhận.',
+		'keyword'  => 'bàn giao căn hộ The Legend',
+		'keywords_extra' => array( 'tiêu chuẩn bàn giao The Legend', 'vật liệu bàn giao The Legend' ),
+		'project'  => 'the-legend-da-nang',
+		'schedule' => '2026-12-04 15:30',
+		'category' => 'Dự án',
+		'tags'     => array( 'The Legend Đà Nẵng', 'Bàn giao căn hộ', 'Căn hộ cầu Rồng' ),
+		'image'    => 'plugin:img/the-legend/the-legend-da-nang-hai-toa-thap-ben-cau-rong.jpg',
+		'image_alt' => 'Bàn giao căn hộ The Legend Đà Nẵng – hai tòa tháp bên cầu Rồng, sông Hàn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Bàn giao căn hộ The Legend</strong> là câu hỏi khách quan tâm nhiều khi so sánh với các dự án căn hộ cao cấp khác ở Đà Nẵng: nhận nhà khi nào, căn hộ có sẵn những gì. Theo bảng vật liệu của chủ đầu tư, <a href="/du-an/the-legend-da-nang/">The Legend Đà Nẵng</a> bàn giao hoàn thiện cao cấp, tích hợp smarthome; nhận nhà dự kiến 31/3/2028. Bài này liệt kê chi tiết từng hạng mục và những việc nên kiểm tra khi nhận căn.</p>
+<!--hh-featured-->
+<h2>Mốc bàn giao căn hộ The Legend</h2>
+<table>
+<thead><tr><th>Mốc</th><th>Thời điểm</th></tr></thead>
+<tbody>
+<tr><td>Khởi công</td><td>28/2/2025</td></tr>
+<tr><td>Kết cấu thân trên tầng 11</td><td>1/12/2026 (ảnh flycam thực tế)</td></tr>
+<tr><td>Cất nóc</td><td>Dự kiến 31/12/2026 (theo chính sách bán hàng)</td></tr>
+<tr><td>Hoàn thành</td><td>Dự kiến quý IV/2027</td></tr>
+<tr><td>Bàn giao căn hộ</td><td>Dự kiến 31/3/2028</td></tr>
+</tbody>
+</table>
+<p>Tiến độ từng tháng có ở bài <a href="/tien-do-the-legend-da-nang-cat-noc-ban-giao/">tiến độ The Legend Đà Nẵng</a>.</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-mat-tien-vo-van-kiet.jpg|Bàn giao căn hộ The Legend dự kiến 31/3/2028 – công trường mặt tiền Võ Văn Kiệt tháng 12/2026 (ảnh flycam thực tế)-->
+<h2>Tiêu chuẩn bàn giao căn hộ The Legend: phần hoàn thiện</h2>
+<ul>
+<li><strong>Sàn phòng khách, ăn, ngủ:</strong> gỗ kỹ thuật sồi châu Âu dày 12 mm (Pergo, Imondi, Kronoswiss).</li>
+<li><strong>Gạch vệ sinh, bếp, logia:</strong> nhập khẩu Florim, Porcelanosa, Vietceramic.</li>
+<li><strong>Cửa chính:</strong> gỗ chống cháy EI30, khóa thông minh Igloohome/Yale.</li>
+<li><strong>Trần, sơn:</strong> thạch cao Vĩnh Tường, sơn Jotun/TOA.</li>
+<li><strong>Cửa kính, lan can:</strong> nhôm Xingfa, kính dán an toàn.</li>
+</ul>
+<h2>Thiết bị bàn giao căn hộ The Legend</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Thiết bị</th></tr></thead>
+<tbody>
+<tr><td>Điều hòa</td><td>Multi âm trần nối ống gió Daikin/Mitsubishi</td></tr>
+<tr><td>Điện, smarthome</td><td>Đèn Philips; công tắc, ổ cắm Legrand/Schneider màu gold kết nối smarthome; chuông hình camera IP</td></tr>
+<tr><td>Bếp</td><td>Mặt đá Vicostone/Caesarstone, tủ Fomica/AICA, bếp từ 3 vùng, hút mùi, máy rửa bát Teka/Smeg</td></tr>
+<tr><td>Vệ sinh</td><td>Bồn cầu treo, sen vòi Bagnodesign/Axent, bồn tắm cho căn 3PN, bình nóng lạnh Ariston/Ferroli</td></tr>
+<tr><td>Tủ quần áo</td><td>Phòng ngủ, phụ kiện Hafele/Blum</td></tr>
+</tbody>
+</table>
+<p>Với danh sách này, bàn giao căn hộ The Legend gần như đủ để dọn vào ở: người mua chủ yếu bổ sung đồ rời như sofa, giường, rèm. Ngoài ra, chính sách bán hàng tặng gói nội thất trừ thẳng vào giá (1PN 300 triệu, 2PN 500 triệu, 3PN 700 triệu, penthouse 1,8 tỷ).</p>
+<!--hh-img:img/the-legend/the-legend-da-nang-ban-cong-nhin-cau-rong-song-han.jpg|Ban công căn hộ The Legend nhìn cầu Rồng – phần lan can nhôm Xingfa kính dán an toàn trong tiêu chuẩn bàn giao (phối cảnh chủ đầu tư)-->
+<h2>Loại căn được bàn giao</h2>
+<table>
+<thead><tr><th>Loại căn</th><th>Diện tích</th><th>Số căn</th></tr></thead>
+<tbody>
+<tr><td>1PN</td><td>40 – 60 m²</td><td>308</td></tr>
+<tr><td>1PN+1</td><td>58 – 63 m²</td><td>88</td></tr>
+<tr><td>2PN</td><td>73 – 85 m²</td><td>308</td></tr>
+<tr><td>3PN</td><td>112 – 117 m²</td><td>88</td></tr>
+<tr><td>Penthouse duplex</td><td>256 – 415 m²</td><td>8</td></tr>
+</tbody>
+</table>
+<p>Mặt bằng từng cánh Legacy (phía sông Hàn) và Infinity (phía biển Mỹ Khê) xem ở bài <a href="/mat-bang-can-ho-the-legend-da-nang/">mặt bằng The Legend Đà Nẵng</a>.</p>
+<h2>Kiểm tra gì khi nhận bàn giao căn hộ The Legend?</h2>
+<ol>
+<li><strong>Đối chiếu bảng vật liệu</strong> trong phụ lục hợp đồng với thực tế: thương hiệu sàn, thiết bị bếp, vệ sinh.</li>
+<li><strong>Thử smarthome và điện:</strong> công tắc, ổ cắm, chuông hình, khóa thông minh.</li>
+<li><strong>Chạy thử điều hòa</strong> từng phòng, kiểm tra thoát nước ngưng.</li>
+<li><strong>Kiểm tra chống thấm</strong> khu vệ sinh, logia, ban công.</li>
+<li><strong>Ghi biên bản</strong> các điểm cần sửa và hẹn thời hạn khắc phục.</li>
+</ol>
+<p>Hiệp khuyên khách đi nhận nhà mang theo phụ lục vật liệu và chụp ảnh từng hạng mục, vì bàn giao căn hộ The Legend có nhiều thiết bị thương hiệu, đối chiếu kỹ sẽ tránh nhầm chủng loại.</p>
+<h2>Phí khi nhận bàn giao căn hộ The Legend</h2>
+<p>Theo tiến độ thanh toán, khi nhận nhà người mua đóng 25% cùng kinh phí bảo trì; 5% cuối đóng khi nhận giấy chứng nhận. Chủ đầu tư miễn phí quản lý vận hành 24 tháng từ khi nhận nhà. Thông tin thi công được <a href="https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html">Báo Đầu tư</a> đưa tin. Xem giỏ hàng và chính sách mới trên <a href="/du-an/the-legend-da-nang/">trang dự án The Legend chân cầu Rồng</a>.</p>
+<p>Cần bảng vật liệu bàn giao căn hộ The Legend bản đầy đủ hoặc xem căn mẫu: <a href="/du-an/the-legend-da-nang/">Hoàng Hiệp – tư vấn The Legend Đà Nẵng</a>, gọi/Zalo <strong>0904 567 009</strong>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Bàn giao căn hộ The Legend: chuẩn cao cấp, nhận nhà 3/2028',
+			'desc'      => 'Bàn giao căn hộ The Legend Đà Nẵng: sàn gỗ sồi châu Âu, bếp Teka/Smeg, vệ sinh Bagnodesign/Axent, điều hòa Daikin, smarthome; nhận nhà dự kiến 31/3/2028.',
+			'points'    => array(
+				'Bàn giao căn hộ The Legend hoàn thiện cao cấp, tích hợp smarthome',
+				'Sàn gỗ kỹ thuật sồi châu Âu 12 mm, gạch nhập khẩu, bếp Teka/Smeg, vệ sinh Bagnodesign/Axent',
+				'Cất nóc dự kiến 31/12/2026, bàn giao dự kiến 31/3/2028',
+				'Miễn phí quản lý vận hành 24 tháng từ khi nhận nhà',
+			),
+			'faq'       => array(
+				array( 'Khi nào bàn giao căn hộ The Legend Đà Nẵng?', 'Theo chính sách bán hàng, cất nóc dự kiến 31/12/2026 và bàn giao căn hộ dự kiến 31/3/2028.' ),
+				array( 'Bàn giao căn hộ The Legend gồm những gì?', 'Hoàn thiện cao cấp: sàn gỗ kỹ thuật sồi châu Âu, gạch nhập khẩu, cửa chống cháy và khóa thông minh, điều hòa Multi Daikin/Mitsubishi, bếp từ, hút mùi, máy rửa bát Teka/Smeg, thiết bị vệ sinh Bagnodesign/Axent, tủ quần áo, smarthome.' ),
+				array( 'Nhận bàn giao căn hộ The Legend phải đóng bao nhiêu?', 'Khi nhận nhà đóng 25% cùng kinh phí bảo trì; 5% cuối đóng khi nhận giấy chứng nhận. Miễn phí quản lý vận hành 24 tháng.' ),
+			),
+		),
+		'sources'  => array( 'https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html' ),
+	);
+
+	return $posts;
+}
+
+/* ---------- Bài vệ tinh 12/2026 nhóm B (đẩy trang dự án lên top 10 theo GSC 02/12/2026) ---------- */
+/**
+ * Bài vệ tinh đẩy trang dự án Peninsula Private và Symphony 5 (GSC 11/2026: Peninsula Private vị trí ~19,7; Symphony 5 ~16,8).
+ * Số liệu lấy từ dữ liệu dự án trên web (data-peninsula-private-11-2026.php, data-peninsula-private-ban-giao.php,
+ * data-du-an-moi-a.php, data-sun-symphony-5-11-2026.php, data-gio-hang-cora-symphony5-11-2026.php). Giá ghi "chỉ từ", tham khảo.
+ * Không mã căn, không tên đơn vị phân phối.
+ */
+
+add_filter( 'hh_news_posts', 'hh_posts_ve_tinh_b' );
+function hh_posts_ve_tinh_b( $posts ) {
+	$pp  = '/du-an/peninsula-private-da-nang/';
+	$s5  = '/du-an/symphony-5-sun-symphony-residence/';
+
+	/* ---------------- 03/12 11:30 – Giá căn hộ Peninsula Private ---------------- */
+	$posts[] = array(
+		'slug'     => 'gia-can-ho-peninsula-private',
+		'title'    => 'Giá căn hộ Peninsula Private 2026: chỉ từ 2,42 tỷ, đơn giá 65 – 71 triệu/m², chiết khấu tới 12%',
+		'excerpt'  => 'Giá căn hộ Peninsula Private (phường Hòa Cường, Đà Nẵng) theo giá dự kiến tầng 11: đơn giá khoảng 65 – 71 triệu/m² đã gồm VAT, studio chỉ từ khoảng 2,42 tỷ. Các mức chiết khấu 12%, 6%, 2% và hỗ trợ lãi suất 0% trong 24 tháng.',
+		'keyword'  => 'giá căn hộ Peninsula Private',
+		'keywords_extra' => array( 'Peninsula Private Đà Nẵng', 'chiết khấu Peninsula Private', 'căn hộ Hòa Cường' ),
+		'project'  => 'peninsula-private-da-nang',
+		'schedule' => '2026-12-03 11:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Peninsula Private', 'Giá căn hộ', 'Hòa Cường' ),
+		'image'    => 'plugin:img/peninsula-private/peninsula-private-phoi-canh-toa-thap-hoang-hon.jpg',
+		'image_alt' => 'Giá căn hộ Peninsula Private – tòa tháp 40 tầng tại Hòa Cường lúc hoàng hôn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Giá căn hộ Peninsula Private</strong> là câu khách hỏi Hiệp nhiều nhất từ khi tòa tháp 40 tầng ở phường Hòa Cường mở nhận đăng ký. Theo giá dự kiến tầng 11 (đã gồm VAT), đơn giá khoảng 65 – 71 triệu/m², căn studio chỉ từ khoảng 2,42 tỷ. Bài này tổng hợp mức giá tham khảo, các khoản chiết khấu và cách tính tổng tiền để anh chị so sánh trước khi xem chi tiết trên trang <a href="{$pp}">dự án Peninsula Private Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Giá căn hộ Peninsula Private theo loại căn</h2>
+<p>Peninsula Private có 624 căn, từ Deluxe Studio đến Grand Residence 3PN và dòng Sky Villa trên tầng cao. Giá dự kiến được công bố theo tầng 11 làm mốc; tầng cao hơn, hướng sông Hàn rõ hơn thường có giá cao hơn.</p>
+<table>
+<thead><tr><th>Loại căn</th><th>Diện tích</th><th>Giá tham khảo</th></tr></thead>
+<tbody>
+<tr><td>Deluxe Studio</td><td>Khoảng 36 – 40 m²</td><td>Chỉ từ khoảng 2,42 tỷ (gồm VAT)</td></tr>
+<tr><td>Premier Suite 1PN</td><td>52,3 – 54,6 m²</td><td>Liên hệ</td></tr>
+<tr><td>Executive Residence 2PN</td><td>81,3 – 86,7 m²</td><td>Liên hệ</td></tr>
+<tr><td>Grand Residence 3PN</td><td>134,3 m²</td><td>Liên hệ</td></tr>
+</tbody>
+</table>
+<p>Đơn giá chung khoảng 65 – 71 triệu/m² đã gồm VAT là giá dự kiến, chưa phải bảng giá chính thức. Giá căn hộ Peninsula Private chính thức theo bảng giá chủ đầu tư tại thời điểm ký hợp đồng.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-phoi-canh-toan-canh-song-han.jpg|Giá căn hộ Peninsula Private gắn với vị trí: tòa tháp nhìn từ trên cao hướng sông Hàn (phối cảnh chủ đầu tư)-->
+<h2>Chiết khấu ảnh hưởng giá căn hộ Peninsula Private thế nào?</h2>
+<p>Theo chính sách bán hàng 11/2026, số tiền thực trả phụ thuộc nhiều vào cách thanh toán:</p>
+<ul>
+<li><strong>Thanh toán nhanh:</strong> chiết khấu 12%.</li>
+<li><strong>Thanh toán theo tiến độ:</strong> chiết khấu 6%.</li>
+<li><strong>Thanh toán vay ưu đãi:</strong> chiết khấu 2%, ngân hàng hỗ trợ vay đến 70% giá trị căn hộ.</li>
+<li><strong>Hỗ trợ lãi suất 0% trong 24 tháng</strong> theo chương trình vay của chủ đầu tư.</li>
+</ul>
+<p>Ví dụ Hiệp hay tính cho khách: căn studio giá chỉ từ khoảng 2,42 tỷ, nếu chọn thanh toán nhanh được chiết khấu 12% thì số tiền giảm khoảng 290 triệu (tính tròn, tham khảo). Cùng căn đó, thanh toán theo tiến độ được giảm 6%. Khi so giá căn hộ Peninsula Private với dự án khác, anh chị nên so giá sau chiết khấu, không so giá niêm yết.</p>
+<p>Điều kiện cụ thể của từng chương trình thay đổi theo đợt bán – nên hỏi chính sách hiện hành trước khi ký.</p>
+<h2>Vì sao giá căn hộ Peninsula Private ở mức này?</h2>
+<p>Ba yếu tố chính tạo nên mặt bằng giá căn hộ Peninsula Private:</p>
+<ol>
+<li><strong>Vị trí:</strong> mặt tiền Vũ Duy Thanh – Doãn Khuê – Nại Nam, phường Hòa Cường, cạnh LOTTE Mart và khu Đà Nẵng Downtown, hướng nhìn sông Hàn.</li>
+<li><strong>Chiều cao và tiện ích:</strong> tòa tháp cao khoảng 149,9 m, 40 tầng nổi, 3 tầng hầm; tầng 5 có hồ bơi người lớn 301 m² và khu gym – spa – yoga 585 m²; tầng 40 có hồ bơi vô cực, Sky Bar, Sky Garden.</li>
+<li><strong>Tiêu chuẩn bàn giao:</strong> hoàn thiện nội thất liền tường với vật liệu, thiết bị thương hiệu (xem bài <a href="/ban-giao-peninsula-private-noi-that/">bàn giao Peninsula Private</a>).</li>
+</ol>
+<p>So với các tòa căn hộ ven sông Hàn khác, anh chị có thể đọc thêm bài <a href="/so-sanh-can-ho-ven-song-han/">so sánh căn hộ ven sông Hàn</a> để thấy mức giá từng khu vực.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-mat-bang-tang-5-tien-ich.jpg|Tầng tiện ích 5 – một phần giá trị trong giá căn hộ Peninsula Private: hồ bơi 301 m², gym – spa – yoga 585 m²-->
+<h2>Pháp lý cần biết trước khi chốt giá</h2>
+<p>Theo Quyết định 1476/QĐ-UBND ngày 15/7/2026 của UBND phường Hòa Cường, công trình là căn hộ dịch vụ, khách sạn kết hợp thương mại dịch vụ, sở hữu có thời hạn 50 năm. Dự án khởi công ngày 2/8/2025, tháng 10/2026 đang thi công cọc và móng. Thông tin tổng quan dự án cũng được <a href="https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html">CafeLand</a> giới thiệu.</p>
+<p>Vì là căn hộ dịch vụ 50 năm, giá căn hộ Peninsula Private nên được so với các dự án cùng loại hình (căn hộ có thời hạn) để đánh giá đúng.</p>
+<h2>Cách tính tổng tiền khi mua</h2>
+<ul>
+<li>Giá căn theo bảng giá chính thức (đã gồm VAT theo giá dự kiến tầng 11).</li>
+<li>Trừ chiết khấu theo phương thức thanh toán đã chọn.</li>
+<li>Cộng kinh phí bảo trì theo hợp đồng mua bán.</li>
+<li>Nếu vay: tính lãi sau thời gian hỗ trợ 0%.</li>
+</ul>
+<p>Muốn nhận bảng giá căn hộ Peninsula Private từng tầng, mặt bằng và bảng tính dòng tiền, anh chị xem trang <a href="{$pp}">Peninsula Private</a> hoặc liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: dữ liệu dự án và chính sách bán hàng 11/2026 của chủ đầu tư; Quyết định 1476/QĐ-UBND ngày 15/7/2026. Giá dự kiến, tham khảo – giá chính thức theo bảng giá chủ đầu tư khi ký.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Giá căn hộ Peninsula Private 2026: chỉ từ 2,42 tỷ',
+			'desc'      => 'Giá căn hộ Peninsula Private Đà Nẵng: đơn giá khoảng 65 – 71 triệu/m² gồm VAT, studio chỉ từ 2,42 tỷ, chiết khấu 12% thanh toán nhanh, lãi 0% 24 tháng.',
+			'points'    => array(
+				'Giá căn hộ Peninsula Private dự kiến tầng 11: khoảng 65 – 71 triệu/m², đã gồm VAT',
+				'Studio chỉ từ khoảng 2,42 tỷ; căn 1PN, 2PN, 3PN liên hệ nhận giá từng căn',
+				'Chiết khấu 12% thanh toán nhanh, 6% theo tiến độ, 2% vay ưu đãi; lãi suất 0% trong 24 tháng',
+				'Căn hộ dịch vụ sở hữu 50 năm, tòa 40 tầng tại phường Hòa Cường',
+			),
+			'faq'       => array(
+				array( 'Giá căn hộ Peninsula Private bao nhiêu?', 'Theo giá dự kiến tầng 11 (đã gồm VAT), đơn giá khoảng 65 – 71 triệu/m²; căn studio chỉ từ khoảng 2,42 tỷ. Giá chính thức theo bảng giá chủ đầu tư khi ký.' ),
+				array( 'Mua Peninsula Private được chiết khấu bao nhiêu?', 'Theo chính sách 11/2026: thanh toán nhanh chiết khấu 12%, thanh toán theo tiến độ 6%, thanh toán vay ưu đãi 2%, kèm hỗ trợ lãi suất 0% trong 24 tháng.' ),
+				array( 'Peninsula Private sở hữu bao lâu?', 'Căn hộ dịch vụ trên đất thương mại dịch vụ, sở hữu có thời hạn 50 năm theo Quyết định 1476/QĐ-UBND ngày 15/7/2026.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html' ),
+	);
+
+	/* ---------------- 05/12 09:30 – Bàn giao Peninsula Private ---------------- */
+	$posts[] = array(
+		'slug'     => 'ban-giao-peninsula-private-noi-that',
+		'title'    => 'Bàn giao Peninsula Private: nội thất liền tường, 5 khu vực và thương hiệu vật liệu theo tài liệu chủ đầu tư',
+		'excerpt'  => 'Căn hộ Peninsula Private Đà Nẵng bàn giao hoàn thiện nội thất liền tường. Chi tiết vật liệu, thiết bị ở phòng khách, bếp, phòng ngủ, vệ sinh, logia và những gì người mua cần tự sắm thêm.',
+		'keyword'  => 'bàn giao Peninsula Private',
+		'keywords_extra' => array( 'tiêu chuẩn bàn giao Peninsula Private', 'nội thất Peninsula Private', 'Peninsula Private Đà Nẵng' ),
+		'project'  => 'peninsula-private-da-nang',
+		'schedule' => '2026-12-05 09:30',
+		'category' => 'Kinh nghiệm mua nhà',
+		'tags'     => array( 'Peninsula Private', 'Bàn giao', 'Nội thất' ),
+		'image'    => 'plugin:img/peninsula-private/peninsula-private-ban-giao-phong-khach.jpg',
+		'image_alt' => 'Bàn giao Peninsula Private – phòng khách hoàn thiện liền tường (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p>Tiêu chuẩn <strong>bàn giao Peninsula Private</strong> là hoàn thiện nội thất liền tường: sàn, trần, tủ bếp, thiết bị vệ sinh, điều hòa, cửa và khóa điện tử đều có sẵn khi nhận căn. Bài này đi qua từng khu vực theo bộ tài liệu "Chất liệu tinh tuyển" của chủ đầu tư để anh chị biết mình nhận được gì và cần chuẩn bị thêm gì. Thông tin tổng quan dự án xem tại trang <a href="{$pp}">Peninsula Private Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Bàn giao Peninsula Private: tổng quan</h2>
+<p>Peninsula Private là tòa căn hộ dịch vụ 40 tầng nổi tại phường Hòa Cường, gồm Deluxe Studio, căn 1PN, 2PN, 3PN và Sky Villa. Toàn bộ căn hộ bàn giao liền tường với thương hiệu vật liệu "hoặc tương đương". Đồ rời như sofa, giường, bàn ăn trong ảnh phối cảnh chỉ mang tính minh họa, không thuộc danh mục bàn giao nếu chủ đầu tư không ghi.</p>
+<h2>Phòng khách và phòng bếp</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Thương hiệu (hoặc tương đương)</th></tr></thead>
+<tbody>
+<tr><td>Trần thạch cao khung xương chìm, sơn hoàn thiện</td><td>Vĩnh Tường; Dulux/Jotun</td></tr>
+<tr><td>Sàn gạch nung kết vân đá marble (căn từ 70 m²)</td><td>Vasta Stone</td></tr>
+<tr><td>Cửa gỗ chống cháy, khóa điện tử 5 chức năng</td><td>Woodsland/An Cường; Häfele</td></tr>
+<tr><td>Full hệ tủ bếp gỗ, mặt đá nung kết dày 18 mm</td><td>An Cường; Vasta Stone</td></tr>
+<tr><td>Bếp từ nhập khẩu, đèn downlight</td><td>Häfele/Bosch; Panasonic/Philips</td></tr>
+</tbody>
+</table>
+<p>Khóa điện tử 5 chức năng mở bằng vân tay, mật khẩu, thẻ từ và khóa cơ – tiện cho chủ căn muốn cho thuê, không phải giao chìa tận tay. Đây là điểm khách thuê ngắn ngày đánh giá cao trong bàn giao Peninsula Private.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-ban-giao-phong-bep.jpg|Bàn giao Peninsula Private – phòng bếp: full tủ bếp gỗ, mặt đá nung kết 18 mm, bếp từ nhập khẩu (phối cảnh chủ đầu tư)-->
+<h2>Phòng ngủ, phòng vệ sinh và logia</h2>
+<table>
+<thead><tr><th>Khu vực</th><th>Hạng mục bàn giao</th><th>Thương hiệu</th></tr></thead>
+<tbody>
+<tr><td>Phòng ngủ</td><td>Điều hòa multi âm trần; cửa sổ nhôm kính hộp phủ Low-E 3 lớp; cửa gỗ thông phòng; thiết bị điện</td><td>Mitsubishi/Daikin; Kibing, Cmech; An Cường; Schneider</td></tr>
+<tr><td>Phòng vệ sinh</td><td>Thiết bị vệ sinh và phụ kiện; bình nóng lạnh; quạt thông gió</td><td>Hansgrohe/Grohe/Kohler; Ferroli/Ariston; Mitsubishi/Panasonic</td></tr>
+<tr><td>Logia</td><td>Cửa nhôm kính trượt; lan can kính; sàn đá nung kết vân marble</td><td>Kibing/Cmech; Vasta Stone</td></tr>
+</tbody>
+</table>
+<p>Kính hộp Low-E 3 lớp giúp giảm nắng nóng và tiếng ồn – hữu ích với tòa tháp cao gần 150 m nhìn sông Hàn. Với căn studio và 1PN, sàn logia dùng mẫu Travertino Sand; căn 2PN trở lên dùng mẫu Apuan Luxe.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-ban-giao-logia.jpg|Bàn giao Peninsula Private – logia cửa nhôm kính trượt, lan can kính, sàn đá vân marble (phối cảnh chủ đầu tư)-->
+<h2>Sau bàn giao Peninsula Private cần sắm thêm gì?</h2>
+<p>Vì đã có phần liền tường, chi phí hoàn thiện sau khi nhận căn chủ yếu là đồ rời:</p>
+<ul>
+<li>Sofa, bàn ăn, giường, nệm, tủ quần áo rời (nếu chưa có tủ âm).</li>
+<li>Rèm cửa, đèn trang trí, tranh và đồ decor.</li>
+<li>Máy giặt, tủ lạnh, lò vi sóng và đồ gia dụng nhỏ.</li>
+<li>Nếu cho thuê: bộ chăn ga, khăn tắm, đồ dùng phòng tắm theo chuẩn lưu trú.</li>
+</ul>
+<p>Khi khách nhờ Hiệp tính chi phí, phần đồ rời cho studio thường thấp hơn nhiều so với dự án bàn giao thô, vì không phải làm trần, sàn, tủ bếp và thiết bị vệ sinh. Đó là lý do nên cộng cả tiêu chuẩn bàn giao Peninsula Private khi so sánh với <a href="/gia-can-ho-peninsula-private/">giá căn hộ Peninsula Private</a> và dự án khác.</p>
+<h2>Kiểm tra gì khi nhận bàn giao?</h2>
+<ol>
+<li>Đối chiếu danh mục vật liệu, thiết bị trong phụ lục hợp đồng với thực tế từng phòng.</li>
+<li>Thử khóa điện tử, điều hòa, bình nóng lạnh, vòi nước, thoát sàn.</li>
+<li>Kiểm tra kính, cửa trượt logia, lan can và các mối nối sàn.</li>
+<li>Ghi lại lỗi bằng biên bản, chụp ảnh và hẹn lịch sửa trước khi ký nhận.</li>
+</ol>
+<p>Thời điểm bàn giao Peninsula Private chưa được chủ đầu tư công bố chính thức; dự án khởi công ngày 2/8/2025 và tháng 10/2026 đang thi công cọc, móng. Thông tin dự án cũng có trên <a href="https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html">CafeLand</a>.</p>
+<p>Nhận bảng tiêu chuẩn bàn giao chi tiết theo từng loại căn và mặt bằng tầng: xem trang <a href="{$pp}">dự án Peninsula Private</a> hoặc liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: bộ tài liệu "Chất liệu tinh tuyển" của chủ đầu tư (11/2026). Ảnh phối cảnh minh họa; danh mục bàn giao chính thức theo phụ lục hợp đồng mua bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Bàn giao Peninsula Private 2026: nội thất liền tường',
+			'desc'      => 'Bàn giao Peninsula Private hoàn thiện liền tường: sàn vân marble, tủ bếp An Cường, điều hòa multi, kính Low-E 3 lớp, khóa 5 chức năng – và đồ cần sắm thêm.',
+			'points'    => array(
+				'Bàn giao Peninsula Private hoàn thiện nội thất liền tường, thương hiệu "hoặc tương đương"',
+				'Phòng khách, bếp: trần thạch cao, sàn vân marble, tủ bếp gỗ, bếp từ nhập khẩu, khóa điện tử 5 chức năng',
+				'Phòng ngủ, vệ sinh, logia: điều hòa multi âm trần, kính hộp Low-E 3 lớp, thiết bị Hansgrohe/Grohe/Kohler',
+				'Sau nhận căn chủ yếu sắm đồ rời: sofa, giường, rèm, đồ gia dụng',
+			),
+			'faq'       => array(
+				array( 'Peninsula Private bàn giao thô hay hoàn thiện?', 'Bàn giao hoàn thiện nội thất liền tường: trần, sàn, tủ bếp, thiết bị vệ sinh, điều hòa, cửa và khóa điện tử theo tài liệu chủ đầu tư.' ),
+				array( 'Bàn giao Peninsula Private có sẵn nội thất rời không?', 'Không. Sofa, giường, bàn ăn trong ảnh phối cảnh chỉ minh họa, không thuộc danh mục bàn giao nếu chủ đầu tư không ghi.' ),
+				array( 'Khi nào bàn giao Peninsula Private?', 'Chủ đầu tư chưa công bố chính thức thời điểm bàn giao; dự án khởi công 2/8/2025, tháng 10/2026 đang thi công cọc và móng.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html' ),
+	);
+
+	/* ---------------- 03/12 17:30 – Bàn giao thô Symphony 5 ---------------- */
+	$posts[] = array(
+		'slug'     => 'ban-giao-tho-symphony-5-hoan-thien',
+		'title'    => 'Bàn giao thô Symphony 5: nhận gì, tùy chọn hoàn thiện liền tường khoảng 9,5 – 11 triệu/m²',
+		'excerpt'  => 'Symphony 5 – Sun Symphony Residence bàn giao thô: mặt ngoài, cửa nhôm kính, logia hoàn thiện, bên trong để thô. Người mua có thể đăng ký gói hoàn thiện liền tường khi ký HĐMB với đơn giá khoảng 9,5 – 11 triệu/m².',
+		'keyword'  => 'bàn giao thô Symphony 5',
+		'keywords_extra' => array( 'hoàn thiện liền tường Symphony 5', 'Sun Symphony 5', 'Symphony 5 Đà Nẵng' ),
+		'project'  => 'symphony-5-sun-symphony-residence',
+		'schedule' => '2026-12-03 17:30',
+		'category' => 'Kinh nghiệm mua nhà',
+		'tags'     => array( 'Symphony 5', 'Sun Symphony Residence', 'Bàn giao' ),
+		'image'    => 'plugin:img/sun-symphony-5/sun-symphony-5-pc-06-ban-cong-tang-10-song-han.jpg',
+		'image_alt' => 'Bàn giao thô Symphony 5 – ban công tầng 10 nhìn sông Hàn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p>Chính sách <strong>bàn giao thô Symphony 5</strong> khiến nhiều khách băn khoăn: nhận căn rồi phải làm những gì, tốn thêm bao nhiêu và có nên đăng ký gói hoàn thiện của chủ đầu tư không. Bài này giải thích tiêu chuẩn bàn giao theo tài liệu chủ đầu tư tháp Symphony 5 – mảnh ghép cuối của tổ hợp Sun Symphony Residence bên sông Hàn. Thông tin dự án đầy đủ xem tại trang <a href="{$s5}">Sun Symphony 5 Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Bàn giao thô Symphony 5 gồm những gì?</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Tình trạng khi nhận căn</th></tr></thead>
+<tbody>
+<tr><td>Mặt ngoài tòa nhà, cửa nhôm kính</td><td>Hoàn thiện</td></tr>
+<tr><td>Logia</td><td>Hoàn thiện: sàn lát, lan can kính cường lực</td></tr>
+<tr><td>Cửa chính căn hộ</td><td>Cửa gỗ chống cháy</td></tr>
+<tr><td>Trần, sàn, tường bên trong</td><td>Để thô</td></tr>
+<tr><td>Điện, nước, internet</td><td>Có đầu chờ</td></tr>
+<tr><td>Điều hòa</td><td>Khách tự lắp</td></tr>
+</tbody>
+</table>
+<p>Nói gọn, bàn giao thô Symphony 5 là phần vỏ căn hộ đã xong, còn toàn bộ không gian bên trong chủ căn tự thiết kế và thi công.</p>
+<!--hh-img:img/sun-symphony-5/sun-symphony-5-lo-studio.jpg|Bàn giao thô Symphony 5 – layout căn studio 30,1 m² trước khi chủ căn tự hoàn thiện (bản vẽ chủ đầu tư)-->
+<h2>Tùy chọn hoàn thiện liền tường của chủ đầu tư</h2>
+<p>Thay vì bàn giao thô, người mua có thể đăng ký gói hoàn thiện liền tường ngay khi ký hợp đồng mua bán. Đơn giá tạm tính theo diện tích thông thủy, đã gồm VAT:</p>
+<table>
+<thead><tr><th>Loại căn</th><th>Đơn giá hoàn thiện</th><th>Ví dụ (Hoàng Hiệp tự tính, tham khảo)</th></tr></thead>
+<tbody>
+<tr><td>Studio</td><td>Khoảng 10,1 triệu/m²</td><td>Căn 30 m² ≈ 303 triệu</td></tr>
+<tr><td>1PN / 1PN+</td><td>Khoảng 9,5 triệu/m²</td><td>Căn 50 m² ≈ 475 triệu</td></tr>
+<tr><td>2PN / 3PN</td><td>Khoảng 11 triệu/m²</td><td>Căn 65 m² ≈ 715 triệu</td></tr>
+</tbody>
+</table>
+<p>Phần ví dụ chỉ nhân đơn giá với diện tích để anh chị hình dung, số chính xác theo phụ lục hợp đồng.</p>
+<h2>Nên chọn bàn giao thô Symphony 5 hay gói hoàn thiện?</h2>
+<p><strong>Giữ bàn giao thô</strong> hợp với người muốn tự thiết kế theo gu riêng, có đội thi công quen, hoặc muốn giãn chi phí nội thất tới gần ngày nhận căn. Bù lại, chủ căn tự lo xin phép thi công với ban quản lý, giám sát tiến độ và chịu rủi ro phát sinh.</p>
+<p><strong>Đăng ký hoàn thiện liền tường</strong> hợp với người ở xa, mua để cho thuê và muốn nhận căn là đưa vào khai thác. Hiệp thấy khách mua studio để cho thuê thường chọn phương án này vì đồng bộ, đỡ mất thời gian sau ngày nhận căn dự kiến 30/06/2028.</p>
+<p>Dù chọn cách nào, anh chị nên cộng chi phí hoàn thiện vào tổng vốn khi so với dự án bàn giao sẵn nội thất. Mức giá căn tham khảo xem bài <a href="/gia-symphony-5-sun-symphony-residence-bao-nhieu/">giá Symphony 5 bao nhiêu</a> – studio chỉ từ khoảng 2,5 tỷ theo giỏ hàng 11/2026.</p>
+<!--hh-img:img/sun-symphony-5/sun-symphony-5-pc-07-tang-19-view-song-cau.jpg|Sau bàn giao thô Symphony 5 và hoàn thiện: căn hộ tầng 19 nhìn sông Hàn, cầu Thuận Phước (phối cảnh chủ đầu tư)-->
+<h2>Tự hoàn thiện sau bàn giao thô Symphony 5: cần lưu ý gì?</h2>
+<p>Nếu giữ bàn giao thô Symphony 5, anh chị nên chuẩn bị bản vẽ nội thất trước ngày nhận căn khoảng 2 – 3 tháng, chọn đơn vị thi công có kinh nghiệm làm căn hộ cao tầng và hỏi ban quản lý quy định giờ thi công, vận chuyển vật liệu. Với bàn giao thô Symphony 5, các đầu chờ điện, nước, internet đã có sẵn nên cần bố trí bếp, vệ sinh đúng vị trí đầu chờ để tránh đục phá. Điều hòa khách tự lắp, nên tính trước vị trí cục nóng ở logia.</p>
+<p>Một mẹo nhỏ: so báo giá của đội thi công ngoài với đơn giá gói hoàn thiện của chủ đầu tư theo cùng diện tích thông thủy. Bàn giao thô Symphony 5 chỉ thật sự tiết kiệm khi chi phí tự làm thấp hơn rõ và anh chị có thời gian giám sát.</p>
+<h2>Mốc nhận căn liên quan bàn giao thô Symphony 5</h2>
+<ul>
+<li><strong>Nhận căn sử dụng (Sun Early Key):</strong> dự kiến 30/06/2028, khi đã thanh toán tối thiểu 70%.</li>
+<li><strong>Bàn giao chính thức</strong> theo tiến độ không vay: dự kiến 30/06/2030.</li>
+</ul>
+<p>Chi tiết các đợt tiền xem bài <a href="/tien-do-thanh-toan-symphony-5/">tiến độ thanh toán Symphony 5</a>. Tháp Symphony 5 cao 31 tầng với 1.228 căn, phần lớn là studio và 1PN+, nằm trong tổ hợp <a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a> ở bờ Đông sông Hàn; dự án cũng được <a href="https://cafeland.vn/du-an/sun-symphony-5-toa-can-ho-thuoc-sun-symphony-residence-da-nang-5444.html">CafeLand</a> giới thiệu.</p>
+<p>Cần bảng tính tổng vốn gồm giá căn và chi phí hoàn thiện theo từng phương án, anh chị xem trang <a href="{$s5}">Symphony 5 – Sun Symphony Residence</a> hoặc liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: tài liệu tiêu chuẩn bàn giao và CSBH 02/S5 của chủ đầu tư (áp dụng từ 20/07/2026); giỏ hàng 11/2026. Đơn giá tham khảo, chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Bàn giao thô Symphony 5: hoàn thiện 9,5 – 11 triệu/m² (2026)',
+			'desc'      => 'Bàn giao thô Symphony 5: mặt ngoài, logia, cửa chống cháy hoàn thiện, bên trong để thô. Gói hoàn thiện liền tường khoảng 9,5 – 11 triệu/m² đăng ký khi ký HĐMB.',
+			'points'    => array(
+				'Bàn giao thô Symphony 5: mặt ngoài, cửa nhôm kính, logia hoàn thiện; trần, sàn, tường bên trong để thô',
+				'Có đầu chờ điện, nước, internet; điều hòa khách tự lắp',
+				'Gói hoàn thiện liền tường: studio khoảng 10,1 triệu/m², 1PN/1PN+ 9,5 triệu/m², 2PN/3PN 11 triệu/m² (gồm VAT)',
+				'Nhận căn sử dụng dự kiến 30/06/2028 (Sun Early Key, thanh toán tối thiểu 70%)',
+			),
+			'faq'       => array(
+				array( 'Symphony 5 bàn giao thô hay hoàn thiện?', 'Mặc định bàn giao thô: mặt ngoài, cửa nhôm kính, logia, cửa chính hoàn thiện; trần, sàn, tường bên trong để thô. Người mua có thể đăng ký gói hoàn thiện liền tường khi ký HĐMB.' ),
+				array( 'Gói hoàn thiện Symphony 5 giá bao nhiêu?', 'Tạm tính theo diện tích thông thủy, đã gồm VAT: khoảng 10,1 triệu/m² với studio, 9,5 triệu/m² với 1PN/1PN+, 11 triệu/m² với 2PN/3PN.' ),
+				array( 'Khi nào nhận căn Symphony 5?', 'Dự kiến 30/06/2028 theo chính sách Sun Early Key khi đã thanh toán tối thiểu 70%; bàn giao chính thức theo tiến độ không vay dự kiến 30/06/2030.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/sun-symphony-5-toa-can-ho-thuoc-sun-symphony-residence-da-nang-5444.html' ),
+	);
+
+	/* ---------------- 05/12 15:30 – Vay mua Symphony 5 ---------------- */
+	$posts[] = array(
+		'slug'     => 'vay-mua-symphony-5-ho-tro-lai-suat',
+		'title'    => 'Vay mua Symphony 5: vay tối đa 70%, hỗ trợ lãi suất đến 30 tháng, lịch giải ngân từng bước',
+		'excerpt'  => 'Vay mua Symphony 5 – Sun Symphony Residence theo CSBH 02/S5: ngân hàng cho vay tối đa 70% giá trị căn hộ, chủ đầu tư hỗ trợ lãi suất tối đa 30 tháng, ân hạn nợ gốc. Lịch giải ngân, so sánh với phương án không vay chiết khấu 5%.',
+		'keyword'  => 'vay mua Symphony 5',
+		'keywords_extra' => array( 'hỗ trợ lãi suất Symphony 5', 'Sun Symphony 5', 'Symphony 5 Đà Nẵng' ),
+		'project'  => 'symphony-5-sun-symphony-residence',
+		'schedule' => '2026-12-05 15:30',
+		'category' => 'Kinh nghiệm mua nhà',
+		'tags'     => array( 'Symphony 5', 'Vay mua nhà', 'Sun Symphony Residence' ),
+		'image'    => 'plugin:img/sun-symphony-5/sun-symphony-5-pc-11-hoang-hon.jpg',
+		'image_alt' => 'Vay mua Symphony 5 – tháp Symphony 5 bên sông Hàn lúc hoàng hôn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p>Với căn studio chỉ từ khoảng 2,5 tỷ theo giỏ hàng 11/2026, nhiều khách tính phương án <strong>vay mua Symphony 5</strong> để chỉ bỏ vốn tự có khoảng 15% lúc đầu. Theo chính sách bán hàng 02/S5 của chủ đầu tư (áp dụng từ 20/07/2026), ngân hàng cho vay tối đa 70% giá trị căn hộ và chủ đầu tư hỗ trợ lãi suất tối đa 30 tháng. Bài này giải thích lịch giải ngân, điều kiện hỗ trợ và cách so với phương án không vay. Thông tin dự án xem tại trang <a href="{$s5}">Sun Symphony 5 Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Điều kiện vay mua Symphony 5 theo CSBH 02/S5</h2>
+<ul>
+<li><strong>Hạn mức:</strong> vay tối đa 70% giá trị căn hộ (gồm VAT) tại ngân hàng do chủ đầu tư chỉ định.</li>
+<li><strong>Hỗ trợ lãi suất:</strong> tối đa 30 tháng kể từ lần giải ngân đầu tiên, không muộn hơn 31/03/2029.</li>
+<li><strong>Ân hạn nợ gốc</strong> trong thời gian được hỗ trợ lãi suất; miễn phí trả nợ trước hạn trong thời gian này.</li>
+<li><strong>Sau thời gian hỗ trợ:</strong> lãi suất tính theo lãi cơ sở cộng biên độ của ngân hàng.</li>
+</ul>
+<h2>Lịch giải ngân khi vay mua Symphony 5</h2>
+<table>
+<thead><tr><th>Bước</th><th>Thời điểm</th><th>Tỷ lệ</th></tr></thead>
+<tbody>
+<tr><td>Vốn tự có</td><td>Ký hợp đồng thực hiện nguyện vọng và đợt 2</td><td>15%</td></tr>
+<tr><td>Ngân hàng giải ngân</td><td>Trong 15 ngày sau ký HĐMB</td><td>Đến 70%</td></tr>
+<tr><td>Vốn tự có</td><td>Ngày 130</td><td>10%</td></tr>
+<tr><td>Vốn tự có</td><td>Khi bàn giao</td><td>5%</td></tr>
+</tbody>
+</table>
+<p>Như vậy khi vay mua Symphony 5, phần lớn giá trị căn được thanh toán sớm bằng tiền ngân hàng, còn người mua chỉ cần chuẩn bị khoảng 15% lúc đầu và 10% sau khoảng 4 tháng.</p>
+<!--hh-img:img/sun-symphony-5/sun-symphony-5-pc-01-tong-the-1.jpg|Vay mua Symphony 5 – toàn cảnh tổ hợp Sun Symphony Residence bên sông Hàn (phối cảnh chủ đầu tư)-->
+<h2>Vay hay không vay: so sánh nhanh</h2>
+<table>
+<thead><tr><th>Tiêu chí</th><th>Vay ngân hàng</th><th>Không vay</th></tr></thead>
+<tbody>
+<tr><td>Vốn ban đầu</td><td>Khoảng 15%</td><td>Theo tiến độ 15 đợt</td></tr>
+<tr><td>Ưu đãi</td><td>Hỗ trợ lãi suất tối đa 30 tháng, ân hạn gốc</td><td>Chiết khấu 5% trên giá chưa VAT &amp; KPBT, giãn tiến độ đến 50 tháng</td></tr>
+<tr><td>Rủi ro</td><td>Lãi thả nổi sau thời gian hỗ trợ</td><td>Phải tự chuẩn bị tiền từng đợt</td></tr>
+</tbody>
+</table>
+<p>Người có dòng tiền đều từ lương hoặc kinh doanh thường hợp vay; người có sẵn vốn nhưng muốn giữ tiền lâu hơn có thể chọn không vay để lấy chiết khấu 5%. Ngoài ra, thanh toán sớm hơn tiến độ bằng vốn tự có được hưởng lãi 8%/năm trên số tiền và số ngày trả trước. Lịch 15 đợt chi tiết xem bài <a href="/tien-do-thanh-toan-symphony-5/">tiến độ thanh toán Symphony 5</a>.</p>
+<h2>Tính trước lãi sau thời gian hỗ trợ</h2>
+<p>Điểm Hiệp luôn nhắc khách khi vay mua Symphony 5: hết thời gian hỗ trợ (chậm nhất 31/03/2029) là bắt đầu trả cả gốc và lãi theo lãi suất thả nổi. Anh chị nên hỏi ngân hàng biên độ cụ thể và tự tính khoản trả hàng tháng với mức lãi cao hơn hiện tại 1 – 2 điểm phần trăm để có dư địa. Mặt bằng lãi vay mua nhà các ngân hàng được báo chí cập nhật thường xuyên, ví dụ <a href="https://dantri.com.vn/bat-dong-san/thang-9-cac-ngan-hang-dang-cho-vay-mua-nha-lai-suat-bao-nhieu-20260903083127075.htm">Dân trí (9/2026)</a>.</p>
+<p>Nếu dự định cho thuê sau ngày nhận căn dự kiến 30/06/2028 (Sun Early Key), có thể dùng tiền thuê để trả bớt khoản vay; nhưng không nên tính chắc chắn tiền thuê ngay từ tháng đầu.</p>
+<!--hh-img:img/sun-symphony-5/sun-symphony-5-pc-08-dem-phao-hoa.jpg|Vay mua Symphony 5 để ở hoặc cho thuê – tháp bên sông Hàn đêm pháo hoa DIFF (phối cảnh chủ đầu tư)-->
+<h2>Hồ sơ vay mua Symphony 5 cần chuẩn bị</h2>
+<ol>
+<li>Giấy tờ nhân thân: CCCD, tình trạng hôn nhân, thông tin cư trú.</li>
+<li>Chứng minh thu nhập: hợp đồng lao động, sao kê lương hoặc giấy tờ kinh doanh.</li>
+<li>Hợp đồng mua bán căn hộ và các chứng từ đã thanh toán phần vốn tự có.</li>
+</ol>
+<p>Pháp lý dự án cũng ảnh hưởng tới việc ngân hàng cho vay – xem bài <a href="/phap-ly-symphony-5-so-huu-50-nam/">pháp lý Symphony 5</a> (sở hữu 50 năm trên đất thương mại dịch vụ).</p>
+<p>Cần bảng tính dòng tiền khi vay mua Symphony 5 cho đúng căn anh chị chọn, xem trang <a href="{$s5}">Symphony 5 – Sun Symphony Residence</a> hoặc liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: CSBH 02/S5 của chủ đầu tư (áp dụng từ 20/07/2026); giỏ hàng 11/2026. Chính sách có thể thay đổi theo thông báo của chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vay mua Symphony 5: vay 70%, hỗ trợ lãi 30 tháng (2026)',
+			'desc'      => 'Vay mua Symphony 5 theo CSBH 02/S5: vay tối đa 70% giá trị căn hộ, hỗ trợ lãi suất đến 30 tháng, ân hạn gốc; lịch giải ngân, so sánh với không vay.',
+			'points'    => array(
+				'Vay mua Symphony 5: ngân hàng cho vay tối đa 70% giá trị căn hộ (gồm VAT)',
+				'Chủ đầu tư hỗ trợ lãi suất tối đa 30 tháng, không muộn hơn 31/03/2029; ân hạn nợ gốc',
+				'Vốn tự có khoảng 15% lúc đầu, 10% ngày 130, 5% khi bàn giao',
+				'Không vay: chiết khấu 5%, giãn tiến độ đến 50 tháng',
+			),
+			'faq'       => array(
+				array( 'Vay mua Symphony 5 được tối đa bao nhiêu?', 'Theo CSBH 02/S5, ngân hàng do chủ đầu tư chỉ định cho vay tối đa 70% giá trị căn hộ (gồm VAT).' ),
+				array( 'Symphony 5 hỗ trợ lãi suất bao lâu?', 'Tối đa 30 tháng kể từ lần giải ngân đầu, không muộn hơn 31/03/2029; trong thời gian này được ân hạn nợ gốc và miễn phí trả nợ trước hạn.' ),
+				array( 'Không vay mua Symphony 5 có ưu đãi gì?', 'Chiết khấu 5% trên giá chưa VAT và kinh phí bảo trì, giãn tiến độ thanh toán đến 50 tháng; thanh toán sớm bằng vốn tự có được hưởng lãi 8%/năm.' ),
+			),
+		),
+		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/thang-9-cac-ngan-hang-dang-cho-vay-mua-nha-lai-suat-bao-nhieu-20260903083127075.htm' ),
+	);
+
+	return $posts;
+}
