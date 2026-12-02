@@ -1,0 +1,47 @@
+import html, subprocess, os
+e=html.escape
+# (side, text, time) side: L/R/D(date pill)/N(đã nhận)/X(text-post)
+CHATS=[
+ ('z01','👩',[('D','21:14 Hôm nay'),('L','Con làm gì mà tối nào cũng ôm điện thoại thế','21:14'),('R','Con làm sale bất động sản mẹ ạ','21:15'),('L','Bán nhà à? Thế bán luôn nhà mình đi, mẹ chán bà hàng xóm lắm rồi','21:15'),('R','Mẹ ơi nhà mình đang thuê mà','21:16'),('L','🙂','21:20')]),
+ ('z02','🏠',[('D','09:02 Thứ Hai'),('R','Dạ anh ơi căn hôm qua anh thấy sao ạ','09:02'),('R','Anh ơi 🥺','14:30'),('R','Anh ơi bên em vừa có chính sách mới ạ','20:15'),('N','Đã xem'),('D','23:47 Thứ Năm'),('L','Em ơi căn đó còn ko','23:47'),('R','CÒN ANH ƠIIIIII','23:47')]),
+ ('z03','🧑‍💼',[('D','17:30 Hôm nay'),('L','Hôm nay gọi được bnhiu cuộc','17:30'),('R','Dạ 30 cuộc anh','17:31'),('L','Có khách nào quan tâm ko','17:31'),('R','Dạ có 1 anh nói chuyện với em 45 phút luôn ạ','17:32'),('R','Cuối cùng anh ấy mời em mua bảo hiểm','17:32'),('L','?','17:33'),('N','Đã nhận')]),
+ ('z04','👧',[('D','23:02 Hôm nay'),('L','Anh đang làm gì đấy','23:02'),('R','Đang tư vấn cho khách em','23:03'),('L','11h đêm tư vấn cái gì','23:03'),('R','Khách hỏi căn 2 phòng ngủ','23:03'),('L','Thế bao giờ anh tư vấn cho em căn 2 phòng ngủ','23:04'),('R','Để anh chốt xong căn này đã','23:04'),('N','Đã xem')]),
+ ('z05','🧑',[('D','12:05 Hôm nay'),('L','Nghe nói m nghỉ văn phòng đi bán nhà à','12:05'),('R','Ừ','12:06'),('L','Lương cứng nhiêu','12:06'),('R','Pro Sales 7-10tr','12:06'),('L','Ít thế :))','12:06'),('R','Còn hoa hồng từng deal với thưởng marketing đến 10tr 1 deal nữa','12:07'),('L','Bên m còn tuyển ko','12:09'),('N','Đã nhận')]),
+ ('z06','🙂',[('D','07:12 Thứ Bảy'),('L','Tèo|Cuối tuần đi Bà Nà ko tụi m','07:12'),('L','Tí|Đi','07:12'),('R','T có hẹn dẫn khách đi xem dự án','07:13'),('L','Tèo|Tuần nào m cũng hẹn khách','07:13'),('R','Tại tuần nào khách cũng có tiền','07:14'),('L','Tí|Cho t đi theo học với','07:15')]),
+]
+TEXTS=[('x01','Người ta sợ thứ Hai.<br>Sale sợ khách nói “để anh suy nghĩ thêm” :))'),
+       ('x02','Làm sale BĐS:<br>lương cứng để sống,<br>hoa hồng để sống sót :))')]
+CSS='''*{margin:0;box-sizing:border-box}body{font-family:'Be Vietnam Pro',-apple-system,sans-serif;background:#888}
+.c{width:1080px;min-height:1080px;background:#dfe6ef;position:relative;overflow:hidden;padding:40px 40px 50px;display:flex;flex-direction:column;gap:18px;margin-bottom:20px}
+.wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);font-size:92px;font-weight:900;color:rgba(27,45,107,.06);white-space:nowrap;text-align:center;line-height:1.1;pointer-events:none}
+.logo{position:absolute;top:34px;right:40px;text-align:right;line-height:1;font-weight:900;color:#f47c20;font-size:44px;opacity:.85}.logo small{display:block;font-size:17px;letter-spacing:2px;color:#1B2D6B;margin-top:4px}
+.d{align-self:center;background:rgba(80,90,110,.35);color:#fff;font-size:28px;font-weight:600;padding:10px 26px;border-radius:99px;margin:10px 0}
+.m{position:relative;max-width:74%;font-size:38px;line-height:1.35;padding:22px 28px 16px;border-radius:22px;border:2px solid rgba(0,0,0,.05)}
+.m .t{display:block;font-size:24px;color:#8a94a6;margin-top:10px}
+.R{align-self:flex-end;background:#d4ebff}.L{background:#fff}
+.row{display:flex;gap:16px;align-items:flex-start;max-width:84%}
+.row .a{width:64px;height:64px;border-radius:50%;background:#c9d3e2;display:flex;align-items:center;justify-content:center;font-size:34px;flex:none}
+.row .m{max-width:none}.gn{display:block;font-size:24px;color:#e8740c;font-weight:700;margin-bottom:4px}
+.n{align-self:flex-end;background:rgba(80,90,110,.25);color:#fff;font-size:24px;padding:6px 16px;border-radius:99px;margin-top:-6px}
+.x{width:1080px;height:1080px;background:#fff;display:flex;align-items:center;padding:90px;font-size:84px;font-weight:600;line-height:1.25;color:#111;position:relative;margin-bottom:20px}
+'''
+o=['<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;900&display=swap" rel="stylesheet"><style>'+CSS+'</style></head><body>']
+for cid,ava,msgs in CHATS:
+    o.append(f'<div class="c" id="{cid}"><div class="wm">Tuyển Sale<br>Đà Nẵng</div><div class="logo">HIỆP<small>TUYỂN SALE ĐN</small></div>')
+    for m in msgs:
+        k=m[0]
+        if k=='D': o.append(f'<div class="d">{e(m[1])}</div>')
+        elif k=='N': o.append(f'<div class="n">✓✓ {e(m[1])}</div>')
+        elif k=='R': o.append(f'<div class="m R">{e(m[1])}<span class="t">{m[2]}</span></div>')
+        else:
+            t=m[1]; gn=''
+            if '|' in t: n,t=t.split('|',1); gn=f'<span class="gn">{e(n)}</span>'
+            o.append(f'<div class="row"><div class="a">{ava}</div><div class="m L">{gn}{e(t)}<span class="t">{m[2]}</span></div></div>')
+    o.append('</div>')
+for xid,t in TEXTS:
+    o.append(f'<div class="x" id="{xid}"><div>{t}</div><div class="logo" style="top:auto;bottom:50px">HIỆP<small>TUYỂN SALE ĐN</small></div></div>')
+o.append('</body></html>')
+open('chat2.html','w',encoding='utf-8').write(''.join(o))
+ids=[c[0] for c in CHATS]+[t[0] for t in TEXTS]
+js="const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});await p.goto('file://"+os.getcwd()+"/chat2.html',{waitUntil:'networkidle'});await p.waitForTimeout(500);for(const i of "+str(ids)+"){await p.locator('#'+i).screenshot({path:'ssn-'+i+'.jpg',type:'jpeg',quality:88});}await b.close()})()"
+subprocess.run(['node','-e',js],check=True)
