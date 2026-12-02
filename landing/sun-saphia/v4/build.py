@@ -1697,8 +1697,10 @@ if __name__ == '__main__':
     # Trang chính = bố cục trang Ads (hero 4D …), đường dẫn chuẩn là trang chủ; lead ghi nguồn "Trang chủ"; /ads giữ nguyên cho quảng cáo
     out['trang-chu-cu.html'] = out['trang-chu.html']   # bản trang chủ cũ, giữ để khôi phục khi cần
     hp = ads(MAIN, home_page=True).replace(MAIN + '/ads"', MAIN + '/"').replace('ADS – ', 'Trang chủ – ')
-    for k, v in (('loai-can', '/bang-gia'), ('mat-bang', '/mat-bang'), ('tien-ich', '/#tong-quan'), ('vi-tri', '/quy-hoach')):
-        hp = hp.replace('href="#%s"' % k, 'href="%s%s"' % (MAIN, v))
+    # Trang chủ đã có đủ các mục: menu nhảy đúng mục ngay trên trang
+    hp = hp.replace('href="#loai-can"', 'href="#loai-can-hs"').replace('href="#mat-bang"', 'href="#mat-bang-3d"')
+    hp = re.sub(r'(<div class="mdg">.*?</div>)', lambda m: m.group(1).replace('href="%s/#tong-quan"' % MAIN, 'href="#tong-quan"').replace('href="%s/quy-hoach"' % MAIN, 'href="#vi-tri"').replace('href="%s/mat-bang"' % MAIN, 'href="#mat-bang-3d"'), hp, count=1, flags=re.S)
+    hp = hp.replace('</head>', '<style>main section[id]{scroll-margin-top:76px}</style></head>', 1)
     hp = hp.replace('</head>', '<style>.hxn b{font-size:clamp(17px,4.6vw,26px)!important;line-height:1.15}</style></head>', 1)
     out['trang-chu.html'] = hp
     out['shaphia.html'] = out['trang-chu.html']
