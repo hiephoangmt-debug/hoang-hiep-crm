@@ -254,7 +254,6 @@
 | 29/11/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | 3 loại Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 29/11/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 3 loại Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
 | 29/11/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Triển vọng BĐS Đà Nẵng 10 năm tới (+2 tin ở bình luận) | /trien-vong-bat-dong-san-da-nang-10-nam-toi/ /thue-can-ho-masteri-rivera-danang/ /thue-can-ho-fpt-plaza-da-nang/ |
-| CHỜ | Sun | 30/11 | (bài web 29/11 08:15) Thuê căn hộ Sun Ponte Residence | thue-can-ho-sun-ponte-residence (chờ) |
 | 29/11/2026 | Hoàng Hiệp | 14:05 | (phiên khác, Reel video) Thuế Mỹ 35% – BĐS Đà Nẵng ảnh hưởng ra sao | (Reel) |
 | 30/11/2026 | Sun | 09:00 | (bài web 29/11, hết CHỜ) Có nên mua S-Light Tower (1 ảnh – thẻ -fb của web) | /co-nen-mua-s-light-tower/ |
 | 30/11/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Có nên mua S-Light – bản ngắn, 1 ảnh | /co-nen-mua-s-light-tower/ |
@@ -282,8 +281,20 @@
 | 01/12/2026 | Casamia (blogId 8074284) | 19:30 | So sánh biệt thự Hội An – ven sông hay mặt biển – thẻ nền xanh + 3 ảnh (biệt thự ven kênh, gia đình trước nhà, ban công) | /du-an/casamia-balanca-hoi-an/ |
 | 01/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | So sánh biệt thự Hội An – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 01/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | So sánh biệt thự Hội An – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 02/12 | (bài web 01/12 11:30) Sun Saphia – Lonely Planet 2027 | sun-saphia-residence-lonely-planet-2027 (chờ) |
-| CHỜ | Sun | 02/12 | (bài web 01/12 16:30) Bảo dưỡng căn hộ ven biển Sun Saphia | bao-duong-can-ho-ven-bien-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 02/12 | (bài web 01/12 18:30) Chạy bộ ven biển gần Sun Saphia | chay-bo-ven-bien-gan-sun-saphia-residence (chờ) |
 | 01/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP (không có tin mới → tự chọn): Mua căn hộ Đà Nẵng từ xa (thẻ nền xanh tự làm; 1 link bình luận) | /mua-can-ho-da-nang-tu-xa-kinh-nghiem/ |
 | 01/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP (không có tin mới → tự chọn): Phí Booking, Agoda, Airbnb khi cho thuê (thẻ nền xanh tự làm; KHÔNG link) | /phi-booking-agoda-airbnb-cho-thue-can-ho/ |
+| 02/12/2026 | Sun | 09:00 | (bài web 29/11, hết CHỜ – ngày cuối) Thuê căn hộ Sun Ponte (1 ảnh nền xanh tự làm – thẻ web bị tràn chữ) | /thue-can-ho-sun-ponte-residence/ |
+| 02/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Thuê Sun Ponte – bản ngắn, 1 ảnh | /thue-can-ho-sun-ponte-residence/ |
+| 02/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Thuê Sun Ponte – BỘ 3 ẢNH | /thue-can-ho-sun-ponte-residence/ |
+| 02/12/2026 | Casamia (blogId 8074284) | 09:30 | Dòng tiền Casamia – thuê lại/ủy thác theo CSBH – thẻ nền xanh + 3 ảnh (phòng khách gia đình, BBQ tối, ban công) | /du-an/casamia-balanca-hoi-an/ |
+| 02/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Dòng tiền Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 02/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Dòng tiền Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| 02/12/2026 | Sun | 19:00 | (bài web 01/12, hết CHỜ) Sun Saphia – Lonely Planet 2027 (1 ảnh nền xanh tự làm); bình luận kèm bảo dưỡng căn hộ + chạy bộ ven biển | /sun-saphia-residence-lonely-planet-2027/ /bao-duong-can-ho-ven-bien-sun-saphia-residence/ /chay-bo-ven-bien-gan-sun-saphia-residence/ |
+| 02/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Lonely Planet 2027 – bản ngắn, 1 ảnh | /sun-saphia-residence-lonely-planet-2027/ |
+| 02/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Lonely Planet 2027 – BỘ 3 ẢNH | /sun-saphia-residence-lonely-planet-2027/ |
+| 02/12/2026 | Casamia (blogId 8074284) | 19:30 | Biệt thự compound Hội An – thẻ nền xanh + 3 ảnh (xe điện, bếp đảo gỗ, phòng ngủ ban công) | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| 02/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Compound Casamia – bản ngắn, 2 ảnh | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| 02/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Compound Casamia – BỘ 3 ẢNH | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| CHỜ | Sun | 03/12 | (bài web 02/12 11:30) Căn hộ thứ hai Sun Saphia cho người Hà Nội, TP.HCM | can-ho-thu-hai-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 03/12 | (bài web 02/12 16:30) Cho thuê Sun Saphia dịp Tết và năm mới | cho-thue-sun-saphia-residence-dip-tet (chờ) |
+| CHỜ | Sun | 03/12 | (bài web 02/12 18:30) Khai báo lưu trú Sun Saphia khi cho thuê | khai-bao-luu-tru-sun-saphia-residence (chờ) |
