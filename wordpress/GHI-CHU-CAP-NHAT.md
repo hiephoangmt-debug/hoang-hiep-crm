@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.429**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.430**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.430 (giao diện 2.16.72)
+
+- S-Light Tower: thêm 6 ảnh flycam tiến độ 11/2026 (đang thi công phần ngầm hai tháp, 2 cẩu tháp đã dựng) và mốc 11/2026 vào ô tiến độ; bài "Tiến độ S-Light Tower 11/2026".
 
 ## Có gì mới – 2.20.429 (giao diện 2.16.72)
 

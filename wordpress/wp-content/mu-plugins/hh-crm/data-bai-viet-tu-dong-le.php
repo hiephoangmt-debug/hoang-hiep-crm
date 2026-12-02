@@ -3451,3 +3451,82 @@ HTML
 
 	return $posts;
 }
+
+/* ---------- 02/12/2026 15:30 – Tiến độ S-Light Tower 11/2026 (6 ảnh flycam anh Hiệp gửi) ---------- */
+add_filter( 'hh_news_posts', 'hh_posts_tien_do_s_light_1126' );
+function hh_posts_tien_do_s_light_1126( $posts ) {
+	$sl = '<a href="/du-an/s-light-tower/">S-Light Tower</a>';
+	$posts[] = array(
+		'slug'     => 'tien-do-s-light-tower-11-2026',
+		'title'    => 'Tiến độ S-Light Tower 11/2026: thi công phần hầm hai tháp, 2 cẩu tháp đã dựng bên sông Hòa Xuân (ảnh flycam)',
+		'excerpt'  => 'Cập nhật tiến độ S-Light Tower tháng 11/2026 bằng 6 ảnh flycam thực tế: công trường đang thi công phần ngầm hai tháp với hệ giằng chống thép, 2 cẩu tháp đã dựng. Mốc nhận nhà sớm dự kiến 30/06/2028 theo chính sách bán hàng.',
+		'keyword'  => 'tiến độ S-Light Tower',
+		'keywords_extra' => array( 'S-Light Tower Hòa Xuân', 'công trường S-Light Tower', 'S-Light Tower khi nào bàn giao' ),
+		'project'  => 's-light-tower',
+		'schedule' => '2026-12-02 15:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'S-Light Tower', 'Sun NeO City', 'Tiến độ dự án' ),
+		'image'    => 'plugin:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-phan-ham-hai-thap.jpg',
+		'image_alt' => 'Tiến độ S-Light Tower 11/2026 – flycam phần hầm hai tháp với hệ giằng chống thép và 2 cẩu tháp',
+		'content'  => <<<HTML
+<p><strong>Tiến độ S-Light Tower</strong> tháng 11/2026 được ghi lại qua 6 ảnh flycam thực tế: công trường cặp tháp căn hộ của Sun Property tại khu đô thị Sun NeO City (Hòa Xuân) đang thi công phần ngầm, hố đào hai tháp đã có hệ giằng chống thép và 2 cẩu tháp đã được dựng. Bài này tổng hợp những gì nhìn thấy trên công trường, các mốc tiếp theo và ý nghĩa với người mua căn hộ {$sl}.</p>
+<!--hh-featured-->
+<h2>Tiến độ S-Light Tower tháng 11/2026 có gì mới?</h2>
+<ul>
+<li><strong>Phần ngầm hai tháp:</strong> hai hố đào lớn tương ứng hai tháp đang được thi công, bên trong là hệ giằng chống bằng thép (màu xanh, đỏ) giữ vách hố đào – giai đoạn chuẩn bị đổ móng và sàn tầng hầm.</li>
+<li><strong>Cẩu tháp:</strong> 2 cẩu tháp đã dựng giữa công trường, sẵn sàng phục vụ thi công từ tầng hầm lên phần thân.</li>
+<li><strong>Mặt bằng thi công:</strong> khu tập kết vật tư, lán trại đã bố trí dọc bờ sông; tường rào bao quanh dự án.</li>
+</ul>
+<p>Theo tài liệu dự án, S-Light Tower gồm 2 tháp, 22 tầng nổi và 3 tầng hầm, nên phần ngầm là hạng mục tốn nhiều thời gian nhất trước khi công trình "lên cao". Mỗi mốc tiến độ S-Light Tower sau giai đoạn này sẽ dễ thấy hơn qua từng tầng đổ sàn.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-ven-song-han.jpg|Tiến độ S-Light Tower 11/2026 – hai hố đào sát bờ sông trong khu đô thị Sun NeO City (ảnh flycam thực tế)-->
+<h2>Vị trí công trường nhìn từ trên cao</h2>
+<p>Ảnh flycam cho thấy rõ lợi thế vị trí của {$sl}: dự án nằm sát bờ sông ở Hòa Xuân, nơi giao ba dòng sông Hàn – Cẩm Lệ – Đô Toả. Từ công trường nhìn được về bán đảo Sơn Trà, Ngũ Hành Sơn và phía xa là cầu Rồng, trung tâm Hải Châu.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-nhin-ve-trung-tam-hai-chau.jpg|Công trường S-Light Tower bên sông, phía xa là cầu Rồng và trung tâm Hải Châu (ảnh flycam 11/2026)-->
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-nhin-ve-ngu-hanh-son.jpg|Tiến độ S-Light Tower nhìn về hướng Ngũ Hành Sơn (ảnh flycam 11/2026)-->
+<p>Xung quanh công trường là khu nhà phố, biệt thự đã có người ở của Hòa Xuân – nghĩa là hạ tầng đường, điện, nước khu vực đã sẵn, cư dân S-Light Tower sau này không phải chờ hạ tầng như ở các khu mới san lấp.</p>
+<h2>Các mốc tiến độ S-Light Tower cần theo dõi</h2>
+<table>
+<thead><tr><th>Mốc</th><th>Nội dung</th></tr></thead>
+<tbody>
+<tr><td>6/2026</td><td>Sun Property ra mắt S-Light Tower</td></tr>
+<tr><td>11/2026</td><td>Thi công phần ngầm hai tháp, 2 cẩu tháp đã dựng (ảnh flycam thực tế)</td></tr>
+<tr><td>Tiếp theo</td><td>Hoàn thiện tầng hầm, thi công phần thân từ tầng 1 lên 22</td></tr>
+<tr><td>30/06/2028 (dự kiến)</td><td>Nhận nhà sớm theo chương trình Sun Early Key khi thanh toán từ 70% (theo chính sách bán hàng 01/SL)</td></tr>
+</tbody>
+</table>
+<p>Hiệp sẽ cập nhật tiến độ S-Light Tower theo từng tháng bằng ảnh thực tế trên <a href="/du-an/s-light-tower/">trang dự án S-Light Tower Đà Nẵng</a>, để anh chị đối chiếu công trường với lịch thanh toán của mình.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-toan-canh-khu-do-thi.jpg|Toàn cảnh công trường S-Light Tower giữa khu dân cư Hòa Xuân (ảnh flycam 11/2026)-->
+<h2>Tiến độ S-Light Tower ảnh hưởng gì tới người mua?</h2>
+<p>Với dự án đang xây phần ngầm, người mua thường được lợi ở hai điểm: giá và chính sách ở giai đoạn đầu còn tốt, đồng thời tiền thanh toán chia theo tiến độ xây dựng nên áp lực dòng tiền nhẹ hơn mua căn đã hoàn thiện. Đổi lại, anh chị cần theo dõi tiến độ S-Light Tower định kỳ để chắc dự án đi đúng kế hoạch trước mỗi đợt đóng tiền.</p>
+<ul>
+<li><strong>Giá tham khảo:</strong> xem bài <a href="/gia-s-light-tower-bao-nhieu/">giá S-Light Tower bao nhiêu</a> – đơn giá và căn thấp nhất theo bảng hàng gần nhất.</li>
+<li><strong>Loại căn:</strong> từ studio 33,3 m² đến căn 95,1 m², xem <a href="/mat-bang-s-light-tower-loai-can-dien-tich/">mặt bằng S-Light Tower</a>.</li>
+<li><strong>Có nên mua:</strong> phân tích ưu nhược điểm trong bài <a href="/co-nen-mua-s-light-tower/">có nên mua S-Light Tower</a>.</li>
+</ul>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-song-han-son-tra.jpg|Tiến độ S-Light Tower 11/2026 – công trường bên sông, nhìn về bán đảo Sơn Trà (ảnh flycam thực tế)-->
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Ảnh flycam tháng 11 cho thấy công trường S-Light Tower đang làm thật, đủ cả hai hố đào và cẩu tháp – yếu tố khách hỏi Hiệp nhiều nhất trước khi xuống tiền. Khách mua để ở nên chọn tầng trung trở lên phía sông; khách mua cho thuê nên ưu tiên studio, 1PN+ vì vốn thấp, dễ cho thuê khi khu Sun NeO City đông dân hơn. Thông tin ra mắt dự án có thể xem thêm trên <a href="https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn">CafeF</a>.</p>
+<p>Nhận ảnh tiến độ S-Light Tower mới nhất, bảng hàng và chính sách tháng 12: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: ảnh flycam công trường tháng 11/2026; quy mô, mốc nhận nhà theo tài liệu và chính sách bán hàng của chủ đầu tư. Mô tả tiến độ dựa trên những gì thấy trong ảnh, không phải báo cáo chính thức của chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Tiến độ S-Light Tower 11/2026: thi công phần hầm 2 tháp',
+			'desc'      => 'Tiến độ S-Light Tower 11/2026 qua 6 ảnh flycam: thi công phần ngầm hai tháp, hệ giằng chống thép, 2 cẩu tháp đã dựng; nhận nhà sớm dự kiến 30/06/2028.',
+			'points'    => array(
+				'Tiến độ S-Light Tower 11/2026: đang thi công phần ngầm hai tháp, hố đào có hệ giằng chống thép',
+				'2 cẩu tháp đã dựng trên công trường bên sông, Sun NeO City Hòa Xuân',
+				'Quy mô 2 tháp, 22 tầng nổi, 3 tầng hầm, gần 800 căn',
+				'Nhận nhà sớm dự kiến 30/06/2028 theo Sun Early Key (thanh toán từ 70%)',
+			),
+			'faq'       => array(
+				array( 'Tiến độ S-Light Tower tháng 11/2026 đến đâu?', 'Theo ảnh flycam tháng 11/2026, công trường đang thi công phần ngầm hai tháp, hố đào đã có hệ giằng chống thép và 2 cẩu tháp đã được dựng.' ),
+				array( 'S-Light Tower khi nào bàn giao?', 'Theo chính sách bán hàng 01/SL, khách thanh toán từ 70% có thể nhận nhà sớm dự kiến 30/06/2028 (Sun Early Key); bàn giao chính thức theo hợp đồng từng căn.' ),
+				array( 'S-Light Tower có bao nhiêu tầng hầm?', 'S-Light Tower gồm 2 tháp, 22 tầng nổi và 3 tầng hầm, gần 800 căn hộ.' ),
+				array( 'Xem tiến độ S-Light Tower ở đâu?', 'Hoàng Hiệp cập nhật ảnh tiến độ S-Light Tower hằng tháng trên trang dự án tại hiephoangmt.com/du-an/s-light-tower/.' ),
+			),
+		),
+		'sources'  => array( 'https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn' ),
+	);
+	return $posts;
+}
