@@ -51,6 +51,15 @@ function hh_sale_is_admin() {
 	return current_user_can( 'manage_options' );
 }
 
+/**
+ * Anh Hiệp 02/12/2026: "Không bỏ data vào khu sale" – KHÔNG chia khách (số điện thoại khách để lại trên web) cho sale.
+ * Khách chỉ về quản trị (Khách hàng trong wp-admin); khu Sale chỉ còn học dự án, tài liệu, đào tạo, kiểm tra.
+ * Không tự chia vòng, không giao tay, sale không thấy tab khách. Bật lại: đặt option hh_sale_leads_off = '0'.
+ */
+function hh_sale_leads_off() {
+	return '0' !== (string) get_option( 'hh_sale_leads_off', '1' );
+}
+
 function hh_sale_url( $path = '' ) {
 	return home_url( '/sale/' . ( $path ? trailingslashit( ltrim( $path, '/' ) ) : '' ) );
 }
@@ -243,6 +252,9 @@ function hh_sale_layout( $title, $view, $body ) {
 		'kiem-tra'   => array( 'Kiểm tra', hh_sale_url( 'kiem-tra' ) ),
 		'bao-cao'    => array( 'Báo cáo', hh_sale_url( 'bao-cao' ) ),
 	);
+	if ( hh_sale_leads_off() && ! hh_sale_is_admin() ) {
+		unset( $tabs['khach-hang'] );
+	}
 	?><!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title><?php echo esc_html( $title ); ?> – Khu Sale Hoàng Hiệp</title><style><?php echo hh_sale_css(); // phpcs:ignore ?></style></head>
@@ -314,7 +326,8 @@ add_action(
 
 function hh_sale_view_home() {
 	$u     = wp_get_current_user();
-	$leads = hh_sale_leads_query( hh_sale_is_admin() ? 0 : $u->ID, 200 );
+	$nol   = hh_sale_leads_off() && ! hh_sale_is_admin(); // Không chia khách cho sale: trang chủ sale chỉ còn học.
+	$leads = $nol ? array() : hh_sale_leads_query( hh_sale_is_admin() ? 0 : $u->ID, 200 );
 	$count = array_fill_keys( array_keys( HH_LEAD_STATUSES ), 0 );
 	foreach ( $leads as $l ) {
 		$s = get_post_meta( $l->ID, 'hh_lead_status', true ) ?: 'moi';
@@ -324,21 +337,21 @@ function hh_sale_view_home() {
 	}
 	$hour = (int) wp_date( 'G' );
 	$hi   = $hour < 11 ? 'Chào buổi sáng' : ( $hour < 14 ? 'Chào buổi trưa' : ( $hour < 18 ? 'Chào buổi chiều' : 'Chào buổi tối' ) );
-	echo '<section class="hero"><h1>' . esc_html( $hi . ', ' . $u->display_name ) . ' 👋</h1><p>' . ( hh_sale_is_admin() ? 'Bạn đang xem với quyền quản trị – thấy khách của tất cả sale.' : ( $count['moi'] ? 'Bạn có <b>' . (int) $count['moi'] . ' khách mới</b> đang chờ gọi – gọi sớm trong 15 phút để chốt cao hơn.' : 'Chưa có khách mới chờ gọi. Dành thời gian học dự án và chuẩn bị tài liệu nhé.' ) ) . '</p>'
-		. '<div class="acts"><a class="hl" href="' . esc_url( hh_sale_url( 'khach-hang' ) ) . '">Khách của tôi</a><a href="' . esc_url( hh_sale_url( 'du-an' ) ) . '">Học dự án</a><a href="' . esc_url( hh_sale_url( 'tai-lieu' ) ) . '">Tài liệu</a></div></section>';
-	echo '<div class="stats">';
+	echo '<section class="hero"><h1>' . esc_html( $hi . ', ' . $u->display_name ) . ' 👋</h1><p>' . ( hh_sale_is_admin() ? 'Bạn đang xem với quyền quản trị – thấy khách của tất cả sale.' : ( $nol ? 'Học dự án, làm bài đào tạo và kiểm tra mỗi ngày để nắm chắc sản phẩm.' : ( $count['moi'] ? 'Bạn có <b>' . (int) $count['moi'] . ' khách mới</b> đang chờ gọi – gọi sớm trong 15 phút để chốt cao hơn.' : 'Chưa có khách mới chờ gọi. Dành thời gian học dự án và chuẩn bị tài liệu nhé.' ) ) ) . '</p>'
+		. '<div class="acts">' . ( $nol ? '<a class="hl" href="' . esc_url( hh_sale_url( 'dao-tao' ) ) . '">Đào tạo</a>' : '<a class="hl" href="' . esc_url( hh_sale_url( 'khach-hang' ) ) . '">Khách của tôi</a>' ) . '<a href="' . esc_url( hh_sale_url( 'du-an' ) ) . '">Học dự án</a><a href="' . esc_url( hh_sale_url( 'tai-lieu' ) ) . '">Tài liệu</a></div></section>';
+	echo $nol ? '<div class="stats" hidden>' : '<div class="stats">';
 	foreach ( HH_LEAD_STATUSES as $k => $label ) {
 		printf( '<div class="s-%s"><b>%d</b><span>%s</span></div>', esc_attr( $k ), (int) $count[ $k ], esc_html( $label ) );
 	}
 	echo '</div>';
-	if ( ! hh_sale_is_admin() || current_user_can( 'hh_sale_portal' ) ) {
+	if ( ! $nol && ( ! hh_sale_is_admin() || current_user_can( 'hh_sale_portal' ) ) ) {
 		echo '<div id="tg"></div>';
 		hh_sale_tg_box();
 	}
 	if ( function_exists( 'hh_sale_daily_box' ) ) {
 		hh_sale_daily_box();
 	}
-	echo '<div class="box"><h2>Khách mới nhất</h2>';
+	echo $nol ? '<div class="box" hidden>' : '<div class="box"><h2>Khách mới nhất</h2>';
 	$recent = array_slice( $leads, 0, 6 );
 	if ( ! $recent ) {
 		echo '<p class="note">Chưa có khách nào được giao.</p>';
@@ -1076,7 +1089,7 @@ function hh_sale_active_users() {
 add_action(
 	'wp_after_insert_post',
 	static function ( $post_id, $post, $update ) {
-		if ( $update || 'khach-hang' !== $post->post_type || '1' !== (string) get_option( 'hh_sale_autoassign', '0' ) || get_post_meta( $post_id, 'hh_sale_owner', true ) ) {
+		if ( $update || hh_sale_leads_off() || 'khach-hang' !== $post->post_type || '1' !== (string) get_option( 'hh_sale_autoassign', '0' ) || get_post_meta( $post_id, 'hh_sale_owner', true ) ) {
 			return;
 		}
 		// Chia sau khi form lưu xong số điện thoại, nhu cầu, cờ spam (các ô này ghi sau lúc tạo bài).
@@ -1102,6 +1115,9 @@ add_action(
 );
 
 function hh_sale_assign( $lead_id, $user_id, $how = '' ) {
+	if ( hh_sale_leads_off() && $user_id ) {
+		return; // Không chia khách cho sale.
+	}
 	$old = (int) get_post_meta( $lead_id, 'hh_sale_owner', true );
 	if ( $old === (int) $user_id ) {
 		return;
@@ -1148,6 +1164,10 @@ function hh_sale_leads_query( $owner = 0, $limit = 300, $status = '' ) {
 
 function hh_sale_view_leads() {
 	$admin  = hh_sale_is_admin();
+	if ( hh_sale_leads_off() && ! $admin ) {
+		echo '<section class="hero"><h1>Khu Sale dùng để học</h1><p>Khách để lại số trên web do anh Hiệp trực tiếp xử lý, không chia qua khu Sale. Bạn vào <b>Học dự án</b>, <b>Đào tạo</b>, <b>Kiểm tra</b> để nắm dự án.</p></section>';
+		return;
+	}
 	$owner  = $admin ? absint( $_GET['sale'] ?? 0 ) : get_current_user_id(); // phpcs:ignore WordPress.Security.NonceVerification
 	$status = sanitize_key( $_GET['tt'] ?? '' ); // phpcs:ignore WordPress.Security.NonceVerification
 	$leads  = hh_sale_leads_query( $owner, 300, isset( HH_LEAD_STATUSES[ $status ] ) ? $status : '' );
@@ -1679,7 +1699,7 @@ function hh_sale_view_report() {
 	if ( ! $admin ) {
 		$args['meta_query'][] = array( 'key' => 'hh_sale_owner', 'value' => get_current_user_id() );
 	}
-	$leads = get_posts( $args );
+	$leads = ( ! $admin && hh_sale_leads_off() ) ? array() : get_posts( $args ); // Không chia khách cho sale.
 
 	echo '<h1>Báo cáo</h1><form method="get" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 4px"><select name="ky" onchange="this.form.submit()">';
 	foreach ( $opts as $k => $l ) {

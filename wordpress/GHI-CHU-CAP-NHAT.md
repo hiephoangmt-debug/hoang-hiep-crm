@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.431**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.432**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.432 (giao diện 2.16.72)
+
+- Khu Sale không chia khách nữa (anh Hiệp 02/12/2026): khách để lại số trên web chỉ về quản trị; tắt tự chia vòng và giao tay, sale không thấy tab Khách, trang Tổng quan và Báo cáo của sale không còn số liệu khách. Khu Sale chỉ còn học dự án, tài liệu, đào tạo, kiểm tra.
 
 ## Có gì mới – 2.20.431 (giao diện 2.16.72)
 
