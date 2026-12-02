@@ -1,0 +1,85 @@
+{
+ "tag": "KINH NGHIỆM · ĐẦU TƯ CHO THUÊ",
+ "title": "CASAMIA BALANCA",
+ "sub": "Lợi suất tham khảo = tiền thuê năm ÷ giá mua",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "2–3%",
+   "shophouse"
+  ],
+  [
+   "1,4–1,8%",
+   "nhà phố"
+  ],
+  [
+   "3,6–5,5%",
+   "biệt thự biển"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Tham khảo 2026, giá rao và khảo sát của Hoàng Hiệp · Ảnh thực tế sông Hàn",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Đầu tư cho thuê",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐÀ NẴNG",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "chọn loại hình nào?",
+     "script"
+    ]
+   ],
+   "dx": 220
+  }
+ ]
+}
