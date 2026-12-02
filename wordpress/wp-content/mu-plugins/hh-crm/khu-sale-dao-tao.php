@@ -27,7 +27,7 @@ function hh_sale_core_lessons() {
 			<<<HTML
 <p><b>Mục tiêu:</b> mỗi khách từ web, Facebook, Zalo đều được gọi nhanh, hỏi đúng nhu cầu và có bước tiếp theo rõ ràng.</p>
 <h3>Bước 1 – Gọi trong 15 phút</h3>
-<p>Khách để lại số là lúc họ đang quan tâm nhất. Gọi ngay; không nghe máy thì nhắn Zalo: <i>"Em là … bên Hoàng Hiệp, em gửi anh/chị bảng giá dự án … anh/chị tiện nghe máy lúc nào ạ?"</i>. Cập nhật trạng thái ở tab <b>Khách của tôi</b> ngay sau cuộc gọi.</p>
+<p>Khách để lại số là lúc họ đang quan tâm nhất. Gọi ngay; không nghe máy thì nhắn Zalo: <i>"Em là … bên Hoàng Hiệp, em gửi anh/chị bảng giá dự án … anh/chị tiện nghe máy lúc nào ạ?"</i>. Ghi lại kết quả cuộc gọi (đã gọi, nhu cầu, hẹn lịch) vào sổ theo dõi của bạn ngay sau cuộc gọi.</p>
 <h3>Bước 2 – Hỏi nhu cầu (5 câu)</h3>
 <ol><li>Mua để ở hay đầu tư / cho thuê?</li><li>Ngân sách khoảng bao nhiêu, vay hay trả thẳng?</li><li>Khu vực, loại căn (studio, 1PN, 2PN…)?</li><li>Khi nào cần nhận nhà?</li><li>Ai cùng quyết định (vợ/chồng, bố mẹ)?</li></ol>
 <h3>Bước 3 – Gửi đúng 1–2 lựa chọn</h3>

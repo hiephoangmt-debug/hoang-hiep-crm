@@ -197,11 +197,20 @@ function hh_slide_lesson_v2( $slug ) {
 		$text = array();
 		$len  = 0;
 		$flush = static function () use ( &$text, &$len, &$body_slides, $st, $ico ) {
+			// Câu dẫn ngắn kết thúc bằng ":" ở cuối trang → chuyển sang trang sau cùng bảng / danh sách nó dẫn.
+			$carry = array();
+			if ( count( $text ) > 1 ) {
+				$last = end( $text );
+				$lt   = trim( wp_strip_all_tags( $last ) );
+				if ( mb_strlen( $lt ) < 140 && ':' === mb_substr( $lt, -1 ) ) {
+					$carry = array( array_pop( $text ) );
+				}
+			}
 			if ( $text ) {
 				$body_slides[] = array( 'ill', $st, '<div class="rich">' . force_balance_tags( implode( '', $text ) ) . '</div>', '', hh_slide_icon( $ico ) );
 			}
-			$text = array();
-			$len  = 0;
+			$text = $carry;
+			$len  = $carry ? mb_strlen( wp_strip_all_tags( $carry[0] ) ) : 0;
 		};
 		foreach ( hh_slide_blocks( $html ) as $blk ) {
 			if ( 0 === stripos( $blk, '<figure' ) ) {
@@ -214,7 +223,8 @@ function hh_slide_lesson_v2( $slug ) {
 			foreach ( hh_slide_split_list( $blk, $lmax ) as $piece ) {
 				$l    = mb_strlen( wp_strip_all_tags( $piece ) );
 				$tbl  = false !== stripos( $piece, '<table' );
-				if ( $text && ( $len + $l > $lim || $tbl ) ) {
+				$lead = 1 === count( $text ) && $len < 220; // Câu dẫn ngắn đứng trước bảng: giữ chung 1 trang.
+				if ( $text && ( $len + $l > $lim || ( $tbl && ! $lead ) ) ) {
 					$flush();
 				}
 				$text[] = $piece;
@@ -235,7 +245,7 @@ function hh_slide_lesson_v2( $slug ) {
 	$quiz = function_exists( 'hh_sale_core_questions' ) ? array_values( array_filter( hh_sale_core_questions(), static fn( $q ) => ( $q[4] ?? '' ) === $slug ) ) : array();
 	shuffle( $quiz );
 	$base = count( $S ) + count( $body_slides ) + 3 + ( $quiz ? 1 : 0 ); // + tóm tắt, thực hành, kết thúc (+ trang mở kiểm tra).
-	$nq   = max( 0, min( count( $quiz ), 8, 25 - $base ) );
+	$nq   = max( min( count( $quiz ), 5 ), min( count( $quiz ), 8, 30 - $base ) ); // Luôn giữ ít nhất 5 câu (nếu có), bộ slide tối đa khoảng 30 trang.
 	$room = 20 - ( $base + $nq );
 	$ins  = array();
 	foreach ( $openers as $pos => $op ) {

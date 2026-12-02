@@ -229,7 +229,7 @@ add_filter(
 			$css . '<div class="mk-goal"><b>Học xong bài này:</b> tự lập kế hoạch marketing 1 tháng cho 1 dự án.</div>'
 			. $st( 1, 'Lịch làm việc mỗi tuần', $fg( 'tuan', 'Một tuần marketing mẫu cho 1 sale' ) )
 			. $st( 2, 'Chia ngân sách', '<ul><li>Phần lớn cho kênh đã ra khách thật (theo sổ ở bài MKT 5).</li><li>Một phần nhỏ để thử mẫu / kênh mới.</li><li>Đặt trước mức "chi phí 1 khách cọc" chấp nhận được, vượt thì dừng xem lại.</li></ul>' )
-			. $st( 3, 'Nuôi khách nhiều lần chạm', '<p>Phần lớn khách không mua ở lần gọi đầu. Lịch chạm gợi ý: ngày 1 gọi + gửi link → ngày 3 gửi video tiến độ → ngày 7 mời sự kiện / xem nhà → mỗi tháng gửi tin mới (chính sách, tiến độ). Ghi chú từng lần trong tab Khách của tôi.</p>' )
+			. $st( 3, 'Nuôi khách nhiều lần chạm', '<p>Phần lớn khách không mua ở lần gọi đầu. Lịch chạm gợi ý: ngày 1 gọi + gửi link → ngày 3 gửi video tiến độ → ngày 7 mời sự kiện / xem nhà → mỗi tháng gửi tin mới (chính sách, tiến độ). Ghi chú từng lần vào sổ theo dõi khách của bạn.</p>' )
 			. $st( 4, 'Dùng web hiephoangmt.com làm "nhà"', '<p>Mọi quảng cáo, bài đăng nên dẫn về trang dự án hoặc bài viết trên hiephoangmt.com: khách tin hơn, Pixel đo được, web lên Google. Bài mới có trên web → chia sẻ ngay lên trang cá nhân, nhóm Zalo khách cũ.</p>' ),
 		);
 		return $lessons;
