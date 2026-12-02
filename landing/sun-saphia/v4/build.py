@@ -1237,7 +1237,7 @@ def ads(domain, home_page=False):
          '</div></section>'
          '<section class="hstrip"><div class="wrap">%s'
          '<div class="qlinks"><a href="#tai-chinh">Giá &amp; thanh toán</a><a href="#mat-bang">Mặt bằng &amp; chọn căn</a><a href="#dau-tu">Đầu tư 1 sàn</a><a href="#su-kien">Lịch sự kiện &amp; mở bán</a></div></div></section>'
-         '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-4d]");if(!a)return;var b=document.getElementById("ss4d-box");if(!b)return;e.preventDefault();if(innerWidth<=760&&window.ss4dFull){ss4dFull();return}'
+         '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-4d]");if(!a)return;var b=document.getElementById("ss4d-box");if(!b)return;e.preventDefault();var s0=document.getElementById("ss4d");if(s0)s0.classList.add("op");if(innerWidth<=760&&window.ss4dFull){ss4dFull();return}'
          'try{b.scrollIntoView({behavior:"smooth",block:"center"})}catch(x){b.scrollIntoView()}var g=document.getElementById("ss4d-go");if(g)g.click();'
          'try{if(window.gtag)gtag("event","xem_4d",{event_label:"hero"})}catch(x){}});</script>') % (
        
@@ -1285,7 +1285,7 @@ def ads(domain, home_page=False):
     b += cta_block('ADS – form cuối trang')
     if home_page:   # trang chủ gọn: gợi mở, chi tiết chỉ gửi khi khách để lại số
         import home_short
-        b = b[:cut].replace(posters(), '') + home_short.body('Trang chủ') + home_short.offer('Trang chủ')
+        b = b[:cut].replace(posters(), '') + home_short.body('Trang chủ') + home_short.offer('Trang chủ') + '<style>#ss4d:not(.op){display:none!important}</style><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-4d]");if(!a)return;var s=document.getElementById("ss4d");if(!s)return;e.preventDefault();s.classList.add("op");if(window.ss4dFull&&innerWidth<=760){ss4dFull();return}var b=document.getElementById("ss4d-box")||s;try{b.scrollIntoView({behavior:"smooth",block:"center"})}catch(x){b.scrollIntoView()}var g=document.getElementById("ss4d-go");if(g)g.click();try{if(window.gtag)gtag("event","xem_4d",{event_label:"hero"})}catch(x){}});</script>'
         b = b.replace('<li>Sở hữu 50 năm · pháp lý rõ ràng</li>', '<li>Chủ đầu tư Sun Group</li>')
         b = re.sub(r'<h1>Căn hộ mặt biển Sun Group – chỉ <em>~450 triệu</em> đến khi nhận nhà</h1>', '<h1>Căn hộ mặt biển Sun Group – <em>vốn ban đầu nhẹ</em> bất ngờ</h1>', b)
         b = re.sub(r'<p class="hxl">.*?</p>', '<p class="hxl">Sun Saphia Residence – căn hộ <b>mặt biển đầu tiên</b> của Sun Group tại Đà Nẵng. Mặt tiền <b>Võ Nguyên Giáp</b>, cạnh dải resort 5 sao. Giá và lịch thanh toán từng căn <b>chỉ gửi riêng qua Zalo</b>.</p>', b, count=1, flags=re.S)

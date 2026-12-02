@@ -138,7 +138,19 @@ def _event_mode(h):
         if i < 0 or 'data-form="%s"' % lab in h:
             continue
         i = h.rfind('<section', 0, i)
-        blk = ('<section class="sec qf"><div class="wrap" style="max-width:560px">' + parts.form(fid, lab, h='h2') + '</div></section>')
+        blk = ('<section class="sec qf"><div class="wrap qfg"><div class="qfi"><img src="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/3dc938c7fd88f603b074152b5103f2ddce254af1/landing/sun-saphia/v4/img/thu-moi-05-12-540.webp" alt="Thư mời sự kiện giới thiệu Sun Saphia Residence 05/12" loading="lazy" decoding="async">'
+               '<div class="qft"><span class="qfe">🎟 Sự kiện 05.12.2026</span><b>Nâng tầm phong vị sống</b><p>08:30 thứ Bảy · tầng 2 Royal Lotus Đà Nẵng</p>'
+               '<ul><li>Giỏ căn view biển đẹp nhất</li><li>Bảng giá dự kiến &amp; lịch thanh toán</li><li>Chính sách Early Bird</li><li>Ca sĩ Tùng Dương · 8 giải quay thưởng</li></ul></div></div>'
+               + parts.form(fid, lab, h='h2') + '</div></section>')
+        if 'qfg{' not in h:
+            blk = ('<style>.qfg{max-width:1040px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:26px;align-items:stretch}.qfg>*{margin:0!important;max-width:none!important;width:auto!important}'
+                   '.qfi{position:relative;border-radius:22px;overflow:hidden;min-height:340px;background:#0A2540;box-shadow:0 26px 50px -30px rgba(10,37,64,.75)}'
+                   '.qfi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}'
+                   '.qfi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,37,64,.15) 0%,rgba(10,37,64,.7) 38%,rgba(10,37,64,.96) 62%)}'
+                   '.qft{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:22px 24px;color:#fff;text-align:left}.qfe{display:inline-block;background:#E96118;font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px}'
+                   '.qft b{display:block;font-size:24px;line-height:1.25;margin:10px 0 4px;color:#F6D58B}.qft p{margin:0 0 10px;font-size:14.5px;color:#DCE6EF}'
+                   '.qft ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:13.5px;line-height:1.4;text-align:left}.qft li::before{content:"✓ ";color:#F6D58B;font-weight:800}'
+                   '@media(max-width:760px){.qfg{grid-template-columns:1fr;gap:14px}.qfi{min-height:170px}.qft{padding:14px 16px}.qft b{font-size:20px;margin:8px 0 2px}.qft p{margin:0;font-size:13.5px}.qft ul{display:none}}</style>') + blk
         h = h[:i] + blk + h[i:]
     return h
 
