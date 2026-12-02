@@ -67,28 +67,50 @@ CSS2 = ('<style>.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1f
 
 I3 = RAW + '3eb3cee4369a04e633ea292c0c37fdf3dc32e60b/landing/sun-saphia/v4/img/'
 
-GAL_CSS = ('<style>.hgal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,31%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}'
-           '.hgal button{all:unset;cursor:zoom-in;scroll-snap-align:start;display:block;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #eadfcb;box-shadow:0 14px 28px -22px rgba(10,37,64,.6)}'
-           '.hgal img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s}.hgal button:hover img{transform:scale(1.04)}'
-           '.hgal .c{display:block;padding:10px 12px 12px;font-weight:800;font-size:14.5px;color:#0A2540;text-align:left}.hgal .c small{display:block;font-weight:500;font-size:12.5px;color:#557585;margin-top:2px}'
-           '.hgn{font-size:12.5px;color:#8A9BAD;margin:4px 0 0;text-align:left!important}.hgh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:26px 0 10px}.hgh b{font-size:19px;color:#0A2540}.hgh span{font-size:13px;color:#557585}'
+GAL_CSS = ('<style>.hsl{display:grid;gap:10px}.hsm{position:relative;border-radius:18px;overflow:hidden;background:#EFE7DA;aspect-ratio:16/9;box-shadow:0 22px 44px -30px rgba(10,37,64,.7)}'
+           '.hsm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease}.hsl.fc .hsm img{object-fit:contain}.hsm img.o{opacity:0}'
+           '.hsm .z{all:unset;position:absolute;inset:0;cursor:zoom-in}'
+           '.hsm .cp{position:absolute;left:12px;bottom:12px;background:rgba(10,37,64,.78);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;font-size:14.5px;max-width:calc(100% - 120px);pointer-events:none;text-align:left}.hsm .cp small{display:block;font-weight:500;font-size:12px;color:#DCE6EF}'
+           '.hsm .ma{left:auto;right:10px;top:10px}.hsm .ar{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#0A2540;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.2)}.hsm .ar.l{left:10px}.hsm .ar.r{right:10px}'
+           '.hst{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px}.hst button{all:unset;cursor:pointer;border-radius:10px;overflow:hidden;outline:2px solid transparent;outline-offset:1px;opacity:.7;transition:opacity .3s,outline-color .3s}'
+           '.hst button.on{outline-color:#E96118;opacity:1}.hst button:hover{opacity:1}.hst img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}'
+           '.hgh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:26px 0 10px}.hgh b{font-size:19px;color:#0A2540}.hgh span{font-size:13px;color:#557585}'
            '.hlb{position:fixed;inset:0;z-index:99999;background:rgba(5,15,30,.92);display:flex;align-items:center;justify-content:center;padding:18px}.hlb img{max-width:100%;max-height:84vh;border-radius:12px;box-shadow:0 30px 60px rgba(0,0,0,.5)}'
            '.hlb p{position:absolute;left:0;right:0;bottom:14px;text-align:center!important;color:#fff;font-weight:700;margin:0;font-size:14.5px}.hlb p small{display:block;font-weight:500;color:#9FB3C8;font-size:12px}'
            '.hlb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:24px;cursor:pointer}.hlb .x{top:14px;right:14px}.hlb .pv{left:12px;top:50%}.hlb .nx2{right:12px;top:50%}'
-           '@media(max-width:760px){.hgal{grid-auto-columns:78%}}</style>'
-           '<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-lb]");if(!b)return;e.preventDefault();var g=[].slice.call(b.parentNode.querySelectorAll("[data-lb]")),i=g.indexOf(b);'
-           'var d=document.createElement("div");d.className="hlb";d.setAttribute("role","dialog");d.innerHTML="<img alt=\\"\\"><p></p><button class=x aria-label=\\"Đóng\\">×</button><button class=pv aria-label=\\"Ảnh trước\\">‹</button><button class=nx2 aria-label=\\"Ảnh sau\\">›</button>";'
-           'function sh(k){i=(k+g.length)%g.length;var t=g[i];d.querySelector("img").src=t.getAttribute("data-lb");d.querySelector("p").innerHTML=(t.getAttribute("data-t")||"")+"<small>Ảnh minh họa · "+(i+1)+"/"+g.length+"</small>"}'
+           '@media(max-width:760px){.hsm .ar{width:36px;height:36px;font-size:19px}.hst{gap:5px}.hsm .cp{font-size:13px;padding:6px 10px}}</style>'
+           '<script>(function(){'
+           # trình chiếu: 1 ảnh chính tự chuyển, hàng ảnh nhỏ bấm chọn
+           'function init(R){var T=[].slice.call(R.querySelectorAll(".hst button")),M=R.querySelector(".hsm img"),C=R.querySelector(".hsm .cp"),i=0,tm=null,vis=false,hov=false;'
+           'function show(k){i=(k+T.length)%T.length;var t=T[i],u=t.getAttribute("data-lb");T.forEach(function(x,j){x.classList.toggle("on",j===i)});M.classList.add("o");'
+           'setTimeout(function(){var n=new Image();n.onload=n.onerror=function(){M.src=u;M.alt=t.getAttribute("data-t")+" – ảnh minh họa";C.innerHTML=t.getAttribute("data-t")+"<small>"+t.getAttribute("data-d")+"</small>";M.classList.remove("o")};n.src=u},300)}'
+           'function play(){clearInterval(tm);if(vis&&!hov&&!document.hidden&&R.offsetParent)tm=setInterval(function(){show(i+1)},4000)}'
+           'T.forEach(function(t,j){t.addEventListener("click",function(){show(j);play()})});'
+           'R.querySelector(".ar.l").onclick=function(){show(i-1);play()};R.querySelector(".ar.r").onclick=function(){show(i+1);play()};'
+           'R.querySelector(".z").onclick=function(){lb(T,i)};'
+           'R.addEventListener("mouseenter",function(){hov=true;play()});R.addEventListener("mouseleave",function(){hov=false;play()});'
+           'var sx=0;R.querySelector(".hsm").addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});R.querySelector(".hsm").addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));play()}},{passive:true});'
+           'document.addEventListener("visibilitychange",play);R.addEventListener("hsl-show",play);'
+           'if("IntersectionObserver" in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;play()},{threshold:.35}).observe(R)}}'
+           'function lb(g,i){var d=document.createElement("div");d.className="hlb";d.setAttribute("role","dialog");d.innerHTML="<img alt=\\"\\"><p></p><button class=x aria-label=\\"Đóng\\">×</button><button class=pv aria-label=\\"Ảnh trước\\">‹</button><button class=nx2 aria-label=\\"Ảnh sau\\">›</button>";'
+           'function sh(k){i=(k+g.length)%g.length;var t=g[i];d.querySelector("img").src=t.getAttribute("data-lb");d.querySelector("p").innerHTML=t.getAttribute("data-t")+" · "+t.getAttribute("data-d")+"<small>Ảnh minh họa · "+(i+1)+"/"+g.length+"</small>"}'
            'd.onclick=function(ev){if(ev.target.classList.contains("pv")){sh(i-1)}else if(ev.target.classList.contains("nx2")){sh(i+1)}else if(ev.target.tagName!=="IMG"){d.remove()}};'
            'document.addEventListener("keydown",function k(ev){if(!document.body.contains(d)){document.removeEventListener("keydown",k);return}if(ev.key==="Escape")d.remove();if(ev.key==="ArrowLeft")sh(i-1);if(ev.key==="ArrowRight")sh(i+1)});'
-           'sh(i);document.body.appendChild(d);try{if(window.gtag)gtag("event","xem_anh",{event_label:g[i].getAttribute("data-t")})}catch(x){}});</script>')
+           'sh(i);document.body.appendChild(d);try{if(window.gtag)gtag("event","xem_anh",{event_label:g[i].getAttribute("data-t")})}catch(x){}}'
+           'function go(){document.querySelectorAll(".hsl").forEach(init)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();'
+           # khi đổi tab (Studio / 1 phòng ngủ) thì chạy lại trình chiếu của tab đang mở
+           'document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-tab]"))setTimeout(function(){document.querySelectorAll(".hsl").forEach(function(r){r.dispatchEvent(new Event("hsl-show"))})},50)})})();</script>')
 
 
-def _gal(items, big=True):
-    """items: (tên ảnh, tiêu đề, mô tả) – ô nhỏ dùng bản -720, bấm mở bản lớn."""
-    return '<div class="hgal">' + ''.join(
-        '<button type="button" data-lb="%s%s.webp" data-t="%s"><img src="%s%s-720.webp" width="720" height="480" loading="lazy" decoding="async" alt="%s – Sun Saphia Residence (ảnh minh họa)"><span class="c">%s<small>%s</small></span></button>'
-        % (I3, n, t, I3, n, t, t, d) for n, t, d in items) + '</div>'
+def _gal(items, fit=False):
+    """Trình chiếu: ảnh chính (bản lớn) tự chuyển 4 giây, hàng ảnh nhỏ (-720) bấm chọn, bấm ảnh chính để xem toàn màn hình."""
+    n0, t0, d0 = items[0]
+    th = ''.join('<button type="button" data-lb="%s%s.webp" data-t="%s" data-d="%s" aria-label="%s – %s"%s><img src="%s%s-720.webp" width="720" height="480" loading="lazy" decoding="async" alt=""></button>'
+                 % (I3, n, t, d, t, d, ' class="on"' if k == 0 else '', I3, n) for k, (n, t, d) in enumerate(items))
+    return ('<div class="hsl%s"><div class="hsm"><img src="%s%s.webp" width="1600" height="900" loading="lazy" decoding="async" alt="%s – ảnh minh họa">'
+            '<button type="button" class="z" aria-label="Xem ảnh lớn"></button><span class="cp">%s<small>%s</small></span><span class="ma">Ảnh minh họa</span>'
+            '<button type="button" class="ar l" aria-label="Ảnh trước">‹</button><button type="button" class="ar r" aria-label="Ảnh sau">›</button></div>'
+            '<div class="hst" style="grid-template-columns:repeat(%d,minmax(0,1fr))">%s</div></div>') % (' fc' if fit else '', I3, n0, t0, t0, d0, (len(items) if len(items) <= 8 else (len(items) + 1) // 2), th)
 
 
 def _h(k, t, p=''):
@@ -117,7 +139,7 @@ def body(ctx='Trang chủ'):
           + '<div class="hk2"><div><b>30</b><span>tầng</span></div><div><b>782</b><span>căn hộ</span></div><div><b>~300 m</b><span>ra bãi tắm Sơn Thủy</span></div><div><b>3,5 m</b><span>chiều cao tầng</span></div>'
           '<div><b>3</b><span>loại căn: Studio, 1BR+, 2BR</span></div><div><b>Cấp I</b><span>công trình, niên hạn 100 năm</span></div><div><b>1.088</b><span>booking trong 1 buổi</span></div><div><b>05/12</b><span>sự kiện mở bán</span></div></div>'
           '<div class="hcdt"><i>🏢</i><div><b>Chủ đầu tư Sun Group</b><p>Nhà phát triển của Bà Nà Hills, Cầu Vàng, InterContinental Sơn Trà – thương hiệu đứng sau những biểu tượng du lịch của Đà Nẵng.</p></div></div>'
-          '<div class="hgh"><b>Phối cảnh dự án</b><span>Bấm để xem lớn · ảnh minh họa</span></div>' + _gal([('pc-tt1', 'Toàn cảnh trục biển', 'Tòa tháp giữa công viên và biển'), ('pc-tt3', 'Mặt biển Sơn Thủy', 'Nhìn từ phía biển'), ('pc-a18', 'Bình minh trên biển', 'Phối cảnh từ trên cao'), ('pc-a12', 'Đêm ven biển', 'Ánh đèn trục Võ Nguyên Giáp'), ('pc-tt4', 'Hướng thành phố', 'Nhìn về Ngũ Hành Sơn'), ('pc-a22', 'Tòa tháp 30 tầng', 'Kiến trúc cảm hứng Chăm Pa'), ('pc-a11', 'Tòa tháp về đêm', 'Điểm nhấn trục biển'), ('pc-a1', 'Khối đế shop tầng 1', 'Ăn uống, mua sắm dưới chân nhà')]) + '<div class="hcc">' + _pop(ctx, 'tổng quan', 'Nhận hồ sơ dự án qua Zalo') + '</div></div></section>')
+          '<div class="hgh"><b>Phối cảnh dự án</b><span>Tự chuyển ảnh · bấm để xem lớn</span></div>' + _gal([('pc-tt1', 'Toàn cảnh trục biển', 'Tòa tháp giữa công viên và biển'), ('pc-tt3', 'Mặt biển Sơn Thủy', 'Nhìn từ phía biển'), ('pc-a18', 'Bình minh trên biển', 'Phối cảnh từ trên cao'), ('pc-a12', 'Đêm ven biển', 'Ánh đèn trục Võ Nguyên Giáp'), ('pc-tt4', 'Hướng thành phố', 'Nhìn về Ngũ Hành Sơn'), ('pc-a22', 'Tòa tháp 30 tầng', 'Kiến trúc cảm hứng Chăm Pa'), ('pc-a11', 'Tòa tháp về đêm', 'Điểm nhấn trục biển'), ('pc-a1', 'Khối đế shop tầng 1', 'Ăn uống, mua sắm dưới chân nhà')]) + '<div class="hcc">' + _pop(ctx, 'tổng quan', 'Nhận hồ sơ dự án qua Zalo') + '</div></div></section>')
     # 3. Vị trí – bản đồ vẽ sẵn (data/vi-tri-ban-do.html)
     s += ('<section class="sec" id="vi-tri"><div class="wrap">' + _h('VỊ TRÍ', 'Mặt tiền <b>Võ Nguyên Giáp</b> – giữa dải resort nổi tiếng', 'Trước mặt là biển, cạnh công viên ven biển 2,45 ha, xung quanh là bệnh viện, trường học, siêu thị và các resort 5 sao')
           + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'vi-tri-ban-do.html'), encoding='utf8').read().strip()
@@ -144,7 +166,7 @@ def body(ctx='Trang chủ'):
                     + '<div class="sw"><button type="button" class="on" data-tab="2d">2D</button><button type="button" data-tab="3d">3D</button></div></div>'
                     '<div class="tx"><b>Căn hộ %s</b><em>%s</em>%s</div></div>' % (t, d, _pop(ctx, 'căn ' + t, 'Giá căn %s →' % t)) for t, k, a2, a3, d in L)
     s += ('<section class="sec alt" id="loai-can-hs"><div class="wrap">' + _h('LOẠI CĂN', 'Studio · 1BR+ · 2BR – <b>xem 2D, 3D</b>', 'Bố cục gọn, trần cao 3,5 m, ban công nhìn ra biển hoặc phố')
-          + '<div class="hlc">' + cards + '</div>'+ '<div data-tabs><div class="hgh"><b>Nội thất căn hộ</b><span>Bấm để xem lớn · ảnh minh họa</span></div>'+ '<div class="htab" style="justify-content:flex-start"><button type="button" class="on" data-tab="st">Studio</button><button type="button" data-tab="br">1 phòng ngủ</button></div>'+ '<div data-pane="st">' + _gal([('ntr-studio-1', 'Căn Studio', 'Phòng ngủ'), ('ntr-studio-2', 'Căn Studio', 'Bếp và tủ đồ'), ('ntr-studio-3', 'Căn Studio', 'Giường nhìn ra ban công'), ('ntr-studio-4', 'Căn Studio', 'Góc nghỉ'), ('ntr-studio-5', 'Căn Studio', 'Phòng ngủ và TV'), ('ntr-studio-6', 'Căn Studio', 'Góc TV'), ('ntr-studio-7', 'Căn Studio', 'Lối vào'), ('ntr-studio-8', 'Căn Studio', 'Phòng tắm')]) + '</div><div data-pane="br" hidden>' + _gal([('ntr-1br-1', 'Căn 1 phòng ngủ', 'Bếp'), ('ntr-1br-2', 'Căn 1 phòng ngủ', 'Bếp và tủ'), ('ntr-1br-3', 'Căn 1 phòng ngủ', 'Bàn ăn'), ('ntr-1br-4', 'Căn 1 phòng ngủ', 'Bàn ăn cạnh ban công'), ('ntr-1br-5', 'Căn 1 phòng ngủ', 'Phòng ngủ phụ'), ('ntr-1br-6', 'Căn 1 phòng ngủ', 'Góc làm việc'), ('ntr-1br-7', 'Căn 1 phòng ngủ', 'Phòng khách'), ('ntr-1br-8', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-9', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-10', 'Căn 1 phòng ngủ', 'Tủ quần áo'), ('ntr-1br-11', 'Căn 1 phòng ngủ', 'Phòng tắm'), ('ntr-1br-12', 'Căn 1 phòng ngủ', 'Phòng tắm')]) + '</div></div>'+ '<div class="hcc">' + _pop(ctx, 'nội thất', 'Nhận bộ ảnh nội thất đầy đủ →') + '</div></div></section>')
+          + '<div class="hlc">' + cards + '</div>'+ '<div data-tabs><div class="hgh"><b>Nội thất căn hộ</b><span>Tự chuyển ảnh · bấm để xem lớn</span></div>'+ '<div class="htab" style="justify-content:flex-start"><button type="button" class="on" data-tab="st">Studio</button><button type="button" data-tab="br">1 phòng ngủ</button></div>'+ '<div data-pane="st">' + _gal(fit=True, items=[('ntr-studio-1', 'Căn Studio', 'Phòng ngủ'), ('ntr-studio-2', 'Căn Studio', 'Bếp và tủ đồ'), ('ntr-studio-3', 'Căn Studio', 'Giường nhìn ra ban công'), ('ntr-studio-4', 'Căn Studio', 'Góc nghỉ'), ('ntr-studio-5', 'Căn Studio', 'Phòng ngủ và TV'), ('ntr-studio-6', 'Căn Studio', 'Góc TV'), ('ntr-studio-7', 'Căn Studio', 'Lối vào'), ('ntr-studio-8', 'Căn Studio', 'Phòng tắm')]) + '</div><div data-pane="br" hidden>' + _gal(fit=True, items=[('ntr-1br-1', 'Căn 1 phòng ngủ', 'Bếp'), ('ntr-1br-2', 'Căn 1 phòng ngủ', 'Bếp và tủ'), ('ntr-1br-3', 'Căn 1 phòng ngủ', 'Bàn ăn'), ('ntr-1br-4', 'Căn 1 phòng ngủ', 'Bàn ăn cạnh ban công'), ('ntr-1br-5', 'Căn 1 phòng ngủ', 'Phòng ngủ phụ'), ('ntr-1br-6', 'Căn 1 phòng ngủ', 'Góc làm việc'), ('ntr-1br-7', 'Căn 1 phòng ngủ', 'Phòng khách'), ('ntr-1br-8', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-9', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-10', 'Căn 1 phòng ngủ', 'Tủ quần áo'), ('ntr-1br-11', 'Căn 1 phòng ngủ', 'Phòng tắm'), ('ntr-1br-12', 'Căn 1 phòng ngủ', 'Phòng tắm')]) + '</div></div>'+ '<div class="hcc">' + _pop(ctx, 'nội thất', 'Nhận bộ ảnh nội thất đầy đủ →') + '</div></div></section>')
     # 7. Chính sách (giữ khối tài chính)
     s += ('<section class="sec" id="tai-chinh"><div class="wrap">' + _h('CHÍNH SÁCH', 'Vốn ban đầu <b>bao nhiêu</b> là sở hữu?', 'Con số có thể khiến anh/chị bất ngờ. Bảng tính đúng căn mình chọn chỉ gửi qua Zalo.')
           + '<div class="hs-pay"><div><b>???</b><span>vốn đến khi nhận nhà</span></div><div><b>Có</b><span>ngân hàng hỗ trợ lãi suất</span></div><div><b>3%</b><span>chiết khấu Early Bird</span></div></div>'

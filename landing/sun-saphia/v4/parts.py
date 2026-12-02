@@ -192,7 +192,7 @@ def motion():
           'addEventListener("pageshow",function(){H.classList.remove("pgout");done()});'
           # hiện dần khi cuộn
           'if(!("IntersectionObserver" in window))return;'
-          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details,.hs-h,.hz>*,.hk2>div,.hcdt,.smw,.htab,.ht4>figure,.hlc>div,.hgh,.hgal,.hs-pay>div,.hs-cf,.hnw>a,.hcc,.qfg>*,.hs-off>*";'
+          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details,.hs-h,.hz>*,.hk2>div,.hcdt,.smw,.htab,.ht4>figure,.hlc>div,.hgh,.hsl,.hs-pay>div,.hs-cf,.hnw>a,.hcc,.qfg>*,.hs-off>*";'
           'var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -6% 0px",threshold:.06});'
           'var vh=innerHeight;[].slice.call(document.querySelectorAll(S)).forEach(function(el){if(el.closest(".rv")||el.closest("#ss4d,.mbx,.cdv,[role=dialog]"))return;'
           'var r=el.getBoundingClientRect();if(r.top<vh*.92||!r.height)return;var i=0,p=el.previousElementSibling;while(p&&i<3){if(p.classList.contains("rv"))i++;p=p.previousElementSibling}'
