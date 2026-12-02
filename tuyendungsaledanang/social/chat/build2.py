@@ -15,7 +15,8 @@ NAMES={'z01':('Mẹ ❤️','Vừa truy cập'),'z02':('Anh Khách Xem Căn 2PN'
 CSS='''*{margin:0;box-sizing:border-box}body{font-family:'Be Vietnam Pro',-apple-system,sans-serif;background:#888}
 .c{width:1080px;min-height:1080px;background:#dfe6ef;position:relative;overflow:hidden;padding:40px 40px 50px;display:flex;flex-direction:column;gap:18px;margin-bottom:20px}
 .hd{margin:-40px -40px 10px;background:linear-gradient(90deg,#0068ff,#0a8cff);color:#fff;display:flex;align-items:center;gap:20px;padding:30px 36px}.hd .bk{font-size:60px;font-weight:300;line-height:1}.hd .av{width:84px;height:84px;border-radius:50%;background:#dbe3f0;display:flex;align-items:center;justify-content:center;font-size:44px;flex:none}.hd .nm{flex:1}.hd .nm b{display:block;font-size:36px;font-weight:700}.hd .nm span{font-size:24px;opacity:.85}.hd .ic{font-size:36px;letter-spacing:24px}
-.wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);font-size:92px;font-weight:900;color:rgba(27,45,107,.06);white-space:nowrap;text-align:center;line-height:1.1;pointer-events:none}
+.wm{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);text-align:center;opacity:.13;pointer-events:none;z-index:0}.wm img{width:440px;height:440px;border-radius:50%;display:block;margin:0 auto 14px;filter:grayscale(.2)}.wm b{display:block;font-size:46px;font-weight:900;color:#1B2D6B;white-space:nowrap}
+.d,.m,.n,.row{position:relative;z-index:1}
 .logo{position:absolute;top:190px;right:40px;text-align:right;line-height:1;font-weight:900;color:#f47c20;font-size:44px;opacity:.85}.logo small{display:block;font-size:17px;letter-spacing:2px;color:#1B2D6B;margin-top:4px}
 .d{align-self:center;background:rgba(80,90,110,.35);color:#fff;font-size:28px;font-weight:600;padding:10px 26px;border-radius:99px;margin:10px 0}
 .m{position:relative;max-width:74%;font-size:38px;line-height:1.35;padding:22px 28px 16px;border-radius:22px;border:2px solid rgba(0,0,0,.05)}
@@ -30,7 +31,7 @@ CSS='''*{margin:0;box-sizing:border-box}body{font-family:'Be Vietnam Pro',-apple
 o=['<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;900&display=swap" rel="stylesheet"><style>'+CSS+'</style></head><body>']
 for cid,ava,msgs in CHATS:
     nm,st=NAMES[cid]
-    o.append(f'<div class="c" id="{cid}"><div class="hd"><span class="bk">‹</span><div class="av">{ava if cid!="z06" else "👥"}</div><div class="nm"><b>{e(nm)}</b><span>{e(st)}</span></div><span class="ic">📞 📹 ☰</span></div><div class="wm">Tuyển Sale<br>Đà Nẵng</div><div class="logo">HIỆP<small>TUYỂN SALE ĐN</small></div>')
+    o.append(f'<div class="c" id="{cid}"><div class="hd"><span class="bk">‹</span><div class="av">{ava if cid!="z06" else "👥"}</div><div class="nm"><b>{e(nm)}</b><span>{e(st)}</span></div><span class="ic">📞 📹 ☰</span></div><div class="wm"><img src="../../img/fb-page-anh-dai-dien.jpg"><b>Tuyển Sale BĐS Đà Nẵng</b></div><div class="logo">HIỆP<small>TUYỂN SALE ĐN</small></div>')
     for m in msgs:
         k=m[0]
         if k=='D': o.append(f'<div class="d">{e(m[1])}</div>')
@@ -42,7 +43,7 @@ for cid,ava,msgs in CHATS:
             o.append(f'<div class="row"><div class="a">{ava}</div><div class="m L">{gn}{e(t)}<span class="t">{m[2]}</span></div></div>')
     o.append('</div>')
 for xid,t in TEXTS:
-    o.append(f'<div class="x" id="{xid}"><div>{t}</div><div class="logo" style="top:auto;bottom:50px">HIỆP<small>TUYỂN SALE ĐN</small></div></div>')
+    o.append(f'<div class="x" id="{xid}"><div class="wm" style="top:50%;opacity:.08"><img src="../../img/fb-page-anh-dai-dien.jpg"><b>Tuyển Sale BĐS Đà Nẵng</b></div><div style="position:relative;z-index:1">{t}</div><div class="logo" style="top:auto;bottom:50px">HIỆP<small>TUYỂN SALE ĐN</small></div></div>')
 o.append('</body></html>')
 open('chat2.html','w',encoding='utf-8').write(''.join(o))
 ids=[c[0] for c in CHATS]+[t[0] for t in TEXTS]
