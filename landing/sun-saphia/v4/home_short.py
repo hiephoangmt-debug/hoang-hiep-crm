@@ -34,32 +34,116 @@ CSS = ('<style>.hs-h{text-align:center;max-width:760px;margin:0 auto 22px}.hs-h 
        '@media(max-width:560px){.hs-g{grid-template-columns:1fr}.hs-c{min-height:250px}.hs-pay b{font-size:22px}.hs-pay div{padding:12px 6px}}</style>')
 
 
+I2 = RAW + 'd21012477c4b92571f5838844cde7774e5e1ad5d/landing/sun-saphia/v4/img/'
+
+CSS2 = ('<style>.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}.hz.rr>:first-child{order:2}'
+        '.hz figure{margin:0;position:relative}.hz figure img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 26px 50px -30px rgba(10,37,64,.7)}'
+        '.ma{position:absolute;left:10px;top:10px;font-size:11px;background:rgba(0,0,0,.5);color:#fff;padding:3px 9px;border-radius:999px}'
+        '.hz h3{margin:0 0 10px;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:#0A2540}.hz h3 b{color:#E96118}.hz p{color:#36506a;font-size:16px;line-height:1.65;text-align:left!important}'
+        '.hcta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}.hcta a.nx{color:#0A2540;font-weight:800;text-decoration:none;border-bottom:2px solid #E96118}'
+        '.hq{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#9a4a12;background:#FFF1E4;border:1px dashed #F2A46B;border-radius:12px;padding:8px 12px;margin-top:12px}'
+        '.hk2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.hk2 div{background:#fff;border:1px solid #D3EAF2;border-radius:16px;padding:16px 12px;text-align:center}'
+        '.hk2 b{display:block;font-size:clamp(24px,3vw,34px);color:#E96118;font-weight:800;line-height:1.1}.hk2 span{font-size:13.5px;color:#2B5A7E}'
+        '.hcdt{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;margin-top:16px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#0A2540,#134A8E);color:#fff}'
+        '.hcdt i{font-style:normal;font-size:34px}.hcdt b{display:block;font-size:18px;color:#F6D58B}.hcdt p{margin:4px 0 0;color:#DCE6EF;font-size:14.5px;text-align:left!important}'
+        '.hd{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.hd li{display:flex;justify-content:space-between;gap:12px;background:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 8px 18px -16px rgba(10,37,64,.6);font-size:15px;color:#0A2540}.hd li b{color:#E96118;white-space:nowrap}'
+        '.htab{display:flex;gap:8px;justify-content:center;margin:0 0 16px}.htab button{border:1.5px solid #0A2540;background:#fff;color:#0A2540;border-radius:999px;padding:9px 16px;font:800 14px/1 "Be Vietnam Pro",Arial,sans-serif;cursor:pointer}'
+        '.htab button.on{background:#0A2540;color:#fff}.hpn[hidden],[data-pane][hidden]{display:none!important}.hcc{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:center;align-items:center;margin-top:18px}.hcc a.nx{color:#0A2540;font-weight:800;text-decoration:none;border-bottom:2px solid #E96118}'
+        '.ht4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.ht4 figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#0A2540}'
+        '.ht4 img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.ht4 figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-weight:800;font-size:14.5px;background:linear-gradient(180deg,transparent,rgba(10,37,64,.9))}'
+        '.ht4 figcaption small{display:block;font-weight:500;font-size:12.5px;color:#DCE6EF}'
+        '.hlc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hlc>div{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eadfcb;display:flex;flex-direction:column}'
+        '.hlc .im{position:relative;background:#f7f3ec}.hlc .im img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}.hlc .im img.v3{object-fit:cover}'
+        '.hlc .sw{position:absolute;right:8px;bottom:8px;display:flex;background:rgba(10,37,64,.85);border-radius:999px;padding:3px}.hlc .sw button{border:0;background:transparent;color:#fff;font:800 12px/1 "Be Vietnam Pro",Arial,sans-serif;padding:6px 10px;border-radius:999px;cursor:pointer}.hlc .sw button.on{background:#E96118}'
+        '.hlc .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.hlc .tx b{font-size:19px;color:#0A2540}.hlc .tx em{font-style:normal;color:#557585;font-size:14px}.hlc .tx button{margin-top:auto;align-self:flex-start}'
+        '.hnw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hnw a{display:block;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:#0A2540;border:1px solid #eadfcb;transition:transform .3s}.hnw a:hover{transform:translateY(-3px);border-color:#E96118}'
+        '.hnw img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.hnw span{display:block;padding:12px 14px 14px;font-weight:800;font-size:15.5px;line-height:1.35}.hnw small{display:block;color:#E96118;font-size:12px;letter-spacing:.08em;margin-bottom:4px}'
+        '@media(max-width:860px){.hz{grid-template-columns:1fr;gap:16px}.hz.rr>:first-child{order:0}.hk2,.ht4{grid-template-columns:1fr 1fr}.hlc,.hnw{grid-template-columns:1fr}}'
+        '@media(max-width:560px){.hk2 div{padding:12px 6px}.hcdt{grid-template-columns:1fr;gap:6px}}</style>'
+        '<script>document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-tab]");if(!t)return;var g=t.closest("[data-tabs]");'
+        'g.querySelectorAll("[data-tab]").forEach(function(x){x.classList.toggle("on",x===t)});g.querySelectorAll("[data-pane]").forEach(function(x){'
+        'if(x.tagName==="IMG"){x.hidden=x.getAttribute("data-pane")!==t.getAttribute("data-tab")}else{x.hidden=x.getAttribute("data-pane")!==t.getAttribute("data-tab")}})});</script>')
+
+
+def _h(k, t, p=''):
+    return '<div class="hs-h"><span>%s</span><h2>%s</h2>%s</div>' % (k, t, ('<p>%s</p>' % p) if p else '')
+
+
+def _img(n, w, h, alt, cls=''):
+    return '<img%s src="%s%s.webp" width="%d" height="%d" loading="lazy" decoding="async" alt="%s">' % ((' class="%s"' % cls) if cls else '', I2, n, w, h, alt)
+
+
+def _pop(ctx, what, label, cls='btn'):
+    return '<button type="button" class="%s" data-pop data-keep data-interest="%s – %s">%s</button>' % (cls, ctx, what, label)
+
+
 def body(ctx='Trang chủ'):
-    cards = ''.join(
-        '<div class="hs-c"><img src="%s%s.webp" width="900" height="560" loading="lazy" decoding="async" alt="%s – Sun Saphia Residence"><span class="hs-k">Ảnh minh họa</span>'
-        '<div class="hs-t"><i>%s</i><b>%s</b><p>%s</p><button type="button" data-pop data-interest="%s – %s">%s</button></div></div>'
-        % (I, img + ('-800' if 'cham-pa' in img else '-900'), t, ic, t, d, ctx, t, cta) for img, ic, t, d, cta in HOOKS)
-    s = CSS
-    # 1. Điểm hấp dẫn
-    s += ('<section class="sec" id="tong-quan"><div class="wrap"><div class="hs-h"><span>VÌ SAO LÀ SUN SAPHIA</span>'
-          '<h2>Căn hộ <b>mặt biển</b> Đà Nẵng – giá vào dễ, vị trí không thể nhân bản</h2>'
-          '<p>Căn hộ mặt biển đầu tiên của Sun Group tại Đà Nẵng</p></div>'
-          '<div class="hs-g">' + cards + '</div>'
-          '<div class="hs-sg"><span>🏢 Chủ đầu tư <b>Sun Group</b></span><span>🎉 <b>1.088</b> booking chỉ trong 1 buổi</span><span>🐦 Early Bird <b>3%</b></span><span>🏗 Công trình cấp I</span></div>'
-          '</div></section>')
-    # 2. Thanh toán
-    s += ('<section class="sec alt" id="tai-chinh"><div class="wrap"><div class="hs-h"><span>LỊCH THANH TOÁN</span>'
-          '<h2>Vốn ban đầu <b>bao nhiêu</b> là sở hữu?</h2><p>Con số có thể khiến anh/chị bất ngờ. Bảng tính đúng căn mình chọn chỉ gửi qua Zalo.</p></div>'
-          '<div class="hs-pay"><div><b>???</b><span>vốn đến khi nhận nhà</span></div><div><b>Có</b><span>ngân hàng hỗ trợ lãi suất</span></div><div><b>3%%</b><span>chiết khấu Early Bird</span></div></div>'
+    s = CSS + CSS2
+    # 1. Giới thiệu
+    s += ('<section class="sec" id="gioi-thieu"><div class="wrap"><div class="hz"><figure>' + _img('thap-bien-hoang-hon-2-900', 900, 506, 'Sun Saphia Residence bên biển Mỹ Khê lúc hoàng hôn') + '<span class="ma">Ảnh minh họa</span></figure><div>'
+          '<div class="hs-h" style="text-align:left;margin:0 0 10px"><span>GIỚI THIỆU</span></div>'
+          '<h3>Căn hộ <b>mặt biển đầu tiên</b> của Sun Group tại Đà Nẵng</h3>'
+          '<p>Sáng mở rèm là biển Mỹ Khê, tối về là ánh pháo hoa phía sông Hàn. Dưới chân nhà là dãy shop tầng 1 – ăn uống, mua sắm không phải đi đâu. Một tòa tháp, ba khung trời: <b>biển, sông, núi</b>.</p>'
+          '<p>Điều khiến nhiều người bất ngờ nhất lại không phải vị trí – mà là <b>mức vốn ban đầu</b> để sở hữu.</p>'
+          '<div class="hcta">' + _pop(ctx, 'giới thiệu', 'Xem mức vốn ban đầu →') + '<a class="nx" href="#tong-quan">Xem tổng quan ↓</a></div></div></div></div></section>')
+    # 2. Tổng quan
+    s += ('<section class="sec alt" id="tong-quan"><div class="wrap">' + _h('TỔNG QUAN DỰ ÁN', 'Những <b>con số</b> làm nên Sun Saphia', 'Một tòa tháp duy nhất ở giao lộ Võ Nguyên Giáp – trục biển đẹp nhất Đà Nẵng')
+          + '<div class="hk2"><div><b>30</b><span>tầng</span></div><div><b>782</b><span>căn hộ</span></div><div><b>~300 m</b><span>ra bãi tắm Sơn Thủy</span></div><div><b>3,5 m</b><span>chiều cao tầng</span></div>'
+          '<div><b>3</b><span>loại căn: Studio, 1BR+, 2BR</span></div><div><b>Cấp I</b><span>công trình, niên hạn 100 năm</span></div><div><b>1.088</b><span>booking trong 1 buổi</span></div><div><b>05/12</b><span>sự kiện mở bán</span></div></div>'
+          '<div class="hcdt"><i>🏢</i><div><b>Chủ đầu tư Sun Group</b><p>Nhà phát triển của Bà Nà Hills, Cầu Vàng, InterContinental Sơn Trà – thương hiệu đứng sau những biểu tượng du lịch của Đà Nẵng.</p></div></div>'
+          '<div class="hcc">' + _pop(ctx, 'tổng quan', 'Nhận hồ sơ dự án qua Zalo') + '</div></div></section>')
+    # 3. Vị trí
+    s += ('<section class="sec" id="vi-tri"><div class="wrap"><div class="hz"><figure>' + _img('so-do-vi-tri-ve-tinh-1030', 1030, 900, 'Sơ đồ vị trí Sun Saphia Residence trên trục Võ Nguyên Giáp') + '<span class="ma">Ảnh minh họa</span></figure><div>'
+          '<div class="hs-h" style="text-align:left;margin:0 0 10px"><span>VỊ TRÍ</span></div>'
+          '<h3>Mặt tiền <b>Võ Nguyên Giáp</b> – giữa dải resort nổi tiếng</h3>'
+          '<p>Vị trí không thể nhân bản: trước mặt là biển, cạnh bên là công viên ven biển 2,45 ha, xung quanh là các resort 5 sao.</p>'
+          '<ul class="hd"><li>🏖 Bãi tắm Sơn Thủy – Mỹ Khê<b>~300 m</b></li><li>🌳 Công viên ven biển<b>2,45 ha</b></li><li>⛰ Ngũ Hành Sơn<b>~2,5 km</b></li><li>✈️ Sân bay Đà Nẵng<b>15–20 phút</b></li></ul>'
+          '<div class="hq">🎆 Có những căn ngắm được pháo hoa – số lượng rất ít</div>'
+          '<div class="hcta">' + _pop(ctx, 'vị trí', 'Hỏi căn view pháo hoa →') + '<a class="nx" href="' + MAIN + '/quy-hoach">Xem bản đồ quy hoạch</a></div></div></div></div></section>')
+    # 4. Tiện ích
+    noi = [('tv-pool-1-720', 'Hồ bơi tràn bờ', 'View biển trên cao'), ('tv-sanh-1-720', 'Sảnh đón 5 sao', 'Cảm hứng Chăm Pa'), ('tv-gym-1-720', 'Phòng gym', 'Nhìn ra thành phố'), ('tv-kid-1-720', 'Khu vui chơi trẻ em', 'Trong nhà, an toàn')]
+    ngoai = [('bai-tam-son-thuy-thuc-te-900', 'Bãi tắm Sơn Thủy', 'Đi bộ vài phút'), ('mini-cv', 'Công viên 2,45 ha', 'Ngay cạnh dự án'), ('khoi-de-shop-900', 'Shop tầng 1', 'Ăn uống, mua sắm dưới nhà'), ('mini-nhs', 'Ngũ Hành Sơn', 'Danh thắng ~2,5 km')]
+    fig = lambda L, k: '<div class="ht4 hpn" data-pane="%s"%s>' % (k, '' if k == 'noi' else ' hidden') + ''.join('<figure>' + _img(i, 720, 540, t) + '<figcaption>%s<small>%s</small></figcaption></figure>' % (t, d) for i, t, d in L) + '</div>'
+    s += ('<section class="sec alt" id="tien-ich"><div class="wrap" data-tabs>' + _h('TIỆN ÍCH', 'Sống như <b>nghỉ dưỡng</b> mỗi ngày', 'Hồ bơi, sảnh, gym trong tòa – biển, công viên, shop ngay ngoài cửa (ảnh minh họa)')
+          + '<div class="htab"><button type="button" class="on" data-tab="noi">🏊 Nội khu</button><button type="button" data-tab="ngoai">🌊 Ngoại khu</button></div>'
+          + fig(noi, 'noi') + fig(ngoai, 'ngoai')
+          + '<div class="hcc">' + _pop(ctx, 'tiện ích', 'Nhận trọn bộ ảnh tiện ích') + '</div></div></section>')
+    # 5. Mặt bằng
+    s += ('<section class="sec" id="mat-bang-3d"><div class="wrap"><div class="hz rr"><figure>' + _img('mat-bang-tang-3a-28-900', 900, 663, 'Mặt bằng tầng điển hình Sun Saphia Residence') + '<span class="ma">Mặt bằng minh họa</span></figure><div>'
+          '<div class="hs-h" style="text-align:left;margin:0 0 10px"><span>MẶT BẰNG</span></div>'
+          '<h3>Chọn căn trên <b>mô hình 3D</b> – thấy ngay hướng view</h3>'
+          '<p>Xoay tòa tháp, bấm vào từng tầng, xem nắng theo giờ và đứng tại căn nhìn ra biển. Biết căn nào view biển, căn nào view pháo hoa trước khi đi xem.</p>'
+          '<div class="hq">🔥 Căn view biển tầng cao thường hết đầu tiên</div>'
+          '<div class="hcta"><button type="button" class="btn" data-4d>🏙 Mở mô hình 3D</button><a class="nx" href="' + MAIN + '/mat-bang">Xem mặt bằng từng tầng</a></div></div></div></div></section>')
+    # 6. Loại căn
+    L = [('Studio', 'studio', 'mb-can-studio', 'nt-studio-0', '30 m² · hợp cho thuê ngày'), ('1BR+', '1br', 'mb-can-1br', 'nt-1br-0', '50 m² · ở hoặc cho thuê'), ('2BR', '2br', 'mb-can-2br', 'nt-2br-0', '60–70 m² · cho gia đình')]
+    cards = ''.join('<div data-tabs><div class="im">' + _img(a2, 960, 641, 'Mặt bằng 2D căn ' + t) .replace('<img', '<img data-pane="2d"')
+                    + _img(a3, 672, 383, 'Nội thất 3D minh họa căn ' + t, 'v3').replace('<img', '<img data-pane="3d" hidden')
+                    + '<div class="sw"><button type="button" class="on" data-tab="2d">2D</button><button type="button" data-tab="3d">3D</button></div></div>'
+                    '<div class="tx"><b>Căn hộ %s</b><em>%s</em>%s</div></div>' % (t, d, _pop(ctx, 'căn ' + t, 'Giá căn %s →' % t)) for t, k, a2, a3, d in L)
+    s += ('<section class="sec alt" id="loai-can-hs"><div class="wrap">' + _h('LOẠI CĂN', 'Studio · 1BR+ · 2BR – <b>xem 2D, 3D</b>', 'Bố cục gọn, trần cao 3,5 m, ban công nhìn ra biển hoặc phố')
+          + '<div class="hlc">' + cards + '</div></div></section>')
+    # 7. Chính sách (giữ khối tài chính)
+    s += ('<section class="sec" id="tai-chinh"><div class="wrap">' + _h('CHÍNH SÁCH', 'Vốn ban đầu <b>bao nhiêu</b> là sở hữu?', 'Con số có thể khiến anh/chị bất ngờ. Bảng tính đúng căn mình chọn chỉ gửi qua Zalo.')
+          + '<div class="hs-pay"><div><b>???</b><span>vốn đến khi nhận nhà</span></div><div><b>Có</b><span>ngân hàng hỗ trợ lãi suất</span></div><div><b>3%</b><span>chiết khấu Early Bird</span></div></div>'
           '<div class="hs-cf"><div class="hs-cfh"><span>💰 ƯỚC TÍNH DÒNG TIỀN · STUDIO CHO THUÊ NGÀY</span><b>~30 triệu<small>/tháng</small></b><em>~356 triệu/năm sau chi phí vận hành</em></div>'
-          '<ul><li><b>2,5tr</b>giá thuê/đêm</li><li><b>60%%</b>công suất lấp đầy</li><li><b>35%%</b>chi phí vận hành</li></ul>'
+          '<ul><li><b>2,5tr</b>giá thuê/đêm</li><li><b>60%</b>công suất lấp đầy</li><li><b>35%</b>chi phí vận hành</li></ul>'
           '<p>Ước tính theo giả định, không phải cam kết lợi nhuận. Bảng tính đúng căn, đúng tầng gửi qua Zalo.</p></div>'
           '<style>.hs-cf{display:grid;grid-template-columns:1.1fr 1.4fr;gap:10px 18px;align-items:center;margin:0 0 18px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#0A2540,#134A8E);color:#fff}'
           '.hs-cfh span{display:block;font-size:12px;letter-spacing:.12em;color:#FFC27A;font-weight:800}.hs-cfh b{display:block;font-size:clamp(34px,5vw,48px);line-height:1.05;margin:6px 0 2px}.hs-cfh b small{font-size:.45em;font-weight:600;opacity:.85}.hs-cfh em{font-style:normal;color:#DCE6EF;font-size:14px}'
           '.hs-cf ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hs-cf li{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 6px;text-align:center;font-size:12.5px;color:#DCE6EF}.hs-cf li b{display:block;font-size:20px;color:#fff}'
           '.hs-cf p{grid-column:1/-1;margin:0;font-size:12.5px;color:#9FB8CC;text-align:left!important}@media(max-width:700px){.hs-cf{grid-template-columns:1fr}}</style>'
-          '<p style="text-align:center!important"><button type="button" class="btn" data-pop data-interest="%s – lịch thanh toán">Xem con số qua Zalo</button></p>'
-          '<p class="src" style="text-align:center!important">Giá và chính sách dự kiến, theo công bố chính thức của chủ đầu tư.</p></div></section>') % ctx
+          '<div class="hcc">' + _pop(ctx, 'chính sách', 'Xem con số vốn ban đầu qua Zalo') + ' <a class="nx" href="' + MAIN + '/tinh-dong-tien">Tự tính dòng tiền →</a></div>'
+          '<p class="src" style="text-align:center!important">Giá và chính sách dự kiến, theo công bố chính thức của chủ đầu tư.</p></div></section>')
+    # 8. Tin tức
+    N = [('/vi-sao-sun-group', 'phoi-canh-quang-truong-bien', 'CHỦ ĐẦU TƯ', 'Vì sao căn hộ Sun Group bên biển luôn được săn đón?'),
+         ('/tinh-dong-tien', 'bien-dem-ban-cong-900', 'DÒNG TIỀN', 'Studio cho thuê ngày ở Đà Nẵng thu về bao nhiêu mỗi tháng?'),
+         ('/quy-hoach', 'mini-ga', 'QUY HOẠCH', 'Ga tàu điện sân bay – Hội An cách dự án bao xa?'),
+         ('/cho-thue', 'view-huong-dong-900', 'CHO THUÊ', 'Giá thuê căn hộ ven biển Mỹ Khê hiện nay'),
+         ('/phap-ly', 'khoi-de-shop-900', 'PHÁP LÝ', 'Hồ sơ dự án và những điều cần biết trước khi giữ chỗ'),
+         ('/trai-nghiem', 'tv-pool-1-720', 'TRẢI NGHIỆM', 'Một ngày sống ở Sun Saphia trông như thế nào?')]
+    s += ('<section class="sec alt" id="tin-tuc"><div class="wrap">' + _h('TIN TỨC &amp; CHIA SẺ', 'Đọc trước khi <b>chọn căn</b>')
+          + '<div class="hnw">' + ''.join('<a href="%s%s">' % (MAIN, u) + _img(i, 900, 506, t) + '<span><small>%s</small>%s</span></a>' % (k, t) for u, i, k, t in N) + '</div></div></section>')
     return s
 
 

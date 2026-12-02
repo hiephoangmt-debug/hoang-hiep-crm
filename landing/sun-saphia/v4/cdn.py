@@ -127,7 +127,7 @@ def _event_mode(h):
     import parts
     if not parts.EVENT_MODE:
         return h
-    h = re.sub(r'(<(a|button)\b[^>]*\bdata-pop\b[^>]*>)(?!🎟)[^<]+(</\2>)', lambda m: m.group(1) + parts.EV_CTA + m.group(3), h)
+    h = re.sub(r'(<(a|button)\b[^>]*\bdata-pop\b[^>]*>)(?!🎟)[^<]+(</\2>)', lambda m: m.group(0) if 'data-keep' in m.group(1) else m.group(1) + parts.EV_CTA + m.group(3), h)
     h = h.replace('Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp', 'Giữ chỗ <b>miễn phí</b> sự kiện 05/12')
     h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li>', '<li>Nhận thư mời, giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · Royal Lotus Đà Nẵng</li>')
     h = h.replace('<button class="btn" type="submit">Nhận thông tin ngay</button>', '<button class="btn" type="submit">GIỮ CHỖ QUA ZALO →</button>')
