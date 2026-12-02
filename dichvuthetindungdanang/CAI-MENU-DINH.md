@@ -9,4 +9,4 @@ LadiPage → mở trang → **Thiết lập trang → Mã JavaScript/CSS → ô 
 <script src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@c2665e38e3db029eeb76089d03656d469e1cc63c/dichvuthetindungdanang/sticky-menu.js" defer></script>
 ```
 
-Lưu ý: mỗi lần trang được cập nhật lại bằng file HTML mới, ô mã này bị xoá → dán lại.
+Lưu ý: mỗi lần trang được cập nhật lại bằng file HTML mới, ô mã này có thể bị xoá → kiểm tra và dán lại nếu mất.
