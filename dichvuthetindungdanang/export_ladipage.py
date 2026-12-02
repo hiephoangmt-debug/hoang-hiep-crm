@@ -127,7 +127,7 @@ TEXT_SWAPS = [
     ("chúng tôi gọi/nhắn Zalo báo phí ngay", "chúng tôi gọi lại báo phí ngay"),
     ("Minh hoạ một cuộc trò chuyện báo phí qua Zalo", "Minh hoạ một cuộc trao đổi báo phí"),
     ("<h3>Nhắn Zalo</h3>", "<h3>Để lại số</h3>"),
-    ("Nhắn Zalo ngay", "Để lại số ngay"), ("Nhắn Zalo", "Để lại số"), ("nhắn Zalo", "để lại số"),
+    ("<strong>Nhắn form trên trang:</strong> gửi", "<strong>Để lại số trên form:</strong> báo"), ("Nhắn form trên trang", "Để lại số trên form"), ("Nhắn Zalo ngay", "Để lại số ngay"), ("Nhắn Zalo", "Để lại số"), ("nhắn Zalo", "để lại số"),
     ("qua Zalo", "qua điện thoại"),
     (" Gọi/Zalo 0909 669 325.", ""),
     ("– Liên Hệ 0909 669 325", "– Liên Hệ Tư Vấn"),
@@ -196,6 +196,90 @@ BRAND_SWAPS = [
 def hide_brand(s):
     for a, c in BRAND_SWAPS:
         s = s.replace(a, c)
+    return s
+
+
+# ===== Ảnh minh hoạ (infographic, img/info) + thêm chỗ để lại số =====
+ADD_EXTRAS = True
+IMG = {
+    "dao-han": "https://w.ladicdn.com/ladisales/20845/quy-trinh-dao-han-the-tin-dung-da-nang-20261202012730691-A9BdZ.png",
+    "rut-tien": "https://w.ladicdn.com/ladisales/20845/quy-trinh-rut-tien-the-tin-dung-da-nang-20261202012731950-ONWBZ.png",
+    "vi": "https://w.ladicdn.com/ladisales/20845/quy-trinh-rut-tien-vi-tra-sau-da-nang-20261202012733330-SNnqf.png",
+    "tan-noi": "https://w.ladicdn.com/ladisales/20845/rut-tien-the-tin-dung-tan-noi-da-nang-20261202012734631-apQgt.png",
+    "sao-ke": "https://w.ladicdn.com/ladisales/20845/ngay-sao-ke-ngay-den-han-the-tin-dung-20261202012735981-7m4zl.png",
+    "so-sanh": "https://w.ladicdn.com/ladisales/20845/so-sanh-tre-han-va-dao-han-the-tin-dung-20261202012737207-8d1OY.png",
+    "bang-phi": "https://w.ladicdn.com/ladisales/20845/bang-phi-dao-han-rut-tien-the-tin-dung-da-nang-20261202012738874-AaWKq.png",
+    "khu-vuc": "https://w.ladicdn.com/ladisales/20845/khu-vuc-ho-tro-tan-noi-da-nang-20261202012740164-QSmUW.png",
+}
+ALT = {
+    "dao-han": "Quy trình đáo hạn thẻ tín dụng tại Đà Nẵng 4 bước: để lại số, nhận báo phí, thanh toán dư nợ, hoàn trả",
+    "rut-tien": "Quy trình rút tiền thẻ tín dụng tại Đà Nẵng 4 bước: để lại số, nhận báo phí, giao dịch, nhận tiền",
+    "vi": "Quy trình rút tiền ví trả sau tại Đà Nẵng 4 bước",
+    "tan-noi": "Đặt lịch rút tiền thẻ tín dụng tận nơi tại Đà Nẵng 4 bước",
+    "sao-ke": "Mốc ngày sao kê và ngày đến hạn thẻ tín dụng, 45–55 ngày miễn lãi",
+    "so-sanh": "So sánh chi phí trễ hạn và đáo hạn thẻ tín dụng với dư nợ 30 triệu",
+    "bang-phi": "Bảng phí đáo hạn, rút tiền thẻ tín dụng Đà Nẵng theo loại thẻ",
+    "khu-vuc": "Khu vực hỗ trợ rút tiền, đáo hạn thẻ tín dụng tận nơi tại Đà Nẵng",
+}
+
+
+def image_for(name, h2id):
+    slug = name[:-5]
+    if h2id in ("quy-trinh", "qt", "cach-hoat-dong"):
+        return "vi" if "vi-tra-sau" in slug else "rut-tien" if slug.startswith("rut-tien") else "dao-han"
+    if h2id == "cach-dat":
+        return "tan-noi"
+    if h2id in ("khu-vuc", "kv"):
+        return "khu-vuc"
+    if h2id in ("bang-phi", "bang-phi-chinh", "bph"):
+        return "bang-phi"
+    if h2id in ("tre-han", "vi-sao", "tp") or (slug == "bang-phi" and h2id == "so-sanh") or (slug.startswith("tra-cham") and h2id == "vi-du"):
+        return "so-sanh"
+    if h2id in ("xem-han", "ngay-den-han"):
+        return "sao-ke"
+    return None
+
+
+EXTRA_CSS = """
+.info-fig{margin:14px 0 22px}
+.info-fig img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 8px 24px rgba(11,31,68,.10)}
+.cta-box{margin:28px 0}
+.cta-box .lead-form{background:#fff7ef;border:2px solid #ffb066}
+.cta-box .lead-form h3{margin-top:0}
+.final .lead-form{background:#fff;color:var(--navy);text-align:left;border-radius:18px;padding:22px;max-width:640px;margin:0 auto;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.final .lead-form .btn-zalo{background:var(--orange);color:#fff}
+.final .lead-form h3{color:var(--navy)}
+"""
+
+
+def add_extras(s, name):
+    home = name == "index.html"
+    used = set()
+
+    def fig(m):
+        k = image_for(name, m.group(1))
+        if not k or k in used:
+            return m.group(0)
+        used.add(k)
+        return m.group(0) + f'<figure class="info-fig"><img src="{IMG[k]}" alt="{ALT[k]}" width="1200" height="675" loading="lazy"></figure>'
+    s = re.sub(r'<h2 id="([^"]+)"[^>]*>.*?</h2>', fig, s, flags=re.S)
+    s = s.replace("</style>", EXTRA_CSS + "</style>", 1)
+    if home:
+        s = s.replace('<div class="final-cta">\n    </div>', '<div class="final-cta">' + lead_form(5, "Để lại số – báo phí trong 5 phút") + "</div>", 1)
+        s = re.sub(r'<section[^>]*aria-labelledby="dh">', lambda m: '<div class="container"><div class="cta-box">' + lead_form(3, "Cần đáo hạn hoặc rút tiền thẻ? Để lại số – báo phí ngay") + "</div></div>\n" + m.group(0), s, count=1)
+        return s
+    # 1) giữa bài: trước H2 thứ 3 trong phần nội dung
+    h2s = [m.start() for m in re.finditer(r'<h2 id="', s)]
+    if len(h2s) >= 4:
+        i = h2s[2]
+        s = s[:i] + '<div class="cta-box">' + lead_form(3, "Thẻ đến hạn trong vài ngày tới? Để lại số – xử lý kịp trước hạn") + "</div>\n    " + s[i:]
+    # 2) trước phần hỏi đáp: thay khung nhắc chữ bằng form
+    s = re.sub(r'<div class="inline-cta"><p>.*?</p></div>',
+               '<div class="cta-box">' + lead_form(4, "Còn thắc mắc về phí? Để lại số – nhân viên gọi lại giải đáp") + "</div>", s, count=1, flags=re.S)
+    # 3) cuối trang
+    s = s.replace("</main>", '<section class="final" style="padding:48px 0"><div class="container"><h2 style="color:#fff;margin-top:0">Đừng để thẻ trễ hạn</h2>'
+                  '<p>Để lại số – chúng tôi gọi lại báo phí trong 5 phút. Tư vấn miễn phí, không ràng buộc.</p>'
+                  + lead_form(5, "Nhận báo phí miễn phí") + "</div></section>\n</main>", 1)
     return s
 
 
@@ -309,6 +393,8 @@ def main():
             s = hide_contact(s, home=(name == "index.html"))
         if HIDE_BRAND:
             s = hide_brand(s)
+        if ADD_EXTRAS:
+            s = add_extras(s, name)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         bad = s.count("<use ") + len(re.findall(r'<script(?! type="application/ld\+json")(?! src="https://script\.google\.com/)', s))
         print(f"{name:52s} {len(s)//1024:4d} KB{'  !! use/script: ' + str(bad) if bad else ''}")
