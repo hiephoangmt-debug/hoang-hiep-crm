@@ -1,0 +1,13 @@
+S = {
+'s0': [('Năm hai nghìn không trăm mười bốn,', 'Năm 2014,'), 'đây còn là bãi cát.', ('Năm hai nghìn không trăm hai mươi sáu,', 'Năm 2026,'), 'nó có', ('ba công viên bãi tắm,', '3 công viên bãi tắm,'), 'resort', ('năm sao', '5 sao'), 'bao quanh, và', ('Sân Grúp', 'Sun Group'), 'đặt tòa', ('ba mươi tầng', '30 tầng'), 'ở cổng. Đây là Sơn Thủy, qua', ('chín con số.', '9 con số.')],
+'s1': ['Con số một:', ('chín mươi tám héc ta.', '98 ha.'), 'Bắc giáp Nguyễn Đức Thuận, Đông giáp Trường Sa, Nam là chân núi Ngũ Hành Sơn, Tây là Lê Văn Hiến. Một khu sống trọn vẹn giữa núi và biển.'],
+'s2': ['Con số hai:', ('ba công viên bãi tắm.', '3 công viên bãi tắm.'), 'Bãi tắm Sơn Thủy', ('ba mươi tư phẩy sáu tỷ,', '34,6 tỷ,'), 'công viên biển', ('hai phẩy bốn lăm héc ta,', '2,45 ha,'), 'hơn', ('bốn mươi bảy tỷ,', '47 tỷ,'), 'và công viên cuối đường Huyền Trân Công Chúa. Ở đây, ai cũng ra biển được.'],
+'s3': ['Con số ba:', ('hai trăm đến sáu trăm mét.', '200 – 600 mét.'), 'Từ cửa nhà ra tới cát, đi bộ chỉ vài phút.'],
+'s4': ['Con số bốn:', ('một phẩy hai cây số', '1,2 km'), 'tới núi Ngũ Hành Sơn, và chừng', ('mười bảy cây số', '17 km'), 'tới phố cổ Hội An. Biển, núi, phố cổ, trong một bán kính.'],
+'s5': ['Con số năm: hàng xóm', ('năm sao.', '5 sao.'), 'Hyatt Regency, Marriott, Crowne Plaza. Chín tháng đầu năm nay, Đà Nẵng đón', ('bảy phẩy bảy triệu', '7,7 triệu'), 'lượt khách quốc tế, tăng hơn', ('hai mươi tám phần trăm.', '28%.')],
+'s6': ['Con số sáu:', ('bảy trăm tám mươi hai căn.', '782 căn.'), ('Sân Sa Phi A Rê xi đần', 'Sun Saphia Residence'), 'ở cổng Bắc, có thể mang về hơn một nghìn cư dân và khách lưu trú.'],
+'s7': ['Con số bảy:', ('hai nghìn sáu trăm ba mươi ba tỷ', '2.633 tỷ'), 'để mở rộng trục biển Võ Nguyên Giáp, Trường Sa. Đường sắt đô thị dự kiến khởi công', ('tháng hai năm hai nghìn không trăm hai mươi bảy.', 'tháng 2/2027.')],
+'s8': ['Con số tám:', ('bốn mươi phần trăm.', '40%.'), 'Theo dự thảo bảng giá đất', ('năm hai nghìn không trăm hai mươi sáu,', '2026,'), 'mặt biển Sơn Thủy khoảng', ('một trăm mười một triệu', '111 triệu'), 'một mét vuông. Gần Mỹ Khê là', ('hai trăm bảy mươi tám triệu.', '278 triệu.')],
+'s9': ['Con số chín: bài học An Thượng. Năm', ('hai nghìn không trăm mười tám,', '2018,'), 'đất ở đây sốt lên khoảng', ('một trăm sáu mươi triệu', '160 triệu'), 'một mét vuông. Tám năm sau, giá rao vẫn quanh mức đó. Giá bền vững đi theo người ở thật, không theo đám đông.'],
+'s10': ['Sơn Thủy không phải An Thượng thứ hai. Nó là biển yên, núi gần, Hội An kề bên, và câu chuyện mới chỉ bắt đầu. Bạn muốn đứng ở đâu trên hành trình đó? Bình luận cho Hiệp biết nhé.'],
+}
