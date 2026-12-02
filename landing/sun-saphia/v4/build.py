@@ -1246,6 +1246,7 @@ def ads(domain, home_page=False):
     i = b.index('<div class="hcvt">'); b = b[:i] + '</section>' + b[b.index('</section>', i) + 10:]
     b = cover_top() + hero_fx() + b
     b = b.replace('<section class="sec tq" id="tong-quan">', posters() + su_kien('ADS') + '<section class="sec tq" id="tong-quan">', 1)
+    cut = b.index('<section class="sec tq" id="tong-quan">')
     b += tldr('Sun Saphia Residence', [('Dự án', 'Căn hộ mặt biển đầu tiên của Sun Group tại Đà Nẵng, 30 tầng, 782 căn'), ('Loại căn', 'Studio 30 m² · 1BR+ 50 m² · 2BR 60–70 m²'),
         ('Công trình', 'Cấp I, niên hạn 100 năm · Vietcombank, BIDV, NCB hỗ trợ vay'), ('Sự kiện', 'Mở bán 05/12/2026 tại Đà Nẵng · Early Bird chiết khấu 3&#37;'), ('Nhận bảng giá', 'Zalo 0904 567 009 · đại lý chính thức · không thu tiền')])
     b += ('<section class="sec"><div class="wrap">' + sh('☀', 'Một ngày ở Saphia', 'Mở cửa ra là <b>biển</b>', 'y') +
@@ -1282,6 +1283,14 @@ def ads(domain, home_page=False):
     b += ('<section class="sec alt" id="hoi-dap"><div class="wrap">' + sh('?', 'Hỏi đáp', 'Hỏi đáp về <b>Sun Saphia Residence Đà Nẵng</b>', 'y') + fq_h + '</div></section>')
     b += more_pages()
     b += cta_block('ADS – form cuối trang')
+    if home_page:   # trang chủ gọn: gợi mở, chi tiết chỉ gửi khi khách để lại số
+        import home_short
+        b = b[:cut].replace(posters(), '') + home_short.body('Trang chủ') + home_short.offer('Trang chủ')
+        b = b.replace('<li>Sở hữu 50 năm · pháp lý rõ ràng</li>', '<li>Chủ đầu tư Sun Group</li>')
+        b = re.sub(r'<h1>Căn hộ mặt biển Sun Group – chỉ <em>~450 triệu</em> đến khi nhận nhà</h1>', '<h1>Căn hộ mặt biển Sun Group – <em>vốn ban đầu nhẹ</em> bất ngờ</h1>', b)
+        b = re.sub(r'<p class="hxl">.*?</p>', '<p class="hxl">Sun Saphia Residence – căn hộ <b>mặt biển đầu tiên</b> của Sun Group tại Đà Nẵng. Mặt tiền <b>Võ Nguyên Giáp</b>, cạnh dải resort 5 sao. Giá và lịch thanh toán từng căn <b>chỉ gửi riêng qua Zalo</b>.</p>', b, count=1, flags=re.S)
+        b = re.sub(r'<div class="hxn">.*?</div></div>', '<div class="hxn"><div><b>Sun Group</b><span>chủ đầu tư</span></div><div><b>Mặt tiền</b><span>đường Võ Nguyên Giáp</span></div><div><b>Vài phút</b><span>đi bộ ra bãi tắm</span></div></div>', b, count=1, flags=re.S)
+        b = b.replace('<li>Công trình cấp I · niên hạn 100 năm</li><li>Chủ đầu tư Sun Group</li>', '<li>Công trình cấp I</li><li>View biển · view pháo hoa (số lượng ít)</li>')
     title = 'Sun Saphia Residence Đà Nẵng – Căn hộ mặt biển Sun Group từ 1,8 tỷ'
     desc = 'Sun Saphia Residence Đà Nẵng – căn hộ mặt biển đầu tiên của Sun Group, mở bán 05/12/2026: Studio chỉ từ ~1,8 tỷ (dự kiến), thanh toán 25% đến khi nhận nhà, vay 70% hỗ trợ lãi suất 24 tháng. Cách biển chỉ hơn 300m, công trình cấp I. Zalo 0904 567 009.'
     for frag, sid in [('4 quy hoạch <b>bao quanh dự án</b>', 'quy-hoach'), ('Tiềm năng <b>dòng tiền</b>', 'dong-tien'), ('Công trình <b>cấp I</b>', 'phap-ly')]:
@@ -1688,6 +1697,9 @@ if __name__ == '__main__':
     # Trang chính = bố cục trang Ads (hero 4D …), đường dẫn chuẩn là trang chủ; lead ghi nguồn "Trang chủ"; /ads giữ nguyên cho quảng cáo
     out['trang-chu-cu.html'] = out['trang-chu.html']   # bản trang chủ cũ, giữ để khôi phục khi cần
     hp = ads(MAIN, home_page=True).replace(MAIN + '/ads"', MAIN + '/"').replace('ADS – ', 'Trang chủ – ')
+    for k, v in (('loai-can', '/bang-gia'), ('mat-bang', '/mat-bang'), ('tien-ich', '/#tong-quan'), ('vi-tri', '/quy-hoach')):
+        hp = hp.replace('href="#%s"' % k, 'href="%s%s"' % (MAIN, v))
+    hp = hp.replace('</head>', '<style>.hxn b{font-size:clamp(17px,4.6vw,26px)!important;line-height:1.15}</style></head>', 1)
     out['trang-chu.html'] = hp
     out['shaphia.html'] = out['trang-chu.html']
     import tn

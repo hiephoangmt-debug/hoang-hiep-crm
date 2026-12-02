@@ -6,7 +6,7 @@ Không đụng link .js."""
 import re, subprocess, os
 
 TEXT = [
-    ("<li>Sổ hồng lâu dài 50 năm</li>", "<li>Sở hữu 50 năm · pháp lý rõ ràng</li>"),
+    ("<li>Sổ hồng lâu dài 50 năm</li>", "<li>Chủ đầu tư Sun Group</li>"),
     ("<li><b>3 căn view biển đẹp nhất</b> còn trống</li>", "<li><b>Danh sách căn view biển</b> còn trống theo tầng</li>"),
     ("bảng giá gốc + 3 căn view biển đẹp nhất", "bảng giá gốc + danh sách căn view biển"),
     ("bảng giá gốc và 3 căn view biển đẹp nhất", "bảng giá gốc và danh sách căn view biển"),
