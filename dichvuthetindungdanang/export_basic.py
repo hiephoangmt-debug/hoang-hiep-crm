@@ -50,6 +50,34 @@ html{scroll-padding-top:84px}
 .hero-side .hs-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 6px;text-align:center;font-size:.8rem;color:#c9d4ec}
 .hero-side .hs-stats b{display:block;color:#ffb15c;font-size:1.15rem}
 .hero-side .hs-safe{font-size:.88rem;color:#c9d4ec;margin:0}
+/* Máy tính: chia 2 cột, không để 1 cột hẹp giữa trang */
+@media(min-width:1100px){
+section#thong-tin-nhanh>.container,section#bang-phi>.container,section#rut-tien-la-gi>.container{max-width:1160px!important}
+section#thong-tin-nhanh .tlist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+section#thong-tin-nhanh .tlist li{margin:0}
+section#bang-phi>.container{display:grid;grid-template-columns:1.25fr 1fr;column-gap:40px;align-items:center}
+section#bang-phi>.container>.center:first-child{grid-column:1;grid-row:1/span 2}
+section#bang-phi>.container>div:nth-child(2){grid-column:2;grid-row:1;align-self:end}
+section#bang-phi>.container>.center:last-child{grid-column:2;grid-row:2;align-self:start;text-align:left}
+section#rut-tien-la-gi>.container{display:grid;grid-template-columns:1.1fr 1fr;column-gap:40px;align-items:start}
+section#rut-tien-la-gi>.container>*{grid-column:1/-1}
+section#rut-tien-la-gi>.container>.eyebrow{justify-self:start}
+section#rut-tien-la-gi>.container>img{grid-column:1;margin:8px 0 0!important}
+section#rut-tien-la-gi>.container>.tlist{grid-column:2;margin-top:8px}
+section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:start;column-gap:16px}
+.scam{max-width:1160px!important}
+}
+/* Trang con: thẻ "làm ngay" đi theo khi cuộn ở cột phải, lấp chỗ trống dưới menu */
+.side-go{display:none}
+@media(min-width:901px){
+.side{align-self:stretch!important;align-content:start}
+.side-go{display:block;position:sticky;top:84px;background:#0b1f44;color:#dbe4f5;border-radius:18px;padding:20px 20px 18px;box-shadow:0 10px 30px rgba(11,31,68,.18)}
+.side-go b{display:block;color:#fff;font-size:1.08rem;margin-bottom:10px}
+.side-go ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px;font-size:.92rem}
+.side-go li:before{content:"✓ ";color:#ffb15c;font-weight:800}
+.side-go .sg-btn{display:block;width:100%;border:0;border-radius:12px;background:#ff7a00;color:#fff;font:inherit;font-weight:700;padding:12px;cursor:pointer;text-align:center;text-decoration:none}
+.side-go .sg-btn+.sg-btn{margin-top:8px;background:transparent;border:1px solid rgba(255,255,255,.35)}
+}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 """
 
@@ -158,6 +186,8 @@ def hero_side(name):
     return '<aside class="hero-side" aria-label="Tóm tắt dịch vụ">' + first + steps + stats + safe + '</aside>'
 
 
+SIDE_GO = '<div class="side-go"><b>Thẻ sắp đến hạn?</b><ul><li>Báo phí trước, đồng ý mới làm</li><li>Tận nơi khắp Đà Nẵng, 20–30 phút</li><li>7h30–21h tất cả các ngày</li></ul><button type="button" class="sg-btn" onclick="var c=document.querySelector(\'#ttdc .c-btn\');if(c)c.click()">💬 Chat báo phí ngay</button><a class="sg-btn" href="#lead1">Để lại số điện thoại</a></div>'
+
 CHAT = open(os.path.join(HERE, "chatbox.js"), encoding="utf-8").read()
 
 
@@ -177,6 +207,7 @@ def main():
     srcs.append((os.path.join(HERE, "lp-extra", "old-home.html"), "old-home.html"))
     for path, name in srcs:
         s = set_seo(convert(open(path, encoding="utf-8").read()), name)
+        s = s.replace("</aside>", SIDE_GO + "</aside>", 1) if '<aside class="side"' in s else s
         s = re.sub(r'(<section class="phero">\s*<div class="container">)', lambda m: m.group(1) + hero_side(name), s, count=1)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         print(name, len(s) // 1024, "KB")

@@ -434,6 +434,34 @@ html{scroll-padding-top:84px}
 .hero-side .hs-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 6px;text-align:center;font-size:.8rem;color:#c9d4ec}
 .hero-side .hs-stats b{display:block;color:#ffb15c;font-size:1.15rem}
 .hero-side .hs-safe{font-size:.88rem;color:#c9d4ec;margin:0}
+/* Máy tính: chia 2 cột, không để 1 cột hẹp giữa trang */
+@media(min-width:1100px){
+section#thong-tin-nhanh>.container,section#bang-phi>.container,section#rut-tien-la-gi>.container{max-width:1160px!important}
+section#thong-tin-nhanh .tlist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+section#thong-tin-nhanh .tlist li{margin:0}
+section#bang-phi>.container{display:grid;grid-template-columns:1.25fr 1fr;column-gap:40px;align-items:center}
+section#bang-phi>.container>.center:first-child{grid-column:1;grid-row:1/span 2}
+section#bang-phi>.container>div:nth-child(2){grid-column:2;grid-row:1;align-self:end}
+section#bang-phi>.container>.center:last-child{grid-column:2;grid-row:2;align-self:start;text-align:left}
+section#rut-tien-la-gi>.container{display:grid;grid-template-columns:1.1fr 1fr;column-gap:40px;align-items:start}
+section#rut-tien-la-gi>.container>*{grid-column:1/-1}
+section#rut-tien-la-gi>.container>.eyebrow{justify-self:start}
+section#rut-tien-la-gi>.container>img{grid-column:1;margin:8px 0 0!important}
+section#rut-tien-la-gi>.container>.tlist{grid-column:2;margin-top:8px}
+section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:start;column-gap:16px}
+.scam{max-width:1160px!important}
+}
+/* Trang con: thẻ "làm ngay" đi theo khi cuộn ở cột phải, lấp chỗ trống dưới menu */
+.side-go{display:none}
+@media(min-width:901px){
+.side{align-self:stretch!important;align-content:start}
+.side-go{display:block;position:sticky;top:84px;background:#0b1f44;color:#dbe4f5;border-radius:18px;padding:20px 20px 18px;box-shadow:0 10px 30px rgba(11,31,68,.18)}
+.side-go b{display:block;color:#fff;font-size:1.08rem;margin-bottom:10px}
+.side-go ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px;font-size:.92rem}
+.side-go li:before{content:"✓ ";color:#ffb15c;font-weight:800}
+.side-go .sg-btn{display:block;width:100%;border:0;border-radius:12px;background:#ff7a00;color:#fff;font:inherit;font-weight:700;padding:12px;cursor:pointer;text-align:center;text-decoration:none}
+.side-go .sg-btn+.sg-btn{margin-top:8px;background:transparent;border:1px solid rgba(255,255,255,.35)}
+}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://www.the-tin-dung-da-nang.com/"}, {"@type": "ListItem", "position": 2, "name": "Rút tiền ví trả sau", "item": "https://www.the-tin-dung-da-nang.com/rut-tien-vi-tra-sau-da-nang"}]}</script>
@@ -515,7 +543,7 @@ html{scroll-padding-top:84px}
   <aside class="side">
   <div class="side-card" style="padding:0;border:0;box-shadow:none"><form class="qform lead-form" id="lead2"><h3>Để lại số – nhận báo phí ngay</h3><p class="sub">⏱ Chỉ 15 giây · Không cần số thẻ · Gọi lại 1 lần duy nhất để báo phí</p><div class="lf-row"><div><label for="ten2">Tên của bạn</label><input id="ten2" name="name" type="text" placeholder="VD: Anh Nam"></div><div><label for="sdt2">Số điện thoại</label><input id="sdt2" name="phone" type="tel" placeholder="09xx xxx xxx"></div></div><div class="lf-row"><div><label for="nc2">Bạn cần</label><select id="nc2" name="dich_vu"><option value="" disabled selected>Chọn nhu cầu</option><option>Rút tiền thẻ tín dụng</option><option>Đáo hạn thẻ tín dụng</option><option>Rút tiền ví trả sau</option><option>Tư vấn khác</option></select></div><div><label for="st2">Số tiền cần</label><input id="st2" name="ghi_chu" type="text" inputmode="decimal" placeholder="VD: 20 triệu"></div></div><button type="submit" class="btn btn-zalo">Nhận báo phí miễn phí →</button><p class="lf-note">🔒 Thông tin chỉ dùng để gọi báo phí, không chia sẻ cho bên thứ ba.</p></form></div>
   <div class="side-links"><b>Xem thêm</b><ul><li><a href="https://www.the-tin-dung-da-nang.com/dao-han-the-tin-dung-da-nang">› Đáo Hạn Thẻ Tín Dụng Đà Nẵng – Nhanh 15 Phút, Phí Từ 1,9%</a></li><li><a href="https://www.the-tin-dung-da-nang.com/rut-tien-the-tin-dung-da-nang">› Rút Tiền Thẻ Tín Dụng Đà Nẵng – Phí Thấp, Nhận Tiền Trong 15 Phút</a></li><li><a href="https://www.the-tin-dung-da-nang.com/bang-phi">› Bảng Phí Đáo Hạn & Rút Tiền Thẻ Tín Dụng Đà Nẵng 2026</a></li><li><a href="https://www.the-tin-dung-da-nang.com/gioi-thieu">› Giới Thiệu & Liên Hệ – Dịch Vụ Thẻ Tín Dụng Đà Nẵng</a></li><li><a href="https://www.the-tin-dung-da-nang.com/kien-thuc">› Kiến Thức Thẻ Tín Dụng – Dùng Thẻ Thông Minh, Không Lo Phí Phạt</a></li><li><a href="https://www.the-tin-dung-da-nang.com/dao-han-the-tin-dung-la-gi">› Đáo Hạn Thẻ Tín Dụng Là Gì? Có Nên Đáo Hạn Không?</a></li></ul></div>
-</aside>
+<div class="side-go"><b>Thẻ sắp đến hạn?</b><ul><li>Báo phí trước, đồng ý mới làm</li><li>Tận nơi khắp Đà Nẵng, 20–30 phút</li><li>7h30–21h tất cả các ngày</li></ul><button type="button" class="sg-btn" onclick="var c=document.querySelector('#ttdc .c-btn');if(c)c.click()">💬 Chat báo phí ngay</button><a class="sg-btn" href="#lead1">Để lại số điện thoại</a></div></aside>
 </div>
 <section class="final" style="padding:48px 0"><div class="container"><h2 style="color:#fff;margin-top:0">Đừng để thẻ trễ hạn</h2><p>Để lại số – chúng tôi gọi lại báo phí trong 5 phút. Tư vấn miễn phí, không ràng buộc.</p><form class="qform lead-form" id="lead5"><h3>Nhận báo phí miễn phí</h3><p class="sub">⏱ Chỉ 15 giây · Không cần số thẻ · Gọi lại 1 lần duy nhất để báo phí</p><div class="lf-row"><div><label for="ten5">Tên của bạn</label><input id="ten5" name="name" type="text" placeholder="VD: Anh Nam"></div><div><label for="sdt5">Số điện thoại</label><input id="sdt5" name="phone" type="tel" placeholder="09xx xxx xxx"></div></div><div class="lf-row"><div><label for="nc5">Bạn cần</label><select id="nc5" name="dich_vu"><option value="" disabled selected>Chọn nhu cầu</option><option>Rút tiền thẻ tín dụng</option><option>Đáo hạn thẻ tín dụng</option><option>Rút tiền ví trả sau</option><option>Tư vấn khác</option></select></div><div><label for="st5">Số tiền cần</label><input id="st5" name="ghi_chu" type="text" inputmode="decimal" placeholder="VD: 20 triệu"></div></div><button type="submit" class="btn btn-zalo">Nhận báo phí miễn phí →</button><p class="lf-note">🔒 Thông tin chỉ dùng để gọi báo phí, không chia sẻ cho bên thứ ba.</p></form></div></section>
 </main>
