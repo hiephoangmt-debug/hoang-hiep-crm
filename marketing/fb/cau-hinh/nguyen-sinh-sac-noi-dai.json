@@ -1,0 +1,85 @@
+{
+ "tag": "HẠ TẦNG · LIÊN CHIỂU",
+ "title": "CASAMIA BALANCA",
+ "sub": "Nối Nguyễn Tất Thành tới Hoàng Văn Thái",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "9.400+ tỷ",
+   "tổng mức sơ bộ"
+  ],
+  [
+   "60 m",
+   "nền đường"
+  ],
+  [
+   "2,5 km",
+   "chiều dài"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Báo Đà Nẵng · Ảnh tư liệu Đà Nẵng",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "HĐND thẩm tra 2/12",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "NGUYỄN SINH SẮC",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "nối dài, trục Đông – Tây",
+     "script"
+    ]
+   ],
+   "dx": 120
+  }
+ ]
+}
