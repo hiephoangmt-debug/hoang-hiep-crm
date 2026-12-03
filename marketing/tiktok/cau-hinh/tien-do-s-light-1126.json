@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Sun NeO City Hòa Xuân",
+  "2",
+  "cẩu tháp đã dựng"
+ ],
+ "question": "S-Light Tower xây tới đâu?",
+ "hook_bg": "/tmp/scratch/sl1.jpg",
+ "data_title": [
+  "S-Light Tower",
+  "TIẾN ĐỘ 11/2026"
+ ],
+ "rows": [
+  [
+   "6/2026",
+   "Ra mắt dự án",
+   "Sun Property"
+  ],
+  [
+   "11/2026",
+   "Thi công phần ngầm",
+   "Hai tháp, giằng chống thép"
+  ],
+  [
+   "2",
+   "Cẩu tháp",
+   "Đã dựng giữa công trường"
+  ],
+  [
+   "3 hầm",
+   "22 tầng nổi",
+   "2 tháp SL1, SL2"
+  ],
+  [
+   "30/6/2028",
+   "Nhận nhà dự kiến",
+   "Khi thanh toán từ 70%"
+  ]
+ ],
+ "note": "Ảnh flycam thực tế 11/2026; mốc theo CSBH 01/SL.",
+ "photo": "/tmp/scratch/sl2.jpg",
+ "photo_caption": "Công trường S-Light ven sông Hàn",
+ "cta": "Tiến độ: Zalo 0904 567 009"
+}

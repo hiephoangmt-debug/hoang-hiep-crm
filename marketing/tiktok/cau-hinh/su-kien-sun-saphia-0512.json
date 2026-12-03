@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Thứ Bảy 05/12/2026",
+  "08:30",
+  "tại Royal Lotus"
+ ],
+ "question": "Sự kiện Sun Saphia có gì?",
+ "hook_bg": "/tmp/scratch/saphia.jpg",
+ "data_title": [
+  "Sun Saphia",
+  "SỰ KIỆN 05/12"
+ ],
+ "rows": [
+  [
+   "08:30",
+   "Thứ Bảy 05/12/2026",
+   "Royal Lotus Đà Nẵng"
+  ],
+  [
+   "Tùng Dương",
+   "Ca sĩ khách mời",
+   "Thăng hoa cùng âm nhạc"
+  ],
+  [
+   "8",
+   "Phần quà quay số",
+   "Cho khách tham dự"
+  ],
+  [
+   "75 inch",
+   "Giải Nhất",
+   "Smart Tivi 4K"
+  ],
+  [
+   "782",
+   "Căn, tòa 30 tầng",
+   "Giới thiệu tại sự kiện"
+  ]
+ ],
+ "note": "Theo thư mời sự kiện của chủ đầu tư.",
+ "photo": "/tmp/scratch/saphia2.jpg",
+ "photo_caption": "Sun Saphia Residence – phối cảnh",
+ "cta": "Giữ chỗ: Zalo 0904 567 009"
+}
