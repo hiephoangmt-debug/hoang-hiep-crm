@@ -309,9 +309,25 @@
 | 03/12/2026 | Casamia (blogId 8074284) | 19:30 | Tham quan đầu tháng 12 – thẻ nền xanh (ảnh sự kiện tài liệu) + 3 ảnh (sự kiện khách hàng, hoàng hôn sông Cổ Cò, yoga) | /du-an/casamia-balanca-hoi-an/ |
 | 03/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tham quan Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 03/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tham quan Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
-| CHỜ | Sun | 04/12 | (bài web 03/12 09:30) Vay mua Cora Tower – vay 70%, HTLS 24 tháng | vay-mua-cora-tower-ho-tro-lai-suat (chờ) |
-| CHỜ | Sun | 04/12 | (bài web 03/12 11:30) Khách Hàn Quốc thuê Sun Saphia | khach-han-quoc-thue-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 04/12 | (bài web 03/12 16:30) Lướt sóng gần Sun Saphia | luot-song-gan-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 04/12 | (bài web 03/12 18:30) Bảo lãnh ngân hàng Sun Saphia | bao-lanh-ngan-hang-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 04/12 | (bài web 03/12 19:30) Bàn giao thô Symphony 5 | ban-giao-tho-symphony-5-hoan-thien (chờ) |
+| BỎ QUA (quá 3 ngày) | Sun | 06/12 | (bài web 03/12 09:30) Vay mua Cora Tower – vay 70%, HTLS 24 tháng | vay-mua-cora-tower-ho-tro-lai-suat |
+| BỎ QUA (quá 3 ngày) | Sun | 06/12 | (bài web 03/12 11:30) Khách Hàn Quốc thuê Sun Saphia | khach-han-quoc-thue-sun-saphia-residence |
+| BỎ QUA (quá 3 ngày) | Sun | 06/12 | (bài web 03/12 16:30) Lướt sóng gần Sun Saphia | luot-song-gan-sun-saphia-residence |
+| BỎ QUA (quá 3 ngày) | Sun | 06/12 | (bài web 03/12 18:30) Bảo lãnh ngân hàng Sun Saphia | bao-lanh-ngan-hang-sun-saphia-residence |
 | 03/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Đường Nguyễn Sinh Sắc nối dài hơn 9.400 tỷ – HĐND thẩm tra (thẻ nền xanh tự làm – thẻ web tràn chữ; 1 link bình luận, không tin phụ) | /duong-nguyen-sinh-sac-noi-dai/ |
+| 06/12/2026 | Hoàng Hiệp | 14:00 (lượt 11:00 chạy trễ) | TỔNG HỢP: Giá căn hộ Peninsula Private (+2 tin nhắc trong bài: bàn giao Peninsula Private, bàn giao The Legend) – thẻ -fb của web; 1 link bình luận | /gia-can-ho-peninsula-private/ /ban-giao-peninsula-private-noi-that/ /ban-giao-can-ho-the-legend-tieu-chuan/ |
+| 06/12/2026 | Sun | 19:00 | (bài web 05/12) Vay mua Symphony 5 – CSBH 02/S5 (1 ảnh – thẻ -fb của web); bình luận kèm bàn giao thô Symphony 5 | /vay-mua-symphony-5-ho-tro-lai-suat/ /ban-giao-tho-symphony-5-hoan-thien/ |
+| 06/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Vay mua Symphony 5 – bản ngắn, 1 ảnh | /vay-mua-symphony-5-ho-tro-lai-suat/ |
+| 06/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Vay mua Symphony 5 – BỘ 3 ẢNH | /vay-mua-symphony-5-ho-tro-lai-suat/ |
+| 06/12/2026 | Casamia (blogId 8074284) | 19:30 | Tiện ích 5 công viên Casamia – thẻ nền xanh (hồ bơi vườn dừa) + 3 ảnh (biệt thự hồ bơi ven sông, sân pickleball, tập ven hồ) | /tien-ich-casamia-balanca-5-cong-vien/ |
+| 06/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tiện ích Casamia – bản ngắn, 2 ảnh | /tien-ich-casamia-balanca-5-cong-vien/ |
+| 06/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiện ích Casamia – BỘ 3 ẢNH | /tien-ich-casamia-balanca-5-cong-vien/ |
+| BỎ LỠ | Tất cả | 03/12 17:00 – 06/12 09:30 | Phiên làm việc bị gián đoạn, không hẹn được bài (không đăng lùi ngày) | – |
+| CHỜ | Sun | 07/12 | (bài web 04/12 09:30) Căn studio Cora Tower 32 m² | can-studio-cora-tower-32-m2 (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 04/12 16:30) Sun Saphia tháng 12 | sun-saphia-residence-thang-12 (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 04/12 11:30) Làng đá Non Nước gần Sun Saphia | lang-da-non-nuoc-gan-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 04/12 18:30) Chuyên gia nước ngoài thuê Sun Saphia | chuyen-gia-nuoc-ngoai-thue-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 05/12 11:30) Việt kiều mua Sun Saphia | viet-kieu-mua-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 05/12 16:30) Nuôi thú cưng ở Sun Saphia | nuoi-thu-cung-o-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 05/12 18:30) Mua nhà lần đầu ở Sun Saphia | mua-nha-lan-dau-o-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 07/12 | (bài web 06/12 11:30) Chèo SUP gần Sun Saphia | cheo-sup-gan-sun-saphia-residence (chờ) |
+| CHỜ | Hoàng Hiệp | 06/12 17:00 | (bài web 03/12 15:30) Vay mua The Legend – lãi suất 0% 24 tháng | vay-mua-the-legend-da-nang-lai-suat-0 (chờ) |
