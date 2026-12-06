@@ -330,4 +330,7 @@
 | CHỜ | Sun | 07/12 | (bài web 05/12 16:30) Nuôi thú cưng ở Sun Saphia | nuoi-thu-cung-o-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 07/12 | (bài web 05/12 18:30) Mua nhà lần đầu ở Sun Saphia | mua-nha-lan-dau-o-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 07/12 | (bài web 06/12 11:30) Chèo SUP gần Sun Saphia | cheo-sup-gan-sun-saphia-residence (chờ) |
-| CHỜ | Hoàng Hiệp | 06/12 17:00 | (bài web 03/12 15:30) Vay mua The Legend – lãi suất 0% 24 tháng | vay-mua-the-legend-da-nang-lai-suat-0 (chờ) |
+| 06/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Vay mua The Legend – lãi 0% 24 tháng (thẻ -fb của web; KHÔNG link, không tin phụ) | /vay-mua-the-legend-da-nang-lai-suat-0/ |
+| 06/12/2026 | Casamia (blogId 8074284) | 14:20 | Video Đạt Phương là ai? (anh Hiệp yêu cầu, video thường ~3:40) | https://facebook.com/122138031734983194/posts/1671868481303279 |
+| 06/12/2026 | Threads (@hiephoangmt, brand Sun) | 14:25 | Video Đạt Phương là ai? | https://www.threads.com/@hiephoangmt/post/DgmUCMDT2iG |
+| 06/12/2026 | YouTube (brand Sun) | 14:30 | Video Đạt Phương là ai? (khai báo AI) | https://www.youtube.com/watch?v=iEDwJGl6eBo |
