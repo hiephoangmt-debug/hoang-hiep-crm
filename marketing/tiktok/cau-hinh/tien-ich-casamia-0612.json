@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Ra khỏi nhà",
+  "LÀ CÔNG VIÊN",
+  "ở Hội An"
+ ],
+ "question": "Tiện ích Casamia Balanca có gì?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-ho-boi-vuon-dua.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "TIỆN ÍCH"
+ ],
+ "rows": [
+  [
+   "5",
+   "Công viên chủ đề",
+   "Wellness, Sport, Grand Central, Floral, Nipa"
+  ],
+  [
+   "Olympic",
+   "Bể bơi tiêu chuẩn",
+   "Trong Grand Central Park"
+  ],
+  [
+   "31,1 ha",
+   "Tổng diện tích",
+   "363 sản phẩm thấp tầng"
+  ],
+  [
+   "Bến",
+   "Du thuyền, cầu cảng",
+   "Ra sông Cổ Cò"
+  ],
+  [
+   "5*",
+   "Khách sạn",
+   "Sky bar, hội nghị"
+  ]
+ ],
+ "note": "Theo tài liệu chủ đầu tư Đạt Phương",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-biet-thu-ho-boi-ven-song.jpg",
+ "photo_caption": "Phối cảnh Casamia Balanca",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

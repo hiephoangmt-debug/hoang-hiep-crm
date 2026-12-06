@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Vay 70%",
+  "CHỈ CẦN 15%",
+  "vốn lúc đầu?"
+ ],
+ "question": "Vay mua Symphony 5 theo CSBH 02/S5 thế nào?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/sun-symphony-5-pc-11-hoang-hon.jpg",
+ "data_title": [
+  "Sun Symphony 5",
+  "VAY MUA"
+ ],
+ "rows": [
+  [
+   "70%",
+   "Vay tối đa",
+   "Ngân hàng chủ đầu tư chỉ định"
+  ],
+  [
+   "30 tháng",
+   "Hỗ trợ lãi suất tối đa",
+   "Không muộn hơn 31/03/2029"
+  ],
+  [
+   "15%",
+   "Vốn tự có lúc đầu",
+   "Thêm 10% ngày 130, 5% khi bàn giao"
+  ],
+  [
+   "5%",
+   "Chiết khấu nếu không vay",
+   "Giãn tiến độ đến 50 tháng"
+  ],
+  [
+   "2,5 tỷ",
+   "Studio chỉ từ khoảng",
+   "Giỏ hàng 11/2026"
+  ]
+ ],
+ "note": "Theo CSBH 02/S5 · căn hộ trên đất TMDV · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/sun-symphony-5-pc-06-ban-cong-tang-10-song-han.jpg",
+ "photo_caption": "Phối cảnh Sun Symphony 5",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
