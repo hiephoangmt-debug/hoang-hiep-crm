@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.437**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.438**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.438 (giao diện 2.16.72)
+
+- Capital Square Đà Nẵng cập nhật 12/2026: 2 phân khu Capital State (CĐT Công ty TNHH Mega Assets) và Square District (CĐT Công ty TNHH SIH); địa chỉ phường An Hải (Trần Hưng Đạo – Ngô Quyền – Nguyễn Công Trứ); khu đất 61.368 m², mật độ xây dựng 49%; 14 tòa căn hộ 24 – 29 tầng + 1 tòa TMDV 7 tầng, 2 tầng hầm liên thông khoảng 118.000 m²; hơn 88 tiện ích (hồ bơi 1.800 m²); sở hữu lâu dài / 50 năm cho người nước ngoài; thêm tour 360 Kuula.
+- Khu Sale – Tài liệu: thêm 11 link nội bộ Capital Square (chính sách bán hàng, bảng hàng, mẫu hợp đồng, quy trình book ký, danh mục bàn giao, Q&A, mặt bằng tầng, marketing, tour 360, video, link tổng thể) – chỉ người đăng nhập Khu Sale xem được.
 
 ## Có gì mới – 2.20.437 (giao diện 2.16.72)
 
