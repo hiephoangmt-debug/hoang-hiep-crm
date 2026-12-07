@@ -855,6 +855,17 @@ function huyKhachThu_(k) {
   return ten;
 }
 /* Quản lý dừng chia khách thật (vd. khách đã mua): đóng khách, báo sale đang giữ, KHÔNG trả lượt */
+/* Lý do đóng là spam / số rác? */
+function laSpam_(t) { return /spam|sai s[ốo]|nhầm s[ốo]|s[ốo] (ảo|rác|sai|không có thật|không tồn tại|ko tồn tại|k tồn tại)|thuê bao|không liên lạc được|fake|data rác|khách ảo|ảo$/i.test(String(t || '')); }
+/* Trả lượt vòng khách mới cho sale giữ khách k (khách FourS/Saphia nhánh 1). Trả về số vòng đã trả, '' nếu không trả */
+function traVongKhach_(k) {
+  if (laKhac_(k) || Number(k.nhanh || 1) >= 2 || !k.nguoi_giu) return '';
+  var vg = layVong_('VONG_MOI', salesDangLam_()), i = vg.da.indexOf(String(k.nguoi_giu));
+  if (i < 0) return '';
+  vg.da.splice(i, 1); P().setProperty('VONG_MOI', JSON.stringify(vg));
+  log_('hệ thống', 'trả lượt vòng', k.id, k.ten_sale + ' · vòng ' + vg.so + ' · khách spam');
+  return String(vg.so);
+}
 function dongKhachQL_(k, lyDo) {
   if (k.trang_thai === 'dong') return 'Khách ' + esc(k.id) + ' đã đóng rồi' + (k.ly_do_dong ? ' (' + esc(k.ly_do_dong) + ')' : '') + '.';
   lyDo = String(lyDo || '').trim() || 'Quản lý dừng chia';
@@ -1181,7 +1192,7 @@ function lenh_(m) {
       P().deleteProperty('LYDO_' + chat);
       kd.ly_do_dong = t.slice(0, 300); themGhiChu_(kd, kd.ten_sale, 'Lý do không tiềm năng: ' + kd.ly_do_dong); kd.trang_thai = 'cho_duyet_dong'; kd.luc_bao_cao = nowD(); save_('Khach', T_KHACH, kd); log_(kd.ten_sale, 'xin đóng khách', kd.id, kd.ly_do_dong);
       gui_(chat, '📝 Đã gửi lý do, chờ quản lý duyệt đóng khách ' + esc(kd.id) + '.');
-      baoQL_('🚫 <b>' + esc(kd.ten_sale) + '</b> xin đóng khách ' + esc(kd.id) + ' (' + esc(che(kd.sdt)) + ').\nLý do: ' + esc(kd.ly_do_dong), [[{text: '✅ Đồng ý đóng', callback_data: 'dd:' + kd.id}, {text: '🔁 Chia lại', callback_data: 'cl:' + kd.id}]]);
+      baoQL_('🚫 <b>' + esc(kd.ten_sale) + '</b> xin đóng khách ' + esc(kd.id) + ' (' + esc(che(kd.sdt)) + ').\nLý do: ' + esc(kd.ly_do_dong), [[{text: '✅ Đồng ý đóng', callback_data: 'dd:' + kd.id}, {text: '🔁 Chia lại', callback_data: 'cl:' + kd.id}], [{text: '🗑 Spam – đóng & trả lượt vòng', callback_data: 'ds:' + kd.id}]]);
       return;
     }
     P().deleteProperty('LYDO_' + chat);
@@ -1248,13 +1259,16 @@ function bam_(q) {
     sua_(q.message.chat.id, q.message.message_id, themKhachTay_(dongThem, c.nhom === 'khac' ? 'khac' : ''));
     return tl('Đã chia');
   }
-  if (parts[0] === 'dd') {
+  if (parts[0] === 'dd' || parts[0] === 'ds') {
     if (chat !== String(quanLy_())) return tl('Chỉ quản lý');
     var kdd = timKhach_(parts[1]); if (!kdd || kdd.trang_thai !== 'cho_duyet_dong') return tl('Không còn chờ duyệt');
     kdd.trang_thai = 'dong'; save_('Khach', T_KHACH, kdd); log_('quản lý', 'duyệt đóng khách', kdd.id, kdd.ly_do_dong);
-    sua_(kdd.nguoi_giu, kdd.msg_id, tinKhach_(kdd, true) + '\n\n🚫 Đã đóng khách (quản lý duyệt). Lý do: ' + esc(kdd.ly_do_dong));
-    sua_(q.message.chat.id, q.message.message_id, '✅ Đã đóng khách ' + esc(kdd.id) + ' của ' + esc(kdd.ten_sale) + '. Lý do: ' + esc(kdd.ly_do_dong));
-    return tl('Đã đóng');
+    /* Khách spam / số rác: tự trả lượt vòng cho sale (nút Spam, hoặc lý do có chữ spam, sai số, số ảo…) */
+    var spam = parts[0] === 'ds' || laSpam_(kdd.ly_do_dong), tra = spam ? traVongKhach_(kdd) : '';
+    var dongTra = spam ? (tra ? '\n↩️ Khách spam: đã trả lượt vòng ' + tra + ' cho ' + esc(kdd.ten_sale) + ', bạn được nhận thêm 1 khách.' : '\n(Khách spam nhưng vòng đã sang mới, không trả lượt.)') : '';
+    sua_(kdd.nguoi_giu, kdd.msg_id, tinKhach_(kdd, true) + '\n\n🚫 Đã đóng khách (quản lý duyệt). Lý do: ' + esc(kdd.ly_do_dong) + dongTra);
+    sua_(q.message.chat.id, q.message.message_id, '✅ Đã đóng khách ' + esc(kdd.id) + ' của ' + esc(kdd.ten_sale) + '. Lý do: ' + esc(kdd.ly_do_dong) + dongTra);
+    return tl(tra ? 'Đã đóng, trả lượt vòng' : 'Đã đóng');
   }
   if (parts[0] === 'gt') {
     if (chat !== String(quanLy_())) return tl('Chỉ quản lý');
@@ -1290,7 +1304,7 @@ function bam_(q) {
     if (code === 'khong') {
       k.trang_thai = 'cho_ly_do'; save_('Khach', T_KHACH, k); log_(k.ten_sale, 'báo cáo', k.id, BC[code]);
       P().setProperty('LYDO_' + chat, k.id);
-      sua_(chat, k.msg_id, tinKhach_(k, true) + '\n\n✍️ Gõ <b>1 dòng lý do</b> khách không tiềm năng (ví dụ: không có nhu cầu, chỉ tham khảo, tài chính chưa phù hợp, đã mua dự án khác, sai số, môi giới…). Quản lý duyệt mới đóng hẳn.');
+      sua_(chat, k.msg_id, tinKhach_(k, true) + '\n\n✍️ Gõ <b>1 dòng lý do</b> khách không tiềm năng (ví dụ: không có nhu cầu, chỉ tham khảo, tài chính chưa phù hợp, đã mua dự án khác, sai số, spam, môi giới…). Quản lý duyệt mới đóng hẳn. Khách spam / sai số được trả lượt vòng.');
       return tl('Gõ lý do giúp nhé');
     }
     if (code === 'cd') k.trang_thai = 'chot';
