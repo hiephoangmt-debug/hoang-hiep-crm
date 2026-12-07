@@ -4431,3 +4431,364 @@ HTML
 
 	return $posts;
 }
+
+/* =========================================================================
+ * Shophouse / shop khối đế theo từng dự án (anh Hiệp 07/12/2026: "Thêm các bài về khối đế").
+ * Số liệu lấy từ dữ liệu dự án trên web (giỏ hàng, chính sách, bản vẽ chủ đầu tư, báo chí); không mã căn,
+ * không đăng nguyên bảng giá, giá ghi "khoảng / chỉ từ / tham khảo".
+ * ========================================================================= */
+add_filter( 'hh_news_posts', 'hh_posts_shop_khoi_de_du_an' );
+function hh_posts_shop_khoi_de_du_an( $posts ) {
+	$tong   = '/shop-khoi-de-da-nang-co-nen-dau-tu/';
+	$dantri = 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm';
+	$cta    = '<p>Nhận mặt bằng, danh sách shop còn trống và chính sách mới nhất: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>';
+	$hoi    = '<ul>
+<li><strong>Thời hạn sở hữu shop:</strong> sở hữu lâu dài hay có thời hạn – ghi rõ trong hợp đồng mua bán và giấy chứng nhận.</li>
+<li><strong>Ngành nghề được kinh doanh:</strong> có hạn chế nhà hàng nấu nướng, karaoke, quán bar hay không; có được đặt biển hiệu ra mặt đường không.</li>
+<li><strong>Phí quản lý:</strong> đơn giá phí quản lý shop thường khác căn hộ; hỏi luôn phí điện nước kinh doanh, phí gửi xe cho khách.</li>
+<li><strong>Lối đi và giờ mở cửa:</strong> shop có cửa riêng ra mặt đường hay chỉ mở vào sảnh, khung giờ hoạt động theo nội quy tòa nhà.</li>
+<li><strong>Bàn giao:</strong> bàn giao thô hay hoàn thiện, đã có sẵn đường cấp thoát nước, hút mùi, điện 3 pha chưa.</li>
+</ul>';
+
+	/* ---------------- 11/12 14:00 – Shop khối đế Cora Tower ---------------- */
+	$posts[] = array(
+		'slug'     => 'shop-khoi-de-cora-tower',
+		'title'    => 'Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ',
+		'excerpt'  => 'Shop khối đế Cora Tower tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm Sun NeO City: giỏ hàng 5 shop tầng 1 tòa A2, diện tích, giá tham khảo, chính sách CSƯĐ 06, tiến độ thanh toán và những điều cần hỏi trước khi mua.',
+		'keyword'  => 'shop khối đế Cora Tower',
+		'keywords_extra' => array( 'shophouse Sun NeO City', 'shop tầng 1 Cora Tower', 'kinh doanh khối đế Hòa Xuân' ),
+		'project'  => 'cora-tower',
+		'schedule' => '2026-12-11 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Cora Tower', 'Shophouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/tin-tuc/chinh-sach-cora-tower-11-2026.jpg',
+		'image_alt' => 'Shop khối đế Cora Tower – tầng đế tòa tháp tại giao lộ Nguyễn Phước Lan – đường 29/3, Sun NeO City',
+		'content'  => <<<HTML
+<p><strong>Shop khối đế Cora Tower</strong> là dòng sản phẩm kinh doanh ở tầng 1 của hai tòa A1, A2, nằm đúng giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân). Giỏ hàng tháng 11/2026 có 5 shop tầng 1 tòa A2, diện tích thông thủy 43,8 – 87,3 m², giá khoảng 5,17 – 9,12 tỷ đã gồm VAT và phí bảo trì. Bài này tóm tắt thông số, chính sách và những câu cần hỏi trước khi xuống cọc. Thông tin chung của dự án xem tại trang <a href="/du-an/cora-tower/">Cora Tower</a>.</p>
+<!--hh-featured-->
+<h2>Shop khối đế Cora Tower nằm ở đâu?</h2>
+<p>Cora Tower gồm hai tòa A1, A2, mỗi tòa 616 căn hộ điển hình (28 căn mỗi tầng), dự kiến bàn giao 30/7/2027. Tầng đế mỗi tòa dành cho shop mặt đường. Vị trí giao lộ hai trục chính của Sun NeO City giúp shop nhận cả hai nguồn khách: cư dân trong hơn 1.200 căn hộ của hai tòa và người đi lại trên trục Nguyễn Phước Lan nối cầu Hòa Xuân với khu Nam Hòa Xuân.</p>
+<p>Sun Property đưa shop khối đế Cora Tower vào đợt mở bán penthouse – shophouse khối đế giới hạn từ tháng 8/2026, cùng với Spana Tower và S-Light Tower, theo <a href="{$dantri}">Dân trí</a>.</p>
+<!--hh-img:img/tin-tuc/gia-cora-tower-sun-neo-city.jpg|Shop khối đế Cora Tower nằm ở tầng đế hai tòa A1, A2 tại trung tâm Sun NeO City (phối cảnh chủ đầu tư)-->
+<h2>Giỏ hàng shop khối đế Cora Tower tháng 11/2026</h2>
+<table>
+<thead><tr><th>Diện tích thông thủy</th><th>Giá tham khảo (gồm VAT &amp; phí bảo trì)</th><th>Đơn giá quy đổi</th></tr></thead>
+<tbody>
+<tr><td>Khoảng 44 – 53 m²</td><td>Chỉ từ khoảng 5,17 tỷ</td><td>Khoảng 98 – 134 triệu/m²</td></tr>
+<tr><td>Khoảng 73 m²</td><td>Khoảng 8,0 tỷ</td><td>Khoảng 110 triệu/m²</td></tr>
+<tr><td>Khoảng 87 m²</td><td>Khoảng 9,1 tỷ</td><td>Khoảng 104 triệu/m²</td></tr>
+</tbody>
+</table>
+<p>Đơn giá chênh nhau khá nhiều giữa các shop vì mặt tiền, vị trí góc và chiều sâu khác nhau – shop nhỏ nhất không phải shop rẻ nhất. Giỏ hàng thay đổi theo từng đợt; số shop còn lại cần kiểm tra lại trước khi tư vấn.</p>
+<h2>Chính sách shop khối đế Cora Tower (CSƯĐ 06)</h2>
+<p>Theo chính sách ưu đãi CSƯĐ 06 áp dụng cho shop khối đế A1, A2 từ 17/8/2026:</p>
+<ul>
+<li>Early Bird 3% (có thời hạn – cần hỏi còn áp dụng không) và hỗ trợ nội thất kinh doanh 4%.</li>
+<li>Đặt cọc 300 triệu đồng mỗi shop.</li>
+<li>Tiến độ chuẩn: cọc → 15% → mỗi quý 10% đến 70% (nhận nhà dự kiến 31/10/2027) → 5% mỗi 4 tháng → 5% khi nhận sổ.</li>
+<li>Không vay ngân hàng được chiết khấu thêm theo chính sách tháng; mức thanh toán sớm thay đổi theo từng tháng.</li>
+</ul>
+<p>Chi tiết các mức chiết khấu căn hộ và shop xem bài <a href="/chinh-sach-ban-hang-cora-tower-thang-11-2026/">chính sách bán hàng Cora Tower tháng 11/2026</a>. Chính sách có hạn theo tháng, Hiệp luôn hỏi lại chủ đầu tư trước khi báo khách.</p>
+<h2>Ai nên mua shop khối đế Cora Tower?</h2>
+<p>Shop khối đế Cora Tower hợp hai nhóm khách. Nhóm thứ nhất là người muốn tự kinh doanh dịch vụ phục vụ cư dân: cà phê, cửa hàng tiện lợi, nhà thuốc, phòng khám nha khoa, tiệm giặt, salon. Hơn 1.200 hộ trong hai tòa là lượng khách ổn định ngay dưới chân nhà. Nhóm thứ hai là nhà đầu tư cho thuê dài hạn: khách thuê thường là chuỗi bán lẻ, F&amp;B, ngân hàng – nhưng dòng tiền chỉ ổn khi khu đô thị đông dân, nên cần tính giai đoạn trống mặt bằng 1 – 2 năm đầu sau bàn giao.</p>
+<h2>So với mua căn hộ Cora Tower</h2>
+<p>Cùng khoảng 5 – 6 tỷ, khách có thể mua căn 2PN hoặc một shop nhỏ. Căn hộ dễ cho thuê ở, thanh khoản rộng hơn; shop khối đế Cora Tower có giá thuê theo m² cao hơn nhưng phụ thuộc mật độ cư dân và mặt tiền. Hiệp thường khuyên khách chưa có kinh nghiệm cho thuê mặt bằng nên bắt đầu từ shop diện tích nhỏ, mặt tiền rộng, gần lối vào chính của tòa.</p>
+<h2>Câu cần hỏi chủ đầu tư trước khi đặt cọc</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Shop khối đế Cora Tower có lợi thế vị trí giao lộ trung tâm Sun NeO City và chính sách hỗ trợ nội thất kinh doanh, nhưng là sản phẩm dài hạn: tiền thuê chỉ thật sự ổn khi hai tòa và các dự án xung quanh đã có người ở. Muốn so với shop khối đế các dự án khác ở Đà Nẵng, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
+{$cta}
+<p class="src">Nguồn: giỏ hàng shop khối đế Cora Tower 11/2026; chính sách CSƯĐ 06 của chủ đầu tư (từ 17/8/2026); Dân trí 11/8/2026. Giá và chính sách tham khảo, chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shop khối đế Cora Tower: 5 shop từ 5,17 tỷ, 43 – 87 m²',
+			'desc'      => 'Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ (gồm VAT), cọc 300 triệu, CSƯĐ 06 hỗ trợ nội thất 4%.',
+			'points'    => array(
+				'Shop khối đế Cora Tower ở tầng đế tòa A1, A2, giao lộ Nguyễn Phước Lan – đường 29/3',
+				'Giỏ hàng 11/2026: 5 shop tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ (gồm VAT & phí bảo trì)',
+				'CSƯĐ 06: Early Bird 3%, hỗ trợ nội thất kinh doanh 4%, đặt cọc 300 triệu',
+				'Nhận nhà dự kiến 31/10/2027; nên tính 1 – 2 năm đầu để khu đô thị đông dân',
+			),
+			'faq'       => array(
+				array( 'Shop khối đế Cora Tower giá bao nhiêu?', 'Giỏ hàng 11/2026: khoảng 5,17 – 9,12 tỷ mỗi shop (gồm VAT và phí bảo trì), tương đương khoảng 98 – 134 triệu/m² tùy vị trí.' ),
+				array( 'Shop khối đế Cora Tower rộng bao nhiêu?', 'Các shop tầng 1 tòa A2 trong giỏ hàng 11/2026 có diện tích thông thủy 43,8 – 87,3 m².' ),
+				array( 'Đặt cọc shop khối đế Cora Tower bao nhiêu?', 'Theo CSƯĐ 06, đặt cọc 300 triệu đồng mỗi shop; tiến độ 15% rồi mỗi quý 10% đến 70% khi nhận nhà.' ),
+				array( 'Shop khối đế Cora Tower hợp kinh doanh gì?', 'Hợp dịch vụ phục vụ cư dân: cà phê, cửa hàng tiện lợi, nhà thuốc, phòng khám, giặt ủi, salon. Cần hỏi chủ đầu tư danh mục ngành nghề được phép.' ),
+			),
+		),
+		'sources'  => array( $dantri ),
+	);
+
+	/* ---------------- 11/12 20:30 – Shophouse khối đế Spana Tower ---------------- */
+	$posts[] = array(
+		'slug'     => 'shophouse-khoi-de-spana-tower',
+		'title'    => 'Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m, diện tích 46 – 148 m² chân cầu Hòa Xuân',
+		'excerpt'  => 'Shophouse khối đế Spana Tower nằm ở tầng 1 hai tòa S1, S2 chân cầu Hòa Xuân: mặt tiền, diện tích điển hình theo bản vẽ chủ đầu tư, tiện ích tầng 2, chính sách và những điều cần hỏi trước khi mua để kinh doanh hay cho thuê.',
+		'keyword'  => 'shophouse khối đế Spana Tower',
+		'keywords_extra' => array( 'shop tầng 1 Spana Tower', 'shophouse chân cầu Hòa Xuân', 'Spana Tower Sun NeO City' ),
+		'project'  => 'spana-tower',
+		'schedule' => '2026-12-11 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Spana Tower', 'Shophouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/spana-tower/spana-tower-hoang-hon-khoi-de-thuong-mai.jpg',
+		'image_alt' => 'Shophouse khối đế Spana Tower – dãy shop tầng 1 hai tòa S1, S2 chân cầu Hòa Xuân lúc hoàng hôn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Shophouse khối đế Spana Tower</strong> là dãy shop tầng 1 của hai tòa S1, S2 cao 22 tầng tại lô A1-3, A1-4 Sun NeO City, ngay chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan. Theo mặt bằng kích thước của chủ đầu tư, căn điển hình rộng khoảng 88 m² với mặt tiền khoảng 6,2 m; căn góc mặt tiền khoảng 7,5 m; diện tích cả dãy từ khoảng 46 m² đến gần 148 m². Thông tin chung của dự án xem tại trang <a href="/du-an/spana-tower/">Spana Tower</a>.</p>
+<!--hh-featured-->
+<h2>Shophouse khối đế Spana Tower có những loại nào?</h2>
+<p>Mỗi tòa S1, S2 bố trí khoảng 24 – 25 shop mặt đường, vỉa hè bao quanh khối đế. Từ bản vẽ kích thước tầng 1 của chủ đầu tư:</p>
+<table>
+<thead><tr><th>Loại shop</th><th>Mặt tiền</th><th>Diện tích</th></tr></thead>
+<tbody>
+<tr><td>Shop điển hình</td><td>Khoảng 6,2 m</td><td>Khoảng 88 m² (thông thủy khoảng 82,8 m²)</td></tr>
+<tr><td>Shop góc</td><td>Khoảng 7,5 m</td><td>Theo từng căn</td></tr>
+<tr><td>Dãy shop lớn tòa S1</td><td>Theo bản vẽ</td><td>Khoảng 120,7 m² (thông thủy khoảng 113,2 m²)</td></tr>
+<tr><td>Cả dãy</td><td>–</td><td>Từ khoảng 46 m² đến gần 148 m²</td></tr>
+</tbody>
+</table>
+<p>Tầng 2 phía trên là tiện ích nội khu: bể bơi, gym &amp; spa, co-working, cafe và khu trẻ em – lượng cư dân đi lên tầng tiện ích cũng đi ngang khu shop, giúp tăng lượt khách.</p>
+<!--hh-img:img/spana-tower/spana-tower-mat-bang-s1-tang-1-shophouse.jpg|Mặt bằng tầng 1 shophouse khối đế Spana Tower tòa S1 (bản vẽ chủ đầu tư, tham khảo)-->
+<h2>Vì sao vị trí shophouse khối đế Spana Tower đáng chú ý?</h2>
+<p>Hai tòa nằm hai bên đường dẫn cầu Hòa Xuân, nơi mọi luồng xe từ trung tâm Hải Châu đi Nam Hòa Xuân đều đi qua. Spana Tower có khoảng 1.237 – 1.281 căn hộ, dự án đủ điều kiện bán nhà hình thành trong tương lai từ 05/5/2026, có bảo lãnh ngân hàng, bàn giao dự kiến 30/6/2027. Shophouse khối đế Spana Tower vì vậy có hai nguồn khách: cư dân hai tòa và người đi đường qua cầu.</p>
+<p>Spana Tower nằm trong đợt mở bán penthouse – shophouse khối đế giới hạn của Sun Property từ tháng 8/2026, theo <a href="{$dantri}">Dân trí</a>.</p>
+<!--hh-img:img/spana-tower/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg|Shophouse khối đế Spana Tower ở chân hai tòa S1, S2 bên cầu Hòa Xuân, ven sông Cẩm Lệ (phối cảnh chủ đầu tư)-->
+<h2>Giá và chính sách</h2>
+<p>Giá shophouse khối đế Spana Tower từng căn: liên hệ – chủ đầu tư báo theo vị trí, mặt tiền và đợt mở bán. Chính sách chung của Spana Tower (CSƯĐ 03, từ 03/6/2026) có quà an cư 3% và chiết khấu thêm khi không vay ngân hàng; mức thanh toán sớm thay đổi theo tháng. Riêng dòng shop có thể có chính sách khác căn hộ – Hiệp sẽ gửi bản áp dụng cho shop khi khách quan tâm.</p>
+<h2>Ai nên mua shophouse khối đế Spana Tower?</h2>
+<ul>
+<li><strong>Người tự kinh doanh</strong> cần mặt tiền rộng 6 – 7,5 m: showroom nhỏ, cà phê, nhà hàng gia đình, phòng tập, văn phòng giao dịch.</li>
+<li><strong>Nhà đầu tư cho thuê</strong> muốn tài sản gắn với cầu Hòa Xuân – trục có lưu lượng đi lại lớn của phía Nam Đà Nẵng.</li>
+<li><strong>Khách mua kết hợp</strong>: mua căn hộ ở tầng trên và shop ở tầng 1 để vừa ở vừa kinh doanh.</li>
+</ul>
+<h2>So với căn hộ Spana Tower</h2>
+<p>Căn hộ Spana Tower dễ cho thuê ở và dễ bán lại hơn; shophouse khối đế Spana Tower cần vốn lớn hơn nhưng giá thuê mặt bằng thường tính theo mặt tiền và lưu lượng khách. Nếu mục tiêu là dòng tiền ổn định trong 1 – 2 năm đầu, căn hộ an toàn hơn; nếu mục tiêu là tài sản kinh doanh lâu dài ở cửa ngõ Nam Hòa Xuân, shop đáng cân nhắc.</p>
+<h2>Câu cần hỏi chủ đầu tư</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Shophouse khối đế Spana Tower có điểm mạnh hiếm: mặt tiền rộng và nằm đúng chân cầu. Điểm cần cân nhắc là chưa có giá công khai và khu vực còn đang hình thành dân cư. So sánh với shop khối đế Cora và các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a> và bài <a href="/cora-spana-s-light-sun-neo-city-nen-chon-toa-nao/">nên chọn tòa nào ở Sun NeO City</a>.</p>
+{$cta}
+<p class="src">Nguồn: mặt bằng kích thước shophouse tầng 1 tòa S1, S2 của chủ đầu tư (11/2026); dữ liệu dự án Spana Tower; Dân trí 11/8/2026. Thông số chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m',
+			'desc'      => 'Shophouse khối đế Spana Tower chân cầu Hòa Xuân: shop điển hình 88 m², mặt tiền 6,2 m, căn góc 7,5 m, diện tích 46 – 148 m²; vị trí, chính sách, lưu ý.',
+			'points'    => array(
+				'Shophouse khối đế Spana Tower: tầng 1 hai tòa S1, S2, khoảng 24 – 25 shop mỗi tòa',
+				'Shop điển hình khoảng 88 m², mặt tiền 6,2 m; căn góc mặt tiền 7,5 m; cả dãy 46 – 148 m²',
+				'Chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan; tầng 2 là tiện ích nội khu',
+				'Giá từng shop: liên hệ; bàn giao dự kiến 30/6/2027',
+			),
+			'faq'       => array(
+				array( 'Shophouse khối đế Spana Tower rộng bao nhiêu?', 'Theo bản vẽ chủ đầu tư: shop điển hình khoảng 88 m² (thông thủy 82,8 m²), cả dãy từ khoảng 46 m² đến gần 148 m².' ),
+				array( 'Mặt tiền shophouse khối đế Spana Tower bao nhiêu?', 'Căn điển hình mặt tiền khoảng 6,2 m, căn góc khoảng 7,5 m.' ),
+				array( 'Spana Tower có bao nhiêu shophouse?', 'Mỗi tòa S1, S2 có khoảng 24 – 25 shop mặt đường ở tầng 1.' ),
+				array( 'Giá shophouse khối đế Spana Tower?', 'Chủ đầu tư chưa công bố công khai; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng shop.' ),
+			),
+		),
+		'sources'  => array( $dantri ),
+	);
+
+	/* ---------------- 12/12 09:30 – Shophouse khối đế Capital Square ---------------- */
+	$posts[] = array(
+		'slug'     => 'shophouse-khoi-de-capital-square',
+		'title'    => 'Shophouse khối đế Capital Square: shop 3 tầng mặt Trần Hưng Đạo, phố đi bộ giữa 88+ tiện ích',
+		'excerpt'  => 'Shophouse khối đế Capital Square nằm ở tầng 1 – 3 các tòa căn hộ ven sông Hàn trên đường Trần Hưng Đạo: tòa C3 có 16 shop, phố đi bộ và quảng trường nội khu, quy mô 14 tòa căn hộ, ai nên mua và câu cần hỏi trước khi cọc.',
+		'keyword'  => 'shophouse khối đế Capital Square',
+		'keywords_extra' => array( 'shop Capital Square Đà Nẵng', 'shophouse Trần Hưng Đạo', 'phố đi bộ Capital Square' ),
+		'project'  => 'capital-square-da-nang',
+		'schedule' => '2026-12-12 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Capital Square', 'Shophouse', 'Sông Hàn' ),
+		'image'    => 'plugin:img/capital-square/capital-square-tien-ich-khoi-de-thuong-mai.jpg',
+		'image_alt' => 'Shophouse khối đế Capital Square – khối đế thương mại dọc tuyến phố nội khu (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Shophouse khối đế Capital Square</strong> là các shop ở tầng 1 – 3 của những tòa căn hộ thuộc đại đô thị Capital Square, mặt tiền đường Trần Hưng Đạo và phố đi bộ nội khu, phường An Hải, ven sông Hàn. Riêng tòa C3 có 16 shop khối đế tầng 1 – 3; cả dự án rộng 61.368 m² với 14 tòa căn hộ 24 – 29 tầng và một tòa thương mại dịch vụ 7 tầng. Thông tin chung xem tại trang <a href="/du-an/capital-square-da-nang/">Capital Square Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Shophouse khối đế Capital Square nằm ở đâu?</h2>
+<p>Capital Square chiếm khu đất ba mặt tiền Trần Hưng Đạo – Ngô Quyền – Nguyễn Công Trứ, gồm hai phân khu Capital State (chủ đầu tư Công ty TNHH Mega Assets) và Square District (chủ đầu tư Công ty TNHH SIH). Khối đế các tòa được thiết kế thành dãy shop nối với tuyến phố đi bộ trung tâm, quảng trường và sân khấu ngoài trời của dự án – nơi tập trung dòng người của hơn 3.000 căn hộ.</p>
+<!--hh-img:img/capital-square/capital-square-tien-ich-pho-di-bo-noi-khu.jpg|Shophouse khối đế Capital Square mở ra phố đi bộ nội khu (phối cảnh chủ đầu tư)-->
+<h2>Tòa C3: 16 shophouse tầng 1 – 3 mặt Trần Hưng Đạo</h2>
+<p>Theo phân tầng tòa C3, tầng 1 – 3 là 16 shophouse khối đế, tầng 4 là căn hộ sân vườn, tầng 5 – 25 là căn hộ, tầng 26 là penthouse. Shop C3 nằm hàng tòa đầu tiên nhìn sông Hàn, mặt đường Trần Hưng Đạo và phố đi bộ Park Boulevard, gần Con đường Ánh sáng và trung tâm thương mại liền kề. Chi tiết tòa xem bài <a href="/toa-c3-capital-square-phan-tang-chon-can/">phân tầng tòa C3 Capital Square</a>.</p>
+<p>Các tòa ra hàng đầu của phân khu Capital State (The King, The Queen) cũng có khối đế 3 tầng shophouse theo thông tin giới thiệu đợt mở bán đầu.</p>
+<!--hh-img:img/capital-square/capital-square-tien-ich-quang-truong-thuong-mai.jpg|Quảng trường thương mại khối đế Capital Square (phối cảnh chủ đầu tư)-->
+<h2>Tiện ích quanh shophouse khối đế Capital Square</h2>
+<ul>
+<li>Hơn 88 tiện ích nội khu (theo chủ đầu tư): tuyến phố đi bộ trung tâm, quảng trường, sân khấu ngoài trời, cổng vòm âm nhạc, sân thể thao, chòi nghỉ cảnh quan.</li>
+<li>Khu hồ bơi rộng 1.800 m² với 550 m² mặt nước, khu vui chơi trẻ em, phố ẩm thực ngoài trời.</li>
+<li>Hai tầng hầm liên thông rộng khoảng 118.000 m² – điểm cộng lớn cho shop cần chỗ đỗ xe cho khách.</li>
+</ul>
+<p>Pháp lý dự án: báo chí đưa tin các phân khu lần lượt đủ điều kiện mở bán căn hộ hình thành trong tương lai, ví dụ <a href="https://baodautu.vn/da-nang-khu-do-thi-capital-square-3-tiep-tuc-duoc-phep-mo-ban-250-can-ho-d605920.html">Báo Đầu tư</a> về Capital Square 3.</p>
+<h2>Giá shophouse khối đế Capital Square</h2>
+<p>Chủ đầu tư báo giá shop theo từng căn; Hiệp chưa có bảng giá shop công khai để đăng. Căn hộ cùng dự án đang chào bán theo từng tòa – xem bài <a href="/bang-gia-capital-square-da-nang-theo-toa/">bảng giá Capital Square theo tòa</a> để có mặt bằng giá chung. Shop tầng 1 thường có đơn giá cao hơn căn hộ vì gắn với mặt tiền kinh doanh.</p>
+<h2>Ai nên mua shophouse khối đế Capital Square?</h2>
+<p>Shophouse khối đế Capital Square hợp người kinh doanh nhắm vào cư dân trung tâm và khách du lịch dọc sông Hàn: nhà hàng, cà phê view sông, cửa hàng thời trang, spa, phòng khám, văn phòng đại diện. Shop 3 tầng cho phép tầng 1 bán hàng, tầng 2 – 3 làm kho, phòng tư vấn hoặc khu ngồi. Với nhà đầu tư cho thuê, vị trí trung tâm An Hải và lượng cư dân lớn là nền tảng, nhưng cần thời gian để các tòa bàn giao và lấp đầy.</p>
+<h2>Câu cần hỏi chủ đầu tư</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Shophouse khối đế Capital Square là một trong số ít sản phẩm shop mặt Trần Hưng Đạo có phố đi bộ nội khu đi kèm. Khách nên chọn shop theo luồng người: mặt đường lớn cho thương hiệu cần nhận diện, mặt phố đi bộ cho F&amp;B và dịch vụ. So sánh với shop khối đế dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
+{$cta}
+<p class="src">Nguồn: thông tin dự án Capital Square chủ đầu tư cập nhật 12/2026; phân tầng tòa C3; Báo Đầu tư. Thông số chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shophouse khối đế Capital Square: 16 shop tòa C3',
+			'desc'      => 'Shophouse khối đế Capital Square: shop tầng 1 – 3 mặt Trần Hưng Đạo và phố đi bộ, tòa C3 có 16 shop, dự án 61.368 m², 14 tòa, 88+ tiện ích. Lưu ý khi mua.',
+			'points'    => array(
+				'Shophouse khối đế Capital Square ở tầng 1 – 3 các tòa, mặt Trần Hưng Đạo và phố đi bộ nội khu',
+				'Tòa C3 có 16 shophouse tầng 1 – 3, hàng tòa đầu nhìn sông Hàn',
+				'Dự án 61.368 m², 14 tòa căn hộ, 1 tòa TMDV 7 tầng, 2 tầng hầm khoảng 118.000 m²',
+				'Giá shop theo từng căn: liên hệ',
+			),
+			'faq'       => array(
+				array( 'Capital Square có shophouse không?', 'Có. Shophouse khối đế Capital Square nằm ở tầng 1 – 3 các tòa; riêng tòa C3 có 16 shop.' ),
+				array( 'Shophouse khối đế Capital Square mặt đường nào?', 'Mặt đường Trần Hưng Đạo và phố đi bộ nội khu, phường An Hải, ven sông Hàn.' ),
+				array( 'Giá shophouse khối đế Capital Square bao nhiêu?', 'Chủ đầu tư báo giá theo từng shop; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá.' ),
+				array( 'Shop Capital Square hợp kinh doanh gì?', 'Hợp nhà hàng, cà phê view sông, thời trang, spa, phòng khám, văn phòng đại diện – cần hỏi chủ đầu tư danh mục ngành nghề được phép.' ),
+			),
+		),
+		'sources'  => array( 'https://baodautu.vn/da-nang-khu-do-thi-capital-square-3-tiep-tuc-duoc-phep-mo-ban-250-can-ho-d605920.html' ),
+	);
+
+	/* ---------------- 12/12 14:00 – Shophouse khối đế Sun Ponte ---------------- */
+	$posts[] = array(
+		'slug'     => 'shophouse-khoi-de-sun-ponte',
+		'title'    => 'Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng',
+		'excerpt'  => 'Shophouse khối đế Sun Ponte Residence trên đường Trần Hưng Đạo: 26 shop 2 tầng, tầng 1 cao 7 m, diện tích 40 – 150 m², shop mặt tiền đến khoảng 308 m²; giá chào bán tham khảo, ai nên mua và câu cần hỏi.',
+		'keyword'  => 'shophouse khối đế Sun Ponte',
+		'keywords_extra' => array( 'shop Sun Ponte Residence', 'shophouse Trần Hưng Đạo cầu Rồng', 'Sun Ponte Đà Nẵng' ),
+		'project'  => 'sun-ponte-residence',
+		'schedule' => '2026-12-12 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Ponte Residence', 'Shophouse', 'Sông Hàn' ),
+		'image'    => 'plugin:img/sun-ponte/sun-ponte-shophouse-khoi-de-ve-dem.jpg',
+		'image_alt' => 'Shophouse khối đế Sun Ponte về đêm – dãy shop 2 tầng chân tòa tháp ven sông Hàn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Shophouse khối đế Sun Ponte</strong> là 26 shop nằm ở tầng 1 – 2 của tòa tháp The Ponte 26 tầng trên đường Trần Hưng Đạo, ven sông Hàn, gần cầu Rồng. Theo sơ đồ chiều cao tầng của chủ đầu tư, tầng 1 cao 7 m và tầng 2 cao 4,5 m – chiều cao hiếm có ở shop chân đế căn hộ. Thông tin chung xem tại trang <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>.</p>
+<!--hh-featured-->
+<h2>Shophouse khối đế Sun Ponte có gì đặc biệt?</h2>
+<p>Sun Ponte Residence của Sun Group gồm tòa tháp 26 tầng (495 căn hộ, 7 penthouse, 26 shophouse) và phân khu thấp tầng The Rio với 41 nhà phố, 16 biệt thự; sở hữu lâu dài. Khối đế hai tầng dành cho shop, tầng 3 là tầng tiện ích cao 5 m với bể bơi ngoài trời, gym, kids club. Shophouse khối đế Sun Ponte vì vậy vừa có mặt đường Trần Hưng Đạo, vừa đón cư dân của gần 500 căn hộ đi qua mỗi ngày.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-pho-thuong-mai-khoi-de.jpg|Phố thương mại khối đế Sun Ponte trên đường Trần Hưng Đạo (phối cảnh chủ đầu tư)-->
+<h2>Diện tích và chiều cao shophouse khối đế Sun Ponte</h2>
+<table>
+<thead><tr><th>Loại shop</th><th>Diện tích</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td>Shop nhỏ</td><td>Khoảng 40 – 56 m²</td><td>Tầng 1 cao 7 m, có thể làm thêm gác lửng</td></tr>
+<tr><td>Shop thường</td><td>Đến khoảng 150 m²</td><td>Hai tầng (tầng 2 cao 4,5 m)</td></tr>
+<tr><td>Shop mặt tiền Trần Hưng Đạo</td><td>Khoảng 101,8 – 308,2 m²</td><td>Nhìn sông Hàn</td></tr>
+</tbody>
+</table>
+<p>Với trần tầng 1 cao 7 m, shop nhỏ khoảng 40 m² có thể làm gác thành khoảng 80 m² sử dụng – theo mô tả chào bán trên thị trường; việc làm gác cần chủ đầu tư cho phép bằng văn bản.</p>
+<h2>Giá shophouse khối đế Sun Ponte</h2>
+<p>Mức chào bán tham khảo đợt 10/2026: shop nhỏ khoảng 40,7 m² khoảng 4,6 tỷ, shop khoảng 56 m² khoảng 5,5 tỷ, shop mặt tiền Trần Hưng Đạo 101,8 – 308,2 m² khoảng 13 – 64,6 tỷ. Đây là mức tham khảo, cần đối chiếu bảng giá chủ đầu tư từng đợt; bàn giao thô theo thông tin chào bán.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-toan-canh-cau-rong.jpg|Shophouse khối đế Sun Ponte nằm bên sông Hàn, gần cầu Rồng (phối cảnh chủ đầu tư)-->
+<h2>Tiến độ dự án</h2>
+<p>Tòa tháp Sun Ponte đã thi công khoảng hai năm, theo <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a>; bàn giao dự kiến quý 3/2026 theo kế hoạch đã công bố. Shop gần bàn giao giúp người mua rút ngắn thời gian chờ có dòng tiền so với dự án mới khởi công.</p>
+<h2>Ai nên mua shophouse khối đế Sun Ponte?</h2>
+<ul>
+<li><strong>F&amp;B và thương hiệu cần nhận diện</strong>: trần cao 7 m tạo mặt tiền đẹp, hợp nhà hàng, cà phê, showroom.</li>
+<li><strong>Nhà đầu tư cho thuê</strong> ở trục Trần Hưng Đạo – nơi giá thuê mặt bằng ven sông Hàn thuộc nhóm cao của Đà Nẵng.</li>
+<li><strong>Người mua để giữ tài sản</strong>: số shop ít (26 căn), sở hữu lâu dài.</li>
+</ul>
+<h2>So với căn hộ Sun Ponte</h2>
+<p>Penthouse và căn hộ Sun Ponte phù hợp để ở hoặc cho thuê lưu trú; shophouse khối đế Sun Ponte là tài sản kinh doanh, giá trị phụ thuộc mặt tiền và loại khách thuê. Khách cân nhắc giữa hai dòng có thể xem thêm bài <a href="/penthouse-sun-ponte-residence/">penthouse Sun Ponte Residence</a>.</p>
+<h2>Câu cần hỏi chủ đầu tư</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Shophouse khối đế Sun Ponte có hai điểm mạnh khó tìm: trần tầng 1 cao 7 m và vị trí Trần Hưng Đạo gần cầu Rồng. Giá shop mặt tiền chênh rất lớn so với shop nhỏ, nên chọn theo ngành kinh doanh dự định thay vì chọn theo giá. So sánh với các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
+{$cta}
+<p class="src">Nguồn: sơ đồ chiều cao tầng Sun Ponte của chủ đầu tư; mức chào bán shop tham khảo 10/2026; VnExpress. Giá và thông số chính thức theo bảng giá, hợp đồng của chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shophouse khối đế Sun Ponte: 26 shop, tầng 1 cao 7 m',
+			'desc'      => 'Shophouse khối đế Sun Ponte trên Trần Hưng Đạo: 26 shop 2 tầng, tầng 1 cao 7 m, 40 – 150 m², shop mặt tiền đến 308 m²; giá tham khảo từ khoảng 4,6 tỷ.',
+			'points'    => array(
+				'Shophouse khối đế Sun Ponte: 26 shop ở tầng 1 – 2 tòa tháp 26 tầng ven sông Hàn',
+				'Tầng 1 cao 7 m, tầng 2 cao 4,5 m (sơ đồ chiều cao tầng chủ đầu tư)',
+				'Diện tích 40 – 150 m²; shop mặt tiền Trần Hưng Đạo 101,8 – 308,2 m²',
+				'Giá chào bán tham khảo 10/2026 từ khoảng 4,6 tỷ; sở hữu lâu dài',
+			),
+			'faq'       => array(
+				array( 'Sun Ponte có bao nhiêu shophouse?', 'Shophouse khối đế Sun Ponte gồm 26 shop ở tầng 1 – 2 tòa tháp 26 tầng.' ),
+				array( 'Shophouse khối đế Sun Ponte cao bao nhiêu?', 'Theo sơ đồ chủ đầu tư, tầng 1 cao 7 m, tầng 2 cao 4,5 m.' ),
+				array( 'Giá shophouse khối đế Sun Ponte?', 'Mức chào bán tham khảo 10/2026 từ khoảng 4,6 tỷ cho shop nhỏ, shop mặt tiền Trần Hưng Đạo khoảng 13 – 64,6 tỷ; cần đối chiếu bảng giá chủ đầu tư.' ),
+				array( 'Shop Sun Ponte sở hữu bao lâu?', 'Thông tin dự án ghi sở hữu lâu dài; cần xác nhận lại trong hợp đồng mua bán shop.' ),
+			),
+		),
+		'sources'  => array( 'https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html' ),
+	);
+
+	/* ---------------- 12/12 20:30 – Shophouse khối đế Peninsula Đà Nẵng ---------------- */
+	$posts[] = array(
+		'slug'     => 'shophouse-khoi-de-peninsula-da-nang',
+		'title'    => 'Shophouse khối đế Peninsula Đà Nẵng: 10 căn 2 tầng hai mặt tiền, 199 – 269 m², từ 79 triệu/m²',
+		'excerpt'  => 'Shophouse khối đế Peninsula Đà Nẵng trên đường Lê Văn Duyệt: 10 căn 2 tầng, hai mặt tiền (mặt đường và công viên nội khu), 199 – 269 m², giá từ khoảng 79 triệu/m² theo báo chí; ai nên mua và cần hỏi gì.',
+		'keyword'  => 'shophouse khối đế Peninsula Đà Nẵng',
+		'keywords_extra' => array( 'shophouse Lê Văn Duyệt', 'shop Peninsula sông Hàn', 'Peninsula Đà Nẵng Đông Đô' ),
+		'project'  => 'peninsula-da-nang',
+		'schedule' => '2026-12-12 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Peninsula Đà Nẵng', 'Shophouse', 'Sông Hàn' ),
+		'image'    => 'plugin:img/peninsula/peninsula-da-nang-tien-ich-khoi-de-ve-dem.jpg',
+		'image_alt' => 'Shophouse khối đế Peninsula Đà Nẵng – khối đế tòa tháp ven sông Hàn về đêm (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Shophouse khối đế Peninsula Đà Nẵng</strong> là 10 căn shop 2 tầng ở chân tòa tháp Peninsula Đà Nẵng, khu A2-1 đường Lê Văn Duyệt, ven sông Hàn. Mỗi căn có hai mặt tiền: một mặt ra đường Lê Văn Duyệt, Hồ Hán Thương, Bùi Dương Lịch hoặc Nại Hưng 1, một mặt ra công viên nội khu; tổng diện tích 199 – 269 m², giá từ khoảng 79 triệu/m² theo báo chí. Thông tin chung xem tại trang <a href="/du-an/peninsula-da-nang/">Peninsula Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Shophouse khối đế Peninsula Đà Nẵng nằm ở đâu?</h2>
+<p>Peninsula Đà Nẵng của Tập đoàn Đông Đô (Công ty TNHH Đông Đô Peninsula Đà Nẵng) là tòa tháp 30 tầng, 3 tầng hầm, khoảng 941 căn hộ, sở hữu lâu dài, mặt sông Hàn phía Sơn Trà. Khối đế bao quanh tòa tháp bởi bốn tuyến đường, nên 10 shop chia đều các mặt, căn nào cũng có một mặt nhìn vào công viên nội khu – nơi cư dân đi dạo, trẻ em vui chơi.</p>
+<!--hh-img:img/peninsula/peninsula-da-nang-phoi-canh-tong-the-ben-song.jpg|Shophouse khối đế Peninsula Đà Nẵng ở chân tòa tháp ven sông Hàn (phối cảnh chủ đầu tư)-->
+<h2>Thông số shophouse khối đế Peninsula Đà Nẵng</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Thông tin</th></tr></thead>
+<tbody>
+<tr><td>Số căn</td><td>10 shophouse khối đế</td></tr>
+<tr><td>Số tầng</td><td>2 tầng</td></tr>
+<tr><td>Mặt tiền</td><td>Hai mặt: đường bao quanh và công viên nội khu</td></tr>
+<tr><td>Tổng diện tích</td><td>Khoảng 199 – 269 m²</td></tr>
+<tr><td>Giá tham khảo</td><td>Từ khoảng 79 triệu/m² (theo báo chí)</td></tr>
+</tbody>
+</table>
+<p>Với đơn giá từ khoảng 79 triệu/m² và diện tích 199 – 269 m², tổng giá một căn vào khoảng từ 15,7 tỷ trở lên – con số tính nhẩm để hình dung, giá thật theo bảng giá và chính sách của chủ đầu tư từng thời điểm.</p>
+<h2>Chính sách</h2>
+<p>Báo <a href="https://thoibaonganhang.vn/shophouse-peninsula-da-nang-tung-chinh-sach-uu-dai-voi-gia-ban-chi-tu-79-trieum2-169394.html">Thời báo Ngân hàng</a> đưa tin chủ đầu tư tung chính sách ưu đãi cho shophouse khối đế Peninsula Đà Nẵng với giá chỉ từ 79 triệu/m². Mức chiết khấu, tiến độ thanh toán và hỗ trợ vay thay đổi theo đợt – Hiệp sẽ gửi bản chính sách đang áp dụng khi khách cần.</p>
+<!--hh-img:img/peninsula/peninsula-da-nang-phoi-canh-ven-song-han-ban-ngay.jpg|Peninsula Đà Nẵng nhìn từ sông Hàn – khối đế shophouse hai mặt tiền (phối cảnh chủ đầu tư)-->
+<h2>Ai nên mua shophouse khối đế Peninsula Đà Nẵng?</h2>
+<ul>
+<li><strong>Kinh doanh phục vụ cư dân</strong>: gần 1.000 căn hộ phía trên là nguồn khách cho siêu thị mini, cà phê, nhà hàng gia đình, trung tâm học thêm, phòng khám.</li>
+<li><strong>Thương hiệu cần mặt bằng lớn</strong>: shop 2 tầng gần 200 – 270 m² đủ cho showroom, nhà hàng có khu ngồi tầng 2.</li>
+<li><strong>Nhà đầu tư cho thuê dài hạn</strong>: hai mặt tiền giúp dễ chia mặt bằng hoặc cho thuê nguyên căn.</li>
+</ul>
+<h2>So với căn hộ Peninsula Đà Nẵng</h2>
+<p>Căn hộ phù hợp để ở và cho thuê ở với vốn nhỏ hơn nhiều; shophouse khối đế Peninsula Đà Nẵng cần vốn từ khoảng 15 tỷ trở lên nhưng là loại tài sản có số lượng rất ít (10 căn) ở một tòa ven sông Hàn. Người mua nên tính đủ chi phí hoàn thiện mặt bằng kinh doanh trước khi so lợi suất.</p>
+<h2>Câu cần hỏi chủ đầu tư</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Điểm mạnh nhất của shophouse khối đế Peninsula Đà Nẵng là hai mặt tiền và số căn ít. Điểm cần kiểm tra kỹ là giá trên từng căn cụ thể (báo chí mới nêu mức "từ") và thời điểm bàn giao. So sánh với shop khối đế các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
+{$cta}
+<p class="src">Nguồn: Thời báo Ngân hàng; Báo Nông nghiệp và Môi trường; dữ liệu dự án Peninsula Đà Nẵng. Giá và chính sách tham khảo, chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shophouse khối đế Peninsula Đà Nẵng: 10 căn từ 79 tr/m²',
+			'desc'      => 'Shophouse khối đế Peninsula Đà Nẵng: 10 căn 2 tầng hai mặt tiền ven sông Hàn, 199 – 269 m², giá từ khoảng 79 triệu/m²; ai nên mua, cần hỏi gì.',
+			'points'    => array(
+				'Shophouse khối đế Peninsula Đà Nẵng: 10 căn 2 tầng chân tòa tháp 30 tầng ven sông Hàn',
+				'Hai mặt tiền: đường bao quanh và công viên nội khu',
+				'Diện tích 199 – 269 m², giá từ khoảng 79 triệu/m² (báo chí)',
+				'Chủ đầu tư Tập đoàn Đông Đô; khoảng 941 căn hộ phía trên',
+			),
+			'faq'       => array(
+				array( 'Peninsula Đà Nẵng có bao nhiêu shophouse?', 'Shophouse khối đế Peninsula Đà Nẵng có 10 căn 2 tầng ở chân tòa tháp.' ),
+				array( 'Shophouse khối đế Peninsula Đà Nẵng rộng bao nhiêu?', 'Tổng diện tích mỗi căn khoảng 199 – 269 m², hai mặt tiền.' ),
+				array( 'Giá shophouse khối đế Peninsula Đà Nẵng?', 'Báo chí đưa tin giá từ khoảng 79 triệu/m²; giá từng căn liên hệ Hoàng Hiệp 0904 567 009.' ),
+				array( 'Shophouse Peninsula Đà Nẵng mặt đường nào?', 'Một mặt ra Lê Văn Duyệt, Hồ Hán Thương, Bùi Dương Lịch hoặc Nại Hưng 1, mặt còn lại ra công viên nội khu.' ),
+			),
+		),
+		'sources'  => array( 'https://thoibaonganhang.vn/shophouse-peninsula-da-nang-tung-chinh-sach-uu-dai-voi-gia-ban-chi-tu-79-trieum2-169394.html', 'https://nongnghiepmoitruong.vn/tiem-nang-dau-tu-doc-ton-cua-shophouse-khoi-de-peninsula-da-nang-d769657.html' ),
+	);
+
+	return $posts;
+}
+

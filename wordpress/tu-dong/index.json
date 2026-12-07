@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-07T04:22:37+00:00",
+    "updated": "2026-12-07T09:48:50+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -1893,6 +1893,36 @@
             "title": "Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa",
             "publish": "2026-12-11 09:30",
             "file": "bai/can-tang-22-s-light-tower.txt"
+        },
+        {
+            "slug": "shop-khoi-de-cora-tower",
+            "title": "Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ",
+            "publish": "2026-12-11 14:00",
+            "file": "bai/shop-khoi-de-cora-tower.txt"
+        },
+        {
+            "slug": "shophouse-khoi-de-spana-tower",
+            "title": "Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m, diện tích 46 – 148 m² chân cầu Hòa Xuân",
+            "publish": "2026-12-11 20:30",
+            "file": "bai/shophouse-khoi-de-spana-tower.txt"
+        },
+        {
+            "slug": "shophouse-khoi-de-capital-square",
+            "title": "Shophouse khối đế Capital Square: shop 3 tầng mặt Trần Hưng Đạo, phố đi bộ giữa 88+ tiện ích",
+            "publish": "2026-12-12 09:30",
+            "file": "bai/shophouse-khoi-de-capital-square.txt"
+        },
+        {
+            "slug": "shophouse-khoi-de-sun-ponte",
+            "title": "Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng",
+            "publish": "2026-12-12 14:00",
+            "file": "bai/shophouse-khoi-de-sun-ponte.txt"
+        },
+        {
+            "slug": "shophouse-khoi-de-peninsula-da-nang",
+            "title": "Shophouse khối đế Peninsula Đà Nẵng: 10 căn 2 tầng hai mặt tiền, 199 – 269 m², từ 79 triệu/m²",
+            "publish": "2026-12-12 20:30",
+            "file": "bai/shophouse-khoi-de-peninsula-da-nang.txt"
         }
     ]
 }
