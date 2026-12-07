@@ -41,22 +41,36 @@ def sh(num, ey, title, ring='o'):
     return ('<div class="sh"><span class="ring r-%s" aria-hidden="true">%s</span><div><span class="ey">%s</span>'
             '<h2 class="dp">%s</h2></div></div>') % (ring, num, ey, title)
 
+import datetime as _dt
+EVENT_MODE = _dt.date.today() <= _dt.date(2026, 12, 5)
+EV_TITLE = 'Giữ chỗ miễn phí sự kiện 05/12'
+EV_NOTE = 'Để lại số Zalo: nhận thư mời, giỏ căn view đẹp và bảng giá dự kiến trong 15 phút. Không thu tiền giữ chỗ.'
+EV_BTN = 'GIỮ CHỖ 05/12 QUA ZALO →'
+EV_CTA = '🎟 Giữ chỗ 05/12 – nhận giỏ căn'
+
+NHU_CAU_OPTS = ('<option value="">Chọn nhu cầu</option><option>Mua để ở</option><option>Đầu tư cho thuê</option>'
+                '<option>Nghỉ dưỡng cho gia đình</option><option>Tham dự sự kiện 05/12</option><option>Tìm hiểu thêm</option>')
+
 def form(fid, label, title='Nhận bảng giá Sun Saphia Residence',
          note='Bảng giá, mặt bằng tầng, chính sách – gửi qua Zalo ngay khi chủ đầu tư công bố.',
          btn='Nhận bảng giá qua Zalo', pick=True, h='h3'):
     sel = ''
+    if EVENT_MODE:   # đến hết 05/12: một lời mời duy nhất, form chỉ 1 ô số điện thoại
+        title, note, btn, pick = EV_TITLE, EV_NOTE, EV_BTN, False
     if pick:
         sel = ('<label for="lc-%s">Anh/chị quan tâm</label><select id="lc-%s" name="loai_can">'
                '<option value="">Chưa chọn</option><option>Studio 30 m²</option><option>1BR+ 50 m²</option>'
                '<option>2BR 60–70 m²</option><option>Căn góc / view đẹp nhất</option></select>') % (fid, fid)
+    if EVENT_MODE:
+        sel = ('<label for="nc-%s">Nhu cầu</label><select id="nc-%s" name="muc_dich">' % (fid, fid)) + NHU_CAU_OPTS + '</select>'
+    nm = '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">' % (fid, fid)
     return ('<div class="fc"><%s class="fct">%s</%s><p class="fcn">%s</p>'
-            '<form class="hm-form" data-form="%s">'
-            '<label for="t-%s">Họ và tên</label><input id="t-%s" name="name" type="text" autocomplete="name" placeholder="Anh/chị tên gì ạ?">'
+            '<form class="hm-form" data-form="%s">%s'
             '<label for="p-%s">Số điện thoại / Zalo</label><input id="p-%s" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" required>'
             '%s<p class="urg">⚡ Người đăng ký trước được ưu tiên chọn căn và nhận chính sách sớm nhất</p><button class="btn" type="submit">%s</button>'
             '<span class="alt">Hoặc <a href="%s" target="_blank" rel="noopener">nhắn Zalo</a> · <a href="tel:%s">gọi %s</a></span>'
             '</form><p class="fcs">✔ Không thu tiền giữ chỗ · ✔ Đại lý phân phối chính thức</p></div>') % (
-        h, title, h, note, label, fid, fid, fid, fid, sel, btn, ZALO, TEL, TEL_S)
+        h, title, h, note, label, nm, fid, fid, sel, btn, ZALO, TEL, TEL_S)
 
 def faq(items):
     html = '<div class="faq">' + ''.join(
@@ -82,7 +96,29 @@ def header(cur, base, logo, cta='#dang-ky', menu=True, toc=None):
         h += ('<style>@media(min-width:761px){.mnav.ptoc{flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;margin:0 8px;gap:0}.mnav.ptoc a:first-child{margin-left:auto}.mnav.ptoc a:last-child{margin-right:auto}.mnav.ptoc::-webkit-scrollbar{display:none}.mnav.ptoc a{font-size:13px;padding:7px 8px}}</style>'
               '<nav class="mnav ptoc" aria-label="Mục lục trang">' + ''.join('<a href="#%s">%s</a>' % t for t in toc) + '</nav>'
               '<script>(function(){var n=document.currentScript.previousElementSibling,L=[].slice.call(n.querySelectorAll("a"));if(!("IntersectionObserver" in window))return;function go(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){L.forEach(function(a){var on=a.getAttribute("href")==="#"+e.target.id;a.classList.toggle("on",on);if(on&&a.scrollIntoView&&n.scrollWidth>n.clientWidth)n.scrollTo({left:a.offsetLeft-20,behavior:"smooth"})})}})},{rootMargin:"-30% 0px -60% 0px"});L.forEach(function(a){var t=document.getElementById(a.getAttribute("href").slice(1));if(t)io.observe(t)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script>')
-    return h + '<a class="tcta" href="' + cta + '">Nhận bảng giá</a></div></header>'
+    # Menu điện thoại: cùng các mục với menu máy tính
+    if toc:
+        M = [('#' + i, t, False) for i, t in toc]
+    elif menu:
+        M = [(base + (p if p != '/' else '/'), t, p == cur) for p, t in PAGES]
+    else:
+        M = [(base + '/#tong-quan', 'Tổng quan', False), (base + '/quy-hoach', 'Vị trí', False), (base + '/mat-bang', 'Mặt bằng', False)]
+    hb = ('<button type="button" class="hbg" aria-label="Mở menu" aria-expanded="false"><i></i><i></i><i></i></button>'
+          '<div class="mdr" hidden><div class="mdg">' + ''.join('<a href="%s"%s>%s</a>' % (u, ' class="on" aria-current="page"' if on else '', t) for u, t, on in M) + '</div>'
+          '<div class="mdc"><a class="btn" href="#" data-pop data-keep data-interest="Menu – giữ chỗ 05/12">Giữ chỗ 05/12</a><a class="mdz" href="' + ZALO + '" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>'
+          '<style>.hbg,.mdr{display:none}@media(max-width:760px){header.top .wrap.tb{flex-wrap:nowrap!important;position:relative}header.top .mnav{display:none!important}'
+          '.hbg{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:8px;border:0;border-radius:12px;background:rgba(255,255,255,.12);cursor:pointer;flex:none}'
+          '.hbg i{display:block;width:22px;height:2.5px;margin:0 auto;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}'
+          'header.top.mo .hbg i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}header.top.mo .hbg i:nth-child(2){opacity:0}header.top.mo .hbg i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}'
+          'header.top.mo .mdr{display:block;position:absolute;left:0;right:0;top:100%;padding:14px 14px 16px;background:#0A2540;box-shadow:0 22px 40px rgba(0,0,0,.45);border-radius:0 0 22px 22px}'
+          '.mdg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.mdg a{display:flex;align-items:center;justify-content:center;padding:13px 8px;border-radius:14px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.85);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none;text-align:center}'
+          '.mdg a:last-child:nth-child(odd){grid-column:1/-1}.mdg a.on,.mdg a:active{border-color:#F28C38;background:rgba(242,140,56,.16);color:#FFD9B8}'
+          '.mdc{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;margin-top:12px}.mdc a{display:flex!important;align-items:center;justify-content:center;padding:13px 8px!important;margin:0!important;line-height:1.2!important;white-space:nowrap;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none}'
+          '.mdc .mdz{background:#0068FF;color:#fff}}</style>'
+          '<script>(function(){var s=document.currentScript,d=s.previousElementSibling.previousElementSibling,b=d.previousElementSibling,t=b.closest("header");'
+          'function set(o){t.classList.toggle("mo",o);d.hidden=!o;b.setAttribute("aria-expanded",o)}b.onclick=function(){set(!t.classList.contains("mo"))};'
+          'd.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});document.addEventListener("click",function(e){if(t.classList.contains("mo")&&!t.contains(e.target))set(false)})})();</script>')
+    return h + '<a class="tcta" href="' + cta + '">Nhận bảng giá</a>' + hb + '</div></header>'
 
 def crumbs(items):
     """items: [(tên, url)] – mục cuối là trang hiện tại."""
@@ -110,9 +146,8 @@ def footer(base, pages=True):
             '<p class="fl">%s</p>'
             '<p class="fsm" style="font-size:12.5px;line-height:1.55;opacity:.85">Trang thông tin do Hoàng Hiệp – TATILAND, <a href="' + MAIN + '/phap-ly#dai-ly">đại lý phân phối chính thức</a> thực hiện; không phải website chủ đầu tư. Hình ảnh minh họa. '
             'Hotline/Zalo <a href="tel:%s">%s</a> · <a href="' + MAIN + '/chinh-sach-bao-mat">Bảo mật</a></p></div></footer>'
-            '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>'
             '<script>(function(){var H=document.documentElement,t=0;function f(){t=0;H.classList.toggle("scl",scrollY>innerHeight*.55)}addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(f)},{passive:true});f()})();</script>'
-) % (links, TEL, TEL_S)
+) % (links, TEL, TEL_S) + ('<a class="pill" href="#" data-pop data-interest="Thanh nổi – giữ chỗ 05/12">🎟 Giữ chỗ 05/12 · <span id="pillD">còn vài ngày</span></a><script>(function(){var d=Math.ceil((Date.parse("2026-12-05T00:00:00+07:00")-Date.now())/864e5),e=document.getElementById("pillD");if(e)e.textContent=d>1?"còn "+d+" ngày":d===1?"ngày mai":"hôm nay"})();</script>' if EVENT_MODE else '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>')
 
 MIENTRU = ('<p style="margin-top:16px;font-size:13.5px;color:#557585">Trang thông tin dự án do Hoàng Phạm Đình Hiệp – Giám đốc kinh doanh TATILAND (Công ty CP Đầu tư Địa ốc TATI) thực hiện, không phải website của chủ đầu tư. '
            'Thông tin, hình ảnh tổng hợp từ tài liệu giới thiệu dự án và nguồn công khai, mang tính tham khảo; bảng giá, chính sách và thông tin chính thức theo công bố của Chủ đầu tư và Hợp đồng mua bán. Hình ảnh phối cảnh, tiện ích là minh họa.</p>')
@@ -142,7 +177,7 @@ def motion():
            'html.pgfx main{animation:pgIn .6s cubic-bezier(.16,1,.3,1) backwards}@keyframes pgIn{from{opacity:0;transform:translateY(24px)}}'
            'html.pgfx main{transition:opacity .22s ease,transform .22s ease}html.pgout main{opacity:0!important;transform:translateY(-16px)!important}'
            '#pgbar{position:fixed;left:0;top:0;height:3px;width:0;z-index:2147483600;background:linear-gradient(90deg,#F7A13A,#EE7B1E);box-shadow:0 0 10px rgba(238,123,30,.7);transition:width .9s cubic-bezier(.1,.7,.2,1),opacity .3s}'
-           '.rv{opacity:0;transform:translateY(42px);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s)}'
+           '.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s);will-change:opacity,transform}.rv.in{will-change:auto}'
            '.rv.in{opacity:1;transform:none}'
            '@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}html.pgfx main{animation:none}.rv{opacity:1!important;transform:none!important;transition:none!important}}</style>')
     js = ('<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var H=document.documentElement,VT="onpagereveal" in window;H.classList.add("pgfx");'
@@ -163,7 +198,7 @@ def motion():
           'addEventListener("pageshow",function(){H.classList.remove("pgout");done()});'
           # hiện dần khi cuộn
           'if(!("IntersectionObserver" in window))return;'
-          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details";'
+          'var S=".sec .sh,.sec .lead,.sec .card,.sec .g2>*,.sec .g3>*,.sec .tldr,.tv,.evk,.skg2 h3,.skg2 .skw figure,.band,.cta-blk,.faq details,.hs-h,.hz>*,.hk2>div,.hcdt,.smw,.htab,.ht4>figure,.hlc>div,.hgh,.hsl,.hs-pay>div,.hs-cf,.hnw>a,.hcc,.qfg>*,.hs-off>*";'
           'var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -6% 0px",threshold:.06});'
           'var vh=innerHeight;[].slice.call(document.querySelectorAll(S)).forEach(function(el){if(el.closest(".rv")||el.closest("#ss4d,.mbx,.cdv,[role=dialog]"))return;'
           'var r=el.getBoundingClientRect();if(r.top<vh*.92||!r.height)return;var i=0,p=el.previousElementSibling;while(p&&i<3){if(p.classList.contains("rv"))i++;p=p.previousElementSibling}'

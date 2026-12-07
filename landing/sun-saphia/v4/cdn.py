@@ -6,7 +6,7 @@ Không đụng link .js."""
 import re, subprocess, os
 
 TEXT = [
-    ("<li>Sổ hồng lâu dài 50 năm</li>", "<li>Sở hữu 50 năm · pháp lý rõ ràng</li>"),
+    ("<li>Sổ hồng lâu dài 50 năm</li>", "<li>Chủ đầu tư Sun Group</li>"),
     ("<li><b>3 căn view biển đẹp nhất</b> còn trống</li>", "<li><b>Danh sách căn view biển</b> còn trống theo tầng</li>"),
     ("bảng giá gốc + 3 căn view biển đẹp nhất", "bảng giá gốc + danh sách căn view biển"),
     ("bảng giá gốc và 3 căn view biển đẹp nhất", "bảng giá gốc và danh sách căn view biển"),
@@ -120,7 +120,43 @@ def _evreg(h):
     return _EVREG.get('v')
 
 
+TRACK = '<script src="https://script.google.com/macros/s/AKfycbyChbG-uvItjVlRk7JgLrwpUS6Cgah4nIA6BWHuEwgbXBqSlvAPJNSdZdp6pQ91d_rN/exec?js=1" data-key="kGYgRtNhbHZr" async></script>'
+
+def _event_mode(h):
+    """Đến hết 05/12: gom các nút mở popup về một lời mời, thêm form 1 ô sau ảnh đầu trang và sau tiện ích."""
+    import parts
+    if not parts.EVENT_MODE:
+        return h
+    h = re.sub(r'(<(a|button)\b[^>]*\bdata-pop\b[^>]*>)(?!🎟)[^<]+(</\2>)', lambda m: m.group(0) if 'data-keep' in m.group(1) else m.group(1) + parts.EV_CTA + m.group(3), h)
+    h = h.replace('Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp', 'Giữ chỗ <b>miễn phí</b> sự kiện 05/12')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li>', '<li>Nhận thư mời, giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · Royal Lotus Đà Nẵng</li>')
+    h = h.replace('<button class="btn" type="submit">Nhận thông tin ngay</button>', '<button class="btn" type="submit">GIỮ CHỖ QUA ZALO →</button>')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Hướng dẫn chọn căn và đặt chỗ theo quy trình chính thức</li><li>Đăng ký nhận thông tin miễn phí</li>', '<li>Nhận thư mời và giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · tầng 2 Royal Lotus Đà Nẵng</li><li>Ca sĩ Tùng Dương · 8 giải quay số · không thu tiền giữ chỗ</li>')
+    h = h.replace('Bảng giá gốc · gửi qua Zalo', 'Sự kiện 05/12 · còn ít suất')
+    for anchor, fid, lab in (('id="tong-quan"', 'q1', 'Web – form nhanh sau ảnh đầu'), ('id="tam-view"', 'q2', 'Web – form nhanh sau tiện ích')):
+        i = h.find(anchor)
+        if i < 0 or 'data-form="%s"' % lab in h:
+            continue
+        i = h.rfind('<section', 0, i)
+        blk = ('<section class="sec qf"><div class="wrap qfg"><div class="qfi"><img src="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/3dc938c7fd88f603b074152b5103f2ddce254af1/landing/sun-saphia/v4/img/thu-moi-05-12-540.webp" alt="Thư mời sự kiện giới thiệu Sun Saphia Residence 05/12" loading="lazy" decoding="async">'
+               '<div class="qft"><span class="qfe">🎟 Sự kiện 05.12.2026</span><b>Nâng tầm phong vị sống</b><p>08:30 thứ Bảy · tầng 2 Royal Lotus Đà Nẵng</p>'
+               '<ul><li>Giỏ căn view biển đẹp nhất</li><li>Bảng giá dự kiến &amp; lịch thanh toán</li><li>Chính sách Early Bird</li><li>Ca sĩ Tùng Dương · 8 giải quay thưởng</li></ul></div></div>'
+               + parts.form(fid, lab, h='h2') + '</div></section>')
+        if 'qfg{' not in h:
+            blk = ('<style>.qfg{max-width:1040px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:26px;align-items:stretch}.qfg>*{margin:0!important;max-width:none!important;width:auto!important}'
+                   '.qfi{position:relative;border-radius:22px;overflow:hidden;background:#0A2540;box-shadow:0 26px 50px -30px rgba(10,37,64,.75);display:flex;flex-direction:column}'
+                   '.qfi img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 26%;flex:1 1 auto;min-height:0}'
+                   '.qft{padding:18px 22px 20px;color:#fff;text-align:left}.qfe{display:inline-block;background:#E96118;font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px}'
+                   '.qft b{display:block;font-size:22px;line-height:1.25;margin:10px 0 4px;color:#F6D58B}.qft p{margin:0 0 10px;font-size:14.5px;color:#DCE6EF}'
+                   '.qft ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:13.5px;line-height:1.4;text-align:left}.qft li{text-align:left!important}.qft li::before{content:"✓ ";color:#F6D58B;font-weight:800}'
+                   '@media(max-width:760px){.qfg{grid-template-columns:1fr;gap:14px}.qfi img{height:240px;flex:none;object-position:center 24%}.qft{padding:14px 16px}.qft b{font-size:20px;margin:8px 0 2px}.qft p{margin:0;font-size:13.5px}.qft ul{display:none}}</style>') + blk
+        h = h[:i] + blk + h[i:]
+    return h
+
 def finish(h):
+    if 'exec?js=1' not in h and '</head>' in h and 'noindex' not in h[:4000]:
+        h = h.replace('</head>', TRACK + '\n</head>', 1)
+    h = _event_mode(h)
     for a, b in TEXT:
         h = h.replace(a, b)
     h = PAT.sub(lambda m: m.group(0) if _big(m.group(3), m.group(4)) else
