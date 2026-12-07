@@ -4035,15 +4035,16 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 <h2>Prices and unit types at The Filmore Da Nang</h2>
 <p>Prices for The Filmore Da Nang for foreigners are set in a separate column of the developer's price list for foreign buyers (December 2026 list, before VAT). Ask for the current The Filmore Da Nang for foreigners price sheet before choosing a unit.</p>
 <table>
-<thead><tr><th>Type</th><th>Gross area</th><th>Price</th></tr></thead>
+<thead><tr><th>Home</th><th>View</th><th>Gross / net area</th><th>Price for foreigners</th></tr></thead>
 <tbody>
-<tr><td>One bedroom</td><td>48 – 51 m²</td><td>On request</td></tr>
-<tr><td>Two bedrooms</td><td>66 – 80 m²</td><td>From about VND 10.38 billion (excl. VAT)</td></tr>
-<tr><td>Three bedrooms (combined units)</td><td>126.5 – 152.6 m²</td><td>On request</td></tr>
-<tr><td>Duplex penthouse</td><td>218.8 – 269.1 m²</td><td>On request</td></tr>
+<tr><td>Two bedrooms</td><td>Mountain &amp; bay</td><td>75.5 / 71.3 m²</td><td>About VND 10.38 billion</td></tr>
+<tr><td>Two bedrooms</td><td>Mountain &amp; bay</td><td>75.5 / 71.5 m²</td><td>About VND 10.65 billion</td></tr>
+<tr><td>Two bedrooms, corner</td><td>River &amp; sea</td><td>74.8 / 71.1 m²</td><td>About VND 13.82 billion</td></tr>
+<tr><td>Four bedrooms (two units combined)</td><td>River &amp; sea</td><td>152.6 / 144.8 m²</td><td>About VND 26.91 billion</td></tr>
+<tr><td>Duplex penthouse, levels 23 – 24</td><td>River &amp; sea</td><td>218.8 / 206.4 m²</td><td>About VND 45.88 billion</td></tr>
 </tbody>
 </table>
-<p>The December 2026 inventory lists two-bedroom units from about VND 10.38 billion, a combined four-bedroom home of 144.8 m² net from about VND 26.9 billion, and a penthouse on levels 23 – 24 at about VND 45.9 billion for foreign buyers. All figures exclude VAT and change with each release; we send the current sheet on request.</p>
+<p>These are the homes available in the December 2026 list, from about VND 10.38 billion for a two-bedroom apartment facing the Son Tra mountain and the bay. One-bedroom units are sold out; the larger penthouses on levels 21 – 22 are quoted on request. All prices exclude VAT and change with each release – we send the current sheet on request.</p>
 <h2>What we check before a deposit at The Filmore Da Nang for foreigners</h2>
 <p>Hiệp walks every foreign client of The Filmore Da Nang through the same short checklist, because most problems come from paperwork rather than the apartment itself:</p>
 <ul>
