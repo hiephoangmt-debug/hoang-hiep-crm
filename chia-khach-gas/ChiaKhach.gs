@@ -296,7 +296,7 @@ function caiDat() {
 function datLenh_() {
   var sale = [{command: 'khach', description: 'Khách đang giữ và giờ hạn'}, {command: 'giahan', description: 'Xin thêm 1 ngày: /giahan K12'}, {command: 'ghi', description: 'Ghi nhu cầu khách: /ghi K12 nội dung'},
     {command: 'nghi', description: 'Tạm ngưng nhận khách'}, {command: 'lam', description: 'Nhận khách trở lại'}, {command: 'dangky', description: 'Xin vào đội: /dangky Tên'}];
-  var ql = [{command: 'them', description: 'Thêm khách: /them Số Tên - nhu cầu'}, {command: 'themkhac', description: 'Khách dự án khác (không tính lượt FourS/Saphia)'}, {command: 'huy', description: 'Huỷ khách thử, trả lượt: /huy K39'}, {command: 'dong', description: 'Dừng chia khách thật: /dong K38 Khách đã mua'}, {command: 'chialai', description: 'Chia lại khách sang nhánh 2, 3…: /chialai K12'}, {command: 'tinhvong', description: 'Tính vòng cho sale nhận khách ngoài bot: /tinhvong Linh'}, {command: 'sale', description: 'Danh sách đội'},
+  var ql = [{command: 'them', description: 'Thêm khách: /them Số Tên - nhu cầu'}, {command: 'themkhac', description: 'Khách dự án khác (không tính lượt FourS/Saphia)'}, {command: 'huy', description: 'Huỷ khách thử, trả lượt: /huy K39'}, {command: 'dong', description: 'Dừng chia khách thật: /dong K38 Khách đã mua'}, {command: 'chialai', description: 'Chia lại khách sang nhánh 2, 3…: /chialai K12'}, {command: 'tinhvong', description: 'Tính vòng cho sale nhận khách ngoài bot: /tinhvong Linh'},  {command: 'travong', description: 'Khách spam: trả lượt vòng cho sale: /travong Dương'}, {command: 'sale', description: 'Danh sách đội'},
     {command: 'baocao', description: 'Báo cáo hôm nay'}, {command: 'tuan', description: 'Xếp hạng 7 ngày'}, {command: 'tam', description: 'Tạm dừng sale: /tam Tên'},
     {command: 'mo', description: 'Mở lại / duyệt sale: /mo Tên'}, {command: 'xoa', description: 'Sale nghỉ việc: /xoa Tên'}];
   var a = tg_('setMyCommands', {commands: sale});
@@ -1136,6 +1136,19 @@ function lenh_(m) {
     }
     if (c === '/baocao') { gui_(chat, baoCao_(Date.now())); return; }
     /* Sale đã nhận khách ngoài bot (vd dự án khác giao tay): tính là đã nhận ở vòng khách mới hiện tại */
+    /* Khách của sale là spam / số rác: trả lại lượt vòng hiện tại để sale đó được nhận thêm 1 khách */
+    if (c === '/travong') {
+      var rv = (arg || '').trim().toLowerCase(), dsL = salesDangLam_();
+      var rs = dsL.filter(function (z) { return rv && String(z.ten).toLowerCase() === rv; })[0] || dsL.filter(function (z) { return rv && String(z.ten).toLowerCase().indexOf(rv) === 0; })[0] || dsL.filter(function (z) { return rv && String(z.ten).toLowerCase().indexOf(rv) > -1; })[0];
+      var vgr = layVong_('VONG_MOI', dsL);
+      if (!rs) { gui_(chat, 'Gõ: <code>/travong Tên sale</code> – trả lượt vòng ' + vgr.so + ' cho sale (khách trước bị spam), sale đó được nhận thêm 1 khách trong vòng này.'); return; }
+      var vt = vgr.da.indexOf(String(rs.chat_id));
+      if (vt < 0) { gui_(chat, esc(rs.ten) + ' chưa nhận khách ở vòng ' + vgr.so + ', vẫn đang chờ khách rồi.'); return; }
+      vgr.da.splice(vt, 1); P().setProperty('VONG_MOI', JSON.stringify(vgr));
+      log_('quản lý', 'trả lượt vòng', '', rs.ten + ' · vòng ' + vgr.so);
+      var conL = dsL.filter(function (z) { return vgr.da.indexOf(String(z.chat_id)) < 0; }).map(function (z) { return esc(z.ten); }).join(', ');
+      gui_(chat, '↩️ Đã trả lượt vòng ' + vgr.so + ' cho ' + esc(rs.ten) + '.\nVòng ' + vgr.so + ' còn chưa nhận: ' + conL); return;
+    }
     if (c === '/tinhvong') {
       var tv = (arg || '').trim().toLowerCase(), dsLam = salesDangLam_();
       var ts = dsLam.filter(function (z) { return tv && String(z.ten).toLowerCase() === tv; })[0] || dsLam.filter(function (z) { return tv && String(z.ten).toLowerCase().indexOf(tv) === 0; })[0] || dsLam.filter(function (z) { return tv && String(z.ten).toLowerCase().indexOf(tv) > -1; })[0];
@@ -1157,7 +1170,7 @@ function lenh_(m) {
       x.trang_thai = c === '/tam' ? 'nghi' : 'lam'; save_('Sale', T_SALE, x); log_('quản lý', c === '/tam' ? 'tạm dừng' : 'mở lại', '', x.ten);
       gui_(chat, (c === '/tam' ? '⏸ Tạm dừng chia cho ' : '▶️ Mở lại chia cho ') + esc(x.ten)); return;
     }
-    gui_(chat, 'Lệnh quản lý: /them Số Tên - nhu cầu · /themkhac (dự án khác) · /chialai Mã · /tinhvong Tên (tính vòng khách giao ngoài bot) · /huy Mã (khách thử) · /dong Mã Lý do (dừng chia) · /sale · /baocao · /tuan · /tam Tên · /mo Tên · /xoa Tên · /tailieu (slide)'); return;
+    gui_(chat, 'Lệnh quản lý: /them Số Tên - nhu cầu · /themkhac (dự án khác) · /chialai Mã · /tinhvong Tên (tính vòng khách giao ngoài bot) · /travong Tên (khách spam, trả lượt vòng) · /huy Mã (khách thử) · /dong Mã Lý do (dừng chia) · /sale · /baocao · /tuan · /tam Tên · /mo Tên · /xoa Tên · /tailieu (slide)'); return;
   }
   if (!s || /cho_duyet|tu_choi|nghi_viec/.test(s.trang_thai)) { gui_(chat, 'Nhắn <code>/dangky Tên của bạn</code> để xin vào đội chia khách.'); return; }
   /* Đang chờ ghi lý do đóng khách: tin tiếp theo (không phải lệnh) là lý do */
