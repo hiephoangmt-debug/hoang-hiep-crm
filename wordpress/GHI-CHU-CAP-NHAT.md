@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.439**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.440**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.440 (giao diện 2.16.72)
+
+- Khu Sale – Tài liệu: thêm 9 thư mục tài liệu Newtown Diamond (chính sách bán hàng, vị trí, phối cảnh, mặt bằng, slide đào tạo, căn hộ mẫu, pháp lý, Q&A, hợp đồng giao dịch) – chỉ người đăng nhập Khu Sale xem; không lưu thông tin tài khoản chuyển khoản đặt chỗ.
 
 ## Có gì mới – 2.20.439 (giao diện 2.16.72)
 
