@@ -4033,17 +4033,17 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 <p>Under the developer's policy from November 2026, paying on this fast schedule earns a 6% discount, and building management is free for the first year. Foreign buyers usually pay from a Vietnamese bank account; your bank will explain the documents needed to bring funds into Vietnam.</p>
 <!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Rooftop infinity pool – a highlight of The Filmore Da Nang for foreigners who want resort-style living in the city centre-->
 <h2>Prices and unit types at The Filmore Da Nang</h2>
-<p>Prices for The Filmore Da Nang for foreigners are set in a separate column of the developer's price list, about 5% above the price for Vietnamese buyers (December 2026 list, before VAT). Ask for the current The Filmore Da Nang for foreigners price sheet before choosing a unit.</p>
+<p>Prices for The Filmore Da Nang for foreigners are set in a separate column of the developer's price list for foreign buyers (December 2026 list, before VAT). Ask for the current The Filmore Da Nang for foreigners price sheet before choosing a unit.</p>
 <table>
 <thead><tr><th>Type</th><th>Gross area</th><th>Price</th></tr></thead>
 <tbody>
 <tr><td>One bedroom</td><td>48 – 51 m²</td><td>On request</td></tr>
-<tr><td>Two bedrooms</td><td>66 – 80 m²</td><td>From about VND 9.89 billion (excl. VAT)</td></tr>
+<tr><td>Two bedrooms</td><td>66 – 80 m²</td><td>From about VND 10.38 billion (excl. VAT)</td></tr>
 <tr><td>Three bedrooms (combined units)</td><td>126.5 – 152.6 m²</td><td>On request</td></tr>
 <tr><td>Duplex penthouse</td><td>218.8 – 269.1 m²</td><td>On request</td></tr>
 </tbody>
 </table>
-<p>The December 2026 inventory lists two-bedroom units from about VND 10.38 billion for foreign buyers (VND 9.89 billion for Vietnamese buyers), a combined four-bedroom home of 144.8 m² net from about VND 26.9 billion, and a penthouse on levels 23 – 24 at about VND 45.9 billion for foreign buyers. All figures exclude VAT and change with each release; we send the current sheet on request.</p>
+<p>The December 2026 inventory lists two-bedroom units from about VND 10.38 billion, a combined four-bedroom home of 144.8 m² net from about VND 26.9 billion, and a penthouse on levels 23 – 24 at about VND 45.9 billion for foreign buyers. All figures exclude VAT and change with each release; we send the current sheet on request.</p>
 <h2>What we check before a deposit at The Filmore Da Nang for foreigners</h2>
 <p>Hiệp walks every foreign client of The Filmore Da Nang through the same short checklist, because most problems come from paperwork rather than the apartment itself:</p>
 <ul>
@@ -4062,19 +4062,19 @@ HTML
 		,
 		'seo'      => array(
 			'seo_title' => 'The Filmore Da Nang for Foreigners: 2026 Buying Guide',
-			'desc'      => 'The Filmore Da Nang for foreigners: 30% quota, 50-year ownership under the Housing Law 2023, payment steps, prices from VND 131m/m² and a deposit checklist.',
+			'desc'      => 'The Filmore Da Nang for foreigners: 30% quota, 50-year ownership under the Housing Law 2023, payment steps, prices from VND 10.38bn and a deposit checklist.',
 			'points'    => array(
 				'The Filmore Da Nang for foreigners: the only condo in Da Nang foreigners can own and move into now (12/2026)',
 				'A completed 25-storey Han River tower, ready to move in',
 				'Foreigners may own up to 30% of the 206 apartments, for up to 50 years, extendable',
 				'Payment: VND 100m reservation, 10%, 85% + 2% maintenance at handover, 5% on certificate',
-				'Fast payment earns a 6% discount; prices from about VND 131m per m² before VAT',
+				'Fast payment earns a 6% discount; two-bedroom units from about VND 10.38 billion before VAT',
 			),
 			'faq'       => array(
 				array( 'Is The Filmore the only condo foreigners can own and move into now in Da Nang?', 'Yes – as of December 2026, The Filmore is the only apartment project in Da Nang that is both open to foreign ownership and already completed, so a foreign buyer can sign and move in right away. Other projects accepting foreign buyers are still under construction.' ),
 				array( 'Can foreigners buy The Filmore Da Nang?', 'Yes. The Filmore Da Nang for foreigners is open to foreign individuals permitted to enter Vietnam, within the 30% foreign quota of the building, under the Housing Law 2023.' ),
 				array( 'How long can a foreigner own an apartment at The Filmore Da Nang?', 'Up to 50 years from the date the ownership certificate is issued, extendable under the law; foreigners married to Vietnamese citizens may own long term.' ),
-				array( 'How much is The Filmore Da Nang for foreigners?', 'Foreign buyers have their own price column, about 5% above the Vietnamese price. In December 2026, two-bedroom units started from about VND 10.38 billion and a penthouse on levels 23 – 24 was about VND 45.9 billion for foreigners, before VAT.' ),
+				array( 'How much is The Filmore Da Nang for foreigners?', 'Foreign buyers have their own price column. In December 2026, two-bedroom units started from about VND 10.38 billion and a penthouse on levels 23 – 24 was about VND 45.9 billion for foreigners, before VAT.' ),
 				array( 'Can I view The Filmore Da Nang from overseas?', 'Yes. We arrange virtual tours and video calls, and private viewings in English when you are in Da Nang. Contact Hoang Hiep via Zalo/WhatsApp +84 904 567 009.' ),
 			),
 		),
@@ -4333,7 +4333,7 @@ HTML
 <h2>Can foreigners buy a The Filmore Da Nang penthouse?</h2>
 <p>Yes. Under Vietnam's <a href="{$law_en}">Housing Law 2023</a>, foreign individuals permitted to enter Vietnam may own apartments in commercial projects such as The Filmore, within the building's 30% foreign quota and for up to 50 years from the issue of the ownership certificate, extendable under the law. Foreigners married to Vietnamese citizens may own long term. Because the quota is counted per building, the developer must confirm in writing that a foreign allocation is available for the penthouse you choose. Our full guide: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
 <h2>Price and payment</h2>
-<p>In the December 2026 price list, a The Filmore Da Nang penthouse on levels 23 – 24 (218.8 m² gross, 206.4 m² net) is about VND 45.9 billion for foreign buyers and about VND 43.7 billion for Vietnamese buyers, before VAT – roughly VND 200 million per m². The larger penthouses on levels 21 – 22 are quoted on request. The fast-payment schedule – VND 100 million reservation, 10% within 7 days, 85% plus the 2% maintenance fund at handover, 5% on the certificate – earns a 6% discount.</p>
+<p>In the December 2026 price list, a The Filmore Da Nang penthouse on levels 23 – 24 (218.8 m² gross, 206.4 m² net) is about VND 45.9 billion for foreign buyers, before VAT. The larger penthouses on levels 21 – 22 are quoted on request. The fast-payment schedule – VND 100 million reservation, 10% within 7 days, 85% plus the 2% maintenance fund at handover, 5% on the certificate – earns a 6% discount.</p>
 <h2>Our view</h2>
 <p>With only four homes, a The Filmore Da Nang penthouse suits buyers who want a finished, managed home on the river rather than a short-term trade. When Hiệp shows these homes, two things are compared first: how much daylight the double-height void brings into the living room, and how each balcony lines up with the Dragon Bridge – two penthouses of the same size can feel very different. Vietnamese-speaking family members can read our <a href="{$fm_ph}">Vietnamese article on these penthouses</a>.</p>
 {$cta_fm_en}
