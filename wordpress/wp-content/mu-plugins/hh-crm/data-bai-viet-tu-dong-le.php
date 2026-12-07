@@ -20,7 +20,7 @@ function hh_posts_tu_dong_le( $posts ) {
 		'keywords_extra' => array( 'Sun Saphia Residence', 'cao tốc nội thị Đà Nẵng', 'đường Lê Văn Hiến mở rộng', 'hạ tầng Đà Nẵng 2026' ),
 		'project'  => 'sun-saphia-residence',
 		'schedule' => '2026-10-19 15:00',
-		'rev'      => 4, // 22/10: thêm phần mặt cắt, quỹ đất; 15/11: chuẩn SEO 100/100.
+		'rev'      => 5, // 22/10: thêm phần mặt cắt, quỹ đất; 15/11: chuẩn SEO 100/100; 08/12: mốc mặt bằng, khởi công 3/2027.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Cao tốc nội thị', 'Sun Saphia Residence' ),
 		'image'    => 'plugin:img/tin-tuc/cao-toc-noi-thi-da-nang-chu-lai.jpg',
@@ -53,6 +53,9 @@ function hh_posts_tu_dong_le( $posts ) {
 <li>Chủ tịch UBND thành phố cho rằng mốc 2031 là quá chậm và yêu cầu tính phương án rút ngắn thi công còn 1 – 2 năm (5/2026).</li>
 <li>Dự án đi song song với tuyến đường sắt đô thị nối sân bay Đà Nẵng về phía Nam.</li>
 </ul>
+<h2>Cập nhật 12/2026: chốt mốc mặt bằng và khởi công cao tốc nội thị Đà Nẵng</h2>
+<p>Theo <a href="https://viettimes.vn/da-nang-chot-moc-ban-giao-mat-bang-dot-dau-tuyen-duong-noi-trung-tam-thanh-pho-den-chu-lai-post208850.html" target="_blank" rel="noopener">Viettimes</a>, thành phố đã chốt lộ trình cho tuyến dài khoảng 87,6 km (từ nút giao Hồ Xuân Hương đến sân bay Chu Lai, kèm nhánh nối Nam Kỳ Khởi Nghĩa khoảng 4,3 km), tổng mức đầu tư khoảng 15.000 tỷ đồng: bàn giao mặt bằng chia 4 đợt, đợt đầu trước ngày 25/3/2027; khởi công trước ngày 29/3/2027 – sớm hơn mốc 10/2027 đề xuất trước đây; đưa toàn tuyến vào vận hành trước ngày 30/6/2030. Sở Tài chính và Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên được giao hoàn thiện hồ sơ 7 khu tái định cư phục vụ dự án (chưa công bố vị trí cụ thể).</p>
+<p>Với người mua dọc cao tốc nội thị Đà Nẵng, mốc khởi công sớm hơn khoảng nửa năm nghĩa là giai đoạn giải tỏa, tái định cư sẽ diễn ra ngay trong năm 2027 – nên kiểm tra kỹ thửa đất có nằm trong phạm vi thu hồi hoặc khu tái định cư dự kiến hay không trước khi xuống tiền.</p>
 <h2>Bất động sản nào hưởng lợi?</h2>
 <p><strong>Căn hộ ven biển Ngũ Hành Sơn</strong>: Lê Văn Hiến là trục song song đường biển Trường Sa. Khi tuyến hoàn thành, cư dân và khách thuê ở khu Sơn Thủy – Non Nước đi nhanh về Hội An, Tam Kỳ, Chu Lai, trong khi vẫn gần trung tâm. Đây là lợi thế cộng thêm cho các dự án mới như {$saphia} (30 tầng, 782 căn, bàn giao dự kiến 11/2028), bên cạnh dự án mở rộng đường ven biển Võ Nguyên Giáp – Trường Sa.</p>
 <p><strong>Đất nền phía Nam</strong>: các khu đô thị dọc trục như <a href="/du-an/khu-do-thi-1a-1b-dien-ngoc/">Khu đô thị 1A 1B Điện Ngọc</a>, <a href="/du-an/nam-hoi-an-city/">Nam Hội An City</a> và <a href="/du-an/vinh-an-hoa-city/">Vịnh An Hòa City</a> cạnh sân bay Chu Lai được rút ngắn thời gian về trung tâm Đà Nẵng.</p>
