@@ -136,3 +136,41 @@ Bình luận đầu dùng chung cho mọi video:
 - 2–3 video mỗi tuần, đăng vào khung **12h hoặc 20h30** (không trùng bài ảnh 8h, 15h, 19h).
 - Đăng thêm dạng Reels để Facebook đẩy cho người chưa theo dõi page.
 - Nên quay trước: **V01, V03, V05**. Dễ quay, có 1–2 người là làm được, và hợp kiểu đang được thả cười nhiều.
+
+---
+
+## Dạng Reels "chữ trên + clip phản ứng" (học từ page Thế hệ cợt nhả đi làm)
+
+**Công thức** (các video của page đó đạt 400K–1,3 triệu lượt xem):
+- Nửa trên là dải màu, chữ đậm 2–3 dòng, mở bằng "Khi…" hoặc "Ánh mắt… khi…", kể một nỗi khổ đi làm ai cũng gặp.
+- Nửa dưới là clip phản ứng 5–10 giây: chó, mèo, koala, mặt đơ… Không ai nói, chỉ có nhạc trend.
+- Video ngắn nên người xem coi đi coi lại nhiều lần, nhờ vậy được Facebook đẩy mạnh.
+- Caption ngắn, rủ tag đồng nghiệp để được chia sẻ.
+
+**Bản sale BĐS:** dải màu navy/cam, logo "Dạ anh ơi~" ở góc. Clip tự quay (chó mèo trong nhà, đồng nghiệp diễn) hoặc lấy từ thư viện CapCut.
+**Không dùng** clip cắt từ phim/hoạt hình: dễ bị tắt tiếng hoặc gỡ vì bản quyền.
+
+| # | Chữ trên | Clip gợi ý |
+|---|---|---|
+| R01 | Ánh mắt sale khi khách nói "để anh hỏi vợ đã": | Chó con mắt long lanh |
+| R02 | Sale nghe khách kể vừa mua căn khác hôm qua: | Mặt đơ, đứng hình |
+| R03 | Đầu tháng nghĩ xem hoa hồng tiêu sao cho hết, cuối tháng: | Ăn từng cọng mì |
+| R04 | 7h sáng Chủ Nhật, khách nhắn "em ơi anh qua xem nhà nhé": | Chó chui ra khỏi chăn |
+| R05 | Dear Santa: con chỉ cần 1 khách cọc trước Tết 🎄 | Ngồi chắp tay ước |
+| R06 | Khách seen 3 ngày rồi bỗng nhắn "em ơi": | Mèo bật dậy |
+| R07 | Lúc đi dẫn khách vs lúc về: | Mèo tươi tỉnh → mèo nằm bẹp |
+| R08 | Khi sếp báo công ty hỗ trợ marketing 100%: | Koala ngơ ngác rồi cười |
+| R09 | Khách hỏi "căn này còn bớt không em" lần thứ 7: | Thở dài, nhìn xa xăm |
+| R10 | Đồng nghiệp chốt deal trước mình 5 phút: | Mèo nhìn chằm chằm |
+| R11 | Phát tờ rơi lúc 12h trưa tháng 6: | Chó nằm le lưỡi |
+| R12 | Sale mới lần đầu cầm máy gọi khách: | Run cầm cập |
+| R13 | Khách nói "anh qua liền", 3 tiếng sau: | Bộ xương ngồi đợi |
+| R14 | Khách: "giá vậy hơi cao em ơi". Sale biết khách quan tâm thật rồi: | Cười mỉm |
+| R15 | Trưởng phòng: "họp 15 phút thôi". 1 tiếng sau: | Ngủ gật |
+| R16 | Làm sale lâu, nói chuyện với mẹ cũng "dạ chị": | Mặt hoảng hốt |
+| R17 | Crush hỏi "anh có nhà chưa": | Quay mặt đi |
+| R18 | Khách đặt cọc xong: | Mèo nhảy múa |
+| R19 | Ngày nhận hoa hồng vs 10 ngày sau: | Béo → gầy |
+| R20 | Tag đứa đồng nghiệp lúc nào cũng "để em check lại bảng giá": | Chó đeo kính |
+
+Caption mẫu: `Có ai giống vậy ko :))` + tag đồng nghiệp. Bình luận đầu: link ứng tuyển như các bài khác.
