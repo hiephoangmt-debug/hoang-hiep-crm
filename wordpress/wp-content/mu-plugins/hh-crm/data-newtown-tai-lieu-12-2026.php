@@ -19,11 +19,17 @@ function hh_newtown_1226_docs() {
 		array( 'Newtown Diamond – Pháp lý', $d( '13keBpkIEheVFmb0vLN0kv0JUiG_ZuBuk' ), 'Pháp lý' ),
 		array( 'Newtown Diamond – Hỏi đáp (Q&A)', $d( '1Ymp10F7fTnYCbyOlYE0JEJjYNmNReqUW' ), 'Đào tạo dự án' ),
 		array( 'Newtown Diamond – Hợp đồng giao dịch', $d( '1UTBSu2nkUn4nNs0QVnfFh8FnzqRJfiOY' ), 'Pháp lý' ),
+		array( 'Newtown Diamond – Bảng hàng tòa Diamond + Ruby', 'https://docs.google.com/spreadsheets/d/1onnQxFKji3W1zvxgYoNM_F8Kq_yDeYQ1/edit', 'Bảng giá & chính sách' ),
+		array( 'Newtown Diamond – Phiếu tính giá', $d( '1SowDqeoNQ4WgjQKWEM421k7pwyZzYApt' ), 'Bảng giá & chính sách' ),
+		array( 'Newtown Diamond – Tài liệu bán hàng', $d( '1UlO0rYKfqW12Ns35y_4wWi_t0f7OOE3N' ), 'Đào tạo dự án' ),
+		array( 'Newtown Diamond – Chính sách bán hàng (bộ 2)', $d( '1-Y7P2-N0YD02bjzWr8BNh3rIzOVsv9J7' ), 'Bảng giá & chính sách' ),
+		array( 'Newtown Diamond – Hồ sơ mẫu biểu', $d( '1Prjc1rnK1aGZ_VVm6bZ0PyXHxxEoX4jD' ), 'Pháp lý' ),
+		array( 'Newtown Diamond – Link tổng hợp', $d( '1pr0D0-sUlNv97C4-s60rtMRP484Wpa0j' ), 'Khác' ),
 	);
 }
 
 function hh_newtown_1226_apply() {
-	if ( get_option( 'hh_newtown_1226' ) || ! post_type_exists( 'hh-tai-lieu' ) ) {
+	if ( get_option( 'hh_newtown_1226b' ) || ! post_type_exists( 'hh-tai-lieu' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'newtown-diamond-da-nang', OBJECT, 'du-an' );
@@ -44,6 +50,6 @@ function hh_newtown_1226_apply() {
 		update_post_meta( $id, '_hh_doc_group', $d[2] );
 		update_post_meta( $id, '_hh_doc_link', $d[1] );
 	}
-	update_option( 'hh_newtown_1226', 1, false );
+	update_option( 'hh_newtown_1226b', 1, false );
 }
 add_action( 'init', 'hh_newtown_1226_apply', 120 );
