@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "316 m² sàn",
+  "THÔ HAY",
+  "nội thất?"
+ ],
+ "question": "Park Home Casamia nhận nhà kiểu nào?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-noi-that-phong-khach.jpg",
+ "data_title": [
+  "Casamia Balanca",
+  "PARK HOME"
+ ],
+ "rows": [
+  [
+   "178 m²",
+   "Diện tích đất",
+   "Phân khu Park Home"
+  ],
+  [
+   "316,09 m²",
+   "Diện tích sàn",
+   "Nhà phố vườn"
+  ],
+  [
+   "2026",
+   "Bàn giao thô",
+   "Nhận nhà 2026"
+  ],
+  [
+   "2027",
+   "Bàn giao nội thất",
+   "Nhận nhà 2027"
+  ],
+  [
+   "13,86 tỷ",
+   "Full nội thất chỉ từ",
+   "Đã gồm VAT"
+  ]
+ ],
+ "note": "Theo CSBH 09/09/2026 của chủ đầu tư",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-noi-that-phong-tam.jpg",
+ "photo_caption": "Phối cảnh nội thất Casamia Balanca",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

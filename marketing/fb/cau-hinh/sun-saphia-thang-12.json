@@ -1,0 +1,85 @@
+{
+ "tag": "THÁNG 12 · SUN SAPHIA RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Mùa lễ hội cuối năm bên biển Sơn Thủy",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "20–25°C",
+   "trời mát"
+  ],
+  [
+   "30/12–3/1",
+   "lễ hội năm mới"
+  ],
+  [
+   "15–20",
+   "thuyền hoa sông Hàn"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Nguồn: Vietnam+, DanangStay · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Biển tháng 12",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "mùa lễ hội cuối năm",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}
