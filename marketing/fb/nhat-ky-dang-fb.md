@@ -343,6 +343,7 @@
 | 07/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Sống chậm Casamia – bản ngắn, 2 ảnh | /du-an/casamia-balanca-hoi-an/ |
 | 07/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
 | 07/12/2026 | Hoàng Hiệp | 11:00 | (tự chọn, không có tin mới) Nhà ở xã hội Đà Nẵng: sắp khởi công 8 dự án ~4.575 căn (ảnh bài web; +0 tin phụ; 1 link ở bình luận) | /khoi-cong-8-du-an-nha-o-xa-hoi-da-nang-2026/ |
+| 07/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Penthouse The Filmore – 4 căn thông tầng tầng 21–24 (+0 tin nhắc trong bài; không link) | /penthouse-the-filmore-da-nang/ |
 | CHỜ | Sun | 08/12 | (bài web 06/12 16:30) Ngắm bình minh ở Sun Saphia | ngam-binh-minh-o-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 08/12 | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – LƯU Ý: dự án đất TMDV, cần kiểm tra pháp lý trước khi đăng | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 08/12 | (bài web 07/12 11:30) Thuế cho thuê căn hộ Sun Saphia (07:15 web còn 404) | thue-cho-thue-can-ho-sun-saphia-residence (chờ) |
