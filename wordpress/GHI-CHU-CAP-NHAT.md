@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.438**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.439**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.439 (giao diện 2.16.72)
+
+- Trợ lý chat "Hỏi em nhé" được nạp tài liệu bán hàng mới: The Filmore (dự án duy nhất ở Đà Nẵng người nước ngoài sở hữu được và ở ngay; hạn mức 30%, 50 năm; giá riêng cho người nước ngoài – khách nước ngoài chỉ được báo giá người nước ngoài; penthouse), căn tầng đỉnh / penthouse Spana (gợi ý duplex), Cora, S-Light, Capital Square cập nhật 12/2026. Chat ở mọi trang (kể cả bài tiếng Anh) đều dùng được các thông tin này.
 
 ## Có gì mới – 2.20.438 (giao diện 2.16.72)
 
