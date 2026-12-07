@@ -1,7 +1,13 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.441**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.442**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.442 (giao diện 2.16.72)
+
+- Newtown Diamond cập nhật theo tài liệu bán hàng 12/2026: giá chỉ từ (1PN từ 3,50 tỷ, 1PN+1 từ 5,46 tỷ, 2PN từ 5,74 tỷ, 3PN từ 7,22 tỷ, gồm VAT & phí bảo trì), bảng giá theo tòa The Ruby / The Diamond, chính sách quỹ chủ đầu tư (quà 380 triệu, chiết khấu 5% / 9%, vay 0% lãi 24 tháng, đến 31/12/2026) và căn chuyển nhượng hợp đồng, lịch thanh toán, tiêu chuẩn bàn giao thô / hoàn thiện, người nước ngoài chỉ mua trực tiếp từ chủ đầu tư.
+- Trợ lý chat: thêm tài liệu Newtown Diamond (giá theo tòa, chính sách, bàn giao, tiện ích).
+- Khu Sale – Tài liệu: thêm 6 link Newtown Diamond (bảng hàng, phiếu tính giá, tài liệu bán hàng, chính sách, hồ sơ mẫu biểu, link tổng hợp).
 
 ## Có gì mới – 2.20.441 (giao diện 2.16.72)
 
