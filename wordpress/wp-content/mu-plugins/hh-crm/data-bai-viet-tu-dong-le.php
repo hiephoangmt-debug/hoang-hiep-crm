@@ -3530,3 +3530,445 @@ HTML
 	);
 	return $posts;
 }
+
+/**
+ * Loạt bài penthouse theo từng dự án (anh Hiệp 07/12/2026: "Thêm các bài về penhouse các dự án").
+ * Chỉ dùng số liệu đã có trong dữ liệu dự án / bản vẽ chủ đầu tư; giá penthouse: liên hệ.
+ */
+add_filter( 'hh_news_posts', 'hh_posts_penthouse_du_an' );
+function hh_posts_penthouse_du_an( $posts ) {
+	$tong = '/penthouse-da-nang-du-an-va-gia/';
+	$neo  = '/penthouse-spana-cora-s-light-sun-neo-city/';
+
+	/* ---------------- 07/12 14:00 – Penthouse The Filmore ---------------- */
+	$fm = '/du-an/the-filmore-da-nang/';
+	$posts[] = array(
+		'slug'     => 'penthouse-the-filmore-da-nang',
+		'title'    => 'Penthouse The Filmore Đà Nẵng: 4 căn thông tầng 218,8 – 269,1 m² tầng 21 – 24 nhìn sông Hàn',
+		'excerpt'  => 'Penthouse The Filmore Đà Nẵng chỉ có 4 căn thông tầng trên tầng 21 – 24, diện tích tim tường 218,8 – 269,1 m², nhìn sông Hàn, cầu Rồng và biển. Bố trí hai tầng, số phòng ngủ, tiêu chuẩn bàn giao và cách xem căn.',
+		'keyword'  => 'penthouse The Filmore Đà Nẵng',
+		'keywords_extra' => array( 'penthouse ven sông Hàn', 'căn hộ thông tầng Bạch Đằng', 'The Filmore Đà Nẵng' ),
+		'project'  => 'the-filmore-da-nang',
+		'schedule' => '2026-12-07 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'The Filmore', 'Penthouse', 'Sông Hàn' ),
+		'image'    => 'plugin:img/the-filmore/the-filmore-mat-dung-view-song-han.jpg',
+		'image_alt' => 'Penthouse The Filmore Đà Nẵng – tòa 25 tầng mặt tiền Bạch Đằng nhìn sông Hàn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Penthouse The Filmore Đà Nẵng</strong> là nhóm căn hiếm nhất của tòa căn hộ 25 tầng mặt tiền Bạch Đằng: cả tòa 206 căn chỉ có 4 căn penthouse thông tầng, nằm trên tầng 21 – 24, diện tích tim tường 218,8 – 269,1 m² (thông thủy 206,4 – 254 m²). Bài này tổng hợp bố trí từng loại, hướng nhìn và những điểm cần xem trước khi hỏi giá, dựa trên mặt bằng chủ đầu tư. Thông tin chung của tòa xem tại trang <a href="{$fm}">dự án The Filmore Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse The Filmore Đà Nẵng có mấy loại?</h2>
+<p>Theo mặt bằng tầng 21 – 24 của chủ đầu tư, penthouse The Filmore Đà Nẵng chia hai loại, mỗi loại có 2 căn, đều là căn thông tầng có cầu thang riêng trong căn:</p>
+<table>
+<thead><tr><th>Loại</th><th>Tầng</th><th>Tim tường</th><th>Thông thủy</th><th>Phòng ngủ</th></tr></thead>
+<tbody>
+<tr><td>Penthouse lớn</td><td>21 – 22</td><td>269,1 m²</td><td>254 m²</td><td>4 (1 master tầng dưới + 3 tầng trên) và phòng làm việc</td></tr>
+<tr><td>Penthouse nhỏ</td><td>23 – 24</td><td>218,8 m²</td><td>206,4 m²</td><td>4 (1 master tầng dưới + 3 tầng trên)</td></tr>
+</tbody>
+</table>
+<p>Số căn trên mỗi tầng do chủ đầu tư công bố trong bộ mặt bằng; con số chính thức theo hợp đồng mua bán từng căn.</p>
+<!--hh-img:img/the-filmore/the-filmore-layout-penthouse-ph1.jpg|Mặt bằng penthouse The Filmore Đà Nẵng loại lớn tầng 21 – 22: 269,1 m² tim tường, 254 m² thông thủy (bản vẽ chủ đầu tư)-->
+<h2>Bố trí hai tầng trong căn</h2>
+<p><strong>Loại lớn (tầng 21 – 22):</strong> tầng dưới là phòng khách liền bếp đảo và bàn ăn khoảng 8 chỗ, ban công góc, phòng ngủ master có phòng tắm bồn và một phòng làm việc riêng. Tầng trên có phòng junior master, hai phòng ngủ, hai phòng tắm và ban công; phía phòng khách để trống thông tầng nên trần phòng khách cao gấp đôi.</p>
+<p><strong>Loại nhỏ (tầng 23 – 24):</strong> tầng dưới gồm phòng khách, bếp – ăn và phòng master; tầng trên có junior master và hai phòng ngủ. Cách chia này hợp gia đình nhiều thế hệ: ông bà ở tầng dưới, con cháu ở tầng trên, vẫn chung không gian sinh hoạt.</p>
+<!--hh-img:img/the-filmore/the-filmore-layout-penthouse-ph2.jpg|Penthouse The Filmore Đà Nẵng loại tầng 23 – 24: 218,8 m² tim tường, phòng khách thông tầng (bản vẽ chủ đầu tư)-->
+<h2>Hướng nhìn và vị trí</h2>
+<p>Tòa The Filmore nằm ở góc Bạch Đằng – Bình Minh 5, phường Hải Châu, trực diện sông Hàn, gần phố đi bộ Bạch Đằng. Từ tầng 21 trở lên, penthouse The Filmore Đà Nẵng nhìn bao quát sông Hàn, cầu Rồng và hướng biển Mỹ Khê – đây là lợi thế khó có ở dự án mới ven sông vì quỹ đất mặt sông gần như không còn.</p>
+<p>Tòa có tổng thầu Delta, quản lý vận hành CBRE, đã hoàn thiện và có thể nhận nhà ở ngay, sổ hồng sở hữu lâu dài theo dữ liệu dự án. Tổng quan dự án cũng được <a href="https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html">CafeLand</a> giới thiệu.</p>
+<h2>Tiện ích và bàn giao</h2>
+<ul>
+<li>Hồ bơi vô cực trên tầng thượng, khu Sky Lounge, phòng gym (hệ tiện ích Wellness by Well-tech).</li>
+<li>Kính Low-E kịch trần giúp mở tầm nhìn sông.</li>
+<li>Penthouse bàn giao hoàn thiện cơ bản theo bảng vật liệu riêng của chủ đầu tư; Hiệp gửi bảng chi tiết từng hạng mục khi anh chị cần.</li>
+</ul>
+<!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Hồ bơi vô cực tầng thượng – tiện ích ngay trên penthouse The Filmore Đà Nẵng (ảnh chủ đầu tư)-->
+<h2>Giá penthouse The Filmore Đà Nẵng</h2>
+<p>Chủ đầu tư không công bố giá penthouse công khai. Để tham chiếu, giỏ hàng tháng 11/2026 có căn 2PN chỉ từ 9,89 tỷ (chưa VAT), đơn giá từ khoảng 131 triệu/m². Chính sách hiện hành: chiết khấu 6% khi thanh toán nhanh, hỗ trợ lãi suất 8 tháng khi vay VPBank, miễn phí quản lý 1 năm, đặt cọc 100 triệu/căn. Giá penthouse The Filmore Đà Nẵng từng căn: liên hệ.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Với 4 căn, penthouse The Filmore Đà Nẵng phù hợp người mua để ở lâu dài hoặc giữ tài sản ven sông Hàn hơn là lướt sóng. Khi khách nhờ Hiệp xem căn, hai điểm Hiệp luôn so trước là khoảng thông tầng (lấy sáng phòng khách) và vị trí ban công so với hướng cầu Rồng – hai căn cùng diện tích có thể khác nhau nhiều về tầm nhìn.</p>
+<p>Muốn so với penthouse các dự án khác, anh chị đọc bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a>. Đặt lịch xem căn thực tế: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: mặt bằng tầng 21 – 24 và chính sách bán hàng 11/2026 của chủ đầu tư; dữ liệu dự án The Filmore Đà Nẵng. Giá tham khảo, giá chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse The Filmore Đà Nẵng: 4 căn 218 – 269 m²',
+			'desc'      => 'Penthouse The Filmore Đà Nẵng: 4 căn thông tầng tầng 21 – 24, 218,8 – 269,1 m², 4 phòng ngủ, nhìn sông Hàn – cầu Rồng. Bố trí, bàn giao, chính sách.',
+			'points'    => array(
+				'Penthouse The Filmore Đà Nẵng chỉ có 4 căn thông tầng trên tầng 21 – 24',
+				'Diện tích tim tường 218,8 – 269,1 m², thông thủy 206,4 – 254 m², 4 phòng ngủ',
+				'Nhìn sông Hàn, cầu Rồng và hướng biển; tòa đã hoàn thiện, sổ hồng lâu dài',
+				'Chính sách: chiết khấu 6% thanh toán nhanh, hỗ trợ lãi 8 tháng khi vay; giá penthouse liên hệ',
+			),
+			'faq'       => array(
+				array( 'Penthouse The Filmore Đà Nẵng có bao nhiêu căn?', 'Penthouse The Filmore Đà Nẵng có 4 căn thông tầng: 2 căn loại lớn tầng 21 – 22 (269,1 m²) và 2 căn loại tầng 23 – 24 (218,8 m²).' ),
+				array( 'Penthouse The Filmore Đà Nẵng có mấy phòng ngủ?', 'Cả hai loại đều có 4 phòng ngủ: master ở tầng dưới, junior master và 2 phòng ngủ ở tầng trên; loại lớn có thêm phòng làm việc.' ),
+				array( 'Giá penthouse The Filmore Đà Nẵng bao nhiêu?', 'Chủ đầu tư không công bố giá penthouse công khai. Liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng căn và chính sách hiện hành.' ),
+				array( 'Penthouse The Filmore Đà Nẵng nhận nhà được chưa?', 'Tòa The Filmore đã hoàn thiện, có thể nhận nhà ở ngay theo dữ liệu dự án; sổ hồng sở hữu lâu dài.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html', 'https://www.filmoredanang.vn/' ),
+	);
+
+	/* ---------------- 08/12 09:30 – Penthouse Nobu Residences ---------------- */
+	$nb = '/du-an/nobu-da-nang/';
+	$posts[] = array(
+		'slug'     => 'penthouse-nobu-residences-da-nang',
+		'title'    => 'Penthouse Nobu Residences Đà Nẵng: 2 căn khoảng 372 m² tầng 41 và 6 Sky Villa hồ bơi riêng',
+		'excerpt'  => 'Penthouse Nobu Residences Đà Nẵng chỉ có 2 căn khoảng 372 m² trên tầng 41, ngay dưới nhà hàng Nobu; bên dưới là 6 căn Sky Villa có hồ bơi riêng 254 – 288 m². Vị trí trong tháp 43 tầng, tầm nhìn biển Mỹ Khê, đơn giá tham khảo và pháp lý cần hỏi.',
+		'keyword'  => 'penthouse Nobu Residences Đà Nẵng',
+		'keywords_extra' => array( 'Sky Villa Nobu Đà Nẵng', 'căn hộ hàng hiệu ven biển Mỹ Khê', 'Nobu Đà Nẵng' ),
+		'project'  => 'nobu-da-nang',
+		'schedule' => '2026-12-08 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Nobu Đà Nẵng', 'Penthouse', 'Căn hộ hàng hiệu' ),
+		'image'    => 'plugin:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg',
+		'image_alt' => 'Penthouse Nobu Residences Đà Nẵng – tháp 43 tầng ven biển Mỹ Khê (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Penthouse Nobu Residences Đà Nẵng</strong> là hai căn ở vị trí cao nhất dành cho cư dân trong tháp 43 tầng góc Võ Văn Kiệt – Võ Nguyên Giáp: mỗi căn khoảng 372 m², nằm trên tầng 41, ngay dưới nhà hàng Nobu. Ngay bên dưới là 6 căn Sky Villa có hồ bơi riêng. Bài này gom lại những gì đã được công bố về dòng căn đỉnh tháp, để anh chị biết cần hỏi gì trước khi xem chi tiết trên trang <a href="{$nb}">dự án Nobu Residences Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse Nobu Residences Đà Nẵng nằm ở đâu trong tháp?</h2>
+<p>Theo sơ đồ phân bổ chức năng 43 tầng của chủ đầu tư, tòa tháp chia thành các khối rõ ràng:</p>
+<table>
+<thead><tr><th>Tầng</th><th>Chức năng</th></tr></thead>
+<tbody>
+<tr><td>42 – 43</td><td>Nhà hàng Nobu, bar trên không</td></tr>
+<tr><td>41</td><td>Penthouse (2 căn)</td></tr>
+<tr><td>38 – 40</td><td>Sky Villa có hồ bơi riêng (6 căn)</td></tr>
+<tr><td>19 – 36</td><td>Căn hộ thương hiệu Nobu</td></tr>
+<tr><td>18</td><td>Tầng tiện ích, hồ bơi vô cực nước ấm</td></tr>
+<tr><td>7 – 16</td><td>Khách sạn Nobu</td></tr>
+<tr><td>1 – 6</td><td>Khối đế dịch vụ</td></tr>
+</tbody>
+</table>
+<p>Tầng 17 và 37 là tầng lánh nạn. Nghĩa là penthouse Nobu Residences Đà Nẵng tách hẳn khỏi khối khách sạn bên dưới, chỉ chung tầng trên với khu nhà hàng.</p>
+<!--hh-img:img/nobu-da-nang/nobu-da-nang-phan-bo-chuc-nang-tang.jpg|Sơ đồ 43 tầng: penthouse Nobu Residences Đà Nẵng ở tầng 41, Sky Villa tầng 38 – 40 (tài liệu chủ đầu tư)-->
+<h2>Diện tích penthouse và Sky Villa</h2>
+<table>
+<thead><tr><th>Dòng căn</th><th>Số căn</th><th>Diện tích tham khảo</th><th>Giá</th></tr></thead>
+<tbody>
+<tr><td>Penthouse</td><td>2</td><td>Khoảng 372 m²</td><td>Liên hệ</td></tr>
+<tr><td>Sky Villa hồ bơi riêng</td><td>6</td><td>Khoảng 254 – 288 m²</td><td>Liên hệ</td></tr>
+</tbody>
+</table>
+<p>Lưu ý: một số nguồn ghi diện tích penthouse khoảng 358,5 – 424 m². Con số chính xác của từng căn theo bản vẽ và hợp đồng chủ đầu tư; Hiệp sẽ gửi khi anh chị cần đối chiếu.</p>
+<!--hh-img:img/nobu-da-nang/nobu-da-nang-sky-villa-ho-boi-rieng.jpg|Sky Villa có hồ bơi riêng ngay dưới penthouse Nobu Residences Đà Nẵng (phối cảnh chủ đầu tư)-->
+<h2>Thương hiệu và thiết kế</h2>
+<p>Nobu Đà Nẵng do VCRE (Viet Capital Real Estate) phát triển theo giấy phép thương hiệu của Nobu Hospitality – thương hiệu của Robert De Niro, đầu bếp Nobu Matsuhisa và Meir Teper. Đây là dự án Nobu Residences đầu tiên tại Đông Nam Á. Kiến trúc lấy cảm hứng quạt giấy Nhật Bản (Sensu), nội thất phong cách Japandi; Newtecons thi công.</p>
+<p>Với penthouse Nobu Residences Đà Nẵng, cái người mua trả thêm không chỉ là mét vuông mà là dịch vụ vận hành theo tiêu chuẩn Nobu, nhà hàng Nobu ngay tầng trên và tầm nhìn biển Mỹ Khê – bán đảo Sơn Trà từ gần đỉnh tòa tháp cao khoảng 186 m. Thông tin tổng quan dự án cũng được <a href="https://cafeland.vn/du-an/to-hop-can-ho-khach-san-nobu-residences-da-nang-4356.html">CafeLand</a> giới thiệu.</p>
+<h2>Giá penthouse Nobu Residences Đà Nẵng</h2>
+<p>Chủ đầu tư chưa công bố giá penthouse công khai. Mặt bằng đơn giá căn hộ tham khảo khoảng 145 – 205 triệu/m² tùy tầng và hướng (một số nguồn ghi 150 – 250 triệu/m²); căn 1PN tham khảo khoảng 6,63 – 9,06 tỷ. Giá penthouse Nobu Residences Đà Nẵng: liên hệ để nhận theo từng căn. Bảng tổng hợp các loại căn xem bài <a href="/gia-nobu-residences-da-nang-bao-nhieu/">giá Nobu Residences Đà Nẵng</a>.</p>
+<h2>Pháp lý và tiến độ cần hỏi kỹ</h2>
+<ul>
+<li><strong>Thời hạn sở hữu:</strong> các nguồn chưa thống nhất – có nguồn ghi sở hữu lâu dài cho người Việt Nam, nguồn khác ghi đất thương mại dịch vụ đến năm 2060. Cần đối chiếu hợp đồng mua bán.</li>
+<li><strong>Tiến độ:</strong> khởi công quý 2/2024; tháng 5/2026 đổ bê tông sàn tầng 8; dự kiến hoàn thiện, bàn giao năm 2027.</li>
+<li><strong>Cho thuê:</strong> căn hộ có thể tham gia chương trình cho thuê do Nobu Hospitality vận hành; điều kiện cụ thể theo hợp đồng.</li>
+</ul>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khách hỏi Hiệp nên chọn penthouse hay Sky Villa, Hiệp thường hỏi lại một câu: anh chị cần hồ bơi riêng hay cần căn lớn nhất? Sky Villa nhỏ hơn khoảng 84 – 118 m² nhưng có hồ bơi riêng; penthouse Nobu Residences Đà Nẵng rộng hơn và chỉ có 2 căn. So với penthouse các dự án ven sông, xem bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a>.</p>
+<p>Nhận bản vẽ, chính sách và lịch xem nhà mẫu: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: sơ đồ phân bổ chức năng tầng và tài liệu dự án Nobu Residences Đà Nẵng; CafeLand. Diện tích, giá tham khảo – số chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse Nobu Residences Đà Nẵng: 2 căn 372 m² tầng 41',
+			'desc'      => 'Penthouse Nobu Residences Đà Nẵng: 2 căn khoảng 372 m² tầng 41 dưới nhà hàng Nobu, 6 Sky Villa hồ bơi riêng 254 – 288 m², view biển Mỹ Khê.',
+			'points'    => array(
+				'Penthouse Nobu Residences Đà Nẵng: 2 căn khoảng 372 m² trên tầng 41',
+				'Tầng 38 – 40 có 6 Sky Villa hồ bơi riêng khoảng 254 – 288 m²',
+				'Đơn giá căn hộ tham khảo 145 – 205 triệu/m²; giá penthouse liên hệ',
+				'Khởi công quý 2/2024, dự kiến bàn giao năm 2027; thời hạn sở hữu cần đối chiếu hợp đồng',
+			),
+			'faq'       => array(
+				array( 'Penthouse Nobu Residences Đà Nẵng có bao nhiêu căn?', 'Có 2 căn penthouse khoảng 372 m² trên tầng 41; bên dưới tầng 38 – 40 có 6 căn Sky Villa có hồ bơi riêng.' ),
+				array( 'Penthouse Nobu Residences Đà Nẵng ở tầng mấy?', 'Theo sơ đồ chức năng của chủ đầu tư, penthouse ở tầng 41, ngay dưới nhà hàng Nobu và bar trên không ở tầng trên cùng.' ),
+				array( 'Giá penthouse Nobu Residences Đà Nẵng bao nhiêu?', 'Chủ đầu tư chưa công bố công khai. Đơn giá căn hộ tham khảo khoảng 145 – 205 triệu/m²; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng căn.' ),
+				array( 'Khi nào penthouse Nobu Residences Đà Nẵng bàn giao?', 'Dự án khởi công quý 2/2024, dự kiến hoàn thiện và bàn giao trong năm 2027 theo kế hoạch chủ đầu tư.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/to-hop-can-ho-khach-san-nobu-residences-da-nang-4356.html', 'https://newtecons.vn/newtecons-va-vcre-hop-tac-chien-luoc-kien-tao-sieu-pham-nobu-da-nang/' ),
+	);
+
+	/* ---------------- 08/12 14:00 – Penthouse Sun Ponte Residence ---------------- */
+	$sp = '/du-an/sun-ponte-residence/';
+	$posts[] = array(
+		'slug'     => 'penthouse-sun-ponte-residence',
+		'title'    => 'Penthouse Sun Ponte Residence: 7 căn tầng 25 – 26 trần cao 7 m, mặt tiền sông Hàn giữa cầu Rồng và cầu Trần Thị Lý',
+		'excerpt'  => 'Penthouse Sun Ponte Residence chỉ có 7 căn trên tầng 25 – 26 của tòa tháp 26 tầng Sun Group, chiều cao tầng 7 m, nhìn trực diện sông Hàn. Vị trí trong tháp, hướng nhìn, tiến độ bàn giao và mức giá căn hộ tham khảo để so sánh.',
+		'keyword'  => 'penthouse Sun Ponte Residence',
+		'keywords_extra' => array( 'Sun Ponte Residence Đà Nẵng', 'penthouse Sun Group Đà Nẵng', 'căn hộ Trần Hưng Đạo' ),
+		'project'  => 'sun-ponte-residence',
+		'schedule' => '2026-12-08 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Ponte Residence', 'Penthouse', 'Sun Group' ),
+		'image'    => 'plugin:img/sun-ponte/sun-ponte-nhin-tu-song-han.jpg',
+		'image_alt' => 'Penthouse Sun Ponte Residence – tòa tháp 26 tầng nhìn từ sông Hàn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Penthouse Sun Ponte Residence</strong> là dòng căn trên cùng của tòa tháp 26 tầng Sun Group trên đường Trần Hưng Đạo: cả tòa 495 căn hộ chỉ có 7 penthouse, đặt ở tầng 25 – 26, nơi chiều cao tầng lên tới 7 m theo sơ đồ của chủ đầu tư. Tòa nằm giữa cầu Rồng và cầu Trần Thị Lý, mặt trước nhìn trực diện sông Hàn. Thông tin đầy đủ của dự án xem tại trang <a href="{$sp}">Sun Ponte Residence</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse Sun Ponte Residence nằm ở tầng nào?</h2>
+<p>Theo sơ đồ chiều cao tầng của chủ đầu tư, tòa The Ponte gồm hai khối, nối với nhau ở các tầng cao:</p>
+<table>
+<thead><tr><th>Tầng</th><th>Công năng</th><th>Chiều cao tầng</th></tr></thead>
+<tbody>
+<tr><td>25 – 26</td><td>Penthouse</td><td>7 m</td></tr>
+<tr><td>19 – 24</td><td>Tầng connection nối hai khối</td><td>3,5 – 3,8 m</td></tr>
+<tr><td>18</td><td>Tầng loft</td><td>5 m</td></tr>
+<tr><td>3A – 17</td><td>Căn hộ điển hình</td><td>3,5 m</td></tr>
+<tr><td>3</td><td>Tiện ích: bể bơi ngoài trời, gym, yoga, xông hơi, kids club</td><td>5 m</td></tr>
+<tr><td>1 – 2</td><td>Shophouse (26 căn)</td><td>7 m và 4,5 m</td></tr>
+</tbody>
+</table>
+<p>Chiều cao tầng 7 m – gấp đôi tầng căn hộ thường – là khác biệt lớn nhất của penthouse Sun Ponte Residence: không gian sống thoáng và khác hẳn các tầng căn hộ bên dưới. Bố trí từng căn theo bản vẽ chủ đầu tư.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-chieu-cao-tang.jpg|Sơ đồ chiều cao tầng: penthouse Sun Ponte Residence ở tầng 25 – 26, cao 7 m (tài liệu chủ đầu tư)-->
+<h2>Hướng nhìn từ tầng 25 – 26</h2>
+<p>Mặt trước tòa tháp nhìn trực diện sông Hàn; đầu hồi một bên nhìn sông Hàn – cầu Trần Thị Lý, bên kia nhìn sông Hàn – cầu Rồng; mặt sau nhìn về biển Mỹ Khê và thành phố. Ở tầng 25 – 26, penthouse Sun Ponte Residence là một trong số ít căn trong tòa nhìn được cả sông lẫn biển. Từ dự án đi cầu Rồng khoảng 1 phút, biển Mỹ Khê 3 – 5 phút, sân bay khoảng 10 phút.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-toan-canh-cau-rong.jpg|Toàn cảnh cầu Rồng và sông Hàn – hướng nhìn của penthouse Sun Ponte Residence (ảnh chủ đầu tư)-->
+<h2>Tiến độ và pháp lý</h2>
+<ul>
+<li>Khởi công quý 1/2024; tháng 3/2026 bắt đầu bàn giao căn hộ phân khu The Ponte, dự kiến hoàn tất quý 3/2026.</li>
+<li>Ảnh flycam tháng 11/2026: tòa tháp đã hoàn thiện mặt ngoài, dãy nhà phố – biệt thự The Rio ven sông đang hoàn thiện.</li>
+<li>Căn hộ sở hữu lâu dài theo dữ liệu dự án.</li>
+</ul>
+<p>Hai năm thi công của dự án từng được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> ghi lại bằng ảnh. Với người mua penthouse Sun Ponte Residence, việc tòa đã gần xong giúp xem được tầm nhìn thật thay vì chỉ nhìn phối cảnh.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg|Ảnh flycam thực tế 11/2026: tòa Sun Ponte hoàn thiện mặt ngoài bên cầu Rồng-->
+<h2>Giá penthouse Sun Ponte Residence</h2>
+<p>Chủ đầu tư chưa công bố giá penthouse công khai. Để tham chiếu, bảng giá căn hộ tầng 8 có đơn giá khoảng 64 – 96 triệu/m² tùy hướng: trực diện sông Hàn 86 – 96 triệu/m², hướng cầu Rồng khoảng 82 triệu/m², hướng cầu Trần Thị Lý 66 – 74 triệu/m², hướng biển – thành phố 64 – 72 triệu/m². Penthouse ở tầng cao và có chiều cao tầng lớn thường có đơn giá riêng. Giá penthouse Sun Ponte Residence từng căn: liên hệ.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>7 căn trên 495 căn hộ là tỷ lệ rất nhỏ, nên Hiệp khuyên anh chị quan tâm penthouse Sun Ponte Residence nên xem căn trực tiếp ở tầng 25 – 26 trước khi chọn hướng: căn nhìn cầu Rồng có pháo hoa dịp lễ hội, căn hướng biển đón gió và bình minh. Anh chị muốn khai thác cho thuê có thể tham khảo bài <a href="/thue-can-ho-sun-ponte-residence/">giá thuê căn hộ Sun Ponte Residence</a>; muốn so với penthouse dự án khác thì đọc bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a> hoặc <a href="{$neo}">penthouse Spana, Cora, S-Light</a>.</p>
+<p>Đặt lịch xem penthouse: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: sơ đồ chiều cao tầng, mặt bằng và bảng giá tầng 8 của chủ đầu tư; VnExpress; ảnh flycam 11/2026. Giá tham khảo, giá chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse Sun Ponte Residence: 7 căn tầng 25 – 26',
+			'desc'      => 'Penthouse Sun Ponte Residence: 7 căn trên tầng 25 – 26, chiều cao tầng 7 m, nhìn sông Hàn giữa cầu Rồng và cầu Trần Thị Lý. Tiến độ, hướng, giá tham khảo.',
+			'points'    => array(
+				'Penthouse Sun Ponte Residence: 7 căn trên tầng 25 – 26 của tòa tháp 26 tầng',
+				'Chiều cao tầng penthouse 7 m theo sơ đồ chủ đầu tư',
+				'Mặt trước nhìn sông Hàn, đầu hồi nhìn cầu Rồng và cầu Trần Thị Lý, mặt sau hướng biển',
+				'Bàn giao căn hộ từ 3/2026; đơn giá căn hộ tầng 8 tham khảo 64 – 96 triệu/m², giá penthouse liên hệ',
+			),
+			'faq'       => array(
+				array( 'Penthouse Sun Ponte Residence có bao nhiêu căn?', 'Tòa tháp 26 tầng có 495 căn hộ, trong đó 7 căn penthouse trên tầng 25 – 26.' ),
+				array( 'Penthouse Sun Ponte Residence cao bao nhiêu?', 'Theo sơ đồ chiều cao tầng của chủ đầu tư, tầng penthouse cao 7 m, gấp đôi tầng căn hộ điển hình 3,5 m.' ),
+				array( 'Giá penthouse Sun Ponte Residence bao nhiêu?', 'Chủ đầu tư chưa công bố công khai. Đơn giá căn hộ tầng 8 tham khảo 64 – 96 triệu/m² tùy hướng; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá penthouse.' ),
+				array( 'Penthouse Sun Ponte Residence đã nhận nhà được chưa?', 'Phân khu The Ponte bắt đầu bàn giao căn hộ từ tháng 3/2026, dự kiến hoàn tất quý 3/2026; thời điểm từng căn theo hợp đồng.' ),
+			),
+		),
+		'sources'  => array( 'https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html' ),
+	);
+
+	/* ---------------- 09/12 09:30 – Penthouse / Sky Villa Peninsula Private ---------------- */
+	$pv = '/du-an/peninsula-private-da-nang/';
+	$posts[] = array(
+		'slug'     => 'penthouse-peninsula-private-da-nang',
+		'title'    => 'Penthouse Peninsula Private Đà Nẵng: dòng Signature Sky Villa tầng 38 – 39, căn 4 phòng ngủ đến 282,1 m²',
+		'excerpt'  => 'Penthouse Peninsula Private Đà Nẵng nằm ở nhóm tầng cao nhất của tòa 40 tầng tại Hòa Cường. Bản vẽ tầng 38 – 39 thể hiện 12 căn Signature Sky Villa mỗi tầng, từ 1PN 83 m² đến 4PN 282,1 m², nhìn sông Hàn – biển Đông, ngay dưới tầng tiện ích hồ bơi vô cực.',
+		'keyword'  => 'penthouse Peninsula Private Đà Nẵng',
+		'keywords_extra' => array( 'Signature Sky Villa Peninsula Private', 'căn hộ 4 phòng ngủ Hòa Cường', 'Peninsula Private' ),
+		'project'  => 'peninsula-private-da-nang',
+		'schedule' => '2026-12-09 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Peninsula Private', 'Penthouse', 'Sky Villa' ),
+		'image'    => 'plugin:img/peninsula-private/peninsula-private-phoi-canh-toa-thap-tren-cao.jpg',
+		'image_alt' => 'Penthouse Peninsula Private Đà Nẵng – tòa tháp 40 tầng nhìn từ trên cao (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Penthouse Peninsula Private Đà Nẵng</strong> là nhóm căn ở các tầng cao nhất của tòa tháp khoảng 149,9 m tại mặt tiền Vũ Duy Thanh – Doãn Khuê – Nại Nam, phường Hòa Cường. Theo dữ liệu dự án, tòa có 40 tầng nổi (39 tầng và 1 tầng penthouse), 3 tầng hầm, 624 căn; bản vẽ tầng 38 và 39 của chủ đầu tư ghi dòng căn <strong>Signature Sky Villa</strong> từ 1 đến 4 phòng ngủ. Bài này tóm tắt những gì bản vẽ thể hiện; thông tin chung xem trang <a href="{$pv}">dự án Peninsula Private Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse Peninsula Private Đà Nẵng gồm những căn nào?</h2>
+<p>Mặt bằng tầng 38 và tầng 39 đều thể hiện 12 căn Signature Sky Villa với cùng cơ cấu và diện tích:</p>
+<table>
+<thead><tr><th>Loại căn</th><th>Số căn/tầng</th><th>Diện tích theo bản vẽ</th></tr></thead>
+<tbody>
+<tr><td>Signature Sky Villa 1PN</td><td>1</td><td>83,0 m²</td></tr>
+<tr><td>Signature Sky Villa 2PN</td><td>1</td><td>110,0 m²</td></tr>
+<tr><td>Signature Sky Villa 3PN</td><td>6</td><td>157,1 – 209,7 m²</td></tr>
+<tr><td>Signature Sky Villa 4PN</td><td>4</td><td>258,3 – 282,1 m²</td></tr>
+</tbody>
+</table>
+<p>Dữ liệu dự án ghi tòa có "1 tầng penthouse", nhưng chủ đầu tư chưa công bố riêng tên gọi, số căn penthouse và căn nào thông tầng. Hiệp ghi theo đúng bản vẽ tầng 38 – 39; khi có bảng hàng chính thức của dòng penthouse Peninsula Private Đà Nẵng, Hiệp sẽ cập nhật.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-mat-bang-tang-39.jpg|Mặt bằng tầng 39 – dòng Signature Sky Villa thuộc nhóm penthouse Peninsula Private Đà Nẵng (bản vẽ chủ đầu tư)-->
+<h2>Hướng nhìn của căn tầng cao</h2>
+<p>Tòa có mặt bằng chữ L, hai cánh ghi trên bản vẽ là P1 và P2. Theo chú thích của chủ đầu tư:</p>
+<ul>
+<li><strong>Phía đường Nại Nam 7:</strong> nhìn sông Hàn và biển Đông – nhóm căn 4PN lớn nhất (258,3 – 282,1 m²) nằm dọc mặt này.</li>
+<li><strong>Phía Bắc:</strong> nhìn khu Đà Nẵng Downtown.</li>
+<li><strong>Phía đường Vũ Duy Thanh:</strong> nhìn sân bay, Cung thể thao Tiên Sơn.</li>
+<li><strong>Phía đường Doãn Khuê:</strong> nhìn LOTTE Mart và sông Cẩm Lệ.</li>
+</ul>
+<p>Với penthouse Peninsula Private Đà Nẵng, hướng sông Hàn – biển Đông là hướng được hỏi nhiều nhất vì vừa có sông vừa có biển trong cùng tầm nhìn.</p>
+<!--hh-img:img/peninsula-private/peninsula-private-mat-bang-tang-40-tien-ich.jpg|Tầng 40 tiện ích ngay trên penthouse Peninsula Private Đà Nẵng: hồ bơi vô cực, Sky Bar, Sky Garden-->
+<h2>Tiện ích sát tầng penthouse</h2>
+<p>Ngay trên penthouse Peninsula Private Đà Nẵng, tầng 40 là tầng tiện ích trên mái với hồ bơi vô cực, Sky Bar & Cigar Lounge và Sky Garden. Tầng 21 có thư viện, khu vui chơi trong nhà và vườn trên cao; tầng 5 có hồ bơi, gym, yoga, spa và xông hơi. Khối đế tầng 1 – 3 là shophouse và thương mại dịch vụ, cạnh LOTTE Mart.</p>
+<h2>Giá và chính sách</h2>
+<p>Giá dự kiến tầng 11 (đã gồm VAT) khoảng 65 – 71 triệu/m², studio chỉ từ khoảng 2,42 tỷ; dòng Sky Villa và penthouse Peninsula Private Đà Nẵng chưa có giá công khai – liên hệ. Chính sách 11/2026: chiết khấu 12% thanh toán nhanh, 6% theo tiến độ, 2% khi vay ưu đãi; hỗ trợ lãi suất 0% trong 24 tháng, ngân hàng cho vay đến 70%. Chi tiết xem bài <a href="/gia-can-ho-peninsula-private/">giá căn hộ Peninsula Private</a>.</p>
+<h2>Pháp lý cần nắm</h2>
+<p>Theo Quyết định 1476/QĐ-UBND ngày 15/7/2026 của UBND phường Hòa Cường, công trình là căn hộ dịch vụ, khách sạn kết hợp thương mại dịch vụ, sở hữu có thời hạn 50 năm. Dự án khởi công ngày 2/8/2025. Tổng quan dự án cũng được <a href="https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html">CafeLand</a> giới thiệu.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Căn 4PN gần 282 m² ở tầng 38 – 39 rộng tương đương penthouse nhiều dự án ven sông, nên Hiệp xếp penthouse Peninsula Private Đà Nẵng vào nhóm đáng so cùng <a href="{$tong}">các penthouse Đà Nẵng khác</a>. Điều Hiệp sẽ hỏi chủ đầu tư trước tiên cho khách là căn nào thông tầng và chiều cao trần thực tế, vì bản vẽ hiện chưa ghi.</p>
+<p>Nhận mặt bằng tầng 38 – 39 bản rõ và chính sách mới nhất: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: mặt bằng tầng 38, 39, 40 và chính sách bán hàng 11/2026 của chủ đầu tư; Quyết định 1476/QĐ-UBND ngày 15/7/2026; CafeLand. Giá tham khảo, giá chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse Peninsula Private Đà Nẵng: căn 4PN 282 m²',
+			'desc'      => 'Penthouse Peninsula Private Đà Nẵng: Signature Sky Villa tầng 38 – 39, 12 căn/tầng từ 1PN 83 m² đến 4PN 282,1 m², view sông Hàn – biển, hồ bơi tầng 40.',
+			'points'    => array(
+				'Penthouse Peninsula Private Đà Nẵng thuộc nhóm tầng cao của tòa 40 tầng tại Hòa Cường',
+				'Bản vẽ tầng 38 – 39: 12 căn Signature Sky Villa/tầng, 1PN 83 m² đến 4PN 282,1 m²',
+				'Căn 4PN lớn nhất nhìn sông Hàn – biển Đông; tầng 40 có hồ bơi vô cực, Sky Bar',
+				'Căn hộ dịch vụ 50 năm; giá Sky Villa và penthouse liên hệ',
+			),
+			'faq'       => array(
+				array( 'Penthouse Peninsula Private Đà Nẵng ở tầng mấy?', 'Dữ liệu dự án ghi tòa có 40 tầng nổi gồm 39 tầng và 1 tầng penthouse; bản vẽ tầng 38 – 39 thể hiện dòng Signature Sky Villa. Chủ đầu tư chưa công bố riêng số căn penthouse.' ),
+				array( 'Căn lớn nhất ở tầng cao Peninsula Private rộng bao nhiêu?', 'Theo bản vẽ tầng 38 – 39, căn Signature Sky Villa 4 phòng ngủ rộng 258,3 – 282,1 m².' ),
+				array( 'Giá penthouse Peninsula Private Đà Nẵng bao nhiêu?', 'Chưa có giá công khai. Giá dự kiến căn hộ tầng 11 khoảng 65 – 71 triệu/m² gồm VAT; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá dòng Sky Villa và penthouse.' ),
+				array( 'Peninsula Private sở hữu bao lâu?', 'Theo Quyết định 1476/QĐ-UBND ngày 15/7/2026, công trình là căn hộ dịch vụ, sở hữu có thời hạn 50 năm.' ),
+			),
+		),
+		'sources'  => array( 'https://cafeland.vn/du-an/peninsula-private-du-an-can-ho-tai-da-nang-5743.html' ),
+	);
+
+	/* ---------------- 09/12 14:00 – Penthouse tòa C3 Capital Square ---------------- */
+	$c3 = '/du-an/capital-square-toa-c3/';
+	$posts[] = array(
+		'slug'     => 'penthouse-toa-c3-capital-square',
+		'title'    => 'Penthouse tòa C3 Capital Square: 4 căn tầng 26 mặt tiền Trần Hưng Đạo nhìn sông Hàn',
+		'excerpt'  => 'Penthouse tòa C3 Capital Square chỉ có 4 căn trên tầng 26 – tầng cao nhất của tòa căn hộ hàng đầu tiên sát sông Hàn trong tổ hợp Capital Square. Vị trí, phân tầng, hướng nhìn, cách so với căn 3PN góc gần 120 m² và mức giá tham khảo của tổ hợp.',
+		'keyword'  => 'penthouse tòa C3 Capital Square',
+		'keywords_extra' => array( 'tòa C3 Capital Square', 'penthouse ven sông Hàn', 'Capital Square Đà Nẵng' ),
+		'project'  => 'capital-square-toa-c3',
+		'schedule' => '2026-12-09 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Capital Square', 'Tòa C3', 'Penthouse' ),
+		'image'    => 'plugin:img/capital-square-c3/capital-square-c3-phoi-canh-dem-ven-song-han.jpg',
+		'image_alt' => 'Penthouse tòa C3 Capital Square – tòa 26 tầng mặt tiền Trần Hưng Đạo nhìn sông Hàn về đêm (phối cảnh)',
+		'content'  => <<<HTML
+<p><strong>Penthouse tòa C3 Capital Square</strong> là 4 căn trên tầng 26 – tầng cao nhất của tòa C3, nằm ở hàng tòa đầu tiên sát sông Hàn trong tổ hợp Capital Square Đà Nẵng, mặt tiền đường Trần Hưng Đạo. Cả tòa có khoảng 206 căn hộ và 16 shophouse theo mô tả phân tầng, nên 4 căn tầng đỉnh là nhóm sản phẩm ít nhất của tòa. Thông số chung xem tại trang <a href="{$c3}">tòa C3 Capital Square Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse tòa C3 Capital Square nằm ở đâu trong tòa?</h2>
+<p>Theo tài liệu phân tầng của tòa C3 (26 tầng, không có tầng 13, có tầng 12A):</p>
+<table>
+<thead><tr><th>Tầng</th><th>Công năng</th><th>Số căn/sàn</th></tr></thead>
+<tbody>
+<tr><td>26</td><td>Penthouse</td><td>4</td></tr>
+<tr><td>14 – 25</td><td>Căn hộ điển hình</td><td>9</td></tr>
+<tr><td>12A</td><td>Căn hộ</td><td>8</td></tr>
+<tr><td>9 – 12</td><td>Căn hộ điển hình</td><td>9</td></tr>
+<tr><td>5 – 8</td><td>Căn hộ điển hình</td><td>10</td></tr>
+<tr><td>4</td><td>Căn hộ sân vườn</td><td>10</td></tr>
+<tr><td>1 – 3</td><td>Shophouse</td><td>16 căn (cả khối)</td></tr>
+</tbody>
+</table>
+<p>Tầng điển hình có 9 căn, còn tầng 26 chỉ chia 4 căn – nghĩa là mỗi penthouse tòa C3 Capital Square chiếm diện tích sàn lớn hơn nhiều so với căn thường. Diện tích từng căn penthouse chưa được công bố trong tài liệu Hiệp đang có; số chính thức theo bản vẽ và hợp đồng chủ đầu tư.</p>
+<!--hh-img:img/capital-square-c3/capital-square-c3-phan-tang-va-layout.jpg|Phân tầng tòa C3: penthouse tòa C3 Capital Square ở tầng 26, căn hộ tầng 5 – 25, sân vườn tầng 4, shophouse tầng 1 – 3-->
+<h2>Vị trí và hướng nhìn</h2>
+<p>Tòa C3 nằm ở dãy mặt tiền Trần Hưng Đạo: phía Bắc là trục Con đường Ánh sáng, phía Nam là phố đi bộ Park Boulevard, phía Đông là Grand Central Mall và quảng trường nội khu. Nhìn từ sông Hàn về đêm, C3 đứng ở hàng tòa đầu tiên sát sông, cạnh tòa S4 Hudson Place. Từ tầng 26, penthouse tòa C3 Capital Square có lợi thế nhìn sông Hàn mà không bị tòa nào phía trước che.</p>
+<!--hh-img:img/capital-square-c3/capital-square-c3-vi-tri-trong-to-hop.jpg|Vị trí tòa C3 trong tổ hợp Capital Square – hàng tòa đầu tiên sát sông Hàn-->
+<h2>So với căn góc 3PN ở tầng thấp hơn</h2>
+<p>Trên tầng điển hình, căn 3PN góc gần 120 m² (119,71 m² thông thủy) nằm ở góc sông Hàn – phố đi bộ Park Boulevard, là căn có tầm nhìn sông rõ nhất. Người không cần căn quá lớn có thể cân nhắc căn này ở tầng cao (tầng 20 – 25) thay vì penthouse tòa C3 Capital Square. Còn nếu cần không gian lớn, ít hàng xóm và tầng cao nhất, penthouse là lựa chọn duy nhất của tòa. Chi tiết chọn căn theo tầng xem bài <a href="/toa-c3-capital-square-phan-tang-chon-can/">tòa C3 Capital Square: phân tầng và chọn căn</a>.</p>
+<h2>Tiện ích quanh tòa</h2>
+<ul>
+<li>Grand Central Mall, phố đi bộ Park Boulevard, Con đường Ánh sáng bao quanh tòa.</li>
+<li>Bể bơi resort, sân vườn, sân chơi trẻ em, sân thể thao, BBQ, outdoor gym trong tổ hợp.</li>
+<li>Liền kề Vincom Plaza, gần cầu sông Hàn, cầu Rồng; khoảng 5 phút ra biển Mỹ Khê theo chủ đầu tư.</li>
+</ul>
+<h2>Giá penthouse tòa C3 Capital Square</h2>
+<p>Chưa có bảng giá công khai riêng cho tòa C3. Mặt bằng chào bán tham khảo chung của tổ hợp khoảng 74 – 90 triệu/m² tùy tòa, tầng và hướng nhìn sông Hàn. Penthouse tầng 26 có giá riêng theo từng căn – liên hệ. Các tòa trong tổ hợp lần lượt được Sở Xây dựng xác nhận đủ điều kiện bán nhà ở hình thành trong tương lai, như <a href="https://baodautu.vn/batdongsan/da-nang-khu-do-thi-capital-square-3-duoc-phep-mo-ban-hon-580-can-ho-d362936.html">Báo Đầu tư</a> từng đưa tin; khi mua penthouse tòa C3 Capital Square, anh chị nên yêu cầu văn bản xác nhận của chính tòa C3.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Hàng tòa đầu tiên sát sông Hàn gần như không còn quỹ đất mới, nên 4 căn tầng 26 của C3 hiếm theo đúng nghĩa. Hiệp sẽ xin bản vẽ tầng 26 và giá từng căn cho anh chị quan tâm; muốn so với penthouse ven sông khác, đọc bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a>.</p>
+<p>Liên hệ: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: tài liệu phân tầng và mặt bằng điển hình tòa C3 Capital Square; Báo Đầu tư. Giá tham khảo, giá chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse tòa C3 Capital Square: 4 căn tầng 26',
+			'desc'      => 'Penthouse tòa C3 Capital Square: 4 căn tầng 26, tòa 26 tầng hàng đầu sát sông Hàn, mặt tiền Trần Hưng Đạo. Phân tầng, hướng nhìn, giá tham khảo tổ hợp.',
+			'points'    => array(
+				'Penthouse tòa C3 Capital Square: 4 căn trên tầng 26, tầng cao nhất của tòa',
+				'Tòa C3 có khoảng 206 căn hộ và 16 shophouse, hàng tòa đầu tiên sát sông Hàn',
+				'Tầng điển hình 9 căn; căn 3PN góc gần 120 m² là lựa chọn thay thế ở tầng thấp hơn',
+				'Giá chào bán tham khảo tổ hợp 74 – 90 triệu/m²; giá penthouse liên hệ',
+			),
+			'faq'       => array(
+				array( 'Penthouse tòa C3 Capital Square có bao nhiêu căn?', 'Theo tài liệu phân tầng, tầng 26 của tòa C3 có 4 căn penthouse.' ),
+				array( 'Penthouse tòa C3 Capital Square rộng bao nhiêu?', 'Diện tích từng căn penthouse chưa được công bố trong tài liệu hiện có; liên hệ Hoàng Hiệp 0904 567 009 để nhận bản vẽ tầng 26.' ),
+				array( 'Giá penthouse tòa C3 Capital Square bao nhiêu?', 'Chưa có bảng giá công khai riêng; mặt bằng chào bán tham khảo của tổ hợp khoảng 74 – 90 triệu/m², penthouse có giá riêng theo căn.' ),
+				array( 'Tòa C3 Capital Square nằm ở đâu?', 'Tòa C3 ở mặt tiền đường Trần Hưng Đạo, hàng tòa đầu tiên sát sông Hàn, giữa Con đường Ánh sáng, phố đi bộ Park Boulevard và Grand Central Mall.' ),
+			),
+		),
+		'sources'  => array( 'https://baodautu.vn/batdongsan/da-nang-khu-do-thi-capital-square-3-duoc-phep-mo-ban-hon-580-can-ho-d362936.html', 'https://www.capital-square.vn/' ),
+	);
+
+	/* ---------------- 10/12 09:30 – Penthouse tháp Aurora Đà Nẵng Downtown ---------------- */
+	$dt = '/du-an/da-nang-downtown/';
+	$posts[] = array(
+		'slug'     => 'penthouse-thap-aurora-da-nang-downtown',
+		'title'    => 'Penthouse tháp Aurora Đà Nẵng Downtown: 2 căn tầng 68 – 69 trên tòa tháp 408 m cao nhất miền Trung',
+		'excerpt'  => 'Penthouse tháp Aurora Đà Nẵng Downtown theo tài liệu giới thiệu chỉ có 2 căn, mỗi tầng 68 và 69 một căn, trên tòa tháp 69 tầng cao 408 m của Sun Group ven sông Hàn. Phân tầng tòa tháp, tiến độ dự án và những gì chưa được công bố.',
+		'keyword'  => 'penthouse tháp Aurora Đà Nẵng Downtown',
+		'keywords_extra' => array( 'tháp 69 tầng Đà Nẵng', 'tháp Aurora 408 m', 'Đà Nẵng Downtown Sun Group' ),
+		'project'  => 'da-nang-downtown',
+		'schedule' => '2026-12-10 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Đà Nẵng Downtown', 'Penthouse', 'Sun Group' ),
+		'image'    => 'plugin:img/da-nang-downtown/da-nang-downtown-phoi-canh-tong-the-chu-thich.jpg',
+		'image_alt' => 'Penthouse tháp Aurora Đà Nẵng Downtown – tòa 69 tầng bên sông Hàn trong phối cảnh tổng thể dự án',
+		'content'  => <<<HTML
+<p><strong>Penthouse tháp Aurora Đà Nẵng Downtown</strong> theo tài liệu giới thiệu dự án chỉ có 2 căn, mỗi tầng 68 và 69 một căn, trên tòa tháp biểu tượng 69 tầng cao 408 m của Sun Group – tòa nhà cao nhất miền Trung khi hoàn thành. Đây là thông tin tham khảo: chủ đầu tư chưa công bố chính thức tên gọi, cơ cấu và giá. Hiệp tổng hợp những gì đang có để anh chị theo dõi cùng trang <a href="{$dt}">dự án Đà Nẵng Downtown</a>.</p>
+<!--hh-featured-->
+<h2>Tháp Aurora và vị trí của penthouse</h2>
+<p>Đà Nẵng Downtown là siêu tổ hợp văn hóa – giải trí – thương mại – đô thị 76,92 ha trên khu đất Công viên Châu Á cũ, ven bờ Tây sông Hàn giữa cầu Trần Thị Lý và cầu Tiên Sơn, tổng vốn khoảng 79.790 tỷ đồng, khởi công ngày 19/8/2025 (theo <a href="https://cafef.vn/sun-group-khoi-cong-sieu-du-an-80000-ty-dong-tai-da-nang-quyet-xay-toa-thap-cao-thu-2-viet-nam-188250819063225554.chn">CafeF</a>). Tòa tháp biểu tượng cao 408 m, 69 tầng, được tài liệu giới thiệu gọi là Aurora.</p>
+<p>Penthouse tháp Aurora Đà Nẵng Downtown nằm ngay dưới tầng mái kỹ thuật, trên toàn bộ khối căn hộ và khối lưu trú du lịch – vị trí cao nhất có người ở của tòa tháp.</p>
+<!--hh-img:img/da-nang-downtown/da-nang-downtown-thap-aurora-dang-toa-3.jpg|Phân tầng tháp Aurora: penthouse tháp Aurora Đà Nẵng Downtown ở tầng 68 – 69 (đồ hoạ Hoàng Hiệp vẽ lại theo tài liệu giới thiệu)-->
+<h2>Phân tầng tháp Aurora (tham khảo)</h2>
+<table>
+<thead><tr><th>Tầng</th><th>Chức năng</th><th>Số lượng</th></tr></thead>
+<tbody>
+<tr><td>68 – 69</td><td>Căn hộ penthouse</td><td>2 căn (1 căn/tầng)</td></tr>
+<tr><td>43 – 67</td><td>Phòng lưu trú du lịch, Sky Bar tầng 43 và 67</td><td>396 phòng</td></tr>
+<tr><td>28 – 42</td><td>Căn hộ cao cấp</td><td>240 căn</td></tr>
+<tr><td>24 – 27</td><td>Trung tâm mua sắm cao cấp</td><td>–</td></tr>
+<tr><td>23</td><td>Nhà hàng ẩm thực</td><td>–</td></tr>
+<tr><td>11 – 22</td><td>Căn hộ cao cấp</td><td>264 căn</td></tr>
+<tr><td>1 – 10</td><td>Thương mại, hội nghị, rạp chiếu phim, gym, spa, nhà hàng</td><td>–</td></tr>
+</tbody>
+</table>
+<p>Tổng cộng 504 căn hộ cao cấp và 396 phòng lưu trú. Với chỉ 2 căn, penthouse tháp Aurora Đà Nẵng Downtown chiếm trọn mỗi tầng – mặt sàn mỗi căn sẽ rất lớn, nhưng diện tích cụ thể chưa có trong tài liệu.</p>
+<h2>Tầm nhìn từ tầng 68 – 69</h2>
+<p>Tòa tháp đứng bên bờ Tây sông Hàn, gần cầu Tiên Sơn. Ở độ cao gần đỉnh tòa 408 m, penthouse tháp Aurora Đà Nẵng Downtown sẽ nhìn bao quát sông Hàn, biển Đà Nẵng, bán đảo Sơn Trà và khu khán đài pháo hoa quốc tế trong cùng tổ hợp. Đây là tầm nhìn mà các tòa căn hộ hiện có ở Đà Nẵng chưa có vì độ cao.</p>
+<!--hh-img:img/da-nang-downtown/da-nang-downtown-phoi-canh-tong-the-chu-thich.jpg|Phối cảnh tổng thể Đà Nẵng Downtown: tòa 69 tầng, sông Hàn, khán đài pháo hoa – bối cảnh của penthouse tháp Aurora-->
+<h2>Tiến độ và giá</h2>
+<ul>
+<li>19/8/2025: khởi công Đà Nẵng Downtown.</li>
+<li>25/7/2026: khởi công phân khu Sun Galaxy Complex.</li>
+<li>Tòa tháp 69 tầng đang thi công; chủ đầu tư chưa mở bán căn hộ trong tháp, nên chưa có hợp đồng hay bản vẽ chi tiết cho từng căn.</li>
+</ul>
+<p>Chủ đầu tư chưa công bố bảng giá chính thức cho căn hộ cũng như penthouse tháp Aurora Đà Nẵng Downtown. Mức thị trường đang lưu hành cho các phân khu khoảng 60 – 100 triệu/m², chỉ để tham khảo, không áp dụng cho penthouse. Giá penthouse tháp Aurora Đà Nẵng Downtown: chưa công bố.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Penthouse trên tòa cao nhất miền Trung chắc chắn là sản phẩm "một không hai", nhưng hiện mới ở mức tài liệu giới thiệu. Ai quan tâm có thể để lại thông tin để Hiệp báo khi chủ đầu tư mở bán tòa tháp; trong lúc chờ, anh chị có thể xem penthouse các dự án đã có bản vẽ ở bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a> hoặc <a href="{$neo}">penthouse Spana, Cora, S-Light</a> của Sun Group tại Hòa Xuân.</p>
+<p>Đăng ký nhận thông tin: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: tài liệu giới thiệu phân tầng tháp Aurora (tham khảo, chưa phải công bố chính thức); CafeF; dữ liệu dự án Đà Nẵng Downtown.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse tháp Aurora Đà Nẵng Downtown: 2 căn tầng 69',
+			'desc'      => 'Penthouse tháp Aurora Đà Nẵng Downtown: 2 căn tầng 68 – 69 trên tòa 69 tầng cao 408 m của Sun Group ven sông Hàn. Phân tầng, tiến độ, giá (tham khảo).',
+			'points'    => array(
+				'Penthouse tháp Aurora Đà Nẵng Downtown: 2 căn, mỗi tầng 68 và 69 một căn (theo tài liệu giới thiệu)',
+				'Tòa tháp 69 tầng cao 408 m, 504 căn hộ cao cấp và 396 phòng lưu trú',
+				'Đà Nẵng Downtown 76,92 ha, vốn khoảng 79.790 tỷ, khởi công 19/8/2025',
+				'Chủ đầu tư chưa mở bán căn hộ trong tháp, chưa công bố giá penthouse',
+			),
+			'faq'       => array(
+				array( 'Penthouse tháp Aurora Đà Nẵng Downtown có mấy căn?', 'Theo tài liệu giới thiệu, có 2 căn penthouse ở tầng 68 và 69, mỗi tầng một căn. Chủ đầu tư chưa công bố chính thức.' ),
+				array( 'Tháp Aurora Đà Nẵng Downtown cao bao nhiêu?', 'Tòa tháp biểu tượng của Đà Nẵng Downtown cao 408 m, 69 tầng và tầng mái kỹ thuật.' ),
+				array( 'Giá penthouse tháp Aurora Đà Nẵng Downtown bao nhiêu?', 'Chưa công bố. Liên hệ Hoàng Hiệp 0904 567 009 để được báo khi chủ đầu tư mở bán căn hộ trong tháp.' ),
+				array( 'Khi nào mở bán căn hộ tháp Aurora?', 'Chưa có lịch chính thức. Dự án khởi công ngày 19/8/2025; phân khu Sun Galaxy Complex khởi công 25/7/2026.' ),
+			),
+		),
+		'sources'  => array( 'https://cafef.vn/sun-group-khoi-cong-sieu-du-an-80000-ty-dong-tai-da-nang-quyet-xay-toa-thap-cao-thu-2-viet-nam-188250819063225554.chn', 'https://baodautu.vn/batdongsan/da-nang-khoi-cong-sieu-du-an-da-nang-downtown-tong-von-gan-80000-ty-dong-d363815.html' ),
+	);
+
+	return $posts;
+}
