@@ -3583,7 +3583,7 @@ function hh_posts_penthouse_du_an( $posts ) {
 </ul>
 <!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Hồ bơi vô cực tầng thượng – tiện ích ngay trên penthouse The Filmore Đà Nẵng (ảnh chủ đầu tư)-->
 <h2>Giá penthouse The Filmore Đà Nẵng</h2>
-<p>Chủ đầu tư không công bố giá penthouse công khai. Để tham chiếu, giỏ hàng tháng 11/2026 có căn 2PN chỉ từ 9,89 tỷ (chưa VAT), đơn giá từ khoảng 131 triệu/m². Chính sách hiện hành: chiết khấu 6% khi thanh toán nhanh, hỗ trợ lãi suất 8 tháng khi vay VPBank, miễn phí quản lý 1 năm, đặt cọc 100 triệu/căn. Giá penthouse The Filmore Đà Nẵng từng căn: liên hệ.</p>
+<p>Theo giỏ hàng tháng 12/2026, penthouse tầng 23 – 24 (218,8 m² tim tường, 206,4 m² thông thủy) có giá tham khảo khoảng 43,7 tỷ cho khách Việt và khoảng 45,9 tỷ cho khách nước ngoài (chưa VAT), đơn giá khoảng 200 triệu/m². Căn 2PN chỉ từ khoảng 9,89 tỷ (chưa VAT). Chính sách hiện hành: chiết khấu 6% khi thanh toán nhanh, hỗ trợ lãi suất 8 tháng khi vay VPBank, miễn phí quản lý 1 năm, đặt cọc 100 triệu/căn. Giá penthouse The Filmore Đà Nẵng từng căn: liên hệ.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Với 4 căn, penthouse The Filmore Đà Nẵng phù hợp người mua để ở lâu dài hoặc giữ tài sản ven sông Hàn hơn là lướt sóng. Khi khách nhờ Hiệp xem căn, hai điểm Hiệp luôn so trước là khoảng thông tầng (lấy sáng phòng khách) và vị trí ban công so với hướng cầu Rồng – hai căn cùng diện tích có thể khác nhau nhiều về tầm nhìn.</p>
 <p>Muốn so với penthouse các dự án khác, anh chị đọc bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a>. Đặt lịch xem căn thực tế: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
@@ -3991,7 +3991,7 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 	/* ---------------- 07/12 20:30 – The Filmore Da Nang for foreigners (EN) ---------------- */
 	$posts[] = array(
 		'slug'     => 'the-filmore-da-nang-for-foreigners',
-		'title'    => 'Buying at The Filmore Da Nang as a Foreigner: Ownership Rules, Steps and Costs',
+		'title'    => 'The Filmore Da Nang for Foreigners: The Only Ready-to-Move-In Condo Foreigners Can Own in Da Nang',
 		'excerpt'  => 'A practical guide to The Filmore Da Nang for foreigners: who may buy, the 30% quota and 50-year term under the Housing Law 2023, the payment schedule, what to check before a deposit and how a viewing works.',
 		'keyword'  => 'The Filmore Da Nang for foreigners',
 		'keywords_extra' => array( 'foreigners buy apartment Da Nang', 'Han River apartment Da Nang', 'Vietnam Housing Law 2023 foreign ownership', 'The Filmore Da Nang' ),
@@ -4003,11 +4003,13 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 		'image_alt' => 'The Filmore Da Nang for foreigners – riverfront tower on Bach Dang Street facing the Han River and Dragon Bridge',
 		'content'  => <<<HTML
 <div lang="en">
-<p><strong>The Filmore Da Nang for foreigners</strong> is one of the simplest ways for an international buyer to own a finished home on the Han River: the 25-storey tower on Bach Dang Street was completed in 2025, so there is no construction risk and owners can move in right after signing. This guide explains, in plain terms, who may buy, how much of the building foreigners may own, how long the title lasts and what the purchase looks like step by step. Project details are on our <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
+<p><strong>The Filmore Da Nang for foreigners</strong> is, as of December 2026, the only apartment project in Da Nang where a foreign buyer can both hold ownership and move in right away (Hoang Hiep market review, 12/2026).</p>
+<p>The Filmore Da Nang for foreigners is also the simplest way for an international buyer to own a finished home on the Han River: the 25-storey tower on Bach Dang Street was completed in 2025, so there is no construction risk and owners can move in right after signing. This guide explains, in plain terms, who may buy, how much of the building foreigners may own, how long the title lasts and what the purchase looks like step by step. Project details are on our <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
 <!--hh-featured-->
 <h2>Why The Filmore Da Nang for foreigners?</h2>
 <p>The Filmore sits at the corner of Bach Dang, Tran Van Tru and Binh Minh 5 in Hai Chau, the city's central district. Residents walk to the Han River promenade, the APEC park, Han Market and the Dragon Bridge. Floor-to-ceiling Low-E glass opens most units to the river, and the rooftop has an infinity pool, a sky lounge and a gym.</p>
 <ul>
+<li><strong>The only one of its kind:</strong> The Filmore Da Nang for foreigners is the only condo in Da Nang today that foreigners can own and live in immediately; other projects open to foreign buyers are still under construction.</li>
 <li><strong>Ready now:</strong> completed in 2025, handed over on signing; buyers see the actual apartment, not a show flat.</li>
 <li><strong>Small building:</strong> 206 apartments in one tower, from about 48 m² one-bedroom units to four duplex penthouses.</li>
 <li><strong>Professional management:</strong> the building is operated by an international property manager, which matters for owners who live abroad.</li>
@@ -4031,7 +4033,7 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 <p>Under the developer's policy from November 2026, paying on this fast schedule earns a 6% discount, and building management is free for the first year. Foreign buyers usually pay from a Vietnamese bank account; your bank will explain the documents needed to bring funds into Vietnam.</p>
 <!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Rooftop infinity pool – a highlight of The Filmore Da Nang for foreigners who want resort-style living in the city centre-->
 <h2>Prices and unit types at The Filmore Da Nang</h2>
-<p>Prices for The Filmore Da Nang for foreigners are the same as for Vietnamese buyers; there is no foreign surcharge.</p>
+<p>Prices for The Filmore Da Nang for foreigners are set in a separate column of the developer's price list, about 5% above the price for Vietnamese buyers (December 2026 list, before VAT). Ask for the current The Filmore Da Nang for foreigners price sheet before choosing a unit.</p>
 <table>
 <thead><tr><th>Type</th><th>Gross area</th><th>Price</th></tr></thead>
 <tbody>
@@ -4041,7 +4043,7 @@ function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
 <tr><td>Duplex penthouse</td><td>218.8 – 269.1 m²</td><td>On request</td></tr>
 </tbody>
 </table>
-<p>The November 2026 inventory started from about VND 131 million per m² before VAT. Prices change with each release; we send the current sheet on request.</p>
+<p>The December 2026 inventory lists two-bedroom units from about VND 10.38 billion for foreign buyers (VND 9.89 billion for Vietnamese buyers), a combined four-bedroom home of 144.8 m² net from about VND 26.9 billion, and a penthouse on levels 23 – 24 at about VND 45.9 billion for foreign buyers. All figures exclude VAT and change with each release; we send the current sheet on request.</p>
 <h2>What we check before a deposit at The Filmore Da Nang for foreigners</h2>
 <p>Hiệp walks every foreign client of The Filmore Da Nang through the same short checklist, because most problems come from paperwork rather than the apartment itself:</p>
 <ul>
@@ -4062,15 +4064,17 @@ HTML
 			'seo_title' => 'The Filmore Da Nang for Foreigners: 2026 Buying Guide',
 			'desc'      => 'The Filmore Da Nang for foreigners: 30% quota, 50-year ownership under the Housing Law 2023, payment steps, prices from VND 131m/m² and a deposit checklist.',
 			'points'    => array(
-				'The Filmore Da Nang for foreigners: a completed 25-storey Han River tower, ready to move in',
+				'The Filmore Da Nang for foreigners: the only condo in Da Nang foreigners can own and move into now (12/2026)',
+				'A completed 25-storey Han River tower, ready to move in',
 				'Foreigners may own up to 30% of the 206 apartments, for up to 50 years, extendable',
 				'Payment: VND 100m reservation, 10%, 85% + 2% maintenance at handover, 5% on certificate',
 				'Fast payment earns a 6% discount; prices from about VND 131m per m² before VAT',
 			),
 			'faq'       => array(
+				array( 'Is The Filmore the only condo foreigners can own and move into now in Da Nang?', 'Yes – as of December 2026, The Filmore is the only apartment project in Da Nang that is both open to foreign ownership and already completed, so a foreign buyer can sign and move in right away. Other projects accepting foreign buyers are still under construction.' ),
 				array( 'Can foreigners buy The Filmore Da Nang?', 'Yes. The Filmore Da Nang for foreigners is open to foreign individuals permitted to enter Vietnam, within the 30% foreign quota of the building, under the Housing Law 2023.' ),
 				array( 'How long can a foreigner own an apartment at The Filmore Da Nang?', 'Up to 50 years from the date the ownership certificate is issued, extendable under the law; foreigners married to Vietnamese citizens may own long term.' ),
-				array( 'How much is The Filmore Da Nang for foreigners?', 'Foreigners pay the same prices as local buyers. Two-bedroom units started from about VND 9.89 billion before VAT in November 2026; other units are priced on request.' ),
+				array( 'How much is The Filmore Da Nang for foreigners?', 'Foreign buyers have their own price column, about 5% above the Vietnamese price. In December 2026, two-bedroom units started from about VND 10.38 billion and a penthouse on levels 23 – 24 was about VND 45.9 billion for foreigners, before VAT.' ),
 				array( 'Can I view The Filmore Da Nang from overseas?', 'Yes. We arrange virtual tours and video calls, and private viewings in English when you are in Da Nang. Contact Hoang Hiep via Zalo/WhatsApp +84 904 567 009.' ),
 			),
 		),
@@ -4150,7 +4154,7 @@ HTML
 	/* ---------------- 09/12 20:30 – Người nước ngoài mua căn hộ The Filmore (VN) ---------------- */
 	$posts[] = array(
 		'slug'     => 'nguoi-nuoc-ngoai-mua-can-ho-the-filmore',
-		'title'    => 'Người nước ngoài mua căn hộ The Filmore Đà Nẵng: điều kiện, hạn mức 30%, sở hữu 50 năm',
+		'title'    => 'Người nước ngoài mua căn hộ The Filmore: dự án duy nhất ở Đà Nẵng vừa được sở hữu vừa ở ngay',
 		'excerpt'  => 'Người nước ngoài mua căn hộ The Filmore cần biết: ai được mua, hạn mức 30% số căn của tòa, thời hạn sở hữu 50 năm theo Luật Nhà ở 2023, các bước thanh toán và giấy tờ. Dành cho người giới thiệu bạn bè, đối tác nước ngoài và Việt kiều.',
 		'keyword'  => 'người nước ngoài mua căn hộ The Filmore',
 		'keywords_extra' => array( 'người nước ngoài mua nhà Đà Nẵng', 'Việt kiều mua căn hộ Đà Nẵng', 'The Filmore Đà Nẵng' ),
@@ -4161,7 +4165,8 @@ HTML
 		'image'    => 'plugin:img/the-filmore/the-filmore-phoi-canh-ven-song-han.jpg',
 		'image_alt' => 'Người nước ngoài mua căn hộ The Filmore – tòa căn hộ ven sông Hàn trên đường Bạch Đằng',
 		'content'  => <<<HTML
-<p><strong>Người nước ngoài mua căn hộ The Filmore</strong> được không? Được – The Filmore là dự án nhà ở thương mại tại trung tâm Hải Châu, nằm ngoài khu vực hạn chế, và người nước ngoài được mua trong hạn mức luật cho phép. Bài này tóm tắt điều kiện, hạn mức, thời hạn sở hữu và các bước thanh toán, để anh chị giới thiệu cho bạn bè, đối tác nước ngoài hoặc người thân Việt kiều. Thông tin chung của dự án xem tại trang <a href="{$fm}">The Filmore Đà Nẵng</a>; bản tiếng Anh gửi khách nước ngoài: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
+<p><strong>Người nước ngoài mua căn hộ The Filmore</strong> được không? Được – và hiện The Filmore là dự án căn hộ duy nhất tại Đà Nẵng mà người nước ngoài vừa được sở hữu vừa nhận nhà ở ngay (Hoàng Hiệp tổng hợp, 12/2026).</p>
+<p>The Filmore là dự án nhà ở thương mại tại trung tâm Hải Châu, nằm ngoài khu vực hạn chế, và người nước ngoài được mua trong hạn mức luật cho phép. Bài này tóm tắt điều kiện, hạn mức, thời hạn sở hữu và các bước thanh toán, để anh chị giới thiệu cho bạn bè, đối tác nước ngoài hoặc người thân Việt kiều. Thông tin chung của dự án xem tại trang <a href="{$fm}">The Filmore Đà Nẵng</a>; bản tiếng Anh gửi khách nước ngoài: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
 <!--hh-featured-->
 <h2>Vì sao người nước ngoài mua căn hộ The Filmore?</h2>
 <p>The Filmore là tòa 25 tầng, 3 tầng hầm, 206 căn ở góc Bạch Đằng – Trần Văn Trứ – Bình Minh 5, nhìn thẳng sông Hàn, gần cầu Rồng. Tòa đã hoàn thiện năm 2025, nhận nhà ngay sau khi ký, có hồ bơi vô cực tầng thượng, sky lounge, phòng gym và đơn vị quản lý vận hành chuyên nghiệp. Với khách ở nước ngoài, điểm quan trọng nhất là không phải chờ xây và có người quản lý căn hộ thay mình.</p>
@@ -4195,7 +4200,7 @@ HTML
 <li>Phí quản lý, quy định cho thuê căn hộ và nghĩa vụ thuế khi cho thuê.</li>
 </ul>
 <h2>Giá căn hộ The Filmore</h2>
-<p>Người nước ngoài mua căn hộ The Filmore theo cùng bảng giá với khách Việt. Giỏ hàng tháng 11/2026 có căn 2PN chỉ từ khoảng 9,89 tỷ (chưa VAT), đơn giá từ khoảng 131 triệu/m²; căn ghép 3PN và 4 căn penthouse thông tầng giá liên hệ – xem bài <a href="{$fm_ph}">penthouse The Filmore Đà Nẵng</a>. Nhận bảng giá, video căn thực tế để gửi khách nước ngoài: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo/WhatsApp).</p>
+<p>Khi người nước ngoài mua căn hộ The Filmore, bảng giá của chủ đầu tư có cột giá riêng, cao hơn giá cho người Việt khoảng 5%. Theo giỏ hàng tháng 12/2026 (chưa VAT): căn 2PN chỉ từ khoảng 10,38 tỷ với khách nước ngoài (9,89 tỷ với khách Việt); căn ghép 4 phòng ngủ 144,8 m² thông thủy khoảng 26,9 tỷ và penthouse tầng 23 – 24 khoảng 45,9 tỷ (giá cho khách nước ngoài). Người nước ngoài mua căn hộ The Filmore nên xin bảng giá mới nhất trước khi chọn căn; chi tiết penthouse xem bài <a href="{$fm_ph}">penthouse The Filmore Đà Nẵng</a>. Nhận bảng giá, video căn thực tế để gửi khách nước ngoài: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo/WhatsApp).</p>
 <p class="src">Nguồn: Luật Nhà ở 2023 (Luật số 27/2023/QH15); mặt bằng và chính sách bán hàng chủ đầu tư (11/2026). Thông tin tham khảo, không phải tư vấn pháp lý.</p>
 HTML
 		,
@@ -4203,16 +4208,18 @@ HTML
 			'seo_title' => 'Người nước ngoài mua căn hộ The Filmore: 30%, 50 năm',
 			'desc'      => 'Người nước ngoài mua căn hộ The Filmore Đà Nẵng: điều kiện theo Luật Nhà ở 2023, hạn mức 30% số căn, sở hữu 50 năm, Việt kiều, các bước thanh toán.',
 			'points'    => array(
+				'The Filmore là dự án căn hộ duy nhất tại Đà Nẵng người nước ngoài vừa sở hữu được vừa ở ngay (12/2026)',
 				'Người nước ngoài mua căn hộ The Filmore được, trong hạn mức 30% số căn của tòa (tối đa 61/206 căn)',
 				'Cá nhân nước ngoài sở hữu tối đa 50 năm kể từ ngày cấp sổ, được gia hạn; kết hôn với người Việt được sở hữu lâu dài',
 				'Thanh toán: cọc 100 triệu, 10%, 85% + 2% phí bảo trì khi nhận nhà, 5% khi nhận sổ; thanh toán nhanh chiết khấu 6%',
-				'Giá như khách Việt: căn 2PN chỉ từ khoảng 9,89 tỷ (chưa VAT)',
+				'Giá cho người nước ngoài cao hơn khoảng 5%: căn 2PN chỉ từ khoảng 10,38 tỷ (chưa VAT, 12/2026)',
 			),
 			'faq'       => array(
+				array( 'Ở Đà Nẵng có căn hộ nào người nước ngoài mua được và ở ngay?', 'Hiện (12/2026) The Filmore là dự án căn hộ duy nhất tại Đà Nẵng vừa cho người nước ngoài sở hữu vừa đã hoàn thiện, ký là nhận nhà ở ngay; các dự án khác cho người nước ngoài mua đều đang xây.' ),
 				array( 'Người nước ngoài mua căn hộ The Filmore được không?', 'Được. Cá nhân nước ngoài được phép nhập cảnh Việt Nam được mua căn hộ The Filmore trong hạn mức 30% số căn của tòa theo Luật Nhà ở 2023.' ),
 				array( 'Người nước ngoài mua căn hộ The Filmore được sở hữu bao lâu?', 'Tối đa 50 năm kể từ ngày cấp giấy chứng nhận, được gia hạn; nếu kết hôn với công dân Việt Nam thì được sở hữu ổn định lâu dài.' ),
 				array( 'Việt kiều mua căn hộ The Filmore có được sở hữu lâu dài không?', 'Việt kiều còn quốc tịch Việt Nam mua như công dân trong nước, sở hữu lâu dài. Người gốc Việt không còn quốc tịch nên nhờ luật sư xác nhận theo Luật Đất đai 2024.' ),
-				array( 'Người nước ngoài mua căn hộ The Filmore có phải trả giá cao hơn không?', 'Không. Người nước ngoài mua theo cùng bảng giá và chính sách với khách Việt; liên hệ Hoàng Hiệp 0904 567 009 để nhận bảng giá hiện hành.' ),
+				array( 'Người nước ngoài mua căn hộ The Filmore có phải trả giá cao hơn không?', 'Có, cao hơn khoảng 5%: bảng giá chủ đầu tư có cột riêng cho người nước ngoài (VD căn 2PN chỉ từ khoảng 10,38 tỷ so với 9,89 tỷ cho khách Việt, chưa VAT, 12/2026). Liên hệ Hoàng Hiệp 0904 567 009 để nhận bảng giá hiện hành.' ),
 			),
 		),
 		'sources'  => array( $law_vn, $law_en ),
@@ -4299,7 +4306,7 @@ HTML
 		'image_alt' => 'The Filmore Da Nang penthouse – tower on the Han River near the Dragon Bridge at night',
 		'content'  => <<<HTML
 <div lang="en">
-<p><strong>The Filmore Da Nang penthouse</strong> collection is one of the smallest in the city: just four duplex homes on levels 21 to 24 of a completed 25-storey tower on Bach Dang Street, directly facing the Han River. Each has four bedrooms across two floors, a double-height living room and views over the river, the Dragon Bridge and towards My Khe Beach. The building was finished in 2025, so buyers inspect the actual home and can move in after signing. More on the building: <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
+<p><strong>The Filmore Da Nang penthouse</strong> collection sits in the only apartment project in Da Nang that foreigners can own and move into immediately (Hoang Hiep market review, 12/2026), and it is one of the smallest in the city: just four duplex homes on levels 21 to 24 of a completed 25-storey tower on Bach Dang Street, directly facing the Han River. Each has four bedrooms across two floors, a double-height living room and views over the river, the Dragon Bridge and towards My Khe Beach. The building was finished in 2025, so buyers inspect the actual home and can move in after signing. More on the building: <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
 <!--hh-featured-->
 <h2>The Filmore Da Nang penthouse at a glance</h2>
 <table>
@@ -4326,7 +4333,7 @@ HTML
 <h2>Can foreigners buy a The Filmore Da Nang penthouse?</h2>
 <p>Yes. Under Vietnam's <a href="{$law_en}">Housing Law 2023</a>, foreign individuals permitted to enter Vietnam may own apartments in commercial projects such as The Filmore, within the building's 30% foreign quota and for up to 50 years from the issue of the ownership certificate, extendable under the law. Foreigners married to Vietnamese citizens may own long term. Because the quota is counted per building, the developer must confirm in writing that a foreign allocation is available for the penthouse you choose. Our full guide: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
 <h2>Price and payment</h2>
-<p>The developer does not publish penthouse prices; each The Filmore Da Nang penthouse is quoted on request. For reference, the November 2026 inventory of standard apartments started from about VND 131 million per m² before VAT. The fast-payment schedule – VND 100 million reservation, 10% within 7 days, 85% plus the 2% maintenance fund at handover, 5% on the certificate – earns a 6% discount.</p>
+<p>In the December 2026 price list, a The Filmore Da Nang penthouse on levels 23 – 24 (218.8 m² gross, 206.4 m² net) is about VND 45.9 billion for foreign buyers and about VND 43.7 billion for Vietnamese buyers, before VAT – roughly VND 200 million per m². The larger penthouses on levels 21 – 22 are quoted on request. The fast-payment schedule – VND 100 million reservation, 10% within 7 days, 85% plus the 2% maintenance fund at handover, 5% on the certificate – earns a 6% discount.</p>
 <h2>Our view</h2>
 <p>With only four homes, a The Filmore Da Nang penthouse suits buyers who want a finished, managed home on the river rather than a short-term trade. When Hiệp shows these homes, two things are compared first: how much daylight the double-height void brings into the living room, and how each balcony lines up with the Dragon Bridge – two penthouses of the same size can feel very different. Vietnamese-speaking family members can read our <a href="{$fm_ph}">Vietnamese article on these penthouses</a>.</p>
 {$cta_fm_en}
