@@ -23,8 +23,8 @@ Cột chuyên mục dùng: plan, places, food, culture.
 | [ ] | khách sạn view biển Mỹ Khê | Top 5 khách sạn view biển Mỹ Khê đẹp nhất, giá hợp lý | plan | 미케비치 오션뷰 호텔 |
 | [ ] | khách sạn 4 sao Đà Nẵng | Top 5 khách sạn 4 sao đáng tiền nhất Đà Nẵng | plan | 다낭 4성급 호텔 |
 | [ ] | villa hồ bơi riêng Đà Nẵng | Top 5 villa hồ bơi riêng đẹp nhất Đà Nẵng – Hội An | plan | 다낭 풀빌라 |
-| [ ] | resort 5 sao Hội An | Top 5 resort cao cấp nhất Hội An: biển An Bàng, Cửa Đại, ven sông | plan | 호이안 5성급 리조트 |
-| [ ] | khách sạn cao cấp Huế | Top 5 khách sạn cao cấp nhất Huế bên sông Hương | plan | 후에 고급 호텔 |
+| [x] | resort 5 sao Hội An | Top 5 khách sạn, resort cao cấp nhất Hội An: biển Hà My, ven sông, phố cổ | plan | 호이안 5성급 리조트 | https://danangstay.com.vn/vi/top-5-khach-san-resort-hoi-an/
+| [x] | khách sạn cao cấp Huế | Top 5 khách sạn, resort cao cấp nhất Huế: bên sông Hương, Lăng Cô | plan | 후에 고급 호텔 | https://danangstay.com.vn/vi/top-5-khach-san-hue/
 | [ ] | khách sạn gia đình Đà Nẵng | Top 5 khách sạn tốt nhất cho gia đình có trẻ nhỏ ở Đà Nẵng | plan | 다낭 가족 호텔 |
 | [ ] | bãi biển đẹp nhất Đà Nẵng | Top 5 bãi biển đẹp nhất Đà Nẵng 2026: tắm, ngắm bình minh, vắng người | places | 다낭 해변 추천 |
 | [ ] | món ăn phải thử ở Đà Nẵng | Top 5 món ăn nhất định phải thử ở Đà Nẵng (và quán người địa phương ăn) | food | 다낭 꼭 먹어야 할 음식 |
