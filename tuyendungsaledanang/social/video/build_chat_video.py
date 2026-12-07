@@ -10,57 +10,49 @@ FPS_AUDIO = 44100
 # (id, câu móc đầu video, tên lưu, avatar, tin nhắn, câu chốt cuối video)
 # Tin: ('L', text) bên trái · ('R', text) bên phải · ('I', text) gõ dở chưa gửi
 VIDEOS = [
- ('v01', 'Khi mẹ hỏi con làm nghề gì 😅', 'Mẹ ❤️', '👩', [
+ ('w01', 'Sale BĐS gặp lại người yêu cũ 😶', 'Người yêu cũ', '👩', [
+   ('L', 'Dạo này anh sao rồi'),
+   ('R', 'Anh ổn'),
+   ('L', 'Em sắp cưới rồi'),
+   ('R', 'Chúc mừng em'),
+   ('P', 'Vợ chồng em mua nhà chưa? 🙂')], 'Tình có thể hết, nghề thì không :))'),
+ ('w02', 'Khách hẹn 9h xem nhà… 🙂', 'Anh Khách Xem Nhà', '🏠', [
+   ('L', '9h anh qua xem nhà nhé'),
+   ('R', 'Dạ em đợi anh ở dự án ạ'),
+   ('R', '9h30 rồi, anh tới đâu rồi ạ'),
+   ('R', 'Anh ơi?'),
+   ('L', 'Xin lỗi em, anh ngủ quên. Mai 9h nhé'),
+   ('P', 'Dạ mai em… vẫn đợi ạ 🙂')], 'Kiên nhẫn của sale: không giới hạn :))'),
+ ('w03', 'Sale BĐS xin nghỉ phép 🏖️', 'Trưởng phòng', '🧑‍💼', [
+   ('R', 'Anh ơi mai em xin nghỉ 1 ngày'),
+   ('L', 'Ok em, nghỉ cho khoẻ'),
+   ('R', 'Anh ơi khách em hỏi căn góc, anh check giúp em'),
+   ('L', 'Ủa em đang nghỉ mà?'),
+   ('P', 'Dạ em nghỉ, điện thoại thì không ạ 🥲')], 'Sale nghỉ phép bản chính chủ :))'),
+ ('w04', 'Tết về quê, mẹ hỏi con làm gì 🧧', 'Mẹ ❤️', '👩', [
+   ('L', 'Họ hàng hỏi con làm gì thì mẹ nói sao'),
+   ('R', 'Mẹ cứ nói con làm sale bất động sản'),
+   ('L', 'Thế bác Hai hỏi có ai mua đất ko'),
+   ('P', 'Mẹ hẹn bác mùng 2 giúp con 🙂')], 'Tết là mùa… gặp khách :))'),
+ ('w05', 'Crush nhắn tin lúc 10h tối 🥺', 'Crush 😳', '👧', [
+   ('L', 'Anh rảnh ko 🥺'),
+   ('R', 'Rảnh!!'),
+   ('L', 'Bạn em muốn mua nhà, anh tư vấn giúp nha'),
+   ('R', '…'),
+   ('P', 'Dạ anh gửi bảng giá ạ 🥲')], 'Tưởng được hẹn, hoá ra được… khách :))'),
+ ('w06', 'Nhóm chat lớp đại học hỏi lương 👀', 'Lớp QTKD K15 🎓', '👥', [
+   ('L', 'Hùng|Ê lương tụi mày giờ sao rồi'),
+   ('L', 'Lan|Đủ sống'),
+   ('L', 'Minh|Tạm tạm'),
+   ('L', 'Hùng|Còn mày @Sale'),
+   ('P', 'Tùy khách 🙂')], 'Câu trả lời thật nhất của sale :))'),
+ ('w07', 'Khi mẹ hỏi con làm nghề gì 😅', 'Mẹ ❤️', '👩', [
    ('L', 'Con làm gì mà tối nào cũng ôm điện thoại thế'),
    ('R', 'Con làm sale bất động sản mẹ ạ'),
    ('L', 'Bán nhà à? Thế bán luôn nhà mình đi, mẹ chán bà hàng xóm lắm rồi'),
    ('R', 'Mẹ ơi nhà mình đang thuê mà'),
-   ('L', '🙂')], 'Mẹ chốt nhanh hơn con :))'),
- ('v02', 'Crush hỏi nghề 😳', 'Crush 😳', '👧', [
-   ('L', 'Anh làm nghề gì vậy'),
-   ('R', 'Anh bán nhà'),
-   ('L', 'Wow, thế anh có nhà chưa'),
-   ('R', 'Anh có…'),
-   ('R', 'bảng giá 🙂'),
-   ('L', '?')], 'Chưa có nhà nhưng có nghề :))'),
- ('v03', 'Sếp báo tin vui đầu tháng', 'Trưởng phòng', '🧑‍💼', [
-   ('L', 'Tháng này chạy quảng cáo nha, công ty hỗ trợ đến 100%'),
-   ('R', '100% là sao anh'),
-   ('L', 'Là em ko mất đồng nào'),
-   ('R', '…'),
-   ('R', 'Anh ơi tối nay chạy luôn được ko 🏃')], 'Chỉ có sale mới hiểu niềm vui này :))'),
- ('v04', 'Ba hỏi thu nhập 👀', 'Ba 👨', '👨', [
-   ('L', 'Làm sale có ổn ko con'),
-   ('R', 'Dạ ổn ba, có hợp đồng, BHXH đầy đủ'),
-   ('L', 'Thế lương?'),
-   ('R', 'Dạ lương cứng + hoa hồng, tùy con chăm ạ'),
-   ('L', 'Thế sao sáng nay ba thấy con ngủ tới 9h'),
-   ('I', 'Dạ tối qua con trả lời khách tới 1h ạ 🥲')], 'Ba hỏi câu nào cũng trúng :))'),
- ('v05', 'Khách nhắn lúc 22h', 'Anh Khách 22h', '🏠', [
-   ('L', 'Em ngủ chưa'),
-   ('R', 'Dạ chưa anh'),
-   ('L', 'Anh hỏi tí, căn góc còn ko em'),
-   ('R', 'Dạ còn ạ!!'),
-   ('L', 'Ok mai anh hỏi tiếp, anh ngủ đây 😴'),
-   ('R', '🥲')], 'Khách ngủ ngon, sale thức tới sáng :))'),
- ('v06', 'Đứa bạn xin vào làm sale', 'Thằng bạn thân', '🧑', [
-   ('L', 'Bên m còn tuyển ko'),
-   ('R', 'Còn'),
-   ('L', 'T chưa có kinh nghiệm'),
-   ('R', 'Có người kèm'),
-   ('L', 'T nói hơi nhiều'),
-   ('R', 'Càng tốt'),
-   ('L', 'T hơi lười'),
-   ('R', '…'),
-   ('R', 'Cái này thì phải sửa 🙂')], 'Điều kiện duy nhất: ko lười :))'),
- ('v07', 'Cuộc gọi đầu tiên của sale mới', 'Trưởng nhóm', '🧑‍🏫', [
-   ('L', 'Em gọi thử 1 khách đi'),
-   ('R', 'Dạ'),
-   ('R', 'Alo em chào anh, em là… em là…'),
-   ('L', 'Em là ai?'),
-   ('R', 'Dạ em run quá quên mất em là ai rồi 😭'),
-   ('L', 'Mai anh ngồi gọi cùng em 💪')], 'Ai cũng có cuộc gọi đầu tiên :))'),
- ('v08', 'Khách hỏi giảm giá', 'Anh Khách Hỏi Giá', '💎', [
+   ('PL', '🙂')], 'Mẹ chốt nhanh hơn con :))'),
+ ('w08', 'Khách hỏi giảm giá 💸', 'Anh Khách Hỏi Giá', '💎', [
    ('L', 'Căn này bớt được ko em'),
    ('R', 'Dạ để em xin thêm chính sách cho anh ạ'),
    ('L', 'Bớt 50% được ko'),
@@ -82,7 +74,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:'Be Vietnam Pro',-ap
 .R{align-self:flex-end;background:#d4ebff}.L{background:#fff}
 .row{position:relative;z-index:1;display:flex;gap:16px;align-items:flex-start;max-width:86%}
 .row .a{width:70px;height:70px;border-radius:50%;background:#c9d3e2;display:flex;align-items:center;justify-content:center;font-size:38px;flex:none}
-.row .m{max-width:none}
+.row .m{max-width:none}.gn{display:block;font-size:28px;color:#e8740c;font-weight:700;margin-bottom:4px}
 .ty{font-size:46px;letter-spacing:8px;color:#8a94a6;padding:18px 30px}
 .inp{background:#fff;display:flex;align-items:center;gap:20px;padding:28px 34px;font-size:44px;flex:none;position:relative;z-index:1}
 .inp .tx{flex:1;font-size:42px;color:#081c36;min-height:56px}.inp .tx i{display:inline-block;width:3px;height:46px;background:#0068ff;vertical-align:middle;margin-left:4px}.inp .sd{color:#0068ff;font-size:48px}
@@ -103,9 +95,10 @@ def page(v):
     o.append(f'<div class="end" id="end"><div class="p">{e(punch)}</div><img src="../logo/logo-B-t.png"><div class="s">Link ứng tuyển ở bình luận 👇</div></div>')
     o.append('<script>const AVA=' + json.dumps(ava) + ';const bd=document.getElementById("bd");')
     o.append('''function add(k,t){let d;if(k=="R"){d=document.createElement("div");d.className="m R";d.textContent=t;bd.appendChild(d)}
-else{d=document.createElement("div");d.className="row";d.innerHTML='<div class="a"></div><div class="m L"></div>';d.querySelector(".a").textContent=AVA;d.querySelector(".m").textContent=t;bd.appendChild(d)}return d}
+else{d=document.createElement("div");d.className="row";d.innerHTML='<div class="a"></div><div class="m L"></div>';d.querySelector(".a").textContent=AVA;const mm=d.querySelector(".m");if(t.includes("|")){const [n,r]=t.split("|");mm.innerHTML='<span class="gn"></span>';mm.querySelector(".gn").textContent=n;mm.append(r)}else mm.textContent=t;bd.appendChild(d)}return d}
 function typing(on){const x=document.getElementById("ty");if(x)x.remove();if(on){const d=add("L","");d.id="ty";d.querySelector(".m").className="m L ty";d.querySelector(".m").textContent="•••"}}
 function draft(t){document.getElementById("tx").innerHTML="";document.getElementById("tx").textContent=t;if(t!==null)document.getElementById("tx").insertAdjacentHTML("beforeend","<i></i>")}
+function punch(z,x,y){const p=document.querySelector(".ph");p.style.transform=`translate(${x}px,${y}px) scale(${z})`;const m=bd.lastElementChild;m.style.outline=z>1.05?"6px solid #f47c20":"none"}
 function ending(){document.getElementById("end").style.display="flex"}
 </script></body></html>''')
     return ''.join(o)
@@ -131,6 +124,16 @@ def build(v, outdir):
             steps.append((f'typing(false);add("L",{json.dumps(t)})', read, 'in'))
         elif k == 'R':
             steps.append((f'add("R",{json.dumps(t)})', read, 'out'))
+        elif k in ('P', 'PL'):
+            side = 'R' if k == 'P' else 'L'
+            if side == 'L':
+                steps.append(('typing(true)', 0.8, None))
+            steps.append(('typing(false);', 0.5, None))
+            steps.append((f'add("{side}",{json.dumps(t)});punch(1.0,0,0)', 0.05, 'boom'))
+            for dx, dy in [(-14, 6), (12, -8), (-8, 10), (10, -4), (-4, 4)]:
+                steps.append((f'punch(1.04,{dx},{dy})', 0.05, None))
+            steps.append(('punch(1.07,0,0)', 1.4 + len(t) / 22, None))
+            steps.append(('punch(1.0,0,0)', 0.1, None))
         else:  # gõ dở, không gửi
             for j in range(1, 5):
                 steps.append((f'draft({json.dumps(t[:len(t)*j//4])})', 0.45 if j < 4 else 2.4, None))
@@ -140,7 +143,7 @@ def build(v, outdir):
           "const p=await b.newPage({viewport:{width:1080,height:1920}});"
           f"await p.goto('file://{htmlp}',{{waitUntil:'networkidle'}});await p.waitForTimeout(400);"
           f"const S={json.dumps([s[0] for s in steps])};"
-          "for(let i=0;i<S.length;i++){if(S[i])await p.evaluate(S[i]);await p.waitForTimeout(220);"
+          "for(let i=0;i<S.length;i++){if(S[i])await p.evaluate(S[i]);await p.waitForTimeout(120);"
           f"await p.screenshot({{path:'{work}/f'+String(i).padStart(3,'0')+'.png'}});}}await b.close()}})()")
     subprocess.run(['node', '-e', js], check=True)
     lst = os.path.join(work, 'list.txt')
@@ -153,7 +156,12 @@ def build(v, outdir):
     t = 0.0
     for s in steps:
         if s[2]:
-            snd = tone(1320, 0.16, 0.35) if s[2] == 'out' else [a + b for a, b in zip(tone(880, 0.2, 0.3), tone(1760, 0.2, 0.12))]
+            if s[2] == 'boom':
+                snd = [a + b for a, b in zip(tone(70, 0.45, 0.9), tone(140, 0.45, 0.4))]
+            elif s[2] == 'out':
+                snd = tone(1320, 0.16, 0.35)
+            else:
+                snd = [a + b for a, b in zip(tone(880, 0.2, 0.3), tone(1760, 0.2, 0.12))]
             st = int(t * FPS_AUDIO)
             for i, a in enumerate(snd):
                 if st + i < len(audio):
