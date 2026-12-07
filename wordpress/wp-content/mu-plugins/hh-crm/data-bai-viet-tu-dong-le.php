@@ -3972,3 +3972,454 @@ HTML
 
 	return $posts;
 }
+
+/**
+ * Tầng đỉnh Spana – Cora – S-Light (số liệu đọc từ bộ layout penthouse chủ đầu tư 11/2026) và The Filmore cho khách nước ngoài
+ * (anh Hiệp 07/12/2026: "Thêm các bài này, bên Filmore có bán cho ng nước ngoài thêm các bài chuẩn để lên kéo bán đối tượng khách này").
+ * Không ghi mã căn; giá căn tầng đỉnh / penthouse: liên hệ.
+ */
+add_filter( 'hh_news_posts', 'hh_posts_tang_dinh_filmore_nuoc_ngoai' );
+function hh_posts_tang_dinh_filmore_nuoc_ngoai( $posts ) {
+	$neo    = '/penthouse-spana-cora-s-light-sun-neo-city/';
+	$chon   = '/cora-spana-s-light-sun-neo-city-nen-chon-toa-nao/';
+	$fm     = '/du-an/the-filmore-da-nang/';
+	$fm_ph  = '/penthouse-the-filmore-da-nang/';
+	$law_en = 'https://thuvienphapluat.vn/van-ban/EN/Bat-dong-san/Law-27-2023-QH15-Housing/597446/tieng-anh.aspx';
+	$law_vn = 'https://thuvienphapluat.vn/van-ban/Bat-dong-san/Law-27-2023-QH15-housing-597446.aspx';
+	$cta_fm_en = '<p>For the current price sheet, floor plans and a private viewing at The Filmore, contact <strong>Hoang Hiep via Zalo/WhatsApp +84 904 567 009</strong>. Viewings can be arranged in English on request; virtual tours are available for buyers who are still overseas.</p>';
+
+	/* ---------------- 07/12 20:30 – The Filmore Da Nang for foreigners (EN) ---------------- */
+	$posts[] = array(
+		'slug'     => 'the-filmore-da-nang-for-foreigners',
+		'title'    => 'Buying at The Filmore Da Nang as a Foreigner: Ownership Rules, Steps and Costs',
+		'excerpt'  => 'A practical guide to The Filmore Da Nang for foreigners: who may buy, the 30% quota and 50-year term under the Housing Law 2023, the payment schedule, what to check before a deposit and how a viewing works.',
+		'keyword'  => 'The Filmore Da Nang for foreigners',
+		'keywords_extra' => array( 'foreigners buy apartment Da Nang', 'Han River apartment Da Nang', 'Vietnam Housing Law 2023 foreign ownership', 'The Filmore Da Nang' ),
+		'project'  => 'the-filmore-da-nang',
+		'schedule' => '2026-12-07 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'English', 'The Filmore', 'Người nước ngoài' ),
+		'image'    => 'plugin:img/the-filmore/the-filmore-toan-canh-song-han-cau-rong.jpg',
+		'image_alt' => 'The Filmore Da Nang for foreigners – riverfront tower on Bach Dang Street facing the Han River and Dragon Bridge',
+		'content'  => <<<HTML
+<div lang="en">
+<p><strong>The Filmore Da Nang for foreigners</strong> is one of the simplest ways for an international buyer to own a finished home on the Han River: the 25-storey tower on Bach Dang Street was completed in 2025, so there is no construction risk and owners can move in right after signing. This guide explains, in plain terms, who may buy, how much of the building foreigners may own, how long the title lasts and what the purchase looks like step by step. Project details are on our <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
+<!--hh-featured-->
+<h2>Why The Filmore Da Nang for foreigners?</h2>
+<p>The Filmore sits at the corner of Bach Dang, Tran Van Tru and Binh Minh 5 in Hai Chau, the city's central district. Residents walk to the Han River promenade, the APEC park, Han Market and the Dragon Bridge. Floor-to-ceiling Low-E glass opens most units to the river, and the rooftop has an infinity pool, a sky lounge and a gym.</p>
+<ul>
+<li><strong>Ready now:</strong> completed in 2025, handed over on signing; buyers see the actual apartment, not a show flat.</li>
+<li><strong>Small building:</strong> 206 apartments in one tower, from about 48 m² one-bedroom units to four duplex penthouses.</li>
+<li><strong>Professional management:</strong> the building is operated by an international property manager, which matters for owners who live abroad.</li>
+</ul>
+<!--hh-img:img/the-filmore/the-filmore-phong-khach-view-thanh-pho.jpg|The Filmore Da Nang for foreigners – living room with floor-to-ceiling glass overlooking the city (developer photo)-->
+<h2>Is The Filmore Da Nang for foreigners legally possible?</h2>
+<p>Yes. Under the <a href="{$law_en}">Housing Law 2023 (Law No. 27/2023/QH15)</a>, a foreign individual who is permitted to enter Vietnam may buy and own apartments in commercial housing projects, outside areas reserved for defence and security. Three rules matter most for The Filmore Da Nang for foreigners:</p>
+<ul>
+<li><strong>Quota:</strong> foreigners together may own no more than 30% of the apartments in one apartment building. With 206 units, that is at most 61 apartments in The Filmore, so availability for foreign buyers must be confirmed in writing for the unit you choose.</li>
+<li><strong>Term:</strong> a foreign individual owns the apartment for up to 50 years from the date the ownership certificate is issued, and the term can be extended under the law.</li>
+<li><strong>Marriage exception:</strong> a foreigner married to a Vietnamese citizen or to an overseas Vietnamese may own the home on a long-term basis, like a Vietnamese owner.</li>
+</ul>
+<p>Vietnamese citizens and overseas Vietnamese who hold Vietnamese nationality buy on the same terms as local buyers. Overseas Vietnamese of Vietnamese origin without nationality should have a lawyer confirm their position under the 2024 Land Law before paying a deposit.</p>
+<h2>Buying The Filmore Da Nang for foreigners: step by step</h2>
+<ol>
+<li><strong>Choose and reserve:</strong> view the apartment in person or by virtual tour, then pay a reservation deposit of VND 100 million per unit.</li>
+<li><strong>Deposit agreement:</strong> pay 10% and sign the deposit agreement within 7 days.</li>
+<li><strong>Sale and Purchase Agreement:</strong> within 30 days, sign the SPA and pay 85% plus the 2% maintenance fund; the apartment is handed over at this stage.</li>
+<li><strong>Ownership certificate:</strong> pay the final 5% when the certificate (the "pink book") is issued in your name.</li>
+</ol>
+<p>Under the developer's policy from November 2026, paying on this fast schedule earns a 6% discount, and building management is free for the first year. Foreign buyers usually pay from a Vietnamese bank account; your bank will explain the documents needed to bring funds into Vietnam.</p>
+<!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Rooftop infinity pool – a highlight of The Filmore Da Nang for foreigners who want resort-style living in the city centre-->
+<h2>Prices and unit types at The Filmore Da Nang</h2>
+<p>Prices for The Filmore Da Nang for foreigners are the same as for Vietnamese buyers; there is no foreign surcharge.</p>
+<table>
+<thead><tr><th>Type</th><th>Gross area</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>One bedroom</td><td>48 – 51 m²</td><td>On request</td></tr>
+<tr><td>Two bedrooms</td><td>66 – 80 m²</td><td>From about VND 9.89 billion (excl. VAT)</td></tr>
+<tr><td>Three bedrooms (combined units)</td><td>126.5 – 152.6 m²</td><td>On request</td></tr>
+<tr><td>Duplex penthouse</td><td>218.8 – 269.1 m²</td><td>On request</td></tr>
+</tbody>
+</table>
+<p>The November 2026 inventory started from about VND 131 million per m² before VAT. Prices change with each release; we send the current sheet on request.</p>
+<h2>What we check before a deposit at The Filmore Da Nang for foreigners</h2>
+<p>Hiệp walks every foreign client of The Filmore Da Nang through the same short checklist, because most problems come from paperwork rather than the apartment itself:</p>
+<ul>
+<li>written confirmation from the developer that the foreign quota is still open for the chosen unit;</li>
+<li>the ownership term that will be printed on the certificate, and how an extension is requested;</li>
+<li>the handover specification and the management fee per m²;</li>
+<li>how rental income will be declared and taxed if the apartment is leased out;</li>
+<li>an independent review of the SPA by a Vietnamese lawyer – we can introduce English-speaking firms.</li>
+</ul>
+<h2>Living at The Filmore Da Nang as a foreigner</h2>
+<p>For expatriates working in Da Nang, The Filmore Da Nang for foreigners offers something rare in the city centre: a new, fully managed building on the river with services usually found in hotels. For owners who live abroad, the professional management makes leasing easier, while the central address supports resale to both Vietnamese and international buyers. Penthouse buyers can read our <a href="{$fm_ph}">guide to the four duplex penthouses</a>.</p>
+{$cta_fm_en}
+<p class="src">Sources: Housing Law 2023 (Law No. 27/2023/QH15); developer floor plans and sales policy (November 2026); project overview on <a href="https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html">CafeLand</a>. General information only, not legal advice.</p>
+</div>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'The Filmore Da Nang for Foreigners: 2026 Buying Guide',
+			'desc'      => 'The Filmore Da Nang for foreigners: 30% quota, 50-year ownership under the Housing Law 2023, payment steps, prices from VND 131m/m² and a deposit checklist.',
+			'points'    => array(
+				'The Filmore Da Nang for foreigners: a completed 25-storey Han River tower, ready to move in',
+				'Foreigners may own up to 30% of the 206 apartments, for up to 50 years, extendable',
+				'Payment: VND 100m reservation, 10%, 85% + 2% maintenance at handover, 5% on certificate',
+				'Fast payment earns a 6% discount; prices from about VND 131m per m² before VAT',
+			),
+			'faq'       => array(
+				array( 'Can foreigners buy The Filmore Da Nang?', 'Yes. The Filmore Da Nang for foreigners is open to foreign individuals permitted to enter Vietnam, within the 30% foreign quota of the building, under the Housing Law 2023.' ),
+				array( 'How long can a foreigner own an apartment at The Filmore Da Nang?', 'Up to 50 years from the date the ownership certificate is issued, extendable under the law; foreigners married to Vietnamese citizens may own long term.' ),
+				array( 'How much is The Filmore Da Nang for foreigners?', 'Foreigners pay the same prices as local buyers. Two-bedroom units started from about VND 9.89 billion before VAT in November 2026; other units are priced on request.' ),
+				array( 'Can I view The Filmore Da Nang from overseas?', 'Yes. We arrange virtual tours and video calls, and private viewings in English when you are in Da Nang. Contact Hoang Hiep via Zalo/WhatsApp +84 904 567 009.' ),
+			),
+		),
+		'sources'  => array( $law_en, 'https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html' ),
+	);
+
+	/* ---------------- 08/12 20:30 – Căn duplex Spana Tower ---------------- */
+	$sp = '/du-an/spana-tower/';
+	$posts[] = array(
+		'slug'     => 'can-duplex-spana-tower',
+		'title'    => 'Căn duplex Spana Tower tầng 22: thêm tầng lửng, 1PN+ thành khoảng 90 m², 3PN đến 173 m²',
+		'excerpt'  => 'Căn duplex Spana Tower là gợi ý thiết kế của chủ đầu tư cho tầng 22 – tầng trên cùng tòa S1: làm thêm tầng lửng 36 – 69 m² trong căn. Diện tích từng loại, cách bố trí và những điều cần hỏi trước khi chọn.',
+		'keyword'  => 'căn duplex Spana Tower',
+		'keywords_extra' => array( 'duplex tầng lửng Sun NeO City', 'tầng 22 Spana Tower', 'Spana Tower Hòa Xuân' ),
+		'project'  => 'spana-tower',
+		'schedule' => '2026-12-08 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Spana Tower', 'Penthouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/spana-tower/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg',
+		'image_alt' => 'Căn duplex Spana Tower tầng 22 – hai tòa S1, S2 ven sông Cẩm Lệ, chân cầu Hòa Xuân (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Căn duplex Spana Tower</strong> là phương án chủ đầu tư gợi ý cho tầng 22 – tầng trên cùng của tòa S1: giữ mặt bằng căn hộ ở tầng chính và làm thêm một tầng lửng bên trong căn. Theo bản vẽ gợi ý, tầng lửng rộng khoảng 36 – 69 m², đưa tổng diện tích sử dụng của căn 1PN+ lên khoảng 90 m² và căn 3 phòng ngủ lên 161 – 173 m². Bài này tổng hợp số liệu từ bộ layout penthouse chủ đầu tư gửi tháng 11/2026; thông tin chung xem tại trang <a href="{$sp}">dự án Spana Tower</a>.</p>
+<!--hh-featured-->
+<h2>Căn duplex Spana Tower nằm ở đâu?</h2>
+<p>Spana Tower gồm hai tòa S1, S2 cao 22 tầng tại lô A1-3, A1-4 khu đô thị Sun NeO City, chân cầu Hòa Xuân, ven sông Cẩm Lệ. Tầng 22 là tầng cao nhất của mỗi tòa: tòa S1 có 27 căn, tòa S2 có 25 căn. Bộ gợi ý duplex hiện có cho tòa S1, gồm mặt bằng tầng chính và mặt bằng tầng lửng riêng cho từng căn.</p>
+<p>Lưu ý về số đo: bản vẽ ghi hai con số cho mỗi căn mà không ghi tên. Đối chiếu với layout căn hộ điển hình của chủ đầu tư (ghi rõ tim tường và thông thủy), số lớn là tim tường, số nhỏ là thông thủy; bài này dùng số thông thủy.</p>
+<!--hh-img:img/spana-tower/spana-tower-phoi-canh-tren-cao-ven-song.jpg|Căn duplex Spana Tower ở tầng 22 – tầng trên cùng, nhìn sông Cẩm Lệ và cầu Hòa Xuân (phối cảnh chủ đầu tư)-->
+<h2>Diện tích căn duplex Spana Tower theo bản vẽ gợi ý</h2>
+<table>
+<thead><tr><th>Loại căn</th><th>Số căn (S1)</th><th>Tầng chính (thông thủy)</th><th>Tầng lửng</th><th>Tổng sử dụng</th></tr></thead>
+<tbody>
+<tr><td>1PN+</td><td>15 – 16</td><td>54,2 m²</td><td>36 m²</td><td>Khoảng 90,2 m²</td></tr>
+<tr><td>1PN+ (căn lớn)</td><td>3</td><td>65,9 m²</td><td>41,6 m²</td><td>Khoảng 107,5 m²</td></tr>
+<tr><td>2PN</td><td>5</td><td>62,2 – 75,1 m²</td><td>45,4 – 52,6 m²</td><td>Khoảng 107,6 – 127,7 m²</td></tr>
+<tr><td>3PN</td><td>3</td><td>95,5 – 104,6 m²</td><td>62,2 – 68,6 m²</td><td>Khoảng 160,7 – 173,2 m²</td></tr>
+</tbody>
+</table>
+<p>Cột "tổng sử dụng" là Hiệp cộng tầng chính với tầng lửng; bản vẽ không ghi con số tổng. Một căn trên bản vẽ ghi nhầm ô loại căn nên số căn 1PN+ để khoảng 15 – 16.</p>
+<h2>Tầng lửng dùng để làm gì?</h2>
+<p>Bản vẽ không ghi chữ công năng cho tầng lửng. Nhìn hình vẽ, mỗi căn có cầu thang riêng lên lửng, phần lớn phía trên phòng khách để trống thông tầng, phần còn lại bố trí phòng ngủ và phòng vệ sinh. Như vậy căn duplex Spana Tower vẫn giữ phòng khách trần cao, đồng thời có thêm một phòng ngủ tách biệt – hợp gia đình có con lớn, hoặc người cần phòng làm việc riêng.</p>
+<p>Với căn 3PN, phần lửng 62 – 69 m² gần bằng một căn 1PN, đủ làm khu riêng cho ông bà hoặc phòng cho thuê dài hạn nếu quy định tòa nhà cho phép.</p>
+<!--hh-img:img/spana-tower/spana-tower-tien-do-11-2026-2-toa-ven-song-cau-hoa-xuan.jpg|Tiến độ Spana Tower tháng 11/2026 – hai tòa ven sông bên cầu Hòa Xuân (ảnh thực tế)-->
+<h2>Cần hỏi gì trước khi chọn căn duplex Spana Tower?</h2>
+<p>Bản vẽ là gợi ý thiết kế, chưa phải cam kết trong hợp đồng. Khi khách nhờ Hiệp xin thông tin căn duplex Spana Tower, Hiệp luôn hỏi chủ đầu tư bốn điểm sau bằng văn bản:</p>
+<ul>
+<li>Chiều cao thông thủy tầng 22 là bao nhiêu – bản vẽ chưa ghi.</li>
+<li>Tầng lửng do chủ đầu tư làm sẵn hay chủ nhà tự làm sau bàn giao; chi phí và thủ tục thế nào.</li>
+<li>Diện tích tầng lửng có được ghi vào hợp đồng và giấy chứng nhận không.</li>
+<li>Giá căn tầng 22 chênh bao nhiêu so với căn cùng loại ở tầng thấp hơn.</li>
+</ul>
+<h2>Giá và thanh toán</h2>
+<p>Giá căn duplex Spana Tower từng căn: liên hệ. Chính sách hiện hành của Spana Tower (CSƯĐ 03) có quà an cư 3% và chiết khấu thêm khi không vay ngân hàng; dự án đủ điều kiện bán nhà hình thành trong tương lai từ 05/5/2026, có bảo lãnh ngân hàng, bàn giao dự kiến 30/6/2027. Tầng 22 thuộc đợt mở bán penthouse – shophouse giới hạn của Sun Property được <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm">Dân trí</a> đưa tin từ tháng 8/2026.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Căn duplex Spana Tower hợp người muốn diện tích lớn ở Sun NeO City mà vẫn mua theo tổng giá của căn hộ thường cộng phần chênh tầng đỉnh. So sánh với Cora và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a> và bài <a href="{$chon}">nên chọn tòa nào ở Sun NeO City</a>. Nhận mặt bằng tầng chính và tầng lửng từng căn: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: bộ layout penthouse và gợi ý duplex tòa S1 Spana Tower của chủ đầu tư (11/2026); dữ liệu dự án Spana Tower. Thông số chính thức theo hợp đồng mua bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Căn duplex Spana Tower tầng 22: 90 – 173 m² sử dụng',
+			'desc'      => 'Căn duplex Spana Tower tầng 22: gợi ý tầng lửng 36 – 69 m² của chủ đầu tư, 1PN+ khoảng 90 m², 3PN 161 – 173 m². Bố trí, câu hỏi cần làm rõ, giá.',
+			'points'    => array(
+				'Căn duplex Spana Tower là gợi ý thêm tầng lửng cho tầng 22 tòa S1 – tầng trên cùng',
+				'Tầng lửng 36 – 69 m²: 1PN+ khoảng 90 – 107 m², 2PN 108 – 128 m², 3PN 161 – 173 m² sử dụng',
+				'Bản vẽ chưa ghi chiều cao tầng – cần chủ đầu tư xác nhận bằng văn bản',
+				'Giá căn tầng 22: liên hệ; chính sách CSƯĐ 03 có quà an cư 3%',
+			),
+			'faq'       => array(
+				array( 'Căn duplex Spana Tower ở tầng mấy?', 'Căn duplex Spana Tower là gợi ý cho tầng 22 – tầng trên cùng của tòa S1 Spana Tower, chân cầu Hòa Xuân.' ),
+				array( 'Căn duplex Spana Tower rộng bao nhiêu?', 'Theo bản vẽ gợi ý: tầng lửng 36 – 69 m²; tổng sử dụng khoảng 90 m² (1PN+), 108 – 128 m² (2PN) và 161 – 173 m² (3PN).' ),
+				array( 'Tầng lửng căn duplex Spana Tower có ghi vào sổ không?', 'Chưa có văn bản xác nhận. Cần hỏi chủ đầu tư diện tích lửng có ghi vào hợp đồng, giấy chứng nhận và ai thi công.' ),
+				array( 'Giá căn duplex Spana Tower bao nhiêu?', 'Chủ đầu tư chưa công bố công khai. Liên hệ Hoàng Hiệp 0904 567 009 để nhận giá và mặt bằng từng căn.' ),
+			),
+		),
+		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
+	);
+
+	/* ---------------- 09/12 20:30 – Người nước ngoài mua căn hộ The Filmore (VN) ---------------- */
+	$posts[] = array(
+		'slug'     => 'nguoi-nuoc-ngoai-mua-can-ho-the-filmore',
+		'title'    => 'Người nước ngoài mua căn hộ The Filmore Đà Nẵng: điều kiện, hạn mức 30%, sở hữu 50 năm',
+		'excerpt'  => 'Người nước ngoài mua căn hộ The Filmore cần biết: ai được mua, hạn mức 30% số căn của tòa, thời hạn sở hữu 50 năm theo Luật Nhà ở 2023, các bước thanh toán và giấy tờ. Dành cho người giới thiệu bạn bè, đối tác nước ngoài và Việt kiều.',
+		'keyword'  => 'người nước ngoài mua căn hộ The Filmore',
+		'keywords_extra' => array( 'người nước ngoài mua nhà Đà Nẵng', 'Việt kiều mua căn hộ Đà Nẵng', 'The Filmore Đà Nẵng' ),
+		'project'  => 'the-filmore-da-nang',
+		'schedule' => '2026-12-09 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'The Filmore', 'Người nước ngoài', 'Pháp lý nhà đất' ),
+		'image'    => 'plugin:img/the-filmore/the-filmore-phoi-canh-ven-song-han.jpg',
+		'image_alt' => 'Người nước ngoài mua căn hộ The Filmore – tòa căn hộ ven sông Hàn trên đường Bạch Đằng',
+		'content'  => <<<HTML
+<p><strong>Người nước ngoài mua căn hộ The Filmore</strong> được không? Được – The Filmore là dự án nhà ở thương mại tại trung tâm Hải Châu, nằm ngoài khu vực hạn chế, và người nước ngoài được mua trong hạn mức luật cho phép. Bài này tóm tắt điều kiện, hạn mức, thời hạn sở hữu và các bước thanh toán, để anh chị giới thiệu cho bạn bè, đối tác nước ngoài hoặc người thân Việt kiều. Thông tin chung của dự án xem tại trang <a href="{$fm}">The Filmore Đà Nẵng</a>; bản tiếng Anh gửi khách nước ngoài: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
+<!--hh-featured-->
+<h2>Vì sao người nước ngoài mua căn hộ The Filmore?</h2>
+<p>The Filmore là tòa 25 tầng, 3 tầng hầm, 206 căn ở góc Bạch Đằng – Trần Văn Trứ – Bình Minh 5, nhìn thẳng sông Hàn, gần cầu Rồng. Tòa đã hoàn thiện năm 2025, nhận nhà ngay sau khi ký, có hồ bơi vô cực tầng thượng, sky lounge, phòng gym và đơn vị quản lý vận hành chuyên nghiệp. Với khách ở nước ngoài, điểm quan trọng nhất là không phải chờ xây và có người quản lý căn hộ thay mình.</p>
+<!--hh-img:img/the-filmore/the-filmore-ven-song-han-cau-rong-ve-dem.jpg|Người nước ngoài mua căn hộ The Filmore chủ yếu vì vị trí ven sông Hàn, gần cầu Rồng (ảnh chủ đầu tư)-->
+<h2>Điều kiện để người nước ngoài mua căn hộ The Filmore</h2>
+<p>Theo <a href="{$law_vn}">Luật Nhà ở 2023</a> (hiệu lực từ 01/8/2024), cá nhân nước ngoài được phép nhập cảnh vào Việt Nam được mua, sở hữu căn hộ trong dự án nhà ở thương mại, trừ khu vực bảo đảm quốc phòng, an ninh. Ba điểm cần nhớ:</p>
+<ul>
+<li><strong>Hạn mức:</strong> tổ chức, cá nhân nước ngoài sở hữu không quá 30% số căn hộ của một tòa chung cư. The Filmore có 206 căn trong một tòa, tức tối đa 61 căn cho người nước ngoài – cần chủ đầu tư xác nhận còn suất cho căn khách chọn.</li>
+<li><strong>Thời hạn:</strong> cá nhân nước ngoài sở hữu tối đa 50 năm kể từ ngày được cấp giấy chứng nhận, được gia hạn theo quy định.</li>
+<li><strong>Kết hôn với người Việt:</strong> cá nhân nước ngoài kết hôn với công dân Việt Nam hoặc người Việt Nam định cư ở nước ngoài được sở hữu ổn định, lâu dài như người Việt.</li>
+</ul>
+<h2>Việt kiều mua căn hộ The Filmore thì sao?</h2>
+<p>Người Việt Nam định cư ở nước ngoài còn quốc tịch Việt Nam mua như công dân trong nước, sổ hồng sở hữu lâu dài. Người gốc Việt không còn quốc tịch Việt Nam được mua nhà gắn với đất ở trong dự án theo Luật Đất đai 2024; trường hợp này nên nhờ luật sư xem hồ sơ cụ thể trước khi đặt cọc. Khi người nước ngoài mua căn hộ The Filmore qua giới thiệu của người thân, Hiệp hay gặp nhất là trường hợp vợ hoặc chồng là người Việt – khi đó nên đứng tên theo cách được sở hữu lâu dài.</p>
+<h2>Các bước thanh toán khi người nước ngoài mua căn hộ The Filmore</h2>
+<table>
+<thead><tr><th>Bước</th><th>Số tiền</th><th>Thời điểm</th></tr></thead>
+<tbody>
+<tr><td>Đặt cọc giữ căn</td><td>100 triệu đồng/căn</td><td>Khi chọn căn</td></tr>
+<tr><td>Đợt 1</td><td>10%</td><td>Ký hợp đồng đặt cọc trong 7 ngày</td></tr>
+<tr><td>Đợt 2</td><td>85% + 2% phí bảo trì</td><td>Ký hợp đồng mua bán trong 30 ngày, nhận bàn giao</td></tr>
+<tr><td>Đợt cuối</td><td>5%</td><td>Khi nhận giấy chứng nhận</td></tr>
+</tbody>
+</table>
+<p>Thanh toán nhanh theo lịch trên được chiết khấu 6% và miễn phí quản lý 1 năm (chính sách chủ đầu tư từ 01/11/2026). Người nước ngoài mua căn hộ The Filmore thường chuyển tiền qua tài khoản mở tại ngân hàng ở Việt Nam; ngân hàng sẽ hướng dẫn giấy tờ chuyển tiền vào. Phương án vay ngân hàng với người nước ngoài tùy chính sách từng ngân hàng.</p>
+<!--hh-img:img/the-filmore/the-filmore-sanh-le-tan.jpg|Sảnh lễ tân The Filmore – nơi người nước ngoài mua căn hộ The Filmore làm thủ tục nhận nhà (ảnh chủ đầu tư)-->
+<h2>Giấy tờ và lưu ý khi người nước ngoài mua căn hộ The Filmore</h2>
+<ul>
+<li>Hộ chiếu còn hiệu lực, được phép nhập cảnh Việt Nam; chủ đầu tư và cơ quan cấp sổ sẽ yêu cầu bản sao theo quy định.</li>
+<li>Văn bản xác nhận căn đã chọn còn trong hạn mức 30% dành cho người nước ngoài.</li>
+<li>Hợp đồng mua bán có bản dịch tiếng Anh để khách đọc trước; nên nhờ luật sư độc lập xem.</li>
+<li>Phí quản lý, quy định cho thuê căn hộ và nghĩa vụ thuế khi cho thuê.</li>
+</ul>
+<h2>Giá căn hộ The Filmore</h2>
+<p>Người nước ngoài mua căn hộ The Filmore theo cùng bảng giá với khách Việt. Giỏ hàng tháng 11/2026 có căn 2PN chỉ từ khoảng 9,89 tỷ (chưa VAT), đơn giá từ khoảng 131 triệu/m²; căn ghép 3PN và 4 căn penthouse thông tầng giá liên hệ – xem bài <a href="{$fm_ph}">penthouse The Filmore Đà Nẵng</a>. Nhận bảng giá, video căn thực tế để gửi khách nước ngoài: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo/WhatsApp).</p>
+<p class="src">Nguồn: Luật Nhà ở 2023 (Luật số 27/2023/QH15); mặt bằng và chính sách bán hàng chủ đầu tư (11/2026). Thông tin tham khảo, không phải tư vấn pháp lý.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Người nước ngoài mua căn hộ The Filmore: 30%, 50 năm',
+			'desc'      => 'Người nước ngoài mua căn hộ The Filmore Đà Nẵng: điều kiện theo Luật Nhà ở 2023, hạn mức 30% số căn, sở hữu 50 năm, Việt kiều, các bước thanh toán.',
+			'points'    => array(
+				'Người nước ngoài mua căn hộ The Filmore được, trong hạn mức 30% số căn của tòa (tối đa 61/206 căn)',
+				'Cá nhân nước ngoài sở hữu tối đa 50 năm kể từ ngày cấp sổ, được gia hạn; kết hôn với người Việt được sở hữu lâu dài',
+				'Thanh toán: cọc 100 triệu, 10%, 85% + 2% phí bảo trì khi nhận nhà, 5% khi nhận sổ; thanh toán nhanh chiết khấu 6%',
+				'Giá như khách Việt: căn 2PN chỉ từ khoảng 9,89 tỷ (chưa VAT)',
+			),
+			'faq'       => array(
+				array( 'Người nước ngoài mua căn hộ The Filmore được không?', 'Được. Cá nhân nước ngoài được phép nhập cảnh Việt Nam được mua căn hộ The Filmore trong hạn mức 30% số căn của tòa theo Luật Nhà ở 2023.' ),
+				array( 'Người nước ngoài mua căn hộ The Filmore được sở hữu bao lâu?', 'Tối đa 50 năm kể từ ngày cấp giấy chứng nhận, được gia hạn; nếu kết hôn với công dân Việt Nam thì được sở hữu ổn định lâu dài.' ),
+				array( 'Việt kiều mua căn hộ The Filmore có được sở hữu lâu dài không?', 'Việt kiều còn quốc tịch Việt Nam mua như công dân trong nước, sở hữu lâu dài. Người gốc Việt không còn quốc tịch nên nhờ luật sư xác nhận theo Luật Đất đai 2024.' ),
+				array( 'Người nước ngoài mua căn hộ The Filmore có phải trả giá cao hơn không?', 'Không. Người nước ngoài mua theo cùng bảng giá và chính sách với khách Việt; liên hệ Hoàng Hiệp 0904 567 009 để nhận bảng giá hiện hành.' ),
+			),
+		),
+		'sources'  => array( $law_vn, $law_en ),
+	);
+
+	/* ---------------- 10/12 14:00 – Căn tầng 25 Cora Tower ---------------- */
+	$cr = '/du-an/cora-tower/';
+	$posts[] = array(
+		'slug'     => 'can-tang-25-cora-tower',
+		'title'    => 'Căn tầng 25 Cora Tower: 48 căn tầng đỉnh hai tòa A1, A2, diện tích 51,9 – 88,6 m²',
+		'excerpt'  => 'Căn tầng 25 Cora Tower là tầng trên cùng của hai tòa A1, A2 tại giao lộ Nguyễn Phước Lan – 29/3: 48 căn 1PN đến 2PN+1, thông thủy 51,9 – 88,6 m², có bản gợi ý thêm phòng ngủ. Cơ cấu căn, cách chọn và chính sách.',
+		'keyword'  => 'căn tầng 25 Cora Tower',
+		'keywords_extra' => array( 'tầng đỉnh Cora Tower', 'penthouse Cora Tower', 'Cora Tower Sun NeO City' ),
+		'project'  => 'cora-tower',
+		'schedule' => '2026-12-10 14:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Cora Tower', 'Penthouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/tin-tuc/gia-cora-tower-sun-neo-city.jpg',
+		'image_alt' => 'Căn tầng 25 Cora Tower – hai tòa A1, A2 tại trung tâm Sun NeO City, Hòa Xuân (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Căn tầng 25 Cora Tower</strong> là nhóm căn ở tầng trên cùng của hai tòa A1, A2 – vị trí cao nhất của dự án nằm giữa khu đô thị Sun NeO City, giao lộ Nguyễn Phước Lan – đường 29/3. Theo bộ layout penthouse chủ đầu tư gửi tháng 11/2026, tầng 25 có 48 căn (mỗi tòa 24 căn), từ 1PN đến 2PN+1, diện tích thông thủy 51,9 – 88,6 m². Thông tin chung xem tại trang <a href="{$cr}">dự án Cora Tower</a>.</p>
+<!--hh-featured-->
+<h2>Cơ cấu căn tầng 25 Cora Tower</h2>
+<p>Bản vẽ Cora ghi hai số cho mỗi căn mà không ghi tên; theo cách ghi của chủ đầu tư ở các layout khác, số nhỏ là thông thủy và số lớn là tim tường. Bảng dưới dùng số thông thủy.</p>
+<table>
+<thead><tr><th>Loại căn</th><th>Tòa A1</th><th>Tòa A2</th><th>Thông thủy</th></tr></thead>
+<tbody>
+<tr><td>1PN</td><td>16 căn</td><td>18 căn</td><td>51,9 – 88,6 m²</td></tr>
+<tr><td>1PN+1</td><td>3 căn</td><td>1 căn</td><td>52,5 – 67,1 m²</td></tr>
+<tr><td>2PN</td><td>4 căn</td><td>4 căn</td><td>59,3 – 71,3 m²</td></tr>
+<tr><td>2PN+1</td><td>1 căn</td><td>1 căn</td><td>81,8 m²</td></tr>
+</tbody>
+</table>
+<p>Điểm đáng chú ý: căn tầng 25 Cora Tower có một số căn 1PN rất rộng, 87 – 88,6 m² thông thủy – lớn hơn nhiều căn 2PN. Đây thường là căn góc, phù hợp người ở một mình hoặc cặp đôi muốn phòng khách lớn.</p>
+<!--hh-img:img/tin-tuc/mat-bang-cora-tower.jpg|Mặt bằng tổng thể hai tòa A1, A2 – vị trí căn tầng 25 Cora Tower ở giao lộ Nguyễn Phước Lan – 29/3 (bản vẽ chủ đầu tư)-->
+<h2>Bản gợi ý thêm phòng ngủ cho căn tầng 25 Cora Tower</h2>
+<p>Chủ đầu tư gửi kèm một bản gợi ý cho tầng 25 tòa A1: giữ nguyên diện tích từng căn nhưng mỗi căn tăng thêm một phòng ngủ, có vẽ cầu thang trong căn. Theo bản này, căn 1PN thành 2PN+1, căn 2PN thành 3PN, căn 2PN+1 và các căn 1PN lớn thành 3PN+1. Hiện chưa có bản vẽ tầng lửng của Cora, nên chưa biết phòng tăng thêm nằm ở tầng lửng rộng bao nhiêu.</p>
+<p>Khi khách hỏi Hiệp về căn tầng 25 Cora Tower, Hiệp đề nghị xin chủ đầu tư bản tầng lửng và chiều cao tầng trước, vì đó là phần quyết định căn có thật sự thêm được phòng hay không.</p>
+<h2>Vị trí và tầm nhìn</h2>
+<p>Cora Tower nằm ở trung tâm Sun NeO City, khu đô thị ven sông Cẩm Lệ phía Nam Đà Nẵng, kết nối trung tâm qua cầu Hòa Xuân và trục Nguyễn Phước Lan, 29/3. Ở tầng 25 – tầng cao nhất của dự án – tầm nhìn mở về phía sông, núi Ngũ Hành Sơn và biển; hướng cụ thể từng căn xem trên mặt bằng tầng.</p>
+<!--hh-img:img/hoa-xuan/hoa-xuan-flycam-8-2025-toan-canh-ven-song-cam-le.jpg|Toàn cảnh ven sông Cẩm Lệ khu Hòa Xuân – tầm nhìn từ căn tầng 25 Cora Tower (ảnh flycam 8/2025)-->
+<h2>Giá và chính sách căn tầng 25 Cora Tower</h2>
+<p>Giá căn tầng 25 Cora Tower từng căn: liên hệ. Theo chính sách tháng 11/2026, căn tầng đỉnh Cora đặt cọc 300 triệu, vay tối đa 70% có hỗ trợ lãi suất 24 tháng và chương trình Sun Early Key – thanh toán đủ 70% là nhận nhà; mức chiết khấu thanh toán sớm thay đổi theo tháng, Hiệp gửi bản hiện hành khi anh chị cần. Bàn giao dự kiến 30/7/2027. Dòng penthouse – shophouse giới hạn của Sun Property được <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm">Dân trí</a> đưa tin từ tháng 8/2026.</p>
+<h2>Có nên chọn căn tầng đỉnh?</h2>
+<ul>
+<li><strong>Hợp:</strong> người mua để ở lâu dài muốn tầm nhìn thoáng, ít căn chung tầng hơn tầng điển hình; người cần thêm phòng nếu phương án gợi ý được chủ đầu tư xác nhận.</li>
+<li><strong>Cân nhắc:</strong> phần chênh giá so với căn cùng loại tầng thấp, khả năng chống nóng, chống thấm của tầng mái.</li>
+</ul>
+<p>So sánh với Spana và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a>. Nhận mặt bằng tầng 25 hai tòa và bảng giá: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: bộ layout tầng 25 tòa A1, A2 Cora Tower của chủ đầu tư (11/2026); chính sách bán hàng Cora Tower 11/2026. Thông số chính thức theo hợp đồng mua bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Căn tầng 25 Cora Tower: 48 căn, 51,9 – 88,6 m²',
+			'desc'      => 'Căn tầng 25 Cora Tower: 48 căn tầng đỉnh tòa A1, A2, 1PN đến 2PN+1, thông thủy 51,9 – 88,6 m², bản gợi ý thêm phòng ngủ, đặt cọc 300 triệu.',
+			'points'    => array(
+				'Căn tầng 25 Cora Tower: 48 căn trên tầng cao nhất hai tòa A1, A2 (24 căn mỗi tòa)',
+				'1PN 51,9 – 88,6 m², 1PN+1 52,5 – 67,1 m², 2PN 59,3 – 71,3 m², 2PN+1 81,8 m² thông thủy',
+				'Có bản gợi ý thêm một phòng ngủ mỗi căn; chưa có bản vẽ tầng lửng',
+				'Đặt cọc 300 triệu, vay 70% hỗ trợ lãi 24 tháng; giá từng căn liên hệ',
+			),
+			'faq'       => array(
+				array( 'Căn tầng 25 Cora Tower có bao nhiêu căn?', 'Căn tầng 25 Cora Tower có 48 căn: tòa A1 24 căn, tòa A2 24 căn, theo bộ layout chủ đầu tư tháng 11/2026.' ),
+				array( 'Căn tầng 25 Cora Tower rộng bao nhiêu?', 'Thông thủy 51,9 – 88,6 m²: căn 1PN đến 88,6 m², 2PN 59,3 – 71,3 m², 2PN+1 81,8 m².' ),
+				array( 'Căn tầng 25 Cora Tower có làm duplex được không?', 'Chủ đầu tư có bản gợi ý thêm một phòng ngủ mỗi căn tòa A1, có cầu thang trong căn; chưa có bản vẽ tầng lửng, cần chủ đầu tư xác nhận.' ),
+				array( 'Đặt cọc căn tầng 25 Cora Tower bao nhiêu?', 'Theo chính sách tháng 11/2026, đặt cọc 300 triệu; vay tối đa 70% với hỗ trợ lãi suất 24 tháng.' ),
+			),
+		),
+		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
+	);
+
+	/* ---------------- 10/12 20:30 – The Filmore Da Nang penthouse (EN) ---------------- */
+	$posts[] = array(
+		'slug'     => 'the-filmore-da-nang-penthouse',
+		'title'    => 'The Filmore Da Nang Penthouse: Four Duplex Homes Above the Han River',
+		'excerpt'  => 'The Filmore Da Nang penthouse collection: four duplex penthouses on levels 21 – 24, 218.8 – 269.1 m² with four bedrooms, views of the Han River, Dragon Bridge and My Khe Beach, ready to move in. Layouts, rules for foreign buyers and how to arrange a viewing.',
+		'keyword'  => 'The Filmore Da Nang penthouse',
+		'keywords_extra' => array( 'Da Nang penthouse for sale', 'Han River penthouse', 'luxury apartment Da Nang' ),
+		'project'  => 'the-filmore-da-nang',
+		'schedule' => '2026-12-10 20:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'English', 'The Filmore', 'Penthouse' ),
+		'image'    => 'plugin:img/the-filmore/the-filmore-ven-song-han-cau-rong-ve-dem.jpg',
+		'image_alt' => 'The Filmore Da Nang penthouse – tower on the Han River near the Dragon Bridge at night',
+		'content'  => <<<HTML
+<div lang="en">
+<p><strong>The Filmore Da Nang penthouse</strong> collection is one of the smallest in the city: just four duplex homes on levels 21 to 24 of a completed 25-storey tower on Bach Dang Street, directly facing the Han River. Each has four bedrooms across two floors, a double-height living room and views over the river, the Dragon Bridge and towards My Khe Beach. The building was finished in 2025, so buyers inspect the actual home and can move in after signing. More on the building: <a href="{$fm}">The Filmore Da Nang project page</a>.</p>
+<!--hh-featured-->
+<h2>The Filmore Da Nang penthouse at a glance</h2>
+<table>
+<thead><tr><th>Type</th><th>Levels</th><th>Gross area</th><th>Net area</th><th>Bedrooms</th></tr></thead>
+<tbody>
+<tr><td>Large penthouse (2 homes)</td><td>21 – 22</td><td>269.1 m²</td><td>254 m²</td><td>4 + study</td></tr>
+<tr><td>Penthouse (2 homes)</td><td>23 – 24</td><td>218.8 m²</td><td>206.4 m²</td><td>4</td></tr>
+</tbody>
+</table>
+<p>Figures come from the developer's floor plans; the areas in the Sale and Purchase Agreement are the official ones.</p>
+<!--hh-img:img/the-filmore/the-filmore-layout-penthouse-ph1.jpg|The Filmore Da Nang penthouse floor plan, levels 21 – 22: 269.1 m² gross, 254 m² net (developer drawing)-->
+<h2>Inside a The Filmore Da Nang penthouse</h2>
+<p><strong>Large penthouse (levels 21 – 22).</strong> The lower floor holds the living room with a kitchen island and a dining table for about eight, a corner balcony, the master bedroom with a bathtub and a separate study. Upstairs are a junior master, two further bedrooms, two bathrooms and a balcony. Above the living room the upper floor is left open, giving a double-height space with river light.</p>
+<p><strong>Penthouse (levels 23 – 24).</strong> Living, kitchen-dining and the master bedroom are on the lower floor; the junior master and two bedrooms are upstairs. The split works well for multi-generation families, or for owners who host guests while keeping a private floor.</p>
+<!--hh-img:img/the-filmore/the-filmore-layout-penthouse-ph2.jpg|The Filmore Da Nang penthouse plan, levels 23 – 24: 218.8 m² gross with a double-height living room (developer drawing)-->
+<h2>Building and services</h2>
+<ul>
+<li>Address: Bach Dang – Tran Van Tru – Binh Minh 5, Hai Chau, the commercial heart of Da Nang.</li>
+<li>Rooftop infinity pool, sky lounge and gym; floor-to-ceiling Low-E glazing.</li>
+<li>Professional building management; one year of free management fees under the November 2026 policy.</li>
+<li>Penthouses are handed over with a basic fit-out according to the developer's specification sheet, which we send on request.</li>
+</ul>
+<!--hh-img:img/the-filmore/the-filmore-ho-boi-vo-cuc-rooftop.jpg|Rooftop infinity pool just above The Filmore Da Nang penthouse floors (developer photo)-->
+<h2>Can foreigners buy a The Filmore Da Nang penthouse?</h2>
+<p>Yes. Under Vietnam's <a href="{$law_en}">Housing Law 2023</a>, foreign individuals permitted to enter Vietnam may own apartments in commercial projects such as The Filmore, within the building's 30% foreign quota and for up to 50 years from the issue of the ownership certificate, extendable under the law. Foreigners married to Vietnamese citizens may own long term. Because the quota is counted per building, the developer must confirm in writing that a foreign allocation is available for the penthouse you choose. Our full guide: <a href="/the-filmore-da-nang-for-foreigners/">The Filmore Da Nang for foreigners</a>.</p>
+<h2>Price and payment</h2>
+<p>The developer does not publish penthouse prices; each The Filmore Da Nang penthouse is quoted on request. For reference, the November 2026 inventory of standard apartments started from about VND 131 million per m² before VAT. The fast-payment schedule – VND 100 million reservation, 10% within 7 days, 85% plus the 2% maintenance fund at handover, 5% on the certificate – earns a 6% discount.</p>
+<h2>Our view</h2>
+<p>With only four homes, a The Filmore Da Nang penthouse suits buyers who want a finished, managed home on the river rather than a short-term trade. When Hiệp shows these homes, two things are compared first: how much daylight the double-height void brings into the living room, and how each balcony lines up with the Dragon Bridge – two penthouses of the same size can feel very different. Vietnamese-speaking family members can read our <a href="{$fm_ph}">Vietnamese article on these penthouses</a>.</p>
+{$cta_fm_en}
+<p class="src">Sources: developer floor plans for levels 21 – 24 and sales policy (November 2026); Housing Law 2023 (Law No. 27/2023/QH15); project overview on <a href="https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html">CafeLand</a>. Prices on request; general information only.</p>
+</div>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'The Filmore Da Nang Penthouse: 4 Duplex Homes 2026',
+			'desc'      => 'The Filmore Da Nang penthouse: four duplex homes on levels 21 – 24, 218.8 – 269.1 m², four bedrooms, Han River and Dragon Bridge views, ready to move in.',
+			'points'    => array(
+				'The Filmore Da Nang penthouse: only four duplex homes on levels 21 – 24',
+				'218.8 – 269.1 m² gross (206.4 – 254 m² net), four bedrooms, double-height living room',
+				'Views of the Han River, Dragon Bridge and towards My Khe Beach; building completed in 2025',
+				'Open to foreign buyers within the 30% quota; price on request',
+			),
+			'faq'       => array(
+				array( 'How many units are in The Filmore Da Nang penthouse collection?', 'Four duplex penthouses: two on levels 21 – 22 (269.1 m² gross) and two on levels 23 – 24 (218.8 m² gross).' ),
+				array( 'How many bedrooms does a The Filmore Da Nang penthouse have?', 'Four bedrooms across two floors; the larger penthouses on levels 21 – 22 also have a study.' ),
+				array( 'Can a foreigner buy a The Filmore Da Nang penthouse?', 'Yes, within the building’s 30% foreign quota and for up to 50 years, extendable, under the Housing Law 2023.' ),
+				array( 'What is the price of a The Filmore Da Nang penthouse?', 'Prices are on request. Contact Hoang Hiep via Zalo/WhatsApp +84 904 567 009 for the current quote and a private viewing.' ),
+			),
+		),
+		'sources'  => array( $law_en, 'https://cafeland.vn/du-an/can-ho-the-filmore-da-nang-3101.html' ),
+	);
+
+	/* ---------------- 11/12 09:30 – Căn tầng 22 S-Light Tower ---------------- */
+	$sl = '/du-an/s-light-tower/';
+	$posts[] = array(
+		'slug'     => 'can-tang-22-s-light-tower',
+		'title'    => 'Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa',
+		'excerpt'  => 'Căn tầng 22 S-Light Tower là tầng trên cùng hai tòa SL1, SL2: 32 căn thông thủy 57,6 – 95,1 m², bản vẽ ghi rõ ba hướng nhìn sông Hàn, sông Cẩm Lệ và sông Đô Tỏa. Diện tích từng nhóm căn, hướng nhìn, chính sách.',
+		'keyword'  => 'căn tầng 22 S-Light Tower',
+		'keywords_extra' => array( 'tầng đỉnh S-Light Tower', 'penthouse S-Light Tower', 'view ba sông Đà Nẵng' ),
+		'project'  => 's-light-tower',
+		'schedule' => '2026-12-11 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'S-Light Tower', 'Penthouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-ven-song-han.jpg',
+		'image_alt' => 'Căn tầng 22 S-Light Tower – khu đất hai tòa SL1, SL2 bên sông Hàn nhìn từ flycam (ảnh thực tế 11/2026)',
+		'content'  => <<<HTML
+<p><strong>Căn tầng 22 S-Light Tower</strong> là nhóm căn ở tầng trên cùng của hai tòa SL1, SL2 – dự án duy nhất ở Sun NeO City mà bản vẽ chủ đầu tư ghi rõ ba hướng nhìn sông: sông Hàn, sông Cẩm Lệ và sông Đô Tỏa. Theo bộ layout penthouse tháng 11/2026, tầng 22 có 32 căn (mỗi tòa 16 căn), diện tích thông thủy 57,6 – 95,1 m². Thông tin chung xem tại trang <a href="{$sl}">dự án S-Light Tower</a>.</p>
+<!--hh-featured-->
+<h2>Căn tầng 22 S-Light Tower có bao nhiêu căn, rộng bao nhiêu?</h2>
+<p>Bản vẽ S-Light ghi rõ "thông thủy" cho từng căn; hai tòa có diện tích giống hệt nhau. Bản vẽ không ghi loại phòng ngủ, nên bảng dưới chia theo nhóm diện tích:</p>
+<table>
+<thead><tr><th>Nhóm diện tích (thông thủy)</th><th>Số căn mỗi tòa</th><th>Tổng hai tòa</th></tr></thead>
+<tbody>
+<tr><td>57,6 m²</td><td>4</td><td>8</td></tr>
+<tr><td>59,0 m²</td><td>4</td><td>8</td></tr>
+<tr><td>69,3 m²</td><td>1</td><td>2</td></tr>
+<tr><td>76,0 m²</td><td>3</td><td>6</td></tr>
+<tr><td>85,4 m²</td><td>3</td><td>6</td></tr>
+<tr><td>95,1 m²</td><td>1</td><td>2</td></tr>
+</tbody>
+</table>
+<p>So với cả dự án (căn từ 33,3 m²), căn tầng 22 S-Light Tower không có studio; căn nhỏ nhất 57,6 m² và căn lớn nhất 95,1 m² – trùng với căn 3PN góc lớn nhất của dự án.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-song-han-son-tra.jpg|Hướng sông Hàn – một trong ba hướng nhìn ghi trên bản vẽ căn tầng 22 S-Light Tower (ảnh flycam 11/2026)-->
+<h2>Ba hướng nhìn sông</h2>
+<p>Bản vẽ tầng 22 ghi: phía đường Nguyễn Đình Thi nhìn sông Hàn; cạnh tòa SL1 nhìn sông Cẩm Lệ; cạnh tòa SL2 nhìn sông Đô Tỏa. Đường 29/3 chạy giữa hai tòa. Như vậy cùng là căn tầng 22 S-Light Tower, căn ở mỗi tòa có hướng sông riêng – khách thích hoàng hôn trên sông Cẩm Lệ nên xem căn phía SL1, khách muốn nhìn về trung tâm qua sông Hàn nên xem căn phía Nguyễn Đình Thi.</p>
+<p>Khi gửi mặt bằng căn tầng 22 S-Light Tower cho khách, Hiệp luôn khoanh thêm vị trí căn trên bản vẽ tổng để khách thấy căn đó hướng về con sông nào, vì nhóm 76 m² và 85,4 m² có căn ở cả hai phía.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-toan-canh-khu-do-thi.jpg|Toàn cảnh khu đô thị quanh căn tầng 22 S-Light Tower – ngã ba sông Hàn, Cẩm Lệ, Đô Tỏa (ảnh flycam 11/2026)-->
+<h2>Tiến độ và chính sách</h2>
+<p>Tháng 11/2026, S-Light Tower đang thi công phần ngầm hai tháp: hố đào có hệ giằng chống thép, đã dựng 2 cẩu tháp. Dự án gồm hai tòa 22 tầng nổi, 3 tầng hầm, gần 800 căn hộ, ra mắt tháng 6/2026 như <a href="https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn">CafeF</a> đưa tin.</p>
+<p>Căn tầng đỉnh S-Light áp dụng chính sách bán hàng 01/SL (từ 17/8/2026), đặt cọc 300 triệu; chương trình hiện có Early Bird 3%, chiết khấu thêm khi không vay và thanh toán sớm 95% chiết khấu 9,5% (hạn 25/12/2026, các mức trừ nối tiếp theo điều kiện). Giá căn tầng 22 S-Light Tower từng căn: liên hệ; căn hộ thường của dự án chỉ từ khoảng 3,01 tỷ (căn 1PN+ 49,3 m², gồm VAT và phí bảo trì, trước chiết khấu).</p>
+<h2>Có nên chọn căn tầng 22 S-Light Tower?</h2>
+<p>Căn tầng đỉnh thường ít căn chung tầng hơn tầng điển hình và không bị tòa khác che tầm nhìn. Đổi lại, giá thường cao hơn căn cùng diện tích ở tầng thấp, và tầng mái cần được chống nóng, chống thấm tốt. Vì vậy trước khi chọn căn tầng 22 S-Light Tower, anh chị nên so tổng giá với căn cùng nhóm diện tích ở tầng 15 – 20 để thấy rõ phần trả thêm cho tầm nhìn.</p>
+<ul>
+<li><strong>Hợp:</strong> người muốn tầm nhìn sông rộng nhất dự án, diện tích từ 57,6 m² trở lên; người mua để ở lâu dài hoặc giữ tài sản.</li>
+<li><strong>Cần hỏi thêm:</strong> loại phòng ngủ từng căn (bản vẽ chưa ghi), chênh giá so với tầng thấp, chống nóng – chống thấm tầng mái, phí quản lý.</li>
+</ul>
+<p>So sánh với tầng đỉnh Spana và Cora, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a>. Nhận mặt bằng tầng 22 và vị trí từng căn: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: bộ layout tầng 22 S-Light Tower của chủ đầu tư (11/2026); chính sách bán hàng 01/SL; ảnh flycam tiến độ 11/2026. Thông số chính thức theo hợp đồng mua bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Căn tầng 22 S-Light Tower: 32 căn view 3 sông',
+			'desc'      => 'Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh tòa SL1, SL2, thông thủy 57,6 – 95,1 m², ba hướng sông Hàn, Cẩm Lệ, Đô Tỏa; cọc 300 triệu.',
+			'points'    => array(
+				'Căn tầng 22 S-Light Tower: 32 căn trên tầng cao nhất hai tòa SL1, SL2 (16 căn mỗi tòa)',
+				'Thông thủy 57,6 – 95,1 m², không có studio; hai tòa diện tích giống nhau',
+				'Bản vẽ ghi ba hướng nhìn: sông Hàn, sông Cẩm Lệ, sông Đô Tỏa',
+				'CSBH 01/SL, đặt cọc 300 triệu; giá từng căn liên hệ',
+			),
+			'faq'       => array(
+				array( 'Căn tầng 22 S-Light Tower có bao nhiêu căn?', 'Căn tầng 22 S-Light Tower có 32 căn: mỗi tòa SL1, SL2 có 16 căn, diện tích hai tòa giống nhau.' ),
+				array( 'Căn tầng 22 S-Light Tower rộng bao nhiêu?', 'Thông thủy 57,6 – 95,1 m², gồm các nhóm 57,6; 59,0; 69,3; 76,0; 85,4 và 95,1 m².' ),
+				array( 'Căn tầng 22 S-Light Tower nhìn ra đâu?', 'Bản vẽ chủ đầu tư ghi ba hướng: sông Hàn phía đường Nguyễn Đình Thi, sông Cẩm Lệ phía tòa SL1, sông Đô Tỏa phía tòa SL2.' ),
+				array( 'Đặt cọc căn tầng 22 S-Light Tower bao nhiêu?', 'Theo chính sách bán hàng 01/SL, đặt cọc 300 triệu; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng căn.' ),
+			),
+		),
+		'sources'  => array( 'https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn' ),
+	);
+
+	return $posts;
+}
