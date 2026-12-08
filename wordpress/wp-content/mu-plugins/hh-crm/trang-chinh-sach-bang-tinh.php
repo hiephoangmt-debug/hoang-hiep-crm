@@ -164,16 +164,17 @@ function hh_csbt_tts_table( $cards ) {
 	}
 	$out  = '<section class="hh-csbt__sum"><h2>' . esc_html( $title ? $title : 'Chiết khấu thanh toán sớm' ) . '</h2>';
 	$out .= '<p class="hh-csbt__sum-note">Thanh toán sớm 95% / 70% / 50% giá trị căn được chiết khấu thêm theo bảng dưới, cộng dồn với ưu đãi khác của dự án. Ô trống: dự án không áp dụng mức đó.</p>';
-	$out .= '<div class="hh-csbt__tw"><table><thead><tr><th>Dự án</th><th>TT 95%</th><th>TT 70%</th><th>TT 50%</th></tr></thead><tbody>';
+	// Lưới div (không dùng <table>): giao diện tự đổi mọi bảng thành thẻ dọc trên điện thoại, bảng này cần giữ dạng hàng – cột.
+	$out .= '<div class="hh-csbt__grid" role="table"><div class="hh-csbt__row hh-csbt__row--h" role="row"><span role="columnheader">Dự án</span><span role="columnheader">TT 95%</span><span role="columnheader">TT 70%</span><span role="columnheader">TT 50%</span></div>';
 	foreach ( $rows as $r ) {
 		$names = implode( ', ', array_map( static fn( $x ) => '<a href="#' . esc_attr( $x['slug'] ) . '">' . esc_html( $x['short'] ) . '</a>', $r[3] ) );
-		$out  .= '<tr><td>' . $names . ( '' !== $r[1] ? '<small>' . esc_html( $r[1] ) . '</small>' : '' ) . '</td>';
+		$out  .= '<div class="hh-csbt__row" role="row"><span class="n" role="cell">' . $names . ( '' !== $r[1] ? '<small>' . esc_html( $r[1] ) . '</small>' : '' ) . '</span>';
 		foreach ( array( '95%', '70%', '50%' ) as $k ) {
-			$out .= isset( $r[2][ $k ] ) ? '<td class="v">' . esc_html( $r[2][ $k ] ) . '</td>' : '<td class="e">–</td>';
+			$out .= isset( $r[2][ $k ] ) ? '<span class="v" role="cell">' . esc_html( $r[2][ $k ] ) . '</span>' : '<span class="e" role="cell">–</span>';
 		}
-		$out .= '</tr>';
+		$out .= '</div>';
 	}
-	return $out . '</tbody></table></div></section>';
+	return $out . '</div></section>';
 }
 
 add_shortcode(
@@ -323,12 +324,12 @@ add_action(
 		}
 		echo '<style id="hh-csbt">'
 			. '.hh-csbt{--c1:#0b2545;--c2:#f26b1d;--bg:#f5f7fb;--ln:#e3e8f0;text-align:left}.hh-csbt li,.hh-csbt p{text-align:left!important;hyphens:none}'
-			. '.hh-csbt__sum table{display:table!important}.hh-csbt__sum thead{display:table-header-group!important}.hh-csbt__sum tbody{display:table-row-group!important}.hh-csbt__sum tr{display:table-row!important;border:0!important;margin:0!important;box-shadow:none!important;padding:0!important}.hh-csbt__sum th,.hh-csbt__sum td{display:table-cell!important}.hh-csbt__sum td::before,.hh-csbt__sum th::before{content:none!important;display:none!important}'
 			. '.hh-csbt__intro{font-size:16px;margin:0 0 14px}'
 			. '.hh-csbt__nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.hh-csbt__nav a{padding:7px 12px;border:1px solid var(--ln);border-radius:999px;background:#fff;font-size:14px;font-weight:600;color:var(--c1);text-decoration:none}.hh-csbt__nav a:hover{border-color:var(--c2);color:var(--c2)}'
 			. '.hh-csbt__sum{background:var(--bg);border-radius:14px;padding:16px;margin:0 0 22px}.hh-csbt__sum h2{margin:0 0 4px;font-size:21px}.hh-csbt__sum-note{font-size:14px;color:#556;margin:0 0 10px}'
-			. '.hh-csbt__tw{overflow-x:auto}.hh-csbt__sum table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:15px}.hh-csbt__sum th{background:var(--c1);color:#fff;padding:9px 8px;font-weight:600;text-align:center;white-space:nowrap}.hh-csbt__sum th:first-child{text-align:left}'
-			. '.hh-csbt__sum td{padding:8px;border-top:1px solid var(--ln);vertical-align:middle}.hh-csbt__sum td a{font-weight:600;color:var(--c1)}.hh-csbt__sum td small{display:block;color:#667;font-size:12.5px;line-height:1.3}.hh-csbt__sum td.v{text-align:center;font-weight:700;color:var(--c2);font-size:16px;white-space:nowrap}.hh-csbt__sum td.e{text-align:center;color:#bbb}'
+			. '.hh-csbt__grid{background:#fff;border-radius:10px;overflow:hidden;font-size:15px}.hh-csbt__row{display:grid;grid-template-columns:minmax(0,1fr) 72px 72px 72px;align-items:center;border-top:1px solid var(--ln)}.hh-csbt__row>span{padding:8px}'
+			. '.hh-csbt__row--h{background:var(--c1);color:#fff;font-weight:600;border-top:0}.hh-csbt__row--h span{text-align:center;white-space:nowrap}.hh-csbt__row--h span:first-child{text-align:left}'
+			. '.hh-csbt__row .n a{font-weight:600;color:var(--c1)}.hh-csbt__row .n small{display:block;color:#667;font-size:12.5px;line-height:1.3}.hh-csbt__row .v{text-align:center;font-weight:700;color:var(--c2);font-size:16px;white-space:nowrap}.hh-csbt__row .e{text-align:center;color:#bbb}'
 			. '.hh-csbt__card{background:#fff;border:1px solid var(--ln);border-radius:16px;box-shadow:0 6px 20px rgba(11,37,69,.06);padding:16px;margin:0 0 20px;scroll-margin-top:90px}'
 			. '.hh-csbt__head{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center;margin:0 0 12px}.hh-csbt__img img{width:100%;height:130px;object-fit:cover;border-radius:10px;display:block}.hh-csbt__head h2{margin:0 0 8px;font-size:22px;line-height:1.25}'
 			. '.hh-csbt__base{margin:-4px 0 8px;font-size:13.5px;color:#667}.hh-csbt__btns{display:flex;gap:8px;flex-wrap:wrap;margin:0}.hh-csbt__btns .btn{padding:9px 14px;font-size:14px}'
@@ -338,7 +339,7 @@ add_action(
 			. '.hh-csbt__g ul{margin:0;padding-left:18px}.hh-csbt__g li{margin:4px 0;font-size:14.5px;line-height:1.5}'
 			. '.hh-csbt__months{margin:12px 0 0;font-size:14px}.hh-csbt__months summary{cursor:pointer;font-weight:600;color:var(--c1)}.hh-csbt__months ul{margin:6px 0 0;padding-left:18px}.hh-csbt__months small{color:#777}'
 			. '.hh-csbt__top{margin:10px 0 0;font-size:13px;text-align:right!important}.hh-csbt__top a{color:#889}'
-			. '@media(max-width:700px){.hh-csbt__head{grid-template-columns:1fr}.hh-csbt__img img{height:160px}.hh-csbt__head h2{font-size:20px}.hh-csbt__sum{padding:12px;margin-left:-4px;margin-right:-4px}.hh-csbt__sum table{font-size:14px}.hh-csbt__sum td,.hh-csbt__sum th{padding:7px 6px}.hh-csbt__chips span{min-width:0;flex:1}}'
+			. '@media(max-width:700px){.hh-csbt__head{grid-template-columns:1fr}.hh-csbt__img img{height:160px}.hh-csbt__head h2{font-size:20px}.hh-csbt__sum{padding:12px;margin-left:-4px;margin-right:-4px}.hh-csbt__grid{font-size:14px}.hh-csbt__row{grid-template-columns:minmax(0,1fr) 58px 58px 58px}.hh-csbt__row>span{padding:7px 5px}.hh-csbt__row--h span{font-size:13px}.hh-csbt__chips span{min-width:0;flex:1}}'
 			. '</style>' . "\n";
 	}
 );
