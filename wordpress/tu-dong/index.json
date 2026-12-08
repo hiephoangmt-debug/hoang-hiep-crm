@@ -618,7 +618,7 @@
             "title": "Giá Nobu Đà Nẵng (Nobu Residences) bao nhiêu? Căn 1PN từ khoảng 6,63 tỷ (11/2026)",
             "publish": "2026-11-12 14:00",
             "file": "bai/gia-nobu-residences-da-nang-bao-nhieu.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "dung-ten-mua-can-ho-sun-saphia",
@@ -953,7 +953,7 @@
             "title": "Nobu Residences hay The Legend: chọn căn hộ cao cấp nào ở Đà Nẵng?",
             "publish": "2026-11-19 09:00",
             "file": "bai/nobu-hay-the-legend-can-ho-cao-cap-da-nang.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "nobu-residences-hay-the-legend-can-ho-cao-cap-da-nang"
             ]
@@ -1022,7 +1022,7 @@
             "title": "Căn hộ hàng hiệu là gì? Nobu Residences Đà Nẵng khác căn hộ cao cấp thường ở đâu",
             "publish": "2026-11-20 14:00",
             "file": "bai/can-ho-hang-hieu-la-gi-nobu-residences.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "studio-goc-sun-saphia-residence-40m2",
@@ -1237,7 +1237,8 @@
             "slug": "nobu-da-nang-cua-ai-chu-dau-tu",
             "title": "Nobu Đà Nẵng của ai? Chủ đầu tư VCRE, thương hiệu Nobu Hospitality và tòa tháp 43 tầng",
             "publish": "2026-11-24 14:00",
-            "file": "bai/nobu-da-nang-cua-ai-chu-dau-tu.txt"
+            "file": "bai/nobu-da-nang-cua-ai-chu-dau-tu.txt",
+            "rev": 2
         },
         {
             "slug": "phap-ly-the-poet-residence-chu-dau-tu",

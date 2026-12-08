@@ -576,7 +576,7 @@ HTML
 		'keywords_extra' => array( 'giá Nobu Đà Nẵng', 'bảng giá Nobu Residences', 'Nobu Danang giá' ),
 		'project'  => 'nobu-da-nang',
 		'schedule' => '2026-11-12 14:00',
-		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
+		'rev'      => 3, // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Nobu Residences Đà Nẵng', 'Căn hộ hàng hiệu', 'Giá căn hộ Đà Nẵng' ),
 		'image'    => 'plugin:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg',
