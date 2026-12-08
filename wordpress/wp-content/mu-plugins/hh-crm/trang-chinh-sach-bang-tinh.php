@@ -193,7 +193,7 @@ add_shortcode(
 				continue;
 			}
 			$title = get_the_title( $p );
-			$short = trim( preg_replace( array( '/\s+(Đà Nẵng|Hòa Xuân)$/u', '/^FourS Tower (F\d).*$/u' ), array( '', 'FourS $1' ), $title ) );
+			$short = trim( preg_replace( array( '/\s+(Đà Nẵng|Hòa Xuân)$/u', '/^FourS Tower (F\d).*$/u', '/\s+–\s+Sun Symphony Residence$/u' ), array( '', 'FourS $1', '' ), $title ) );
 			$cards[] = array( 'p' => $p, 'slug' => $slug, 'title' => $title, 'short' => $short, 'policy' => $policy );
 		}
 
@@ -208,7 +208,6 @@ add_shortcode(
 		}
 		$out .= hh_csbt_tts_table( $cards );
 
-		$labels = array( 'ud' => 'Ưu đãi', 'tt' => 'Thanh toán & vay', 'khac' => 'Lưu ý' );
 		foreach ( $cards as $c ) {
 			$p     = $c['p'];
 			$slug  = $c['slug'];
@@ -250,18 +249,21 @@ add_shortcode(
 				}
 				$out .= '</div></div>';
 			}
-			$out .= '<div class="hh-csbt__groups">';
-			foreach ( $labels as $k => $label ) {
-				if ( ! $groups[ $k ] ) {
-					continue;
-				}
-				$out .= '<div class="hh-csbt__g hh-csbt__g--' . $k . '"><h3>' . esc_html( $label ) . '</h3><ul>';
-				foreach ( $groups[ $k ] as $line ) {
+			if ( $groups['ud'] ) {
+				$out .= '<div class="hh-csbt__g"><h3>Ưu đãi</h3><ul>';
+				foreach ( $groups['ud'] as $line ) {
 					$out .= '<li>' . esc_html( $line ) . '</li>';
 				}
 				$out .= '</ul></div>';
 			}
-			$out .= '</div>';
+			$more = array_merge( $groups['tt'], $groups['khac'] );
+			if ( $more ) {
+				$out .= '<details class="hh-csbt__more"><summary>Thanh toán, vay & lưu ý (' . count( $more ) . ')</summary><ul>';
+				foreach ( $more as $line ) {
+					$out .= '<li>' . esc_html( $line ) . '</li>';
+				}
+				$out .= '</ul></details>';
+			}
 			if ( $posts ) {
 				$out .= '<details class="hh-csbt__months"><summary>Chính sách các tháng (' . count( $posts ) . ' bài)</summary><ul>';
 				foreach ( $posts as $post ) {
@@ -269,7 +271,7 @@ add_shortcode(
 				}
 				$out .= '</ul></details>';
 			}
-			$out .= '<p class="hh-csbt__top"><a href="#hh-csbt-top">↑ Về đầu trang</a></p></section>';
+			$out .= '</section>';
 		}
 		if ( $cat ) {
 			$out .= '<p class="hh-csbt__all"><a href="' . esc_url( get_category_link( $cat ) ) . '">Xem tất cả bài Chính sách bán hàng →</a></p>';
@@ -330,16 +332,15 @@ add_action(
 			. '.hh-csbt__grid{background:#fff;border-radius:10px;overflow:hidden;font-size:15px}.hh-csbt__row{display:grid;grid-template-columns:minmax(0,1fr) 72px 72px 72px;align-items:center;border-top:1px solid var(--ln)}.hh-csbt__row>span{padding:8px}'
 			. '.hh-csbt__row--h{background:var(--c1);color:#fff;font-weight:600;border-top:0}.hh-csbt__row--h span{text-align:center;white-space:nowrap}.hh-csbt__row--h span:first-child{text-align:left}'
 			. '.hh-csbt__row .n a{font-weight:600;color:var(--c1)}.hh-csbt__row .n small{display:block;color:#667;font-size:12.5px;line-height:1.3}.hh-csbt__row .v{text-align:center;font-weight:700;color:var(--c2);font-size:16px;white-space:nowrap}.hh-csbt__row .e{text-align:center;color:#bbb}'
-			. '.hh-csbt__card{background:#fff;border:1px solid var(--ln);border-radius:16px;box-shadow:0 6px 20px rgba(11,37,69,.06);padding:16px;margin:0 0 20px;scroll-margin-top:90px}'
-			. '.hh-csbt__head{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center;margin:0 0 12px}.hh-csbt__img img{width:100%;height:130px;object-fit:cover;border-radius:10px;display:block}.hh-csbt__head h2{margin:0 0 8px;font-size:22px;line-height:1.25}'
-			. '.hh-csbt__base{margin:-4px 0 8px;font-size:13.5px;color:#667}.hh-csbt__btns{display:flex;gap:8px;flex-wrap:wrap;margin:0}.hh-csbt__btns .btn{padding:9px 14px;font-size:14px}'
-			. '.hh-csbt__tts{background:#fff5ee;border:1px solid #fbd5bd;border-radius:12px;padding:10px 12px;margin:0 0 12px}.hh-csbt__tts p{margin:0 0 8px;font-weight:600;color:var(--c1);font-size:14.5px}'
-			. '.hh-csbt__chips{display:flex;flex-wrap:wrap;gap:8px}.hh-csbt__chips span{background:#fff;border:1px solid #fbd5bd;border-radius:10px;padding:6px 12px;display:flex;flex-direction:column;min-width:96px}.hh-csbt__chips small{font-size:12px;color:#667}.hh-csbt__chips b{font-size:20px;color:var(--c2);line-height:1.2}'
-			. '.hh-csbt__groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.hh-csbt__g{background:var(--bg);border-radius:12px;padding:10px 12px}.hh-csbt__g h3{margin:0 0 6px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--c2)}'
-			. '.hh-csbt__g ul{margin:0;padding-left:18px}.hh-csbt__g li{margin:4px 0;font-size:14.5px;line-height:1.5}'
-			. '.hh-csbt__months{margin:12px 0 0;font-size:14px}.hh-csbt__months summary{cursor:pointer;font-weight:600;color:var(--c1)}.hh-csbt__months ul{margin:6px 0 0;padding-left:18px}.hh-csbt__months small{color:#777}'
-			. '.hh-csbt__top{margin:10px 0 0;font-size:13px;text-align:right!important}.hh-csbt__top a{color:#889}'
-			. '@media(max-width:700px){.hh-csbt__head{grid-template-columns:1fr}.hh-csbt__img img{height:160px}.hh-csbt__head h2{font-size:20px}.hh-csbt__sum{padding:12px;margin-left:-4px;margin-right:-4px}.hh-csbt__grid{font-size:14px}.hh-csbt__row{grid-template-columns:minmax(0,1fr) 58px 58px 58px}.hh-csbt__row>span{padding:7px 5px}.hh-csbt__row--h span{font-size:13px}.hh-csbt__chips span{min-width:0;flex:1}}'
+			. '.hh-csbt__card{background:#fff;border:1px solid var(--ln);border-radius:14px;box-shadow:0 4px 14px rgba(11,37,69,.05);padding:12px;margin:0 0 14px;scroll-margin-top:90px}'
+			. '.hh-csbt__head{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;margin:0 0 10px}.hh-csbt__img img{width:100%;height:96px;object-fit:cover;border-radius:10px;display:block}.hh-csbt__head h2{margin:0 0 4px;font-size:19px;line-height:1.25}'
+			. '.hh-csbt__base{margin:0 0 6px;font-size:13px;color:#667;line-height:1.4}.hh-csbt__btns{display:flex;gap:6px;flex-wrap:wrap;margin:0}.hh-csbt__btns .btn{padding:7px 12px;font-size:13.5px}'
+			. '.hh-csbt__tts{background:#fff5ee;border:1px solid #fbd5bd;border-radius:10px;padding:8px 10px;margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.hh-csbt__tts p{margin:0;font-weight:600;color:var(--c1);font-size:13.5px;flex:1 1 100%}'
+			. '.hh-csbt__chips{display:flex;flex-wrap:wrap;gap:6px}.hh-csbt__chips span{background:#fff;border:1px solid #fbd5bd;border-radius:8px;padding:3px 9px;display:flex;align-items:baseline;gap:5px}.hh-csbt__chips small{font-size:12px;color:#667}.hh-csbt__chips b{font-size:17px;color:var(--c2)}'
+			. '.hh-csbt__g{background:var(--bg);border-radius:10px;padding:8px 10px;margin:0 0 8px}.hh-csbt__g h3{margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--c2)}'
+			. '.hh-csbt__g ul,.hh-csbt__more ul{margin:0;padding-left:18px}.hh-csbt__g li,.hh-csbt__more li{margin:2px 0;font-size:14px;line-height:1.45}'
+			. '.hh-csbt__more,.hh-csbt__months{margin:0 0 6px;font-size:14px;border:1px solid var(--ln);border-radius:10px;padding:7px 10px}.hh-csbt__more summary,.hh-csbt__months summary{cursor:pointer;font-weight:600;color:var(--c1)}.hh-csbt__more ul,.hh-csbt__months ul{margin-top:6px}.hh-csbt__months ul{padding-left:18px}.hh-csbt__months small{color:#777}'
+			. '@media(max-width:700px){.hh-csbt__head{grid-template-columns:96px 1fr;gap:10px;align-items:start}.hh-csbt__img img{height:84px}.hh-csbt__head h2{font-size:17px}.hh-csbt__btns .btn{padding:6px 10px;font-size:13px}.hh-csbt__sum{padding:12px;margin-left:-4px;margin-right:-4px}.hh-csbt__grid{font-size:14px}.hh-csbt__row{grid-template-columns:minmax(0,1fr) 54px 54px 54px}.hh-csbt__row>span{padding:6px 5px}.hh-csbt__row--h span{font-size:12.5px}.hh-csbt__row .v{font-size:15px}.hh-csbt__nav a{padding:5px 10px;font-size:13px}}'
 			. '</style>' . "\n";
 	}
 );
