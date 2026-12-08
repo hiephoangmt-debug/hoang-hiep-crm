@@ -1,0 +1,85 @@
+{
+ "tag": "HẠ TẦNG · CẢNH QUAN SÔNG HÀN",
+ "title": "CASAMIA BALANCA",
+ "sub": "Từ khu cầu Thuận Phước đến cầu Tiên Sơn",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "~29,22 ha",
+   "phạm vi dự kiến"
+  ],
+  [
+   "5 phường",
+   "hai bờ sông"
+  ],
+  [
+   "Bến thủy",
+   "đi bộ, chiếu sáng"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo thông tin dự án đang chuẩn bị đầu tư · Ảnh sông Hàn về đêm",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Cải tạo cảnh quan",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "HAI BỜ SÔNG HÀN",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "mặt tiền của Đà Nẵng",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}
