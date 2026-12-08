@@ -362,3 +362,6 @@
 | CHỜ | Sun | 09/12 | (bài web 08/12 14:00) Penthouse Sun Ponte (07:20 web chưa lên – 404) | penthouse-sun-ponte-residence (chờ) |
 | CHỜ | Sun | 09/12 | (bài web 08/12 16:30) Lễ hội Quán Thế Âm gần Sun Saphia | le-hoi-quan-the-am-gan-sun-saphia-residence (chờ) |
 | 08/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Penthouse Nobu Residences Đà Nẵng – 2 căn tầng 41, 6 Sky Villa (+1 tin nhắc trong bài: The Filmore for foreigners; thẻ nền xanh tự làm; 1 link ở bình luận) | /penthouse-nobu-residences-da-nang/ /the-filmore-da-nang-for-foreigners/ |
+| 08/12 12:30 | Sun YouTube | Video Sun Group là ai? v10 (16:9, ảnh bìa có Sun Saphia Residence, nhãn AI) | Metricool 458844480 |
+| 08/12 12:35 | Sun FB | Video Sun Group v10 (video thường 16:9), bình luận đầu link dự án (200) | Metricool 458844548 |
+| 08/12 12:40 | TikTok @hiephoangmt | Video Sun Group v10 (9:16, isAigc) | Metricool 458844631 |
