@@ -1,0 +1,85 @@
+{
+ "tag": "PHÁP LÝ · SUN SAPHIA RESIDENCE",
+ "title": "THUẾ CHO THUÊ",
+ "sub": "Tính trước vào dòng tiền, trước khi chọn căn",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "500 triệu",
+   "doanh thu/năm"
+  ],
+  [
+   "5% + 5%",
+   "GTGT + TNCN khi vượt"
+  ],
+  [
+   "Từ 2026",
+   "ngưỡng mới"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Nguồn: Thư viện Pháp luật, VietNamNet · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Thuế cho thuê căn hộ",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ngưỡng 500 triệu/năm",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Cho thuê căn hộ",
+  "CÓ PHẢI NỘP THUẾ",
+  "ngay không?"
+ ],
+ "question": "Ngưỡng mới từ 2026 là bao nhiêu?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/ss-hoanghon.jpg",
+ "data_title": [
+  "Thuế cho thuê căn hộ",
+  "TỪ 2026"
+ ],
+ "rows": [
+  [
+   "500 triệu",
+   "Ngưỡng doanh thu/năm",
+   "Dưới ngưỡng: không nộp GTGT, TNCN"
+  ],
+  [
+   "100 triệu",
+   "Mốc cũ",
+   "Bảng tính cũ không còn đúng"
+  ],
+  [
+   "5% + 5%",
+   "GTGT + TNCN",
+   "Tỷ lệ thường nhắc khi vượt ngưỡng"
+  ],
+  [
+   "Tổng năm",
+   "Tính theo người",
+   "Cộng mọi căn cho thuê"
+  ],
+  [
+   "Theo đêm",
+   "Kinh doanh lưu trú",
+   "Hỏi cơ quan thuế trước khi khai"
+  ]
+ ],
+ "note": "Nguồn: Thư viện Pháp luật, VietNamNet · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-ngay.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia Residence",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
