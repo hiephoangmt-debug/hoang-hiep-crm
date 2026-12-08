@@ -57,6 +57,12 @@ VIDEOS = [
    ('R', 'Dạ để em xin thêm chính sách cho anh ạ'),
    ('L', 'Bớt 50% được ko'),
    ('I', 'Anh ơi 50% là hỗ trợ marketing của em, ko phải giá nhà 🥲')], 'Khách nghe nhầm chính sách :))'),
+ ('w09', 'Cuộc gọi đầu tiên của sale mới 📞', 'Trưởng nhóm', '🧑‍🏫', [
+   ('L', 'Em gọi thử 1 khách đi'),
+   ('R', 'Dạ'),
+   ('R', 'Alo em chào anh, em là… em là…'),
+   ('L', 'Em là ai?'),
+   ('P', 'Dạ em run quá quên mất em là ai rồi 😭')], 'Ai cũng có cuộc gọi đầu tiên :))'),
 ]
 
 CSS = '''*{margin:0;box-sizing:border-box}

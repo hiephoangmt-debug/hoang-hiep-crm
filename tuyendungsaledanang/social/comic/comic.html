@@ -113,12 +113,13 @@ H+=page('c01','TẬP 1','Khách hẹn 9h xem nhà',[
   panel('#ffd9d9',lines()+hero(300,265,0.85,{ex:'shock'}),'11h30',[{ph:1,who:'Anh Khách 9h',t:'Xin lỗi em, anh ngủ quên 😴 Mai 9h nhé!',st:'top:70px;left:16px;width:300px;text-align:left'}]),
   panel('#e9f7e1',hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{t:'Dạ… mai em vẫn đợi ạ 🙂',st:'top:40px;left:50%;transform:translateX(-50%);width:400px'}]),
 ]);
-// Tập 2: mẹ hỏi nghề
-H+=page('c02','TẬP 2','Mẹ hỏi con làm nghề gì',[
-  panel('#2b3a6b',moon(400,110)+hero(180,265,0.85,{ex:'smile'}),'22h',[{who:'Mẹ',t:'Tối nào cũng ôm điện thoại, con làm gì thế?',st:'top:70px;right:14px;width:250px;text-align:left'}]),
-  panel('#ffe9c9',hero(255,265,0.85,{ex:'proud',arms:'up'}),'',[{t:'Con làm sale bất động sản mẹ ạ! 😎',st:'top:30px;left:50%;transform:translateX(-50%);width:420px'}]),
-  panel('#ffd9d9',lines()+hero(130,290,0.75,{ex:'shock'})+hero(385,290,0.75,{mom:true,ex:'proud',arms:'none'}),'',[{who:'Mẹ',t:'Thế bán luôn nhà mình đi, mẹ chán bà hàng xóm lắm rồi!',st:'top:20px;right:14px;width:340px;text-align:left'}]),
-  panel('#e9f7e1',hero(270,265,0.85,{ex:'tired',sweat:true,arms:'head'}),'',[{t:'Mẹ ơi… nhà mình đang thuê mà 🥲',st:'top:30px;left:50%;transform:translateX(-50%);width:430px'}]),
+// Tập 2: phát tờ rơi
+function flyer(x,y,r){return `<g transform="translate(${x},${y}) rotate(${r})" stroke="#111" stroke-width="4"><rect x="-30" y="-40" width="60" height="80" fill="#fff"/><rect x="-22" y="-30" width="44" height="26" fill="#f47c20"/><line x1="-20" y1="8" x2="20" y2="8"/><line x1="-20" y1="20" x2="12" y2="20"/></g>`}
+H+=page('c02','TẬP 2','Phát tờ rơi giữa trưa',[
+  panel('#ffe9c9',sun(430,90)+hero(220,265,0.85,{ex:'proud'})+flyer(70,470,-12)+flyer(105,500,8),'11h45',[{t:'Dạ anh chị xem dự án mới ạ! ✨',st:'top:70px;left:16px;width:260px'}]),
+  panel('#ffd9a8',sun(420,90)+hero(240,265,0.85,{ex:'tired',sweat:true,arms:'head'})+flyer(420,330,14),'12h30',[{t:'Phát 200 tờ rồi… chưa ai hỏi 🥵',st:'top:70px;left:16px;width:260px'}]),
+  panel('#e9f7e1',lines()+hero(255,265,0.85,{ex:'joy',arms:'up'}),'',[{who:'Chị đi đường',t:'Em ơi cho chị xin thêm 1 tờ!',st:'top:24px;left:16px;width:300px;text-align:left'}]),
+  panel('#ffd9d9',sun(440,80)+hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Chị đi đường',t:'…để chị quạt cho mát 🙂',st:'top:24px;left:16px;width:330px;text-align:left'}]),
 ]);
 document.getElementById('out').innerHTML=H;
 </script></body></html>
