@@ -778,6 +778,13 @@ function giao_(k) {
     ung.sort(function (a, b) { return a._giu - b._giu || ms(a[cot]) - ms(b[cot]) || a._tt - b._tt; });
     s = ung[0];
   } else {
+    /* Bù lượt: sale có khách spam / sai số được nhận khách mới kế tiếp, không tính vào vòng */
+    var bu = lai ? [] : dsBu_(), sBu = ung.filter(function (x) { return bu.indexOf(String(x.chat_id)) > -1; })[0];
+  }
+  if (!khac && sBu) {
+    s = sBu; bu.splice(bu.indexOf(String(s.chat_id)), 1); P().setProperty('BU_LUOT', JSON.stringify(bu));
+    k._vong = layVong_('VONG_MOI', dangLam).so; k._bu = 1;
+  } else if (!khac) {
     var key = lai ? 'VONG_LAI' : 'VONG_MOI', vg = layVong_(key, dangLam);
     var chua = function (x) { return vg.da.indexOf(String(x.chat_id)) < 0; };
     var pool = ung.filter(chua), tinh = true;
@@ -800,11 +807,11 @@ function giao_(k) {
   var t = nowD(), dem = trongGio(ms(t));
   k.trang_thai = 'cho_nhan'; k.nguoi_giu = String(s.chat_id); k.ten_sale = s.ten; k.luc_giao = t; k.luc_nhan = ''; k.luc_bao_cao = ''; k.bao_cao = ''; k.nhac = ''; k.ly_do_dong = ''; k.gia_han = 0;
   k.so_luot = Number(k.so_luot || 0) + 1;
-  k.msg_id = gui_(s.chat_id, tinKhach_(k, false) + (k._vong ? '\n• Vòng: ' + k._vong + (lai ? ' (chia lại)' : '') : '') + '\n\n' + (khac ? '📌 Data telesale: khách giao cho bạn giữ, không bị thu hồi. Bấm Nhận để xem số.' : dongHan_(k)) + (dem || khac ? '' : '\n(Ngoài giờ ' + gioChu_('GIO_BAT_DAU') + '–' + gioChu_('GIO_KET_THUC') + ' không tính.)'),
+  k.msg_id = gui_(s.chat_id, tinKhach_(k, false) + (k._vong ? '\n• Vòng: ' + k._vong + (lai ? ' (chia lại)' : '') + (k._bu ? ' (bù khách spam)' : '') : '') + '\n\n' + (khac ? '📌 Data telesale: khách giao cho bạn giữ, không bị thu hồi. Bấm Nhận để xem số.' : dongHan_(k)) + (dem || khac ? '' : '\n(Ngoài giờ ' + gioChu_('GIO_BAT_DAU') + '–' + gioChu_('GIO_KET_THUC') + ' không tính.)'),
     [[{text: '✅ Nhận khách', callback_data: 'n:' + k.id}]], !dem);
   save_('Khach', T_KHACH, k);
   s[cot] = t; save_('Sale', T_SALE, s);
-  log_(s.ten, 'được giao', k.id, 'lượt ' + k.so_luot + (khac ? ' · dự án khác' : ' · nhánh ' + Number(k.nhanh || 1) + ' · vòng ' + k._vong));
+  log_(s.ten, 'được giao', k.id, 'lượt ' + k.so_luot + (khac ? ' · dự án khác' : ' · nhánh ' + Number(k.nhanh || 1) + ' · vòng ' + k._vong + (k._bu ? ' · bù lượt' : '')));
 }
 /* Vòng chia hiện tại. Lần đầu chạy bản chia theo vòng: dựng lại vòng khách mới từ nhật ký
    (các lần "được giao … lượt 1" của khách FourS/Saphia) để không tính lại người đã nhận. */
@@ -860,11 +867,20 @@ function laSpam_(t) { return /spam|sai s[ốo]|nhầm s[ốo]|s[ốo] (ảo|rác
 /* Trả lượt vòng khách mới cho sale giữ khách k (khách FourS/Saphia nhánh 1). Trả về số vòng đã trả, '' nếu không trả */
 function traVongKhach_(k) {
   if (laKhac_(k) || Number(k.nhanh || 1) >= 2 || !k.nguoi_giu) return '';
-  var vg = layVong_('VONG_MOI', salesDangLam_()), i = vg.da.indexOf(String(k.nguoi_giu));
-  if (i < 0) return '';
-  vg.da.splice(i, 1); P().setProperty('VONG_MOI', JSON.stringify(vg));
-  log_('hệ thống', 'trả lượt vòng', k.id, k.ten_sale + ' · vòng ' + vg.so + ' · khách spam');
-  return String(vg.so);
+  return traLuot_(k.nguoi_giu, k.ten_sale, k.id);
+}
+function dsBu_() { return JSON.parse(P().getProperty('BU_LUOT') || '[]'); }
+/* Trả lượt cho sale: còn trong vòng hiện tại thì bỏ khỏi danh sách đã nhận; vòng đã sang mới thì cho bù 1 khách kế tiếp */
+function traLuot_(chatId, ten, maKhach) {
+  var vg = layVong_('VONG_MOI', salesDangLam_()), i = vg.da.indexOf(String(chatId));
+  if (i > -1) {
+    vg.da.splice(i, 1); P().setProperty('VONG_MOI', JSON.stringify(vg));
+    log_('hệ thống', 'trả lượt vòng', maKhach || '', ten + ' · vòng ' + vg.so);
+    return 'đã trả lượt vòng ' + vg.so;
+  }
+  var bu = dsBu_(); if (bu.indexOf(String(chatId)) < 0) bu.push(String(chatId)); P().setProperty('BU_LUOT', JSON.stringify(bu));
+  log_('hệ thống', 'bù lượt', maKhach || '', ten + ' · nhận khách mới kế tiếp');
+  return 'sẽ nhận bù khách mới kế tiếp';
 }
 function dongKhachQL_(k, lyDo) {
   if (k.trang_thai === 'dong') return 'Khách ' + esc(k.id) + ' đã đóng rồi' + (k.ly_do_dong ? ' (' + esc(k.ly_do_dong) + ')' : '') + '.';
@@ -1152,13 +1168,9 @@ function lenh_(m) {
       var rv = (arg || '').trim().toLowerCase(), dsL = salesDangLam_();
       var rs = dsL.filter(function (z) { return rv && String(z.ten).toLowerCase() === rv; })[0] || dsL.filter(function (z) { return rv && String(z.ten).toLowerCase().indexOf(rv) === 0; })[0] || dsL.filter(function (z) { return rv && String(z.ten).toLowerCase().indexOf(rv) > -1; })[0];
       var vgr = layVong_('VONG_MOI', dsL);
-      if (!rs) { gui_(chat, 'Gõ: <code>/travong Tên sale</code> – trả lượt vòng ' + vgr.so + ' cho sale (khách trước bị spam), sale đó được nhận thêm 1 khách trong vòng này.'); return; }
-      var vt = vgr.da.indexOf(String(rs.chat_id));
-      if (vt < 0) { gui_(chat, esc(rs.ten) + ' chưa nhận khách ở vòng ' + vgr.so + ', vẫn đang chờ khách rồi.'); return; }
-      vgr.da.splice(vt, 1); P().setProperty('VONG_MOI', JSON.stringify(vgr));
-      log_('quản lý', 'trả lượt vòng', '', rs.ten + ' · vòng ' + vgr.so);
-      var conL = dsL.filter(function (z) { return vgr.da.indexOf(String(z.chat_id)) < 0; }).map(function (z) { return esc(z.ten); }).join(', ');
-      gui_(chat, '↩️ Đã trả lượt vòng ' + vgr.so + ' cho ' + esc(rs.ten) + '.\nVòng ' + vgr.so + ' còn chưa nhận: ' + conL); return;
+      if (!rs) { gui_(chat, 'Gõ: <code>/travong Tên sale</code> – khách trước bị spam / sai số: sale được nhận thêm 1 khách (còn trong vòng ' + vgr.so + ' thì trả lượt vòng, vòng đã qua thì bù khách mới kế tiếp).'); return; }
+      var kqTra = traLuot_(rs.chat_id, rs.ten, '');
+      gui_(chat, '↩️ ' + esc(rs.ten) + ' ' + kqTra + '.'); return;
     }
     if (c === '/tinhvong') {
       var tv = (arg || '').trim().toLowerCase(), dsLam = salesDangLam_();
@@ -1265,7 +1277,7 @@ function bam_(q) {
     kdd.trang_thai = 'dong'; save_('Khach', T_KHACH, kdd); log_('quản lý', 'duyệt đóng khách', kdd.id, kdd.ly_do_dong);
     /* Khách spam / số rác: tự trả lượt vòng cho sale (nút Spam, hoặc lý do có chữ spam, sai số, số ảo…) */
     var spam = parts[0] === 'ds' || laSpam_(kdd.ly_do_dong), tra = spam ? traVongKhach_(kdd) : '';
-    var dongTra = spam ? (tra ? '\n↩️ Khách spam: đã trả lượt vòng ' + tra + ' cho ' + esc(kdd.ten_sale) + ', bạn được nhận thêm 1 khách.' : '\n(Khách spam nhưng vòng đã sang mới, không trả lượt.)') : '';
+    var dongTra = tra ? '\n↩️ Khách spam: ' + esc(kdd.ten_sale) + ' ' + tra + '.' : '';
     sua_(kdd.nguoi_giu, kdd.msg_id, tinKhach_(kdd, true) + '\n\n🚫 Đã đóng khách (quản lý duyệt). Lý do: ' + esc(kdd.ly_do_dong) + dongTra);
     sua_(q.message.chat.id, q.message.message_id, '✅ Đã đóng khách ' + esc(kdd.id) + ' của ' + esc(kdd.ten_sale) + '. Lý do: ' + esc(kdd.ly_do_dong) + dongTra);
     return tl(tra ? 'Đã đóng, trả lượt vòng' : 'Đã đóng');
@@ -1339,7 +1351,7 @@ function danhSachSale_() {
   var l = rows_('Sale', T_SALE).filter(function (s) { return s.trang_thai !== 'tu_choi'; });
   if (!l.length) return 'Chưa có sale nào. Sale nhắn bot /dangky Tên để xin vào đội.';
   var vg = layVong_('VONG_MOI', salesDangLam_());
-  return '<b>Đội chia khách</b> · khách mới đang ở <b>vòng ' + vg.so + '</b>\n' + l.map(function (s) { return (s.trang_thai === 'lam' ? '▶️ ' : s.trang_thai === 'nghi' ? '⏸ ' : '⏳ ') + esc(s.ten) + (s.trang_thai === 'lam' ? (vg.da.indexOf(String(s.chat_id)) > -1 ? ' ✔ đã nhận vòng này' : ' · chưa nhận vòng này') : '') + ' – đang giữ ' + dangGiu_(s.chat_id, null, '') + (dangGiu_(s.chat_id, null, 'khac') ? ' (+' + dangGiu_(s.chat_id, null, 'khac') + ' dự án khác)' : ''); }).join('\n');
+  return '<b>Đội chia khách</b> · khách mới đang ở <b>vòng ' + vg.so + '</b>\n' + l.map(function (s) { return (s.trang_thai === 'lam' ? '▶️ ' : s.trang_thai === 'nghi' ? '⏸ ' : '⏳ ') + esc(s.ten) + (s.trang_thai === 'lam' ? (vg.da.indexOf(String(s.chat_id)) > -1 ? ' ✔ đã nhận vòng này' : ' · chưa nhận vòng này') + (dsBu_().indexOf(String(s.chat_id)) > -1 ? ' · chờ bù 1 khách' : '') : '') + ' – đang giữ ' + dangGiu_(s.chat_id, null, '') + (dangGiu_(s.chat_id, null, 'khac') ? ' (+' + dangGiu_(s.chat_id, null, 'khac') + ' dự án khác)' : ''); }).join('\n');
 }
 /* Khách thử (số trong SO_THU hoặc đã huỷ là khách thử): không tính vào báo cáo, xếp hạng, luật tự tạm dừng */
 function laKhachThu_(k) { return /^Khách thử/.test(String(k.ly_do_dong || '')) || laSoThu_(k.sdt); }
