@@ -2170,5 +2170,84 @@ HTML
 		),
 	);
 
+	/* ---------------- 09/12 06:45 – Kỳ họp HĐND cuối năm 2026: đề xuất bổ sung 30.000 tỷ đầu tư công (Báo Xây dựng 8/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'dau-tu-cong-da-nang-2027',
+		'title'          => 'Đầu tư công Đà Nẵng 2027: đề xuất bổ sung 30.000 tỷ đồng, HĐND bàn quy hoạch TOD và quốc lộ Đông – Tây',
+		'excerpt'        => 'Kỳ họp HĐND TP Đà Nẵng cuối năm 2026 khai mạc 8/12: UBND đề xuất bổ sung 30.000 tỷ đồng vốn đầu tư công trung hạn 2026 – 2030 (lên gần 169.000 tỷ), năm 2027 hơn 26.500 tỷ; HĐND xem xét quy định quy hoạch TOD, quốc lộ Đông – Tây, tái định cư tuyến Chu Lai.',
+		'keyword'        => 'đầu tư công Đà Nẵng 2027',
+		'keywords_extra' => array( 'kỳ họp HĐND Đà Nẵng cuối năm 2026', 'vốn đầu tư công trung hạn Đà Nẵng', 'hạ tầng Đà Nẵng 2027' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-09 06:45',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'HĐND', 'Đầu tư công', 'Giao thông', 'TOD' ),
+		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',
+		'image_alt'      => 'Đầu tư công Đà Nẵng 2027 – toàn cảnh trục biển Võ Nguyên Giáp nhìn từ trên cao (ảnh tư liệu)',
+		'content'        => <<<HTML
+<p><strong>Đầu tư công Đà Nẵng 2027</strong> là nội dung lớn của Kỳ họp thứ 7 HĐND thành phố khóa XI – kỳ họp thường lệ cuối năm 2026, khai mạc sáng 8/12/2026 (theo Báo Xây dựng). UBND thành phố đề xuất bổ sung 30.000 tỷ đồng vào kế hoạch đầu tư công trung hạn giai đoạn 2026 – 2030; cùng kỳ họp, HĐND xem xét quy định quy hoạch khu phát triển đô thị theo định hướng giao thông công cộng (TOD) và nhiều dự án hạ tầng giao thông.</p>
+<!--hh-featured-->
+<h2>Đầu tư công Đà Nẵng 2027: các con số được đề xuất</h2>
+<table>
+<tbody>
+<tr><th>Vốn đầu tư công trung hạn 2026 – 2030 (ngân sách địa phương)</th><td>Đề xuất bổ sung 30.000 tỷ đồng: từ gần 139.000 tỷ lên gần 169.000 tỷ đồng (tăng khoảng 21,6%)</td></tr>
+<tr><th>Tổng vốn đầu tư công ngân sách thành phố năm 2027</th><td>Hơn 26.500 tỷ đồng</td></tr>
+<tr><th>Nguồn bố trí thêm 12.000 tỷ đồng</th><td>7.000 tỷ từ tăng thu tiền sử dụng đất năm 2026 và 5.000 tỷ từ nguồn cải cách tiền lương</td></tr>
+<tr><th>Giải ngân đầu tư công 2026 (đến 13/11/2026)</th><td>15.084,67 tỷ đồng – đạt 87,74% kế hoạch Thủ tướng giao, 81,07% kế hoạch UBND thành phố giao</td></tr>
+</tbody>
+</table>
+<p>Đây là các con số <strong>đề xuất</strong> cho đầu tư công Đà Nẵng 2027 và giai đoạn trung hạn trình HĐND; kế hoạch chính thức tùy nghị quyết được thông qua tại kỳ họp. Điểm đáng chú ý là một phần nguồn bổ sung đến từ tăng thu tiền sử dụng đất năm 2026 – tức thị trường đất đai, bất động sản đang góp trực tiếp vào vốn làm hạ tầng.</p>
+<h2>Đầu tư công Đà Nẵng 2027 đi cùng quy hoạch TOD và các dự án giao thông</h2>
+<p>Theo Báo Xây dựng, kỳ họp xem xét quy định về lập, thẩm định, phê duyệt quy hoạch khu vực phát triển đô thị theo định hướng giao thông công cộng (TOD), gắn phân bố dân cư, sử dụng đất với hạ tầng giao thông ngay từ khâu quy hoạch. Dự thảo này Hiệp đã tóm tắt trong bài <a href="/da-nang-du-thao-nghi-quyet-tod-quanh-ga-duong-sat/">dự thảo nghị quyết TOD quanh ga đường sắt</a>.</p>
+<p>Những dự án dưới đây là nơi đầu tư công Đà Nẵng 2027 và các năm sau có thể rót vốn khi được thông qua. Về hạ tầng, HĐND xem xét:</p>
+<ul>
+<li>Chủ trương đầu tư cải tạo, nâng cấp các tuyến quốc lộ kết nối Đông – Tây;</li>
+<li>Báo cáo nghiên cứu tiền khả thi dự án <a href="/duong-nguyen-sinh-sac-noi-dai/">đường Nguyễn Sinh Sắc nối dài</a> (phường Hòa Khánh);</li>
+<li>Dự án khu tái định cư phục vụ giải tỏa tuyến đường kết nối từ trung tâm thành phố đến Chu Lai và các dự án lân cận – tuyến Hiệp đã cập nhật trong bài <a href="/cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen/">cao tốc nội thị Đà Nẵng – Chu Lai</a>.</li>
+</ul>
+<!--hh-img:img/da-nang/song-han-cau-quay-trung-tam-ve-dem.jpg|Đầu tư công Đà Nẵng 2027 dồn vào hạ tầng giao thông kết nối trung tâm với các vùng mới (ảnh tư liệu sông Hàn về đêm)-->
+<h2>Bối cảnh cho đầu tư công Đà Nẵng 2027: kinh tế và thị trường bất động sản 2026</h2>
+<p>Báo cáo của Phó Chủ tịch Thường trực UBND thành phố Hồ Kỳ Minh tại kỳ họp nêu GRDP năm 2026 ước tăng từ 11% đến 11,22%; trong đó dịch vụ ước tăng 11,61%, công nghiệp – xây dựng 12,24%. Doanh thu dịch vụ kinh doanh bất động sản đạt 19.521 tỷ đồng, tăng 24,2% so với cùng kỳ năm 2025 (bài báo ghi mốc này ở hai chỗ khác nhau: cả năm 2026 và 10 tháng năm 2026).</p>
+<p>Cũng theo báo cáo, thành phố đã thông báo nhà ở hình thành trong tương lai đủ điều kiện bán đối với 3 dự án, triển khai nhà ở xã hội theo chỉ tiêu Chính phủ giao và di dời, giải tỏa chung cư, nhà tập thể xuống cấp thuộc tài sản công.</p>
+<p>Về công nghiệp: Khu công nghiệp Hòa Ninh (400 ha, khoảng 6.204 tỷ đồng) đã khởi công ngày 29/7; KCN Điện Tiến – VSIP Đà Nẵng (249,8 ha, 3.730 tỷ đồng) và KCN WHA Đà Nẵng (400 ha, 2.709 tỷ đồng) đã được cấp giấy chứng nhận đăng ký đầu tư. Từ 21/12/2025 đến 10/11/2026, thành phố thu hút 803,09 triệu USD vốn FDI (tăng 141,3%) và 198.203,36 tỷ đồng vốn đầu tư trong nước (tăng 54%). Xem thêm bài <a href="/vsip-ha-tang-vi-tri-so-7-khu-thuong-mai-tu-do/">VSIP và khu thương mại tự do</a>. Vốn FDI và vốn tư nhân tăng mạnh cũng là lý do đầu tư công Đà Nẵng 2027 cần đi trước để mở hạ tầng kết nối.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp về đầu tư công Đà Nẵng 2027</h2>
+<ul>
+<li><b>Vốn hạ tầng tăng, nhưng còn chờ nghị quyết:</b> nếu HĐND thông qua mức bổ sung 30.000 tỷ, đầu tư công Đà Nẵng 2027 và các năm tới sẽ có thêm nguồn cho giao thông, tái định cư – những thứ quyết định giá trị bất động sản dài hạn. Trước khi có nghị quyết, chỉ nên coi là đề xuất.</li>
+<li><b>Quy hoạch TOD thành khung pháp lý:</b> khi quy định được ban hành, khu vực quanh nhà ga và trục giao thông công cộng có cơ sở để quy hoạch dày hơn. Người mua đất nên chờ ranh giới khu TOD cụ thể, tránh mua theo tin "sắp có ga".</li>
+<li><b>Thị trường có thanh khoản:</b> doanh thu kinh doanh bất động sản tăng 24,2% cho thấy giao dịch đã sôi động hơn năm trước. Khi so sánh, ưu tiên dự án đã được thông báo đủ điều kiện bán, pháp lý rõ.</li>
+<li><b>Đầu tư công Đà Nẵng 2027 và khu tái định cư tuyến Chu Lai:</b> đây là bước chuẩn bị mặt bằng cho tuyến kết nối trung tâm – Chu Lai. Ai có đất dọc hướng tuyến nên kiểm tra phạm vi thu hồi trước khi giao dịch.</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng từ đầu tư công Đà Nẵng 2027</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ Sun Group trên trục biển Ngũ Hành Sơn; tuyến kết nối trung tâm – Chu Lai và khu tái định cư phục vụ tuyến giúp phía Nam thành phố thông thoáng hơn.</li>
+<li><a href="/du-an/vinhomes-hai-van-bay/">Vinhomes Hải Vân Bay</a> – khu đô thị phía bắc; đường Nguyễn Sinh Sắc nối dài và nâng cấp quốc lộ Đông – Tây tăng kết nối khu vực Liên Chiểu – Hòa Khánh.</li>
+<li><a href="/du-an/khu-do-thi-1a-1b-dien-ngoc/">Khu đô thị 1A 1B Điện Ngọc</a> – vùng phía Nam gần KCN Điện Tiến – VSIP; nhu cầu ở của lao động khu công nghiệp là động lực cho khu vực này.</li>
+</ul>
+<p>Hiệp sẽ cập nhật khi HĐND thông qua nghị quyết về đầu tư công Đà Nẵng 2027. Muốn được tư vấn dự án hưởng lợi từ hạ tầng mới, có pháp lý rõ, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: <a href="https://baoxaydung.vn/da-nang-xem-xet-quy-dinh-quy-hoach-khu-phat-trien-do-thi-ha-tang-giao-thong-192261208094908854.htm">Báo Xây dựng (8/12/2026) – "Đà Nẵng: Xem xét quy định quy hoạch khu phát triển đô thị, hạ tầng giao thông"</a>. Số liệu vốn là đề xuất trình HĐND, có thể thay đổi theo nghị quyết.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Đầu tư công Đà Nẵng 2027: đề xuất bổ sung 30.000 tỷ',
+			'desc'      => 'Đầu tư công Đà Nẵng 2027: đề xuất bổ sung 30.000 tỷ đồng vốn trung hạn (lên gần 169.000 tỷ), HĐND bàn quy hoạch TOD, quốc lộ Đông – Tây.',
+			'points'    => array(
+				'Kỳ họp thứ 7 HĐND TP Đà Nẵng khóa XI (cuối năm 2026) khai mạc sáng 8/12/2026',
+				'Đề xuất bổ sung 30.000 tỷ đồng: vốn đầu tư công trung hạn 2026 – 2030 từ gần 139.000 tỷ lên gần 169.000 tỷ đồng',
+				'Đầu tư công Đà Nẵng 2027: tổng vốn ngân sách thành phố hơn 26.500 tỷ đồng; bố trí thêm 12.000 tỷ từ tăng thu tiền sử dụng đất và cải cách tiền lương',
+				'HĐND xem xét quy định quy hoạch TOD, nâng cấp quốc lộ Đông – Tây, đường Nguyễn Sinh Sắc nối dài, tái định cư tuyến trung tâm – Chu Lai',
+				'Doanh thu dịch vụ kinh doanh bất động sản 19.521 tỷ đồng, tăng 24,2% so với năm 2025',
+			),
+			'faq'       => array(
+				array( 'Đầu tư công Đà Nẵng 2027 là bao nhiêu?', 'Theo nội dung trình kỳ họp HĐND cuối năm 2026, đầu tư công Đà Nẵng 2027 có tổng vốn ngân sách thành phố hơn 26.500 tỷ đồng (theo Báo Xây dựng).' ),
+				array( 'Đà Nẵng đề xuất bổ sung bao nhiêu vốn đầu tư công trung hạn?', 'UBND thành phố đề xuất bổ sung 30.000 tỷ đồng, nâng vốn đầu tư công trung hạn 2026 – 2030 nguồn ngân sách địa phương từ gần 139.000 tỷ lên gần 169.000 tỷ đồng.' ),
+				array( 'Kỳ họp HĐND cuối năm 2026 bàn những dự án giao thông nào?', 'Chủ trương nâng cấp các quốc lộ kết nối Đông – Tây, báo cáo tiền khả thi đường Nguyễn Sinh Sắc nối dài và khu tái định cư phục vụ tuyến đường kết nối trung tâm – Chu Lai.' ),
+				array( 'Khi nào có con số chính thức về đầu tư công Đà Nẵng 2027?', 'Khi HĐND thành phố thông qua nghị quyết dự toán, phân bổ ngân sách và kế hoạch đầu tư công năm 2027 tại kỳ họp cuối năm 2026; trước đó các con số chỉ là đề xuất.' ),
+				array( 'Thị trường bất động sản Đà Nẵng năm 2026 thế nào?', 'Doanh thu dịch vụ kinh doanh bất động sản đạt 19.521 tỷ đồng, tăng 24,2% so với cùng kỳ; thành phố đã thông báo 3 dự án nhà ở hình thành trong tương lai đủ điều kiện bán.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baoxaydung.vn/da-nang-xem-xet-quy-dinh-quy-hoach-khu-phat-trien-do-thi-ha-tang-giao-thong-192261208094908854.htm',
+		),
+	);
+
 	return $posts;
 }
