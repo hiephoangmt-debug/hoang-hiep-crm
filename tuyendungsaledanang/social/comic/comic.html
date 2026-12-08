@@ -121,5 +121,13 @@ H+=page('c02','TẬP 2','Phát tờ rơi giữa trưa',[
   panel('#e9f7e1',lines()+hero(255,265,0.85,{ex:'joy',arms:'up'}),'',[{who:'Chị đi đường',t:'Em ơi cho chị xin thêm 1 tờ!',st:'top:24px;left:16px;width:300px;text-align:left'}]),
   panel('#ffd9d9',sun(440,80)+hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Chị đi đường',t:'…để chị quạt cho mát 🙂',st:'top:24px;left:16px;width:330px;text-align:left'}]),
 ]);
+// Tập 3: họp 15 phút
+function clock(x,y,h,m){const ha=(h%12+m/60)*30-90,ma=m*6-90,r=Math.PI/180;return `<g stroke="#111" stroke-width="5"><circle cx="${x}" cy="${y}" r="58" fill="#fff"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ha*r)*30}" y2="${y+Math.sin(ha*r)*30}" stroke-width="7"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ma*r)*44}" y2="${y+Math.sin(ma*r)*44}"/><circle cx="${x}" cy="${y}" r="5" fill="#111"/></g>`}
+H+=page('c03','TẬP 3','Họp nhanh 15 phút thôi',[
+  panel('#dff1ff',clock(430,90,8,0)+hero(220,265,0.85,{ex:'smile'}),'8h00',[{who:'Trưởng phòng',t:'Họp nhanh 15 phút thôi nha cả nhà!',st:'top:70px;left:16px;width:280px;text-align:left'}]),
+  panel('#ffe9c9',clock(430,90,8,45)+hero(230,265,0.85,{ex:'tired'}),'8h45',[{who:'Trưởng phòng',t:'…ý thứ 7 nữa là…',st:'top:70px;left:16px;width:260px;text-align:left'}]),
+  panel('#ffd9d9',lines()+hero(255,265,0.85,{ex:'shock'}),'9h20',[{ph:1,who:'Anh Khách 9h30',t:'Em ơi anh tới dự án rồi nha!',st:'top:70px;left:16px;width:300px;text-align:left'}]),
+  panel('#e9f7e1',hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Trưởng phòng',t:'Ok ý cuối: luôn đúng giờ với khách nha em 🙂',st:'top:24px;left:16px;width:400px;text-align:left'}]),
+]);
 document.getElementById('out').innerHTML=H;
 </script></body></html>
