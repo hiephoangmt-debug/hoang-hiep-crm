@@ -1,7 +1,7 @@
 # Video "Sun Group – hồ sơ chủ đầu tư" v10 – nội dung đăng (chuẩn bị 08/12/2026)
 
 Anh Hiệp duyệt: giọng AI; đăng trang Sun FB (video thường), YouTube (16:9), TikTok (9:16). Không Threads (video 7:16 > 5 phút).
-Ảnh bìa YouTube: Drive 1w1GzFdkYIbEq1LHY2XonBiUPNe5vTnJW (Thumbnail_SunGroup_v10_16x9_moi.jpg – bản tò mò, anh Hiệp yêu cầu giữ tên Sun Group).
+Ảnh bìa YouTube: Drive 1uEXNGzmjZRLirk1bXfaaPKur--nZCin4 (Thumbnail_SunGroup_v10_16x9_khong_vien.jpg – bản tò mò, có tên Sun Group, không viền đen).
 
 ## YouTube (16:9)
 Tiêu đề: Sun Group là ai? Hồ sơ chủ đầu tư Sun Saphia Residence Đà Nẵng
