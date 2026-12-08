@@ -58,6 +58,7 @@ function hero(x,y,s,o){
     joy:`<path d="M-58 96 l16 -18 l16 18 M26 96 l16 -18 l16 18" fill="none"/>`,
     tired:`<path d="M-58 90 h32 M26 90 h32" /><path d="M-56 104 q14 8 28 0 M28 104 q14 8 28 0" stroke="#8a6db0" stroke-width="5" fill="none"/><circle cx="-42" cy="95" r="5" fill="${K}"/><circle cx="42" cy="95" r="5" fill="${K}"/>`,
     shock:`<circle cx="-40" cy="88" r="24" fill="#fff"/><circle cx="40" cy="88" r="24" fill="#fff"/><circle cx="-40" cy="90" r="6" fill="${K}"/><circle cx="40" cy="90" r="6" fill="${K}"/>`,
+    dizzy:`<path d="M-40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0 M40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0" fill="none" stroke-width="4"/>`,
     awk:`<circle cx="-40" cy="88" r="9" fill="${K}"/><circle cx="40" cy="88" r="9" fill="${K}"/><path d="M-64 70 l32 -14 M64 70 l-32 -14" fill="none"/>`,
   };
   g+=E[o.ex];
@@ -70,6 +71,7 @@ function hero(x,y,s,o){
     joy:`<path d="M-42 128 Q0 196 42 128 Z" fill="#c43c3c"/>`,
     tired:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
     shock:`<ellipse cx="0" cy="148" rx="18" ry="24" fill="#c43c3c"/>`,
+    dizzy:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
     awk:`<path d="M-36 140 h72" /><path d="M-36 140 q-6 -6 -4 -12 M36 140 q6 -6 4 -12" fill="none"/>`,
   };
   g+=M[o.ex];
@@ -128,6 +130,37 @@ H+=page('c03','TẬP 3','Họp nhanh 15 phút thôi',[
   panel('#ffe9c9',clock(430,90,8,45)+hero(230,265,0.85,{ex:'tired'}),'8h45',[{who:'Trưởng phòng',t:'…ý thứ 7 nữa là…',st:'top:70px;left:16px;width:260px;text-align:left'}]),
   panel('#ffd9d9',lines()+hero(255,265,0.85,{ex:'shock'}),'9h20',[{ph:1,who:'Anh Khách 9h30',t:'Em ơi anh tới dự án rồi nha!',st:'top:70px;left:16px;width:300px;text-align:left'}]),
   panel('#e9f7e1',hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Trưởng phòng',t:'Ok ý cuối: luôn đúng giờ với khách nha em 🙂',st:'top:24px;left:16px;width:400px;text-align:left'}]),
+]);
+function book(x,y,n){let g='';for(let i=0;i<n;i++)g+=`<rect x="${x-70}" y="${y-i*26}" width="140" height="24" rx="4" fill="${['#f47c20','#1B2D6B','#ffe14d','#8fd3ff'][i%4]}" stroke="#111" stroke-width="4"/>`;return g+`<text x="${x}" y="${y-n*26-10}" font-size="26" font-weight="900" text-anchor="middle" font-family="Be Vietnam Pro">BẢNG GIÁ</text>`}
+function cake(x,y,lit){return `<g stroke="#111" stroke-width="5"><rect x="${x-80}" y="${y}" width="160" height="70" rx="10" fill="#f59ab5"/><path d="M${x-80} ${y+22} q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0" fill="none" stroke="#fff" stroke-width="6"/>${[-40,0,40].map(d=>`<rect x="${x+d-5}" y="${y-36}" width="10" height="36" fill="#8fd3ff" stroke-width="3"/>`+(lit?`<path d="M${x+d} ${y-58} q10 12 0 20 q-10 -8 0 -20 Z" fill="#ffd23f" stroke-width="3"/>`:'')).join('')}</g>`}
+function cal(x,y,d){return `<g stroke="#111" stroke-width="5"><rect x="${x-55}" y="${y-50}" width="110" height="110" rx="10" fill="#fff"/><rect x="${x-55}" y="${y-50}" width="110" height="32" rx="10" fill="#e8463c"/><text x="${x}" y="${y+40}" font-size="56" font-weight="900" text-anchor="middle" stroke="none" font-family="Be Vietnam Pro">${d}</text></g>`}
+// Tập 4: ngày đầu học bảng giá
+H+=page('c04','TẬP 4','Ngày đầu đi làm',[
+  panel('#dff1ff',hero(200,265,0.85,{ex:'proud'}),'Ngày 1',[{who:'Trưởng nhóm',t:'Hôm nay em học bảng giá nha!',st:'top:70px;right:14px;width:270px;text-align:left'}]),
+  panel('#ffe9c9',book(400,470,9)+hero(190,265,0.85,{ex:'shock'}),'',[{t:'Dạ… cái này là 1 dự án thôi ạ?',st:'top:24px;left:16px;width:300px'}]),
+  panel('#ffd9d9',lines()+hero(255,265,0.85,{ex:'dizzy',sweat:true,arms:'head'}),'17h00',[{t:'Căn góc… view biển… tầng 12… 🌀',st:'top:70px;left:16px;width:330px'}]),
+  panel('#e9f7e1',hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Trưởng nhóm',t:'Thuộc chưa em?',st:'top:20px;left:16px;width:230px;text-align:left'},{t:'Dạ thuộc rồi… trang 1 ạ 🙂',st:'top:120px;right:16px;width:280px'}]),
+]);
+// Tập 5: giá chót
+H+=page('c05','TẬP 5','Giá chót là bao nhiêu?',[
+  panel('#dff1ff',hero(220,265,0.85,{ex:'smile'}),'',[{ph:1,who:'Khách',t:'Giá chót căn này bao nhiêu em?',st:'top:24px;left:16px;width:300px;text-align:left'}]),
+  panel('#ffe9c9',hero(255,265,0.85,{ex:'proud'}),'',[{t:'Dạ giá này là chót rồi anh ạ! 💪',st:'top:24px;left:16px;width:330px'}]),
+  panel('#ffd9d9',lines()+hero(255,265,0.85,{ex:'shock'}),'',[{ph:1,who:'Khách',t:'Thế… chót nữa thì sao em?',st:'top:24px;left:16px;width:300px;text-align:left'}]),
+  panel('#e9f7e1',hero(255,265,0.85,{ex:'tired',sweat:true,arms:'head'}),'',[{t:'Dạ chót nữa là… em khóc ạ 🥲',st:'top:24px;left:50%;transform:translateX(-50%);width:400px'}]),
+]);
+// Tập 6: deal cuối tháng
+H+=page('c06','TẬP 6','Deal cuối tháng',[
+  panel('#dff1ff',cal(420,100,25)+hero(200,265,0.85,{ex:'smile'}),'',[{t:'Còn 5 ngày, chắc chắn có deal! ✨',st:'top:24px;left:16px;width:280px'}]),
+  panel('#ffe9c9',cal(420,100,29)+hero(200,265,0.85,{ex:'tired',sweat:true,arms:'head'}),'',[{t:'Còn 1 ngày… 🫠',st:'top:24px;left:16px;width:240px'}]),
+  panel('#2b3a6b',cal(420,100,30)+moon(120,90)+hero(255,265,0.85,{ex:'shock'}),'23h59',[{ph:1,who:'Anh Khách',t:'Em ơi mai anh qua cọc nha!',st:'top:150px;left:16px;width:290px;text-align:left'}]),
+  panel('#e9f7e1',lines()+hero(255,265,0.85,{ex:'joy',arms:'up'}),'',[{t:'Cuối tháng là mùa phép màu 🎉',st:'top:24px;left:50%;transform:translateX(-50%);width:420px'}]),
+]);
+// Tập 7: sinh nhật sale
+H+=page('c07','TẬP 7','Sinh nhật của sale',[
+  panel('#ffe9c9',cake(255,450,true)+hero(255,215,0.75,{ex:'joy',arms:'up'}),'',[{who:'Cả team',t:'Happy birthday to you~ 🎶',st:'top:24px;left:16px;width:290px;text-align:left'}]),
+  panel('#ffd9d9',lines()+cake(400,470,true)+hero(200,265,0.85,{ex:'shock'}),'📞',[{ph:1,who:'Khách',t:'Em ơi căn góc còn ko em?',st:'top:70px;right:14px;width:260px;text-align:left'}]),
+  panel('#dff1ff',cake(400,470,true)+hero(200,265,0.85,{ex:'proud'}),'',[{t:'Dạ còn anh ơi! Để em gửi anh chính sách ạ 📄',st:'top:24px;left:16px;width:330px'}]),
+  panel('#e9f7e1',cake(390,470,false)+hero(200,265,0.85,{ex:'awk',sweat:true}),'',[{who:'Cả team',t:'Nến tắt rồi kìa, ước gì chưa?',st:'top:20px;left:16px;width:280px;text-align:left'},{t:'Dạ ước… khách cọc ạ 🙂',st:'top:130px;right:16px;width:260px'}]),
 ]);
 document.getElementById('out').innerHTML=H;
 </script></body></html>
