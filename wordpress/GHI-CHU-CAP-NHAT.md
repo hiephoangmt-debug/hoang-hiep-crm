@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.448**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.449**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.449 (giao diện 2.16.72)
+
+- Trang Chính sách & bảng tính làm lại cho dễ đọc: nút chọn nhanh dự án, bảng tóm tắt chiết khấu thanh toán sớm tháng 12/2026 (95% / 70% / 50%) của mọi dự án ở đầu trang; mỗi dự án tách khối Thanh toán sớm (số to), Ưu đãi, Thanh toán & vay, Lưu ý; chữ căn trái (hết hở chữ trên điện thoại). Thêm Symphony 5, Sun Symphony, The Sonata, Sun Cosmo (shop đế Panoma) khi có chính sách.
+- Sun Saphia Residence: ảnh đại diện mới – poster Early Bird 3% của chủ đầu tư.
 
 ## Có gì mới – 2.20.448 (giao diện 2.16.72)
 
