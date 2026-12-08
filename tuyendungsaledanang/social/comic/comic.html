@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800;900&family=Pangolin&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{background:#777;font-family:'Be Vietnam Pro',sans-serif}
+.pg{width:1080px;height:1350px;background:#fff7ee;margin-bottom:20px;position:relative;padding:28px;display:flex;flex-direction:column;gap:22px}
+.tt{height:120px;background:#1B2D6B;border:6px solid #111;border-radius:22px;display:flex;align-items:center;gap:22px;padding:0 26px;color:#fff}
+.tt .ep{background:#f47c20;color:#fff;font-weight:900;font-size:30px;padding:8px 18px;border-radius:12px;border:4px solid #111;white-space:nowrap}
+.tt b{font-size:44px;font-weight:900;line-height:1.1}
+.gr{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:22px}
+.pn{border:6px solid #111;border-radius:18px;overflow:hidden;position:relative}
+.pn svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;top:14px;left:14px;background:#ffe14d;border:4px solid #111;font-weight:900;font-size:30px;padding:4px 14px;z-index:2;transform:rotate(-3deg)}
+.bb{position:absolute;background:#fff;border:5px solid #111;border-radius:30px;padding:14px 20px;font-family:'Pangolin',cursive;font-size:34px;line-height:1.2;z-index:3;text-align:center}
+.bb small{display:block;font-family:'Be Vietnam Pro';font-weight:800;font-size:20px;color:#e8740c;text-align:left}
+.bb.ph{background:#d4ebff;border-radius:18px}
+.ft{height:64px;display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:28px;color:#1B2D6B}
+.ft img{height:64px}
+/* character sheet */
+.sh{width:1080px;height:1080px;background:#fff7ee;margin-bottom:20px;position:relative;padding:40px}
+.sh h1{font-size:54px;font-weight:900;color:#1B2D6B;text-align:center}.sh h1 span{color:#f47c20}
+.sh p{text-align:center;font-size:30px;color:#333;margin:10px 0 0}
+.sh .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:60px}
+.sh .row div{height:560px;position:relative}.sh .row svg{width:100%;height:470px}.sh .row b{display:block;text-align:center;font-size:30px;font-weight:800;color:#1B2D6B}
+</style></head><body>
+<div id="out"></div>
+<script>
+const K='#111',SK='#f6c9a2';
+// nhân vật Sale Dạ Anh Ơi. o: {ex:'smile|tired|shock|joy|awk|proud', phone:true, mom:false, sweat:false}
+function hero(x,y,s,o){
+  o=Object.assign({ex:'smile',phone:true,mom:false,sweat:false,arms:'phone'},o);
+  let g=`<g transform="translate(${x},${y}) scale(${s})" stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">`;
+  // thân
+  if(o.mom){
+    g+=`<path d="M-120 330 Q-115 205 0 195 Q115 205 120 330 Z" fill="#f59ab5"/>`;
+    g+=`<path d="M-40 200 Q0 240 40 200" fill="none"/>`;
+  } else {
+    g+=`<path d="M-125 330 Q-120 205 0 192 Q120 205 125 330 Z" fill="#fff"/>`;
+    g+=`<path d="M-32 196 L0 232 L32 196" fill="#fff"/>`;
+    g+=`<path d="M0 232 L-16 252 L0 320 L16 252 Z" fill="#1B2D6B"/>`;
+    g+=`<path d="M-55 200 Q-70 260 -60 290" fill="none" stroke="#f47c20" stroke-width="7"/>`;
+    g+=`<rect x="-88" y="285" width="56" height="40" rx="6" fill="#ffe14d"/>`;
+  }
+  // cổ + đầu
+  g+=`<rect x="-26" y="160" width="52" height="40" fill="${SK}"/>`;
+  g+=`<ellipse cx="0" cy="90" rx="100" ry="108" fill="${SK}"/>`;
+  g+=`<ellipse cx="-100" cy="100" rx="16" ry="24" fill="${SK}"/><ellipse cx="100" cy="100" rx="16" ry="24" fill="${SK}"/>`;
+  // tóc
+  if(o.mom){
+    g+=`<path d="M-104 90 Q-110 -30 0 -28 Q110 -30 104 90 Q90 20 40 14 Q-10 40 -70 20 Q-95 40 -104 90 Z" fill="#3a2a22"/>`;
+    g+=`<circle cx="0" cy="-48" r="34" fill="#3a2a22"/>`;
+  } else {
+    g+=`<path d="M-106 92 Q-118 -10 -60 -28 L-40 -58 L-12 -30 L14 -64 L34 -30 L66 -52 L70 -20 Q118 0 106 92 Q96 30 60 22 Q20 44 -20 26 Q-60 44 -88 30 Q-100 50 -106 92 Z" fill="#1d1d1d"/>`;
+  }
+  // mắt
+  const E={
+    smile:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    proud:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    joy:`<path d="M-58 96 l16 -18 l16 18 M26 96 l16 -18 l16 18" fill="none"/>`,
+    tired:`<path d="M-58 90 h32 M26 90 h32" /><path d="M-56 104 q14 8 28 0 M28 104 q14 8 28 0" stroke="#8a6db0" stroke-width="5" fill="none"/><circle cx="-42" cy="95" r="5" fill="${K}"/><circle cx="42" cy="95" r="5" fill="${K}"/>`,
+    shock:`<circle cx="-40" cy="88" r="24" fill="#fff"/><circle cx="40" cy="88" r="24" fill="#fff"/><circle cx="-40" cy="90" r="6" fill="${K}"/><circle cx="40" cy="90" r="6" fill="${K}"/>`,
+    awk:`<circle cx="-40" cy="88" r="9" fill="${K}"/><circle cx="40" cy="88" r="9" fill="${K}"/><path d="M-64 70 l32 -14 M64 70 l-32 -14" fill="none"/>`,
+  };
+  g+=E[o.ex];
+  // má hồng
+  g+=`<ellipse cx="-66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/><ellipse cx="66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/>`;
+  // miệng
+  const M={
+    smile:`<path d="M-30 136 Q0 162 30 136" fill="#fff"/>`,
+    proud:`<path d="M-36 132 Q0 176 36 132 Z" fill="#c43c3c"/>`,
+    joy:`<path d="M-42 128 Q0 196 42 128 Z" fill="#c43c3c"/>`,
+    tired:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
+    shock:`<ellipse cx="0" cy="148" rx="18" ry="24" fill="#c43c3c"/>`,
+    awk:`<path d="M-36 140 h72" /><path d="M-36 140 q-6 -6 -4 -12 M36 140 q6 -6 4 -12" fill="none"/>`,
+  };
+  g+=M[o.ex];
+  if(o.sweat) g+=`<path d="M96 20 q16 24 0 34 q-16 -10 0 -34 Z" fill="#8fd3ff"/>`;
+  // tay + điện thoại
+  if(o.arms==='phone'){
+    g+=`<path d="M100 250 Q170 240 150 150" fill="none" stroke="${K}" stroke-width="30"/><path d="M100 250 Q170 240 150 150" fill="none" stroke="${o.mom?'#f59ab5':'#fff'}" stroke-width="18"/>`;
+    g+=`<rect x="122" y="70" width="56" height="96" rx="10" fill="#1B2D6B"/><rect x="130" y="80" width="40" height="70" rx="4" fill="#8fd3ff" stroke-width="3"/>`;
+    g+=`<circle cx="150" cy="168" r="18" fill="${SK}"/>`;
+  } else if(o.arms==='up'){
+    g+=`<path d="M-110 240 L-170 90" stroke="${K}" stroke-width="30"/><path d="M-110 240 L-170 90" stroke="#fff" stroke-width="18"/><circle cx="-172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<path d="M110 240 L170 90" stroke="${K}" stroke-width="30"/><path d="M110 240 L170 90" stroke="#fff" stroke-width="18"/><circle cx="172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<rect x="150" y="2" width="44" height="74" rx="8" fill="#1B2D6B" transform="rotate(14 172 40)"/>`;
+  } else if(o.arms==='head'){
+    g+=`<path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="${K}" stroke-width="30"/><path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="#fff" stroke-width="18"/><circle cx="-92" cy="34" r="22" fill="${SK}"/>`;
+  }
+  return g+'</g>';
+}
+function sun(x,y){return `<g stroke="${K}" stroke-width="5"><circle cx="${x}" cy="${y}" r="60" fill="#ffd23f"/>${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return `<line x1="${x+Math.cos(a)*78}" y1="${y+Math.sin(a)*78}" x2="${x+Math.cos(a)*104}" y2="${y+Math.sin(a)*104}"/>`}).join('')}</g>`}
+function moon(x,y){return `<path d="M${x} ${y-50} a50 50 0 1 0 40 80 a40 40 0 1 1 -40 -80 Z" fill="#ffe9a8" stroke="${K}" stroke-width="5"/>`+[[x-160,y+10],[x+90,y-30],[x-60,y+90]].map(p=>`<text x="${p[0]}" y="${p[1]}" font-size="30" fill="#fff">✦</text>`).join('')}
+function building(){return `<g stroke="${K}" stroke-width="5"><rect x="330" y="60" width="140" height="330" fill="#c9d6ee"/>${[...Array(8)].map((_,i)=>`<rect x="${352+(i%2)*56}" y="${84+Math.floor(i/2)*70}" width="36" height="40" fill="#fff"/>`).join('')}</g>`}
+function lines(){return [...Array(16)].map((_,i)=>{const a=i*Math.PI/8;return `<line x1="${255+Math.cos(a)*200}" y1="${300+Math.sin(a)*200}" x2="${255+Math.cos(a)*420}" y2="${300+Math.sin(a)*420}" stroke="#111" stroke-width="4" opacity=".25"/>`}).join('')}
+function panel(bg,svg,cap,bubbles){
+  let h=`<div class="pn" style="background:${bg}"><svg viewBox="0 0 510 560" preserveAspectRatio="xMidYMax slice">${svg}</svg>`;
+  if(cap) h+=`<div class="cap">${cap}</div>`;
+  for(const b of bubbles) h+=`<div class="bb ${b.ph?'ph':''}" style="${b.st}">${b.who?`<small>${b.who}</small>`:''}${b.t}</div>`;
+  return h+'</div>';
+}
+function page(id,ep,title,ps){
+  return `<div class="pg" id="${id}"><div class="tt"><span class="ep">${ep}</span><b>${title}</b></div><div class="gr">${ps.join('')}</div><div class="ft"><span>Tuyển Sale BĐS Đà Nẵng · #ĐiLàmVui</span><img src="../logo/logo-B-t.png"></div></div>`;
+}
+let H='';
+// tờ giới thiệu nhân vật
+H+=`<div class="sh" id="c00"><h1>Xin chào, mình là <span>Sale Dạ Anh Ơi</span> 👋</h1><p>Sale BĐS Đà Nẵng · Kỹ năng: trả lời khách lúc 23h · Câu cửa miệng: "Dạ anh ơi~"</p><div class="row">
+${[['smile','phone','Khi khách nhắn'],['tired','head','Khi khách seen'],['shock','phone','Khi khách bớt 50%'],['joy','up','Khi khách cọc']].map(([e,a,l])=>`<div><svg viewBox="-220 -90 440 430">${hero(0,0,1,{ex:e,arms:a,sweat:e==='tired'})}</svg><b>${l}</b></div>`).join('')}
+</div><div style="display:flex;justify-content:center;margin-top:10px"><img src="../logo/logo-B-t.png" style="width:240px"></div></div>`;
+// Tập 1: khách hẹn 9h
+H+=page('c01','TẬP 1','Khách hẹn 9h xem nhà',[
+  panel('#dff1ff',building()+hero(170,265,0.85,{ex:'proud'}),'9h00',[{t:'Dạ em tới dự án rồi, em đợi anh ạ! ✨',st:'top:70px;right:16px;width:250px'}]),
+  panel('#ffe9c9',sun(420,110)+hero(200,265,0.85,{ex:'tired',sweat:true,arms:'head'}),'10h15',[{t:'Anh ơi anh tới đâu rồi ạ… 🥵',st:'top:70px;left:16px;width:250px'}]),
+  panel('#ffd9d9',lines()+hero(300,265,0.85,{ex:'shock'}),'11h30',[{ph:1,who:'Anh Khách 9h',t:'Xin lỗi em, anh ngủ quên 😴 Mai 9h nhé!',st:'top:70px;left:16px;width:300px;text-align:left'}]),
+  panel('#e9f7e1',hero(255,265,0.85,{ex:'awk',sweat:true}),'',[{t:'Dạ… mai em vẫn đợi ạ 🙂',st:'top:40px;left:50%;transform:translateX(-50%);width:400px'}]),
+]);
+// Tập 2: mẹ hỏi nghề
+H+=page('c02','TẬP 2','Mẹ hỏi con làm nghề gì',[
+  panel('#2b3a6b',moon(400,110)+hero(180,265,0.85,{ex:'smile'}),'22h',[{who:'Mẹ',t:'Tối nào cũng ôm điện thoại, con làm gì thế?',st:'top:70px;right:14px;width:250px;text-align:left'}]),
+  panel('#ffe9c9',hero(255,265,0.85,{ex:'proud',arms:'up'}),'',[{t:'Con làm sale bất động sản mẹ ạ! 😎',st:'top:30px;left:50%;transform:translateX(-50%);width:420px'}]),
+  panel('#ffd9d9',lines()+hero(130,290,0.75,{ex:'shock'})+hero(385,290,0.75,{mom:true,ex:'proud',arms:'none'}),'',[{who:'Mẹ',t:'Thế bán luôn nhà mình đi, mẹ chán bà hàng xóm lắm rồi!',st:'top:20px;right:14px;width:340px;text-align:left'}]),
+  panel('#e9f7e1',hero(270,265,0.85,{ex:'tired',sweat:true,arms:'head'}),'',[{t:'Mẹ ơi… nhà mình đang thuê mà 🥲',st:'top:30px;left:50%;transform:translateX(-50%);width:430px'}]),
+]);
+document.getElementById('out').innerHTML=H;
+</script></body></html>
