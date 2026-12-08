@@ -133,3 +133,22 @@ Yêu cầu của anh: ảnh đẹp chuẩn FB; lời văn **mềm mỏng, nhẹ 
 - Bài 17:00: KHÔNG link (không link trong bài, không bình luận đầu). Viết đủ ý ngay trong bài.
 - Tin phụ: tối đa 2, mỗi tin 1 câu ngắn trong thân bài ("Cũng trong hôm nay: …"), không kèm link.
 - Không dùng câu kiểu "xem ngay", "bấm link", không tiêu đề giật gân.
+
+## CHIA SẺ TRANG CÁ NHÂN + CÂU MỞ VUI (anh Hiệp 08/12/2026)
+Anh Hiệp: "các trang page của mình đăng, mình có auto chia sẻ viết đoạn hóm hỉnh, hài hài, ngôn từ vui như bên tuyển dụng" → chọn làm CẢ HAI:
+A. TRANG HOÀNG HIỆP (7886503): mỗi bài tổng hợp 11:00/17:00 mở bằng 1–2 dòng hóm hỉnh (giọng như trang tuyển dụng), xuống dòng rồi mới vào câu có từ khoá chính và nội dung chuẩn như cũ.
+B. TRANG CÁ NHÂN anh Hiệp (Facebook không cho công cụ tự đăng lên trang cá nhân): mỗi lượt đăng xong, báo cáo gửi anh thêm mục "📤 CHIA SẺ TRANG CÁ NHÂN": mỗi bài FB vừa hẹn (Sun, Casamia, Hoàng Hiệp) 1 khối gồm giờ đăng + đoạn chia sẻ vui; anh tự bấm Chia sẻ và dán. Có link bài (publicUrl) thì kèm; bài chưa đăng thì ghi "link có sau <giờ>".
+
+GIỌNG VUI (học theo trang Tuyển Sale 8276810, anh khen):
+- Ngắn: 2–5 dòng. Dòng 1 là "tiêu đề meme" + 🙂 / 😌 / :)) (vd "Khi mẹ biết con làm sale BĐS 🙂", "Kỳ vọng vs thực tế").
+- Dạng hay dùng: hội thoại đời thường (Mẹ – Con, Vợ – Chồng, Khách – Sale, Bạn thân), "Kỳ vọng / Thực tế", "Từ điển khách hàng → tiếng sale", "Ai đồng ý điểm danh 🙋", liệt kê 3 dấu hiệu, chốt bằng 1 câu twist bất ngờ.
+- Bám đúng 1 chi tiết CÓ THẬT trong bài (tên dự án, con số, tiện ích) rồi đùa quanh nó; không bịa số, không đùa làm sai lệch pháp lý/lợi nhuận, không hứa lời, không chê dự án/người khác, không từ thô.
+- Được dùng giọng thân mật hơn trang dự án (":))", "nha"), nhưng bài trang dự án Sun/Casamia vẫn giữ giọng lịch sự như cũ; phần vui CHỈ ở đoạn chia sẻ cá nhân (và câu mở trang Hoàng Hiệp).
+- Không lặp mẫu câu 2 lần trong 7 ngày.
+
+VÍ DỤ:
+- (Video Sun Group) "Mẹ: Sun Group là ai mà dạo này con nhắc suốt?\nCon: Dạ bên làm Cầu Vàng, có cả hãng bay, sân bay đó mẹ.\nMẹ: Thế bên đó bán vé máy bay hay bán nhà?\nCon: …Mẹ xem hết 7 phút này giúp con 🙂"
+- (Sông Hàn) "Sông Hàn sắp được đi spa 29 ha 😌\nCòn mình thì spa bằng cách… đi bộ cầu Rồng tối thứ Bảy."
+- (Penthouse Nobu) "Ở penthouse tầng 41 Nobu có cái lợi:\nĐói bụng thì đi thang máy lên 1 tầng là tới nhà hàng Nobu 🙂\nCái hại: đói bụng thì đi thang máy lên 1 tầng là tới nhà hàng Nobu 🙂"
+- (Casamia) "Kỳ vọng nghỉ hưu: nhà có vườn, sát sông, sáng đánh pickleball 🌿\nThực tế: …cũng là Casamia luôn, chỉ khác là chưa nghỉ hưu 🙂"
+- (Đặt cọc) "Khách: Anh cọc luôn 50% cho chắc nha em.\nSale: Dạ luật cho tối đa 5% thôi anh ơi 🙂\nKhách: …Vậy em giữ hộ anh 45% còn lại 😌"
