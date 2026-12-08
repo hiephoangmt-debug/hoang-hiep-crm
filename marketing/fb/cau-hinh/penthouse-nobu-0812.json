@@ -1,0 +1,85 @@
+{
+ "tag": "DỰ ÁN · NOBU RESIDENCES ĐÀ NẴNG",
+ "title": "CASAMIA BALANCA",
+ "sub": "Ngay dưới nhà hàng Nobu, nhìn biển Mỹ Khê",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "2 căn",
+   "penthouse tầng 41"
+  ],
+  [
+   "~372 m²",
+   "mỗi căn"
+  ],
+  [
+   "6 căn",
+   "Sky Villa hồ bơi"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo tài liệu dự án · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Penthouse",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "NOBU ĐÀ NẴNG",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "đỉnh tháp ven biển",
+     "script"
+    ]
+   ],
+   "dx": 200
+  }
+ ]
+}
