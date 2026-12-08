@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.442**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.445**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.445 (giao diện 2.16.72)
+
+- Tự cập nhật: bước tự kiểm tra trang chủ sau khi chép code thử lại tối đa 4 lần (trước chỉ 1 lần) – tránh trả bản cũ vì lỗi 500 thoáng qua ngay sau khi làm mới bộ đệm PHP.
+- Gồm luôn nội dung 2.20.443 (lần đó web tự trả lại bản cũ).
 
 ## Có gì mới – 2.20.443 (giao diện 2.16.72)
 

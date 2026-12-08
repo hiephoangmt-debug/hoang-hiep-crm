@@ -306,11 +306,27 @@ function hh_su_apply_code( $items, $base, $version ) {
 		}
 	}
 	if ( $ok ) {
-		$home = wp_remote_get( add_query_arg( 'hh_su', time(), home_url( '/' ) ), array( 'timeout' => 30 ) );
-		$code = is_wp_error( $home ) ? 0 : (int) wp_remote_retrieve_response_code( $home );
-		if ( $code >= 500 || false !== stripos( (string) wp_remote_retrieve_body( $home ), 'critical error' ) ) {
+		// 08/12/2026: ngay sau opcache_reset, lượt mở trang chủ đầu tiên (chưa có bộ đệm) có thể lỗi 500 thoáng qua dù code
+		// không đổi gì → thử tối đa 4 lần, cách 15 giây; chỉ trả bản cũ khi lần nào cũng lỗi.
+		if ( function_exists( 'set_time_limit' ) ) {
+			@set_time_limit( 300 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
+		}
+		for ( $try = 0; $try < 4; $try++ ) {
+			if ( $try ) {
+				sleep( 15 );
+			}
+			$home = wp_remote_get( add_query_arg( 'hh_su', time() . '-' . $try, home_url( '/' ) ), array( 'timeout' => 45 ) );
+			$code = is_wp_error( $home ) ? 0 : (int) wp_remote_retrieve_response_code( $home );
+			$bad  = $code >= 500 || false !== stripos( (string) wp_remote_retrieve_body( $home ), 'critical error' );
+			if ( ! $bad ) {
+				break;
+			}
+		}
+		if ( $bad ) {
 			$ok  = false;
-			$why = 'trang chủ lỗi ' . $code;
+			$why = 'trang chủ lỗi ' . $code . ' sau 4 lần thử';
+		} elseif ( $try ) {
+			hh_su_log( 'Trang chủ lỗi thoáng qua sau khi chép code, lần thử ' . ( $try + 1 ) . ' đã chạy bình thường.' );
 		}
 	}
 	if ( ! $ok ) {
