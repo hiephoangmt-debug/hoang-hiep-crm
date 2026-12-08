@@ -867,9 +867,30 @@ function laSpam_(t) { return /spam|sai s[ốo]|nhầm s[ốo]|s[ốo] (ảo|rác
 /* Trả lượt vòng khách mới cho sale giữ khách k (khách FourS/Saphia nhánh 1). Trả về số vòng đã trả, '' nếu không trả */
 function traVongKhach_(k) {
   if (laKhac_(k) || Number(k.nhanh || 1) >= 2 || !k.nguoi_giu) return '';
+  var daBu = JSON.parse(P().getProperty('BU_DA_KHACH') || '[]'); if (daBu.indexOf(k.id) > -1) return '';
+  daBu.push(k.id); P().setProperty('BU_DA_KHACH', JSON.stringify(daBu));
   return traLuot_(k.nguoi_giu, k.ten_sale, k.id);
 }
-function dsBu_() { return JSON.parse(P().getProperty('BU_LUOT') || '[]'); }
+function dsBu_() {
+  var bu = JSON.parse(P().getProperty('BU_LUOT') || '[]'), ghi = String(cfg('BU_TEN') || '').trim();
+  /* Quản lý ghi tên sale vào ô BU_TEN (tab CauHinh), vd "Dương:K55": bot tự bù 1 khách cho sale đó rồi xoá ô */
+  if (ghi) {
+    var ds = rows_('Sale', T_SALE), daBu = JSON.parse(P().getProperty('BU_DA_KHACH') || '[]');
+    ghi.split(/[,;\n]+/).forEach(function (x) {
+      var m = x.trim().match(/^(.*?)(?:\s*[:\-]\s*(K\d+))?$/i), ten = (m ? m[1] : x).trim().toLowerCase(); if (!ten) return;
+      var sl = ds.filter(function (z) { return String(z.ten).toLowerCase() === ten; })[0] || ds.filter(function (z) { return String(z.ten).toLowerCase().indexOf(ten) > -1; })[0];
+      if (!sl) return;
+      if (m && m[2]) { var ma = m[2].toUpperCase(); if (daBu.indexOf(ma) > -1) return; daBu.push(ma); }
+      if (bu.indexOf(String(sl.chat_id)) < 0) bu.push(String(sl.chat_id));
+      log_('quản lý', 'bù lượt', m && m[2] ? m[2].toUpperCase() : '', sl.ten + ' · nhận khách mới kế tiếp');
+    });
+    P().setProperty('BU_LUOT', JSON.stringify(bu)); P().setProperty('BU_DA_KHACH', JSON.stringify(daBu));
+    var sh = tab_('CauHinh', ['khoa', 'gia_tri', 'ghi_chu']), v = sh.getRange(1, 1, sh.getLastRow(), 1).getValues();
+    for (var i = 0; i < v.length; i++) if (String(v[i][0]).trim() === 'BU_TEN') sh.getRange(i + 1, 2).setValue('');
+    CH_NHO_ = null;
+  }
+  return bu;
+}
 /* Trả lượt cho sale: còn trong vòng hiện tại thì bỏ khỏi danh sách đã nhận; vòng đã sang mới thì cho bù 1 khách kế tiếp */
 function traLuot_(chatId, ten, maKhach) {
   var vg = layVong_('VONG_MOI', salesDangLam_()), i = vg.da.indexOf(String(chatId));
