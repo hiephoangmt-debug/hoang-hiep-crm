@@ -115,6 +115,18 @@ def tone(freq, dur, vol):
     return [vol * math.sin(2 * math.pi * freq * i / FPS_AUDIO) * math.exp(-i / (FPS_AUDIO * dur / 5)) for i in range(n)]
 
 
+def cue_times(steps):
+    """Mốc giây mỗi tin nhắn xuất hiện (theo thứ tự tin), để ghép giọng đọc."""
+    out, t, in_draft = [], 0.0, False
+    for js, d, _ in steps:
+        if 'add("' in js and 'typing(true)' not in js:
+            out.append(round(t, 2)); in_draft = False
+        elif js.startswith('draft(') and not in_draft:
+            out.append(round(t, 2)); in_draft = True
+        t += d
+    return out
+
+
 def build(v, outdir):
     vid, msgs = v[0], v[4]
     work = os.path.join(outdir, vid + '_f')
@@ -145,6 +157,7 @@ def build(v, outdir):
                 steps.append((f'draft({json.dumps(t[:len(t)*j//4])})', 0.45 if j < 4 else 2.4, None))
     steps.append(('', 0.8, None))
     steps.append(('ending()', 3.2, 'in'))
+    cues = cue_times(steps)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();"
           "const p=await b.newPage({viewport:{width:1080,height:1920}});"
           f"await p.goto('file://{htmlp}',{{waitUntil:'networkidle'}});await p.waitForTimeout(400);"
@@ -177,6 +190,22 @@ def build(v, outdir):
     with wave.open(wav, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(FPS_AUDIO)
         w.writeframes(b''.join(struct.pack('<h', int(max(-1, min(1, a)) * 32000)) for a in audio))
+    vdir = os.path.join(HERE, 'voice', vid)
+    if os.path.isdir(vdir):
+        files = sorted(f for f in os.listdir(vdir) if f[:2].isdigit())
+        if files:
+            ins, fl = ['-i', wav], ['[0]volume=0.5[a0]']
+            for j, f in enumerate(files, 1):
+                n = int(f[:2]) - 1
+                if n < len(cues):
+                    ins += ['-i', os.path.join(vdir, f)]
+                    ms = int(cues[n] * 1000)
+                    fl.append(f'[{j}]adelay={ms}|{ms},volume=1.6[a{j}]')
+            k = len(fl)
+            fl.append(''.join(f'[a{j}]' for j in range(k)) + f'amix=inputs={k}:duration=first:normalize=0[m]')
+            mixed = os.path.join(work, 'mix.wav')
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', *ins, '-filter_complex', ';'.join(fl), '-map', '[m]', mixed], check=True)
+            wav = mixed
     out = os.path.join(outdir, vid + '.mp4')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', wav,
                     '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '23', '-preset', 'medium',
