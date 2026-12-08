@@ -1,0 +1,85 @@
+{
+ "tag": "SỐNG VEN BIỂN · SUN SAPHIA RESIDENCE",
+ "title": "CASAMIA BALANCA",
+ "sub": "Hoa và đèn dọc Võ Nguyên Giáp đầu năm 2027",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "21",
+   "mô hình hoa, đèn"
+  ],
+  [
+   "16,1 tỷ",
+   "ngân sách TP"
+  ],
+  [
+   "1–4/2027",
+   "trưng bày"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Nguồn: Báo Văn hóa, DanangStay · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Đường hoa biển gần",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "mùa xuân bên biển",
+     "script"
+    ]
+   ],
+   "dx": 170
+  }
+ ]
+}
