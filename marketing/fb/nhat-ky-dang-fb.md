@@ -357,7 +357,7 @@
 | 08/12/2026 | Casamia (blogId 8074284) | 19:30 | Pháp lý sổ hồng Casamia – đất ở đô thị, hạn ghi trên sổ CĐT 2069 – thẻ nền xanh (gia đình trước nhà) + 3 ảnh (phòng khách sum họp, bếp bàn ăn, pickleball) | /biet-thu-compound-hoi-an-casamia-balanca/ |
 | 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Pháp lý sổ hồng Casamia – bản ngắn, 1 ảnh | /biet-thu-compound-hoi-an-casamia-balanca/ |
 | 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Pháp lý sổ hồng Casamia – BỘ 3 ẢNH | /biet-thu-compound-hoi-an-casamia-balanca/ |
-| CHỜ | Sun | 09/12 | (bài web 07/12 18:30) Kinh phí bảo trì Sun Saphia – LƯU Ý: bài viết theo Luật Nhà ở/chung cư 2%, dự án đất TMDV, cần anh Hiệp duyệt pháp lý trước khi đăng | kinh-phi-bao-tri-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 09:00 (ƯU TIÊN SỐ 1) | (bài web 07/12 18:30) Kinh phí bảo trì Sun Saphia – ANH HIỆP ĐÃ DUYỆT 08/12 "duyệt bài kinh phí bảo trì, đăng được"; vẫn kèm lưu ý pháp lý đất TMDV; không áp quy tắc BỎ QUA quá 3 ngày | kinh-phi-bao-tri-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 09/12 | (bài web 08/12 11:30) Đặt cọc mua Sun Saphia (07:20 web chưa lên – 404) | dat-coc-mua-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 09/12 | (bài web 08/12 14:00) Penthouse Sun Ponte (07:20 web chưa lên – 404) | penthouse-sun-ponte-residence (chờ) |
 | CHỜ | Sun | 09/12 | (bài web 08/12 16:30) Lễ hội Quán Thế Âm gần Sun Saphia | le-hoi-quan-the-am-gan-sun-saphia-residence (chờ) |
