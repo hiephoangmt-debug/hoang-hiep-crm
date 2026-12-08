@@ -611,7 +611,7 @@ HTML
 <p>Quy từ giá căn 1PN tham khảo (6,63 – 9,06 tỷ cho 62,5 – 71,1 m²), đơn giá khoảng <strong>106 – 127 triệu/m²</strong> (Hoàng Hiệp tự tính), thấp hơn mức 145 – 205 triệu/m² một số nguồn nêu. Chênh lệch có thể do tầng, hướng view, cách tính diện tích (thông thủy hay tim tường) và giá đã gồm VAT hay chưa. Vì vậy anh chị nên so sánh theo <strong>tổng tiền từng căn</strong> trên phiếu tính giá, không chỉ theo đơn giá/m².</p>
 <h2>Ngoài giá Nobu Residences bao nhiêu, cần kiểm tra gì</h2>
 <ol>
-<li><strong>Thời hạn sở hữu:</strong> các nguồn chưa thống nhất. Một số ghi sở hữu lâu dài cho người Việt và 50 năm cho người nước ngoài; nguồn khác ghi thời hạn đến năm 2060 theo đất thương mại dịch vụ. Anh chị cần đối chiếu hợp đồng mua bán.</li>
+<li><strong>Thời hạn sở hữu:</strong> đất thương mại dịch vụ, thời hạn đến 31/12/2060 – căn hộ sở hữu có thời hạn, không phải lâu dài.</li>
 <li><strong>Chương trình cho thuê:</strong> căn hộ có thể tham gia chương trình cho thuê do Nobu Hospitality vận hành. Mức lợi nhuận một số nơi nêu (khoảng 6%/năm) cần kiểm tra điều kiện cụ thể trong hợp đồng.</li>
 <li><strong>Phí quản lý, phí thương hiệu</strong> hằng tháng của căn hộ hàng hiệu thường cao hơn căn hộ thường. Hỏi rõ trước khi ký.</li>
 <li><strong>Tiến độ:</strong> tháng 10/2026 kết cấu đã đến tầng 22, bàn giao dự kiến năm 2027 (xem <a href="/tien-do-nobu-residences-da-nang/">tiến độ Nobu Đà Nẵng</a>).</li>
@@ -648,7 +648,7 @@ HTML
 			'faq'       => array(
 				array( 'Giá Nobu Residences bao nhiêu theo tham khảo mới nhất?', 'Căn 1PN 62,5 – 71,1 m² tham khảo khoảng 6,63 – 9,06 tỷ; đơn giá một số nguồn nêu khoảng 145 – 205 triệu/m² tùy tầng và hướng view. Đây là giá tổng hợp từ nhiều nguồn, chưa phải bảng giá chính thức.' ),
 				array( 'Nobu Đà Nẵng có bao nhiêu căn hộ?', '264 căn hộ du lịch hàng hiệu, cùng khách sạn Nobu khoảng 200 phòng (gồm 18 suite), trong tháp 43 tầng.' ),
-				array( 'Nobu Residences Đà Nẵng sở hữu bao lâu?', 'Các nguồn chưa thống nhất: có nguồn ghi sở hữu lâu dài cho người Việt và 50 năm cho người nước ngoài, nguồn khác ghi đến năm 2060 theo đất thương mại dịch vụ. Người mua nên đối chiếu hợp đồng mua bán.' ),
+				array( 'Nobu Residences Đà Nẵng sở hữu bao lâu?', 'Đến 31/12/2060 – dự án trên đất thương mại dịch vụ nên căn hộ sở hữu có thời hạn, không phải lâu dài.' ),
 				array( 'Giá Nobu Residences bao nhiêu một m²?', 'Một số nguồn nêu khoảng 145 – 205 triệu/m²; quy từ giá căn 1PN tham khảo thì khoảng 106 – 127 triệu/m² (Hoàng Hiệp tự tính). Chênh lệch do tầng, view và cách tính diện tích.' ),
 				array( 'Giá Nobu Residences bao nhiêu với Sky Villa, penthouse?', 'Chưa có giá công khai cho 6 căn Sky Villa (khoảng 254 – 288 m²) và 2 căn penthouse (khoảng 372 m²). Anh chị liên hệ Hoàng Hiệp để nhận thông tin từng căn.' ),
 			),

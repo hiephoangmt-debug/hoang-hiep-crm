@@ -165,7 +165,7 @@ HTML
 <p>Biết Nobu Đà Nẵng của ai mới là bước đầu; người mua còn cần đối chiếu hồ sơ:</p>
 <ol>
 <li><strong>Tên pháp nhân ký hợp đồng:</strong> đối chiếu tên chủ đầu tư trên hợp đồng mua bán và giấy phép xây dựng.</li>
-<li><strong>Thời hạn sở hữu:</strong> các nguồn chưa thống nhất (lâu dài cho người Việt hay đến 2060 theo đất thương mại dịch vụ).</li>
+<li><strong>Thời hạn sở hữu:</strong> đất thương mại dịch vụ, thời hạn đến 31/12/2060.</li>
 <li><strong>Hợp đồng vận hành với Nobu Hospitality:</strong> phí dịch vụ, chương trình cho thuê.</li>
 </ol>
 <p>Xem thêm: <a href="/gia-nobu-residences-da-nang-bao-nhieu/">giá Nobu Đà Nẵng</a>, <a href="/can-ho-hang-hieu-la-gi-nobu-residences/">căn hộ hàng hiệu là gì</a>.</p>

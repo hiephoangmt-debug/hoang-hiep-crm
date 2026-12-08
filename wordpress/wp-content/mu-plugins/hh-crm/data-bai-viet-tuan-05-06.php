@@ -677,7 +677,7 @@ HTML
 
 <h2>Căn hộ dịch vụ, căn hộ khách sạn 50 năm là gì?</h2>
 <p>Nhóm này thường xây trên đất thương mại dịch vụ, thời hạn sử dụng theo dự án, phổ biến 50 năm. Luật Đất đai 2024 và các văn bản hướng dẫn đã tạo cơ sở cấp giấy chứng nhận cho căn hộ du lịch, nhưng thời hạn vẫn theo thời hạn sử dụng đất.</p>
-<p>Ví dụ: <a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> là căn hộ khách sạn thời hạn 50 năm theo thời hạn đất dự án; <a href="/du-an/hoiana-residences/">Hoiana Residences</a> là căn hộ khách sạn trong quần thể Hoiana. Với <a href="/du-an/nobu-da-nang/">Nobu Residences</a>, các nguồn chưa thống nhất về thời hạn, cần đối chiếu hợp đồng.</p>
+<p>Ví dụ: <a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> là căn hộ khách sạn thời hạn 50 năm theo thời hạn đất dự án; <a href="/du-an/hoiana-residences/">Hoiana Residences</a> là căn hộ khách sạn trong quần thể Hoiana. <a href="/du-an/nobu-da-nang/">Nobu Residences</a> là đất thương mại dịch vụ, thời hạn đến 31/12/2060.</p>
 
 <h2>Sở hữu lâu dài hay 50 năm: bảng so sánh</h2>
 <table>

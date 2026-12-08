@@ -28,8 +28,8 @@ function hh_dataset_du_an_moi_c( $projects ) {
 			'hh_p_units'        => '264 căn hộ hàng hiệu và 186 phòng khách sạn',
 			'hh_p_unit_area'    => 'Khoảng 42 – 372 m² (studio đến penthouse)',
 			'hh_p_price_m2'     => 'Khoảng 145 – 205 triệu/m² tùy tầng, view (tham khảo; một số nguồn ghi 150 – 250 triệu/m²)',
-			'hh_p_legal'        => 'Đất thương mại dịch vụ, thời hạn đến năm 2060 (theo một số nguồn phân phối)',
-			'hh_p_ownership'    => 'Các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho người Việt Nam và 50 năm cho người nước ngoài, nguồn khác ghi thời hạn đến 2060 theo đất thương mại dịch vụ – cần đối chiếu hợp đồng mua bán',
+			'hh_p_legal'        => 'Đất thương mại dịch vụ, thời hạn đến 31/12/2060',
+			'hh_p_ownership'    => 'Sở hữu có thời hạn đến 31/12/2060 (đất thương mại dịch vụ), không phải sở hữu lâu dài',
 			'hh_p_start'        => 'Quý 2/2024',
 			'hh_p_handover'     => 'Dự kiến năm 2027 (các nguồn ghi Quý 1 – Quý 3/2027)',
 			'hh_p_handover_std' => 'Hoàn thiện nội thất theo tiêu chuẩn Nobu, phong cách Japandi',
@@ -59,7 +59,7 @@ function hh_dataset_du_an_moi_c( $projects ) {
 <h2>Thương hiệu vận hành</h2>
 <p>Nobu Hospitality vận hành khách sạn, nhà hàng Nobu (tầng 42) và dịch vụ cho cư dân. Tầng 18 có hồ bơi vô cực nước ấm. Thiết kế lấy cảm hứng từ quạt giấy Nhật Bản, nội thất phong cách Japandi.</p>
 <h2>Pháp lý &amp; tiến độ</h2>
-<p>Dự án khởi công Quý 2/2024, Newtecons là nhà thầu thi công; tháng 5/2026 công trình đã thi công tới tầng 8 – 9. Bàn giao dự kiến năm 2027. Về thời hạn sở hữu, các nguồn chưa thống nhất (sở hữu lâu dài cho người Việt hoặc đến năm 2060 theo đất thương mại dịch vụ), người mua nên đối chiếu hợp đồng.</p>
+<p>Dự án khởi công Quý 2/2024, Newtecons là nhà thầu thi công; tháng 5/2026 công trình đã thi công tới tầng 8 – 9. Bàn giao dự kiến năm 2027. Dự án nằm trên đất thương mại dịch vụ, thời hạn đến 31/12/2060 – căn hộ sở hữu có thời hạn, không phải lâu dài.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận bảng giá, mặt bằng căn hộ và chính sách bán hàng mới nhất của Nobu Đà Nẵng.</p>',
 		'sources' => array(
 			'https://vnexpress.net/vcre-cung-nobu-hospitality-kien-tao-bieu-tuong-phong-cach-song-tai-da-nang-4598075.html',

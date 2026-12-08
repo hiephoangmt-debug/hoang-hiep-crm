@@ -287,7 +287,7 @@ HTML
 </table>
 <h2>Cần hỏi gì trước khi mua</h2>
 <ol>
-<li><strong>Thời hạn sở hữu:</strong> với Nobu, các nguồn chưa thống nhất (lâu dài cho người Việt hay đến 2060 theo đất thương mại dịch vụ) – đối chiếu hợp đồng.</li>
+<li><strong>Thời hạn sở hữu:</strong> Nobu là đất thương mại dịch vụ, thời hạn đến 31/12/2060 (không phải sở hữu lâu dài).</li>
 <li><strong>Phí dịch vụ, phí thương hiệu</strong> mỗi tháng và cách tăng theo năm.</li>
 <li><strong>Chương trình cho thuê:</strong> tỷ lệ chia doanh thu, số đêm chủ nhà được ở, mức lợi nhuận một số nơi nêu (khoảng 6%/năm) có điều kiện gì.</li>
 <li><strong>Thời hạn hợp đồng thương hiệu</strong> và điều gì xảy ra khi hết hạn.</li>

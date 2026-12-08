@@ -712,7 +712,7 @@ HTML
 
 <h2>Tiến độ và pháp lý</h2>
 <p>Dự án khởi công Quý 2/2024. Theo cập nhật của chủ đầu tư tháng 5/2026, công trình đã đổ bê tông sàn tầng 8 và lắp hệ leo tầng 9. Về thời điểm hoàn thành, các nguồn ghi từ cuối năm 2026 đến năm 2027 – nên đối chiếu tiến độ thực tế khi xem dự án.</p>
-<p>Về thời hạn sở hữu, các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho người Việt Nam và 50 năm cho người nước ngoài, nguồn khác ghi thời hạn đến năm 2060 theo đất thương mại dịch vụ. Người mua cần đọc kỹ hợp đồng mua bán trước khi ký.</p>
+<p>Về thời hạn sở hữu: dự án nằm trên đất thương mại dịch vụ, thời hạn đến 31/12/2060 – căn hộ sở hữu có thời hạn, không phải sở hữu lâu dài. Người mua nên đọc kỹ hợp đồng mua bán trước khi ký.</p>
 
 <h2>Có nên mua căn hộ hàng hiệu Nobu để cho thuê?</h2>
 <p>Căn hộ hàng hiệu Nobu có thể tham gia chương trình cho thuê do Nobu Hospitality vận hành. Một số nguồn phân phối nêu mức cam kết lợi nhuận khoảng 6%/năm, nhưng điều kiện cụ thể phải kiểm tra theo hợp đồng.</p>
@@ -739,12 +739,12 @@ HTML
 				'Căn hộ hàng hiệu Nobu: dự án Nobu Residences đầu tiên tại Đông Nam Á, do VCRE phát triển',
 				'Tháp 43 tầng: 264 căn hộ du lịch, khách sạn khoảng 200 phòng, 6 Sky Villa, 2 penthouse',
 				'Giá tham khảo khoảng 145 – 205 triệu/m², căn 1PN khoảng 6,6 – 9,1 tỷ',
-				'Thời hạn sở hữu căn hộ hàng hiệu Nobu các nguồn chưa thống nhất – cần đối chiếu hợp đồng',
+				'Căn hộ hàng hiệu Nobu trên đất thương mại dịch vụ, thời hạn đến 31/12/2060',
 			),
 			'faq'       => array(
 				array( 'Nobu Đà Nẵng ở đâu?', 'Số 01 Võ Văn Kiệt, góc Võ Nguyên Giáp, Sơn Trà, mặt tiền biển Mỹ Khê.' ),
 				array( 'Giá căn hộ hàng hiệu Nobu Đà Nẵng bao nhiêu?', 'Tham khảo khoảng 145 – 205 triệu/m²; căn 1PN khoảng 6,63 – 9,06 tỷ. Các căn lớn, Sky Villa, penthouse liên hệ.' ),
-				array( 'Nobu Đà Nẵng sở hữu bao lâu?', 'Các nguồn chưa thống nhất: có nguồn ghi sở hữu lâu dài cho người Việt, nguồn khác ghi đến năm 2060 theo đất thương mại dịch vụ. Cần đọc hợp đồng mua bán.' ),
+				array( 'Nobu Đà Nẵng sở hữu bao lâu?', 'Đến 31/12/2060 – dự án trên đất thương mại dịch vụ nên căn hộ sở hữu có thời hạn, không phải lâu dài.' ),
 				array( 'Khi nào Nobu Đà Nẵng hoàn thành?', 'Tháng 5/2026 công trình thi công tới tầng 8 – 9; các nguồn ghi hoàn thành từ cuối 2026 đến năm 2027.' ),
 					array( 'Căn hộ hàng hiệu Nobu có được tự ở không?', 'Cần đối chiếu hợp đồng: hỏi rõ quyền tự ở, việc có bắt buộc tham gia chương trình cho thuê của nhà vận hành hay không, phí dịch vụ và tỷ lệ chia doanh thu.' ),
 					array( 'Căn hộ hàng hiệu Nobu Đà Nẵng có bao nhiêu căn?', 'Tháp 43 tầng có 264 căn hộ du lịch hàng hiệu, gồm 6 Sky Villa có hồ bơi riêng và 2 penthouse, bên cạnh khách sạn Nobu khoảng 200 phòng.' ),

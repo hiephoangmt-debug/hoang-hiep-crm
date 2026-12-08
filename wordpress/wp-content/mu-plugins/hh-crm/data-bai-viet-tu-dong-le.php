@@ -954,7 +954,7 @@ HTML
 		'keywords_extra' => array( 'Nobu Residences Da Nang', 'Nobu Da Nang', 'branded residences Da Nang', 'My Khe Beach apartments', 'luxury condos Da Nang' ),
 		'project'  => 'nobu-da-nang',
 		'schedule' => '2026-11-14 19:00',
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 3, // 15/11: chuẩn SEO 100/100; 08/12: thời hạn đến 31/12/2060.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Nobu Đà Nẵng', 'English', 'Căn hộ hạng sang' ),
 		'image'    => 'plugin:img/tin-tuc/nobu-residences-da-nang-buyers-guide.jpg',
@@ -1011,7 +1011,7 @@ HTML
 <p>Construction started in Q2 2024. The transfer slab was completed in early 2026, and by October 2026 the structure had reached level 22, with glass façade installation under way on levels 7 – 13 and mechanical, electrical and fire-protection works progressing to level 17. On that trajectory the developer continues to guide for completion in 2027. Monthly site photographs are published on the project page.</p>
 
 <h2>Ownership and the rental programme</h2>
-<p>This is the part of any Nobu Residences Da Nang guide that requires the most care. Published sources describe long-term ownership for Vietnamese buyers and a 50-year term for foreign buyers, while other sources refer to a land-use term running to 2060 on commercial–service land. Both cannot be read as a guarantee for every residence. Before you reserve, ask for written confirmation of:</p>
+<p>This is the part of any Nobu Residences Da Nang guide that requires the most care. The project sits on commercial–service land with a land-use term running to 31 December 2060, so residences are owned for a fixed term, not freehold. Before you reserve, ask for written confirmation of:</p>
 <ol>
 <li>your eligibility to buy as a foreign individual or company, and the ownership certificate you will receive;</li>
 <li>the ownership term that applies to your specific residence;</li>
@@ -3622,6 +3622,7 @@ HTML
 		'keywords_extra' => array( 'Sky Villa Nobu Đà Nẵng', 'căn hộ hàng hiệu ven biển Mỹ Khê', 'Nobu Đà Nẵng' ),
 		'project'  => 'nobu-da-nang',
 		'schedule' => '2026-12-08 09:30',
+		'rev'      => 2, // 08/12: thời hạn đến 31/12/2060.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Nobu Đà Nẵng', 'Penthouse', 'Căn hộ hàng hiệu' ),
 		'image'    => 'plugin:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg',
@@ -3662,7 +3663,7 @@ HTML
 <p>Chủ đầu tư chưa công bố giá penthouse công khai. Mặt bằng đơn giá căn hộ tham khảo khoảng 145 – 205 triệu/m² tùy tầng và hướng (một số nguồn ghi 150 – 250 triệu/m²); căn 1PN tham khảo khoảng 6,63 – 9,06 tỷ. Giá penthouse Nobu Residences Đà Nẵng: liên hệ để nhận theo từng căn. Bảng tổng hợp các loại căn xem bài <a href="/gia-nobu-residences-da-nang-bao-nhieu/">giá Nobu Residences Đà Nẵng</a>.</p>
 <h2>Pháp lý và tiến độ cần hỏi kỹ</h2>
 <ul>
-<li><strong>Thời hạn sở hữu:</strong> các nguồn chưa thống nhất – có nguồn ghi sở hữu lâu dài cho người Việt Nam, nguồn khác ghi đất thương mại dịch vụ đến năm 2060. Cần đối chiếu hợp đồng mua bán.</li>
+<li><strong>Thời hạn sở hữu:</strong> đất thương mại dịch vụ, thời hạn đến 31/12/2060 – sở hữu có thời hạn, không phải lâu dài.</li>
 <li><strong>Tiến độ:</strong> khởi công quý 2/2024; tháng 5/2026 đổ bê tông sàn tầng 8; dự kiến hoàn thiện, bàn giao năm 2027.</li>
 <li><strong>Cho thuê:</strong> căn hộ có thể tham gia chương trình cho thuê do Nobu Hospitality vận hành; điều kiện cụ thể theo hợp đồng.</li>
 </ul>
@@ -3679,7 +3680,7 @@ HTML
 				'Penthouse Nobu Residences Đà Nẵng: 2 căn khoảng 372 m² trên tầng 41',
 				'Tầng 38 – 40 có 6 Sky Villa hồ bơi riêng khoảng 254 – 288 m²',
 				'Đơn giá căn hộ tham khảo 145 – 205 triệu/m²; giá penthouse liên hệ',
-				'Khởi công quý 2/2024, dự kiến bàn giao năm 2027; thời hạn sở hữu cần đối chiếu hợp đồng',
+				'Khởi công quý 2/2024, dự kiến bàn giao năm 2027; đất thương mại dịch vụ, thời hạn đến 31/12/2060',
 			),
 			'faq'       => array(
 				array( 'Penthouse Nobu Residences Đà Nẵng có bao nhiêu căn?', 'Có 2 căn penthouse khoảng 372 m² trên tầng 41; bên dưới tầng 38 – 40 có 6 căn Sky Villa có hồ bơi riêng.' ),

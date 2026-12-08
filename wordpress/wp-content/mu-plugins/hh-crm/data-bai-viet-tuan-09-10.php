@@ -575,7 +575,7 @@ HTML
 
 <h2>Rủi ro cần lưu ý khi mua bất động sản Sơn Trà</h2>
 <p>Nguồn cung căn hộ ven sông Hàn trong 2026 – 2028 khá lớn, đặc biệt các dự án quy mô hàng nghìn căn như Capital Square, Sun Symphony. Khi nhiều căn bàn giao cùng lúc, giá thuê có thể bị cạnh tranh, nên khách đầu tư cần tính dòng tiền thận trọng.</p>
-<p>Với căn hộ khách sạn mặt biển, cần đọc kỹ thời hạn sở hữu: Wyndham Soleil là căn hộ khách sạn 50 năm; thông tin sở hữu của Nobu giữa các nguồn chưa thống nhất. Đây là yếu tố ảnh hưởng trực tiếp đến khả năng vay vốn và bán lại.</p>
+<p>Với căn hộ khách sạn mặt biển, cần đọc kỹ thời hạn sở hữu: Wyndham Soleil là căn hộ khách sạn 50 năm; Nobu Residences là đất thương mại dịch vụ, thời hạn đến 31/12/2060. Đây là yếu tố ảnh hưởng trực tiếp đến khả năng vay vốn và bán lại.</p>
 
 <h2>Nên mua bất động sản Sơn Trà loại nào?</h2>
 <p>Khách ở thật nên xem căn hộ ven sông Hàn sở hữu lâu dài, đã hoặc sắp bàn giao. Khách đầu tư cho thuê ngắn ngày nên cân nhắc căn gần biển Mỹ Khê. Khách vốn lớn có thể xem đất hoặc khách sạn trên các trục biển, chấp nhận thanh khoản chậm hơn.</p>

@@ -342,7 +342,7 @@ HTML
 		'image_alt' => 'Cầu Rồng và The Legend Đà Nẵng, phía xa là biển Mỹ Khê (phối cảnh)',
 		'content'  => <<<HTML
 <div class="hh-answer">
-<p><strong>Nobu hay The Legend?</strong> <strong>Nobu Residences</strong> là căn hộ hàng hiệu mặt biển Mỹ Khê, thương hiệu Nobu vận hành, chỉ 264 căn, căn 1PN tham khảo khoảng 6,63 – 9,06 tỷ, bàn giao dự kiến 2027; thời hạn sở hữu các nguồn chưa thống nhất. <strong>The Legend</strong> là căn hộ <strong>sở hữu lâu dài</strong> ngay chân cầu Rồng, 800 căn, căn 1PN khoảng 7,65 – 9,59 tỷ, bàn giao dự kiến 31/3/2028. Mua để ở, để lại con cháu nghiêng về The Legend; mua căn hàng hiệu nghỉ dưỡng, cho thuê qua vận hành nghiêng về Nobu.</p>
+<p><strong>Nobu hay The Legend?</strong> <strong>Nobu Residences</strong> là căn hộ hàng hiệu mặt biển Mỹ Khê, thương hiệu Nobu vận hành, chỉ 264 căn, căn 1PN tham khảo khoảng 6,63 – 9,06 tỷ, bàn giao dự kiến 2027; đất thương mại dịch vụ, thời hạn đến 31/12/2060. <strong>The Legend</strong> là căn hộ <strong>sở hữu lâu dài</strong> ngay chân cầu Rồng, 800 căn, căn 1PN khoảng 7,65 – 9,59 tỷ, bàn giao dự kiến 31/3/2028. Mua để ở, để lại con cháu nghiêng về The Legend; mua căn hàng hiệu nghỉ dưỡng, cho thuê qua vận hành nghiêng về Nobu.</p>
 {$sign}
 </div>
 <p>Ở phân khúc căn hộ cao cấp Đà Nẵng, hai dự án được so nhiều nhất là <a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a> và <a href="/du-an/the-legend-da-nang/">The Legend Đà Nẵng</a>. Cùng ở Sơn Trà, cách nhau không xa, nhưng khác nhau về pháp lý, thương hiệu và cách khai thác. Bài này trả lời câu hỏi Nobu hay The Legend theo từng tiêu chí.</p>
@@ -419,10 +419,10 @@ HTML
 				'Ở lâu dài chọn The Legend; nghỉ dưỡng, cho thuê qua vận hành chọn Nobu',
 			),
 			'faq'       => array(
-				array( 'Nobu hay The Legend sở hữu lâu dài?', 'The Legend là căn hộ sở hữu lâu dài. Với Nobu, các nguồn chưa thống nhất (lâu dài cho người Việt hoặc đến 2060 theo đất thương mại dịch vụ) – cần đối chiếu hợp đồng.' ),
+				array( 'Nobu hay The Legend sở hữu lâu dài?', 'The Legend là căn hộ sở hữu lâu dài. Nobu là đất thương mại dịch vụ, thời hạn đến 31/12/2060 – không phải sở hữu lâu dài.' ),
 				array( 'Căn 1PN Nobu và The Legend giá bao nhiêu?', 'Nobu 1PN 62,5 – 71,1 m² khoảng 6,63 – 9,06 tỷ (tham khảo); The Legend 1PN 54,4 – 60,3 m² khoảng 7,65 – 9,59 tỷ (giỏ hàng, gồm VAT và phí bảo trì).' ),
 				array( 'Dự án nào bàn giao sớm hơn?', 'Nobu dự kiến năm 2027; The Legend dự kiến 31/3/2028.' ),
-				array( 'Nobu hay The Legend hợp để ở lâu dài hơn?', 'The Legend, vì là căn hộ sở hữu lâu dài ngay chân cầu Rồng, bàn giao hoàn thiện cao cấp. Với Nobu, thời hạn sở hữu các nguồn chưa thống nhất – cần đối chiếu hợp đồng.' ),
+				array( 'Nobu hay The Legend hợp để ở lâu dài hơn?', 'The Legend, vì là căn hộ sở hữu lâu dài ngay chân cầu Rồng, bàn giao hoàn thiện cao cấp. Nobu có thời hạn đến 31/12/2060 (đất thương mại dịch vụ).' ),
 				array( 'Nobu hay The Legend hợp cho thuê hơn?', 'Nếu muốn giao đơn vị vận hành khai thác, Nobu có chương trình cho thuê do Nobu Hospitality vận hành (điều kiện theo hợp đồng). Nếu tự cho thuê dài hạn, The Legend có lợi thế vị trí trung tâm và sở hữu lâu dài.' ),
 			),
 		),
