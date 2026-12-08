@@ -1,0 +1,20 @@
+{
+  "etiquette":  { "cat": "culture", "image": "temple",        "order": 6 },
+  "hoian":      { "cat": "culture", "image": "lanterns",      "order": 15 },
+  "marble":     { "cat": "culture", "image": "buddha_sea",    "order": 9 },
+  "festivals":  { "cat": "culture", "image": "fireworks",     "order": 4 },
+  "food":       { "cat": "food",    "image": "miquang",       "order": 14 },
+  "coffee":     { "cat": "food",    "image": "coffee",        "order": 7 },
+  "nightlife":  { "cat": "food",    "image": "streetfood",    "order": 3 },
+  "places":     { "cat": "places",  "image": "golden_aerial", "order": 16 },
+  "banahills":  { "cat": "places",  "image": "golden_clouds", "order": 10 },
+  "sontra":     { "cat": "places",  "image": "sontra",        "order": 8 },
+  "beaches":    { "cat": "places",  "image": "mykhe",         "order": 11 },
+  "hue":        { "cat": "places",  "image": "dragon_day",    "order": 2 },
+  "wheretostay":{ "cat": "plan",    "image": "dragon_dawn",   "order": 17 },
+  "practical":  { "cat": "plan",    "image": "market_hat",    "order": 13 },
+  "itinerary":  { "cat": "plan",    "image": "basket",        "order": 12 },
+  "weather":    { "cat": "plan",    "image": "sontra_bay",    "order": 5 },
+  "costs":      { "cat": "plan",    "image": "market",        "order": 1 },
+  "family":     { "cat": "plan",    "image": "hoian_river",   "order": 0 }
+}

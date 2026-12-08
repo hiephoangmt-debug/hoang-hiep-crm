@@ -1,0 +1,790 @@
+{
+ "ui": {
+  "seo_home_title": "DanangStay — Le guide de Da Nang & Hoi An écrit par des habitants, et une conciergerie hôtelière",
+  "seo_home_desc": "Guide local de Da Nang et Hoi An : culture, gastronomie, plages, Ba Na Hills, itinéraires, météo et visas — puis une conciergerie gratuite qui sélectionne votre hôtel.",
+  "at_a_glance": "En bref",
+  "faq_title": "Les questions des voyageurs",
+  "updated": "Mis à jour",
+  "by_editors": "Par la rédaction de DanangStay — des gens qui vivent à Da Nang",
+  "on_this_page": "Sur cette page",
+  "map_kicker": "La géographie des lieux",
+  "map_title": "Tout est <em>plus proche qu’on ne le croit</em>",
+  "map_sub": "Da Nang se niche dans une courbe du littoral, entre le col de Hai Van et Hoi An. Temps de trajet en voiture depuis le centre-ville.",
+  "map_centre": "Centre-ville",
+  "map_sea": "Mer de l’Est",
+  "map_river": "Rivière Han",
+  "pl_haivan": "Col de Hai Van",
+  "pl_bana": "Ba Na Hills",
+  "pl_sontra": "Péninsule de Son Tra",
+  "pl_airport": "Aéroport",
+  "pl_mykhe": "Plage de My Khe",
+  "pl_marble": "Montagnes de Marbre",
+  "pl_hoian": "Hoi An",
+  "pl_hue": "Vers Hué",
+  "min": "min",
+  "hr": "h",
+  "areas_kicker": "Où séjourner",
+  "areas_title": "Choisissez votre <em>quartier</em>",
+  "areas_more": "Comparer tous les quartiers",
+  "area_beach": "My Khe & An Thuong",
+  "area_beach_d": "Le sable à votre porte, cafés et fruits de mer à chaque coin de rue. Le meilleur compromis.",
+  "area_river": "Rivière Han & centre",
+  "area_river_d": "Lumières de la ville, marchés et pont du Dragon. Excellent rapport qualité-prix, à 10 minutes de la mer.",
+  "area_sontra": "Son Tra",
+  "area_sontra_d": "Des resorts cachés entre jungle et mer. Un luxe paisible, idéal avec une voiture.",
+  "area_hoian": "Hoi An",
+  "area_hoian_d": "Lanternes, rizières et villas au bord de l’eau. Lent et romantique.",
+  "how_kicker": "Comment ça marche",
+  "how_title": "Du rêve à <em>l’arrivée à l’hôtel</em>",
+  "how_1": "Lisez nos guides et choisissez ce qui vous plaît.",
+  "how_2": "Indiquez-nous vos dates, votre budget et votre style — dans votre langue.",
+  "how_3": "Recevez 2 à 3 adresses choisies avec soin et commentées en toute franchise, généralement en quelques heures.",
+  "how_4": "Réservez en direct à notre tarif. Nous restons joignables pendant tout votre séjour.",
+  "fact_time": "Durée",
+  "fact_best": "Meilleur moment",
+  "fact_cost": "Budget",
+  "fact_from": "Depuis le centre",
+  "fact_wear": "Tenue",
+  "fact_good": "Idéal pour"
+ },
+ "articles": {
+  "etiquette": {
+   "summary": [
+    "Couvrez épaules et genoux dans les pagodes ; retirez vos chaussures à l’intérieur.",
+    "Donnez et recevez des deux mains ; faites signe d’approcher paume vers le bas.",
+    "Marchandez avec douceur, et seulement sur les marchés ; le pourboire est facultatif mais apprécié.",
+    "Pendant le Têt (Nouvel An lunaire), beaucoup d’adresses familiales ferment — réservez tôt."
+   ],
+   "facts": [
+    [
+     "shirt",
+     "fact_wear",
+     "Un foulard léger pour les temples"
+    ],
+    [
+     "chat",
+     "fact_good",
+     "Xin chào · Cảm ơn"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Pourboire de 20 000 à 50 000 VND (facultatif)"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Faut-il laisser un pourboire à Da Nang ?",
+     "a": "Le pourboire n’est pas attendu au Vietnam, mais il est apprécié. Arrondir ou laisser 20 000 à 50 000 VND à un bon chauffeur, un guide ou un thérapeute de spa est une délicate attention."
+    },
+    {
+     "q": "Comment s’habiller pour visiter les pagodes de Da Nang ?",
+     "a": "Couvrez épaules et genoux, et retirez vos chaussures avant d’entrer dans les salles de prière. Un foulard léger ou un paréo dans votre sac suffit."
+    },
+    {
+     "q": "Le marchandage est-il accepté au Vietnam ?",
+     "a": "Oui, sur les marchés et les étals sans prix affichés. Commencez autour des deux tiers du prix demandé et restez aimable. Dans les boutiques et restaurants aux prix affichés, les tarifs sont fixes."
+    }
+   ]
+  },
+  "hoian": {
+   "summary": [
+    "Hoi An se trouve à environ 30 km (45 minutes) au sud du centre de Da Nang — et depuis juillet 2025, elle fait partie de la ville de Da Nang.",
+    "Arrivez à 16 h, parcourez la vieille ville dans la lumière douce, restez pour les lanternes au crépuscule.",
+    "La nuit des lanternes a lieu le 14e jour de chaque mois lunaire.",
+    "Un billet est exigé pour la vieille ville ; les tailleurs confectionnent des vêtements en 24 à 48 heures."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "D’une demi-journée à deux jours"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "16 h – 21 h ; nuits de pleine lune"
+    ],
+    [
+     "car",
+     "fact_from",
+     "45 min en voiture"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Quelle distance sépare Hoi An de Da Nang ?",
+     "a": "Environ 30 km depuis le centre de Da Nang — soit à peu près 45 minutes en Grab ou en voiture privée, et environ 35 minutes depuis la plage de My Khe."
+    },
+    {
+     "q": "Quand a lieu la fête des lanternes de Hoi An ?",
+     "a": "Chaque mois, le 14e jour du calendrier lunaire. Les éclairages électriques de la vieille ville sont tamisés et les familles déposent des lanternes à bougie sur la rivière Thu Bon."
+    },
+    {
+     "q": "Vaut-il mieux séjourner à Hoi An ou à Da Nang ?",
+     "a": "Da Nang est préférable pour les plages, la vie nocturne et les excursions ; Hoi An pour l’atmosphère et les soirées sans hâte. Beaucoup de voyageurs séjournent à Da Nang et passent une ou deux nuits à Hoi An."
+    },
+    {
+     "q": "Faut-il un billet pour la vieille ville de Hoi An ?",
+     "a": "Oui. Un billet acheté à un guichet officiel donne accès à la vieille ville ainsi qu’à plusieurs maisons historiques et salles de congrégation. Les tarifs évoluent : vérifiez-les sur place."
+    }
+   ]
+  },
+  "marble": {
+   "summary": [
+    "Les cinq montagnes de Marbre portent le nom des cinq éléments ; seule Thuy Son (la montagne de l’Eau) est ouverte aux visiteurs.",
+    "La grotte de Huyen Khong est le clou de la visite — venez tôt pour la fraîcheur et la lumière douce.",
+    "La Bouddha de la Miséricorde de 67 mètres se dresse dans une autre pagode, Linh Ung à Son Tra, à 20 minutes au nord du centre.",
+    "Tenue correcte de rigueur, et chaussures qui accrochent."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "2 à 3 heures"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "7 h – 10 h"
+    ],
+    [
+     "car",
+     "fact_from",
+     "20 min en voiture"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Épaules couvertes, chaussures antidérapantes"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps prévoir aux montagnes de Marbre ?",
+     "a": "Deux à trois heures suffisent pour gravir Thuy Son, visiter les pagodes et explorer la grotte de Huyen Khong."
+    },
+    {
+     "q": "Y a-t-il un ascenseur aux montagnes de Marbre ?",
+     "a": "Oui, un ascenseur vous mène à mi-hauteur de Thuy Son ; le reste se fait par des marches de pierre."
+    },
+    {
+     "q": "Où se trouve la Bouddha de la Miséricorde (Lady Buddha) à Da Nang ?",
+     "a": "À la pagode Linh Ung, sur la péninsule de Son Tra, à environ 20 minutes au nord du centre-ville. La statue de 67 mètres fait face à la mer. (Il existe aussi une pagode nommée Linh Ung dans les montagnes de Marbre — c’est un autre lieu.)"
+    }
+   ]
+  },
+  "food": {
+   "summary": [
+    "Commencez par le Mì Quảng, le bánh tráng cuốn thịt heo et le bún chả cá.",
+    "À Hoi An, goûtez le cao lầu, le cơm gà et un bánh mì de Hoi An.",
+    "La plupart des plats coûtent de 30 000 à 60 000 VND et se dégustent sur de petits tabourets.",
+    "Les marchés Han et Con sont les endroits les plus simples pour goûter de nombreux plats d’un coup."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "30 000 – 60 000 VND le plat"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Petit-déjeuner, 6 h – 9 h"
+    ],
+    [
+     "pin",
+     "fact_good",
+     "Marchés Han & Con"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Quel est le plat le plus célèbre de Da Nang ?",
+     "a": "Le Mì Quảng — de larges nouilles de riz au curcuma dans un fond de bouillon riche, avec porc ou crevettes, cacahuètes, herbes et une galette de riz au sésame. Le bánh tráng cuốn thịt heo (porc roulé en galette de riz) et le bún chả cá (soupe aux galettes de poisson) suivent de près."
+    },
+    {
+     "q": "La cuisine de rue est-elle sûre à Da Nang ?",
+     "a": "En général, oui. Choisissez des étals animés où l’on cuisine minute devant vous, et buvez de l’eau en bouteille. Une adresse pleine d’habitants est le meilleur des signes."
+    },
+    {
+     "q": "La cuisine de Da Nang est-elle épicée ?",
+     "a": "La cuisine du centre du Vietnam est plus relevée que celle du Sud, mais le piment est généralement servi à part : vous en mettez autant que vous le souhaitez."
+    }
+   ]
+  },
+  "coffee": {
+   "summary": [
+    "Commandez un cà phê sữa đá (café glacé au lait concentré) pour le grand classique.",
+    "Le café au sel (cà phê muối) vient de Hue ; le café à l’œuf, de Hanoï.",
+    "Le café vietnamien est surtout du robusta — environ deux fois plus de caféine que l’arabica.",
+    "Un filtre phin est le plus beau souvenir à rapporter."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "15 000 – 50 000 VND"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Au lever du soleil, au bord de la rivière"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Bạc xỉu si vous êtes sensible à la caféine"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Qu’est-ce que le café au sel ?",
+     "a": "Une spécialité de Hue : un café filtre corsé surmonté d’une crème épaisse, légèrement salée. Buvez-le à travers la mousse avant de remuer."
+    },
+    {
+     "q": "Pourquoi le café vietnamien est-il si fort ?",
+     "a": "Il s’agit surtout de robusta, qui contient environ deux fois plus de caféine que l’arabica, infusé lentement dans un petit filtre en métal, le phin."
+    },
+    {
+     "q": "Quelle différence entre cà phê sữa đá et bạc xỉu ?",
+     "a": "Le cà phê sữa đá est un café corsé au lait concentré, servi sur glace ; le bạc xỉu est surtout du lait avec un peu de café — plus doux et plus sucré."
+    }
+   ]
+  },
+  "places": {
+   "summary": [
+    "Plage, rivière et montagnes sont toutes à une vingtaine de minutes les unes des autres.",
+    "La montagne le matin, la plage en fin d’après-midi, la rivière le soir.",
+    "Le pont du Dragon crache du feu et de l’eau le samedi et le dimanche à 21 h.",
+    "Ba Na Hills et le Pont d’Or (Golden Bridge) demandent une matinée entière ; allez-y tôt, un jour de semaine."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "3 à 5 jours pour l’essentiel"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Février – août"
+    ],
+    [
+     "car",
+     "fact_from",
+     "La plupart des sites à moins de 20 min"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Pour quoi Da Nang est-elle célèbre ?",
+     "a": "Pour ses longues plages de sable comme My Khe, le pont du Dragon, le Pont d’Or (Golden Bridge) de Ba Na Hills, les montagnes de Marbre, la péninsule de Son Tra et sa proximité avec Hoi An."
+    },
+    {
+     "q": "À quelle heure a lieu le spectacle de feu du pont du Dragon ?",
+     "a": "Le samedi et le dimanche soir à 21 h. Le dragon crache du feu, puis de l’eau. La rive est de la rivière Han offre la meilleure vue ; arrivez 20 à 30 minutes en avance."
+    },
+    {
+     "q": "Combien de jours prévoir à Da Nang ?",
+     "a": "Quatre à cinq jours permettent de profiter de la plage, de Son Tra, de Ba Na Hills, des montagnes de Marbre et d’une ou deux soirées à Hoi An, sans se presser."
+    }
+   ]
+  },
+  "practical": {
+   "summary": [
+    "L’e-visa (jusqu’à 90 jours) est ouvert à toutes les nationalités ; plusieurs pays sont exemptés de visa pour 45 jours — vérifiez toujours sur le portail officiel.",
+    "L’aéroport est à 10 minutes du centre ; Grab fonctionne partout.",
+    "Achetez une carte SIM ou une eSIM locale dans le hall des arrivées ; les espèces sont indispensables sur les marchés et pour la cuisine de rue.",
+    "Saison sèche à peu près de février à août ; saison des pluies de septembre à décembre."
+   ],
+   "facts": [
+    [
+     "car",
+     "fact_from",
+     "Aéroport → centre : 10 min"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Espèces sur les marchés ; cartes à l’hôtel"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Mars – mai"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Faut-il un visa pour Da Nang ?",
+     "a": "Les ressortissants de tous les pays peuvent demander un e-visa vietnamien valable jusqu’à 90 jours sur evisa.gov.vn. Les ressortissants de plusieurs pays, dont le Japon, la Corée du Sud, la Russie, l’Allemagne et la France, peuvent actuellement entrer sans visa pour un séjour de 45 jours maximum. Les règles évoluent — vérifiez avant de réserver vos vols."
+    },
+    {
+     "q": "Grab est-il disponible à Da Nang ?",
+     "a": "Oui. Les voitures et motos Grab circulent dans tout Da Nang et Hoi An, y compris à l’aéroport, avec un prix fixé dans l’application."
+    },
+    {
+     "q": "Peut-on payer par carte bancaire à Da Nang ?",
+     "a": "Les hôtels, centres commerciaux et de nombreux restaurants acceptent les cartes. Marchés, cuisine de rue et petits cafés se règlent uniquement en espèces, et les distributeurs sont faciles à trouver."
+    },
+    {
+     "q": "Da Nang est-elle sûre pour les touristes ?",
+     "a": "Oui, Da Nang est considérée comme l’une des villes les plus sûres et les plus propres du Vietnam. Prenez les précautions habituelles avec vos objets de valeur et dans la circulation, et souscrivez une assurance voyage."
+    }
+   ]
+  },
+  "itinerary": {
+   "summary": [
+    "Jour 1 plage · Jour 2 Son Tra · Jour 3 Ba Na Hills · Jour 4 montagnes de Marbre & Hoi An · Jour 5 café et marchés.",
+    "Répartissez vos nuits : trois à Da Nang, une ou deux à Hoi An.",
+    "Prolongez par Hue via le col de Hai Van, ou par le sanctuaire de My Son."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "5 jours / 4 à 5 nuits"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Février – août"
+    ],
+    [
+     "users",
+     "fact_good",
+     "Couples, familles, premières visites"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Cinq jours suffisent-ils pour Da Nang et Hoi An ?",
+     "a": "Oui. Cinq jours permettent de découvrir la plage, Son Tra, Ba Na Hills, les montagnes de Marbre et Hoi An à un rythme paisible."
+    },
+    {
+     "q": "Faut-il visiter Ba Na Hills en semaine ?",
+     "a": "Oui. La semaine est nettement plus calme. Partez à 7 h 30 pour atteindre le téléphérique avant la foule et les nuages de la mi-journée."
+    }
+   ]
+  },
+  "wheretostay": {
+   "title": "Où séjourner à Da Nang : les quartiers comparés",
+   "excerpt": "Front de mer, bord de rivière, resort dans la jungle ou ville des lanternes ? La comparaison sincère d’un habitant — carte à l’appui — pour vous aider à choisir.",
+   "summary": [
+    "Première visite : séjournez près de la plage de My Khe (quartier d’An Thuong) — mer, tables et cafés à pied.",
+    "Meilleur rapport qualité-prix et vie urbaine : le centre, au bord de la rivière Han, à 10 minutes de la plage.",
+    "Luxe paisible : les resorts de la péninsule de Son Tra ou de la longue plage vers Hoi An.",
+    "Romantisme et atmosphère : une ou deux nuits à Hoi An."
+   ],
+   "facts": [
+    [
+     "pin",
+     "fact_good",
+     "Plage · Rivière · Son Tra · Hoi An"
+    ],
+    [
+     "car",
+     "fact_from",
+     "Tous les quartiers à moins de 45 min"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "D’environ 30 $ US à plus de 500 $ US la nuit"
+    ]
+   ],
+   "content": "<p>Da Nang est assez petite pour que rien ne soit loin — mais l’endroit où vous dormez façonne votre voyage. Vous réveiller au bruit des vagues, ou au rythme de la ville qui s’anime le long de la rivière ? Rejoindre le dîner à pied, ou être conduit jusqu’à une crique dans la jungle ? Voici comment nous l’expliquons à nos amis.</p>[ds_map]<h2>La comparaison express</h2><table class=\"compare\"><thead><tr><th>Quartier</th><th>Idéal pour</th><th>Ambiance</th><th>Jusqu’à la plage</th><th>Jusqu’à l’aéroport</th></tr></thead><tbody><tr><td><strong>My Khe & An Thuong</strong></td><td>Premières visites, couples, familles</td><td>Décontracté, piéton, international</td><td>Sur la plage</td><td>15 min</td></tr><tr><td><strong>Centre, rivière Han</strong></td><td>Budget, vie urbaine, courts séjours</td><td>Animé, local, illuminé le soir</td><td>10 min</td><td>10 min</td></tr><tr><td><strong>Péninsule de Son Tra</strong></td><td>Lunes de miel, intimité, nature</td><td>Resorts isolés, entre jungle et mer</td><td>Baies privées</td><td>25 min</td></tr><tr><td><strong>Plage de Non Nuoc (sud)</strong></td><td>Grands resorts, golf, familles</td><td>Spacieux, calme, entre Da Nang et Hoi An</td><td>Sur la plage</td><td>20 min</td></tr><tr><td><strong>Hoi An</strong></td><td>Atmosphère, gastronomie, soirées sans hâte</td><td>Lanternes, rizières, villas</td><td>An Bang, 10 min</td><td>45 min</td></tr></tbody></table><h2>La plage de My Khe & An Thuong</h2><p>La réponse pour la plupart des premières visites. Les hôtels s’alignent face à la mer sur la rue Vo Nguyen Giap ; une rue plus loin, le quadrillage d’An Thuong regorge de cafés, boulangeries, spas et restaurants de toutes les cuisines. On s’y baigne avant le petit-déjeuner et l’on va partout à pied le soir.</p><div class=\"tip\"><b>Notre conseil</b><p>Demandez une chambre avec vue mer, à un étage élevé : le lever du soleil sur la mer de l’Est est la raison pour laquelle on revient.</p></div><h2>Le centre, au bord de la rivière Han</h2><p>Sur la rive ouest, autour de la rue Bach Dang et du marché Han, vous êtes dans la vraie ville : marchés, cuisine de rue, promenades au bord de l’eau et spectacle du pont du Dragon le week-end. Les hôtels y offrent souvent un meilleur rapport qualité-prix, et la plage n’est qu’à 10 minutes en Grab.</p><h2>La péninsule de Son Tra</h2><p>Une poignée de resorts de luxe se cachent sur les pentes boisées de Son Tra, chacun avec sa propre baie. C’est l’option la plus calme et la plus verte — parfaite pour une lune de miel ou quelques jours de farniente — mais vous dépendrez de la voiture pour rejoindre la ville.</p><h2>La longue plage vers Hoi An</h2><p>Au sud des montagnes de Marbre, la plage de Non Nuoc est bordée de grands resorts aux vastes piscines, avec clubs enfants et terrains de golf à proximité. Idéal pour les familles en quête d’espace, et une bonne base pour découvrir à la fois Da Nang et Hoi An.</p><h2>Hoi An</h2><p>Séjournez dans la vieille ville ou à proximité pour flâner le soir parmi les lanternes, dans une villa au milieu des rizières pour le calme, ou à la plage d’An Bang pour profiter des deux. Depuis juillet 2025, Hoi An fait officiellement partie de la ville de Da Nang, mais elle reste un monde à part.</p><h2>Notre suggestion</h2><p>Pour cinq nuits : trois à My Khe, deux à Hoi An. Pour une courte escapade urbaine : la rivière. Pour une lune de miel : Son Tra. Confiez vos dates et votre budget à notre conciergerie, et nous vous enverrons une sélection de deux ou trois adresses que nous réserverions nous-mêmes.</p>",
+   "faq": [
+    {
+     "q": "Quel est le meilleur quartier où séjourner à Da Nang pour une première visite ?",
+     "a": "La plage de My Khe et le quartier d’An Thuong juste derrière : hôtels face à la mer, rues piétonnes pleines de cafés et de restaurants, et 15 minutes jusqu’à l’aéroport."
+    },
+    {
+     "q": "Vaut-il mieux loger près de la plage ou de la rivière à Da Nang ?",
+     "a": "Choisissez la plage pour la baignade, les levers de soleil et l’ambiance détendue ; la rivière Han pour la vie urbaine, les marchés, les sorties et des hôtels plus abordables. Dix minutes à peine les séparent."
+    },
+    {
+     "q": "Où loger en famille à Da Nang ?",
+     "a": "À My Khe pour tout faire à pied, ou dans les grands resorts de la plage de Non Nuoc pour les piscines, les clubs enfants et l’espace."
+    },
+    {
+     "q": "Hoi An fait-elle partie de Da Nang ?",
+     "a": "Depuis juillet 2025 et la fusion de la province de Quang Nam avec la ville de Da Nang, Hoi An fait administrativement partie de Da Nang. Elle se trouve à environ 45 minutes en voiture du centre-ville."
+    }
+   ]
+  },
+  "banahills": {
+   "title": "Ba Na Hills et le Pont d’Or : le mode d’emploi",
+   "excerpt": "Le téléphérique, les mains de pierre géantes, le village français dans les nuages — et le bon timing, qui fait toute la différence entre la magie et la cohue.",
+   "summary": [
+    "Ba Na Hills se trouve à environ 40 km à l’ouest du centre — 50 minutes en voiture.",
+    "Partez à 7 h 30 un jour de semaine ; le Pont d’Or (Golden Bridge) est à son plus beau avant 10 h.",
+    "Il fait souvent plusieurs degrés de moins au sommet — prévoyez une veste légère.",
+    "Comptez une matinée entière ou une journée complète."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Une demi-journée à une journée"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "En semaine, avant 10 h"
+    ],
+    [
+     "car",
+     "fact_from",
+     "50 min en voiture"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Veste légère, chaussures confortables"
+    ]
+   ],
+   "content": "<p>Ba Na Hills fut d’abord une station d’altitude française dans les années 1920, un refuge de fraîcheur loin de la chaleur estivale. C’est aujourd’hui un complexe perché au sommet de la montagne, accessible par l’un des plus longs téléphériques du monde, avec des jardins, un village français reconstitué, une pagode et, depuis 2018, le Pont d’Or (Golden Bridge) — une passerelle de 150 mètres qui semble suspendue dans les airs par deux mains géantes couvertes de mousse.</p><h2>Le secret, c’est le timing</h2><p>En fin de matinée, les cars de touristes arrivent et les nuages enveloppent souvent le sommet. Ceux qui aiment Ba Na sont ceux qui arrivent à l’ouverture du téléphérique un jour de semaine, traversent le Pont d’Or dans la douce lumière du matin et redescendent après le déjeuner.</p><figure class=\"wide\"><img src=\"{{img:golden_aerial}}\" alt=\"Vue aérienne du Pont d’Or porté par des mains géantes à Ba Na Hills\"><figcaption>Le Pont d’Or vu du ciel, au petit matin.</figcaption></figure><h2>Un itinéraire conseillé</h2><ol><li><strong>Montée en téléphérique</strong> jusqu’à la station du Pont d’Or — le pont d’abord, avant la foule.</li><li><strong>Le Jardin d’Amour</strong>, ses jardins fleuris, et la pagode Linh Ung de la montagne.</li><li><strong>Le Village français</strong> : places pavées, réplique de cathédrale et cafés.</li><li><strong>Fantasy Park</strong>, un parc d’attractions couvert — parfait pour les enfants un jour de pluie.</li><li><strong>Déjeuner</strong> au sommet, puis descente en téléphérique en début d’après-midi.</li></ol><h2>Billets et infos pratiques</h2><ul><li>Le billet d’entrée comprend les téléphériques ; des formules avec buffet déjeuner sont proposées. Achat en ligne ou sur place — les tarifs varient selon la saison.</li><li>Au sommet, il fait souvent 6 à 8 °C de moins que sur la côte, et le temps peut être brumeux ou humide. Une veste légère et un parapluie sont recommandés.</li><li>Portez des chaussures confortables : on marche beaucoup, et certaines allées sont en pente.</li><li>Venez en Grab, en voiture privée ou en navette d’hôtel ; la gare de départ dispose de grands parkings.</li></ul><div class=\"tip\"><b>Le conseil local</b><p>Consultez la météo la veille. Si les prévisions annoncent une épaisse couche nuageuse sur la montagne, remplacez Ba Na par une journée à la plage ou à Hoi An — tout l’intérêt, c’est la vue.</p></div><h2>Cela en vaut-il la peine ?</h2><p>Ba Na assume pleinement son statut de parc à thème, et les puristes pourront le trouver artificiel. Mais le trajet en téléphérique au-dessus de la forêt tropicale est spectaculaire, et se tenir sur le Pont d’Or au-dessus des nuages reste l’un des moments les plus mémorables d’un voyage au Vietnam. Allez-y tôt, et vous comprendrez pourquoi.</p>",
+   "faq": [
+    {
+     "q": "Quelle distance sépare Ba Na Hills de Da Nang ?",
+     "a": "Environ 40 km à l’ouest du centre-ville — soit à peu près 50 minutes en voiture ou en Grab."
+    },
+    {
+     "q": "Quel est le meilleur moment pour visiter le Pont d’Or ?",
+     "a": "Un matin de semaine, en arrivant à l’ouverture du téléphérique. Avant 10 h, la lumière est plus douce, la foule moins dense et le sommet moins souvent dans les nuages."
+    },
+    {
+     "q": "Combien de temps passer à Ba Na Hills ?",
+     "a": "Prévoyez au moins une demi-journée ; une journée entière si vous souhaitez voir les jardins, le Village français et Fantasy Park."
+    },
+    {
+     "q": "Fait-il froid à Ba Na Hills ?",
+     "a": "Il y fait souvent 6 à 8 °C de moins que sur la côte, et le temps peut être brumeux ou pluvieux. Prévoyez une veste légère."
+    }
+   ]
+  },
+  "sontra": {
+   "title": "Son Tra : la péninsule sauvage à dix minutes de la ville",
+   "excerpt": "Forêt tropicale, langurs rares, criques cachées et Bouddha de la Miséricorde — comment explorer la montagne verte de Da Nang, au bord de la mer.",
+   "summary": [
+    "Son Tra est une péninsule forestière protégée, à 10–20 minutes du centre.",
+    "Elle abrite le douc à pattes rouges, un langur menacé d’extinction — on regarde, on ne nourrit pas.",
+    "Incontournables : la pagode Linh Ung et sa Bouddha de la Miséricorde de 67 m, le pic de Ban Co, le banian millénaire, des plages tranquilles.",
+    "Venez tôt le matin ou en fin d’après-midi ; emportez de l’eau — les commerces sont rares."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Une demi-journée"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "6 h – 10 h ou 15 h – 18 h"
+    ],
+    [
+     "car",
+     "fact_from",
+     "10 à 20 min"
+    ]
+   ],
+   "content": "<p>Regardez vers le nord depuis n’importe quelle plage de Da Nang et vous la verrez : une montagne verte qui jaillit de la mer. La péninsule de Son Tra est une réserve naturelle de forêt tropicale, de falaises et de petites baies — et l’un des rares endroits au monde où l’on peut observer le douc à pattes rouges, un singe si coloré qu’on le surnomme la « reine des primates ».</p><figure class=\"wide\"><img src=\"{{img:sontra_bay}}\" alt=\"La baie de Da Nang vue depuis la péninsule boisée de Son Tra\"><figcaption>La baie de Da Nang depuis les pentes de Son Tra.</figcaption></figure><h2>À voir</h2><ul><li><strong>La pagode Linh Ung & la Bouddha de la Miséricorde</strong> — la statue de 67 mètres de Quan The Am fait face à la mer ; ses terrasses offrent la plus belle vue sur la ville.</li><li><strong>Le banian millénaire</strong> — un arbre immense aux racines tombant comme des rideaux, à quelques minutes de route en montant.</li><li><strong>Le pic de Ban Co</strong> — le sommet, avec sa sculpture de deux hommes jouant aux échecs et sa vue jusqu’au col de Hai Van.</li><li><strong>Bai But et Bai Bac</strong> — des plages et criques abritées pour une baignade loin de la ville.</li><li><strong>Les langurs</strong> — le plus souvent visibles tôt le matin, haut dans les arbres le long de la route.</li></ul><h2>Se déplacer</h2><p>Le plus simple est une voiture privée avec chauffeur pour une demi-journée, ou une petite visite guidée. Les routes de montagne sont raides et sinueuses ; si vous n’êtes pas un motard expérimenté, ne louez pas de moto ici. Les commerces sont rares sur la montagne : emportez de l’eau et de quoi grignoter.</p><div class=\"tip\"><b>Respectez la réserve</b><p>Ne nourrissez pas les langurs et ne les approchez pas, restez sur les routes et les sentiers, et remportez vos déchets. Certaines parties de la péninsule peuvent être fermées à la circulation après les tempêtes.</p></div><h2>Une demi-journée parfaite</h2><p>Départ à 6 h. Guettez les langurs en montant, admirez la lumière sur la baie depuis Ban Co, visitez Linh Ung à l’heure où les moines achèvent la prière du matin, baignez-vous à Bai But, et soyez de retour en ville pour un petit-déjeuner tardif de <em>bún chả cá</em> (soupe aux galettes de poisson).</p>",
+   "faq": [
+    {
+     "q": "Comment se rendre sur la péninsule de Son Tra ?",
+     "a": "En voiture, en Grab ou en visite guidée — l’entrée de la péninsule est à 10–20 minutes du centre-ville. Une voiture privée avec chauffeur pour une demi-journée est la façon la plus confortable de l’explorer."
+    },
+    {
+     "q": "Peut-on voir des singes à Son Tra ?",
+     "a": "Oui. Son Tra abrite le douc à pattes rouges, une espèce menacée. Le petit matin est le meilleur moment pour les apercevoir ; ne les nourrissez pas et ne les approchez pas."
+    },
+    {
+     "q": "La visite de la Bouddha de la Miséricorde à Son Tra est-elle gratuite ?",
+     "a": "La pagode Linh Ung est une pagode en activité, d’accès gratuit. Tenue correcte exigée, et retirez vos chaussures dans les salles de prière."
+    }
+   ]
+  },
+  "beaches": {
+   "title": "Les plus belles plages de Da Nang et des environs",
+   "excerpt": "De la longue plage urbaine de My Khe aux criques cachées de Son Tra et à An Bang près de Hoi An — où se baigner, et quand.",
+   "summary": [
+    "My Khe est la plage de la ville : longue, propre, surveillée, idéale pour une baignade au lever du soleil.",
+    "Non Nuoc est plus calme et bordée de resorts ; Son Tra cache de petites criques.",
+    "An Bang, près de Hoi An, a le charme décontracté des cabanes de plage.",
+    "La mer est la plus calme de mars à août ; baignez-vous entre les drapeaux."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "Mars – août, 5 h – 8 h & 16 h – 18 h"
+    ],
+    [
+     "car",
+     "fact_from",
+     "My Khe : 10 min"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Baignade entre les drapeaux"
+    ]
+   ],
+   "content": "<p>Le littoral de Da Nang est une longue courbe de sable fin et pâle, du pied de Son Tra presque jusqu’à Hoi An. Les plages sont propres et larges, et l’eau est chaude la majeure partie de l’année. Voici ce qui les distingue.</p><h2>La plage de My Khe</h2><p>La grande plage de la ville, et son salon. À 5 h du matin, on y nage, on y court, on y pratique le tai-chi ; les pêcheurs pagaient au large dans leurs bateaux-paniers ronds. Postes de surveillance, douches et transats jalonnent la plage, et cafés et restaurants de fruits de mer bordent la route juste derrière.</p><figure class=\"wide\"><img src=\"{{img:mykhe}}\" alt=\"Vue aérienne de la plage de My Khe et des tours de Da Nang\"><figcaption>La plage de My Khe s’étire sur des kilomètres le long de la ville.</figcaption></figure><h2>La plage de Non Nuoc</h2><p>Vers le sud, en direction des montagnes de Marbre, la plage devient plus calme, avec de grands resorts et de longues étendues de sable désertes. Idéale pour la promenade et pour les familles qui séjournent dans les resorts.</p><h2>Les criques de Son Tra</h2><p>Bai But, Bai Bac et d’autres petites baies de la péninsule sont abritées et verdoyantes, avec une eau plus claire par temps calme. Venez en voiture et emportez de l’eau — les équipements sont limités.</p><h2>La plage d’An Bang, Hoi An</h2><p>À dix minutes à vélo de la vieille ville de Hoi An : bars de plage, cabanes à fruits de mer et transats sous des parasols de chaume. La façon la plus simple de réunir lanternes et mer en une seule journée.</p><div class=\"tip\"><b>Sécurité</b><p>Baignez-vous entre les drapeaux des sauveteurs, et jamais lorsque le drapeau rouge est hissé. De septembre à décembre, la mer peut être agitée, avec de forts courants — ces jours-là, admirez-la depuis le sable.</p></div><h2>Quand se baigner</h2><p>La mer est la plus calme et la plus limpide de mars à août. En été, évitez le soleil de 11 h à 15 h : les habitants se baignent à l’aube et en fin d’après-midi, faites comme eux.</p>",
+   "faq": [
+    {
+     "q": "La plage de My Khe est-elle adaptée à la baignade ?",
+     "a": "Oui. My Khe offre un sable fin, une eau chaude et des sauveteurs. Baignez-vous entre les drapeaux, et évitez les jours de mer agitée pendant la saison des pluies (septembre à décembre)."
+    },
+    {
+     "q": "Quand la mer est-elle calme à Da Nang ?",
+     "a": "À peu près de mars à août. De septembre à décembre, la mer peut être agitée, avec de forts courants."
+    },
+    {
+     "q": "Quelle est la plus belle plage près de Hoi An ?",
+     "a": "La plage d’An Bang, à environ 10 minutes à vélo de la vieille ville, avec ses bars de plage décontractés et ses restaurants de fruits de mer."
+    }
+   ]
+  },
+  "hue": {
+   "title": "Une journée à Hue par le col de Hai Van",
+   "excerpt": "L’une des plus belles routes côtières d’Asie jusqu’à l’ancienne capitale impériale — citadelle, tombeaux et le bol de nouilles qui a fait sa renommée.",
+   "summary": [
+    "Hue se trouve à environ 100 km au nord — 2 h à 2 h 30 de route.",
+    "Empruntez le col de Hai Van à l’aller pour la vue, et le tunnel au retour.",
+    "Visitez la Cité impériale (UNESCO), la pagode Thien Mu et un tombeau royal.",
+    "Comptez 10 à 12 heures avec une voiture privée et un chauffeur."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Journée entière, 10 à 12 h"
+    ],
+    [
+     "car",
+     "fact_from",
+     "2 h – 2 h 30 dans chaque sens"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Février – août"
+    ]
+   ],
+   "content": "<p>De 1802 à 1945, Hue fut la capitale des empereurs Nguyen. Sa citadelle, ses tombeaux royaux et ses pagodes au bord de la rivière des Parfums sont inscrits au patrimoine mondial de l’UNESCO — et la route pour s’y rendre, par le col de Hai Van, est la moitié de l’aventure.</p><h2>Le col de Hai Van</h2><p>L’ancienne route franchit les montagnes qui séparent le nord et le sud du Vietnam, avec la mer en toile de fond à chaque virage. Au sommet se dressent les ruines de la porte de Hai Van ; de l’autre côté, la route redescend vers la paisible lagune de Lang Co et son village de pêcheurs. La plupart des chauffeurs prennent le col dans un sens et le tunnel de Hai Van, plus rapide, dans l’autre.</p><h2>À voir à Hue</h2><ul><li><strong>La Cité impériale</strong> — douves, portes, salles du trône et cours intérieures au cœur de la citadelle. Prévoyez deux heures.</li><li><strong>La pagode Thien Mu</strong> — une tour de sept étages dominant la rivière des Parfums, l’emblème le plus connu de Hue.</li><li><strong>Un tombeau royal</strong> — à choisir : Tu Duc pour ses lacs et pavillons poétiques, ou Khai Dinh pour ses mosaïques spectaculaires.</li></ul><div class=\"tip\"><b>À goûter</b><p>Déjeunez à Hue : un <em>bún bò Huế</em>, soupe de nouilles épicée au bœuf et à la citronnelle, et les délicats gâteaux de riz <em>bánh bèo</em> et <em>bánh nậm</em>.</p></div><h2>Comment l’organiser</h2><p>Réservez une voiture privée avec un chauffeur qui connaît le col et s’arrêtera pour les photos. Partez à 7 h, et soyez de retour à Da Nang pour le dîner. Si vous aimez l’histoire, passez plutôt la nuit à Hue et rentrez en train le long de la côte — l’une des plus belles lignes ferroviaires du Vietnam.</p>",
+   "faq": [
+    {
+     "q": "Quelle distance sépare Hue de Da Nang ?",
+     "a": "Environ 100 km — 2 h à 2 h 30 en voiture, ou environ 2 h 30 à 3 h en train le long de la côte."
+    },
+    {
+     "q": "Le col de Hai Van vaut-il le détour ?",
+     "a": "Oui, pour ses vastes panoramas sur la côte et la lagune de Lang Co. Prenez le col dans un sens et le tunnel dans l’autre pour gagner du temps."
+    },
+    {
+     "q": "Peut-on visiter Hue en une journée depuis Da Nang ?",
+     "a": "Oui. Avec une voiture privée, une journée de 10 à 12 heures permet de voir le col de Hai Van, la Cité impériale, la pagode Thien Mu et un tombeau royal."
+    }
+   ]
+  },
+  "weather": {
+   "title": "La météo de Da Nang, mois par mois",
+   "excerpt": "Quand la mer est calme, quand arrivent les pluies et quand la ville offre son festival de feux d’artifice — un calendrier pratique.",
+   "summary": [
+    "Le meilleur moment : de mars à mai — ensoleillé, chaud, mer calme, moins de monde.",
+    "De juin à août : chaud (souvent 35 °C), animé, haute saison pour les visiteurs asiatiques.",
+    "De septembre à décembre : saison des pluies ; risque de typhon en octobre et novembre.",
+    "Janvier – février : plus frais et agréable, avec les fêtes du Têt."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "Mars – mai"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Mer à 22–30 °C"
+    ]
+   ],
+   "content": "<p>Da Nang connaît deux saisons : sèche et ensoleillée à peu près de février à août, humide de septembre à décembre. Les températures ci-dessous sont des maximales diurnes typiques, données à titre indicatif.</p>[ds_seasons]<h2>Janvier & février — frais et verdoyant</h2><p>Maximales autour de 25–26 °C, soirées fraîches et bruine occasionnelle. La mer est fraîche. Le Têt (Nouvel An lunaire) tombe généralement fin janvier ou en février : de magnifiques décorations, mais de nombreux commerces familiaux ferment quelques jours.</p><h2>De mars à mai — la saison idéale</h2><p>Ensoleillé, 28–32 °C, une humidité faible pour la région et une mer calme et limpide. C’est notre période préférée : parfaite pour la plage, Ba Na Hills et les soirées à Hoi An.</p><h2>De juin à août — été et feux d’artifice</h2><p>Chaud, souvent 34–36 °C, avec de brèves averses l’après-midi. C’est la saison la plus fréquentée, notamment par les visiteurs de Corée, du Japon et de Chine, et le festival international des feux d’artifice de Da Nang illumine la rivière Han les week-ends d’été. Réservez tôt, et prévoyez des activités à l’intérieur au milieu de la journée.</p><h2>De septembre à décembre — la saison des pluies</h2><p>Les pluies s’intensifient dès septembre et culminent en octobre et novembre, période où typhons et inondations à Hoi An sont possibles. Décembre est plus frais et progressivement plus sec. Les prix baissent et les belles journées restent nombreuses — gardez des projets flexibles et choisissez un hôtel doté de beaux espaces intérieurs.</p><div class=\"tip\"><b>Notre conseil</b><p>Si vous avez le choix, venez entre mars et mai. Si vous venez pendant la saison des pluies, gardez un ou deux jours libres au cas où une tempête bousculerait vos plans.</p></div>",
+   "faq": [
+    {
+     "q": "Quel est le meilleur mois pour visiter Da Nang ?",
+     "a": "De mars à mai, le meilleur équilibre : ensoleillé, chaud (28–32 °C), une mer calme et moins de monde qu’en été."
+    },
+    {
+     "q": "Quand est la saison des pluies à Da Nang ?",
+     "a": "De septembre à décembre, avec les pluies les plus fortes et un risque de typhon en octobre et novembre."
+    },
+    {
+     "q": "Quand a lieu le festival des feux d’artifice de Da Nang ?",
+     "a": "Le festival international des feux d’artifice de Da Nang se tient sur plusieurs week-ends au début de l’été, généralement en juin et juillet. Les dates sont annoncées chaque année."
+    }
+   ]
+  },
+  "costs": {
+   "title": "Combien coûte un voyage à Da Nang ?",
+   "excerpt": "Les vrais prix de la cuisine, du café, des transports, des massages et des hôtels — pour préparer votre voyage en toute sérénité.",
+   "summary": [
+    "Cuisine de rue : environ 30 000 – 60 000 VND le plat ; café 15 000 – 50 000 VND.",
+    "Grab de l’aéroport à My Khe : environ 80 000 – 150 000 VND.",
+    "Hôtels : environ 30–60 $ US (3★), 60–150 $ US (4★), 150 $ US et plus (resorts 5★).",
+    "Une journée confortable de milieu de gamme : environ 60–100 $ US par personne, hôtel en sus."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "60–100 $ US par jour + hôtel"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Prix indicatifs, 2026"
+    ]
+   ],
+   "content": "<p>Da Nang offre un excellent rapport qualité-prix comparé à la plupart des destinations balnéaires d’Asie. Les chiffres ci-dessous sont des prix courants que nous constatons en 2026 ; ils varient selon la saison et le lieu, considérez-les donc comme un repère, non comme un devis.</p><h2>Manger et boire</h2><table class=\"compare\"><thead><tr><th>Article</th><th>Prix courant</th></tr></thead><tbody><tr><td>Bol de Mì Quảng ou de bún chả cá</td><td>30 000 – 60 000 VND</td></tr><tr><td>Bánh mì</td><td>20 000 – 40 000 VND</td></tr><tr><td>Café de rue / café en salle</td><td>15 000 – 30 000 / 40 000 – 70 000 VND</td></tr><tr><td>Dîner de fruits de mer pour deux</td><td>500 000 – 1 200 000 VND</td></tr><tr><td>Dîner au restaurant, milieu de gamme</td><td>200 000 – 400 000 VND par personne</td></tr><tr><td>Bière locale</td><td>20 000 – 50 000 VND</td></tr></tbody></table><h2>Se déplacer</h2><table class=\"compare\"><thead><tr><th>Trajet</th><th>Prix courant</th></tr></thead><tbody><tr><td>Voiture Grab, aéroport → My Khe</td><td>80 000 – 150 000 VND</td></tr><tr><td>Voiture Grab, Da Nang → Hoi An</td><td>300 000 – 450 000 VND</td></tr><tr><td>Voiture privée, journée entière</td><td>1 000 000 – 1 800 000 VND</td></tr></tbody></table><h2>Activités</h2><table class=\"compare\"><thead><tr><th>Activité</th><th>Prix courant</th></tr></thead><tbody><tr><td>Massage de 60 minutes</td><td>250 000 – 600 000 VND</td></tr><tr><td>Balade en bateau-panier, Cam Thanh</td><td>150 000 – 200 000 VND par personne</td></tr><tr><td>Cours de cuisine</td><td>30–50 $ US</td></tr><tr><td>Billet pour Ba Na Hills</td><td>vérifiez le tarif en vigueur ; un billet adulte coûte plus cher qu’une journée de repas</td></tr></tbody></table><h2>Où séjourner</h2><p>Un bon hôtel 3 étoiles coûte environ 30–60 $ US la nuit, un 4 étoiles 60–150 $ US, et les resorts 5 étoiles en bord de mer d’environ 150 $ US à bien plus de 500 $ US. Les tarifs augmentent en été et pendant le Têt, et baissent à la saison des pluies.</p><div class=\"tip\"><b>Faire des économies</b><p>Mangez là où mangent les habitants, préférez Grab aux taxis hélés dans la rue, et réservez vos hôtels en direct — notre conciergerie obtient souvent un meilleur tarif ou un surclassement.</p></div>",
+   "faq": [
+    {
+     "q": "Da Nang est-elle chère ?",
+     "a": "Non. Un plat de cuisine de rue coûte environ 30 000 à 60 000 VND, une course en Grab à travers la ville moins de 100 000 VND, et les bons hôtels commencent autour de 30–60 $ US la nuit."
+    },
+    {
+     "q": "Quel budget prévoir par jour à Da Nang ?",
+     "a": "Environ 30–40 $ US par personne pour un petit budget, 60–100 $ US pour une journée confortable de milieu de gamme, hébergement en sus."
+    },
+    {
+     "q": "Combien coûte un Grab depuis l’aéroport de Da Nang ?",
+     "a": "En général 80 000 à 150 000 VND jusqu’à la plage de My Khe, selon la circulation et le type de véhicule."
+    }
+   ]
+  },
+  "festivals": {
+   "title": "Les fêtes de Da Nang et Hoi An : une année de célébrations",
+   "excerpt": "Fleurs du Têt, lanternes de pleine lune, feux d’artifice sur la rivière et danses de la licorne de la mi-automne — quand venir, et ce que vous verrez.",
+   "summary": [
+    "Le Têt (Nouvel An lunaire, janv./févr.) : fleurs, lanternes, moments en famille — beaucoup de commerces ferment.",
+    "La nuit des lanternes de Hoi An : chaque 14e jour du mois lunaire.",
+    "Le festival international des feux d’artifice de Da Nang : les week-ends d’été, généralement en juin et juillet.",
+    "La fête de la Mi-Automne (15e jour du 8e mois lunaire) : lanternes, gâteaux de lune, danses de la licorne."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "L’été pour les feux d’artifice ; le printemps pour le Têt"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Réservez tôt pour les dates de fête"
+    ]
+   ],
+   "content": "<p>Dans le centre du Vietnam, la vie suit la lune. Les fêtes sont fixées selon le calendrier lunaire, leurs dates changent donc chaque année — mais ce sont les moments où la région dévoile son cœur.</p><h2>Le Têt — Nouvel An lunaire</h2><p>Fin janvier ou février. Les rues se couvrent de fleurs d’abricotier jaunes (<em>hoa mai</em>), de kumquats et de lanternes rouges ; les familles se réunissent pour honorer leurs ancêtres. De nombreux commerces locaux ferment plusieurs jours et les transports sont saturés, mais l’atmosphère est inoubliable.</p><h2>La fête de Quan The Am</h2><p>Au deuxième mois lunaire (généralement en mars ou avril), les montagnes de Marbre accueillent une fête bouddhiste en l’honneur de la déesse de la miséricorde, avec processions, cérémonies et spectacles folkloriques.</p><h2>La nuit des lanternes de Hoi An</h2><p>Chaque mois, le 14e jour lunaire, la vieille ville éteint ses lumières électriques et rayonne de lanternes et de bougies flottant sur la rivière Thu Bon.</p><figure class=\"wide\"><img src=\"{{img:fireworks}}\" alt=\"Feux d’artifice au-dessus de la rivière Han à Da Nang\"><figcaption>Le festival des feux d’artifice au-dessus de la rivière Han.</figcaption></figure><h2>Le festival international des feux d’artifice de Da Nang</h2><p>Plusieurs week-ends d’été, généralement en juin et juillet, des équipes internationales s’affrontent en spectacles pyrotechniques au-dessus de la rivière Han. Les chambres d’hôtel avec vue sur la rivière sont réservées des mois à l’avance.</p><h2>La fête de la Mi-Automne</h2><p>Le 15e jour du 8e mois lunaire (en septembre ou début octobre), les enfants défilent avec des lanternes, les danseurs de la licorne font résonner leurs tambours dans les rues et chacun partage des gâteaux de lune. Hoi An est alors particulièrement belle.</p><h2>Cau Ngu — la fête de la baleine</h2><p>Les villages de pêcheurs de la côte organisent des cérémonies en l’honneur de la baleine, réputée protéger les pêcheurs en mer, avec courses de bateaux et chants traditionnels, généralement en début d’année lunaire.</p><div class=\"tip\"><b>Anticipez</b><p>Pour le Têt et le festival des feux d’artifice, réservez votre hôtel le plus tôt possible et interrogez-nous sur les chambres avec vue sur la rivière.</p></div>",
+   "faq": [
+    {
+     "q": "Quand a lieu le Têt à Da Nang ?",
+     "a": "Le Têt suit le calendrier lunaire et tombe fin janvier ou en février. De nombreux commerces familiaux ferment plusieurs jours : réservez transports et hôtels tôt."
+    },
+    {
+     "q": "Où admirer au mieux les feux d’artifice de Da Nang ?",
+     "a": "Le long de la rivière Han, près des ponts Tran Thi Ly et Rong (pont du Dragon), ou depuis une chambre d’hôtel ou un rooftop avec vue sur la rivière."
+    },
+    {
+     "q": "Quand a lieu la fête de la Mi-Automne à Hoi An ?",
+     "a": "Le 15e jour du 8e mois lunaire, généralement en septembre ou début octobre."
+    }
+   ]
+  },
+  "family": {
+   "title": "Da Nang avec des enfants : un guide en douceur pour les familles",
+   "excerpt": "Plages sûres, resorts spacieux, bateaux-paniers et air frais de la montagne — comment organiser des vacances en famille sans souci.",
+   "summary": [
+    "Da Nang est l’une des villes vietnamiennes les plus faciles pour les familles : courtes distances, plages propres, grands resorts.",
+    "Meilleures bases : My Khe pour tout faire à pied, ou les resorts de Non Nuoc pour les piscines et les clubs enfants.",
+    "Les préférés des enfants : les bateaux-paniers, le Fantasy Park de Ba Na Hills, Sun World Danang Wonders, le spectacle du pont du Dragon.",
+    "Les sièges auto pour enfants sont rares — apportez le vôtre ou demandez une voiture privée qui en est équipée."
+   ],
+   "facts": [
+    [
+     "users",
+     "fact_good",
+     "Tous les âges"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Mars – mai"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Chapeaux, crème solaire, tee-shirts anti-UV"
+    ]
+   ],
+   "content": "<p>Des trajets courts, de larges plages de sable, une cuisine douce et des habitants chaleureux qui adorent les enfants : Da Nang est l’un des endroits les plus reposants du Vietnam pour voyager en famille.</p><h2>Où séjourner</h2><p>Les familles qui aiment aller dîner à pied choisissent My Khe ; celles qui recherchent l’espace, de grandes piscines et des clubs enfants optent pour les resorts de la plage de Non Nuoc. Demandez des chambres communicantes ou des appartements avec kitchenette — ils sont courants ici.</p><h2>Ce que les enfants adorent</h2><ul><li><strong>Les bateaux-paniers</strong> de la cocoteraie de Cam Thanh, près de Hoi An — des bateliers qui tournoient et chantent, et des crabes pêchés avec des cannes en bambou.</li><li><strong>Ba Na Hills</strong> — le téléphérique est à lui seul une aventure, et le Fantasy Park est idéal un jour de pluie.</li><li><strong>Sun World Danang Wonders</strong>, au bord de la rivière Han, avec sa grande roue Sun Wheel pour admirer la ville.</li><li><strong>Le pont du Dragon</strong>, qui crache du feu les soirs de week-end.</li><li><strong>Les ateliers de fabrication de lanternes</strong> à Hoi An.</li><li><strong>La plage au petit matin</strong>, quand le sable est frais et que les pêcheurs rapportent leur prise.</li></ul><h2>Pour les petits mangeurs</h2><p>Un <em>cơm gà</em> (riz au poulet) nature, un <em>phở</em> (soupe de nouilles), un bánh mì, du riz sauté, des fruits frais et des smoothies sont des valeurs sûres. Demandez les plats <em>không cay</em> — non épicés.</p><div class=\"tip\"><b>En pratique</b><p>Les trottoirs peuvent être inégaux pour les poussettes — un porte-bébé est plus pratique. Les sièges auto pour enfants sont rares dans les taxis et les Grab ; apportez un siège de voyage ou demandez-nous d’organiser une voiture privée qui en est équipée. Les pharmacies sont partout et des cliniques internationales se trouvent dans le centre-ville.</p></div><h2>Prenez votre temps</h2><p>De mai à août, prévoyez les sorties le matin et en fin d’après-midi, avec piscine et sieste entre les deux. Un séjour de cinq nuits avec une grande sortie un jour sur deux, et tout le monde est content.</p>",
+   "faq": [
+    {
+     "q": "Da Nang convient-elle aux familles avec de jeunes enfants ?",
+     "a": "Oui. Les distances sont courtes, les plages larges et propres, de nombreux resorts disposent de clubs enfants, et les Vietnamiens accueillent les enfants avec beaucoup de chaleur."
+    },
+    {
+     "q": "Les taxis de Da Nang ont-ils des sièges auto pour enfants ?",
+     "a": "Généralement non. Apportez un siège de voyage portable ou réservez une voiture privée qui en fournit un."
+    },
+    {
+     "q": "Que faire avec des enfants à Da Nang quand il pleut ?",
+     "a": "Le Fantasy Park de Ba Na Hills, des ateliers de lanternes ou des cours de cuisine à Hoi An, les aquariums et les centres commerciaux, et la piscine de l’hôtel entre deux averses."
+    }
+   ]
+  },
+  "nightlife": {
+   "title": "Da Nang à la nuit tombée : marchés de nuit, rooftops et rivière",
+   "excerpt": "Là où la ville se retrouve le soir — des fruits de mer sur tabourets en plastique aux cocktails sur les toits, en passant par une lente croisière sur la rivière Han.",
+   "summary": [
+    "Commencez au coucher du soleil au bord de la rivière Han, quand les ponts s’illuminent.",
+    "Marchés de nuit : le marché de nuit de Son Tra, près du pont de la rivière Han, et le marché de nuit Helio.",
+    "Le quartier d’An Thuong, près de My Khe, est le plus simple pour les bars et la musique live.",
+    "Le week-end à 21 h : le pont du Dragon crache du feu."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "De 18 h jusque tard"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Du vendredi au dimanche"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Bière à partir de 20 000 VND"
+    ]
+   ],
+   "content": "<p>Quand la chaleur retombe, Da Nang sort de chez elle. Les familles se promènent sur les berges, les adolescents se retrouvent près des ponts, et l’odeur des fruits de mer grillés s’échappe de chaque coin de rue.</p><h2>Coucher de soleil sur la rivière Han</h2><p>Commencez sur la promenade au bord de l’eau, tandis que les ponts du Dragon, de la Han et de Tran Thi Ly s’illuminent un à un. Sur la rive est, près du pont du Dragon, se dressent la statue de la Carpe-Dragon et le pont des cadenas d’amour, prisé des couples. Une courte croisière en soirée sur la rivière vous offre toute la ligne d’horizon illuminée.</p><h2>Les marchés de nuit</h2><ul><li><strong>Le marché de nuit de Son Tra</strong>, près de l’extrémité est du pont de la rivière Han : fruits de mer grillés, douceurs, souvenirs et une foule animée.</li><li><strong>Le marché de nuit Helio</strong>, rue 2 Thang 9, à côté de Sun World Danang Wonders : un espace de restauration aux en-cas locaux, de la musique live et de la place pour les enfants.</li></ul><figure class=\"wide\"><img src=\"{{img:streetfood}}\" alt=\"Un marché de nuit animé à Da Nang\"><figcaption>Le soir, on mange dehors.</figcaption></figure><h2>Fruits de mer sur la route de la plage</h2><p>Le long de la route côtière près de My Khe, des restaurants de fruits de mer en plein air présentent palourdes, crabes, crevettes et calamars vivants dans des viviers. Choisissez au poids, demandez d’abord le prix, et faites-les griller au sel pimenté ou cuire à la vapeur à la citronnelle.</p><h2>Rooftops et bars</h2><p>Plusieurs hôtels de grande hauteur le long de la rivière et de la plage abritent des bars sur les toits, avec vue sur la ville et la mer. Pour une ambiance plus décontractée, les rues d’An Thuong regorgent de bars à bières artisanales, d’adresses à cocktails et de musique live.</p><div class=\"tip\"><b>Le conseil local</b><p>Les soirs de week-end sont les plus animés. Rejoignez le pont du Dragon dès 20 h 30 pour le spectacle de 21 h, puis marchez jusqu’au marché de nuit pour dîner.</p></div>",
+   "faq": [
+    {
+     "q": "Y a-t-il un marché de nuit à Da Nang ?",
+     "a": "Oui. Le marché de nuit de Son Tra, près de l’extrémité est du pont de la rivière Han, et le marché de nuit Helio sont les plus connus, avec cuisine de rue, musique et souvenirs."
+    },
+    {
+     "q": "Où sortir le soir à Da Nang ?",
+     "a": "Le long de la rivière Han pour la vue et les bars sur les toits, et dans le quartier d’An Thuong, près de la plage de My Khe, pour les bars, les bières artisanales et la musique live."
+    },
+    {
+     "q": "Da Nang est-elle sûre le soir ?",
+     "a": "Oui, les principaux quartiers sont animés et sûrs en soirée. Rentrez en Grab et gardez vos objets de valeur en sécurité."
+    }
+   ]
+  }
+ }
+}

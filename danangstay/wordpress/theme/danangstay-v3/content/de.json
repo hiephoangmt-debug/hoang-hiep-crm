@@ -1,0 +1,174 @@
+{
+  "ui": {
+    "site_tagline": "Da Nang & Hoi An mit den Augen von Einheimischen",
+    "nav_culture": "Kultur",
+    "nav_food": "Essen & Trinken",
+    "nav_places": "Orte",
+    "nav_plan": "Reiseplanung",
+    "nav_journal": "Journal",
+    "reserve": "Unterkunft anfragen",
+    "language": "Sprache",
+    "menu": "Menü",
+
+    "hero_kicker": "Zentralvietnam · Ausgewählt von Einheimischen",
+    "hero_title": "Da Nang, <em>ganz in Ruhe.</em>",
+    "hero_sub": "Zwischen den Marmorbergen und dem Ostmeer liegt eine Stadt, durch die die meisten Reisenden nur hindurcheilen. Wir leben hier. Lassen Sie uns Ihnen ihre Rituale, ihre Küchen und ihre stillen Winkel zeigen – und dann die richtige Unterkunft für Sie finden.",
+    "hero_cta_explore": "Jetzt entdecken",
+    "hero_cta_stay": "Aufenthalt planen",
+    "hero_caption": "Morgendämmerung am My Khe Beach",
+
+    "intro_num": "Ausgabe 01 – Die Zentralküste",
+    "intro_title": "Kein Zwischenstopp. <em>Ein Ort, an dem man eine Weile zu Hause ist.</em>",
+    "intro_body": "Da Nang erwacht um fünf, wenn die Fischer ihre runden Korbboote an Land ziehen und sich der Strand mit Menschen füllt, die Tai-Chi üben. Mittags duftet die Stadt nach Kurkuma-Nudeln, nachts leuchtet der Han-Fluss. Dieses Journal schreiben Menschen, die hier leben – was man isst, wohin man geht, wie man sich in einer Pagode verhält und was in keinem Reiseführer steht.",
+    "fact1_n": "30 km",
+    "fact1_t": "Sandstrand von Son Tra bis Hoi An",
+    "fact2_n": "45 Min.",
+    "fact2_t": "mit dem Auto bis zur Altstadt von Hoi An",
+    "fact3_n": "3",
+    "fact3_t": "UNESCO-Welterbestätten in Tagesausflugsnähe",
+
+    "themes_kicker": "Entdecken",
+    "themes_title": "Vier Wege in <em>die Stadt</em>",
+    "theme_culture": "Kultur & Erbe",
+    "theme_culture_d": "Pagoden, Laternennächte, Ahnenaltäre – und die Umgangsformen, die Türen öffnen.",
+    "theme_food": "Essen & Trinken",
+    "theme_food_d": "Kurkuma-Nudeln, Reispapierröllchen, Salzkaffee – und die Plastikhocker, auf die Einheimische schwören.",
+    "theme_places": "Orte",
+    "theme_places_d": "Von der Goldenen Brücke in den Wolken bis zu einer Halbinsel voller Affen, zehn Minuten von der Stadt entfernt.",
+    "theme_plan": "Reiseplanung",
+    "theme_plan_d": "Visa, Jahreszeiten, Geld, SIM-Karten, Grab – und fünf entspannte Tage, fertig geplant.",
+
+    "feature_kicker": "Titelgeschichte",
+    "feature_more": "Zur Geschichte",
+
+    "journal_kicker": "Das Journal",
+    "journal_title": "Neues von <em>der Küste</em>",
+    "journal_all": "Alle Geschichten",
+    "min_read": "Min. Lesezeit",
+
+    "seasons_kicker": "Beste Reisezeit",
+    "seasons_title": "Ein Jahr an <em>der Zentralküste</em>",
+    "seasons_best": "Ideal – trocken, sonnig, ruhige See",
+    "seasons_good": "Gut – heiß, Festivals, viel los",
+    "seasons_rain": "Regenzeit – Stürme möglich",
+    "m1": "Jan.", "m1_t": "Kühl, gelegentlich Nieselregen",
+    "m2": "Feb.", "m2_t": "Tet-Blüten, milde Tage",
+    "m3": "März", "m3_t": "Klarer Himmel, warmes Meer",
+    "m4": "Apr.", "m4_t": "Perfektes Strandwetter",
+    "m5": "Mai", "m5_t": "Heiß, lange goldene Abende",
+    "m6": "Juni", "m6_t": "Zeit des Feuerwerksfestivals",
+    "m7": "Juli", "m7_t": "Heiß, der belebteste Monat",
+    "m8": "Aug.", "m8_t": "Heiß, Schauer am Nachmittag",
+    "m9": "Sept.", "m9_t": "Regen setzt ein, weniger Andrang",
+    "m10": "Okt.", "m10_t": "Höhepunkt der Regenzeit, Taifungefahr",
+    "m11": "Nov.", "m11_t": "Nass, Hoi An kann überflutet werden",
+    "m12": "Dez.", "m12_t": "Kühl, der Regen lässt nach",
+
+    "quote": "„In Da Nang ist das Meer das Wohnzimmer der Stadt. Bei Tagesanbruch kommen alle hierher.“",
+    "quote_by": "Unser Team darüber, warum wir früh aufstehen",
+
+    "concierge_kicker": "Concierge",
+    "concierge_title": "Lassen Sie Einheimische <em>Ihr Zimmer finden.</em>",
+    "concierge_body": "Erzählen Sie uns, wie Sie gerne reisen. Innerhalb weniger Stunden schickt Ihnen jemand, der hier lebt, zwei oder drei handverlesene Hotels oder Apartments – direkt am Strand, am Fluss oder in Hoi An – mit ehrlichen Anmerkungen und dem besten Direktpreis, den wir bekommen können.",
+    "promise1": "Antworten in Ihrer Sprache – English, 日本語, 한국어, 中文, Русский, Tiếng Việt, Français, Deutsch",
+    "promise2": "Keine Buchungsgebühr. Wir werden vom Hotel bezahlt, niemals von Ihnen.",
+    "promise3": "Flughafentransfer, Tagesausflüge und Restaurantreservierungen auf Wunsch.",
+
+    "form_title": "Erzählen Sie uns von Ihrer Reise",
+    "form_note": "Dauert 30 Sekunden. Keine Zahlung erforderlich.",
+    "f_checkin": "Anreise",
+    "f_checkout": "Abreise",
+    "f_guests": "Gäste",
+    "f_rooms": "Zimmer",
+    "f_budget": "Budget pro Nacht",
+    "f_budget_1": "Unter 40 US$",
+    "f_budget_2": "40–80 US$",
+    "f_budget_3": "80–150 US$",
+    "f_budget_4": "Über 150 US$",
+    "f_area": "Wo möchten Sie wohnen?",
+    "f_area_beach": "Direkt am My Khe Beach",
+    "f_area_river": "Am Han-Fluss, Stadtzentrum",
+    "f_area_hoian": "Hoi An",
+    "f_area_sontra": "Son Tra, ruhig & grün",
+    "f_area_any": "Noch unsicher – beraten Sie mich",
+    "f_name": "Ihr Name",
+    "f_contact": "Telefon, E-Mail oder Messenger-ID",
+    "f_via": "Antwort per",
+    "f_msg": "Sonst noch etwas? (optional)",
+    "f_msg_ph": "Ein besonderer Anlass, Reise mit Kindern, Pool gewünscht, Flughafentransfer …",
+    "f_send": "Anfrage senden",
+    "f_fine": "Wir verwenden Ihre Angaben ausschließlich zur Beantwortung dieser Anfrage.",
+    "done_title": "Vielen Dank – wir kümmern uns darum.",
+    "done_body": "Jemand aus unserem Team meldet sich innerhalb weniger Stunden (08:00–23:00 Uhr vietnamesischer Zeit). Wenn es eilt, schreiben Sie uns direkt:",
+    "required": "Bitte geben Sie Ihren Namen und eine Kontaktmöglichkeit an.",
+    "failed": "Etwas ist schiefgelaufen. Bitte schreiben Sie uns direkt.",
+
+    "stay_kicker": "Bei uns übernachten",
+    "stay_title": "Lust, es selbst zu erleben?",
+    "stay_body": "Nennen Sie uns Ihre Reisedaten. Ein Einheimischer sucht die passende Unterkunft für Sie aus.",
+    "related": "Weiterlesen",
+    "back_home": "Zurück zum Journal",
+
+    "footer_about": "Ein unabhängiger Reiseführer zu Da Nang und Hoi An, geschrieben von Einheimischen – und ein kleiner Concierge-Service, der Reisenden die richtige Unterkunft findet.",
+    "footer_explore": "Entdecken",
+    "footer_contact": "Kontakt",
+    "footer_lang": "Lesen auf",
+    "footer_rights": "Alle Rechte vorbehalten.",
+    "photos_note": "Fotos über Unsplash.",
+
+    "archive_all": "Alle",
+    "not_found_title": "Diese Seite hat sich verlaufen.",
+    "not_found_body": "Wir bringen Sie zurück an die Küste.",
+    "search": "Suche"
+  },
+
+  "cats": {
+    "culture": { "name": "Kultur & Erbe", "desc": "Pagoden, Laternennächte, Familienaltäre und die kleinen Höflichkeiten, die in Zentralvietnam Türen öffnen." },
+    "food": { "name": "Essen & Trinken", "desc": "Die Gerichte, Kaffees und Straßenküchen, die Da Nang ausmachen – und wie man sie bestellt." },
+    "places": { "name": "Orte", "desc": "Strände, Berge, Brücken und Altstädte – die Orte, die Ihre Zeit wert sind, und wann man sie besucht." },
+    "plan": { "name": "Reiseplanung", "desc": "Visa, Jahreszeiten, Geld, Verkehrsmittel und fertige Reiserouten für einen entspannten ersten Besuch." }
+  },
+
+  "articles": {
+    "etiquette": {
+      "title": "Die leisen Umgangsformen Zentralvietnams",
+      "excerpt": "Schuhe, Schultern, zwei Hände und ein Lächeln: die kleinen Höflichkeiten, die aus einem Besuch eine Begegnung machen.",
+      "content": "<p>Die Menschen in Zentralvietnam sind für ihre sanfte Gastfreundschaft bekannt. Niemand erwartet, dass ein Gast jeden Brauch kennt – doch ein paar kleine Gesten zeigen Respekt, und Sie werden den Unterschied sofort spüren: ein wärmeres Lächeln, eine zweite Tasse Tee, die Einladung, Platz zu nehmen.</p><h2>In Pagoden und an Familienaltären</h2><p>Fast jedes Haus und jedes Geschäft in Da Nang hat einen Altar für die Ahnen und den Erdgott, oft mit Obst, Blumen und einem Glas Wasser. Berühren Sie die Opfergaben nicht, und steigen Sie niemals über einen Altar oder richten Sie Ihre Füße auf ihn.</p><ul><li><strong>Bedecken Sie Schultern und Knie</strong>, wenn Sie die Linh-Ung-Pagode, die Höhlen der Marmorberge oder einen Tempel besuchen. Ein leichter Schal in der Tasche löst das Problem.</li><li><strong>Ziehen Sie die Schuhe aus</strong>, bevor Sie eine Gebetshalle oder ein Privathaus betreten – achten Sie auf den Stapel Sandalen an der Tür.</li><li><strong>Sprechen Sie leise</strong> und fragen Sie, bevor Sie Mönche oder betende Menschen fotografieren.</li><li>Wenn Sie Räucherstäbchen anzünden, nehmen Sie eine ungerade Zahl (eines oder drei) und stellen Sie sie mit der rechten Hand auf.</li></ul><h2>Begrüßungen und Gesten</h2><p>Ein kleines Nicken mit einem Lächeln ist der alltägliche Gruß. Reichen Sie Dinge – Geld, eine Visitenkarte, ein Geschenk – mit beiden Händen, oder mit der rechten Hand, während die linke leicht den Unterarm berührt. Um jemanden heranzuwinken, winken Sie mit der Handfläche nach unten; mit einem nach oben gekrümmten Finger zu locken gilt als unhöflich.</p><div class=\"tip\"><b>Tipp von Einheimischen</b><p>Lernen Sie zwei Wendungen: <em>xin chào</em> (Hallo) und <em>cảm ơn</em> (Danke). Auch schlecht ausgesprochen, aber mit einem Lächeln, wirken sie Wunder – besonders bei den älteren Händlerinnen und Händlern auf dem Han-Markt.</p></div><h2>Geld, Handeln und Trinkgeld</h2><p>In Restaurants und Geschäften mit ausgezeichneten Preisen gelten Festpreise. Auf Märkten ist höfliches Handeln üblich – beginnen Sie bei etwa zwei Dritteln des genannten Preises, bleiben Sie locker und gehen Sie mit einem Lächeln, wenn Sie sich nicht einig werden. Trinkgeld wird nicht erwartet, doch Aufrunden für einen guten Fahrer, Guide oder Spa-Therapeuten (20.000–50.000 VND) wird immer geschätzt.</p><h2>Familie, Alter und Gesicht</h2><p>Der Respekt vor Älteren ist tief verwurzelt. Lassen Sie die älteste Person am Tisch zuerst essen und schenken Sie anderen ein, bevor Sie sich selbst bedienen. Vermeiden Sie öffentlichen Ärger: Wer laut wird, lässt alle Beteiligten das Gesicht verlieren und löst das Problem selten. Eine ruhige, freundliche Bitte führt weit schneller zum Ziel.</p><blockquote>„Werden Sie langsamer, sagen Sie zweimal Danke, und man wird Sie behandeln wie einen Cousin.“</blockquote><h2>Während Tet</h2><p>Das Mondneujahr (Ende Januar oder Februar) ist die wichtigste Woche des Jahres. Viele Familienrestaurants schließen für mehrere Tage, die Preise steigen und die Verkehrsmittel sind ausgebucht – doch die Stadt ist geschmückt mit gelben Aprikosenblüten und roten Laternen. Wenn Sie in dieser Zeit kommen, buchen Sie früh und grüßen Sie mit <em>chúc mừng năm mới</em>: ein gutes neues Jahr.</p>"
+    },
+    "hoian": {
+      "title": "Hoi An bei Nacht: Laternen, Schneider und der Fluss im Vollmond",
+      "excerpt": "Fünfundvierzig Minuten von Da Nang entfernt färbt sich ein Handelshafen aus dem 15. Jahrhundert bei Sonnenuntergang golden. So erleben Sie ihn von seiner schönsten Seite.",
+      "content": "<p>Hoi An war einst einer der geschäftigsten Häfen Südostasiens, in dem japanische, chinesische und portugiesische Kaufleute mit Seide und Porzellan handelten. Die Händler zogen weiter, ihre Häuser blieben. Heute ist die Altstadt UNESCO-Welterbe: senfgelbe Ladenhäuser, hölzerne Versammlungshallen und eine überdachte Brücke, die die japanische Gemeinde um 1590 errichtete.</p><h2>Die schönsten Stunden</h2><p>Kommen Sie am späten Nachmittag. Spazieren Sie zwischen 16 und 18 Uhr durch die stillen Gassen, wenn das Licht weich wird und die Tagesausflügler aufbrechen, und bleiben Sie bis zur Dämmerung – dem Moment, in dem die Seidenlaternen angehen und die ganze Stadt leuchtet.</p><figure class=\"wide\"><img src=\"{{img:hoian_night}}\" alt=\"Eine Gasse in Hoi An bei Nacht, beleuchtet von Seidenlaternen\"><figcaption>Laternen in einer Seitengasse der Altstadt.</figcaption></figure><h2>Die Vollmondnacht</h2><p>Am 14. Tag jedes Mondmonats feiert Hoi An seine Laternennacht. Das elektrische Licht in der Altstadt wird gedimmt, und Familien setzen Papierlaternen mit Kerzen auf den Thu-Bon-Fluss – für Glück und zu Ehren ihrer Ahnen. Sie können von einem kleinen Holzboot aus mitmachen – touristisch, ja, aber unbestreitbar magisch.</p><div class=\"tip\"><b>Tipp von Einheimischen</b><p>Für die Altstadt ist ein Eintrittsticket erforderlich, das mehrere historische Häuser und Versammlungshallen einschließt. Kaufen Sie es an einem offiziellen Schalter; die Preise ändern sich, prüfen Sie sie also vor Ort.</p></div><h2>Schneider, Laternen und Handwerk</h2><p>Die Schneider von Hoi An fertigen einen Anzug, ein Kleid oder einen <em>áo dài</em> in 24–48 Stunden. Wählen Sie ein Geschäft, das Ihr Hotel empfiehlt, bringen Sie ein Lieblingsstück zum Nachschneidern mit und planen Sie Zeit für zwei Anproben ein. In Laternenwerkstätten lernen Sie in etwa einer Stunde, Seide über einen Bambusrahmen zu spannen – ein schönes Souvenir, das sich flach für den Koffer zusammenfalten lässt.</p><h2>Jenseits der Altstadt</h2><ul><li><strong>Kokoswald von Cam Thanh:</strong> eine kurze Fahrt nach Osten, wo Bootsleute ihre runden Korbboote zwischen den Palmen kreisen lassen.</li><li><strong>Gemüsedorf Tra Que:</strong> Kräutergärten, gedüngt mit Seetang aus dem Fluss; kochen Sie mittags mit einer einheimischen Familie.</li><li><strong>An Bang Beach:</strong> ein entspannter Strandabschnitt mit Seafood-Hütten, zehn Minuten mit dem Fahrrad.</li></ul><h2>Anreise</h2><p>Hoi An liegt etwa 30 km vom Zentrum Da Nangs entfernt – 45 Minuten mit Grab oder Privatwagen. Viele Besucher wohnen in Da Nang am Strand und verbringen ein oder zwei Abende in Hoi An; andere machen es umgekehrt. Unser Concierge berät Sie gern, was besser zu Ihnen passt.</p>"
+    },
+    "marble": {
+      "title": "Stein, Räucherwerk und Meer: die Marmorberge und Linh Ung",
+      "excerpt": "Höhlen, durch die Sonnenstrahlen fallen, eine 67 Meter hohe Lady Buddha, die über die Bucht wacht – die spirituelle Seite Da Nangs.",
+      "content": "<p>Unvermittelt erheben sich die fünf Marmorberge – Ngu Hanh Son – aus der Ebene zwischen Da Nang und Hoi An. Benannt sind sie nach den fünf Elementen: Metall, Holz, Wasser, Feuer und Erde. Seit Jahrhunderten bieten sie Pagoden, Grotten und Einsiedlern Schutz, und im Dorf zu ihren Füßen wird der Stein noch immer von Hand bearbeitet.</p><h2>Thuy Son, der Wasserberg</h2><p>Nur der größte Gipfel ist für Besucher zugänglich. Steigen Sie die Steinstufen hinauf (oder nehmen Sie den Aufzug bis zur Hälfte), um die Pagoden Tam Thai und Linh Ung zu erreichen, und folgen Sie dann den Pfaden in die Höhlen. Die eindrucksvollste ist Huyen Khong: eine gewaltige Grotte, in der das Sonnenlicht durch Öffnungen in der Decke auf Altäre und Statuen fällt, durch schwebende Schwaden von Räucherwerk.</p><div class=\"tip\"><b>Tipp von Einheimischen</b><p>Kommen Sie zur Öffnungszeit (gegen 7 Uhr) – es ist kühler, ruhiger, und das Licht in Huyen Khong ist am Vormittag am schönsten. Tragen Sie Schuhe mit gutem Profil; die Stufen können rutschig sein.</p></div><h2>Lady Buddha in Son Tra</h2><p>Auf der anderen Seite der Stadt steht in der Linh-Ung-Pagode auf der Halbinsel Son Tra die 67 Meter hohe Statue der Quan The Am – der Lady Buddha, Göttin der Barmherzigkeit –, die zum Meer blickt, um die Fischer zu beschützen. Einheimische beten hier vor Reisen und Prüfungen; Besucher kommen wegen des Blicks über die ganze Bucht.</p><figure class=\"wide\"><img src=\"{{img:lady_buddha}}\" alt=\"Die weiße Lady-Buddha-Statue an der Linh-Ung-Pagode, Son Tra\"><figcaption>Quan The Am an der Linh-Ung-Pagode, mit Blick aufs Meer.</figcaption></figure><h2>Richtig verhalten</h2><ul><li>Kleiden Sie sich dezent: Schultern und Knie bedeckt.</li><li>Ziehen Sie die Schuhe aus, bevor Sie Gebetshallen betreten.</li><li>Umrunden Sie Stupas und Statuen im Uhrzeigersinn.</li><li>Spenden sind willkommen, aber nie Pflicht.</li></ul><h2>Beides verbinden</h2><p>Die Marmorberge liegen an der Straße nach Hoi An und passen daher gut in einen Nachmittagsausflug Richtung Süden. Linh Ung liegt 20 Minuten nördlich des Zentrums – kombinieren Sie den Besuch mit einer Fahrt rund um Son Tra und einem Drink am Wasser bei Sonnenuntergang.</p>"
+    },
+    "food": {
+      "title": "Zwölf Dinge, die Sie in Da Nang essen sollten",
+      "excerpt": "Kurkuma-Nudeln, Reispapier mit Schweinefleisch, Fischkuchensuppe im Morgengrauen – die Liste von Einheimischen, und wie man bestellt.",
+      "content": "<p>Die Küche Zentralvietnams ist kräftiger als die des Nordens und weniger süß als die des Südens: Chili, fermentierte Fischsauce, frische Kräuter und viel Knusprigkeit. Die meisten der besten Gerichte kosten weniger als ein Kaffee in Europa und werden auf niedrigen Plastikhockern gegessen. Hier fangen Sie am besten an.</p><h2>Das Wesentliche</h2><ol><li><strong>Mì Quảng</strong> – das Aushängeschild der Region: breite, mit Kurkuma gefärbte Reisnudeln in wenig kräftiger Brühe, mit Schweinefleisch, Garnelen oder Huhn, Erdnüssen, Kräutern und einem Sesam-Reiscracker, den man darüberbröselt.</li><li><strong>Bánh tráng cuốn thịt heo</strong> – dünne Scheiben gekochtes Schweinefleisch, am Tisch mit Kräutern und Gurke in Reispapier gerollt und in würzige Sardellensauce getunkt.</li><li><strong>Bún chả cá</strong> – eine klare, leicht süßliche Brühe mit Fischküchlein, Kürbis und Ananas. Ein Frühstück à la Da Nang.</li><li><strong>Bánh xèo</strong> – kleine knusprige Reispfannkuchen mit Garnelen und Schweinefleisch, eingewickelt in Salat und Reispapier.</li><li><strong>Bún mắm nêm</strong> – Reisfadennudeln mit Schweinefleisch und einem Dressing aus fermentierten Sardellen. Intensiv, mit Suchtpotenzial, sehr lokal.</li><li><strong>Meeresfrüchte</strong> – entlang der Strandstraße wählen Sie lebende Muscheln, Krabben und Tintenfisch aus den Becken und lassen sie mit Chili und Limette grillen.</li></ol><figure class=\"wide\"><img src=\"{{img:miquang}}\" alt=\"Eine Schale Mì-Quảng-Nudeln mit Sesam-Reiscracker\"><figcaption>Mì Quảng, das Nudelgericht von Quang Nam und Da Nang.</figcaption></figure><h2>Aus Hoi An</h2><ol start=\"7\"><li><strong>Cao lầu</strong> – bissfeste Nudeln mit Schweinefleisch und knusprigen Croûtons, die es nur in Hoi An gibt.</li><li><strong>Cơm gà</strong> – Kurkuma-Hühnerreis mit gezupftem Hühnerfleisch und Kräutern.</li><li><strong>Bánh mì</strong> – die Baguettes aus Hoi An sind legendär: krachende Kruste, Pastete, Kräuter und Chili.</li></ol><h2>Etwas Süßes</h2><ol start=\"10\"><li><strong>Chè</strong> – süße Suppen und Puddings aus Bohnen, Gelee und Kokosmilch, auf Eis serviert.</li><li><strong>Tropische Früchte</strong> – Mango, Drachenfrucht, Rambutan und Mangostan vom Markt.</li><li><strong>Cà phê muối</strong> – Salzkaffee: starker Filterkaffee unter einer gesalzenen Sahnehaube. Mehr dazu in unserem Kaffee-Guide.</li></ol><div class=\"tip\"><b>So bestellen Sie</b><p>Zeigen, lächeln, mit den Fingern die Anzahl der Schalen anzeigen. Kräuter und Chili auf dem Tisch sind kostenlos – bedienen Sie sich. Ist ein Lokal um 7 Uhr morgens voller Einheimischer, setzen Sie sich; das ist die beste Bewertung.</p></div><h2>Wo Einheimische essen</h2><p>Der Han-Markt und der Con-Markt haben Garküchenbereiche, in denen Sie bei einem Besuch mehrere Gerichte probieren können. Abends sind die Straßen rund um den Nachtmarkt von Son Tra und das Viertel An Thuong nahe dem My Khe Beach lebhaft und ideal für Neulinge. Für die oben genannten Gerichte fragen Sie unseren Concierge – wir führen eine Liste familiengeführter Lokale, in denen wir selbst essen.</p>"
+    },
+    "coffee": {
+      "title": "Kaffee auf zentralvietnamesische Art",
+      "excerpt": "Langsamer Filter, Kondensmilch, gesalzene Sahne und Ei – wie ein ganzes Land lernte, bei einem Glas Kaffee innezuhalten.",
+      "content": "<p>Vietnam ist der zweitgrößte Kaffeeproduzent der Welt, und in Da Nang ist Kaffee weniger ein Getränk als eine Art, Zeit zu verbringen. Die Cafés öffnen vor Sonnenaufgang; um sechs säumen niedrige, zur Straße gewandte Stühle die Gehwege, und jeder davon ist besetzt.</p><h2>Was Sie bestellen sollten</h2><ul><li><strong>Cà phê đen đá</strong> – starker schwarzer Kaffee auf Eis, langsam durch einen kleinen Metallfilter, den <em>phin</em>, gebrüht.</li><li><strong>Cà phê sữa đá</strong> – derselbe, mit gesüßter Kondensmilch. Der Klassiker.</li><li><strong>Bạc xỉu</strong> – viel Milch, wenig Kaffee. Sanft und süß.</li><li><strong>Cà phê muối</strong> – Salzkaffee, entstanden in Hue: eine dicke, leicht gesalzene Sahne auf dunklem Kaffee. Zunächst nicht umrühren, sondern durch den Schaum trinken.</li><li><strong>Cà phê trứng</strong> – Eierkaffee, eine Erfindung aus Hanoi: Eigelb, mit Zucker zu einer cremigen Krone aufgeschlagen.</li><li><strong>Cà phê dừa</strong> – Kaffee, gemixt mit Kokoscreme und Eis. Perfekt um 14 Uhr im Juli.</li></ul><figure class=\"wide\"><img src=\"{{img:coffee}}\" alt=\"Vietnamesischer Eiskaffee mit Milch\"><figcaption>Cà phê sữa đá: langsam, stark und süß.</figcaption></figure><h2>Der Rhythmus eines Cafés</h2><p>Bestellen, hinsetzen, warten. Der Filter braucht fünf Minuten, und danach drängt Sie niemand – oft bekommen Sie gratis ein Glas Eistee (<em>trà đá</em>), das nachgefüllt wird, solange Sie bleiben. Bezahlt wird beim Gehen.</p><div class=\"tip\"><b>Tipp von Einheimischen</b><p>Vietnamesischer Kaffee ist überwiegend Robusta: etwa doppelt so viel Koffein wie Arabica. Wenn Sie empfindlich sind, bestellen Sie <em>bạc xỉu</em> oder teilen Sie sich einen Kaffee zu zweit.</p></div><h2>Wo man ihn trinkt</h2><p>Für das echte Erlebnis wählen Sie bei Sonnenaufgang irgendein Straßencafé mit niedrigen Hockern am Han-Fluss. Für die Aussicht gibt es am Fluss und am Strand elegante mehrstöckige Cafés mit Balkonen. Nehmen Sie einen <em>phin</em>-Filter und eine Tüte lokaler Bohnen vom Han-Markt mit nach Hause – das nützlichste Souvenir, das Sie kaufen werden.</p>"
+    },
+    "places": {
+      "title": "Zehn Orte, die Da Nang ausmachen",
+      "excerpt": "Eine Brücke, getragen von riesigen Händen, ein Drache, der Feuer speit, eine Halbinsel voller Languren – die Orte, die Ihre Zeit wert sind.",
+      "content": "<p>Da Nang ist kompakt: Strand, Fluss und Berge liegen nie mehr als zwanzig Minuten auseinander. Das sind die zehn Orte, an die wir unsere eigenen Freunde mitnehmen.</p><h2>1. My Khe Beach</h2><p>Kilometerlanger feiner Sand, mitten in der Stadt. Kommen Sie bei Sonnenaufgang, wenn die Fischer ihre runden Korbboote zu Wasser lassen und Hunderte Einheimische vor der Arbeit schwimmen und Sport treiben.</p><h2>2. Halbinsel Son Tra</h2><p>Ein bewaldeter Berg, der direkt aus dem Meer aufsteigt – Heimat des seltenen Rotschenkligen Kleideraffen. Fahren Sie die Küstenstraße mit dem Auto oder Motorrad entlang, halten Sie an der Linh-Ung-Pagode und der Lady Buddha und schwimmen Sie in einer stillen Bucht.</p><h2>3. Die Drachenbrücke</h2><p>Ein goldener Drache, der sich über den Han-Fluss spannt. Samstag- und sonntagabends um 21 Uhr speit er Feuer und dann Wasser – kommen Sie früh, um einen Platz am Ostufer zu ergattern.</p><figure class=\"wide\"><img src=\"{{img:golden_clouds}}\" alt=\"Die Goldene Brücke, getragen von zwei riesigen Steinhänden über den Wolken\"><figcaption>Die Goldene Brücke in den Ba Na Hills an einem nebligen Morgen.</figcaption></figure><h2>4. Ba Na Hills & die Goldene Brücke</h2><p>Eine lange Seilbahn führt hinauf zu einem Bergresort auf 1.400 Metern Höhe, wo die Goldene Brücke von zwei gewaltigen Steinhänden getragen zu werden scheint. Fahren Sie früh an einem Wochentag; gegen Mittag ziehen Wolken und Menschenmengen auf.</p><h2>5. Die Marmorberge</h2><p>Kalksteingipfel voller Höhlen und Pagoden an der Straße nach Hoi An. Wie Sie sie am besten besuchen, erklärt unser eigener Guide.</p><h2>6. Altstadt von Hoi An</h2><p>Fünfundvierzig Minuten südlich, laternenbeleuchtet und zeitlos. In unserer Hoi-An-Geschichte lesen Sie, wann Sie am besten hinfahren.</p><h2>7. Han-Markt & Con-Markt</h2><p>Zwei der belebtesten Märkte der Stadt: getrockneter Fisch, Stoffe, Kaffeebohnen, Obst und Garküchen für ein ehrliches Mittagessen.</p><h2>8. Hai-Van-Pass</h2><p>Die Küstenstraße führt nach Norden über die Berge, mit weiten Ausblicken auf die Lagune von Lang Co – eine der großartigsten Strecken Asiens. Buchen Sie ein Auto oder schließen Sie sich einer Motorradtour mit professionellem Fahrer an.</p><h2>9. Korbboote in Cam Thanh</h2><p>In den von Kokospalmen gesäumten Wasserwegen bei Hoi An lassen Bootsleute die runden <em>thúng chai</em> zur Musik kreiseln. Unbeschwert, und die Palmen sind wunderschön.</p><h2>10. Der Han-Fluss bei Nacht</h2><p>Flanieren Sie über die Uferpromenade, während die Brücken aufleuchten, machen Sie eine kurze Flussfahrt oder suchen Sie sich eine Rooftop-Bar am Ostufer. Im Sommer erleuchtet das Internationale Feuerwerksfestival von Da Nang den Himmel über dem Fluss.</p><div class=\"tip\"><b>Tipp von Einheimischen</b><p>Die Berge (Ba Na, Son Tra) am Morgen, den Strand am späten Nachmittag und den Fluss am Abend. Die Mittagszeit von Mai bis August gehört dem Essen, dem Kaffee und einem Nickerchen.</p></div>"
+    },
+    "practical": {
+      "title": "Vor dem Abflug: Visa, Geld, SIM-Karten und Unterwegssein",
+      "excerpt": "Alles, was Erstbesucher unserer Meinung nach wissen sollten – gelassen erklärt, ohne Schauergeschichten.",
+      "content": "<p>Da Nang ist eine der einfachsten Städte Vietnams für einen ersten Besuch: ein kleiner internationaler Flughafen zehn Minuten vom Zentrum, saubere Strände und Menschen, die an Gäste gewöhnt sind. Mit ein wenig Vorbereitung wird alles mühelos.</p><h2>Visa</h2><p>Vietnam bietet Staatsangehörigen aller Länder ein <strong>E-Visum</strong> an, das bis zu 90 Tage gültig ist und online über das Regierungsportal (evisa.gov.vn) beantragt wird. Staatsangehörige mehrerer Länder – darunter Japan, Südkorea, Russland, Deutschland und Frankreich – können derzeit <strong>bis zu 45 Tage ohne Visum</strong> einreisen. Die Regeln ändern sich, prüfen Sie daher vor der Flugbuchung immer das offizielle Portal oder fragen Sie bei Ihrer Botschaft nach. Ihr Reisepass sollte noch mindestens sechs Monate gültig sein.</p><h2>Ankunft</h2><p>Der Internationale Flughafen Da Nang (DAD) hat Direktflüge aus Seoul, Busan, Tokio, Osaka, Shanghai, Hongkong, Taipeh, Singapur, Bangkok und weiteren Städten. Das Stadtzentrum ist mit dem Auto etwa 10 Minuten entfernt, der My Khe Beach etwa 15. Grab ist in der Ankunftshalle verfügbar; unser Concierge kann einen Fahrer organisieren, der Sie mit Namensschild erwartet.</p><h2>Geld</h2><ul><li>Die Währung ist der Vietnamesische Đồng (VND). Die Scheine haben viele Nullen – 500.000 ist der größte.</li><li>Karten werden in Hotels, Einkaufszentren und vielen Restaurants akzeptiert; auf Märkten und an Garküchen wird nur bar bezahlt.</li><li>Geldautomaten gibt es überall. Wechselstuben am Han-Markt und Goldgeschäfte bieten oft gute Kurse.</li></ul><h2>Telefon und Internet</h2><p>Kaufen Sie am Flughafen eine Touristen-SIM oder eSIM (Viettel, Vinaphone oder Mobifone) – mobile Daten sind günstig und schnell. WLAN ist in fast jedem Café und Hotel kostenlos. Laden Sie Grab und eine Übersetzungs-App herunter, bevor Sie landen.</p><h2>Unterwegs</h2><ul><li><strong>Grab</strong> (Auto oder Motorrad) ist die einfachste Art, sich fortzubewegen – mit Festpreisen in der App.</li><li><strong>Taxis:</strong> Nutzen Sie Unternehmen mit Taxameter; Vinasun und Mai Linh sind zuverlässig.</li><li><strong>Privatwagen mit Fahrer</strong> für Tagesausflüge nach Hoi An, in die Ba Na Hills oder über den Hai-Van-Pass.</li><li>Wer ein Motorrad mietet, braucht einen gültigen, in Vietnam anerkannten Führerschein. Wenn Sie zu Hause nicht fahren, fangen Sie nicht hier damit an.</li></ul><div class=\"tip\"><b>Die Straße überqueren</b><p>Gehen Sie langsam und gleichmäßig. Bleiben Sie nicht stehen und rennen Sie nicht – die Fahrer fließen um Sie herum. Beim ersten Mal scheint es unmöglich, danach ganz selbstverständlich.</p></div><h2>Wetter</h2><p>Die Trockenzeit dauert ungefähr von Februar bis August, das beste Strandwetter herrscht von März bis Mai. Juni bis August ist es heiß (oft 35 °C) und lebhaft. Von September bis Dezember kommt die Regenzeit, mit Taifungefahr im Oktober und November – Flüge und Pläne können sich ändern, doch es gibt auch viele sonnige Tage.</p><h2>Gesundheit und Sicherheit</h2><p>Da Nang ist sicher und freundlich. Trinken Sie abgefülltes oder gefiltertes Wasser, verwenden Sie großzügig Sonnencreme und halten Sie Wertsachen auf dem Motorrad außer Sichtweite. Eine Reiseversicherung wird dringend empfohlen. Internationale Krankenhäuser und Apotheken finden Sie im Stadtzentrum problemlos.</p>"
+    },
+    "itinerary": {
+      "title": "Fünf entspannte Tage in Da Nang und Hoi An",
+      "excerpt": "Morgens die Berge, nachmittags das Meer, abends die Laternen – eine Reiseroute mit Raum zum Durchatmen.",
+      "content": "<p>Fünf Tage sind ideal: genug für den Strand, die Berge, Hoi An und ein wenig Nichtstun. Passen Sie alles nach Belieben an – und lassen Sie unseren Concierge jeden Programmpunkt für Sie buchen.</p><h2>Tag 1 – Ankommen und zur Ruhe kommen</h2><p>Check-in in der Nähe des My Khe Beach. Ein Bad am späten Nachmittag, dann ein Seafood-Dinner an der Strandstraße. Spazieren Sie am Han-Fluss entlang, während die Brücken aufleuchten. Früh schlafen gehen.</p><h2>Tag 2 – Son Tra und das Meer</h2><p>Um 5:30 Uhr aufstehen für den Sonnenaufgang am Strand mit den Korbbooten. Zum Frühstück <em>bún chả cá</em>. Fahren Sie über die Halbinsel Son Tra: Linh-Ung-Pagode und Lady Buddha, ein Halt zum Languren-Beobachten, eine stille Bucht. Nachmittags ein Nickerchen, dann Drinks am Wasser bei Sonnenuntergang.</p><h2>Tag 3 – Ba Na Hills und die Goldene Brücke</h2><p>Brechen Sie um 7:30 Uhr auf, um vor den Menschenmengen an der Seilbahn zu sein. Gehen Sie im Morgennebel über die Goldene Brücke, erkunden Sie die Gärten und seien Sie am Nachmittag zurück in der Stadt. Abends essen Sie <em>bánh tráng cuốn thịt heo</em> und sehen – wenn Wochenende ist – um 21 Uhr zu, wie die Drachenbrücke Feuer speit.</p><figure class=\"wide\"><img src=\"{{img:basket}}\" alt=\"Korbboote zwischen Kokospalmen bei Hoi An\"><figcaption>Korbboote im Kokoswald von Cam Thanh.</figcaption></figure><h2>Tag 4 – Von den Marmorbergen nach Hoi An</h2><p>Vormittags in den Höhlen der Marmorberge. Mittags <em>cao lầu</em> in Hoi An, dann eine Korbbootfahrt im Kokoswald von Cam Thanh oder ein Kochkurs in Tra Que. Spazieren Sie durch die Altstadt, wenn die Laternen angehen; setzen Sie eine Kerze auf den Fluss. Übernachten Sie in Hoi An oder kehren Sie nach Da Nang zurück.</p><h2>Tag 5 – Kaffee, Markt, Abschied</h2><p>Salzkaffee am Fluss, ein letzter Bummel über den Han-Markt für Kaffeebohnen, einen <em>phin</em>-Filter und getrocknete Mango. Eine Massage vor dem Abflug – der Flughafen ist nur zehn Minuten entfernt.</p><div class=\"tip\"><b>Länger bleiben?</b><p>Ergänzen Sie einen Tagesausflug nach Hue über den Hai-Van-Pass (etwa 2½ Stunden pro Strecke) oder zum Heiligtum My Son, einer zum UNESCO-Welterbe zählenden Tempelanlage der Cham im Dschungel.</p></div><h2>Wo Sie wohnen</h2><p>Für diese Route empfehlen wir, die Nächte aufzuteilen: drei in Da Nang (am Strand oder am Fluss) und eine oder zwei in Hoi An. Nennen Sie uns Ihre Reisedaten und Ihr Budget – wir schicken Ihnen eine kurze, ehrliche Auswahl.</p>"
+    }
+  }
+}

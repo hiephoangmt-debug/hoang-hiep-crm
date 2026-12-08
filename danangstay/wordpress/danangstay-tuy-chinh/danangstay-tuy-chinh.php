@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.18.0
+ * * Version: 3.19.1
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -403,6 +403,36 @@ add_action('rest_api_init', function () {
                 pll_save_post_translations(array_merge($merged, $map));
             }
             return ['ok' => true, 'translations' => pll_get_post_translations(reset($map))];
+        },
+    ]);
+
+    // Xuất giao diện đang dùng thành zip (base64) – chỉ quản trị, dùng để nhân bản sang site khác
+    register_rest_route('danangstay/v1', '/theme-export', [
+        'methods' => 'GET',
+        'permission_callback' => function () {
+            return current_user_can('install_themes') && current_user_can('edit_theme_options');
+        },
+        'callback' => function () {
+            if (!class_exists('ZipArchive')) {
+                return new WP_Error('no_zip', 'Máy chủ thiếu ZipArchive', ['status' => 500]);
+            }
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+            $slug = get_stylesheet();
+            $dir = get_stylesheet_directory();
+            $tmp = wp_tempnam($slug . '.zip');
+            $zip = new ZipArchive();
+            if ($zip->open($tmp, ZipArchive::OVERWRITE) !== true) {
+                return new WP_Error('zip_fail', 'Không tạo được zip', ['status' => 500]);
+            }
+            $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir, FilesystemIterator::SKIP_DOTS));
+            foreach ($it as $file) {
+                $rel = substr($file->getPathname(), strlen($dir) + 1);
+                $zip->addFile($file->getPathname(), $slug . '/' . str_replace('\\', '/', $rel));
+            }
+            $zip->close();
+            $data = base64_encode((string) file_get_contents($tmp));
+            @unlink($tmp);
+            return ['slug' => $slug, 'zip_base64' => $data];
         },
     ]);
 

@@ -1,0 +1,790 @@
+{
+ "ui": {
+  "seo_home_title": "DanangStay — Cẩm nang du lịch Đà Nẵng & Hội An do người địa phương viết, kèm dịch vụ concierge khách sạn",
+  "seo_home_desc": "Cẩm nang Đà Nẵng và Hội An từ người địa phương: văn hoá, ẩm thực, biển, Bà Nà, lịch trình, thời tiết và thị thực — cùng dịch vụ concierge miễn phí chọn khách sạn cho bạn.",
+  "at_a_glance": "Tóm lược",
+  "faq_title": "Những câu hỏi thường gặp",
+  "updated": "Cập nhật",
+  "by_editors": "Ban biên tập DanangStay — những người đang sống ở Đà Nẵng",
+  "on_this_page": "Trong bài này",
+  "map_kicker": "Toàn cảnh",
+  "map_title": "Mọi thứ đều <em>gần hơn bạn nghĩ</em>",
+  "map_sub": "Đà Nẵng nằm trong một vòng cung bờ biển giữa đèo Hải Vân và Hội An. Thời gian tính bằng ô tô từ trung tâm thành phố.",
+  "map_centre": "Trung tâm",
+  "map_sea": "Biển Đông",
+  "map_river": "Sông Hàn",
+  "pl_haivan": "Đèo Hải Vân",
+  "pl_bana": "Bà Nà Hills",
+  "pl_sontra": "Bán đảo Sơn Trà",
+  "pl_airport": "Sân bay",
+  "pl_mykhe": "Biển Mỹ Khê",
+  "pl_marble": "Ngũ Hành Sơn",
+  "pl_hoian": "Hội An",
+  "pl_hue": "Đi Huế",
+  "min": "phút",
+  "hr": "giờ",
+  "areas_kicker": "Nên ở đâu",
+  "areas_title": "Chọn <em>khu vực của bạn</em>",
+  "areas_more": "So sánh các khu vực",
+  "area_beach": "Mỹ Khê & An Thượng",
+  "area_beach_d": "Cát biển ngay trước cửa, quán cà phê và hải sản ở mọi góc phố. Lựa chọn toàn diện nhất.",
+  "area_river": "Sông Hàn & trung tâm",
+  "area_river_d": "Ánh đèn thành phố, chợ búa và Cầu Rồng. Giá rất hợp lý, cách biển 10 phút.",
+  "area_sontra": "Sơn Trà",
+  "area_sontra_d": "Những resort ẩn mình giữa rừng và biển. Sang trọng tĩnh lặng, tiện nhất khi có xe riêng.",
+  "area_hoian": "Hội An",
+  "area_hoian_d": "Đèn lồng, đồng lúa và biệt thự ven sông. Chậm rãi và lãng mạn.",
+  "how_kicker": "Cách hoạt động",
+  "how_title": "Từ mơ ước đến <em>lúc nhận phòng</em>",
+  "how_1": "Đọc cẩm nang và chọn những điều bạn yêu thích.",
+  "how_2": "Cho chúng tôi biết ngày đi, ngân sách và phong cách — bằng ngôn ngữ của bạn.",
+  "how_3": "Nhận 2–3 chỗ nghỉ được chọn kỹ kèm nhận xét thật lòng, thường chỉ trong vài giờ.",
+  "how_4": "Đặt trực tiếp với giá của chúng tôi. Chúng tôi luôn sẵn sàng hỗ trợ suốt chuyến đi.",
+  "fact_time": "Thời gian cần",
+  "fact_best": "Thời điểm đẹp",
+  "fact_cost": "Chi phí",
+  "fact_from": "Từ trung tâm",
+  "fact_wear": "Trang phục",
+  "fact_good": "Phù hợp"
+ },
+ "articles": {
+  "etiquette": {
+   "summary": [
+    "Che vai và đầu gối khi vào chùa; cởi giày dép khi vào nhà.",
+    "Đưa và nhận bằng hai tay; vẫy gọi người khác với lòng bàn tay úp xuống.",
+    "Chỉ trả giá nhẹ nhàng ở chợ; tiền boa không bắt buộc nhưng luôn được trân trọng.",
+    "Dịp Tết Nguyên đán nhiều quán gia đình đóng cửa — hãy đặt chỗ sớm."
+   ],
+   "facts": [
+    [
+     "shirt",
+     "fact_wear",
+     "Khăn choàng mỏng khi viếng chùa"
+    ],
+    [
+     "chat",
+     "fact_good",
+     "Xin chào · Cảm ơn"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Tiền boa 20.000–50.000 đồng (tuỳ ý)"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Ở Đà Nẵng có cần boa không?",
+     "a": "Ở Việt Nam tiền boa không bắt buộc, nhưng luôn được trân trọng. Làm tròn tiền hoặc gửi 20.000–50.000 đồng cho một bác tài, hướng dẫn viên hay kỹ thuật viên spa chu đáo là một cử chỉ đẹp."
+    },
+    {
+     "q": "Nên mặc gì khi viếng chùa ở Đà Nẵng?",
+     "a": "Che vai và đầu gối, cởi giày dép trước khi vào chánh điện. Một chiếc khăn choàng mỏng hoặc xà rông trong túi là đủ."
+    },
+    {
+     "q": "Ở Việt Nam có nên trả giá không?",
+     "a": "Có, ở chợ và các sạp hàng không niêm yết giá. Bắt đầu khoảng hai phần ba giá người bán đưa ra và giữ không khí vui vẻ. Cửa hàng và nhà hàng có giá in sẵn thì giá cố định."
+    }
+   ]
+  },
+  "hoian": {
+   "summary": [
+    "Hội An cách trung tâm Đà Nẵng khoảng 30 km (45 phút) về phía nam — và từ tháng 7/2025 đã thuộc thành phố Đà Nẵng.",
+    "Đến lúc 4 giờ chiều, dạo phố cổ trong nắng dịu, nán lại ngắm đèn lồng lúc chạng vạng.",
+    "Đêm phố cổ được tổ chức vào ngày 14 âm lịch hằng tháng.",
+    "Vào phố cổ cần vé tham quan; thợ may có thể hoàn thành quần áo trong 24–48 giờ."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Từ nửa ngày đến hai ngày"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "4–9 giờ tối; những đêm rằm"
+    ],
+    [
+     "car",
+     "fact_from",
+     "45 phút đi ô tô"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Hội An cách Đà Nẵng bao xa?",
+     "a": "Khoảng 30 km từ trung tâm Đà Nẵng — chừng 45 phút đi Grab hoặc xe riêng, và khoảng 35 phút từ biển Mỹ Khê."
+    },
+    {
+     "q": "Lễ hội đèn lồng Hội An diễn ra khi nào?",
+     "a": "Hằng tháng vào ngày 14 âm lịch. Đèn điện trong phố cổ được tắt bớt và các gia đình thả đèn hoa đăng trên sông Thu Bồn."
+    },
+    {
+     "q": "Nên ở Hội An hay Đà Nẵng?",
+     "a": "Đà Nẵng hợp hơn cho tắm biển, cuộc sống về đêm và các chuyến đi trong ngày; Hội An dành cho không khí hoài cổ và những buổi tối chậm rãi. Nhiều người chọn ở Đà Nẵng và dành một hai đêm ở Hội An."
+    },
+    {
+     "q": "Vào phố cổ Hội An có cần vé không?",
+     "a": "Có. Vé mua tại quầy chính thức cho phép vào phố cổ và tham quan một số nhà cổ, hội quán. Giá có thể thay đổi, nên kiểm tra khi đến nơi."
+    }
+   ]
+  },
+  "marble": {
+   "summary": [
+    "Năm ngọn Ngũ Hành Sơn mang tên ngũ hành; chỉ Thuỷ Sơn mở cửa cho khách tham quan.",
+    "Động Huyền Không là điểm nhấn — hãy đi sớm để mát mẻ và có ánh sáng dịu.",
+    "Tượng Phật Quan Âm cao 67 mét nằm ở một ngôi chùa khác — chùa Linh Ứng trên Sơn Trà, cách trung tâm 20 phút về phía bắc.",
+    "Ăn mặc kín đáo và mang giày có độ bám tốt."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "2–3 giờ"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "7–10 giờ sáng"
+    ],
+    [
+     "car",
+     "fact_from",
+     "20 phút đi ô tô"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Áo che vai, giày bám tốt"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Tham quan Ngũ Hành Sơn mất bao lâu?",
+     "a": "Hai đến ba giờ là đủ để leo Thuỷ Sơn, viếng các chùa và khám phá động Huyền Không."
+    },
+    {
+     "q": "Ngũ Hành Sơn có thang máy không?",
+     "a": "Có, thang máy đưa bạn lên một phần Thuỷ Sơn; đoạn còn lại là bậc đá."
+    },
+    {
+     "q": "Tượng Phật Quan Âm ở Đà Nẵng nằm ở đâu?",
+     "a": "Tại chùa Linh Ứng trên bán đảo Sơn Trà, cách trung tâm thành phố khoảng 20 phút về phía bắc. Tượng cao 67 mét, hướng mặt ra biển. (Trong Ngũ Hành Sơn cũng có một ngôi chùa tên Linh Ứng — đó là một nơi khác.)"
+    }
+   ]
+  },
+  "food": {
+   "summary": [
+    "Bắt đầu với Mì Quảng, bánh tráng cuốn thịt heo và bún chả cá.",
+    "Ở Hội An, hãy thử cao lầu, cơm gà và bánh mì Hội An.",
+    "Phần lớn các món có giá 30.000–60.000 đồng và được ăn trên ghế nhựa thấp.",
+    "Chợ Hàn và chợ Cồn là nơi dễ nhất để nếm nhiều món cùng lúc."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "30.000–60.000 đồng một món"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Bữa sáng 6–9 giờ"
+    ],
+    [
+     "pin",
+     "fact_good",
+     "Chợ Hàn & chợ Cồn"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Món ăn nổi tiếng nhất Đà Nẵng là gì?",
+     "a": "Mì Quảng — sợi mì gạo bản to vàng nghệ với chút nước dùng đậm đà, thịt heo hoặc tôm, đậu phộng, rau thơm và bánh tráng mè. Bánh tráng cuốn thịt heo và bún chả cá theo sát ngay sau."
+    },
+    {
+     "q": "Ăn hàng rong ở Đà Nẵng có an toàn không?",
+     "a": "Nhìn chung là có. Hãy chọn những quán đông khách, nấu tại chỗ trước mặt bạn, và uống nước đóng chai. Quán kín khách địa phương là dấu hiệu tốt nhất."
+    },
+    {
+     "q": "Đồ ăn Đà Nẵng có cay không?",
+     "a": "Ẩm thực miền Trung cay hơn miền Nam, nhưng ớt thường được để riêng để bạn tuỳ ý nêm thêm."
+    }
+   ]
+  },
+  "coffee": {
+   "summary": [
+    "Gọi cà phê sữa đá nếu muốn hương vị kinh điển.",
+    "Cà phê muối đến từ Huế; cà phê trứng đến từ Hà Nội.",
+    "Cà phê Việt chủ yếu là robusta — lượng caffeine gấp khoảng đôi arabica.",
+    "Một chiếc phin là món quà lưu niệm đáng mang về nhất."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "15.000–50.000 đồng"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Bình minh bên sông"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Bạc xỉu nếu nhạy cảm với caffeine"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Cà phê muối là gì?",
+     "a": "Đặc sản Huế: cà phê phin đậm phủ một lớp kem sánh, mằn mặn. Hãy nhấp qua lớp bọt trước khi khuấy."
+    },
+    {
+     "q": "Vì sao cà phê Việt Nam đậm như vậy?",
+     "a": "Phần lớn là robusta, có lượng caffeine gấp khoảng đôi arabica, lại được pha chậm qua chiếc phin nhôm nhỏ."
+    },
+    {
+     "q": "Cà phê sữa đá và bạc xỉu khác nhau thế nào?",
+     "a": "Cà phê sữa đá là cà phê đậm với sữa đặc và đá; bạc xỉu chủ yếu là sữa với chút cà phê — dịu và ngọt hơn."
+    }
+   ]
+  },
+  "places": {
+   "summary": [
+    "Biển, sông và núi đều cách nhau chừng 20 phút.",
+    "Núi buổi sáng, biển cuối chiều, sông về đêm.",
+    "Cầu Rồng phun lửa và phun nước vào 9 giờ tối thứ Bảy và Chủ nhật.",
+    "Bà Nà và Cầu Vàng cần trọn một buổi sáng; hãy đi sớm vào ngày thường."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "3–5 ngày cho những điểm chính"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Tháng Hai – tháng Tám"
+    ],
+    [
+     "car",
+     "fact_from",
+     "Hầu hết điểm đến trong 20 phút"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Đà Nẵng nổi tiếng với điều gì?",
+     "a": "Những bãi biển dài như Mỹ Khê, Cầu Rồng, Cầu Vàng ở Bà Nà, Ngũ Hành Sơn, bán đảo Sơn Trà và khoảng cách rất gần Hội An."
+    },
+    {
+     "q": "Cầu Rồng phun lửa lúc mấy giờ?",
+     "a": "9 giờ tối thứ Bảy và Chủ nhật. Rồng phun lửa, rồi phun nước. Bờ đông sông Hàn là nơi ngắm đẹp nhất; hãy đến sớm 20–30 phút."
+    },
+    {
+     "q": "Nên ở Đà Nẵng bao nhiêu ngày?",
+     "a": "Bốn đến năm ngày là đủ cho biển, Sơn Trà, Bà Nà, Ngũ Hành Sơn và một hai buổi tối ở Hội An mà không vội vã."
+    }
+   ]
+  },
+  "practical": {
+   "summary": [
+    "Công dân Việt Nam không cần thị thực; với bạn bè nước ngoài, e-visa (tối đa 90 ngày) mở cho mọi quốc tịch, một số nước được miễn thị thực 45 ngày — luôn kiểm tra cổng thông tin chính thức.",
+    "Sân bay cách trung tâm 10 phút; Grab hoạt động ở khắp nơi.",
+    "Khách nước ngoài có thể mua SIM hoặc eSIM ngay sảnh đến; cần tiền mặt khi đi chợ và ăn hàng rong.",
+    "Mùa khô khoảng tháng Hai – tháng Tám; mùa mưa tháng Chín – tháng Mười Hai."
+   ],
+   "facts": [
+    [
+     "car",
+     "fact_from",
+     "Sân bay → trung tâm 10 phút"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Tiền mặt ở chợ; thẻ ở khách sạn"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Tháng Ba – tháng Năm"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "Bạn bè nước ngoài đến Đà Nẵng có cần thị thực không?",
+     "a": "Công dân Việt Nam không cần thị thực. Công dân mọi quốc gia có thể xin e-visa Việt Nam tối đa 90 ngày tại evisa.gov.vn. Công dân một số nước, gồm Nhật Bản, Hàn Quốc, Nga, Đức và Pháp, hiện được nhập cảnh miễn thị thực tối đa 45 ngày. Quy định có thể thay đổi — hãy kiểm tra trước khi đặt vé."
+    },
+    {
+     "q": "Ở Đà Nẵng có Grab không?",
+     "a": "Có. Grab ô tô và xe máy hoạt động khắp Đà Nẵng và Hội An, kể cả ở sân bay, với giá cố định trên ứng dụng."
+    },
+    {
+     "q": "Ở Đà Nẵng có dùng được thẻ tín dụng không?",
+     "a": "Khách sạn, trung tâm thương mại và nhiều nhà hàng nhận thẻ. Chợ, hàng rong và quán cà phê nhỏ chỉ nhận tiền mặt, còn ATM thì dễ tìm."
+    },
+    {
+     "q": "Đà Nẵng có an toàn cho du khách không?",
+     "a": "Có, Đà Nẵng được xem là một trong những thành phố an toàn và sạch sẽ nhất Việt Nam. Chỉ cần cẩn thận thông thường với đồ có giá trị và giao thông, và nên mua bảo hiểm du lịch."
+    }
+   ]
+  },
+  "itinerary": {
+   "summary": [
+    "Ngày 1 biển · Ngày 2 Sơn Trà · Ngày 3 Bà Nà · Ngày 4 Ngũ Hành Sơn & Hội An · Ngày 5 cà phê và chợ.",
+    "Chia số đêm: ba đêm ở Đà Nẵng, một hoặc hai đêm ở Hội An.",
+    "Kéo dài thêm với Huế qua đèo Hải Vân hoặc thánh địa Mỹ Sơn."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "5 ngày / 4–5 đêm"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Tháng Hai – tháng Tám"
+    ],
+    [
+     "users",
+     "fact_good",
+     "Cặp đôi, gia đình, người lần đầu đến"
+    ]
+   ],
+   "faq": [
+    {
+     "q": "5 ngày có đủ cho Đà Nẵng và Hội An không?",
+     "a": "Đủ. Năm ngày cho phép bạn tận hưởng biển, Sơn Trà, Bà Nà, Ngũ Hành Sơn và Hội An với nhịp độ thong thả."
+    },
+    {
+     "q": "Có nên đi Bà Nà vào ngày thường không?",
+     "a": "Nên. Ngày thường vắng hơn hẳn. Khởi hành trước 7:30 sáng để đến cáp treo trước đám đông và trước khi mây kéo đến vào buổi trưa."
+    }
+   ]
+  },
+  "wheretostay": {
+   "title": "Ở đâu khi đến Đà Nẵng: so sánh các khu vực",
+   "excerpt": "Sát biển, ven sông, resort giữa rừng hay phố đèn lồng? Một so sánh thật lòng từ người địa phương — kèm bản đồ — để bạn dễ chọn.",
+   "summary": [
+    "Lần đầu đến: ở gần biển Mỹ Khê (khu An Thượng) — biển, quán ăn và cà phê đều trong tầm đi bộ.",
+    "Giá tốt và nhịp sống phố thị: trung tâm ven sông Hàn, cách biển 10 phút.",
+    "Sang trọng tĩnh lặng: resort trên bán đảo Sơn Trà hoặc dải biển dài về phía Hội An.",
+    "Lãng mạn và đậm không khí: một hoặc hai đêm ở Hội An."
+   ],
+   "facts": [
+    [
+     "pin",
+     "fact_good",
+     "Biển · Sông · Sơn Trà · Hội An"
+    ],
+    [
+     "car",
+     "fact_from",
+     "Mọi khu vực trong vòng 45 phút"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Từ khoảng US$30 đến hơn US$500 một đêm"
+    ]
+   ],
+   "content": "<p>Đà Nẵng đủ nhỏ để chẳng nơi nào là xa — nhưng chỗ bạn ngủ lại định hình cả chuyến đi. Thức dậy với tiếng sóng, hay với nhịp phố cựa mình bên sông? Đi bộ đến bữa tối, hay được đưa đến một vịnh nhỏ giữa rừng? Đây là cách chúng tôi vẫn giải thích cho bạn bè.</p>[ds_map]<h2>So sánh nhanh</h2><table class=\"compare\"><thead><tr><th>Khu vực</th><th>Phù hợp nhất</th><th>Cảm nhận</th><th>Đến biển</th><th>Đến sân bay</th></tr></thead><tbody><tr><td><strong>Mỹ Khê & An Thượng</strong></td><td>Lần đầu đến, cặp đôi, gia đình</td><td>Thư thái, dễ đi bộ, quốc tế</td><td>Ngay trên biển</td><td>15 phút</td></tr><tr><td><strong>Trung tâm ven sông Hàn</strong></td><td>Giá tốt, nhịp sống phố, chuyến ngắn ngày</td><td>Sôi động, đậm chất địa phương, rực đèn về đêm</td><td>10 phút</td><td>10 phút</td></tr><tr><td><strong>Bán đảo Sơn Trà</strong></td><td>Trăng mật, riêng tư, thiên nhiên</td><td>Resort biệt lập, giữa rừng và biển</td><td>Vịnh riêng</td><td>25 phút</td></tr><tr><td><strong>Biển Non Nước (phía nam)</strong></td><td>Resort lớn, golf, gia đình</td><td>Rộng rãi, yên bình, nằm giữa Đà Nẵng và Hội An</td><td>Ngay trên biển</td><td>20 phút</td></tr><tr><td><strong>Hội An</strong></td><td>Không khí, ẩm thực, buổi tối chậm rãi</td><td>Đèn lồng, đồng lúa, biệt thự</td><td>An Bàng, 10 phút</td><td>45 phút</td></tr></tbody></table><h2>Biển Mỹ Khê & An Thượng</h2><p>Câu trả lời cho phần lớn người lần đầu đến. Khách sạn nối dài trên đường Võ Nguyên Giáp nhìn ra biển; lùi vào một dãy phố, khu bàn cờ An Thượng đầy quán cà phê, tiệm bánh, spa và nhà hàng đủ mọi nền ẩm thực. Bạn có thể tắm biển trước bữa sáng và đi bộ khắp nơi vào buổi tối.</p><div class=\"tip\"><b>Lời khuyên</b><p>Hãy xin phòng hướng biển ở tầng cao: bình minh trên biển Đông là lý do người ta quay lại.</p></div><h2>Trung tâm ven sông Hàn</h2><p>Ở bờ tây, quanh đường Bạch Đằng và chợ Hàn, bạn ở giữa lòng thành phố thực thụ: chợ búa, hàng rong, những buổi dạo bờ sông và màn trình diễn của Cầu Rồng vào cuối tuần. Khách sạn ở đây thường có giá tốt hơn, và biển chỉ cách 10 phút đi Grab.</p><h2>Bán đảo Sơn Trà</h2><p>Một vài resort sang trọng ẩn mình trên sườn rừng Sơn Trà, mỗi nơi có vịnh riêng. Đây là lựa chọn yên tĩnh và xanh mát nhất — hoàn hảo cho tuần trăng mật hay vài ngày chẳng làm gì — nhưng bạn sẽ phải dựa vào ô tô để vào phố.</p><h2>Dải biển dài về phía Hội An</h2><p>Phía nam Ngũ Hành Sơn, biển Non Nước nối dài những resort lớn với hồ bơi rộng, câu lạc bộ trẻ em và sân golf gần đó. Lý tưởng cho gia đình cần không gian, và là điểm dừng chân thuận tiện cho cả Đà Nẵng lẫn Hội An.</p><h2>Hội An</h2><p>Ở trong hoặc gần phố cổ để dạo bước giữa đèn lồng mỗi tối, ở biệt thự giữa đồng lúa để tìm sự yên bình, hoặc ở biển An Bàng để có cả hai. Từ tháng 7/2025, Hội An chính thức thuộc thành phố Đà Nẵng, nhưng vẫn mang cảm giác của một thế giới riêng.</p><h2>Gợi ý của chúng tôi</h2><p>Với năm đêm: ba đêm ở Mỹ Khê, hai đêm ở Hội An. Với chuyến nghỉ ngắn trong phố: ven sông. Với tuần trăng mật: Sơn Trà. Hãy cho đội concierge biết ngày đi và ngân sách, chúng tôi sẽ gửi danh sách hai hoặc ba nơi mà chính mình cũng sẽ chọn đặt.</p>",
+   "faq": [
+    {
+     "q": "Lần đầu đến Đà Nẵng nên ở khu nào?",
+     "a": "Biển Mỹ Khê và khu An Thượng phía sau: khách sạn sát biển, phố xá dễ đi bộ với nhiều quán cà phê và nhà hàng, cách sân bay 15 phút."
+    },
+    {
+     "q": "Ở Đà Nẵng nên ở gần biển hay gần sông?",
+     "a": "Chọn biển nếu muốn tắm biển, ngắm bình minh và không khí thư thái; chọn sông Hàn nếu muốn nhịp sống phố, chợ búa, cuộc sống về đêm và khách sạn giá tốt hơn. Hai nơi chỉ cách nhau 10 phút."
+    },
+    {
+     "q": "Gia đình nên ở đâu tại Đà Nẵng?",
+     "a": "Mỹ Khê nếu muốn dễ đi bộ, hoặc các resort lớn ở biển Non Nước nếu cần hồ bơi, câu lạc bộ trẻ em và không gian rộng."
+    },
+    {
+     "q": "Hội An có thuộc Đà Nẵng không?",
+     "a": "Từ tháng 7/2025, sau khi tỉnh Quảng Nam sáp nhập vào thành phố Đà Nẵng, Hội An về mặt hành chính thuộc Đà Nẵng. Từ trung tâm thành phố đi ô tô khoảng 45 phút."
+    }
+   ]
+  },
+  "banahills": {
+   "title": "Bà Nà và Cầu Vàng: đi sao cho đúng",
+   "excerpt": "Cáp treo, đôi bàn tay đá khổng lồ, ngôi làng Pháp giữa mây — và thời điểm tạo nên khác biệt giữa phép màu và đám đông.",
+   "summary": [
+    "Bà Nà cách trung tâm khoảng 40 km về phía tây — 50 phút đi ô tô.",
+    "Khởi hành trước 7:30 sáng vào ngày thường; Cầu Vàng đẹp nhất trước 10 giờ.",
+    "Trên đỉnh thường mát hơn vài độ — hãy mang theo áo khoác mỏng.",
+    "Dành trọn một buổi sáng hoặc cả ngày."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Nửa ngày đến cả ngày"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Ngày thường, trước 10 giờ sáng"
+    ],
+    [
+     "car",
+     "fact_from",
+     "50 phút đi ô tô"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Áo khoác mỏng, giày thoải mái"
+    ]
+   ],
+   "content": "<p>Bà Nà khởi đầu là một khu nghỉ mát trên núi của người Pháp vào những năm 1920, chốn trú mát giữa cái nóng mùa hè. Ngày nay đó là khu nghỉ dưỡng trên đỉnh núi, lên bằng một trong những tuyến cáp treo dài nhất thế giới, với những khu vườn, ngôi làng mô phỏng kiểu Pháp, một ngôi chùa và, từ năm 2018, Cầu Vàng — lối đi dài 150 mét như được nâng giữa không trung bởi hai bàn tay khổng lồ phủ rêu.</p><h2>Bí quyết nằm ở thời điểm</h2><p>Đến cuối buổi sáng, xe du lịch đổ về và mây thường phủ kín đỉnh núi. Những người yêu Bà Nà nhất là những người đến lúc cáp treo vừa mở cửa vào ngày thường, dạo Cầu Vàng trong ánh sáng dịu buổi sớm, và xuống núi sau bữa trưa.</p><figure class=\"wide\"><img src=\"{{img:golden_aerial}}\" alt=\"Cầu Vàng nhìn từ trên cao, được nâng bởi đôi bàn tay khổng lồ ở Bà Nà\"><figcaption>Cầu Vàng nhìn từ trên cao, buổi sáng sớm.</figcaption></figure><h2>Lộ trình gợi ý</h2><ol><li><strong>Đi cáp treo lên</strong> ga Cầu Vàng — ghé cây cầu trước tiên, trước khi đám đông kéo đến.</li><li><strong>Vườn hoa Le Jardin d'Amour</strong> và chùa Linh Ứng trên núi.</li><li><strong>Làng Pháp</strong>: quảng trường lát đá, bản sao nhà thờ chính toà và những quán cà phê.</li><li><strong>Fantasy Park</strong>, khu vui chơi trong nhà — rất hợp cho trẻ nhỏ vào ngày mưa.</li><li><strong>Ăn trưa</strong> trên đỉnh, rồi đi cáp treo xuống vào đầu giờ chiều.</li></ol><h2>Vé và những điều cần biết</h2><ul><li>Vé vào cổng đã bao gồm cáp treo; có các gói kèm buffet trưa. Mua trực tuyến hoặc tại cổng — giá thay đổi theo mùa.</li><li>Trên đỉnh thường mát hơn vùng biển 6–8 °C và có thể có sương hoặc mưa. Nên mang áo khoác mỏng và ô.</li><li>Mang giày thoải mái: phải đi bộ nhiều và có một số đoạn dốc.</li><li>Đi bằng Grab, xe riêng hoặc xe đưa đón của khách sạn; ga dưới có bãi đỗ xe rộng.</li></ul><div class=\"tip\"><b>Mẹo địa phương</b><p>Xem dự báo thời tiết từ tối hôm trước. Nếu trên núi được dự báo mây dày, hãy đổi Bà Nà sang một ngày tắm biển hay đi Hội An — cảnh sắc là tất cả ý nghĩa của chuyến đi.</p></div><h2>Có đáng đi không?</h2><p>Bà Nà không ngại là một công viên giải trí, và những người khó tính có thể thấy nó nhân tạo. Nhưng chuyến cáp treo băng qua rừng nhiệt đới thật ngoạn mục, và đứng trên Cầu Vàng giữa biển mây là một trong những khoảnh khắc đáng nhớ nhất của bất kỳ chuyến đi Việt Nam nào. Hãy đi sớm, và bạn sẽ hiểu vì sao.</p>",
+   "faq": [
+    {
+     "q": "Bà Nà cách Đà Nẵng bao xa?",
+     "a": "Khoảng 40 km về phía tây trung tâm thành phố — chừng 50 phút đi ô tô hoặc Grab."
+    },
+    {
+     "q": "Thời điểm nào đẹp nhất để lên Cầu Vàng?",
+     "a": "Buổi sáng ngày thường, đến lúc cáp treo vừa mở cửa. Trước 10 giờ, ánh sáng dịu hơn, ít người hơn và đỉnh núi ít bị mây che hơn."
+    },
+    {
+     "q": "Nên dành bao lâu ở Bà Nà?",
+     "a": "Ít nhất nửa ngày; cả ngày nếu bạn muốn xem các khu vườn, Làng Pháp và Fantasy Park."
+    },
+    {
+     "q": "Bà Nà có lạnh không?",
+     "a": "Thường mát hơn vùng biển 6–8 °C, có thể có sương hoặc mưa. Hãy mang theo áo khoác mỏng."
+    }
+   ]
+  },
+  "sontra": {
+   "title": "Sơn Trà: bán đảo hoang sơ cách phố mười phút",
+   "excerpt": "Rừng nhiệt đới, voọc quý hiếm, những vịnh nhỏ ẩn mình và tượng Phật Quan Âm — cách khám phá ngọn núi xanh bên biển của Đà Nẵng.",
+   "summary": [
+    "Sơn Trà là bán đảo rừng được bảo tồn, cách trung tâm 10–20 phút.",
+    "Đây là nhà của loài voọc chà vá chân nâu đang nguy cấp — ngắm nhìn, đừng cho ăn.",
+    "Không thể bỏ qua: chùa Linh Ứng và tượng Phật Quan Âm 67 m, đỉnh Bàn Cờ, cây đa nghìn năm, những bãi biển yên tĩnh.",
+    "Đi vào sáng sớm hoặc cuối chiều; mang theo nước — trên núi có rất ít cửa hàng."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Nửa ngày"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "6–10 giờ sáng hoặc 3–6 giờ chiều"
+    ],
+    [
+     "car",
+     "fact_from",
+     "10–20 phút"
+    ]
+   ],
+   "content": "<p>Từ bất kỳ bãi biển nào ở Đà Nẵng nhìn về phía bắc, bạn sẽ thấy nó: một ngọn núi xanh vươn thẳng lên từ biển. Bán đảo Sơn Trà là khu bảo tồn thiên nhiên với rừng nhiệt đới, vách đá và những vịnh nhỏ — và là một trong số ít nơi trên thế giới có thể thấy voọc chà vá chân nâu, loài linh trưởng sặc sỡ đến mức được mệnh danh là “nữ hoàng linh trưởng”.</p><figure class=\"wide\"><img src=\"{{img:sontra_bay}}\" alt=\"Vịnh Đà Nẵng nhìn từ bán đảo Sơn Trà phủ rừng\"><figcaption>Vịnh Đà Nẵng nhìn từ sườn Sơn Trà.</figcaption></figure><h2>Nên xem gì</h2><ul><li><strong>Chùa Linh Ứng & tượng Phật Quan Âm</strong> — tượng Quan Thế Âm cao 67 mét hướng ra biển; các bậc sân chùa có tầm nhìn đẹp nhất về thành phố.</li><li><strong>Cây đa nghìn năm</strong> — một cây cổ thụ khổng lồ với rễ buông như rèm, đi xe một quãng ngắn theo đường núi.</li><li><strong>Đỉnh Bàn Cờ</strong> — đỉnh núi, với tác phẩm điêu khắc hai người đánh cờ và tầm nhìn sang đèo Hải Vân.</li><li><strong>Bãi Bụt và Bãi Bắc</strong> — những bãi biển, vịnh nhỏ kín gió để tắm xa phố thị.</li><li><strong>Đàn voọc</strong> — thường thấy nhất vào sáng sớm, trên những tán cây cao dọc đường.</li></ul><h2>Cách di chuyển</h2><p>Dễ nhất là thuê xe riêng có tài xế trong nửa ngày, hoặc đi một tour nhỏ có hướng dẫn. Đường lên núi dốc và quanh co; nếu không phải người lái xe máy có kinh nghiệm, đừng thuê xe máy ở đây. Trên núi có rất ít cửa hàng, nên hãy mang theo nước và đồ ăn nhẹ.</p><div class=\"tip\"><b>Tôn trọng khu bảo tồn</b><p>Đừng cho voọc ăn hay tiến lại gần chúng, đi đúng đường và lối mòn, và mang rác theo khi về. Một số khu vực của bán đảo có thể cấm phương tiện sau bão.</p></div><h2>Một nửa ngày trọn vẹn</h2><p>Khởi hành lúc 6 giờ sáng. Tìm voọc trên đường lên núi, ngắm ánh sáng trên vịnh từ đỉnh Bàn Cờ, viếng chùa Linh Ứng khi các nhà sư vừa xong khoá lễ sáng, tắm ở Bãi Bụt, và về phố kịp bữa sáng muộn với <em>bún chả cá</em>.</p>",
+   "faq": [
+    {
+     "q": "Đi bán đảo Sơn Trà bằng cách nào?",
+     "a": "Bằng ô tô, Grab hoặc tour có hướng dẫn — chân bán đảo cách trung tâm thành phố 10–20 phút. Thuê xe riêng có tài xế trong nửa ngày là cách khám phá thoải mái nhất."
+    },
+    {
+     "q": "Có thể thấy khỉ ở Sơn Trà không?",
+     "a": "Có. Sơn Trà là nhà của loài voọc chà vá chân nâu đang nguy cấp. Sáng sớm là thời điểm dễ thấy chúng nhất; đừng cho ăn hay tiến lại gần."
+    },
+    {
+     "q": "Viếng tượng Phật Quan Âm ở Sơn Trà có mất phí không?",
+     "a": "Chùa Linh Ứng là ngôi chùa đang hoạt động và vào cửa miễn phí. Hãy ăn mặc kín đáo và cởi giày dép trong chánh điện."
+    }
+   ]
+  },
+  "beaches": {
+   "title": "Những bãi biển đẹp nhất ở Đà Nẵng và lân cận",
+   "excerpt": "Từ bãi Mỹ Khê dài giữa lòng phố đến những vịnh nhỏ ẩn mình ở Sơn Trà và An Bàng gần Hội An — tắm ở đâu, và khi nào.",
+   "summary": [
+    "Mỹ Khê là bãi biển của thành phố: dài, sạch, có cứu hộ, tắm lúc bình minh.",
+    "Non Nước yên tĩnh hơn với nhiều resort; Sơn Trà giấu những vịnh nhỏ.",
+    "An Bàng gần Hội An mang không khí quán biển thong dong.",
+    "Biển êm nhất từ tháng Ba đến tháng Tám; hãy tắm trong khu vực cắm cờ."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "Tháng Ba – tháng Tám, 5–8 giờ sáng & 4–6 giờ chiều"
+    ],
+    [
+     "car",
+     "fact_from",
+     "Mỹ Khê 10 phút"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Tắm trong khu vực cắm cờ"
+    ]
+   ],
+   "content": "<p>Bờ biển Đà Nẵng là một dải cát mịn sáng màu liền mạch, từ chân Sơn Trà kéo gần như tới tận Hội An. Các bãi biển sạch và rộng, nước ấm gần như quanh năm. Đây là điểm khác biệt giữa chúng.</p><h2>Biển Mỹ Khê</h2><p>Bãi biển chính của thành phố, và cũng là phòng khách của nó. Lúc 5 giờ sáng, nơi đây kín người bơi lội, chạy bộ và tập thái cực quyền; ngư dân chèo thúng chai ra khơi. Chòi cứu hộ, vòi tắm nước ngọt và ghế bãi biển trải dọc bờ, còn quán cà phê và nhà hàng hải sản nối dài trên con đường phía sau.</p><figure class=\"wide\"><img src=\"{{img:mykhe}}\" alt=\"Biển Mỹ Khê và đường chân trời Đà Nẵng nhìn từ trên cao\"><figcaption>Biển Mỹ Khê trải dài hàng cây số dọc thành phố.</figcaption></figure><h2>Biển Non Nước</h2><p>Về phía nam, hướng Ngũ Hành Sơn, bãi biển trở nên yên tĩnh hơn, với những resort lớn và những dải cát dài vắng người. Tuyệt vời cho những buổi dạo bộ và cho các gia đình nghỉ tại resort.</p><h2>Những vịnh nhỏ ở Sơn Trà</h2><p>Bãi Bụt, Bãi Bắc và những vịnh nhỏ khác trên bán đảo kín gió và xanh mát, nước trong hơn vào những ngày biển lặng. Hãy đi bằng ô tô và mang theo nước — tiện ích ở đây còn hạn chế.</p><h2>Biển An Bàng, Hội An</h2><p>Mười phút đạp xe từ phố cổ Hội An: quán bar bãi biển, quán hải sản và ghế tắm nắng dưới những chiếc dù lá. Cách dễ nhất để có cả đèn lồng và biển trong cùng một ngày.</p><div class=\"tip\"><b>An toàn</b><p>Hãy tắm trong khu vực giữa các cờ cứu hộ và tuyệt đối không xuống nước khi cờ đỏ được kéo lên. Từ tháng Chín đến tháng Mười Hai, biển có thể động với dòng chảy mạnh — những ngày ấy hãy ngắm biển từ bờ cát.</p></div><h2>Khi nào nên tắm</h2><p>Biển êm và trong nhất từ tháng Ba đến tháng Tám. Mùa hè, hãy tránh nắng gắt từ 11 giờ trưa đến 3 giờ chiều: người địa phương tắm biển lúc rạng sáng và cuối chiều, và bạn cũng nên như vậy.</p>",
+   "faq": [
+    {
+     "q": "Biển Mỹ Khê có tắm được không?",
+     "a": "Có. Mỹ Khê có cát mịn, nước ấm và đội cứu hộ. Hãy tắm trong khu vực cắm cờ, và tránh những ngày biển động vào mùa mưa (tháng Chín – tháng Mười Hai)."
+    },
+    {
+     "q": "Khi nào biển Đà Nẵng êm?",
+     "a": "Khoảng từ tháng Ba đến tháng Tám. Từ tháng Chín đến tháng Mười Hai, biển có thể động với dòng chảy mạnh."
+    },
+    {
+     "q": "Bãi biển nào gần Hội An đẹp nhất?",
+     "a": "Biển An Bàng, cách phố cổ khoảng 10 phút đạp xe, với quán bar bãi biển thong dong và nhà hàng hải sản."
+    }
+   ]
+  },
+  "hue": {
+   "title": "Một ngày đi Huế qua đèo Hải Vân",
+   "excerpt": "Một trong những cung đường ven biển đẹp nhất châu Á dẫn về cố đô — Đại Nội, lăng tẩm và tô bún đã làm nên tiếng tăm của nó.",
+   "summary": [
+    "Huế cách khoảng 100 km về phía bắc — 2 đến 2 tiếng rưỡi đường bộ.",
+    "Đi đèo Hải Vân một chiều để ngắm cảnh, chiều còn lại đi hầm.",
+    "Thăm Đại Nội (UNESCO), chùa Thiên Mụ và một lăng vua.",
+    "Dành 10–12 giờ với xe riêng có tài xế."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Cả ngày, 10–12 giờ"
+    ],
+    [
+     "car",
+     "fact_from",
+     "2–2,5 giờ mỗi chiều"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Tháng Hai – tháng Tám"
+    ]
+   ],
+   "content": "<p>Từ năm 1802 đến 1945, Huế là kinh đô của các vua triều Nguyễn. Kinh thành, lăng tẩm và chùa chiền dọc sông Hương là Di sản Thế giới UNESCO — và cung đường đến đó, qua đèo Hải Vân, đã là một nửa cuộc phiêu lưu.</p><h2>Đèo Hải Vân</h2><p>Con đường cũ vượt qua dãy núi chia cắt hai miền, với biển hiện ra ở mỗi khúc quanh. Trên đỉnh là di tích Hải Vân Quan; ở phía bên kia, đường đổ dốc về đầm Lăng Cô êm ả và làng chài của nó. Phần lớn tài xế đi đèo một chiều và đi hầm Hải Vân nhanh hơn ở chiều còn lại.</p><h2>Nên xem gì ở Huế</h2><ul><li><strong>Đại Nội</strong> — hào nước, cổng thành, điện thờ và sân chầu bên trong kinh thành. Dành hai giờ.</li><li><strong>Chùa Thiên Mụ</strong> — ngọn tháp bảy tầng bên sông Hương, biểu tượng nổi tiếng nhất của Huế.</li><li><strong>Một lăng vua</strong> — chọn một: lăng Tự Đức với hồ nước và đình tạ thơ mộng, hoặc lăng Khải Định với những bức khảm sành sứ ấn tượng.</li></ul><div class=\"tip\"><b>Nên ăn</b><p>Ăn trưa ở Huế: <em>bún bò Huế</em> cay nồng thơm sả, cùng những chiếc bánh tinh tế <em>bánh bèo</em> và <em>bánh nậm</em>.</p></div><h2>Lên kế hoạch</h2><p>Hãy đặt xe riêng với tài xế rành đèo và sẵn lòng dừng chụp ảnh. Khởi hành trước 7 giờ sáng, và về lại Đà Nẵng kịp bữa tối. Nếu mê lịch sử, hãy nghỉ lại một đêm ở Huế rồi về bằng tàu hoả dọc bờ biển — một trong những tuyến đường sắt đẹp nhất Việt Nam.</p>",
+   "faq": [
+    {
+     "q": "Huế cách Đà Nẵng bao xa?",
+     "a": "Khoảng 100 km — 2 đến 2 tiếng rưỡi đi ô tô, hoặc chừng 2,5–3 giờ đi tàu hoả dọc bờ biển."
+    },
+    {
+     "q": "Đèo Hải Vân có đáng đi không?",
+     "a": "Có, vì tầm nhìn bao quát bờ biển và đầm Lăng Cô. Đi đèo một chiều và đi hầm chiều còn lại để tiết kiệm thời gian."
+    },
+    {
+     "q": "Có thể đi Huế trong ngày từ Đà Nẵng không?",
+     "a": "Có. Với xe riêng, một ngày 10–12 giờ đủ cho đèo Hải Vân, Đại Nội, chùa Thiên Mụ và một lăng vua."
+    }
+   ]
+  },
+  "weather": {
+   "title": "Thời tiết Đà Nẵng qua từng tháng",
+   "excerpt": "Khi nào biển êm, khi nào mưa đến và khi nào thành phố bừng sáng lễ hội pháo hoa — một lịch trình thực tế.",
+   "summary": [
+    "Đẹp nhất: tháng Ba đến tháng Năm — nắng, ấm, biển êm, ít đông đúc.",
+    "Tháng Sáu đến tháng Tám: nóng (thường 35 °C), sôi động, cao điểm khách châu Á.",
+    "Tháng Chín đến tháng Mười Hai: mùa mưa; tháng Mười – tháng Mười Một có nguy cơ bão.",
+    "Tháng Một – tháng Hai: mát mẻ dễ chịu, rộn ràng không khí Tết."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "Tháng Ba – tháng Năm"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Nước biển 22–30 °C"
+    ]
+   ],
+   "content": "<p>Đà Nẵng có hai mùa: khô và nắng từ khoảng tháng Hai đến tháng Tám, mưa từ tháng Chín đến tháng Mười Hai. Nhiệt độ dưới đây là mức cao điển hình ban ngày và chỉ mang tính ước lượng.</p>[ds_seasons]<h2>Tháng Một & tháng Hai — mát mẻ và xanh tươi</h2><p>Nhiệt độ cao khoảng 25–26 °C, buổi tối se lạnh và thỉnh thoảng mưa phùn. Nước biển còn mát. Tết Nguyên đán thường rơi vào cuối tháng Một hoặc tháng Hai: phố phường trang hoàng rực rỡ, nhưng nhiều cơ sở kinh doanh gia đình đóng cửa vài ngày.</p><h2>Tháng Ba đến tháng Năm — thời điểm vàng</h2><p>Nắng đẹp, 28–32 °C, độ ẩm thấp so với mặt bằng địa phương, biển êm và trong. Đây là thời điểm chúng tôi yêu thích nhất: hoàn hảo cho biển, Bà Nà và những buổi tối ở Hội An.</p><h2>Tháng Sáu đến tháng Tám — mùa hè và pháo hoa</h2><p>Nóng, thường 34–36 °C, có những cơn mưa rào ngắn buổi chiều. Đây là mùa đông khách nhất, đặc biệt là khách từ Hàn Quốc, Nhật Bản và Trung Quốc, và Lễ hội Pháo hoa Quốc tế Đà Nẵng thắp sáng sông Hàn vào những dịp cuối tuần mùa hè. Hãy đặt chỗ sớm, và dành giữa trưa cho các hoạt động trong nhà.</p><h2>Tháng Chín đến tháng Mười Hai — mùa mưa</h2><p>Mưa tăng dần từ tháng Chín và đạt đỉnh vào tháng Mười, tháng Mười Một, khi có thể có bão và Hội An có thể ngập. Tháng Mười Hai mát hơn và khô dần. Giá cả thấp hơn và vẫn có nhiều ngày nắng — hãy giữ kế hoạch linh hoạt và chọn khách sạn có không gian trong nhà dễ chịu.</p><div class=\"tip\"><b>Lời khuyên</b><p>Nếu được chọn, hãy đến vào khoảng tháng Ba đến tháng Năm. Nếu đi vào mùa mưa, hãy để trống một hai ngày phòng khi bão làm thay đổi kế hoạch.</p></div>",
+   "faq": [
+    {
+     "q": "Tháng nào đẹp nhất để đi Đà Nẵng?",
+     "a": "Tháng Ba đến tháng Năm cân bằng nhất: nắng, ấm (28–32 °C), biển êm và ít đông đúc hơn mùa hè."
+    },
+    {
+     "q": "Mùa mưa ở Đà Nẵng là khi nào?",
+     "a": "Từ tháng Chín đến tháng Mười Hai, mưa nhiều nhất và có nguy cơ bão vào tháng Mười, tháng Mười Một."
+    },
+    {
+     "q": "Lễ hội pháo hoa Đà Nẵng diễn ra khi nào?",
+     "a": "Lễ hội Pháo hoa Quốc tế Đà Nẵng được tổ chức vào nhiều dịp cuối tuần đầu mùa hè, thường là tháng Sáu và tháng Bảy. Lịch cụ thể được công bố hằng năm."
+    }
+   ]
+  },
+  "costs": {
+   "title": "Một chuyến đi Đà Nẵng tốn bao nhiêu?",
+   "excerpt": "Giá thực tế cho ăn uống, cà phê, đi lại, massage và khách sạn — để bạn lên kế hoạch thật tự tin.",
+   "summary": [
+    "Hàng rong: khoảng 30.000–60.000 đồng một món; cà phê 15.000–50.000 đồng.",
+    "Grab từ sân bay đến Mỹ Khê: khoảng 80.000–150.000 đồng.",
+    "Khách sạn: khoảng US$30–60 (3★), US$60–150 (4★), từ US$150 (resort 5★).",
+    "Một ngày tầm trung thoải mái: khoảng US$60–100 mỗi người, chưa tính khách sạn."
+   ],
+   "facts": [
+    [
+     "wallet",
+     "fact_cost",
+     "US$60–100 một ngày + khách sạn"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Giá tham khảo, năm 2026"
+    ]
+   ],
+   "content": "<p>So với phần lớn các điểm biển ở châu Á, Đà Nẵng có chi phí rất hợp lý. Các con số dưới đây là mức giá điển hình chúng tôi ghi nhận trong năm 2026; giá thay đổi theo mùa và theo nơi, nên hãy xem đây là tham khảo, không phải báo giá.</p><h2>Ăn uống</h2><table class=\"compare\"><thead><tr><th>Món</th><th>Giá phổ biến</th></tr></thead><tbody><tr><td>Tô Mì Quảng hoặc bún chả cá</td><td>30.000–60.000 đồng</td></tr><tr><td>Bánh mì</td><td>20.000–40.000 đồng</td></tr><tr><td>Cà phê vỉa hè / cà phê quán</td><td>15.000–30.000 / 40.000–70.000 đồng</td></tr><tr><td>Bữa tối hải sản cho hai người</td><td>500.000–1.200.000 đồng</td></tr><tr><td>Bữa tối nhà hàng tầm trung</td><td>200.000–400.000 đồng mỗi người</td></tr><tr><td>Bia địa phương</td><td>20.000–50.000 đồng</td></tr></tbody></table><h2>Đi lại</h2><table class=\"compare\"><thead><tr><th>Chặng</th><th>Giá phổ biến</th></tr></thead><tbody><tr><td>Grab ô tô, sân bay → Mỹ Khê</td><td>80.000–150.000 đồng</td></tr><tr><td>Grab ô tô, Đà Nẵng → Hội An</td><td>300.000–450.000 đồng</td></tr><tr><td>Xe riêng, cả ngày</td><td>1.000.000–1.800.000 đồng</td></tr></tbody></table><h2>Hoạt động</h2><table class=\"compare\"><thead><tr><th>Hoạt động</th><th>Giá phổ biến</th></tr></thead><tbody><tr><td>Massage 60 phút</td><td>250.000–600.000 đồng</td></tr><tr><td>Đi thúng chai, Cẩm Thanh</td><td>150.000–200.000 đồng mỗi người</td></tr><tr><td>Lớp học nấu ăn</td><td>US$30–50</td></tr><tr><td>Vé Bà Nà</td><td>kiểm tra giá hiện hành; vé người lớn đắt hơn chi phí ăn uống cả ngày</td></tr></tbody></table><h2>Lưu trú</h2><p>Một khách sạn 3 sao tốt có giá khoảng US$30–60 một đêm, 4 sao US$60–150, và resort 5 sao sát biển từ khoảng US$150 đến hơn US$500. Giá tăng vào mùa hè và dịp Tết, giảm vào mùa mưa.</p><div class=\"tip\"><b>Tiết kiệm</b><p>Ăn ở nơi người địa phương ăn, đi Grab thay vì taxi vẫy dọc đường, và đặt khách sạn trực tiếp — đội concierge của chúng tôi thường có được giá tốt hơn hoặc nâng hạng phòng.</p></div>",
+   "faq": [
+    {
+     "q": "Đà Nẵng có đắt không?",
+     "a": "Không. Hàng rong khoảng 30.000–60.000 đồng một món, một chuyến Grab trong phố dưới 100.000 đồng, và khách sạn tốt từ khoảng US$30–60 một đêm."
+    },
+    {
+     "q": "Mỗi ngày ở Đà Nẵng cần bao nhiêu tiền?",
+     "a": "Khoảng US$30–40 mỗi người nếu đi tiết kiệm, US$60–100 cho một ngày tầm trung thoải mái, chưa tính chỗ ở."
+    },
+    {
+     "q": "Grab từ sân bay Đà Nẵng giá bao nhiêu?",
+     "a": "Thường 80.000–150.000 đồng đến biển Mỹ Khê, tuỳ tình hình giao thông và loại xe."
+    }
+   ]
+  },
+  "festivals": {
+   "title": "Lễ hội Đà Nẵng và Hội An: một năm rộn ràng",
+   "excerpt": "Hoa Tết, đèn lồng đêm rằm, pháo hoa trên sông và múa lân Trung thu — nên đến khi nào, và bạn sẽ thấy gì.",
+   "summary": [
+    "Tết Nguyên đán (tháng 1/2): hoa, đèn lồng, sum họp gia đình — nhiều cửa hàng đóng cửa.",
+    "Đêm phố cổ Hội An: ngày 14 âm lịch hằng tháng.",
+    "Lễ hội Pháo hoa Quốc tế Đà Nẵng: các cuối tuần mùa hè, thường tháng Sáu – tháng Bảy.",
+    "Tết Trung thu (rằm tháng Tám âm lịch): đèn lồng, bánh trung thu, múa lân."
+   ],
+   "facts": [
+    [
+     "sun",
+     "fact_best",
+     "Mùa hè xem pháo hoa; mùa xuân đón Tết"
+    ],
+    [
+     "info",
+     "fact_good",
+     "Đặt chỗ sớm vào dịp lễ hội"
+    ]
+   ],
+   "content": "<p>Cuộc sống ở miền Trung đi theo nhịp trăng. Lễ hội được định theo âm lịch nên ngày tháng thay đổi mỗi năm — nhưng đó là những khoảnh khắc vùng đất này bày tỏ trọn tâm hồn.</p><h2>Tết Nguyên đán</h2><p>Cuối tháng Một hoặc tháng Hai. Phố phường ngập sắc <em>hoa mai</em> vàng, cây quất và đèn lồng đỏ; các gia đình quây quần tưởng nhớ tổ tiên. Nhiều cơ sở kinh doanh địa phương đóng cửa vài ngày và xe cộ đông đúc, nhưng không khí thì khó quên.</p><h2>Lễ hội Quán Thế Âm</h2><p>Vào tháng Hai âm lịch (thường là tháng Ba hoặc tháng Tư), Ngũ Hành Sơn tổ chức lễ hội Phật giáo tôn vinh Bồ Tát Quán Thế Âm, với rước kiệu, nghi lễ và biểu diễn dân gian.</p><h2>Đêm phố cổ Hội An</h2><p>Hằng tháng vào ngày 14 âm lịch, phố cổ tắt đèn điện và lung linh trong ánh đèn lồng cùng những ngọn nến trôi trên sông Thu Bồn.</p><figure class=\"wide\"><img src=\"{{img:fireworks}}\" alt=\"Pháo hoa trên sông Hàn, Đà Nẵng\"><figcaption>Lễ hội pháo hoa trên sông Hàn.</figcaption></figure><h2>Lễ hội Pháo hoa Quốc tế Đà Nẵng</h2><p>Vào nhiều dịp cuối tuần mùa hè, thường trong tháng Sáu và tháng Bảy, các đội quốc tế tranh tài trình diễn pháo hoa trên sông Hàn. Phòng khách sạn ven sông có tầm nhìn đẹp được đặt kín từ nhiều tháng trước.</p><h2>Tết Trung thu</h2><p>Vào ngày rằm tháng Tám âm lịch (tháng Chín hoặc đầu tháng Mười), trẻ em rước đèn, đội lân rộn ràng trống khắp phố và mọi người cùng chia bánh trung thu. Hội An đặc biệt đẹp vào dịp này.</p><h2>Lễ hội Cầu Ngư</h2><p>Các làng chài ven biển tổ chức nghi lễ thờ cá Ông — vị thần được tin là che chở ngư dân ngoài khơi — với đua thuyền và hát bả trạo, thường vào đầu năm âm lịch.</p><div class=\"tip\"><b>Lên kế hoạch sớm</b><p>Với dịp Tết và lễ hội pháo hoa, hãy đặt khách sạn càng sớm càng tốt và hỏi chúng tôi về phòng hướng sông.</p></div>",
+   "faq": [
+    {
+     "q": "Tết ở Đà Nẵng rơi vào khi nào?",
+     "a": "Tết theo âm lịch, rơi vào cuối tháng Một hoặc tháng Hai. Nhiều cơ sở kinh doanh gia đình đóng cửa vài ngày, nên hãy đặt xe và khách sạn sớm."
+    },
+    {
+     "q": "Xem pháo hoa Đà Nẵng ở đâu đẹp nhất?",
+     "a": "Dọc sông Hàn gần cầu Trần Thị Lý và Cầu Rồng, hoặc từ phòng khách sạn hướng sông hay một sân thượng."
+    },
+    {
+     "q": "Tết Trung thu ở Hội An vào khi nào?",
+     "a": "Vào ngày rằm tháng Tám âm lịch, thường là tháng Chín hoặc đầu tháng Mười."
+    }
+   ]
+  },
+  "family": {
+   "title": "Đà Nẵng cùng con trẻ: cẩm nang nhẹ nhàng cho gia đình",
+   "excerpt": "Biển an toàn, resort rộng rãi, thúng chai và khí trời mát mẻ trên núi — cách lên kế hoạch một kỳ nghỉ gia đình thật dễ dàng.",
+   "summary": [
+    "Đà Nẵng là một trong những thành phố Việt Nam dễ đi nhất cho gia đình: khoảng cách ngắn, biển sạch, resort lớn.",
+    "Nơi ở tốt nhất: Mỹ Khê để dễ đi bộ hoặc resort Non Nước để có hồ bơi và câu lạc bộ trẻ em.",
+    "Trẻ em mê nhất: thúng chai, Fantasy Park ở Bà Nà, Sun World Danang Wonders, màn trình diễn của Cầu Rồng.",
+    "Ghế ô tô cho trẻ em rất hiếm — hãy mang theo hoặc đặt xe riêng có sẵn ghế."
+   ],
+   "facts": [
+    [
+     "users",
+     "fact_good",
+     "Mọi lứa tuổi"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Tháng Ba – tháng Năm"
+    ],
+    [
+     "shirt",
+     "fact_wear",
+     "Mũ, kem chống nắng, áo bơi dài tay"
+    ]
+   ],
+   "content": "<p>Quãng di chuyển ngắn, bãi cát rộng, món ăn dễ ăn và những con người ấm áp rất mực yêu trẻ: Đà Nẵng là một trong những nơi thư thái nhất Việt Nam để du lịch cùng gia đình.</p><h2>Nên ở đâu</h2><p>Gia đình thích đi bộ ra ngoài ăn tối thường chọn Mỹ Khê; ai cần không gian, hồ bơi lớn và câu lạc bộ trẻ em thì chọn các resort ở biển Non Nước. Hãy hỏi phòng thông nhau hoặc căn hộ có bếp nhỏ — ở đây rất phổ biến.</p><h2>Những điều trẻ em yêu thích</h2><ul><li><strong>Thúng chai</strong> ở rừng dừa Cẩm Thanh gần Hội An — thúng xoay tròn, các bác lái thuyền hát vang và trò câu cua bằng cần tre.</li><li><strong>Bà Nà</strong> — riêng chuyến cáp treo đã là một cuộc phiêu lưu, và Fantasy Park lý tưởng cho ngày mưa.</li><li><strong>Sun World Danang Wonders</strong> bên sông Hàn, với vòng quay Sun Wheel ngắm toàn cảnh thành phố.</li><li><strong>Cầu Rồng</strong> phun lửa vào các tối cuối tuần.</li><li><strong>Xưởng làm đèn lồng</strong> ở Hội An.</li><li><strong>Ra biển sáng sớm</strong>, khi cát còn mát và ngư dân mang mẻ cá vào bờ.</li></ul><h2>Món ăn cho các bé</h2><p><em>Cơm gà</em> không gia vị nhiều, <em>phở</em>, bánh mì, cơm chiên, trái cây tươi và sinh tố là những lựa chọn chắc ăn. Nhớ dặn quán làm <em>không cay</em>.</p><div class=\"tip\"><b>Lưu ý thực tế</b><p>Vỉa hè có thể gồ ghề với xe đẩy — địu em bé sẽ tiện hơn. Ghế ô tô cho trẻ em hiếm có trên taxi và Grab; hãy mang theo ghế du lịch hoặc nhờ chúng tôi bố trí xe riêng có sẵn ghế. Nhà thuốc có ở khắp nơi và phòng khám quốc tế nằm ở trung tâm thành phố.</p></div><h2>Giữ nhịp vừa phải</h2><p>Từ tháng Năm đến tháng Tám, hãy lên lịch đi chơi vào buổi sáng và cuối chiều, xen giữa là giờ bơi và ngủ trưa. Năm đêm lưu trú, cách ngày lại có một buổi đi chơi lớn, sẽ giữ cho cả nhà luôn vui vẻ.</p>",
+   "faq": [
+    {
+     "q": "Đà Nẵng có phù hợp cho gia đình có con nhỏ không?",
+     "a": "Có. Khoảng cách ngắn, biển rộng và sạch, nhiều resort có câu lạc bộ trẻ em, và người Việt rất quý trẻ con."
+    },
+    {
+     "q": "Taxi ở Đà Nẵng có ghế ô tô cho trẻ em không?",
+     "a": "Thường là không. Hãy mang theo ghế du lịch gấp gọn hoặc đặt xe riêng có cung cấp ghế."
+    },
+    {
+     "q": "Trời mưa thì trẻ em có thể làm gì ở Đà Nẵng?",
+     "a": "Fantasy Park ở Bà Nà, lớp làm đèn lồng hoặc nấu ăn ở Hội An, thuỷ cung và trung tâm thương mại, và hồ bơi khách sạn giữa những cơn mưa."
+    }
+   ]
+  },
+  "nightlife": {
+   "title": "Đà Nẵng về đêm: chợ đêm, quán sân thượng và dòng sông",
+   "excerpt": "Thành phố đi đâu khi đêm xuống — từ hải sản ghế nhựa đến cocktail trên sân thượng và một chuyến thuyền chậm trên sông Hàn.",
+   "summary": [
+    "Bắt đầu lúc hoàng hôn bên sông Hàn khi những cây cầu lên đèn.",
+    "Chợ đêm: chợ đêm Sơn Trà gần cầu sông Hàn và chợ đêm Helio.",
+    "Khu An Thượng gần Mỹ Khê là nơi dễ tìm quán bar và nhạc sống nhất.",
+    "9 giờ tối cuối tuần: Cầu Rồng phun lửa."
+   ],
+   "facts": [
+    [
+     "clock",
+     "fact_time",
+     "Từ 6 giờ tối đến khuya"
+    ],
+    [
+     "sun",
+     "fact_best",
+     "Thứ Sáu – Chủ nhật"
+    ],
+    [
+     "wallet",
+     "fact_cost",
+     "Bia từ 20.000 đồng"
+    ]
+   ],
+   "content": "<p>Khi cái nóng dịu đi, Đà Nẵng dời ra ngoài trời. Các gia đình tản bộ dọc bờ sông, người trẻ tụ tập bên những cây cầu, và mùi hải sản nướng lan toả từ mọi góc phố.</p><h2>Hoàng hôn trên sông Hàn</h2><p>Bắt đầu trên đường dạo ven sông khi Cầu Rồng, cầu sông Hàn và cầu Trần Thị Lý lần lượt lên đèn. Ở bờ đông gần Cầu Rồng là tượng Cá chép hoá Rồng và cầu Tình Yêu với những ổ khoá tình yêu, nơi các cặp đôi rất ưa chuộng. Một chuyến du thuyền ngắn buổi tối sẽ cho bạn trọn vẹn đường chân trời rực sáng.</p><h2>Chợ đêm</h2><ul><li><strong>Chợ đêm Sơn Trà</strong>, gần chân cầu sông Hàn phía đông: hải sản nướng, đồ ngọt, quà lưu niệm và dòng người náo nhiệt.</li><li><strong>Chợ đêm Helio</strong>, trên đường 2 Tháng 9, cạnh Sun World Danang Wonders: khu ẩm thực với các món ăn vặt địa phương, nhạc sống và không gian cho trẻ em.</li></ul><figure class=\"wide\"><img src=\"{{img:streetfood}}\" alt=\"Một khu chợ đêm ẩm thực đông đúc ở Đà Nẵng\"><figcaption>Buổi tối là để ăn ngoài trời.</figcaption></figure><h2>Hải sản trên đường ven biển</h2><p>Dọc đường ven biển gần Mỹ Khê, những nhà hàng hải sản ngoài trời bày nghêu, cua, tôm và mực còn sống trong bể. Chọn theo cân, hỏi giá trước, rồi nhờ nướng muối ớt hoặc hấp sả.</p><h2>Sân thượng và quán bar</h2><p>Một số khách sạn cao tầng dọc sông và ven biển có quán bar sân thượng nhìn bao quát thành phố và biển. Muốn thoải mái hơn, các con phố An Thượng đầy quán bia thủ công, quán cocktail và nhạc sống.</p><div class=\"tip\"><b>Mẹo địa phương</b><p>Các tối cuối tuần là sôi động nhất. Hãy đến Cầu Rồng trước 8:30 tối để xem màn trình diễn lúc 9 giờ, rồi đi bộ sang chợ đêm ăn tối.</p></div>",
+   "faq": [
+    {
+     "q": "Đà Nẵng có chợ đêm không?",
+     "a": "Có. Chợ đêm Sơn Trà gần chân cầu sông Hàn phía đông và chợ đêm Helio là nổi tiếng nhất, với đồ ăn đường phố, âm nhạc và quà lưu niệm."
+    },
+    {
+     "q": "Đi chơi đêm ở Đà Nẵng ở đâu?",
+     "a": "Dọc sông Hàn để ngắm cảnh và lên bar sân thượng, và ở khu An Thượng gần biển Mỹ Khê cho quán bar, bia thủ công và nhạc sống."
+    },
+    {
+     "q": "Đà Nẵng về đêm có an toàn không?",
+     "a": "Có, các khu vực chính buổi tối đông vui và an toàn. Hãy đi Grab về nơi ở và giữ đồ có giá trị cẩn thận."
+    }
+   ]
+  }
+ }
+}
