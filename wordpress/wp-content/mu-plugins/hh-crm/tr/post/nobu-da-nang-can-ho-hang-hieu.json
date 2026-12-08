@@ -27,10 +27,6 @@
   "Only 264 apartments in the entire tower, with very few Sky Villas and penthouses. This scarcity is something buyers of branded products usually care about.",
   "타워 전체에 아파트는 264세대뿐이며, Sky Villa와 펜트하우스는 매우 적습니다. 브랜드 상품 매수자들이 중요하게 여기는 희소성 요소입니다."
  ],
- "Các nguồn chưa thống nhất: có nguồn ghi sở hữu lâu dài cho người Việt, nguồn khác ghi đến năm 2060 theo đất thương mại dịch vụ. Cần đọc hợp đồng mua bán.": [
-  "Sources differ: some state freehold for Vietnamese buyers, others state until 2060 under commercial-service land. Read the sale and purchase agreement.",
-  "자료마다 다릅니다. 일부는 베트남인 영구 소유, 다른 자료는 상업서비스 용지 기준 2060년까지로 표기합니다. 매매계약서(SPA)를 확인하십시오."
- ],
  "Có nên mua căn hộ hàng hiệu Nobu để cho thuê?": [
   "Should you buy a Nobu branded residence to rent out?",
   "임대용으로 Nobu 브랜드 레지던스를 매수해야 할까?"
@@ -231,10 +227,6 @@
   "Brand amenities",
   "브랜드 편의시설"
  ],
- "Về thời hạn sở hữu, các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho người Việt Nam và 50 năm cho người nước ngoài, nguồn khác ghi thời hạn đến năm 2060 theo đất thương mại dịch vụ. Người mua cần đọc kỹ hợp đồng mua bán trước khi ký.": [
-  "Sources differ on the ownership term: distributor sites state freehold for Vietnamese buyers and 50 years for foreigners, while other sources state a term until 2060 under commercial-service land. Buyers should read the sale and purchase agreement carefully before signing.",
-  "소유 기간은 자료마다 다릅니다. 분양 대행사 사이트는 베트남인 영구 소유, 외국인 50년으로 표기하고, 다른 자료는 상업서비스 용지 기준 2060년까지로 표기합니다. 매수자는 서명 전에 매매계약서(SPA)를 꼼꼼히 읽어야 합니다."
- ],
  "Với đơn giá tham khảo khoảng 145 – 205 triệu/m², căn hộ hàng hiệu Nobu cao hơn khoảng 1,6 – 2,6 lần mặt bằng sơ cấp khoảng 80 – 90 triệu/m² nêu trong bài": [
   "At a reference price of about 145 – 205 million VND/m², Nobu branded residences are about 1.6 – 2.6 times the primary-market level of about 80 – 90 million VND/m² cited in the article",
   "m²당 약 1억 4,500만~2억 500만 동의 참고 가격으로, Nobu 브랜드 레지던스는 다음 글에 언급된 m²당 약 8,000만~9,000만 동의 신규 분양 시세보다 약 1.6~2.6배 높습니다:"
@@ -270,5 +262,13 @@
  "Căn hộ hàng hiệu Nobu trên đất thương mại dịch vụ, thời hạn đến 31/12/2060": [
   "Nobu branded residences sit on commercial-service land, with a term until 31/12/2060",
   "Nobu 브랜드 레지던스는 상업·서비스 용지이며 기한은 2060년 12월 31일까지입니다"
+ ],
+ "Đến 31/12/2060 – dự án trên đất thương mại dịch vụ nên căn hộ sở hữu có thời hạn, không phải lâu dài.": [
+  "Until 31/12/2060 – the project is on commercial-service land, so units are owned for a fixed term, not freehold.",
+  "2060년 12월 31일까지입니다 – 상업·서비스 용지이므로 영구 소유가 아닌 기한부 소유입니다."
+ ],
+ "Về thời hạn sở hữu: dự án nằm trên đất thương mại dịch vụ, thời hạn đến 31/12/2060 – căn hộ sở hữu có thời hạn, không phải sở hữu lâu dài. Người mua nên đọc kỹ hợp đồng mua bán trước khi ký.": [
+  "On ownership term: the project sits on commercial-service land with a term until 31/12/2060 – units are owned for a fixed term, not freehold. Buyers should read the sale and purchase agreement carefully before signing.",
+  "소유 기한: 프로젝트는 상업·서비스 용지에 있으며 기한은 2060년 12월 31일까지입니다 – 영구 소유가 아닌 기한부 소유입니다. 서명 전에 매매계약서를 꼼꼼히 확인하십시오."
  ]
 }

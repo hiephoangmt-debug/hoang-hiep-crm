@@ -51,10 +51,6 @@
   "Only 264 apartments",
   "단 264세대"
  ],
- "Các nguồn chưa thống nhất: có nguồn ghi sở hữu lâu dài cho người Việt và 50 năm cho người nước ngoài, nguồn khác ghi đến năm 2060 theo đất thương mại dịch vụ. Người mua nên đối chiếu hợp đồng mua bán.": [
-  "Sources disagree: some state freehold for Vietnamese buyers and 50 years for foreigners, others state until 2060 based on commercial and service land. Buyers should check against the sale and purchase agreement.",
-  "출처마다 다릅니다. 일부는 베트남인 영구 소유, 외국인 50년으로, 다른 출처는 상업·서비스 용지 기준 2060년까지로 기재합니다. 구매자는 매매계약서(SPA)와 대조해야 합니다."
- ],
  "Có đủ bốn con số này, việc so Nobu với các căn hộ cao cấp khác mới công bằng, thay vì chỉ so đơn giá/m² trên tin rao. Thông tin về thương hiệu Nobu tại Đà Nẵng đã được": [
   "With all four figures, comparing Nobu with other luxury apartments becomes fair, instead of comparing only the price per m² in listings. Information about the Nobu brand in Da Nang has been",
   "이 네 가지 수치가 있어야 매물 광고의 m²당 단가만 비교하는 대신 Nobu와 다른 고급 아파트를 공정하게 비교할 수 있습니다. 다낭 Nobu 브랜드에 관한 정보는 다음에서"
@@ -219,10 +215,6 @@
   "The Nobu Hospitality brand",
   "Nobu Hospitality 브랜드"
  ],
- "Thời hạn sở hữu các nguồn chưa thống nhất – cần đối chiếu hợp đồng": [
-  "Sources disagree on the ownership term – check against the contract",
-  "소유 기간은 출처마다 상이 – 계약서 대조 필요"
- ],
  "Tiến độ đang ở đâu": [
   "Where construction stands",
   "공사 진행 현황"
@@ -242,10 +234,6 @@
  "Xem tiến độ:": [
   "See progress:",
   "공사 진행 보기:"
- ],
- "các nguồn chưa thống nhất. Một số ghi sở hữu lâu dài cho người Việt và 50 năm cho người nước ngoài; nguồn khác ghi thời hạn đến năm 2060 theo đất thương mại dịch vụ. Anh chị cần đối chiếu hợp đồng mua bán.": [
-  "sources disagree. Some state freehold for Vietnamese buyers and 50 years for foreigners; others state a term until 2060 based on commercial and service land. You need to check against the sale and purchase agreement.",
-  "출처마다 다릅니다. 일부는 베트남인 영구 소유, 외국인 50년으로 기재하고, 다른 출처는 상업·서비스 용지 기준 2060년까지로 기재합니다. 매매계약서(SPA)와 대조하셔야 합니다."
  ],
  "căn hộ có thể tham gia chương trình cho thuê do Nobu Hospitality vận hành. Mức lợi nhuận một số nơi nêu (khoảng 6%/năm) cần kiểm tra điều kiện cụ thể trong hợp đồng.": [
   "apartments can join a rental program operated by Nobu Hospitality. The return some sources cite (about 6%/year) needs checking against the specific terms in the contract.",
@@ -314,5 +302,17 @@
  "– thông thủy hay tim tường – để quy đổi đơn giá/m² cho đúng.": [
   "– net or gross area – to convert the price per m² correctly.",
   "– 전용면적인지 공급면적인지 – m²당 단가를 정확히 환산하기 위해."
+ ],
+ "Đến 31/12/2060 – dự án trên đất thương mại dịch vụ nên căn hộ sở hữu có thời hạn, không phải lâu dài.": [
+  "Until 31/12/2060 – the project is on commercial-service land, so units are owned for a fixed term, not freehold.",
+  "2060년 12월 31일까지입니다 – 상업·서비스 용지이므로 영구 소유가 아닌 기한부 소유입니다."
+ ],
+ "Đất thương mại dịch vụ, thời hạn sở hữu đến 31/12/2060": [
+  "Commercial-service land, ownership term until 31/12/2060",
+  "상업·서비스 용지, 소유 기한 2060년 12월 31일까지"
+ ],
+ "đất thương mại dịch vụ, thời hạn đến 31/12/2060 – căn hộ sở hữu có thời hạn, không phải lâu dài.": [
+  "commercial-service land with a term until 31/12/2060 – units are owned for a fixed term, not freehold.",
+  "상업·서비스 용지로 기한은 2060년 12월 31일까지입니다 – 영구 소유가 아닌 기한부 소유입니다."
  ]
 }

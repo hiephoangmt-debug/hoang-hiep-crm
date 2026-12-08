@@ -335,7 +335,7 @@ HTML
 		'keywords_extra' => array( 'căn hộ cao cấp Đà Nẵng', 'so sánh Nobu và The Legend', 'căn hộ hạng sang Đà Nẵng' ),
 		'project'  => 'the-legend-da-nang',
 		'schedule' => '2026-11-19 09:00',
-		'rev'      => 3, // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
+		'rev'      => 4, // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'category' => 'Kinh nghiệm',
 		'tags'     => array( 'Nobu Residences Đà Nẵng', 'The Legend Đà Nẵng', 'Căn hộ cao cấp' ),
 		'image'    => 'plugin:img/the-legend/the-legend-da-nang-cau-rong-va-du-an-nhin-ra-bien.jpg',
@@ -356,7 +356,7 @@ HTML
 <tr><td>Quy mô</td><td>Tháp 43 tầng (khoảng 186 m); 264 căn hộ, khách sạn khoảng 200 phòng</td><td>Tháp căn hộ 29 tầng (800 căn), tháp khách sạn 25 tầng</td></tr>
 <tr><td>Căn 1PN</td><td>62,5 – 71,1 m², khoảng 6,63 – 9,06 tỷ (tham khảo)</td><td>54,4 – 60,3 m², khoảng 7,65 – 9,59 tỷ (giỏ hàng)</td></tr>
 <tr><td>Loại căn khác</td><td>Studio, 2PN, 3PN Dual Key, Sky Villa, penthouse</td><td>1PN+1, 2PN, 3PN, penthouse duplex</td></tr>
-<tr><td>Sở hữu</td><td>Các nguồn chưa thống nhất – cần đối chiếu hợp đồng</td><td>Lâu dài</td></tr>
+<tr><td>Sở hữu</td><td>Có thời hạn đến 31/12/2060 (đất thương mại dịch vụ)</td><td>Lâu dài</td></tr>
 <tr><td>Bàn giao</td><td>Dự kiến 2027</td><td>Dự kiến 31/3/2028</td></tr>
 <tr><td>Vận hành</td><td>Nobu Hospitality</td><td>Khối khách sạn vận hành theo chuẩn khách sạn</td></tr>
 <tr><td>Hoàn thiện</td><td>Nội thất tiêu chuẩn Nobu, phong cách Japandi</td><td>Hoàn thiện cao cấp, smarthome; quà nội thất 300 triệu – 1,8 tỷ</td></tr>

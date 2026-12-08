@@ -576,7 +576,7 @@ HTML
 		'keywords_extra' => array( 'giá Nobu Đà Nẵng', 'bảng giá Nobu Residences', 'Nobu Danang giá' ),
 		'project'  => 'nobu-da-nang',
 		'schedule' => '2026-11-12 14:00',
-		'rev'      => 3, // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
+		'rev'      => 4, // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Nobu Residences Đà Nẵng', 'Căn hộ hàng hiệu', 'Giá căn hộ Đà Nẵng' ),
 		'image'    => 'plugin:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg',
@@ -643,7 +643,7 @@ HTML
 			'points'    => array(
 				'Giá Nobu Residences bao nhiêu: căn 1PN 62,5 – 71,1 m² khoảng 6,63 – 9,06 tỷ (tham khảo)',
 				'Đơn giá các nguồn nêu khoảng 145 – 205 triệu/m², chênh theo tầng, view, cách tính',
-				'Thời hạn sở hữu các nguồn chưa thống nhất – cần đối chiếu hợp đồng',
+				'Đất thương mại dịch vụ, thời hạn sở hữu đến 31/12/2060',
 			),
 			'faq'       => array(
 				array( 'Giá Nobu Residences bao nhiêu theo tham khảo mới nhất?', 'Căn 1PN 62,5 – 71,1 m² tham khảo khoảng 6,63 – 9,06 tỷ; đơn giá một số nguồn nêu khoảng 145 – 205 triệu/m² tùy tầng và hướng view. Đây là giá tổng hợp từ nhiều nguồn, chưa phải bảng giá chính thức.' ),

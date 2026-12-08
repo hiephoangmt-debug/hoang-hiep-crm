@@ -27,10 +27,6 @@
   "Choosing Nobu or The Legend: questions to ask of both",
   "Nobu냐 The Legend냐 선택 시 두 프로젝트 모두에 던져야 할 질문"
  ],
- "Các nguồn chưa thống nhất – cần đối chiếu hợp đồng": [
-  "Sources differ – check against the contract",
-  "자료마다 다름 – 계약서 대조 필요"
- ],
  "Có chương trình cho thuê do Nobu Hospitality vận hành (điều kiện theo hợp đồng).": [
   "A rental program operated by Nobu Hospitality (conditions per the contract).",
   "Nobu Hospitality가 운영하는 임대 프로그램(조건은 계약에 따름)."
@@ -306,5 +302,9 @@
  "là căn hộ hàng hiệu mặt biển Mỹ Khê, thương hiệu Nobu vận hành, chỉ 264 căn, căn 1PN tham khảo khoảng 6,63 – 9,06 tỷ, bàn giao dự kiến 2027; đất thương mại dịch vụ, thời hạn đến 31/12/2060.": [
   "is a branded residence fronting My Khe Beach, operated under the Nobu brand, with only 264 units; 1BR units are about 6.63 – 9.06 billion VND for reference, handover is expected in 2027; commercial-service land with a term until 31/12/2060.",
   "은 미케 비치 정면의 브랜드 레지던스로 Nobu 브랜드가 운영하며 단 264세대입니다. 1베드룸은 참고가 약 66억 3천만 – 90억 6천만 동이고 2027년 입주(인도) 예정이며, 상업·서비스 용지로 기한은 2060년 12월 31일까지입니다."
+ ],
+ "Có thời hạn đến 31/12/2060 (đất thương mại dịch vụ)": [
+  "Fixed term until 31/12/2060 (commercial-service land)",
+  "2060년 12월 31일까지 기한부(상업·서비스 용지)"
  ]
 }
