@@ -344,7 +344,7 @@
 | 07/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
 | 07/12/2026 | Hoàng Hiệp | 11:00 | (tự chọn, không có tin mới) Nhà ở xã hội Đà Nẵng: sắp khởi công 8 dự án ~4.575 căn (ảnh bài web; +0 tin phụ; 1 link ở bình luận) | /khoi-cong-8-du-an-nha-o-xa-hoi-da-nang-2026/ |
 | 07/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Penthouse The Filmore – 4 căn thông tầng tầng 21–24 (+0 tin nhắc trong bài; không link) | /penthouse-the-filmore-da-nang/ |
-| CHỜ | Sun | 09/12 | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – LƯU Ý: dự án đất TMDV, cần kiểm tra pháp lý trước khi đăng | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 19:00 (ƯU TIÊN SỐ 2, sau kinh phí bảo trì 09:00) | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – ANH HIỆP ĐÃ DUYỆT 08/12 "duyệt bài đăng ký thường trú, đăng được"; vẫn kèm lưu ý pháp lý đất TMDV; không áp quy tắc BỎ QUA quá 3 ngày | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
 | 08/12/2026 | Sun | 09:00 | (bài web 07/12 11:30, hết CHỜ) Thuế cho thuê căn hộ Sun Saphia – ngưỡng 500 triệu/năm, kèm lưu ý đất TMDV (1 ảnh nền xanh tự làm) | /thue-cho-thue-can-ho-sun-saphia-residence/ |
 | 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Thuế cho thuê Sun Saphia – bản ngắn, 1 ảnh | /thue-cho-thue-can-ho-sun-saphia-residence/ |
 | 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Thuế cho thuê Sun Saphia – BỘ 3 ẢNH | /thue-cho-thue-can-ho-sun-saphia-residence/ |
