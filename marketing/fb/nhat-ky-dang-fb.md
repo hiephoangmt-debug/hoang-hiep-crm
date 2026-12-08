@@ -365,3 +365,4 @@
 | 08/12 12:30 | Sun YouTube | Video Sun Group là ai? v10 (16:9, ảnh bìa có Sun Saphia Residence, nhãn AI) | ĐÃ ĐĂNG https://www.youtube.com/watch?v=hV5tqecGFDw |
 | 08/12 12:35 | Sun FB | Video Sun Group v10 (video thường 16:9), bình luận đầu link dự án (200) | ĐÃ ĐĂNG https://facebook.com/122133856682959777/posts/2101108997225898 |
 | 08/12 12:40 | TikTok @hiephoangmt | Video Sun Group v10 (9:16, isAigc) | ĐÃ ĐĂNG https://www.tiktok.com/@hiephoangmt/video/7716803917757123861 |
+| 08/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP (không có tin mới ngoài Sun → tự chọn): Cải tạo cảnh quan hai bờ sông Hàn ~29,22 ha (+0 tin nhắc trong bài; thẻ nền xanh tự làm; KHÔNG link) | /cai-tao-canh-quan-hai-bo-song-han-29-ha/ |
