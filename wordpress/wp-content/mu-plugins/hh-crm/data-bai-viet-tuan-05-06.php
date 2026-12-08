@@ -233,7 +233,7 @@ HTML
 <tbody>
 <tr><td><a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a></td><td>Võ Nguyên Giáp, trực diện Mỹ Khê</td><td>Căn hộ sở hữu lâu dài</td><td>Studio/1PN khoảng 6,5 – 8,5 tỷ; 2PN khoảng 12 – 14 tỷ</td></tr>
 <tr><td><a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a></td><td>Góc Võ Văn Kiệt – Võ Nguyên Giáp</td><td>Căn hộ hàng hiệu</td><td>1PN khoảng 6,63 – 9,06 tỷ</td></tr>
-<tr><td><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a></td><td>Phạm Văn Đồng – Võ Nguyên Giáp</td><td>Căn hộ khách sạn 50 năm</td><td>Chuyển nhượng studio khoảng 2,3 – 2,6 tỷ</td></tr>
+<tr><td><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a></td><td>Phạm Văn Đồng – Võ Nguyên Giáp</td><td>Căn hộ khách sạn, thời hạn đến 2067</td><td>Chuyển nhượng studio khoảng 2,3 – 2,6 tỷ</td></tr>
 <tr><td><a href="/du-an/alize-da-nang/">Alizé Đà Nẵng</a></td><td>Vòng xoay Võ Nguyên Giáp – Võ Văn Kiệt</td><td>Căn hộ khách sạn</td><td>Sắp mở bán – đang cập nhật</td></tr>
 <tr><td><a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a></td><td>Trường Sa – Nam Kỳ Khởi Nghĩa</td><td>Căn hộ sở hữu lâu dài</td><td>1PN khoảng 3,5 – 3,9 tỷ; 2PN khoảng 5,7 – 7,5 tỷ</td></tr>
 <tr><td><a href="/du-an/hiyori-aqua-tower/">HIYORI Aqua Tower</a></td><td>Bán đảo Sơn Trà, khoảng 5 phút đi bộ ra biển</td><td>Căn hộ sở hữu lâu dài</td><td>2PN 68 m² khoảng 4,5 tỷ</td></tr>
@@ -279,7 +279,7 @@ HTML
 			'faq'       => array(
 				array( 'Căn hộ view biển Đà Nẵng nào sở hữu lâu dài?', 'Times Square, Newtown Diamond, HIYORI Aqua Tower và The Camellia Sơn Trà được công bố là căn hộ sở hữu lâu dài.' ),
 				array( 'Căn hộ mặt biển Mỹ Khê giá bao nhiêu?', 'Times Square khoảng 150 triệu/m² theo tin chuyển nhượng; Nobu 1PN khoảng 6,63 – 9,06 tỷ (tham khảo).' ),
-				array( 'Có căn hộ gần biển giá dưới 3 tỷ không?', 'Có, ví dụ studio The Camellia từ khoảng 1,98 tỷ hoặc studio Wyndham Soleil chuyển nhượng khoảng 2,3 – 2,6 tỷ (căn hộ khách sạn 50 năm).' ),
+				array( 'Có căn hộ gần biển giá dưới 3 tỷ không?', 'Có, ví dụ studio The Camellia từ khoảng 1,98 tỷ hoặc studio Wyndham Soleil chuyển nhượng khoảng 2,3 – 2,6 tỷ (căn hộ khách sạn, thời hạn đến 2067).' ),
 				array( 'Căn hộ view biển Đà Nẵng nào sắp bàn giao?', 'Theo thông tin dự án, tòa The Ruby thuộc Newtown Diamond dự kiến bàn giao quý 3/2026; Nobu Residences dự kiến hoàn thiện năm 2027. Mốc thực tế cần đối chiếu thông báo của chủ đầu tư.' ),
 				array( 'Mua căn hộ view biển Đà Nẵng để cho thuê cần lưu ý gì?', 'Tính cả mùa thấp điểm, phí quản lý và chi phí bảo trì do gió muối; với căn hộ khách sạn cần đọc kỹ điều kiện ủy thác vận hành.' ),
 			),
@@ -677,7 +677,7 @@ HTML
 
 <h2>Căn hộ dịch vụ, căn hộ khách sạn 50 năm là gì?</h2>
 <p>Nhóm này thường xây trên đất thương mại dịch vụ, thời hạn sử dụng theo dự án, phổ biến 50 năm. Luật Đất đai 2024 và các văn bản hướng dẫn đã tạo cơ sở cấp giấy chứng nhận cho căn hộ du lịch, nhưng thời hạn vẫn theo thời hạn sử dụng đất.</p>
-<p>Ví dụ: <a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> là căn hộ khách sạn thời hạn 50 năm theo thời hạn đất dự án; <a href="/du-an/hoiana-residences/">Hoiana Residences</a> là căn hộ khách sạn trong quần thể Hoiana. <a href="/du-an/nobu-da-nang/">Nobu Residences</a> là đất thương mại dịch vụ, thời hạn đến 31/12/2060.</p>
+<p>Ví dụ: <a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> là căn hộ khách sạn thời hạn 50 năm theo thời hạn đất dự án (từ 10/2017, đến khoảng tháng 10/2067); <a href="/du-an/hoiana-residences/">Hoiana Residences</a> là căn hộ khách sạn trong quần thể Hoiana. <a href="/du-an/nobu-da-nang/">Nobu Residences</a> là đất thương mại dịch vụ, thời hạn đến 31/12/2060.</p>
 
 <h2>Sở hữu lâu dài hay 50 năm: bảng so sánh</h2>
 <table>

@@ -737,7 +737,7 @@
             "title": "Nobu Residences Da Nang: A Buyer’s Guide to the Branded Residences on My Khe Beach",
             "publish": "2026-11-14 19:00",
             "file": "bai/nobu-residences-da-nang-buyers-guide.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "branded-residences-da-nang-foreign-buyers",
@@ -1832,7 +1832,8 @@
             "slug": "penthouse-nobu-residences-da-nang",
             "title": "Penthouse Nobu Residences Đà Nẵng: 2 căn khoảng 372 m² tầng 41 và 6 Sky Villa hồ bơi riêng",
             "publish": "2026-12-08 09:30",
-            "file": "bai/penthouse-nobu-residences-da-nang.txt"
+            "file": "bai/penthouse-nobu-residences-da-nang.txt",
+            "rev": 2
         },
         {
             "slug": "penthouse-sun-ponte-residence",

@@ -115,7 +115,7 @@ function hh_dataset_du_an_moi_c( $projects ) {
 		'type'    => 'can-ho-dich-vu',
 		'area'    => 'son-tra',
 		'hot'     => true,
-		'excerpt' => 'Wyndham Soleil Đà Nẵng – tổ hợp 4 tháp đến 57 tầng tại Phạm Văn Đồng – Võ Nguyên Giáp (Sơn Trà): căn hộ khách sạn 50 năm do Wyndham vận hành, giá từ khoảng 2,95 tỷ.',
+		'excerpt' => 'Wyndham Soleil Đà Nẵng – tổ hợp 4 tháp đến 57 tầng tại Phạm Văn Đồng – Võ Nguyên Giáp (Sơn Trà): căn hộ khách sạn thời hạn đến 2067 do Wyndham vận hành, giá từ khoảng 2,95 tỷ.',
 		'meta'    => array(
 			'hh_p_status'       => 'dang-ban-giao',
 			'hh_p_developer'    => 'Công ty CP PPC An Thịnh Đà Nẵng (thành viên PPCAT Việt Nam)',
@@ -131,7 +131,7 @@ function hh_dataset_du_an_moi_c( $projects ) {
 			'hh_p_price_m2'     => 'Khoảng 65 – 145 triệu/m² tùy tòa, tầng, view (các nguồn khác nhau, tham khảo)',
 			'hh_p_price_from'   => 2950,
 			'hh_p_legal'        => 'Đất thương mại dịch vụ; đã có quy hoạch, giấy chứng nhận quyền sử dụng đất và giấy phép xây dựng (theo trang phân phối)',
-			'hh_p_ownership'    => 'Căn hộ khách sạn thời hạn 50 năm theo thời hạn sử dụng đất của dự án',
+			'hh_p_ownership'    => 'Căn hộ khách sạn thời hạn 50 năm từ 10/2017, đến khoảng tháng 10/2067 (theo thời hạn sử dụng đất của dự án)',
 			'hh_p_handover'     => 'Tòa D: đang bàn giao từ 2025 – 2026; tòa A1: dự kiến Quý 4/2027',
 			'hh_p_handover_std' => 'Nội thất hoàn thiện theo tiêu chuẩn Wyndham 5 sao',
 			'hh_p_zones'        => "Tòa D – The Maris Soleil (Ethereal) | Căn hộ khách sạn | 50 tầng | Đang bàn giao\nTòa A1 – The Grand Soleil (Nimbus) | Căn hộ khách sạn | 57 tầng, khoảng 1.168 căn | Thi công lại từ 9/2025, dự kiến bàn giao Quý 4/2027\nTòa A2 | Căn hộ khách sạn | 57 tầng | –\nTòa khách sạn Wyndham Soleil | Khách sạn 5 sao | 779 phòng | Đi vào hoạt động 6/2025",
@@ -158,7 +158,7 @@ function hh_dataset_du_an_moi_c( $projects ) {
 <h2>Thương hiệu vận hành</h2>
 <p>Khách sạn Wyndham Soleil đi vào hoạt động từ tháng 6/2025. Chủ căn hộ có thể ủy thác cho Wyndham khai thác cho thuê theo chương trình chủ đầu tư công bố ở từng giai đoạn.</p>
 <h2>Pháp lý &amp; tiến độ</h2>
-<p>Sản phẩm là căn hộ khách sạn trên đất thương mại dịch vụ, thời hạn 50 năm. Dự án bắt đầu bàn giao từ tháng 5/2025; tòa D – The Maris Soleil bàn giao dự kiến Quý 2/2026, tòa A1 – The Grand Soleil thi công lại từ 9/2025, dự kiến bàn giao Quý 4/2027. Tổng số căn được các nguồn công bố khác nhau, cần đối chiếu theo từng tòa.</p>
+<p>Sản phẩm là căn hộ khách sạn trên đất thương mại dịch vụ, thời hạn 50 năm từ 10/2017 – đến khoảng tháng 10/2067. Dự án bắt đầu bàn giao từ tháng 5/2025; tòa D – The Maris Soleil bàn giao dự kiến Quý 2/2026, tòa A1 – The Grand Soleil thi công lại từ 9/2025, dự kiến bàn giao Quý 4/2027. Tổng số căn được các nguồn công bố khác nhau, cần đối chiếu theo từng tòa.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận giỏ hàng tòa D, tòa A1 và chính sách cho thuê mới nhất của Wyndham Soleil Đà Nẵng.</p>',
 		'sources' => array(
 			'https://baodautu.vn/emagazine-wyndham-soleil-da-nang---vien-ngoc-bien-dong-cua-ppc-an-thinh-m104326.html',

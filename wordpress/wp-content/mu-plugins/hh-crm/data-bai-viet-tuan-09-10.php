@@ -553,7 +553,7 @@ HTML
 <ul>
 <li><a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a>: 560 căn hộ trên Võ Nguyên Giáp, studio/1PN khoảng 6,5 – 8,5 tỷ, 2PN khoảng 12 – 14 tỷ.</li>
 <li><a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a>: tháp 43 tầng, 264 căn hàng hiệu, khoảng 145 – 205 triệu/m²; pháp lý sở hữu cần đối chiếu hợp đồng.</li>
-<li>Wyndham Soleil Đà Nẵng: căn hộ khách sạn 50 năm, giá từ khoảng 2,95 tỷ.</li>
+<li>Wyndham Soleil Đà Nẵng: căn hộ khách sạn thời hạn đến 2067, giá từ khoảng 2,95 tỷ.</li>
 <li>Alizé Đà Nẵng: tòa căn hộ khách sạn 40 tầng của A&T Group, sắp mở bán.</li>
 <li>Premier Village: biệt thự resort trên biển Mỹ Khê, khoảng 39 – 47 tỷ trở lên.</li>
 </ul>
@@ -575,7 +575,7 @@ HTML
 
 <h2>Rủi ro cần lưu ý khi mua bất động sản Sơn Trà</h2>
 <p>Nguồn cung căn hộ ven sông Hàn trong 2026 – 2028 khá lớn, đặc biệt các dự án quy mô hàng nghìn căn như Capital Square, Sun Symphony. Khi nhiều căn bàn giao cùng lúc, giá thuê có thể bị cạnh tranh, nên khách đầu tư cần tính dòng tiền thận trọng.</p>
-<p>Với căn hộ khách sạn mặt biển, cần đọc kỹ thời hạn sở hữu: Wyndham Soleil là căn hộ khách sạn 50 năm; Nobu Residences là đất thương mại dịch vụ, thời hạn đến 31/12/2060. Đây là yếu tố ảnh hưởng trực tiếp đến khả năng vay vốn và bán lại.</p>
+<p>Với căn hộ khách sạn mặt biển, cần đọc kỹ thời hạn sở hữu: Wyndham Soleil là căn hộ khách sạn thời hạn đến khoảng tháng 10/2067; Nobu Residences là đất thương mại dịch vụ, thời hạn đến 31/12/2060. Đây là yếu tố ảnh hưởng trực tiếp đến khả năng vay vốn và bán lại.</p>
 
 <h2>Nên mua bất động sản Sơn Trà loại nào?</h2>
 <p>Khách ở thật nên xem căn hộ ven sông Hàn sở hữu lâu dài, đã hoặc sắp bàn giao. Khách đầu tư cho thuê ngắn ngày nên cân nhắc căn gần biển Mỹ Khê. Khách vốn lớn có thể xem đất hoặc khách sạn trên các trục biển, chấp nhận thanh khoản chậm hơn.</p>
@@ -881,7 +881,7 @@ HTML
 <p>Ví dụ minh họa từ số liệu tin rao: căn 2PN Sun Cosmo giá khoảng 5 tỷ, cho thuê khoảng 30 triệu/tháng, tương đương khoảng 7%/năm trước chi phí. Căn 2PN FPT Plaza khoảng 3 tỷ, cho thuê khoảng 12 triệu/tháng, tương đương khoảng 4,8%/năm. Đây chỉ là phép tính thô, chưa trừ phí quản lý, thời gian trống phòng, thuế. Xem danh sách tại <a href="/mua-ban/can-ho-chung-cu/">căn hộ chung cư đang bán</a>.</p>
 
 <h2>Căn hộ dịch vụ, căn hộ khách sạn</h2>
-<p>Trong danh mục đầu tư bất động sản Đà Nẵng, các dự án căn hộ dịch vụ như Wyndham Soleil (từ khoảng 2,95 tỷ, thời hạn 50 năm) hay M Riverside có ưu điểm là có đơn vị vận hành, phù hợp người không có thời gian tự cho thuê. Nhược điểm: thời hạn sở hữu thường 50 năm, doanh thu phụ thuộc mùa du lịch và năng lực đơn vị vận hành. Cần đọc kỹ hợp đồng chia sẻ doanh thu, phí quản lý và quyền tự sử dụng.</p>
+<p>Trong danh mục đầu tư bất động sản Đà Nẵng, các dự án căn hộ dịch vụ như Wyndham Soleil (từ khoảng 2,95 tỷ, thời hạn đến 2067) hay M Riverside có ưu điểm là có đơn vị vận hành, phù hợp người không có thời gian tự cho thuê. Nhược điểm: thời hạn sở hữu thường 50 năm, doanh thu phụ thuộc mùa du lịch và năng lực đơn vị vận hành. Cần đọc kỹ hợp đồng chia sẻ doanh thu, phí quản lý và quyền tự sử dụng.</p>
 
 <h2>Biệt thự – giữ tài sản, ít dòng tiền</h2>
 <p>Biệt thự ven biển Đà Nẵng có giá từ khoảng 10 tỷ (song lập dự án mới) đến hơn 80 tỷ (resort trục Trường Sa). Dòng tiền cho thuê thường thấp so với vốn, thanh khoản chậm vì ít người đủ tài chính. Đổi lại, biệt thự sở hữu lâu dài trên quỹ đất hiếm có khả năng giữ giá tốt. Tham khảo bảng giá trong bài <a href="/biet-thu-ven-bien-da-nang-hoi-an-bang-gia/">biệt thự ven biển Đà Nẵng – Hội An</a>.</p>
