@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
- * Description: Giao diện trang tin du lịch Phú Quốc (màu biển, font), nút liên hệ nổi, hộp giới thiệu khách sạn cuối mỗi bài, khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.0.0
+ * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -12,27 +12,37 @@ if (!defined('ABSPATH')) {
 }
 
 /* ------------------------------------------------------------------ */
-/* 0. Cài đặt                                                          */
+/* 0. Cài đặt liên hệ (giao diện đọc qua ds_contact())                 */
 /* ------------------------------------------------------------------ */
 
 function pqt_defaults()
 {
     return [
+        'name'       => 'Vân Trần',
         'phone'      => '0909669325',
         'phone_show' => '0909 669 325',
-        'name'       => 'Vân Trần',
+        'zalo'       => '0909669325',
         'whatsapp'   => '84909669325',
-        'hotel_on'   => '1',
+        'kakao'      => '',
+        'email'      => '',
+        'facebook'   => '',
+        'address'    => '',
         'hotel_name' => 'Golden Mountain Hotel Phú Quốc',
-        'hotel_text' => 'Khách sạn 3 sao ở Bắc đảo, vài phút xe tới Grand World, Corona Casino và VinWonders. Hợp cho gia đình, nhóm bạn muốn chơi Bắc đảo với chi phí hợp lý.',
-        'hotel_link' => '',
+        'hotel_text' => 'Khách sạn ở Bắc đảo Phú Quốc. Hỏi phòng trống và giá tốt qua Zalo hoặc WhatsApp.',
+        'hotel_link' => 'https://goldenmountainhotel.com/vi/phuquoc',
     ];
+}
+
+/** All settings merged with defaults. Used by the theme's ds_contact(). */
+function pqt_opts()
+{
+    return wp_parse_args((array) get_option('pqt_settings', []), pqt_defaults());
 }
 
 function pqt_opt($k)
 {
-    $o = wp_parse_args((array) get_option('pqt_settings', []), pqt_defaults());
-    return isset($o[$k]) ? $o[$k] : '';
+    $o = pqt_opts();
+    return isset($o[$k]) ? (string) $o[$k] : '';
 }
 
 add_action('admin_menu', function () {
@@ -46,9 +56,16 @@ add_action('admin_init', function () {
             $out = [];
             foreach (pqt_defaults() as $k => $v) {
                 $val = isset($in[$k]) ? (string) $in[$k] : '';
-                $out[$k] = $k === 'hotel_link' ? esc_url_raw($val) : ($k === 'hotel_text' ? sanitize_textarea_field($val) : sanitize_text_field($val));
+                if (in_array($k, ['hotel_link', 'facebook'], true)) {
+                    $out[$k] = esc_url_raw($val);
+                } elseif ($k === 'email') {
+                    $out[$k] = sanitize_email($val);
+                } elseif ($k === 'hotel_text') {
+                    $out[$k] = sanitize_textarea_field($val);
+                } else {
+                    $out[$k] = sanitize_text_field($val);
+                }
             }
-            $out['hotel_on'] = empty($in['hotel_on']) ? '0' : '1';
             return $out;
         },
     ]);
@@ -60,9 +77,11 @@ function pqt_settings_page()
         return;
     }
     $labels = [
-        'name' => 'Tên người tư vấn', 'phone' => 'Số Zalo (liền, không dấu cách)', 'phone_show' => 'Số hiển thị',
-        'whatsapp' => 'WhatsApp (84…)', 'hotel_name' => 'Tên khách sạn giới thiệu', 'hotel_text' => 'Mô tả ngắn khách sạn',
-        'hotel_link' => 'Link trang khách sạn trên web này (tùy chọn)',
+        'name' => 'Tên người tư vấn', 'phone' => 'Số điện thoại (liền, không dấu cách)', 'phone_show' => 'Số hiển thị',
+        'zalo' => 'Số Zalo (liền)', 'whatsapp' => 'WhatsApp (dạng 84…)', 'kakao' => 'KakaoTalk ID / link (tùy chọn)',
+        'email' => 'Email nhận yêu cầu đặt phòng (trống = email quản trị)', 'facebook' => 'Link Facebook (tùy chọn)',
+        'address' => 'Địa chỉ (tùy chọn)', 'hotel_name' => 'Tên khách sạn giới thiệu', 'hotel_text' => 'Mô tả ngắn khách sạn (shortcode [pqt_khach_san])',
+        'hotel_link' => 'Link khách sạn',
     ];
     echo '<div class="wrap"><h1>Phú Quốc Today – cài đặt</h1><form method="post" action="options.php">';
     settings_fields('pqt');
@@ -71,58 +90,112 @@ function pqt_settings_page()
         $v = pqt_opt($k);
         echo '<tr><th>' . esc_html($label) . '</th><td>';
         if ($k === 'hotel_text') {
-            echo '<textarea name="pqt_settings[' . $k . ']" rows="3" class="large-text">' . esc_textarea($v) . '</textarea>';
+            echo '<textarea name="pqt_settings[' . esc_attr($k) . ']" rows="3" class="large-text">' . esc_textarea($v) . '</textarea>';
         } else {
-            echo '<input name="pqt_settings[' . $k . ']" value="' . esc_attr($v) . '" class="regular-text">';
+            echo '<input name="pqt_settings[' . esc_attr($k) . ']" value="' . esc_attr($v) . '" class="regular-text">';
         }
         echo '</td></tr>';
     }
-    echo '<tr><th>Hộp khách sạn cuối bài</th><td><label><input type="checkbox" name="pqt_settings[hotel_on]" value="1" ' . checked(pqt_opt('hotel_on'), '1', false) . '> Hiện</label></td></tr>';
     echo '</table>';
     submit_button();
     echo '</form></div>';
 }
 
 /* ------------------------------------------------------------------ */
-/* 1. Giao diện: font, màu biển Phú Quốc, ảnh trong bài               */
+/* 1. Yêu cầu đặt phòng từ form (POST /wp-json/pqt/v1/lead)            */
 /* ------------------------------------------------------------------ */
 
-add_action('wp_enqueue_scripts', function () {
-    wp_enqueue_style('pqt-fonts', 'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap', [], null);
-}, 20);
+add_action('init', function () {
+    register_post_type('pqt_lead', [
+        'labels' => ['name' => 'Yêu cầu đặt phòng', 'singular_name' => 'Yêu cầu đặt phòng', 'menu_name' => 'Yêu cầu đặt phòng'],
+        'public' => false,
+        'show_ui' => true,
+        'show_in_menu' => true,
+        'show_in_rest' => false,
+        'exclude_from_search' => true,
+        'publicly_queryable' => false,
+        'menu_icon' => 'dashicons-email-alt',
+        'supports' => ['title', 'editor'],
+        'capability_type' => 'post',
+        'capabilities' => ['create_posts' => 'do_not_allow'],
+        'map_meta_cap' => true,
+    ]);
+});
 
-add_action('wp_head', function () {
-    ?>
-<style id="pqt-custom">
-:root { --pq-sea:#0a5c7a; --pq-deep:#073b4c; --pq-sun:#f4a300; --pq-sand:#fbf6ec; --pq-ink:#1d2a33; --pq-line:#e3e8ec;
-  --sans:'Be Vietnam Pro',system-ui,sans-serif; --serif:'Lora',Georgia,serif; }
-body { font-family:var(--sans); color:var(--pq-ink); }
-h1,h2,h3,.entry-title,.site-title { font-family:var(--serif); color:var(--pq-deep); }
-a { color:var(--pq-sea); }
-a:hover { color:var(--pq-sun); }
-.entry-content { font-size:17.5px; line-height:1.75; }
-.entry-content table { border-collapse:collapse; width:100%; font-size:15px; }
-.entry-content th { background:var(--pq-deep); color:#fff; }
-.entry-content th,.entry-content td { border:1px solid var(--pq-line); padding:8px 10px; vertical-align:top; }
-.ds-fig,.pq-fig { margin:1.6em 0; }
-.ds-fig img,.pq-fig img { width:100%; height:auto; border-radius:10px; }
-.ds-fig figcaption,.pq-fig figcaption { font-size:13.5px; color:#667; margin-top:6px; }
-.pq-hotel { margin:2.2em 0 1em; padding:20px 22px; border-radius:14px; background:var(--pq-sand); border:1px solid #efe2c4; }
-.pq-hotel .k { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--pq-sun); font-weight:700; }
-.pq-hotel h3 { margin:.3em 0 .4em; font-size:22px; }
-.pq-hotel p { margin:0 0 .9em; }
-.pq-btn { display:inline-block; padding:10px 16px; border-radius:999px; font-weight:600; text-decoration:none!important; margin:0 8px 8px 0; }
-.pq-btn.z { background:#0068ff; color:#fff!important; } .pq-btn.w { background:#25d366; color:#fff!important; } .pq-btn.o { border:1px solid var(--pq-sea); color:var(--pq-sea)!important; }
-.pq-float { position:fixed; right:14px; bottom:16px; z-index:9999; display:flex; flex-direction:column; gap:10px; }
-.pq-float a { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font:700 13px var(--sans); text-decoration:none; box-shadow:0 4px 14px rgba(0,0,0,.25); }
-.pq-float .z { background:#0068ff; } .pq-float .w { background:#25d366; } .pq-float .c { background:var(--pq-sun); }
-@media (max-width:600px){ .entry-content { font-size:17px; } .pq-float a { width:46px; height:46px; } }
-</style>
-    <?php
-}, 99);
+add_action('rest_api_init', function () {
+    register_rest_route('pqt/v1', '/lead', [
+        'methods' => 'POST',
+        'permission_callback' => '__return_true',
+        'callback' => 'pqt_lead',
+    ]);
+});
+
+function pqt_lead(WP_REST_Request $r)
+{
+    $d = (array) $r->get_json_params();
+    if (!$d) {
+        $d = (array) $r->get_body_params();
+    }
+    // Honeypot: bots fill the hidden "website" field. Pretend success.
+    if (!empty($d['website'])) {
+        return ['ok' => true];
+    }
+    // Rate limit: 5 requests / 10 minutes per IP.
+    $ip = isset($_SERVER['REMOTE_ADDR']) ? (string) $_SERVER['REMOTE_ADDR'] : '';
+    $rk = 'pqt_rl_' . md5($ip . wp_salt('nonce'));
+    $n = (int) get_transient($rk);
+    if ($n >= 5) {
+        return new WP_Error('pqt_rate', 'Too many requests', ['status' => 429]);
+    }
+    set_transient($rk, $n + 1, 10 * MINUTE_IN_SECONDS);
+
+    $fields = [
+        'name' => 'Tên', 'contact_id' => 'Liên hệ', 'phone' => 'Điện thoại', 'email' => 'Email', 'via' => 'Liên hệ qua',
+        'checkin' => 'Nhận phòng', 'checkout' => 'Trả phòng', 'nights' => 'Số đêm', 'guests' => 'Số khách', 'rooms' => 'Số phòng',
+        'budget' => 'Ngân sách', 'area' => 'Khu vực', 'msg' => 'Lời nhắn', 'lang' => 'Ngôn ngữ', 'source' => 'Nguồn',
+        'page' => 'Trang', 'utm' => 'UTM',
+    ];
+    $v = [];
+    foreach ($fields as $k => $label) {
+        $raw = isset($d[$k]) && is_scalar($d[$k]) ? (string) $d[$k] : '';
+        $v[$k] = $k === 'msg' ? sanitize_textarea_field(mb_substr($raw, 0, 2000)) : sanitize_text_field(mb_substr($raw, 0, 300));
+    }
+    if ($v['name'] === '' || ($v['contact_id'] === '' && $v['phone'] === '' && $v['email'] === '')) {
+        return new WP_Error('pqt_missing', 'Name and contact are required', ['status' => 400]);
+    }
+
+    $lines = [];
+    foreach ($fields as $k => $label) {
+        if ($v[$k] !== '') {
+            $lines[] = $label . ': ' . $v[$k];
+        }
+    }
+    $body = implode("\n", $lines);
+    $title = $v['name'] . ' – ' . ($v['contact_id'] ?: $v['phone'] ?: $v['email']);
+    $id = wp_insert_post([
+        'post_type' => 'pqt_lead',
+        'post_status' => 'private',
+        'post_title' => $title,
+        'post_content' => $body,
+    ]);
+    if ($id && !is_wp_error($id)) {
+        foreach ($v as $k => $val) {
+            update_post_meta($id, 'pqt_' . $k, $val);
+        }
+    }
+
+    $to = pqt_opt('email') ?: get_option('admin_email');
+    $headers = [];
+    if (is_email($v['email'])) {
+        $headers[] = 'Reply-To: ' . $v['email'];
+    }
+    wp_mail($to, '[Phú Quốc Today] Yêu cầu đặt phòng: ' . $title, $body . "\n\n" . admin_url('edit.php?post_type=pqt_lead'), $headers);
+
+    return ['ok' => true];
+}
 
 /* ------------------------------------------------------------------ */
-/* 2. Nút liên hệ nổi + hộp khách sạn cuối bài                         */
+/* 2. Shortcode hộp khách sạn (tùy chọn) + bảo mật nhỏ                 */
 /* ------------------------------------------------------------------ */
 
 function pqt_lang()
@@ -130,47 +203,27 @@ function pqt_lang()
     return function_exists('pll_current_language') ? (string) pll_current_language() : 'vi';
 }
 
-add_action('wp_footer', function () {
-    $p = esc_attr(pqt_opt('phone'));
-    $w = esc_attr(pqt_opt('whatsapp'));
-    echo '<div class="pq-float">'
-        . '<a class="z" href="https://zalo.me/' . $p . '" rel="nofollow" aria-label="Zalo">Zalo</a>'
-        . '<a class="w" href="https://wa.me/' . $w . '" rel="nofollow" aria-label="WhatsApp">WA</a>'
-        . '<a class="c" href="tel:' . $p . '" aria-label="Gọi">☎</a></div>';
-});
-
+/** [pqt_khach_san] — uses the theme's box when available. */
 function pqt_hotel_box()
 {
-    $lang = pqt_lang();
-    $t = [
-        'vi' => ['Gợi ý chỗ ở Bắc đảo', 'Hỏi phòng trống, giá tốt qua', 'Xem khách sạn'],
-        'en' => ['Where to stay in North Phu Quoc', 'Ask for availability & best rate:', 'View hotel'],
-        'ko' => ['푸꾸옥 북부 추천 숙소', '빈방·최저가 문의:', '호텔 보기'],
-    ];
-    $t = isset($t[$lang]) ? $t[$lang] : $t['en'];
-    $p = esc_attr(pqt_opt('phone'));
-    $w = esc_attr(pqt_opt('whatsapp'));
-    $link = pqt_opt('hotel_link');
-    $h = '<aside class="pq-hotel"><div class="k">' . esc_html($t[0]) . '</div>'
-        . '<h3>' . esc_html(pqt_opt('hotel_name')) . '</h3>'
-        . ($lang === 'vi' ? '<p>' . esc_html(pqt_opt('hotel_text')) . '</p>' : '')
-        . '<p>' . esc_html($t[1]) . ' <strong>' . esc_html(pqt_opt('name')) . ' – ' . esc_html(pqt_opt('phone_show')) . '</strong></p>'
-        . '<a class="pq-btn z" href="https://zalo.me/' . $p . '" rel="nofollow">Zalo</a>'
-        . '<a class="pq-btn w" href="https://wa.me/' . $w . '" rel="nofollow">WhatsApp</a>';
-    if ($link) {
-        $h .= '<a class="pq-btn o" href="' . esc_url($link) . '">' . esc_html($t[2]) . '</a>';
+    if (function_exists('ds_partner_box')) {
+        ob_start();
+        ds_partner_box();
+        return (string) ob_get_clean();
     }
-    return $h . '</aside>';
+    $p = rawurlencode(pqt_opt('zalo') ?: pqt_opt('phone'));
+    $w = rawurlencode(pqt_opt('whatsapp'));
+    $h = '<aside class="pq-hotel"><h3>' . esc_html(pqt_opt('hotel_name')) . '</h3>'
+        . '<p>' . esc_html(pqt_opt('hotel_text')) . '</p>'
+        . '<p><strong>' . esc_html(pqt_opt('name')) . ' – ' . esc_html(pqt_opt('phone_show')) . '</strong></p>'
+        . '<p><a href="https://zalo.me/' . esc_attr($p) . '" rel="nofollow">Zalo</a> · <a href="https://wa.me/' . esc_attr($w) . '" rel="nofollow">WhatsApp</a>';
+    if (pqt_opt('hotel_link')) {
+        $h .= ' · <a href="' . esc_url(pqt_opt('hotel_link')) . '" rel="nofollow">' . esc_html(pqt_opt('hotel_name')) . '</a>';
+    }
+    return $h . '</p></aside>';
 }
 
 add_shortcode('pqt_khach_san', 'pqt_hotel_box');
-
-add_filter('the_content', function ($c) {
-    if (is_singular('post') && in_the_loop() && is_main_query() && pqt_opt('hotel_on') === '1' && strpos($c, 'class="pq-hotel"') === false) {
-        $c .= pqt_hotel_box();
-    }
-    return $c;
-}, 20);
 
 // Ẩn trang tác giả (lộ tên đăng nhập)
 add_action('template_redirect', function () {

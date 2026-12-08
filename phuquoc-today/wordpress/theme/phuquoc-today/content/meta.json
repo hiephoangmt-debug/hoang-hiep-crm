@@ -1,0 +1,57 @@
+{
+ "duongdong": {
+  "cat": "culture",
+  "image": "dinhcau",
+  "order": 3
+ },
+ "hamninh": {
+  "cat": "culture",
+  "image": "boats",
+  "order": 7
+ },
+ "food": {
+  "cat": "food",
+  "image": "seafood",
+  "order": 2
+ },
+ "specialties": {
+  "cat": "food",
+  "image": "fishsauce",
+  "order": 8
+ },
+ "north": {
+  "cat": "places",
+  "image": "grandworld",
+  "order": 1
+ },
+ "south": {
+  "cat": "places",
+  "image": "islands",
+  "order": 4
+ },
+ "beaches": {
+  "cat": "places",
+  "image": "saobeach",
+  "order": 6
+ },
+ "wheretostay": {
+  "cat": "plan",
+  "image": "beach",
+  "order": 10
+ },
+ "practical": {
+  "cat": "plan",
+  "image": "kembeach",
+  "order": 9
+ },
+ "itinerary": {
+  "cat": "plan",
+  "image": "coast",
+  "order": 5
+ },
+ "weather": {
+  "cat": "plan",
+  "image": "sunset",
+  "order": 0
+ }
+}
