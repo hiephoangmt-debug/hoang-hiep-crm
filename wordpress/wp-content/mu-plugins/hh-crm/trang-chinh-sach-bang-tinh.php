@@ -177,6 +177,19 @@ function hh_csbt_tts_table( $cards ) {
 	return $out . '</div></section>';
 }
 
+/** Khung kêu gọi liên hệ (Zalo + gọi), có đếm ngược tới hạn thanh toán sớm nếu có. */
+function hh_csbt_cta( $zalo, $deadline, $head, $text ) {
+	$phone = function_exists( 'hoanghiep_opt' ) ? hoanghiep_opt( 'hh_phone' ) : '0904 567 009';
+	$tel   = function_exists( 'hoanghiep_tel' ) ? hoanghiep_tel() : '0904567009';
+	$out   = '<div class="hh-csbt__cta">';
+	if ( $deadline ) {
+		$out .= '<p class="hh-csbt__cd" data-hh-deadline="' . esc_attr( $deadline ) . '">⏳ Hạn thanh toán sớm: <strong>' . esc_html( wp_date( 'd/m/Y', strtotime( $deadline ) ) ) . '</strong><span class="hh-csbt__left"></span></p>';
+	}
+	$out .= '<p class="hh-csbt__cta-h">' . esc_html( $head ) . '</p><p class="hh-csbt__cta-t">' . esc_html( $text ) . '</p>';
+	$out .= '<p class="hh-csbt__cta-b"><a class="btn btn--gold" href="' . esc_url( $zalo ) . '" target="_blank" rel="noopener">Nhận phiếu tính giá qua Zalo</a><a class="btn btn--ghost" href="tel:' . esc_attr( $tel ) . '">Gọi ' . esc_html( $phone ) . '</a></p>';
+	return $out . '</div>';
+}
+
 add_shortcode(
 	'hh_chinh_sach_bang_tinh',
 	static function () {
@@ -206,7 +219,19 @@ add_shortcode(
 			}
 			$out .= '</nav>';
 		}
+		$deadline = '';
+		foreach ( $cards as $c ) {
+			foreach ( $c['policy'] as $line ) {
+				if ( ! $deadline && preg_match( '/^Thanh toán sớm tháng \d+\/(\d{4}) \(hạn (\d{1,2})\/(\d{1,2})\)/u', $line, $dm ) ) {
+					$deadline = sprintf( '%04d-%02d-%02d', $dm[1], $dm[3], $dm[2] );
+				}
+			}
+		}
+		if ( $deadline && strtotime( $deadline . ' 23:59:59' ) < time() ) {
+			$deadline = ''; // Đã qua hạn – không đếm ngược.
+		}
 		$out .= hh_csbt_tts_table( $cards );
+		$out .= hh_csbt_cta( $zalo, $deadline, 'Muốn biết căn mình chọn còn bao nhiêu sau chiết khấu?', 'Gửi Hiệp dự án và loại căn anh chị quan tâm – Hiệp gửi phiếu tính giá đã trừ đủ quà tặng, chiết khấu không vay và chiết khấu thanh toán sớm đang áp dụng, kèm số tiền từng đợt.' );
 
 		foreach ( $cards as $c ) {
 			$p     = $c['p'];
@@ -233,7 +258,7 @@ add_shortcode(
 			}
 			$out .= '<p class="hh-csbt__btns">' . ( $calc
 				? '<a class="btn btn--gold" href="' . esc_url( $calc ) . '">Bảng tính giá</a>'
-				: '<a class="btn btn--gold" href="' . esc_url( $zalo ) . '" target="_blank" rel="noopener">Nhận phiếu tính giá qua Zalo</a>' );
+				: '<a class="btn btn--gold" href="' . esc_url( $zalo ) . '" target="_blank" rel="noopener">Báo giá căn đã trừ chiết khấu</a>' );
 			$out .= '<a class="btn btn--ghost" href="' . esc_url( get_permalink( $p ) ) . '">Trang dự án</a></p></div></header>';
 
 			foreach ( $groups['tts'] as $line ) {
@@ -272,6 +297,10 @@ add_shortcode(
 				$out .= '</ul></details>';
 			}
 			$out .= '</section>';
+		}
+		if ( $cards ) {
+			$out .= hh_csbt_cta( $zalo, '', 'Chưa biết chọn dự án nào?', 'Nói Hiệp ngân sách và mục đích (ở, cho thuê hay đầu tư) – Hiệp so sánh giúp 2 – 3 căn phù hợp nhất theo chính sách đang áp dụng, gửi phiếu tính giá từng căn để anh chị cân nhắc.' );
+			$out .= '<script>(function(){var e=document.querySelectorAll("[data-hh-deadline]");for(var i=0;i<e.length;i++){var d=new Date(e[i].getAttribute("data-hh-deadline")+"T23:59:59+07:00"),n=Math.ceil((d-new Date())/864e5),s=e[i].querySelector(".hh-csbt__left");if(n<0){e[i].style.display="none";}else if(s){s.textContent=n===0?" · hôm nay là ngày cuối":" · còn "+n+" ngày";}}})();</script>';
 		}
 		if ( $cat ) {
 			$out .= '<p class="hh-csbt__all"><a href="' . esc_url( get_category_link( $cat ) ) . '">Xem tất cả bài Chính sách bán hàng →</a></p>';
@@ -341,6 +370,11 @@ add_action(
 			. '.hh-csbt__g ul,.hh-csbt__more ul{margin:0;padding-left:18px}.hh-csbt__g li,.hh-csbt__more li{margin:2px 0;font-size:14px;line-height:1.45}'
 			. '.hh-csbt__more,.hh-csbt__months{margin:0 0 6px;font-size:14px;border:1px solid var(--ln);border-radius:10px;padding:7px 10px}.hh-csbt__more summary,.hh-csbt__months summary{cursor:pointer;font-weight:600;color:var(--c1)}.hh-csbt__more ul,.hh-csbt__months ul{margin-top:6px}.hh-csbt__months ul{padding-left:18px}.hh-csbt__months small{color:#777}'
 			. '@media(max-width:700px){.hh-csbt__head{grid-template-columns:96px 1fr;gap:10px;align-items:start}.hh-csbt__img img{height:84px}.hh-csbt__head h2{font-size:17px}.hh-csbt__btns .btn{padding:6px 10px;font-size:13px}.hh-csbt__sum{padding:12px;margin-left:-4px;margin-right:-4px}.hh-csbt__grid{font-size:14px}.hh-csbt__row{grid-template-columns:minmax(0,1fr) 54px 54px 54px}.hh-csbt__row>span{padding:6px 5px}.hh-csbt__row--h span{font-size:12.5px}.hh-csbt__row .v{font-size:15px}.hh-csbt__nav a{padding:5px 10px;font-size:13px}}'
+			. '.hh-csbt__cta{background:linear-gradient(135deg,#0b2545,#163a66);color:#fff;border-radius:14px;padding:16px;margin:0 0 20px;box-shadow:0 8px 22px rgba(11,37,69,.18)}.hh-csbt__cta p{margin:0}'
+			. '.hh-csbt__cd{display:inline-block;background:#f26b1d;color:#fff;border-radius:999px;padding:4px 12px;font-size:13.5px;margin:0 0 10px!important}.hh-csbt__cd strong{color:#fff}'
+			. '.hh-csbt__cta-h{font-size:19px;font-weight:700;line-height:1.3;margin:0 0 6px!important;color:#fff}.hh-csbt__cta-t{font-size:14.5px;line-height:1.5;color:#dbe4f0;margin:0 0 12px!important}'
+			. '.hh-csbt__cta-b{display:flex;flex-wrap:wrap;gap:8px}.hh-csbt__cta-b .btn{padding:10px 16px;font-size:15px}.hh-csbt__cta-b .btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}'
+			. '@media(max-width:700px){.hh-csbt__cta{padding:14px;margin-left:-4px;margin-right:-4px}.hh-csbt__cta-h{font-size:17px}.hh-csbt__cta-b .btn{flex:1 1 100%;text-align:center}}'
 			. '</style>' . "\n";
 	}
 );

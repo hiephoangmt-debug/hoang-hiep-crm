@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.452**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.453**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.453 (giao diện 2.16.72)
+
+- Trang Chính sách & bảng tính: thêm khung kêu gọi liên hệ ngay dưới bảng chiết khấu (đếm ngược số ngày tới hạn thanh toán sớm, nút Zalo + Gọi) và khung "Chưa biết chọn dự án nào?" cuối trang; nút trong từng dự án đổi thành "Báo giá căn đã trừ chiết khấu".
 
 ## Có gì mới – 2.20.452 (giao diện 2.16.72)
 
