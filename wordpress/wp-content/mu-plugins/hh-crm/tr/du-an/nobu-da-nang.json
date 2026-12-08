@@ -87,18 +87,6 @@
   "Nobu Da Nang apartment types",
   "Nobu Da Nang 세대 유형"
  ],
- "Các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho người Việt Nam và 50 năm cho người nước ngoài, nguồn khác ghi thời hạn đến 2060 theo đất thương mại dịch vụ – cần đối chiếu hợp đồng mua bán": [
-  "Sources differ: distributor websites state freehold (long-term ownership) for Vietnamese buyers and a 50-year leasehold for foreigners, while other sources state a term until 2060 as commercial-service land – check against the sale and purchase agreement (SPA)",
-  "자료마다 차이가 있습니다: 분양 대행사 페이지에는 베트남인 영구 소유, 외국인 50년 소유로 기재되어 있으나, 다른 자료에는 상업·서비스 용지로 2060년까지로 기재되어 있습니다 – 매매계약서(SPA)와 대조가 필요합니다"
- ],
- "Các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho người Việt Nam và 50 năm cho người nước ngoài, nguồn khác ghi thời hạn đến 2060 theo đất thương mại dịch vụ – cần đối chiếu hợp đồng mua bán; đất thương mại dịch vụ, thời hạn đến năm 2060 (theo một số nguồn phân phối).": [
-  "Sources differ: distributor websites state freehold (long-term ownership) for Vietnamese buyers and a 50-year leasehold for foreigners, while other sources state a term until 2060 as commercial-service land – check against the sale and purchase agreement (SPA); commercial-service land, term until 2060 (according to some distributors).",
-  "자료마다 차이가 있습니다: 분양 대행사 페이지에는 베트남인 영구 소유, 외국인 50년 소유로 기재되어 있으나, 다른 자료에는 상업·서비스 용지로 2060년까지로 기재되어 있어 매매계약서(SPA)와 대조가 필요합니다. 상업·서비스 용지, 2060년까지(일부 분양 대행사 자료 기준)."
- ],
- "Các nguồn chưa thống nhất: trang phân phối ghi sở hữu lâu dài cho ngườ…": [
-  "Sources differ: distributor websites state freehold (long-term ownership) for Vietnamese buyers…",
-  "자료마다 차이가 있습니다: 분양 대행사 페이지에는 베트남인 영구 소유로…"
- ],
  "Có chiết khấu riêng cho khách hàng thân thiết mua thêm căn – liên hệ để biết mức cụ thể": [
   "A separate discount is available for loyal customers buying additional units – contact us for the exact rate",
   "추가 세대를 구매하는 기존 고객 대상 별도 할인이 있습니다 – 구체적인 할인율은 문의해 주십시오"
@@ -599,10 +587,6 @@
   "Reference asking price of about 145 – 205 million VND/m², depending on floor and view.",
   "참고 분양 단가 m²당 약 1억 4,500만 – 2억 500만 동(층과 전망에 따라 상이)."
  ],
- "Đất thương mại dịch vụ, thời hạn đến năm 2060 (theo một số nguồn phân phối)": [
-  "Commercial-service land, term until 2060 (according to some distributors)",
-  "상업·서비스 용지, 2060년까지(일부 분양 대행사 자료 기준)"
- ],
  "Đặt chỗ": [
   "Booking",
   "예약"
@@ -630,5 +614,21 @@
  "✔ Đang mở bán · bàn giao dự kiến năm 2027": [
   "✔ On sale · handover expected in 2027",
   "✔ 분양 중 · 2027년 입주(인도) 예정"
+ ],
+ "Sở hữu có thời hạn đến 31/12/2060 (đất thương mại dịch vụ), không phải sở hữu lâu dài": [
+  "Fixed-term ownership until 31/12/2060 (commercial-service land), not freehold",
+  "2060년 12월 31일까지 기한부 소유(상업·서비스 용지), 영구 소유 아님"
+ ],
+ "Sở hữu có thời hạn đến 31/12/2060 (đất thương mại dịch vụ), không phải sở hữu lâu dài; đất thương mại dịch vụ, thời hạn đến 31/12/2060.": [
+  "Fixed-term ownership until 31/12/2060 (commercial-service land), not freehold; commercial-service land, term until 31/12/2060.",
+  "2060년 12월 31일까지 기한부 소유(상업·서비스 용지), 영구 소유 아님; 상업·서비스 용지, 2060년 12월 31일까지."
+ ],
+ "Sở hữu có thời hạn đến 31/12/2060 (đất thương mại dịch vụ), không phải…": [
+  "Fixed-term ownership until 31/12/2060 (commercial-service land), not…",
+  "2060년 12월 31일까지 기한부 소유(상업·서비스 용지)…"
+ ],
+ "Đất thương mại dịch vụ, thời hạn đến 31/12/2060": [
+  "Commercial-service land, term until 31/12/2060",
+  "상업·서비스 용지, 2060년 12월 31일까지"
  ]
 }

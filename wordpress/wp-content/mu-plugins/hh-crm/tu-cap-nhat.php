@@ -419,6 +419,26 @@ add_action( 'hh_su_now', static function () {
 	hh_su_run( false );
 } );
 
+/*
+ * Lượt tự kiểm tra trang chủ sau khi chép code (?hh_su=…): web đã nạp xong toàn bộ plugin + giao diện mà không lỗi
+ * thì trả 200 ngay, không dựng cả trang chủ. 08/12/2026: hosting báo 500 khi dựng trang chủ nặng trong lúc tiến trình
+ * cập nhật còn đang chạy (giới hạn bộ nhớ / tiến trình của gói hosting), dù khách mở trang vẫn bình thường.
+ */
+add_action(
+	'template_redirect',
+	static function () {
+		if ( ! isset( $_GET['hh_su'] ) || ! is_front_page() ) { // phpcs:ignore WordPress.Security.NonceVerification
+			return;
+		}
+		do_action( 'litespeed_control_set_nocache', 'hh su check' );
+		nocache_headers();
+		header( 'Content-Type: text/html; charset=utf-8' );
+		echo '<!doctype html><title>ok</title><p>ok ' . esc_html( HH_CRM_VERSION ) . '</p>';
+		exit;
+	},
+	0
+);
+
 add_action(
 	'rest_api_init',
 	static function () {

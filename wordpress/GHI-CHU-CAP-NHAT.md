@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.446**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.447**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.447 (giao diện 2.16.72)
+
+- Trang tiếng Anh và bản dịch (EN/KO) Nobu Residences: ghi thời hạn đất thương mại dịch vụ đến 31/12/2060, không còn "các nguồn chưa thống nhất".
+- Tự cập nhật: lượt tự kiểm tra trang chủ chỉ xác nhận web nạp được toàn bộ code rồi trả kết quả ngay, không dựng cả trang chủ (tránh lỗi 500 do giới hạn bộ nhớ hosting khi đang cập nhật).
 
 ## Có gì mới – 2.20.446 (giao diện 2.16.72)
 

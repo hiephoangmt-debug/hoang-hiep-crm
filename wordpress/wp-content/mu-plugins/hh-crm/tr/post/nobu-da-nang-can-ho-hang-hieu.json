@@ -219,10 +219,6 @@
   "Nobu Da Nang specifications",
   "Nobu Da Nang 주요 사양"
  ],
- "Thời hạn sở hữu căn hộ hàng hiệu Nobu các nguồn chưa thống nhất – cần đối chiếu hợp đồng": [
-  "Sources differ on the ownership term of Nobu branded residences – check against the contract",
-  "Nobu 브랜드 레지던스의 소유 기간은 자료마다 다르므로 계약서와 대조해야 합니다"
- ],
  "Thời hạn sở hữu ghi trong hợp đồng là lâu dài hay có thời hạn?": [
   "Is the ownership term in the contract freehold or fixed-term?",
   "계약서상 소유 기간은 영구입니까, 기한부입니까?"
@@ -270,5 +266,9 @@
  "để so sánh đầy đủ.": [
   "for a full comparison.",
   "에서 자세히 비교할 수 있습니다."
+ ],
+ "Căn hộ hàng hiệu Nobu trên đất thương mại dịch vụ, thời hạn đến 31/12/2060": [
+  "Nobu branded residences sit on commercial-service land, with a term until 31/12/2060",
+  "Nobu 브랜드 레지던스는 상업·서비스 용지이며 기한은 2060년 12월 31일까지입니다"
  ]
 }
