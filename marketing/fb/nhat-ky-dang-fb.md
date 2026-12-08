@@ -323,9 +323,9 @@
 | 06/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiện ích Casamia – BỘ 3 ẢNH | /tien-ich-casamia-balanca-5-cong-vien/ |
 | BỎ LỠ | Tất cả | 03/12 17:00 – 06/12 09:30 | Phiên làm việc bị gián đoạn, không hẹn được bài (không đăng lùi ngày) | – |
 | BỎ QUA (quá 3 ngày) | Sun | 07/12 | (bài web 04/12 11:30) Làng đá Non Nước gần Sun Saphia | lang-da-non-nuoc-gan-sun-saphia-residence |
-| CHỜ | Sun | 08/12 | (bài web 05/12 11:30) Việt kiều mua Sun Saphia | viet-kieu-mua-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 08/12 | (bài web 05/12 16:30) Nuôi thú cưng ở Sun Saphia | nuoi-thu-cung-o-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 08/12 | (bài web 06/12 11:30) Chèo SUP gần Sun Saphia | cheo-sup-gan-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 05/12 11:30) Việt kiều mua Sun Saphia | viet-kieu-mua-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 05/12 16:30) Nuôi thú cưng ở Sun Saphia | nuoi-thu-cung-o-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 06/12 11:30) Chèo SUP gần Sun Saphia | cheo-sup-gan-sun-saphia-residence (chờ) |
 | 06/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Vay mua The Legend – lãi 0% 24 tháng (thẻ -fb của web; KHÔNG link, không tin phụ) | /vay-mua-the-legend-da-nang-lai-suat-0/ |
 | 06/12/2026 | Casamia (blogId 8074284) | 14:20 | Video Đạt Phương là ai? (anh Hiệp yêu cầu, video thường ~3:40) | https://facebook.com/122138031734983194/posts/1671868481303279 |
 | 06/12/2026 | Threads (@hiephoangmt, brand Sun) | 14:25 | Video Đạt Phương là ai? | https://www.threads.com/@hiephoangmt/post/DgmUCMDT2iG |
@@ -344,10 +344,20 @@
 | 07/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
 | 07/12/2026 | Hoàng Hiệp | 11:00 | (tự chọn, không có tin mới) Nhà ở xã hội Đà Nẵng: sắp khởi công 8 dự án ~4.575 căn (ảnh bài web; +0 tin phụ; 1 link ở bình luận) | /khoi-cong-8-du-an-nha-o-xa-hoi-da-nang-2026/ |
 | 07/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Penthouse The Filmore – 4 căn thông tầng tầng 21–24 (+0 tin nhắc trong bài; không link) | /penthouse-the-filmore-da-nang/ |
-| CHỜ | Sun | 08/12 | (bài web 06/12 16:30) Ngắm bình minh ở Sun Saphia | ngam-binh-minh-o-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 08/12 | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – LƯU Ý: dự án đất TMDV, cần kiểm tra pháp lý trước khi đăng | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 08/12 | (bài web 07/12 11:30) Thuế cho thuê căn hộ Sun Saphia (07:15 web còn 404) | thue-cho-thue-can-ho-sun-saphia-residence (chờ) |
-| CHỜ | Sun | 08/12 | (bài web 07/12 16:30) Đường hoa biển gần Sun Saphia | duong-hoa-bien-gan-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – LƯU Ý: dự án đất TMDV, cần kiểm tra pháp lý trước khi đăng | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
 | 08/12/2026 | Sun | 09:00 | (bài web 07/12 11:30, hết CHỜ) Thuế cho thuê căn hộ Sun Saphia – ngưỡng 500 triệu/năm, kèm lưu ý đất TMDV (1 ảnh nền xanh tự làm) | /thue-cho-thue-can-ho-sun-saphia-residence/ |
 | 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Thuế cho thuê Sun Saphia – bản ngắn, 1 ảnh | /thue-cho-thue-can-ho-sun-saphia-residence/ |
 | 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Thuế cho thuê Sun Saphia – BỘ 3 ẢNH | /thue-cho-thue-can-ho-sun-saphia-residence/ |
+| 08/12/2026 | Casamia (blogId 8074284) | 09:30 | Vị trí – kết nối Casamia (Võ Chí Công, sông Cổ Cò, Cửa Đại) – thẻ nền xanh (toàn cảnh) + 3 ảnh (biệt thự ven kênh, xe điện nội khu, nhà vườn đường nội khu) | /du-an/casamia-balanca-hoi-an/ |
+| 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Vị trí Casamia – bản ngắn, 1 ảnh | /du-an/casamia-balanca-hoi-an/ |
+| 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Vị trí Casamia – BỘ 3 ẢNH | /du-an/casamia-balanca-hoi-an/ |
+| 08/12/2026 | Sun | 19:00 | (bài web 07/12 16:30, hết CHỜ) Đường hoa biển gần Sun Saphia 2027 (1 ảnh nền xanh tự làm); bình luận kèm bài phụ ngắm bình minh | /duong-hoa-bien-gan-sun-saphia-residence/ /ngam-binh-minh-o-sun-saphia-residence/ |
+| 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Đường hoa biển Sun Saphia – bản ngắn, 1 ảnh | /duong-hoa-bien-gan-sun-saphia-residence/ |
+| 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Đường hoa biển Sun Saphia – BỘ 3 ẢNH | /duong-hoa-bien-gan-sun-saphia-residence/ |
+| 08/12/2026 | Casamia (blogId 8074284) | 19:30 | Pháp lý sổ hồng Casamia – đất ở đô thị, hạn ghi trên sổ CĐT 2069 – thẻ nền xanh (gia đình trước nhà) + 3 ảnh (phòng khách sum họp, bếp bàn ăn, pickleball) | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Pháp lý sổ hồng Casamia – bản ngắn, 1 ảnh | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Pháp lý sổ hồng Casamia – BỘ 3 ẢNH | /biet-thu-compound-hoi-an-casamia-balanca/ |
+| CHỜ | Sun | 09/12 | (bài web 07/12 18:30) Kinh phí bảo trì Sun Saphia – LƯU Ý: bài viết theo Luật Nhà ở/chung cư 2%, dự án đất TMDV, cần anh Hiệp duyệt pháp lý trước khi đăng | kinh-phi-bao-tri-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 08/12 11:30) Đặt cọc mua Sun Saphia (07:20 web chưa lên – 404) | dat-coc-mua-sun-saphia-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 08/12 14:00) Penthouse Sun Ponte (07:20 web chưa lên – 404) | penthouse-sun-ponte-residence (chờ) |
+| CHỜ | Sun | 09/12 | (bài web 08/12 16:30) Lễ hội Quán Thế Âm gần Sun Saphia | le-hoi-quan-the-am-gan-sun-saphia-residence (chờ) |
