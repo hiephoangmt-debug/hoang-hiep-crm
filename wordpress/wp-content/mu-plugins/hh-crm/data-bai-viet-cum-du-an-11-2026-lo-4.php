@@ -243,7 +243,7 @@ HTML
 		'keywords_extra' => array( 'căn hộ hàng hiệu là gì', 'branded residences Đà Nẵng', 'Nobu Residences là gì' ),
 		'project'  => 'nobu-da-nang',
 		'schedule' => '2026-11-20 14:00',
-		'rev'      => 2,
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'category' => 'Kinh nghiệm',
 		'tags'     => array( 'Nobu Residences Đà Nẵng', 'Căn hộ hàng hiệu' ),
 		'image'    => 'plugin:img/nobu-da-nang/nobu-da-nang-noi-that-japandi.jpg',

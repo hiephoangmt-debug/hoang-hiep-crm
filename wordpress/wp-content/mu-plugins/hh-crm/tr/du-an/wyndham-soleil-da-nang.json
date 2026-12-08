@@ -123,14 +123,6 @@
   "Hotel apartments (condotel), 5-star hotel; sources differ on the scale: about 1,000 apartments, or 3,849 units in total (3,070 apartments and 779 hotel rooms); Tower A1 alone has about 1,168 units.",
   "호텔 아파트(콘도텔), 5성급 호텔이며, 규모는 자료마다 상이합니다: 아파트 약 1,000세대 또는 총 3,849세대(아파트 3,070세대, 호텔 객실 779개). A1동만 약 1,168세대입니다."
  ],
- "Căn hộ khách sạn thời hạn 50 năm theo thời hạn sử dụng đất của dự án": [
-  "Hotel apartments with a 50-year term following the project's land use term",
-  "프로젝트 토지사용 기한에 따른 50년 호텔 아파트"
- ],
- "Căn hộ khách sạn thời hạn 50 năm theo thời hạn sử dụng đất của dự án; đất thương mại dịch vụ; đã có quy hoạch, giấy chứng nhận quyền sử dụng đất và giấy phép xây dựng (theo trang phân phối).": [
-  "Hotel apartments with a 50-year term following the project's land use term; commercial-service land; planning approval, land use right certificate and building permit in place (according to the distributor's site).",
-  "프로젝트 토지사용 기한에 따른 50년 호텔 아파트이며, 상업 서비스 용지입니다. 계획 승인, 토지사용권 증서, 건축 허가를 보유하고 있습니다(분양 대행사 사이트 기준)."
- ],
  "Cầu kính trên không nối các tòa, có nhà hàng – bar trên cầu": [
   "Sky glass bridges linking the towers, with a restaurant – bar on the bridge",
   "각 동을 잇는 유리 스카이브리지, 브리지 위 레스토랑 – 바"
@@ -391,10 +383,6 @@
   "Wyndham Soleil Da Nang – 02 Pham Van Dong Street, Phuoc My Ward (former), Son Tra, Da Nang – a site with 4 frontages: Vo Nguyen Giap (east), Pham Van Dong (south), Ho Nghinh (west), Morrison (north). Information and images are compiled from developer documents and are for reference only; prices and policies may change. Advice: Hoang Hiep – 0904 567 009.",
   "Wyndham Soleil Da Nang – 다낭 선짜 프억미 동(구) 팜반동 거리(Pham Van Dong St.) 02번지, 보응우옌잡(동), 팜반동(남), 호응힌(서), 모리슨(북) 4면 도로 부지. 정보와 이미지는 시행사 자료를 바탕으로 정리한 참고용이며, 가격과 정책은 변경될 수 있습니다. 상담: 호앙 히엡 – 0904 567 009."
  ],
- "Wyndham Soleil Đà Nẵng – tổ hợp 4 tháp đến 57 tầng tại Phạm Văn Đồng – Võ Nguyên Giáp (Sơn Trà): căn hộ khách sạn 50 năm do Wyndham vận hành, giá từ khoảng 2,95 tỷ.": [
-  "Wyndham Soleil Da Nang – a complex of 4 towers up to 57 storeys at Pham Van Dong – Vo Nguyen Giap (Son Tra): 50-year hotel apartments operated by Wyndham, prices from about 2.95 billion VND.",
-  "Wyndham Soleil Da Nang – 팜반동(Pham Van Dong) – 보응우옌잡(Vo Nguyen Giap) 교차로(선짜)에 위치한 최고 57층 타워 4개 동 복합단지: Wyndham이 운영하는 50년 소유 호텔 아파트, 약 29억 5천만 동부터."
- ],
  "từ 2,95 tỷ": [
   "from 2.95 billion VND",
   "29억 5천만 동부터"
@@ -422,5 +410,17 @@
  "✔ Đang bàn giao · bàn giao tòa D: đang bàn giao từ 2025 – 2026": [
   "✔ Handover under way · Tower D handover: under way from 2025 – 2026",
   "✔ 입주(인도) 진행 중 · D동 인도: 2025 – 2026년 진행 중"
+ ],
+ "Wyndham Soleil Đà Nẵng – tổ hợp 4 tháp đến 57 tầng tại Phạm Văn Đồng – Võ Nguyên Giáp (Sơn Trà): căn hộ khách sạn thời hạn đến 2067 do Wyndham vận hành, giá từ khoảng 2,95 tỷ.": [
+  "Wyndham Soleil Da Nang – a complex of 4 towers up to 57 storeys at Pham Van Dong – Vo Nguyen Giap (Son Tra): hotel apartments with a term until 2067, operated by Wyndham, prices from about 2.95 billion VND.",
+  "Wyndham Soleil Da Nang – 팜반동(Pham Van Dong) – 보응우옌잡(Vo Nguyen Giap) 교차로(선짜)에 위치한 최고 57층 타워 4개 동 복합단지: Wyndham이 운영하는 2067년까지 기한의 호텔 아파트, 약 29억 5천만 동부터."
+ ],
+ "Căn hộ khách sạn thời hạn 50 năm từ 10/2017, đến khoảng tháng 10/2067 (theo thời hạn sử dụng đất của dự án)": [
+  "Hotel apartments with a 50-year term from 10/2017, until around October 2067 (following the project's land use term)",
+  "2017년 10월부터 50년, 약 2067년 10월까지(프로젝트 토지사용 기한 기준)의 호텔 아파트"
+ ],
+ "Căn hộ khách sạn thời hạn 50 năm từ 10/2017, đến khoảng tháng 10/2067 (theo thời hạn sử dụng đất của dự án); đất thương mại dịch vụ; đã có quy hoạch, giấy chứng nhận quyền sử dụng đất và giấy phép xây dựng (theo trang phân phối).": [
+  "Hotel apartments with a 50-year term from 10/2017, until around October 2067 (following the project's land use term); commercial-service land; planning approval, land use right certificate and building permit in place (according to the distributor's site).",
+  "2017년 10월부터 약 2067년 10월까지(프로젝트 토지사용 기한 기준)의 호텔 아파트이며, 상업 서비스 용지입니다. 계획 승인, 토지사용권 증서, 건축 허가를 보유하고 있습니다(분양 대행사 사이트 기준)."
  ]
 }

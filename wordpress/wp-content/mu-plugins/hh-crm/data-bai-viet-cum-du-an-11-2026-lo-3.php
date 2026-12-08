@@ -335,7 +335,7 @@ HTML
 		'keywords_extra' => array( 'căn hộ cao cấp Đà Nẵng', 'so sánh Nobu và The Legend', 'căn hộ hạng sang Đà Nẵng' ),
 		'project'  => 'the-legend-da-nang',
 		'schedule' => '2026-11-19 09:00',
-		'rev'      => 2,
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'category' => 'Kinh nghiệm',
 		'tags'     => array( 'Nobu Residences Đà Nẵng', 'The Legend Đà Nẵng', 'Căn hộ cao cấp' ),
 		'image'    => 'plugin:img/the-legend/the-legend-da-nang-cau-rong-va-du-an-nhin-ra-bien.jpg',

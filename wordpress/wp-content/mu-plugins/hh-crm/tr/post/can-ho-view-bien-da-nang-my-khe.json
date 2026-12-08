@@ -55,10 +55,6 @@
   "Are there apartments near the beach under 3 billion VND?",
   "30억 동 미만의 해변 인근 아파트가 있나요?"
  ],
- "Có, ví dụ studio The Camellia từ khoảng 1,98 tỷ hoặc studio Wyndham Soleil chuyển nhượng khoảng 2,3 – 2,6 tỷ (căn hộ khách sạn 50 năm).": [
-  "Yes, for example The Camellia studios from about 1.98 billion VND or Wyndham Soleil studio resales at about 2.3 – 2.6 billion VND (50-year condotel).",
-  "네, 예를 들어 The Camellia 스튜디오 약 19억 8천만 동부터, Wyndham Soleil 스튜디오 전매 약 23억 – 26억 동(50년 콘도텔)이 있습니다."
- ],
  "Căn hộ hàng hiệu": [
   "Branded residences",
   "브랜드 레지던스"
@@ -274,5 +270,9 @@
  "Đọc thêm về căn hộ view biển Đà Nẵng": [
   "Read more about sea-view apartments in Da Nang",
   "다낭 바다 전망 아파트 관련 글 더 보기"
+ ],
+ "Có, ví dụ studio The Camellia từ khoảng 1,98 tỷ hoặc studio Wyndham Soleil chuyển nhượng khoảng 2,3 – 2,6 tỷ (căn hộ khách sạn, thời hạn đến 2067).": [
+  "Yes, for example The Camellia studios from about 1.98 billion VND or Wyndham Soleil studio resales at about 2.3 – 2.6 billion VND (condotel, term until 2067).",
+  "네, 예를 들어 The Camellia 스튜디오 약 19억 8천만 동부터, Wyndham Soleil 스튜디오 전매 약 23억 – 26억 동(콘도텔, 2067년까지)이 있습니다."
  ]
 }

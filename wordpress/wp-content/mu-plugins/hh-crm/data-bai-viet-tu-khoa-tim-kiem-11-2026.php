@@ -122,6 +122,7 @@ HTML
 	/* ---------------- Nobu Đà Nẵng của ai ---------------- */
 	$posts[] = array(
 		'slug'     => 'nobu-da-nang-cua-ai-chu-dau-tu',
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Nobu Đà Nẵng của ai? Chủ đầu tư VCRE, thương hiệu Nobu Hospitality và tòa tháp 43 tầng',
 		'excerpt'  => 'Nobu Đà Nẵng (Nobu Residences Danang) do VCRE – Công ty CP Bất động sản Bản Việt, thành viên Phoenix Holdings – phát triển cùng Nobu Hospitality. Tòa tháp 43 tầng ở 01 Võ Văn Kiệt, góc Võ Nguyên Giáp; tiến độ, số căn, điều cần kiểm tra.',
 		'keyword'  => 'Nobu Đà Nẵng của ai',

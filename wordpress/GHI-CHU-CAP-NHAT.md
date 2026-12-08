@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.447**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.448**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.448 (giao diện 2.16.72)
+
+- Trang dự án Nobu Residences và Wyndham Soleil trên web: ghi thẳng thời hạn mới (Nobu đến 31/12/2060, Soleil đến khoảng 10/2067) vào Pháp lý / Hình thức sở hữu / bài giới thiệu (chỉ thay khi vẫn là câu cũ do web nhập).
+- Các bài viết liên quan đến thời hạn Nobu, Soleil được cập nhật lại nội dung; bản dịch EN/KO theo câu mới.
 
 ## Có gì mới – 2.20.447 (giao diện 2.16.72)
 

@@ -671,7 +671,7 @@ HTML
 		'project'  => 'nobu-da-nang',
 		'week'     => 8,
 		'category' => 'Dự án',
-		'rev'      => '2026-11-10a', // Sửa số phòng khách sạn (186 là chiều cao m).
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'old_meta' => array( 'rank_math_description' => array( 'Căn hộ hàng hiệu Nobu Đà Nẵng: tháp 43 tầng, 264 căn hộ và 186 phòng khách sạn bên biển Mỹ Khê, khoảng 145 – 205 triệu/m². Gọi Hoàng Hiệp nhận giá.' ) ),
 		'content'  => <<<'HTML'
 <p><strong>Nobu Đà Nẵng</strong> (Nobu Residences Danang) là tháp 43 tầng cao khoảng 186 m tại góc Võ Văn Kiệt – Võ Nguyên Giáp, gồm 264 căn hộ hàng hiệu Nobu (căn hộ du lịch) và khách sạn Nobu khoảng 200 phòng do Nobu Hospitality vận hành. Giá chào bán tham khảo khoảng 145 – 205 triệu/m²; căn 1PN khoảng 6,6 – 9,1 tỷ. Đây là dự án Nobu Residences đầu tiên tại Đông Nam Á – thông tin cập nhật tháng 10/2026.</p>

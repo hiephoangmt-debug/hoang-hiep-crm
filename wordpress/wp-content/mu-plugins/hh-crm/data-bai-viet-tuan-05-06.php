@@ -213,6 +213,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'can-ho-view-bien-da-nang-my-khe',
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Căn hộ view biển Đà Nẵng: dự án ven biển Mỹ Khê và giá tham khảo',
 		'excerpt'  => 'Căn hộ view biển Đà Nẵng dọc Mỹ Khê, Trường Sa: Times Square, Nobu, Wyndham Soleil, Newtown, HIYORI Aqua – giá tham khảo, cập nhật 10/2026.',
 		'keyword'  => 'căn hộ view biển Đà Nẵng',
@@ -661,6 +662,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'can-ho-so-huu-lau-dai-hay-can-ho-dich-vu-50-nam',
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Căn hộ sở hữu lâu dài Đà Nẵng hay căn hộ dịch vụ 50 năm: chọn loại nào?',
 		'excerpt'  => 'So sánh căn hộ sở hữu lâu dài Đà Nẵng với căn hộ dịch vụ, căn hộ khách sạn 50 năm: pháp lý, giá, khai thác cho thuê và dự án tiêu biểu.',
 		'keyword'  => 'sở hữu lâu dài hay 50 năm',

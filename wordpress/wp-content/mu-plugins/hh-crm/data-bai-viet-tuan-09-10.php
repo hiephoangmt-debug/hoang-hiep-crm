@@ -519,6 +519,7 @@ HTML
 	/* ---------------------------------------------------------------- Tuần 10 */
 	$posts[] = array(
 		'slug'     => 'bat-dong-san-son-tra-2026',
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Bất động sản Sơn Trà 2026: dự án, mặt bằng giá và khu vực nổi bật',
 		'excerpt'  => 'Bất động sản Sơn Trà 2026: căn hộ ven sông Hàn, căn hộ biển Mỹ Khê, đất và khách sạn trục Võ Nguyên Giáp – danh sách dự án và giá tham khảo.',
 		'keyword'  => 'bất động sản Sơn Trà',
@@ -855,6 +856,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'dau-tu-bat-dong-san-da-nang-nen-chon-loai-hinh-nao',
+		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Đầu tư bất động sản Đà Nẵng: nên chọn loại hình nào?',
 		'excerpt'  => 'Đầu tư bất động sản Đà Nẵng: so sánh căn hộ, căn hộ dịch vụ, biệt thự, đất nền, shop khối đế theo vốn, dòng tiền, thanh khoản và rủi ro.',
 		'keyword'  => 'đầu tư bất động sản Đà Nẵng',
