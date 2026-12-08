@@ -151,8 +151,8 @@ function hh_csbt_tts_table( $cards ) {
 			foreach ( $t[1] as $r ) {
 				$cells[ $r[0] ] = $r[1];
 			}
-			$key = $t[0] . '|' . wp_json_encode( $cells );
-			if ( isset( $rows[ $key ] ) ) { // Cùng chính sách (VD FourS F1, F5) → gộp 1 dòng.
+			$key = '' !== $t[0] ? $t[0] . '|' . wp_json_encode( $cells ) : $c['slug'];
+			if ( '' !== $t[0] && isset( $rows[ $key ] ) ) { // Cùng nhóm, cùng mức (VD FourS F1, F5) → gộp 1 dòng.
 				$rows[ $key ][3][] = $c;
 				continue;
 			}
@@ -322,7 +322,8 @@ add_action(
 			return;
 		}
 		echo '<style id="hh-csbt">'
-			. '.hh-csbt{--c1:#0b2545;--c2:#f26b1d;--bg:#f5f7fb;--ln:#e3e8f0;text-align:left}.hh-csbt li,.hh-csbt p{text-align:left}'
+			. '.hh-csbt{--c1:#0b2545;--c2:#f26b1d;--bg:#f5f7fb;--ln:#e3e8f0;text-align:left}.hh-csbt li,.hh-csbt p{text-align:left!important;hyphens:none}'
+			. '.hh-csbt__sum table{display:table!important}.hh-csbt__sum thead{display:table-header-group!important}.hh-csbt__sum tbody{display:table-row-group!important}.hh-csbt__sum tr{display:table-row!important;border:0!important;margin:0!important;box-shadow:none!important;padding:0!important}.hh-csbt__sum th,.hh-csbt__sum td{display:table-cell!important}.hh-csbt__sum td::before,.hh-csbt__sum th::before{content:none!important;display:none!important}'
 			. '.hh-csbt__intro{font-size:16px;margin:0 0 14px}'
 			. '.hh-csbt__nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.hh-csbt__nav a{padding:7px 12px;border:1px solid var(--ln);border-radius:999px;background:#fff;font-size:14px;font-weight:600;color:var(--c1);text-decoration:none}.hh-csbt__nav a:hover{border-color:var(--c2);color:var(--c2)}'
 			. '.hh-csbt__sum{background:var(--bg);border-radius:14px;padding:16px;margin:0 0 22px}.hh-csbt__sum h2{margin:0 0 4px;font-size:21px}.hh-csbt__sum-note{font-size:14px;color:#556;margin:0 0 10px}'
