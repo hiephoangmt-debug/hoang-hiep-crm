@@ -136,7 +136,7 @@ Yêu cầu của anh: ảnh đẹp chuẩn FB; lời văn **mềm mỏng, nhẹ 
 
 ## CHIA SẺ TRANG CÁ NHÂN + CÂU MỞ VUI (anh Hiệp 08/12/2026)
 Anh Hiệp: "các trang page của mình đăng, mình có auto chia sẻ viết đoạn hóm hỉnh, hài hài, ngôn từ vui như bên tuyển dụng" → chọn làm CẢ HAI:
-A. TRANG HOÀNG HIỆP (7886503): mỗi bài tổng hợp 11:00/17:00 mở bằng 1–2 dòng hóm hỉnh (giọng như trang tuyển dụng), xuống dòng rồi mới vào câu có từ khoá chính và nội dung chuẩn như cũ.
+A. (BỎ – anh Hiệp 08/12/2026: "thôi đưa content mình xem rồi mình đưa lên cho khớp") KHÔNG tự chèn câu vui vào bài trên các trang; mọi đoạn vui chỉ GỬI ANH XEM, anh tự đăng/chia sẻ.
 B. TRANG CÁ NHÂN anh Hiệp (Facebook không cho công cụ tự đăng lên trang cá nhân): mỗi lượt đăng xong, báo cáo gửi anh thêm mục "📤 CHIA SẺ TRANG CÁ NHÂN": mỗi bài FB vừa hẹn (Sun, Casamia, Hoàng Hiệp) 1 khối gồm giờ đăng + đoạn chia sẻ vui; anh tự bấm Chia sẻ và dán. Có link bài (publicUrl) thì kèm; bài chưa đăng thì ghi "link có sau <giờ>".
 
 GIỌNG VUI (học theo trang Tuyển Sale 8276810, anh khen):
