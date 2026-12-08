@@ -348,3 +348,6 @@
 | CHỜ | Sun | 08/12 | (bài web 06/12 18:30) Đăng ký thường trú Sun Saphia – LƯU Ý: dự án đất TMDV, cần kiểm tra pháp lý trước khi đăng | dang-ky-thuong-tru-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 08/12 | (bài web 07/12 11:30) Thuế cho thuê căn hộ Sun Saphia (07:15 web còn 404) | thue-cho-thue-can-ho-sun-saphia-residence (chờ) |
 | CHỜ | Sun | 08/12 | (bài web 07/12 16:30) Đường hoa biển gần Sun Saphia | duong-hoa-bien-gan-sun-saphia-residence (chờ) |
+| 08/12/2026 | Sun | 09:00 | (bài web 07/12 11:30, hết CHỜ) Thuế cho thuê căn hộ Sun Saphia – ngưỡng 500 triệu/năm, kèm lưu ý đất TMDV (1 ảnh nền xanh tự làm) | /thue-cho-thue-can-ho-sun-saphia-residence/ |
+| 08/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Thuế cho thuê Sun Saphia – bản ngắn, 1 ảnh | /thue-cho-thue-can-ho-sun-saphia-residence/ |
+| 08/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Thuế cho thuê Sun Saphia – BỘ 3 ẢNH | /thue-cho-thue-can-ho-sun-saphia-residence/ |
