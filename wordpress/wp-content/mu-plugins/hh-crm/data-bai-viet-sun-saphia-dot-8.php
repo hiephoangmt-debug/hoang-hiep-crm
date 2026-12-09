@@ -20,7 +20,7 @@ function hh_posts_sun_saphia_dot_8( $posts ) {
 	$posts[] = array(
 		'slug'     => 'nguoi-nuoc-ngoai-mua-can-ho-sun-saphia',
 		'old_slug' => array( 'nguoi-nuoc-ngoai-viet-kieu-mua-sun-saphia-residence-duoc-khong' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 09/12: chỉ tạm trú, không thường trú.
 		'title'    => 'Người nước ngoài, Việt kiều mua Sun Saphia Residence được không? Vì sao căn hộ thương mại dịch vụ khác chung cư',
 		'excerpt'  => 'Chủ đầu tư cho biết căn hộ thương mại dịch vụ Sun Saphia Residence không bán cho người nước ngoài và các trường hợp có yếu tố nước ngoài. Giải thích lý do, khác biệt với quy định 30% căn hộ nhà ở, và Việt kiều cần hỏi gì trước khi giữ chỗ.',
 		'keyword'  => 'người nước ngoài mua căn hộ',
@@ -43,7 +43,7 @@ function hh_posts_sun_saphia_dot_8( $posts ) {
 <tr><td>Thời hạn</td><td>Thường lâu dài với công dân Việt Nam</td><td>50 năm từ 17/09/2026</td></tr>
 <tr><td>Người nước ngoài</td><td>Được mua trong dự án nhà ở thương mại, tối đa 30% số căn mỗi tòa, ngoài khu vực bảo đảm quốc phòng, an ninh</td><td>Chủ đầu tư không bán</td></tr>
 <tr><td>Bảo lãnh ngân hàng</td><td>Bắt buộc khi bán nhà hình thành trong tương lai</td><td>Không áp dụng với dự án thương mại dịch vụ</td></tr>
-<tr><td>Cư trú</td><td>Đăng ký thường trú, tạm trú</td><td>Vẫn đăng ký tạm trú được (theo chủ đầu tư)</td></tr>
+<tr><td>Cư trú</td><td>Đăng ký thường trú, tạm trú</td><td>Chỉ đăng ký tạm trú (theo chủ đầu tư), không thường trú</td></tr>
 </tbody>
 </table>
 <p>Để dễ hình dung hạn mức người nước ngoài mua căn hộ: nếu Sun Saphia Residence là chung cư nhà ở, mức trần 30% của tòa 782 căn sẽ vào khoảng 234 căn cho người nước ngoài (Hoàng Hiệp tính theo Điều 19 Luật Nhà ở 2023). Nhưng vì là căn hộ thương mại dịch vụ, mức này <strong>không áp dụng</strong> – số căn bán cho người nước ngoài là 0.</p>
@@ -633,7 +633,7 @@ HTML
 	/* ---------------- 15/11 16:30 – Mua để ở ---------------- */
 	$posts[] = array(
 		'slug'     => 'mua-sun-saphia-residence-de-o-duoc-khong-can-biet',
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 3, // 09/12: chỉ tạm trú, không thường trú.
 		'title'    => 'Mua Sun Saphia Residence để ở được không? Tạm trú, bàn giao, chi phí sống và những điều khác chung cư thường',
 		'excerpt'  => 'Sun Saphia Residence là căn hộ thương mại dịch vụ, phần lớn là studio cho thuê – vậy mua để ở có hợp không? Tạm trú, tiêu chuẩn bàn giao, tiện ích, chi phí hằng tháng và cuộc sống chung tòa với khách du lịch.',
 		'keyword'  => 'mua Sun Saphia Residence để ở',
@@ -647,12 +647,12 @@ HTML
 <p>Với 513 trên 782 căn là studio, {$saphia} thường được nói tới như sản phẩm cho thuê. Nhưng không ít khách hỏi <strong>mua Sun Saphia Residence để ở</strong> có được không – người về hưu muốn sống cạnh biển, gia đình ở Hà Nội, TP.HCM muốn có căn nghỉ dài ngày, hay người trẻ làm việc ở Đà Nẵng. Câu trả lời là được, nhưng có vài khác biệt so với chung cư thường cần biết trước.</p>
 <!--hh-featured-->
 <h2>Mua Sun Saphia Residence để ở: căn hộ thương mại dịch vụ có ở được không?</h2>
-<p>Được. Sun Saphia Residence nằm trên đất thương mại dịch vụ, thời hạn 50 năm từ 17/09/2026. Chủ đầu tư cho biết căn hộ thương mại dịch vụ <strong>vẫn đăng ký tạm trú được</strong> – thủ tục có thể nộp trực tuyến qua <a href="https://dichvucong.gov.vn/">Cổng dịch vụ công quốc gia</a>. Với nhu cầu đăng ký thường trú (ví dụ chuyển hộ khẩu, xin học cho con theo nơi cư trú), anh chị nên hỏi trước công an phường về điều kiện với loại hình này – không nên giả định giống chung cư nhà ở.</p>
+<p>Được. Sun Saphia Residence nằm trên đất thương mại dịch vụ, thời hạn 50 năm từ 17/09/2026. Chủ đầu tư cho biết căn hộ thương mại dịch vụ <strong>vẫn đăng ký tạm trú được</strong> – thủ tục có thể nộp trực tuyến qua <a href="https://dichvucong.gov.vn/">Cổng dịch vụ công quốc gia</a>. Loại hình này <strong>không đăng ký thường trú được</strong>: ai cần chuyển hộ khẩu, xin học cho con theo nơi thường trú thì không nên giả định giống chung cư nhà ở.</p>
 <table>
 <thead><tr><th>Khác biệt</th><th>Chung cư nhà ở</th><th>Sun Saphia Residence</th></tr></thead>
 <tbody>
 <tr><td>Thời hạn</td><td>Thường lâu dài với công dân Việt Nam</td><td>50 năm, chủ đầu tư dự kiến hướng gia hạn khi hết hạn</td></tr>
-<tr><td>Cư trú</td><td>Thường trú, tạm trú</td><td>Tạm trú được (theo chủ đầu tư); thường trú cần hỏi cơ quan công an</td></tr>
+<tr><td>Cư trú</td><td>Thường trú, tạm trú</td><td>Chỉ tạm trú (theo chủ đầu tư); không đăng ký thường trú</td></tr>
 <tr><td>Hàng xóm</td><td>Chủ yếu cư dân ở lâu dài</td><td>Nhiều khách lưu trú ngắn ngày</td></tr>
 <tr><td>Bảo lãnh ngân hàng</td><td>Có khi mua nhà hình thành trong tương lai</td><td>Không áp dụng</td></tr>
 </tbody>
@@ -706,7 +706,7 @@ HTML
 				'Sống chung tòa với nhiều khách lưu trú ngắn ngày',
 			),
 			'faq'       => array(
-				array( 'Sun Saphia Residence có đăng ký tạm trú được không?', 'Có. Chủ đầu tư cho biết căn hộ thương mại dịch vụ vẫn đăng ký tạm trú được; nhu cầu thường trú nên hỏi trước công an phường.' ),
+				array( 'Sun Saphia Residence có đăng ký tạm trú được không?', 'Có. Chủ đầu tư cho biết căn hộ thương mại dịch vụ vẫn đăng ký tạm trú được; không đăng ký thường trú được.' ),
 				array( 'Mua Sun Saphia Residence để ở nên chọn căn nào?', 'Người độc thân, về hưu chọn studio; cần phòng làm việc chọn 1PN+ khoảng 50 m²; gia đình 3 – 4 người chọn 2PN 60 – 70 m² ở góc tòa.' ),
 				array( 'Sun Saphia Residence bàn giao có bếp không?', 'Không. Bàn giao liền tường trừ tủ bếp, thiết bị bếp và hút mùi; người mua Sun Saphia Residence để ở cần làm thêm bếp, tủ, giường, rèm.' ),
 				array( 'Ai không nên mua Sun Saphia Residence để ở?', 'Người cần đăng ký thường trú, ổn định cho con đi học lâu dài hoặc muốn tài sản sở hữu lâu dài nên cân nhắc thêm chung cư nhà ở.' ),

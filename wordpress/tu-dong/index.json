@@ -608,7 +608,7 @@
             "title": "Người nước ngoài, Việt kiều mua Sun Saphia Residence được không? Vì sao căn hộ thương mại dịch vụ khác chung cư",
             "publish": "2026-11-12 11:30",
             "file": "bai/nguoi-nuoc-ngoai-mua-can-ho-sun-saphia.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "nguoi-nuoc-ngoai-viet-kieu-mua-sun-saphia-residence-duoc-khong"
             ]
@@ -775,7 +775,7 @@
             "title": "Mua Sun Saphia Residence để ở được không? Pháp lý, tạm trú, bàn giao, chi phí sống và khác biệt với chung cư",
             "publish": "2026-11-15 16:30",
             "file": "bai/mua-sun-saphia-residence-de-o-duoc-khong-can-biet.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "bang-gia-capital-square-da-nang-theo-toa",
@@ -1693,9 +1693,10 @@
         },
         {
             "slug": "dang-ky-thuong-tru-sun-saphia-residence",
-            "title": "Đăng ký thường trú Sun Saphia Residence: điều kiện theo Luật Cư trú 2020, giấy tờ chứng minh chỗ ở và thời hạn 7 ngày",
+            "title": "Đăng ký thường trú Sun Saphia Residence được không? Căn hộ thương mại dịch vụ chỉ đăng ký tạm trú",
             "publish": "2026-12-06 18:30",
-            "file": "bai/dang-ky-thuong-tru-sun-saphia-residence.txt"
+            "file": "bai/dang-ky-thuong-tru-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "su-kien-sun-saphia-residence-05-12-2026",

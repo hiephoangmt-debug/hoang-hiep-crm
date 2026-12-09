@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.457**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.458**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.458 (giao diện 2.16.72)
+
+- Sun Saphia Residence: sửa lại thông tin cư trú – căn hộ thương mại dịch vụ chỉ đăng ký tạm trú, không đăng ký thường trú (bài "Đăng ký thường trú Sun Saphia Residence" viết lại, 2 bài liên quan và bản dịch EN/KO).
 
 ## Có gì mới – 2.20.457 (giao diện 2.16.72)
 

@@ -2,7 +2,7 @@
 /**
  * Sun Saphia Residence đợt 14 – 12 bài, 03/12 – 06/12/2026: khách Hàn Quốc thuê, lướt sóng, bảo lãnh ngân hàng,
  * làng đá Non Nước, tháng 12, chuyên gia nước ngoài thuê, Việt kiều mua, nuôi thú cưng, mua nhà lần đầu,
- * chèo SUP, ngắm bình minh, đăng ký thường trú.
+ * chèo SUP, ngắm bình minh, đăng ký thường trú (sửa 09/12: chỉ tạm trú).
  * Mỗi bài dẫn về trang dự án và các bài đã đăng trước đó.
  * Không nạp trong plugin – xuất vào wordpress/tu-dong/ bằng scripts/xuat-bai-tu-dong.php để web tự đăng.
  * Thông tin dự án theo tài liệu chủ đầu tư và các bài đã đăng; số liệu khác theo báo chí, văn bản pháp luật nêu trong bài
@@ -797,10 +797,11 @@ HTML
 	/* ---------------- 06/12 18:30 – Đăng ký thường trú ---------------- */
 	$posts[] = array(
 		'slug'     => 'dang-ky-thuong-tru-sun-saphia-residence',
-		'title'    => 'Đăng ký thường trú Sun Saphia Residence: điều kiện theo Luật Cư trú 2020, giấy tờ chứng minh chỗ ở và thời hạn 7 ngày',
-		'excerpt'  => 'Đăng ký thường trú Sun Saphia Residence khi nào được? Luật Cư trú 2020 cho phép người sở hữu chỗ ở hợp pháp đăng ký thường trú, người thuê phải đủ diện tích tối thiểu, cơ quan đăng ký giải quyết trong 7 ngày làm việc.',
+		'rev'      => 2, // 09/12: sửa lại – Sun Saphia chỉ đăng ký tạm trú, không đăng ký thường trú (anh Hiệp xác nhận).
+		'title'    => 'Đăng ký thường trú Sun Saphia Residence được không? Căn hộ thương mại dịch vụ chỉ đăng ký tạm trú',
+		'excerpt'  => 'Đăng ký thường trú Sun Saphia Residence không thực hiện được: đây là căn hộ thương mại dịch vụ trên đất thương mại dịch vụ, không phải nhà ở. Chủ căn và người thuê đăng ký tạm trú; khách ngắn ngày khai báo lưu trú.',
 		'keyword'  => 'đăng ký thường trú Sun Saphia Residence',
-		'keywords_extra' => array( 'đăng ký thường trú chung cư', 'Luật Cư trú 2020' ),
+		'keywords_extra' => array( 'tạm trú Sun Saphia Residence', 'căn hộ thương mại dịch vụ' ),
 		'project'  => 'sun-saphia-residence',
 		'schedule' => '2026-12-06 18:30',
 		'category' => 'Pháp lý nhà đất',
@@ -808,56 +809,55 @@ HTML
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-khoi-de-pho-bien.jpg',
 		'image_alt' => 'Đăng ký thường trú Sun Saphia Residence – tòa tháp và khối đế phố biển',
 		'content'  => <<<HTML
-<p><strong>Đăng ký thường trú Sun Saphia Residence</strong> là việc người mua để ở sẽ cần làm sau khi nhận nhà: chuyển nơi thường trú về căn hộ mới để thuận tiện cho con đi học, giao dịch hành chính và các thủ tục khác. Khác với khai báo lưu trú cho khách thuê ngắn ngày, thường trú là nơi cư trú ổn định, lâu dài của công dân.</p>
+<p><strong>Đăng ký thường trú Sun Saphia Residence</strong> là câu khách mua để ở hỏi nhiều nhất. Câu trả lời ngắn: <strong>không đăng ký thường trú được, chỉ đăng ký tạm trú</strong>. Sun Saphia Residence là căn hộ thương mại dịch vụ, xây trên đất thương mại dịch vụ có thời hạn, không phải chung cư nhà ở, nên không dùng làm nơi thường trú như căn hộ chung cư thông thường.</p>
 <!--hh-featured-->
-<h2>Điều kiện đăng ký thường trú Sun Saphia Residence</h2>
-<p>Theo Luật Cư trú 2020 (hiệu lực từ 01/7/2021), công dân có chỗ ở hợp pháp thuộc quyền sở hữu của mình thì được đăng ký thường trú tại chỗ ở đó. Bài viết trên <a href="https://thuvienphapluat.vn/phap-luat-nha-dat/nguoi-thue-can-ho-chung-cu-the-cbd-premium-co-the-dang-ky-thuong-tru-khong-10050.html">Thư viện Pháp luật</a> phân tích thêm: người thuê, mượn, ở nhờ căn hộ chung cư cũng có thể đăng ký thường trú nếu được chủ sở hữu đồng ý và bảo đảm diện tích tối thiểu do Hội đồng nhân dân cấp tỉnh quy định, nhưng không thấp hơn 8 m² sàn/người.</p>
+<h2>Vì sao không đăng ký thường trú Sun Saphia Residence được?</h2>
+<p>Luật Cư trú 2020 cho phép đăng ký thường trú tại <em>chỗ ở hợp pháp</em> là nhà ở. Căn hộ thương mại dịch vụ thuộc nhóm công trình dịch vụ – du lịch, mục đích sử dụng đất là thương mại dịch vụ, nên không được xem là nhà ở để đăng ký thường trú. Vì vậy đăng ký thường trú Sun Saphia Residence không thực hiện được, kể cả khi anh chị là chủ sở hữu.</p>
 <table>
-<thead><tr><th>Trường hợp</th><th>Điều kiện chính</th></tr></thead>
+<thead><tr><th>Nội dung</th><th>Chung cư nhà ở</th><th>Sun Saphia Residence</th></tr></thead>
 <tbody>
-<tr><td>Chủ sở hữu căn hộ</td><td>Có giấy tờ chứng minh chỗ ở hợp pháp thuộc sở hữu</td></tr>
-<tr><td>Vợ, chồng, con, cha mẹ của chủ hộ</td><td>Được chủ hộ, chủ sở hữu đồng ý</td></tr>
-<tr><td>Người thuê, mượn, ở nhờ</td><td>Chủ sở hữu đồng ý + diện tích tối thiểu theo quy định địa phương</td></tr>
+<tr><td>Loại đất</td><td>Đất ở</td><td>Đất thương mại dịch vụ, có thời hạn</td></tr>
+<tr><td>Đăng ký thường trú</td><td>Được</td><td><strong>Không</strong></td></tr>
+<tr><td>Đăng ký tạm trú</td><td>Được</td><td>Được (theo chủ đầu tư)</td></tr>
+<tr><td>Khai báo lưu trú khách ngắn ngày</td><td>Có</td><td>Có</td></tr>
 </tbody>
 </table>
-<p>Theo trang phổ biến pháp luật của <a href="https://pbgdpl.cantho.gov.vn/mot-so-quy-dinh-moi-ve-dang-ky-quan-ly-cu-tru">TP. Cần Thơ</a>, Luật Cư trú 2020 đã bỏ điều kiện riêng với thành phố trực thuộc Trung ương; điều kiện đăng ký thường trú áp dụng thống nhất trên toàn quốc. Như vậy, đăng ký thường trú Sun Saphia Residence ở Đà Nẵng không có điều kiện "khó hơn" các tỉnh khác.</p>
-<!--hh-img:img/sun-saphia/sun-saphia-phoi-canh-dem-toa-thap-ven-bien.jpg|Đăng ký thường trú Sun Saphia Residence sau khi nhận nhà để ở (phối cảnh chủ đầu tư)-->
-<h2>Giấy tờ chứng minh chỗ ở</h2>
-<p>Giấy tờ rõ ràng nhất là giấy chứng nhận quyền sở hữu (sổ hồng). Với nhà ở hình thành trong tương lai, sổ thường được cấp sau bàn giao một thời gian; trong giai đoạn này, các văn bản hướng dẫn Luật Cư trú cho phép dùng một số giấy tờ khác chứng minh chỗ ở hợp pháp như hợp đồng mua bán kèm giấy tờ bàn giao nhà. Người mua nên hỏi trước công an phường nơi có dự án về loại giấy tờ được chấp nhận, vì yêu cầu có thể thay đổi theo văn bản mới.</p>
-<p>Tiến độ cấp sổ phụ thuộc hồ sơ dự án – xem bài <a href="/phap-ly-sun-saphia-residence-so-huu-bao-lau/">pháp lý Sun Saphia Residence</a> và <a href="/ban-giao-sun-saphia-residence-kiem-tra-gi/">bàn giao Sun Saphia Residence kiểm tra gì</a>.</p>
-<h2>Thủ tục và thời hạn</h2>
-<ol>
-<li><strong>Chuẩn bị hồ sơ:</strong> tờ khai thay đổi thông tin cư trú, giấy tờ chứng minh chỗ ở hợp pháp; văn bản đồng ý của chủ sở hữu nếu không phải chủ nhà.</li>
-<li><strong>Nộp hồ sơ:</strong> tại công an cấp xã nơi có căn hộ hoặc nộp trực tuyến qua cổng dịch vụ công, ứng dụng VNeID.</li>
-<li><strong>Nhận kết quả:</strong> trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan đăng ký thẩm định, cập nhật thông tin và thông báo cho người đăng ký.</li>
-</ol>
-<h2>Đăng ký thường trú Sun Saphia Residence khi cho thuê</h2>
-<p>Nếu căn hộ cho thuê dài hạn, người thuê có thể đăng ký tạm trú, hoặc đăng ký thường trú khi đủ điều kiện và được chủ nhà đồng ý. Chủ căn cần cân nhắc vì việc người khác thường trú tại căn hộ có thể ảnh hưởng khi bán lại hay đổi mục đích sử dụng. Với khách du lịch ngắn ngày, chỉ cần khai báo lưu trú – xem bài <a href="/khai-bao-luu-tru-sun-saphia-residence/">khai báo lưu trú Sun Saphia Residence</a>.</p>
-<h2>Ai nên làm đăng ký thường trú Sun Saphia Residence sớm?</h2>
-<p>Gia đình có con chuẩn bị vào lớp 1, lớp 6, người cần làm lại giấy tờ hoặc giao dịch ngân hàng theo nơi cư trú nên làm đăng ký thường trú Sun Saphia Residence ngay khi đủ giấy tờ. Người mua chủ yếu để cho thuê có thể chưa cần đăng ký thường trú Sun Saphia Residence, nhưng vẫn nên giữ đủ hồ sơ để làm khi cần.</p>
+<!--hh-img:img/sun-saphia/sun-saphia-phoi-canh-dem-toa-thap-ven-bien.jpg|Sun Saphia Residence – căn hộ thương mại dịch vụ ven biển, đăng ký tạm trú (phối cảnh chủ đầu tư)-->
+<h2>Thay đăng ký thường trú Sun Saphia Residence bằng tạm trú</h2>
+<p>Chủ căn ở thật hoặc người thuê dài hạn làm đăng ký tạm trú tại công an phường nơi có dự án, hoặc nộp trực tuyến qua <a href="https://dichvucong.gov.vn/">Cổng dịch vụ công quốc gia</a>, ứng dụng VNeID. Hồ sơ gồm tờ khai thay đổi thông tin cư trú và giấy tờ chứng minh chỗ ở (hợp đồng mua bán, biên bản bàn giao, hoặc hợp đồng thuê kèm văn bản đồng ý của chủ căn). Tạm trú có thời hạn và được gia hạn khi hết hạn.</p>
+<p>Khách du lịch thuê ngắn ngày chỉ cần khai báo lưu trú – xem bài <a href="/khai-bao-luu-tru-sun-saphia-residence/">khai báo lưu trú Sun Saphia Residence</a>.</p>
+<h2>Ảnh hưởng thực tế khi không đăng ký thường trú Sun Saphia Residence</h2>
+<ul>
+<li><strong>Con đi học:</strong> tuyển sinh lớp 1, lớp 6 thường ưu tiên theo nơi thường trú; gia đình nên giữ thường trú ở nơi cũ hoặc hỏi trước phòng giáo dục về diện tạm trú.</li>
+<li><strong>Giấy tờ hành chính:</strong> các thủ tục gắn với nơi thường trú vẫn làm tại nơi thường trú hiện tại.</li>
+<li><strong>Thời hạn sở hữu:</strong> căn hộ có thời hạn theo dự án – xem <a href="/phap-ly-sun-saphia-residence-so-huu-bao-lau/">pháp lý Sun Saphia Residence</a>.</li>
+</ul>
+<h2>So với căn hộ khách sạn khác ở Đà Nẵng</h2>
+<p>Việc không đăng ký thường trú Sun Saphia Residence không phải trường hợp riêng. Các dự án căn hộ thương mại dịch vụ, căn hộ khách sạn ven biển Đà Nẵng có thời hạn sở hữu theo dự án cũng chỉ đăng ký tạm trú. Khi so sánh với căn hộ chung cư nhà ở cùng khu vực, anh chị nên đặt cạnh nhau ba yếu tố: loại đất, thời hạn sở hữu và nhu cầu thường trú của gia đình, thay vì chỉ so giá bán trên mỗi mét vuông.</p>
+<h2>Ai hợp và ai nên cân nhắc?</h2>
+<p>Không đăng ký thường trú Sun Saphia Residence ít ảnh hưởng tới người mua để nghỉ dưỡng, cho thuê hoặc ở theo mùa, vì tạm trú đã đủ cho sinh hoạt hằng ngày. Gia đình cần chuyển hộ khẩu, xin học cho con theo nơi cư trú nên cân nhắc thêm chung cư nhà ở trên đất ở.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
-<p>Đăng ký thường trú Sun Saphia Residence là bước cuối để căn hộ thật sự trở thành "nhà". Hiệp khuyên khách mua để ở giữ đủ hợp đồng, biên bản bàn giao và hỏi công an phường ngay sau khi nhận nhà; gia đình có con sắp vào lớp 1 nên làm sớm để kịp tuyển sinh theo địa bàn.</p>
+<p>Hiệp luôn nói rõ với khách từ đầu: đăng ký thường trú Sun Saphia Residence không được, chỉ tạm trú. Đổi lại, căn hộ có lợi thế vị trí sát biển, vận hành cho thuê và giá vào thấp hơn chung cư nhà ở cùng khu. Khách mua để ở lâu dài nên tính trước chuyện thường trú và trường học cho con trước khi chọn căn.</p>
 <p>Cần hỗ trợ thông tin pháp lý {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
-<p class="src">Nguồn: Luật Cư trú 2020; Thư viện Pháp luật; Cổng phổ biến pháp luật TP. Cần Thơ. Bài viết mang tính tham khảo, thủ tục cụ thể theo hướng dẫn của cơ quan công an.</p>
+<p class="src">Nguồn: Luật Cư trú 2020; thông tin chủ đầu tư về căn hộ thương mại dịch vụ. Bài viết mang tính tham khảo, thủ tục cụ thể theo hướng dẫn của cơ quan công an.</p>
 HTML
 		,
 		'seo'      => array(
-			'seo_title' => 'Đăng ký thường trú Sun Saphia Residence: 7 ngày làm việc',
-			'desc'      => 'Đăng ký thường trú Sun Saphia Residence: điều kiện theo Luật Cư trú 2020, giấy tờ chứng minh chỗ ở, diện tích tối thiểu 8 m²/người và hạn 7 ngày làm việc.',
+			'seo_title' => 'Đăng ký thường trú Sun Saphia Residence 2026: chỉ tạm trú',
+			'desc'      => 'Đăng ký thường trú Sun Saphia Residence không được vì đây là căn hộ thương mại dịch vụ trên đất thương mại dịch vụ. Chủ căn và người thuê đăng ký tạm trú.',
 			'points'    => array(
-				'Chủ sở hữu chỗ ở hợp pháp được đăng ký thường trú tại chỗ ở đó (Luật Cư trú 2020)',
-				'Người thuê, ở nhờ cần chủ sở hữu đồng ý và diện tích tối thiểu không thấp hơn 8 m² sàn/người',
-				'Đăng ký thường trú Sun Saphia Residence được giải quyết trong 07 ngày làm việc',
+				'Đăng ký thường trú Sun Saphia Residence không thực hiện được, kể cả chủ sở hữu',
+				'Lý do: căn hộ thương mại dịch vụ trên đất thương mại dịch vụ, không phải nhà ở',
+				'Chủ căn ở thật và người thuê dài hạn đăng ký tạm trú; khách ngắn ngày khai báo lưu trú',
 			),
 			'faq'       => array(
-				array( 'Khi nào được đăng ký thường trú Sun Saphia Residence?', 'Khi có giấy tờ chứng minh chỗ ở hợp pháp thuộc sở hữu, thường sau khi nhận nhà. Nên hỏi trước công an phường về loại giấy tờ được chấp nhận khi chưa có sổ.' ),
-				array( 'Người thuê căn hộ có được đăng ký thường trú không?', 'Có, nếu được chủ sở hữu đồng ý và bảo đảm diện tích tối thiểu theo quy định của địa phương, không thấp hơn 8 m² sàn/người.' ),
-				array( 'Đăng ký thường trú mất bao lâu?', 'Trong 07 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ, cơ quan đăng ký cư trú thẩm định và thông báo kết quả.' ),
+				array( 'Có đăng ký thường trú Sun Saphia Residence được không?', 'Không. Sun Saphia Residence là căn hộ thương mại dịch vụ, chỉ đăng ký tạm trú, không đăng ký thường trú.' ),
+				array( 'Ở Sun Saphia Residence thì đăng ký cư trú thế nào?', 'Đăng ký tạm trú tại công an phường hoặc trực tuyến qua Cổng dịch vụ công, VNeID, kèm hợp đồng mua bán hoặc hợp đồng thuê.' ),
+				array( 'Gia đình có con đi học có nên mua Sun Saphia Residence để ở?', 'Nên tính trước: tuyển sinh thường ưu tiên theo nơi thường trú, nên giữ thường trú ở nơi cũ hoặc cân nhắc chung cư nhà ở.' ),
 			),
 		),
 		'sources'  => array(
-			'https://thuvienphapluat.vn/phap-luat-nha-dat/nguoi-thue-can-ho-chung-cu-the-cbd-premium-co-the-dang-ky-thuong-tru-khong-10050.html',
-			'https://pbgdpl.cantho.gov.vn/mot-so-quy-dinh-moi-ve-dang-ky-quan-ly-cu-tru',
+			'https://dichvucong.gov.vn/',
 		),
 	);
 
