@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Cùng một khu",
+  "3 LOẠI NHÀ",
+  "chọn loại nào?"
+ ],
+ "question": "Khác nhau ở đâu?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/cm-ban-cong-day-nha.jpg",
+ "data_title": [
+  "Dòng sản phẩm",
+  "CASAMIA BALANCA"
+ ],
+ "rows": [
+  [
+   "173",
+   "Biệt thự đơn lập",
+   "Theo tài liệu CĐT"
+  ],
+  [
+   "116",
+   "Biệt thự song lập",
+   "Theo tài liệu CĐT"
+  ],
+  [
+   "74",
+   "Shophouse",
+   "Phố thương mại nội khu"
+  ],
+  [
+   "178 m²",
+   "Đất Park Home",
+   "Sàn khoảng 316 m²"
+  ],
+  [
+   "Thô / NT",
+   "2 gói bàn giao",
+   "Theo CSBH hiện hành"
+  ]
+ ],
+ "note": "Nguồn: tài liệu chủ đầu tư · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/cm-phong-khach-view-vuon.jpg",
+ "photo_caption": "Ảnh dự án Casamia Balanca",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

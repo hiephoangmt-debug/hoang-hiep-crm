@@ -1,0 +1,85 @@
+{
+ "tag": "PHÁP LÝ · SUN SAPHIA RESIDENCE",
+ "title": "KINH PHÍ BẢO TRÌ",
+ "sub": "Tiền của cư dân, không phải phí dịch vụ",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "2%",
+   "giá trị căn, chưa VAT"
+  ],
+  [
+   "7 ngày",
+   "chuyển cho ban quản trị"
+  ],
+  [
+   "Kèm lãi",
+   "tiền gửi"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Luật Nhà ở 2023 · chi tiết theo HĐMB · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Kinh phí bảo trì",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "khoản 2% ai giữ?",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}

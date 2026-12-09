@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Nhận nhà xong",
+  "CON VÀO LỚP 1",
+  "thường trú làm sao?"
+ ],
+ "question": "Thủ tục mất bao lâu?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/ss-ngay.jpg",
+ "data_title": [
+  "Đăng ký thường trú",
+  "SUN SAPHIA"
+ ],
+ "rows": [
+  [
+   "Chủ sở hữu",
+   "Có giấy tờ chỗ ở",
+   "Sổ hồng hoặc giấy tờ thay thế"
+  ],
+  [
+   "Người thuê",
+   "Chủ nhà đồng ý",
+   "Đủ diện tích tối thiểu"
+  ],
+  [
+   "≥ 8 m²",
+   "Sàn/người",
+   "Theo HĐND cấp tỉnh"
+  ],
+  [
+   "07 ngày",
+   "Làm việc",
+   "Kể từ hồ sơ hợp lệ"
+  ],
+  [
+   "VNeID",
+   "Nộp trực tuyến",
+   "Hoặc công an phường"
+  ]
+ ],
+ "note": "Nguồn: Luật Cư trú 2020 · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-hoanghon.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia Residence",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

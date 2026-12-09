@@ -1,0 +1,85 @@
+{
+ "tag": "DÒNG SẢN PHẨM · CASAMIA BALANCA",
+ "title": "CASAMIA BALANCA",
+ "sub": "Park Home, Forestside Villa và shophouse",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "173",
+   "biệt thự đơn lập"
+  ],
+  [
+   "116",
+   "biệt thự song lập"
+  ],
+  [
+   "74",
+   "shophouse"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo tài liệu chủ đầu tư · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Chọn loại nào ở",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "hợp nhà mình?",
+     "script"
+    ]
+   ],
+   "dx": 200
+  }
+ ]
+}

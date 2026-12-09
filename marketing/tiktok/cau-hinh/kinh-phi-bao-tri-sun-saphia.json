@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Mua căn hộ",
+  "CÒN 1 KHOẢN 2%",
+  "ngoài giá bán?"
+ ],
+ "question": "Ai giữ khoản tiền này?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/ss-venbien.jpg",
+ "data_title": [
+  "Kinh phí bảo trì",
+  "SUN SAPHIA"
+ ],
+ "rows": [
+  [
+   "2%",
+   "Giá trị căn hộ",
+   "Tính trên giá chưa VAT"
+  ],
+  [
+   "60 triệu",
+   "Ví dụ căn 3 tỷ",
+   "Cộng riêng, ngoài giá bán"
+  ],
+  [
+   "CĐT giữ",
+   "Trước ban quản trị",
+   "Tài khoản riêng"
+  ],
+  [
+   "7 ngày",
+   "Sau khi có BQT",
+   "Chuyển giao kèm lãi"
+  ],
+  [
+   "Đất TMDV",
+   "Theo HĐMB",
+   "Đối chiếu hợp đồng"
+  ]
+ ],
+ "note": "Nguồn: Luật Nhà ở 2023, VietTimes · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-dem.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia Residence",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

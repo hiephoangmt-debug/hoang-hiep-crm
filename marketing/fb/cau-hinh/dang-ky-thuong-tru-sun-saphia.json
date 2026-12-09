@@ -1,0 +1,85 @@
+{
+ "tag": "PHÁP LÝ · SUN SAPHIA RESIDENCE",
+ "title": "ĐĂNG KÝ THƯỜNG TRÚ",
+ "sub": "Bước cuối để căn hộ thành \"nhà\"",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "07 ngày",
+   "làm việc có kết quả"
+  ],
+  [
+   "VNeID",
+   "nộp trực tuyến được"
+  ],
+  [
+   "≥ 8 m²",
+   "sàn/người khi ở nhờ"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Luật Cư trú 2020 · hỏi công an phường · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Đăng ký thường trú",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN SAPHIA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "nhận nhà rồi làm gì?",
+     "script"
+    ]
+   ],
+   "dx": 140
+  }
+ ]
+}

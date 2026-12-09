@@ -1,0 +1,85 @@
+{
+ "tag": "TỔNG QUAN · CASAMIA BALANCA",
+ "title": "CASAMIA BALANCA",
+ "sub": "Khu đô thị sinh thái của Đạt Phương ở Cẩm Thanh",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "31,1 ha",
+   "quy mô"
+  ],
+  [
+   "3",
+   "tòa khách sạn"
+  ],
+  [
+   "6/2025",
+   "ra mắt"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo tài liệu chủ đầu tư · Ảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Một vòng",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "sống chậm ở Hội An",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}
