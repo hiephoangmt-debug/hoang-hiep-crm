@@ -54,7 +54,7 @@ function ds_sec_strings()
         'c_hue' => ['en' => 'South island', 'ko' => '남부', 'zh' => '南岛', 'ru' => 'Юг острова', 'vi' => 'Nam đảo'],
 
         'pt_title' => ['en' => 'Where to stay in the north of the island', 'ko' => '푸꾸옥 북부 추천 숙소', 'zh' => '北岛住哪里', 'ru' => 'Где остановиться на севере острова', 'vi' => 'Ở đâu khi chơi Bắc đảo?'],
-        'pt_body' => ['en' => 'Golden Mountain Hotel Phu Quoc is a 3-star hotel in the north of the island, a few minutes by car from Grand World, Corona Casino and VinWonders. Ask Van Tran for availability and the best rate for your dates.', 'ko' => '골든 마운틴 호텔 푸꾸옥은 섬 북부의 3성급 호텔로, 그랜드 월드·코로나 카지노·빈원더스까지 차로 몇 분 거리입니다. 날짜별 빈방과 최저가는 반쩐에게 문의하세요.', 'zh' => 'Golden Mountain Hotel Phu Quoc 是位于北岛的三星级酒店，距Grand World、Corona赌场和VinWonders仅几分钟车程。请联系Van Tran查询空房和您日期的最优价格。', 'ru' => 'Golden Mountain Hotel Phu Quoc — отель 3* на севере острова, в нескольких минутах езды от Grand World, казино Corona и VinWonders. Узнайте у Ван Чан о свободных номерах и лучшей цене на ваши даты.', 'vi' => 'Golden Mountain Hotel Phú Quốc – khách sạn 3 sao ở Bắc đảo, vài phút xe tới Grand World, Corona Casino và VinWonders. Nhắn Vân Trần để hỏi phòng trống và giá tốt theo ngày bạn đi.'],
+        'pt_body' => ['en' => 'Golden Mountain Hotel Phu Quoc is a 3-star hotel in the north of the island, a few minutes by car from Grand World, Corona Casino and VinWonders. Message our hotline for availability and the best rate for your dates.', 'ko' => '골든 마운틴 호텔 푸꾸옥은 섬 북부의 3성급 호텔로, 그랜드 월드·코로나 카지노·빈원더스까지 차로 몇 분 거리입니다. 날짜별 빈방과 최저가는 핫라인으로 문의하세요.', 'zh' => 'Golden Mountain Hotel Phu Quoc 是位于北岛的三星级酒店，距Grand World、Corona赌场和VinWonders仅几分钟车程。请联系热线查询空房和您日期的最优价格。', 'ru' => 'Golden Mountain Hotel Phu Quoc — отель 3* на севере острова, в нескольких минутах езды от Grand World, казино Corona и VinWonders. Узнайте на горячей линии о свободных номерах и лучшей цене на ваши даты.', 'vi' => 'Golden Mountain Hotel Phú Quốc – khách sạn 3 sao ở Bắc đảo, vài phút xe tới Grand World, Corona Casino và VinWonders. Nhắn hotline để hỏi phòng trống và giá tốt theo ngày bạn đi.'],
         'pt_rent' => ['en' => 'Zalo', 'ko' => 'Zalo', 'zh' => 'Zalo', 'ru' => 'Zalo', 'vi' => 'Nhắn Zalo'],
         'pt_buy' => ['en' => 'WhatsApp', 'ko' => 'WhatsApp', 'zh' => 'WhatsApp', 'ru' => 'WhatsApp', 'vi' => 'WhatsApp'],
         'pt_area' => ['en' => 'Ask about rooms', 'ko' => '객실 문의', 'zh' => '咨询客房', 'ru' => 'Спросить о номерах', 'vi' => 'Hỏi phòng'],
@@ -87,7 +87,7 @@ function ds_menu()
         ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true), 'children' => [
             ['label' => ds_stay_t('nav'), 'url' => ds_stays_url()],
             ['label' => ds_flight_t('nav') . ' · ' . ds_pretty_phone(ds_flight_phone()), 'url' => ds_flights_url()],
-            ['label' => ds_sec_t('m_request'), 'url' => ds_home() . '#reserve'],
+            ['label' => ds_sec_t('m_request'), 'url' => ds_stays_url() . '#reserve'],
         ]],
     ];
 }
@@ -235,6 +235,7 @@ function ds_feed_items($limit = 8)
 
 function ds_press_list($limit = 8)
 {
+    return; // external press links removed: news is rewritten as our own articles
     $items = ds_feed_items($limit);
     if (!$items) {
         return;
@@ -537,7 +538,7 @@ function ds_partner_url($path = '')
 {
     $c = ds_contact();
     $z = preg_replace('/\D/', '', (string) ($c['zalo'] ?: $c['phone']));
-    return $z ? 'https://zalo.me/' . $z : ds_home() . '#reserve';
+    return $z ? 'https://zalo.me/' . $z : ds_stays_url() . '#reserve';
 }
 
 function ds_partner_area_url($area)
@@ -558,7 +559,7 @@ function ds_partner_box()
         <div class="partner__links">
           <a class="btn partner__main" href="<?php echo esc_url(ds_partner_url()); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_rent')); ?> · <?php echo esc_html(ds_pretty_phone($c['phone'])); ?></a>
           <?php if ($wa) : ?><a class="btn partner__ghost" href="<?php echo esc_url('https://wa.me/' . $wa); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_buy')); ?> ↗</a><?php endif; ?>
-          <a class="partner__more" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_sec_t('pt_area')); ?> →</a>
+          <a class="partner__more" href="<?php echo esc_url(ds_stays_url() . '#reserve'); ?>"><?php echo esc_html(ds_sec_t('pt_area')); ?> →</a>
         </div>
       </div>
     </aside>

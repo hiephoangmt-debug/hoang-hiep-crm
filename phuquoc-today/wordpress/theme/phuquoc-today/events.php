@@ -57,5 +57,4 @@ foreach ($upcoming as $row) {
   </div>
 </section>
 
-<?php get_template_part('parts/concierge'); ?>
 <?php get_footer();

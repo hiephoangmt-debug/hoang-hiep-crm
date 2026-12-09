@@ -52,17 +52,8 @@ while (have_posts()) :
         </section>
       <?php endif; ?>
 
-      <?php ds_partner_box(); ?>
       <p class="byline"><?php echo esc_html(ds_text('by_editors')); ?></p>
 
-      <aside class="stay-cta">
-        <div>
-          <span class="kicker"><?php echo esc_html(ds_text('stay_kicker')); ?></span>
-          <h3><?php echo esc_html(ds_text('stay_title')); ?></h3>
-          <p><?php echo esc_html(ds_text('stay_body')); ?></p>
-        </div>
-        <a class="btn btn--light" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_text('reserve')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a>
-      </aside>
     </div>
   </div>
 </article>

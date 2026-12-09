@@ -130,6 +130,25 @@ function ds_image_alias($key)
  */
 function ds_img_url($key, $w = 1600)
 {
+    return ds_img_local(ds_img_remote($key, $w));
+}
+
+/** Serve a locally mirrored copy (wp-content/uploads/pq-img) when one exists. */
+function ds_img_local($url)
+{
+    static $up = null;
+    if ($up === null) {
+        $up = wp_upload_dir(null, false);
+    }
+    $file = 'pq-img/' . md5($url) . '.' . (preg_match('/\.png$/i', $url) ? 'png' : 'jpg');
+    if (file_exists(trailingslashit($up['basedir']) . $file)) {
+        return trailingslashit($up['baseurl']) . $file;
+    }
+    return $url;
+}
+
+function ds_img_remote($key, $w = 1600)
+{
     $map = ds_images();
     $key = ds_image_alias($key);
     $img = $map[$key] ?? $map['hero'];

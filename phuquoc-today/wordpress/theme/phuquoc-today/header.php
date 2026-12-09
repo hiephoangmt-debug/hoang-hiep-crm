@@ -27,7 +27,7 @@
           </div>
         <?php endif; ?>
       <?php endforeach; ?>
-      <a href="<?php echo esc_url(ds_home() . '#reserve'); ?>" class="nav__reserve"><?php echo esc_html(ds_text('reserve')); ?></a>
+      <a href="<?php echo esc_url(ds_stays_url() . '#reserve'); ?>" class="nav__reserve"><?php echo esc_html(ds_text('reserve')); ?></a>
     </nav>
 
     <div class="header-tools">
@@ -41,7 +41,6 @@
           <?php endforeach; ?>
         </ul>
       </div>
-      <a class="btn btn--light header-cta" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_text('reserve')); ?></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-label="<?php echo esc_attr(ds_text('menu')); ?>"><?php echo ds_icon('menu'); // phpcs:ignore ?></button>
     </div>
   </div>

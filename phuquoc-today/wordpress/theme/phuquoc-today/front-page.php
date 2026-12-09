@@ -25,7 +25,7 @@ $areas = [
     <p class="hero__sub"><?php echo esc_html(ds_text('hero_sub')); ?></p>
     <div class="hero__ctas">
       <a class="btn btn--solid" href="#discover"><?php echo esc_html(ds_text('hero_cta_explore')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a>
-      <a class="btn btn--light" href="#reserve"><?php echo esc_html(ds_text('hero_cta_stay')); ?></a>
+      <a class="btn btn--light" href="<?php echo esc_url(ds_stays_url()); ?>"><?php echo esc_html(ds_text('hero_cta_stay')); ?></a>
     </div>
   </div>
   <span class="hero__caption"><?php echo esc_html(ds_text('hero_caption')); ?></span>
@@ -164,6 +164,5 @@ if ($picks) : ?>
   </div>
 </section>
 
-<?php get_template_part('parts/concierge'); ?>
 
 <?php get_footer();

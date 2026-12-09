@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('DS_VER', '1.4.6');
+define('DS_VER', '1.5.5');
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/visuals.php';
@@ -60,7 +60,7 @@ add_action('wp_head', function () {
     echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
     echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
     echo '<link rel="preconnect" href="https://upload.wikimedia.org">' . "\n";
-    echo '<link rel="icon" href="' . esc_url(get_template_directory_uri() . '/assets/img/icon.svg') . '" type="image/svg+xml">' . "\n";
+    echo '<link rel="icon" href="' . esc_url(get_template_directory_uri() . '/assets/img/icon.svg') . '?v=3' . '" type="image/svg+xml">' . "\n";
     echo '<meta name="theme-color" content="#1d3638">' . "\n";
 }, 1);
 

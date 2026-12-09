@@ -91,9 +91,5 @@ $news = $by('news', 3);
   </div>
 </section>
 
-<section class="section section--tight">
-  <div class="wrap"><?php ds_partner_box(); ?></div>
-</section>
 
-<?php get_template_part('parts/concierge'); ?>
 <?php get_footer();

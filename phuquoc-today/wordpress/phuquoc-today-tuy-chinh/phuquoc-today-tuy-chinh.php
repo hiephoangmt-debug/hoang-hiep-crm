@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.4.1
+ * Version: 1.5.1
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -15,10 +15,12 @@ if (!defined('ABSPATH')) {
 /* 0. Cài đặt liên hệ (giao diện đọc qua ds_contact())                 */
 /* ------------------------------------------------------------------ */
 
+require_once __DIR__ . '/inc/chat.php';
+
 function pqt_defaults()
 {
     return [
-        'name'       => 'Vân Trần',
+        'name'       => '',
         'phone'      => '0904567009',
         'phone_show' => '0904 567 009',
         'zalo'       => '0904567009',

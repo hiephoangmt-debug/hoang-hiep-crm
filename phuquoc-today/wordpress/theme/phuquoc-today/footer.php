@@ -47,7 +47,6 @@
     </div>
   </div>
 </footer>
-<a class="float-cta" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_text('reserve')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a>
 <?php wp_footer(); ?>
 </body>
 </html>

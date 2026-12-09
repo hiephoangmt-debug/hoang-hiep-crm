@@ -42,5 +42,4 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
   </div>
 </section>
 
-<?php get_template_part('parts/concierge'); ?>
 <?php get_footer();

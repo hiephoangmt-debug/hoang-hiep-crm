@@ -38,14 +38,6 @@ $default_via = ['ja' => 'LINE', 'ko' => 'KakaoTalk', 'zh' => 'WeChat', 'ru' => '
           <div class="field"><label for="f-b"><?php echo esc_html(ds_text('f_budget')); ?></label>
             <select id="f-b" name="budget"><?php for ($i = 1; $i <= 4; $i++) : ?><option<?php selected($i, 2); ?>><?php echo esc_html(ds_text('f_budget_' . $i)); ?></option><?php endfor; ?></select></div>
         </div>
-        <fieldset class="field">
-          <legend><?php echo esc_html(ds_text('f_area')); ?></legend>
-          <div class="chips">
-            <?php foreach (['beach', 'river', 'hoian', 'sontra', 'any'] as $i => $a) : ?>
-              <label><input type="radio" name="area" value="<?php echo esc_attr(ds_text('f_area_' . $a)); ?>"<?php checked($i, 0); ?>><span><?php echo esc_html(ds_text('f_area_' . $a)); ?></span></label>
-            <?php endforeach; ?>
-          </div>
-        </fieldset>
         <div class="grid-2">
           <div class="field"><label for="f-n"><?php echo esc_html(ds_text('f_name')); ?></label><input id="f-n" name="name" autocomplete="name" required></div>
           <div class="field"><label for="f-c"><?php echo esc_html(ds_text('f_contact')); ?></label><input id="f-c" name="contact" autocomplete="email" required></div>
