@@ -976,12 +976,20 @@ body.menu-open .nav__parent svg { display: none; }
 .ev-cta { margin: 48px 0 0; }
 
 /* ---------- Partner (Golden Mountain Hotel box) ---------- */
-.partner { display: grid; grid-template-columns: 1fr auto; gap: 24px 40px; align-items: center; padding: clamp(26px, 3vw, 40px); background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--bronze); }
-.partner h3 { margin: 10px 0 8px; font-size: clamp(24px, 2.4vw, 32px); }
-.partner p { margin: 0; color: var(--ink-2); font-size: 15.5px; max-width: 62ch; }
-.partner__links { display: flex; flex-wrap: wrap; gap: 10px; }
-.partner__links .btn { padding: 13px 18px; }
-@media (max-width: 760px) { .partner { grid-template-columns: 1fr; } }
+.partner { position: relative; overflow: hidden; margin: 48px 0; border-radius: 6px; color: #fff; background: #0a2a52 var(--partner-img) center/cover no-repeat; min-height: 320px; display: flex; align-items: flex-end; }
+.partner::before { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(10, 42, 82, .94) 0%, rgba(10, 42, 82, .78) 48%, rgba(10, 42, 82, .25) 100%); }
+.partner__body { position: relative; padding: clamp(26px, 4vw, 44px); max-width: 620px; }
+.partner .kicker { color: #f6a04d; }
+.partner h3 { margin: 10px 0 10px; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.1; color: #fff; }
+.partner p { margin: 0 0 22px; color: rgba(255, 255, 255, .88); font-size: 16px; line-height: 1.6; }
+.partner__links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; }
+.partner__links .btn { padding: 14px 20px; border-radius: 3px; }
+.partner__main { background: #f47b20; border: 1px solid #f47b20; color: #fff; }
+.partner__main:hover { background: #db6a12; border-color: #db6a12; color: #fff; }
+.partner__ghost { background: transparent; border: 1px solid rgba(255, 255, 255, .7); color: #fff; }
+.partner__ghost:hover { background: #fff; color: #0a2a52; }
+.partner__more { color: #fff; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid rgba(255, 255, 255, .5); padding-bottom: 2px; }
+@media (max-width: 760px) { .partner { min-height: 0; } .partner::before { background: linear-gradient(180deg, rgba(10, 42, 82, .7), rgba(10, 42, 82, .95)); } .partner__links .btn { flex: 1 1 100%; text-align: center; } }
 .partner-areas { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 48px 0 18px; }
 .partner-areas .kicker { width: 100%; }
 .partner-areas a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 30px; font-size: 14px; }

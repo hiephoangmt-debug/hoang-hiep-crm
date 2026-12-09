@@ -55,7 +55,7 @@ function ds_setup_page()
     ?>
     <div class="wrap">
       <h1>Phú Quốc Today setup</h1>
-      <p>Creates the 3 languages (EN, VI, KO) in Polylang, the four travel categories and imports every guide in every language from the theme's <code>content/</code> folder. Running it again updates the articles instead of duplicating them.</p>
+      <p>Creates the 5 languages (EN, VI, KO, ZH, RU) in Polylang, the four travel categories and imports every guide in every language from the theme's <code>content/</code> folder. Running it again updates the articles instead of duplicating them.</p>
       <?php if (!$has_pll) : ?>
         <div class="notice notice-error"><p>Please install and activate the <strong>Polylang</strong> plugin first.</p></div>
       <?php else : ?>
@@ -83,7 +83,7 @@ function ds_run_setup()
     }
 
     // 2. Languages.
-    $flags = ['en' => 'gb', 'ko' => 'kr', 'vi' => 'vn'];
+    $flags = ['en' => 'gb', 'ko' => 'kr', 'vi' => 'vn', 'zh' => 'cn', 'ru' => 'ru'];
     $order = 0;
     foreach ($langs as $slug => $l) {
         $order++;
@@ -115,7 +115,7 @@ function ds_run_setup()
         'media_support' => 0,
     ]);
     update_option('polylang', $opts);
-    $log[] = 'Polylang: English default at /, other languages at /vi/, /ko/ ; browser detection on.';
+    $log[] = 'Polylang: English default at /, other languages at /vi/, /ko/, /zh/, /ru/ ; browser detection on.';
 
     // Posts written before Polylang (in Vietnamese on this site) are assigned to Vietnamese so nothing is orphaned.
     if (method_exists($model, 'set_language_in_mass')) {
@@ -157,6 +157,9 @@ function ds_run_setup()
         $map[$key] = $group;
     }
     update_option('ds_cat_map', $map);
+    if (function_exists('ds_ensure_news_cat')) {
+        $log[] = ds_ensure_news_cat(true);
+    }
     $log[] = 'Categories ready: culture, food, places, plan × ' . count($langs) . ' languages';
 
     // 5. Articles.

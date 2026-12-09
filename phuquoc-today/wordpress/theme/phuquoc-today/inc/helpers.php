@@ -14,6 +14,8 @@ function ds_langs()
         'en' => ['English', 'EN', 'en_US', 'en'],
         'vi' => ['Tiếng Việt', 'VI', 'vi', 'vi'],
         'ko' => ['한국어', 'KO', 'ko_KR', 'ko'],
+        'zh' => ['中文', 'ZH', 'zh_CN', 'zh-Hans'],
+        'ru' => ['Русский', 'RU', 'ru_RU', 'ru'],
     ];
 }
 
@@ -236,6 +238,14 @@ function ds_switcher()
     $route = ds_route();
     foreach (ds_langs() as $slug => $l) {
         $r = $raw[$slug] ?? null;
+        // Polylang links an empty translated category to the language home; link the category itself.
+        if (!$route && is_category() && function_exists('pll_get_term')) {
+            $tid = pll_get_term(get_queried_object_id(), $slug);
+            $link = $tid ? get_term_link((int) $tid, 'category') : '';
+            if ($link && !is_wp_error($link)) {
+                $r = ['url' => $link];
+            }
+        }
         $out[$slug] = [
             'name' => $l[0],
             'short' => $l[1],

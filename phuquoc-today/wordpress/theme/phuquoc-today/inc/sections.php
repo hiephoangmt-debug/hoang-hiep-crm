@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
 function ds_sec_strings()
 {
     return [
-        'm_dn' => ['en' => 'Phu Quoc', 'ko' => '푸꾸옥', 'vi' => 'Phú Quốc'],
+        'm_dn' => ['en' => 'Phu Quoc', 'ko' => '푸꾸옥', 'zh' => '富国岛', 'ru' => 'Фукуок', 'vi' => 'Phú Quốc'],
         'm_overview' => ['en' => 'Overview', 'ja' => '概要', 'ko' => '개요', 'zh' => '概览', 'ru' => 'Обзор', 'vi' => 'Tổng quan', 'fr' => 'Vue d’ensemble', 'de' => 'Überblick'],
         'm_news' => ['en' => 'News', 'ja' => 'ニュース', 'ko' => '뉴스', 'zh' => '新闻', 'ru' => 'Новости', 'vi' => 'Tin tức', 'fr' => 'Actualités', 'de' => 'Neuigkeiten'],
         'm_events' => ['en' => 'Events', 'ja' => 'イベント', 'ko' => '이벤트', 'zh' => '活动', 'ru' => 'События', 'vi' => 'Sự kiện', 'fr' => 'Événements', 'de' => 'Events'],
@@ -24,12 +24,12 @@ function ds_sec_strings()
         'm_book' => ['en' => 'Book', 'ja' => '予約', 'ko' => '예약', 'zh' => '预订', 'ru' => 'Бронь', 'vi' => 'Đặt phòng', 'fr' => 'Réserver', 'de' => 'Buchen'],
         'm_request' => ['en' => 'Send a request', 'ja' => 'リクエストを送る', 'ko' => '요청 보내기', 'zh' => '提交需求', 'ru' => 'Оставить заявку', 'vi' => 'Gửi yêu cầu', 'fr' => 'Envoyer une demande', 'de' => 'Anfrage senden'],
 
-        'dc_kicker' => ['en' => 'Discover Phu Quoc', 'ko' => '푸꾸옥 알아보기', 'vi' => 'Khám phá Phú Quốc'],
-        'dc_title' => ['en' => 'Everything about <em>Phu Quoc</em>, in one place', 'ko' => '푸꾸옥의 모든 것을 <em>한곳에</em>', 'vi' => 'Mọi điều về <em>Phú Quốc</em>, trong một trang'],
-        'dc_intro' => ['en' => 'People, culture, food, beaches, the north and south of the island, the latest news and what is on — written and kept up to date by locals.', 'ko' => '사람과 문화, 음식, 해변, 북부와 남부 여행, 최신 뉴스와 행사까지. 현지인이 직접 쓰고 업데이트합니다.', 'vi' => 'Con người, văn hoá, ẩm thực, biển đảo, Bắc đảo và Nam đảo, tin mới và sự kiện — do người địa phương viết và cập nhật.'],
+        'dc_kicker' => ['en' => 'Discover Phu Quoc', 'ko' => '푸꾸옥 알아보기', 'zh' => '探索富国岛', 'ru' => 'Откройте Фукуок', 'vi' => 'Khám phá Phú Quốc'],
+        'dc_title' => ['en' => 'Everything about <em>Phu Quoc</em>, in one place', 'ko' => '푸꾸옥의 모든 것을 <em>한곳에</em>', 'zh' => '关于<em>富国岛</em>的一切，尽在一处', 'ru' => 'Всё о <em>Фукуоке</em> в одном месте', 'vi' => 'Mọi điều về <em>Phú Quốc</em>, trong một trang'],
+        'dc_intro' => ['en' => 'People, culture, food, beaches, the north and south of the island, the latest news and what is on — written and kept up to date by locals.', 'ko' => '사람과 문화, 음식, 해변, 북부와 남부 여행, 최신 뉴스와 행사까지. 현지인이 직접 쓰고 업데이트합니다.', 'zh' => '人文、美食、海滩、南北岛、最新新闻和活动——由本地人撰写并持续更新。', 'ru' => 'Люди, культура, еда, пляжи, север и юг острова, свежие новости и события — пишут и обновляют местные жители.', 'vi' => 'Con người, văn hoá, ẩm thực, biển đảo, Bắc đảo và Nam đảo, tin mới và sự kiện — do người địa phương viết và cập nhật.'],
         'dc_culture' => ['en' => 'People & culture', 'ja' => '人と文化', 'ko' => '사람과 문화', 'zh' => '人文与文化', 'ru' => 'Люди и культура', 'vi' => 'Con người & văn hoá', 'fr' => 'Habitants & culture', 'de' => 'Menschen & Kultur'],
-        'dc_trips' => ['en' => 'North & south of the island', 'ko' => '섬 북부와 남부', 'vi' => 'Bắc đảo & Nam đảo'],
-        'dc_now' => ['en' => 'Phu Quoc right now', 'ko' => '지금 푸꾸옥은', 'vi' => 'Phú Quốc lúc này'],
+        'dc_trips' => ['en' => 'North & south of the island', 'ko' => '섬 북부와 남부', 'zh' => '南北岛', 'ru' => 'Север и юг острова', 'vi' => 'Bắc đảo & Nam đảo'],
+        'dc_now' => ['en' => 'Phu Quoc right now', 'ko' => '지금 푸꾸옥은', 'zh' => '富国岛近况', 'ru' => 'Фукуок сейчас', 'vi' => 'Phú Quốc lúc này'],
         'dc_rate' => ['en' => 'Exchange rate', 'ja' => '為替レート', 'ko' => '환율', 'zh' => '汇率', 'ru' => 'Курс', 'vi' => 'Tỷ giá', 'fr' => 'Taux de change', 'de' => 'Wechselkurs'],
         'dc_local' => ['en' => 'Local time', 'ja' => '現地時間', 'ko' => '현지 시간', 'zh' => '当地时间', 'ru' => 'Местное время', 'vi' => 'Giờ địa phương', 'fr' => 'Heure locale', 'de' => 'Ortszeit'],
         'dc_weather' => ['en' => 'Weather', 'ja' => '天気', 'ko' => '날씨', 'zh' => '天气', 'ru' => 'Погода', 'vi' => 'Thời tiết', 'fr' => 'Météo', 'de' => 'Wetter'],
@@ -40,8 +40,8 @@ function ds_sec_strings()
         'press_note' => ['en' => 'Headlines link to the original articles.', 'ja' => '見出しは元記事にリンクしています。', 'ko' => '제목을 누르면 원문 기사로 이동합니다.', 'zh' => '标题链接至原文。', 'ru' => 'Заголовки ведут на оригинальные статьи.', 'vi' => 'Bấm tiêu đề để đọc bài gốc.', 'fr' => 'Les titres renvoient aux articles d’origine.', 'de' => 'Die Überschriften führen zu den Originalartikeln.'],
 
         'ev_kicker' => ['en' => 'What’s on', 'ja' => 'イベント情報', 'ko' => '행사 정보', 'zh' => '活动日历', 'ru' => 'Афиша', 'vi' => 'Lịch sự kiện', 'fr' => 'Agenda', 'de' => 'Veranstaltungen'],
-        'ev_title' => ['en' => 'Festivals & events in <em>Phu Quoc</em>', 'ko' => '<em>푸꾸옥</em> 축제와 행사', 'vi' => 'Lễ hội & sự kiện ở <em>Phú Quốc</em>'],
-        'ev_intro' => ['en' => 'Festivals, holidays and events on Phu Quoc island with official dates and sources. Past events move down automatically.', 'ko' => '공식 일정과 출처를 담은 푸꾸옥 축제·행사 달력. 지난 행사는 자동으로 아래로 이동합니다.', 'vi' => 'Lịch lễ hội, sự kiện trên đảo Phú Quốc có ngày chính thức và nguồn dẫn. Sự kiện đã qua tự động chuyển xuống dưới.'],
+        'ev_title' => ['en' => 'Festivals & events in <em>Phu Quoc</em>', 'ko' => '<em>푸꾸옥</em> 축제와 행사', 'zh' => '<em>富国岛</em>节庆与活动', 'ru' => 'Праздники и события на <em>Фукуоке</em>', 'vi' => 'Lễ hội & sự kiện ở <em>Phú Quốc</em>'],
+        'ev_intro' => ['en' => 'Festivals, holidays and events on Phu Quoc island with official dates and sources. Past events move down automatically.', 'ko' => '공식 일정과 출처를 담은 푸꾸옥 축제·행사 달력. 지난 행사는 자동으로 아래로 이동합니다.', 'zh' => '富国岛节庆、假日与活动，附官方日期和来源。已结束的活动会自动下移。', 'ru' => 'Праздники, выходные и события на острове Фукуок с официальными датами и источниками. Прошедшие события автоматически опускаются вниз.', 'vi' => 'Lịch lễ hội, sự kiện trên đảo Phú Quốc có ngày chính thức và nguồn dẫn. Sự kiện đã qua tự động chuyển xuống dưới.'],
         'ev_upcoming' => ['en' => 'Coming up', 'ja' => 'これからのイベント', 'ko' => '다가오는 행사', 'zh' => '即将举行', 'ru' => 'Скоро', 'vi' => 'Sắp diễn ra', 'fr' => 'À venir', 'de' => 'Demnächst'],
         'ev_past' => ['en' => 'Earlier this year — annual highlights (dates change each year)', 'ja' => '今年すでに開催 — 毎年の主な行事（日程は毎年変わります）', 'ko' => '올해 지난 행사 — 매년 열리는 주요 행사 (일정은 매년 변경)', 'zh' => '今年已举行——年度重点活动（日期每年不同）', 'ru' => 'Уже прошли в этом году — ежегодные события (даты меняются)', 'vi' => 'Đã diễn ra trong năm — sự kiện thường niên (ngày thay đổi mỗi năm)', 'fr' => 'Déjà passés cette année — rendez-vous annuels (dates variables)', 'de' => 'Bereits vorbei – jährliche Höhepunkte (Daten ändern sich)'],
         'ev_all' => ['en' => 'All', 'ja' => 'すべて', 'ko' => '전체', 'zh' => '全部', 'ru' => 'Все', 'vi' => 'Tất cả', 'fr' => 'Tous', 'de' => 'Alle'],
@@ -49,15 +49,15 @@ function ds_sec_strings()
         'ev_none' => ['en' => 'No upcoming events listed yet — check back soon.', 'ja' => '現在掲載中のイベントはありません。', 'ko' => '예정된 행사가 아직 없습니다.', 'zh' => '暂无即将举行的活动。', 'ru' => 'Пока нет запланированных событий.', 'vi' => 'Chưa có sự kiện sắp tới — vui lòng quay lại sau.', 'fr' => 'Aucun événement à venir pour le moment.', 'de' => 'Derzeit keine anstehenden Events.'],
         'ev_stay' => ['en' => 'Coming for this event? We will find you a room nearby.', 'ja' => 'このイベントに合わせて来ますか？近くの宿をお探しします。', 'ko' => '이 행사에 오시나요? 가까운 숙소를 찾아드립니다.', 'zh' => '为这个活动而来？我们帮您找附近的住宿。', 'ru' => 'Едете на это событие? Подберём жильё рядом.', 'vi' => 'Đến vì sự kiện này? Chúng tôi tìm phòng gần đó cho bạn.', 'fr' => 'Vous venez pour cet événement ? Nous trouvons une chambre à proximité.', 'de' => 'Kommen Sie zu diesem Event? Wir finden eine Unterkunft in der Nähe.'],
         'stats_title' => ['en' => 'Tourism in numbers', 'ja' => '数字で見る観光', 'ko' => '숫자로 보는 관광', 'zh' => '旅游数据', 'ru' => 'Туризм в цифрах', 'vi' => 'Du lịch qua con số', 'fr' => 'Le tourisme en chiffres', 'de' => 'Tourismus in Zahlen'],
-        'c_danang' => ['en' => 'North island', 'ko' => '북부', 'vi' => 'Bắc đảo'],
-        'c_hoian' => ['en' => 'Duong Dong', 'ko' => '즈엉동', 'vi' => 'Dương Đông'],
-        'c_hue' => ['en' => 'South island', 'ko' => '남부', 'vi' => 'Nam đảo'],
+        'c_danang' => ['en' => 'North island', 'ko' => '북부', 'zh' => '北岛', 'ru' => 'Север острова', 'vi' => 'Bắc đảo'],
+        'c_hoian' => ['en' => 'Duong Dong', 'ko' => '즈엉동', 'zh' => '阳东', 'ru' => 'Зыонгдонг', 'vi' => 'Dương Đông'],
+        'c_hue' => ['en' => 'South island', 'ko' => '남부', 'zh' => '南岛', 'ru' => 'Юг острова', 'vi' => 'Nam đảo'],
 
-        'pt_title' => ['en' => 'Where to stay in the north of the island', 'ko' => '푸꾸옥 북부 추천 숙소', 'vi' => 'Ở đâu khi chơi Bắc đảo?'],
-        'pt_body' => ['en' => 'Golden Mountain Hotel Phu Quoc is a 3-star hotel in the north of the island, a few minutes by car from Grand World, Corona Casino and VinWonders. Ask Van Tran for availability and the best rate for your dates.', 'ko' => '골든 마운틴 호텔 푸꾸옥은 섬 북부의 3성급 호텔로, 그랜드 월드·코로나 카지노·빈원더스까지 차로 몇 분 거리입니다. 날짜별 빈방과 최저가는 반쩐에게 문의하세요.', 'vi' => 'Golden Mountain Hotel Phú Quốc – khách sạn 3 sao ở Bắc đảo, vài phút xe tới Grand World, Corona Casino và VinWonders. Nhắn Vân Trần để hỏi phòng trống và giá tốt theo ngày bạn đi.'],
-        'pt_rent' => ['en' => 'Zalo', 'ko' => 'Zalo', 'vi' => 'Nhắn Zalo'],
-        'pt_buy' => ['en' => 'WhatsApp', 'ko' => 'WhatsApp', 'vi' => 'WhatsApp'],
-        'pt_area' => ['en' => 'Ask about rooms', 'ko' => '객실 문의', 'vi' => 'Hỏi phòng'],
+        'pt_title' => ['en' => 'Where to stay in the north of the island', 'ko' => '푸꾸옥 북부 추천 숙소', 'zh' => '北岛住哪里', 'ru' => 'Где остановиться на севере острова', 'vi' => 'Ở đâu khi chơi Bắc đảo?'],
+        'pt_body' => ['en' => 'Golden Mountain Hotel Phu Quoc is a 3-star hotel in the north of the island, a few minutes by car from Grand World, Corona Casino and VinWonders. Ask Van Tran for availability and the best rate for your dates.', 'ko' => '골든 마운틴 호텔 푸꾸옥은 섬 북부의 3성급 호텔로, 그랜드 월드·코로나 카지노·빈원더스까지 차로 몇 분 거리입니다. 날짜별 빈방과 최저가는 반쩐에게 문의하세요.', 'zh' => 'Golden Mountain Hotel Phu Quoc 是位于北岛的三星级酒店，距Grand World、Corona赌场和VinWonders仅几分钟车程。请联系Van Tran查询空房和您日期的最优价格。', 'ru' => 'Golden Mountain Hotel Phu Quoc — отель 3* на севере острова, в нескольких минутах езды от Grand World, казино Corona и VinWonders. Узнайте у Ван Чан о свободных номерах и лучшей цене на ваши даты.', 'vi' => 'Golden Mountain Hotel Phú Quốc – khách sạn 3 sao ở Bắc đảo, vài phút xe tới Grand World, Corona Casino và VinWonders. Nhắn Vân Trần để hỏi phòng trống và giá tốt theo ngày bạn đi.'],
+        'pt_rent' => ['en' => 'Zalo', 'ko' => 'Zalo', 'zh' => 'Zalo', 'ru' => 'Zalo', 'vi' => 'Nhắn Zalo'],
+        'pt_buy' => ['en' => 'WhatsApp', 'ko' => 'WhatsApp', 'zh' => 'WhatsApp', 'ru' => 'WhatsApp', 'vi' => 'WhatsApp'],
+        'pt_area' => ['en' => 'Ask about rooms', 'ko' => '객실 문의', 'zh' => '咨询客房', 'ru' => 'Спросить о номерах', 'vi' => 'Hỏi phòng'],
     ];
 }
 
@@ -138,8 +138,13 @@ add_filter('pre_get_document_title', function ($title) {
 /* ------------------------------------------------------------------ */
 
 add_action('admin_init', function () {
-    if (get_option('ds_news_cat') === '1' || !function_exists('pll_set_term_language')) {
-        return;
+    ds_ensure_news_cat(false);
+});
+
+function ds_ensure_news_cat($force = false)
+{
+    if ((!$force && get_option('ds_news_cat') === '2') || !function_exists('pll_set_term_language')) {
+        return 'News category: unchanged';
     }
     $names = ds_sec_strings()['m_news'];
     $map = get_option('ds_cat_map', []);
@@ -163,9 +168,10 @@ add_action('admin_init', function () {
         pll_save_term_translations($group);
         $map['news'] = $group;
         update_option('ds_cat_map', $map);
-        update_option('ds_news_cat', '1');
+        update_option('ds_news_cat', '2');
     }
-});
+    return 'News category ready in ' . count($group) . ' languages';
+}
 
 /* ------------------------------------------------------------------ */
 /* Self-updating press headlines (RSS, cached)                         */
@@ -544,16 +550,16 @@ function ds_partner_box()
     $c = ds_contact();
     $wa = preg_replace('/\D/', '', (string) $c['whatsapp']);
     ?>
-    <aside class="partner">
-      <div>
-        <span class="kicker">Golden Mountain Hotel</span>
+    <aside class="partner" style="--partner-img:url('<?php echo esc_url(ds_img_url('grandworld', 1600)); ?>')">
+      <div class="partner__body">
+        <span class="kicker">Golden Mountain Hotel · ★★★</span>
         <h3><?php echo esc_html(ds_sec_t('pt_title')); ?></h3>
         <p><?php echo esc_html(ds_sec_t('pt_body')); ?></p>
-      </div>
-      <div class="partner__links">
-        <a class="btn btn--dark" href="<?php echo esc_url(ds_partner_url()); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_rent')); ?> ↗</a>
-        <?php if ($wa) : ?><a class="btn btn--dark" href="<?php echo esc_url('https://wa.me/' . $wa); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_buy')); ?> ↗</a><?php endif; ?>
-        <a class="btn btn--dark" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_sec_t('pt_area')); ?></a>
+        <div class="partner__links">
+          <a class="btn partner__main" href="<?php echo esc_url(ds_partner_url()); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_rent')); ?> · <?php echo esc_html(ds_pretty_phone($c['phone'])); ?></a>
+          <?php if ($wa) : ?><a class="btn partner__ghost" href="<?php echo esc_url('https://wa.me/' . $wa); ?>" target="_blank" rel="noopener nofollow"><?php echo esc_html(ds_sec_t('pt_buy')); ?> ↗</a><?php endif; ?>
+          <a class="partner__more" href="<?php echo esc_url(ds_home() . '#reserve'); ?>"><?php echo esc_html(ds_sec_t('pt_area')); ?> →</a>
+        </div>
       </div>
     </aside>
     <?php

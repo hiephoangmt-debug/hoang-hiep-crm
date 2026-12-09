@@ -64,11 +64,11 @@ function ds_stay_strings()
         'gmaps' => ['en' => 'Open in Google Maps', 'ja' => 'Google マップで開く', 'ko' => '구글 지도에서 보기', 'zh' => '在 Google 地图中打开', 'ru' => 'Открыть в Google Картах', 'vi' => 'Mở Google Maps', 'fr' => 'Ouvrir dans Google Maps', 'de' => 'In Google Maps öffnen'],
         'quote_room' => ['en' => 'Quote this room', 'ja' => 'この部屋を見積もる', 'ko' => '이 객실 견적', 'zh' => '询问此房型', 'ru' => 'Узнать цену', 'vi' => 'Báo giá phòng này', 'fr' => 'Devis pour cette chambre', 'de' => 'Dieses Zimmer anfragen'],
         // Areas
-        'a_beach' => ['en' => 'Long Beach (Bai Truong)', 'ko' => '롱비치(바이쯔엉)', 'vi' => 'Bãi Trường'],
-        'a_river' => ['en' => 'Duong Dong town', 'ko' => '즈엉동 시내', 'vi' => 'Thị trấn Dương Đông'],
-        'a_sontra' => ['en' => 'North island', 'ko' => '북부 섬', 'vi' => 'Bắc đảo'],
-        'a_nonnuoc' => ['en' => 'South island, An Thoi', 'ko' => '남부 섬·안터이', 'vi' => 'Nam đảo, An Thới'],
-        'a_hoian' => ['en' => 'Ham Ninh, east coast', 'ko' => '함닌·동해안', 'vi' => 'Hàm Ninh, bờ đông'],
+        'a_beach' => ['en' => 'Long Beach (Bai Truong)', 'ko' => '롱비치(바이쯔엉)', 'zh' => '长滩（Bai Truong）', 'ru' => 'Лонг-Бич (Байчыонг)', 'vi' => 'Bãi Trường'],
+        'a_river' => ['en' => 'Duong Dong town', 'ko' => '즈엉동 시내', 'zh' => '阳东镇', 'ru' => 'Город Зыонгдонг', 'vi' => 'Thị trấn Dương Đông'],
+        'a_sontra' => ['en' => 'North island', 'ko' => '북부 섬', 'zh' => '北岛', 'ru' => 'Север острова', 'vi' => 'Bắc đảo'],
+        'a_nonnuoc' => ['en' => 'South island, An Thoi', 'ko' => '남부 섬·안터이', 'zh' => '南岛，安泰', 'ru' => 'Юг острова, Антхой', 'vi' => 'Nam đảo, An Thới'],
+        'a_hoian' => ['en' => 'Ham Ninh, east coast', 'ko' => '함닌·동해안', 'zh' => '咸宁，东海岸', 'ru' => 'Хамнинь, восточное побережье', 'vi' => 'Hàm Ninh, bờ đông'],
         // Types
         't_hotel' => ['en' => 'Hotel', 'ja' => 'ホテル', 'ko' => '호텔', 'zh' => '酒店', 'ru' => 'Отель', 'vi' => 'Khách sạn', 'fr' => 'Hôtel', 'de' => 'Hotel'],
         't_resort' => ['en' => 'Resort', 'ja' => 'リゾート', 'ko' => '리조트', 'zh' => '度假村', 'ru' => 'Курорт', 'vi' => 'Resort', 'fr' => 'Resort', 'de' => 'Resort'],
