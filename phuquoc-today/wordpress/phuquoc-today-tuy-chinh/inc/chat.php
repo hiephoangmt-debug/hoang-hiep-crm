@@ -410,3 +410,56 @@ add_action('rest_api_init', function () {
         },
     ]);
 });
+
+
+/* Compress mirrored photos: cap at 1920px, quality ~74, and make 500/960/1280 copies. */
+add_action('rest_api_init', function () {
+    register_rest_route('pqt/v1', '/compress-images', [
+        'methods' => 'POST',
+        'permission_callback' => function () { return current_user_can('manage_options'); },
+        'callback' => function (WP_REST_Request $r) {
+            @set_time_limit(280);
+            $up = wp_upload_dir();
+            $dir = trailingslashit($up['basedir']) . 'pq-img/';
+            $files = array_values(array_filter(glob($dir . '*.jpg') ?: [], function ($f) { return !preg_match('/-w\d+\.jpg$/', $f); }));
+            sort($files);
+            $off = max(0, (int) $r->get_param('offset'));
+            $lim = min(20, max(1, (int) ($r->get_param('limit') ?: 8)));
+            $out = ['total' => count($files), 'offset' => $off, 'done' => [], 'errors' => []];
+            foreach (array_slice($files, $off, $lim) as $f) {
+                $before = filesize($f);
+                $ed = wp_get_image_editor($f);
+                if (is_wp_error($ed)) { $out['errors'][] = basename($f); continue; }
+                $sz = $ed->get_size();
+                $w = (int) $sz['width'];
+                $made = [];
+                foreach ([1280, 960, 500] as $step) {
+                    $vf = preg_replace('/\.jpg$/', '-w' . $step . '.jpg', $f);
+                    if ($w > $step * 1.15 && !file_exists($vf)) {
+                        $e2 = wp_get_image_editor($f);
+                        if (!is_wp_error($e2)) {
+                            $e2->resize($step, null, false);
+                            $e2->set_quality($step <= 500 ? 70 : 72);
+                            $res = $e2->save($vf, 'image/jpeg');
+                            if (!is_wp_error($res)) $made[] = $step;
+                        }
+                    }
+                }
+                if ($w > 1920 || $before > 450000) {
+                    if ($w > 1920) $ed->resize(1920, null, false);
+                    $ed->set_quality(74);
+                    $tmp = $f . '.tmp.jpg';
+                    $res = $ed->save($tmp, 'image/jpeg');
+                    if (!is_wp_error($res) && file_exists($tmp) && filesize($tmp) < $before) {
+                        rename($tmp, $f);
+                    } elseif (file_exists($tmp)) {
+                        unlink($tmp);
+                    }
+                }
+                clearstatcache();
+                $out['done'][] = [basename($f), $w, round($before / 1024), round(filesize($f) / 1024), $made];
+            }
+            return $out;
+        },
+    ]);
+});

@@ -130,17 +130,26 @@ function ds_image_alias($key)
  */
 function ds_img_url($key, $w = 1600)
 {
-    return ds_img_local(ds_img_remote($key, $w));
+    return ds_img_local(ds_img_remote($key, $w), $w);
 }
 
 /** Serve a locally mirrored copy (wp-content/uploads/pq-img) when one exists. */
-function ds_img_local($url)
+function ds_img_local($url, $w = 0)
 {
     static $up = null;
     if ($up === null) {
         $up = wp_upload_dir(null, false);
     }
-    $file = 'pq-img/' . md5($url) . '.' . (preg_match('/\.png$/i', $url) ? 'png' : 'jpg');
+    $ext = preg_match('/\.png$/i', $url) ? 'png' : 'jpg';
+    if ($w > 0 && $w < 1600) {
+        // Smaller pre-compressed copy made by the plugin's compress-images step.
+        $step = $w <= 500 ? 500 : ($w <= 960 ? 960 : 1280);
+        $v = 'pq-img/' . md5($url) . '-w' . $step . '.jpg';
+        if (file_exists(trailingslashit($up['basedir']) . $v)) {
+            return trailingslashit($up['baseurl']) . $v;
+        }
+    }
+    $file = 'pq-img/' . md5($url) . '.' . $ext;
     if (file_exists(trailingslashit($up['basedir']) . $file)) {
         return trailingslashit($up['baseurl']) . $file;
     }

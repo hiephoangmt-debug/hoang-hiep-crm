@@ -96,3 +96,21 @@ add_filter('the_content', function ($html) {
     }
     return $html . $banner;
 }, 20);
+
+/* Give article photos a srcset of the smaller compressed copies, so phones load ~500–960px files. */
+add_filter('the_content', function ($html) {
+    $up = wp_upload_dir(null, false);
+    $base = trailingslashit($up['baseurl']) . 'pq-img/';
+    $dir = trailingslashit($up['basedir']) . 'pq-img/';
+    return preg_replace_callback('#<img\b([^>]*?)\ssrc="(' . preg_quote($base, '#') . '([0-9a-f]{32})\.jpg)"([^>]*)>#i', function ($m) use ($base, $dir) {
+        if (stripos($m[0], 'srcset=') !== false) return $m[0];
+        $set = [];
+        foreach ([500, 960, 1280] as $w) {
+            if (file_exists($dir . $m[3] . '-w' . $w . '.jpg')) $set[] = $base . $m[3] . '-w' . $w . '.jpg ' . $w . 'w';
+        }
+        if (!$set) return $m[0];
+        $set[] = $m[2] . ' 1920w';
+        $lazy = stripos($m[0], 'loading=') === false ? ' loading="lazy" decoding="async"' : '';
+        return '<img' . $m[1] . ' src="' . $m[2] . '" srcset="' . esc_attr(implode(', ', $set)) . '" sizes="(max-width: 760px) 100vw, 760px"' . $m[4] . $lazy . '>';
+    }, $html);
+}, 30);
