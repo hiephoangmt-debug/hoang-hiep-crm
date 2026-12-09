@@ -283,7 +283,7 @@ function ds_contact()
 {
     $o = function_exists('pqt_opts') ? pqt_opts() : (array) get_option('pqt_settings', []);
     $o = array_filter($o, 'strlen');
-    $o += ['phone' => '0909669325', 'zalo' => '0909669325', 'whatsapp' => '84909669325'];
+    $o += ['phone' => '0904567009', 'zalo' => '0904567009', 'whatsapp' => '84904567009'];
     return [
         'phone' => $o['phone'] ?? '',
         'zalo' => $o['zalo'] ?? '',

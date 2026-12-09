@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 
 function ds_flight_phone()
 {
-    return (string) get_option('ds_flight_phone', '0909669325');
+    return (string) get_option('ds_flight_phone', '0904567009');
 }
 
 function ds_flight_strings()

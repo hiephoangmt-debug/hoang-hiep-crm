@@ -75,13 +75,13 @@ function ds_sec_t($key)
 function ds_menu()
 {
     return [
-        ['label' => ds_sec_t('m_dn'), 'url' => ds_route_url('discover'), 'on' => ds_route() === 'discover' || (is_category() && in_array(ds_term_key(get_queried_object_id()), ['culture', 'food', 'places', 'news'], true)), 'children' => [
+        ['label' => ds_sec_t('m_dn'), 'url' => ds_route_url('discover'), 'on' => ds_route() === 'discover' || (is_category() && in_array(ds_term_key(get_queried_object_id()), ['culture', 'food', 'places'], true)), 'children' => [
             ['label' => ds_sec_t('m_overview'), 'url' => ds_route_url('discover')],
             ['label' => ds_sec_t('dc_culture'), 'url' => ds_cat_link('culture')],
             ['label' => ds_text('nav_food'), 'url' => ds_cat_link('food')],
             ['label' => ds_text('nav_places'), 'url' => ds_cat_link('places')],
-            ['label' => ds_sec_t('m_news'), 'url' => ds_cat_link('news')],
         ]],
+        ['label' => ds_sec_t('m_news'), 'url' => ds_cat_link('news'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'news'],
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
         ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true), 'children' => [

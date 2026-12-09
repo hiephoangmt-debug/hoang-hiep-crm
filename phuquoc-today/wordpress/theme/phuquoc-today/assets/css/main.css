@@ -8,11 +8,11 @@
   --ink-2: #3a372f;
   --muted: #736b5e;
   --line: #d9cfbd;
-  --bronze: #c0742a;
-  --bronze-2: #e0a052;
-  --sea: #0e3a4a;
-  --sea-2: #17576b;
-  --lantern: #c4502f;
+  --bronze: #a0763b;
+  --bronze-2: #c29a5b;
+  --sea: #1d3638;
+  --sea-2: #2a4a4c;
+  --lantern: #9e3b2b;
 
   --serif: "Cormorant Garamond", "Noto Serif JP", "Noto Serif KR", "Noto Serif SC", Georgia, "Times New Roman", serif;
   --sans: "Inter", "Hiragino Sans", "Apple SD Gothic Neo", "Malgun Gothic", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -463,7 +463,7 @@ body.menu-open .nav__reserve { display: block; color: var(--bronze); }
 .map__place text, .map__centre text { font-family: var(--serif); font-size: 19px; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
 .map__time { font-family: var(--sans); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; fill: var(--bronze); }
 .map__centre circle { fill: var(--ink); }
-.map__centre .map__halo { fill: rgba(192,116,42,.22); animation: pulse 2.6s ease-out infinite; transform-origin: 228px 340px; }
+.map__centre .map__halo { fill: rgba(160,118,59,.22); animation: pulse 2.6s ease-out infinite; transform-origin: 228px 340px; }
 .map__centre text { font-weight: 600; font-size: 20px; }
 .map__sea-label { font-family: var(--serif); font-style: italic; font-size: 26px; fill: var(--sea-2); opacity: .55; letter-spacing: .1em; }
 .map__river-label { font: 10.5px var(--sans); letter-spacing: .2em; text-transform: uppercase; fill: #6f8a85; }
