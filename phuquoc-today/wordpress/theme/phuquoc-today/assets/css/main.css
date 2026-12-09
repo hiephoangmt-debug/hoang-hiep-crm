@@ -1219,3 +1219,11 @@ html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-nu
 .filter a:hover { background: none; color: #0a2a52; border-color: transparent; }
 .filter a[aria-current] { background: none; color: #0a2a52; font-weight: 700; border-bottom-color: #f07c1e; }
 @media (max-width: 720px) { .filter { margin-top: 22px; margin-right: -20px; padding-right: 20px; } .filter a { padding: 11px 12px 12px; font-size: 14.5px; } }
+
+/* Logo badge on photos (1.2.8) */
+.wm-wrap { position: relative; display: block; }
+.wm-wrap > img { display: block; width: 100%; }
+.wm-badge { position: absolute; right: 12px; bottom: 12px; z-index: 2; width: 118px; aspect-ratio: 420 / 82; background: url("../img/wm.png") no-repeat center / contain; opacity: .92; pointer-events: none; filter: drop-shadow(0 1px 3px rgba(0,0,0,.55)); }
+.article-hero .wm-badge { display: none; }
+.prose .wm-badge { width: 132px; }
+@media (max-width: 720px) { .wm-badge { width: 96px; right: 10px; bottom: 10px; } }

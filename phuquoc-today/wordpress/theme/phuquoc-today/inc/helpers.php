@@ -90,7 +90,7 @@ function ds_images()
     return [
         // key => [Commons file name, original width, author, licence]
         'beach'      => ['Phu Quoc - PhuQuoc10277.jpg', 5007, 'lumoplank', 'CC0'],
-        'hero'       => ['1 Phu Quoc beach Saigon Phu Quoc Resort and Spa.jpg', 4080, 'Elmschrat', 'CC0'],
+        'hero'       => ['Kem Beach aerial view Phu Quoc Island Vietnam.jpg', 8056, 'Vivu Vietnam', 'CC BY-SA 4.0'],
         'sunset'     => ['1 Phu Quoc sunset.jpg', 4080, 'Elmschrat', 'CC0'],
         'saobeach'   => ['Star Beach (Bãi Sao).jpg', 5472, 'Vnecofriendly', 'CC BY-SA 4.0'],
         'kembeach'   => ['Kem Beach aerial view Phu Quoc Island Vietnam.jpg', 8056, 'Vivu Vietnam', 'CC BY-SA 4.0'],
@@ -99,13 +99,13 @@ function ds_images()
         'seafood'    => ['Live seafood for sale in Phu Quoc night market Vietnam.jpg', 4096, 'FrogsLegs71', 'CC BY-SA 3.0'],
         'fishsauce'  => ['Vats at a Fish Sauce Factory on Phu Quoc Island in Vietnam 01.jpg', 1400, 'Frank Fox', 'CC BY-SA 4.0'],
         'pepper'     => ['Pepper farm in vietnam.JPG', 1504, 'Tonbi ko', 'CC BY-SA 4.0'],
-        'boats'      => ['Ham Ninh Phuquoc Vietnam - panoramio.jpg', 1819, 'trungydang', 'CC BY 3.0'],
+        'boats'      => ['Fisherman ville at An Thoi Phu Quoc VietNam.JPG', 960, 'Tonbi ko', 'CC BY-SA 4.0'],
         'grandworld' => ['2023-07-30 Grand World Phú Quốc DSCF2045.jpg', 3120, '松岡明芳', 'CC BY-SA 4.0'],
         'river'      => ['Rạch Dương Dóng.jpg', 4624, 'Vano111ru', 'CC BY-SA 4.0'],
         'islands'    => ['An Thới Phú Quốc.JPG', 10240, 'EA', 'CC BY-SA 4.0'],
         'prison'     => ['Phu Quoc Prison.jpg', 1400, 'Frank Fox', 'CC BY-SA 4.0'],
         'venice'     => ['Phu Quoc - PhuQuoc10282.jpg', 5066, 'lumoplank', 'CC0'],
-        'coast'      => ['Beach near Ham Ninh Phu Quoc.JPG', 2725, 'Tonbi ko', 'CC BY-SA 4.0'],
+        'coast'      => ['1 Phu Quoc beach Saigon Phu Quoc Resort and Spa.jpg', 4080, 'Elmschrat', 'CC0'],
     ];
 }
 

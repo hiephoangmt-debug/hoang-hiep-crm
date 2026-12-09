@@ -273,3 +273,20 @@
   var a = document.querySelector('.filter a[aria-current]');
   if (a && a.parentNode.scrollWidth > a.parentNode.clientWidth) a.parentNode.scrollLeft = Math.max(0, a.offsetLeft - 16);
 })();
+
+/* Brand badge on every photo inside the page content */
+(function () {
+  var skip = '.brand, .site-header, .site-footer, .map, .promo, .pqt-chat, [class*="chat"], .stay__logo, svg';
+  document.querySelectorAll('#main img').forEach(function (img) {
+    if (img.closest(skip) || img.dataset.wm) return;
+    var w = img.getAttribute('width'); if (w && +w < 160) return;
+    img.dataset.wm = '1';
+    var host = img.parentElement;
+    if (host.tagName === 'FIGURE' || host.tagName === 'A' || host.tagName === 'P') {
+      var wrap = document.createElement('span'); wrap.className = 'wm-wrap';
+      img.parentNode.insertBefore(wrap, img); wrap.appendChild(img); host = wrap;
+    } else if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+    var b = document.createElement('span'); b.className = 'wm-badge'; b.setAttribute('aria-hidden', 'true');
+    host.appendChild(b);
+  });
+})();
