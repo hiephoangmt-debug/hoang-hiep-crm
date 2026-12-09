@@ -20,9 +20,12 @@ for key in sys.argv[1:]:
   img=meta.get('image') or 'hero'
   if img=='FIG_MAIN' or not img: img='hero'
   if img.startswith('https://upload.wikimedia.org/'): mirror.append(img)
-  for lang in ('vi','en','ko'):
+  for lang in ('vi','en','ko','ru','zh'):
+    if lang in ('ru','zh') and not os.path.exists(d+f'{lang}.html'): continue
     if not os.path.exists(d+f'{lang}.html'): print(key,lang,'missing'); continue
-    html=clean(open(d+f'{lang}.html').read(),lang); m=clean_meta(meta[lang],lang)
+    raw=open(d+f'{lang}.html').read()
+    raw=re.sub(r'\{\{img:(\w+)\|([^}]*)\}\}',lambda g:f'<figure class="wide"><img src="{{{{img:{g.group(1)}}}}}" alt="{g.group(2)}" loading="lazy"><figcaption>{g.group(2)}</figcaption></figure>',raw)
+    html=clean(raw,lang); m=clean_meta(meta[lang],lang)
     mirror+=re.findall(r'https://upload\.wikimedia\.org/[^"\s)]+',html)
     body={'title':m['title'],'content':html,'excerpt':m.get('excerpt',''),'status':'publish','categories':[cat_id(meta['cat'],lang)],'lang':lang}
     if m.get('slug'): body['slug']=slugify(m['slug'])

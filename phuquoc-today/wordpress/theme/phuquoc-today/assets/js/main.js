@@ -248,3 +248,22 @@
     document.querySelectorAll('.ev-month').forEach(function (m) { m.hidden = !m.querySelector('.ev:not([hidden])'); });
   });
 })();
+
+/* Label table cells so tables can stack as cards on phones */
+(function () {
+  document.querySelectorAll('.prose table').forEach(function (t) {
+    var heads = [].map.call(t.querySelectorAll('thead th, tr:first-child th'), function (th) { return th.textContent.trim(); });
+    if (!heads.length) return;
+    t.classList.add('t-stack');
+    t.querySelectorAll('tbody tr').forEach(function (tr) {
+      [].forEach.call(tr.children, function (td, i) { if (heads[i]) td.setAttribute('data-label', heads[i]); });
+    });
+  });
+})();
+
+/* Source lines are mostly links: keep them left-aligned so justify doesn't open wide gaps */
+(function () {
+  document.querySelectorAll('.prose p').forEach(function (p) {
+    if (/^\s*(Nguồn|Sources?|출처|Источник|Источники|来源)\s*[:：]/i.test(p.textContent)) p.classList.add('is-src');
+  });
+})();

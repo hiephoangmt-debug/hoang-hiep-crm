@@ -41,7 +41,8 @@ $areas = [
       <p class="lede"><?php echo esc_html(ds_text('intro_body')); ?></p>
       <div class="intro__facts">
         <?php for ($i = 1; $i <= 3; $i++) : ?>
-          <div class="fact"><b><?php echo esc_html(ds_text('fact' . $i . '_n')); ?></b><span><?php echo esc_html(ds_text('fact' . $i . '_t')); ?></span></div>
+          <?php $ico = [1 => '<path d="M4 17c3-1 5-6 8-6s4 3 8 2"/><path d="M3 21h18"/><circle cx="17" cy="6" r="2.5"/>', 2 => '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/>', 3 => '<path d="M3 5l18 4"/><path d="M12 7v5"/><rect x="8" y="12" width="8" height="7" rx="1.5"/><path d="M8 15.5h8"/>'][$i]; ?>
+          <div class="fact fact--<?php echo $i; ?>"><span class="fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><?php echo $ico; ?></svg></span><b><?php echo esc_html(ds_text('fact' . $i . '_n')); ?></b><span><?php echo esc_html(ds_text('fact' . $i . '_t')); ?></span></div>
         <?php endfor; ?>
       </div>
     </div>
