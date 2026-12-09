@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.20.0
+ * * Version: 3.20.1
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -848,6 +848,21 @@ add_action('wp_head', function () {
 .ds-flybar__btns { display: flex; gap: 8px; flex: none; }
 .ds-flybar__b { padding: 9px 13px; border-radius: 8px; font: 600 13.5px/1 var(--sans); color: #fff !important; }
 .ds-flybar__b--z { background: #0068ff; } .ds-flybar__b--w { background: #25d366; }
+.ds-flybar { position: relative; overflow: hidden; background: linear-gradient(120deg, var(--sea) 0%, #16406e 55%, var(--sea) 100%); background-size: 220% 100%; animation: dsFlyBg 9s ease-in-out infinite; box-shadow: 0 6px 18px rgba(10,30,60,.18); }
+.ds-flybar::before { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.16), transparent); transform: skewX(-18deg); animation: dsFlyShine 5.5s ease-in-out infinite; pointer-events: none; }
+.ds-flybar::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 10px, transparent 10px 20px); animation: dsFlyTrail 1.6s linear infinite; opacity: .5; pointer-events: none; }
+.ds-flybar__main, .ds-flybar__btns { position: relative; z-index: 1; }
+.ds-flybar__ic { display: inline-block; animation: dsFlyPlane 3.2s ease-in-out infinite; }
+.ds-flybar__b { transition: transform .18s ease, box-shadow .18s ease; }
+.ds-flybar__b:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+.ds-flybar__b--z { animation: dsFlyPulse 2.8s ease-out infinite; }
+.ds-flybar:hover .ds-flybar__ic { animation-duration: 1.4s; }
+@keyframes dsFlyPlane { 0%,100% { transform: translate(0,0) rotate(0deg); } 25% { transform: translate(3px,-3px) rotate(-6deg); } 50% { transform: translate(6px,0) rotate(0deg); } 75% { transform: translate(3px,2px) rotate(4deg); } }
+@keyframes dsFlyShine { 0%,55% { left: -60%; } 100% { left: 130%; } }
+@keyframes dsFlyTrail { to { background-position: 20px 0; } }
+@keyframes dsFlyBg { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes dsFlyPulse { 0% { box-shadow: 0 0 0 0 rgba(0,104,255,.55); } 70%,100% { box-shadow: 0 0 0 10px rgba(0,104,255,0); } }
+@media (prefers-reduced-motion: reduce) { .ds-flybar, .ds-flybar::before, .ds-flybar::after, .ds-flybar__ic, .ds-flybar__b--z { animation: none !important; } }
 @media (max-width: 520px) { .ds-flybar { flex-wrap: wrap; } .ds-flybar__btns { width: 100%; } .ds-flybar__b { flex: 1; text-align: center; } }
 .ds-contact { margin: 1.8em 0; padding: 20px 22px; border-radius: 12px; background: var(--sea); color: #fff; font-family: var(--sans); }
 .ds-contact__who { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
