@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.1.0
+ * Version: 1.3.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -341,6 +341,104 @@ add_action('rest_api_init', function () {
                 pll_save_post_translations(array_merge($merged, $map));
             }
             return ['ok' => true];
+        },
+    ]);
+
+    // Chạy trang setup của giao diện (ngôn ngữ Polylang, chuyên mục, bài nền) qua API
+    register_rest_route('pqt/v1', '/run-setup', [
+        'methods' => 'POST',
+        'permission_callback' => function () {
+            return current_user_can('manage_options');
+        },
+        'callback' => function () {
+            if (!function_exists('PLL')) {
+                return new WP_Error('no_polylang', 'Polylang chưa bật', ['status' => 400]);
+            }
+            $file = get_template_directory() . '/inc/setup.php';
+            if (!function_exists('ds_run_setup') && is_readable($file)) {
+                require_once $file;
+            }
+            if (!function_exists('ds_run_setup')) {
+                return new WP_Error('no_setup', 'Giao diện không có ds_run_setup', ['status' => 400]);
+            }
+            return ['ok' => true, 'log' => ds_run_setup()];
+        },
+    ]);
+
+    // Đọc / ghi một số tùy chọn an toàn (không cho sửa siteurl, home, admin_email, users_can_register)
+    register_rest_route('pqt/v1', '/options', [
+        'methods' => 'POST',
+        'permission_callback' => function () {
+            return current_user_can('manage_options');
+        },
+        'callback' => function (WP_REST_Request $r) {
+            $deny = ['siteurl', 'home', 'admin_email', 'users_can_register', 'default_role', 'active_plugins', 'template', 'stylesheet'];
+            $out = [];
+            foreach ((array) $r->get_param('set') as $k => $v) {
+                $k = sanitize_key($k);
+                if (in_array($k, $deny, true)) {
+                    continue;
+                }
+                update_option($k, $v);
+                $out[$k] = get_option($k);
+            }
+            foreach ((array) $r->get_param('get') as $k) {
+                $k = sanitize_key($k);
+                $out[$k] = get_option($k);
+            }
+            if ($r->get_param('flush')) {
+                require_once ABSPATH . 'wp-admin/includes/file.php';
+                require_once ABSPATH . 'wp-admin/includes/misc.php';
+                flush_rewrite_rules(true);
+                $out['htaccess_writable'] = function_exists('got_mod_rewrite') ? got_mod_rewrite() : null;
+            }
+            return $out;
+        },
+    ]);
+
+    // Cập nhật giao diện phuquoc-today từ tệp zip (field "package")
+    register_rest_route('pqt/v1', '/theme-update', [
+        'methods' => 'POST',
+        'permission_callback' => function () {
+            return current_user_can('install_themes') && current_user_can('update_themes');
+        },
+        'callback' => function (WP_REST_Request $r) {
+            $slug = 'phuquoc-today';
+            $files = $r->get_file_params();
+            if (empty($files['package']['tmp_name']) || !is_uploaded_file($files['package']['tmp_name']) || !class_exists('ZipArchive')) {
+                return new WP_Error('no_file', 'Thiếu tệp package', ['status' => 400]);
+            }
+            $zip = new ZipArchive();
+            if ($zip->open($files['package']['tmp_name']) !== true) {
+                return new WP_Error('bad_zip', 'Tệp zip lỗi', ['status' => 400]);
+            }
+            $ok = $zip->locateName("$slug/style.css") !== false;
+            for ($i = 0; $ok && $i < $zip->numFiles; $i++) {
+                $n = $zip->getNameIndex($i);
+                $ok = strpos($n, "$slug/") === 0 && strpos($n, '..') === false;
+            }
+            $zip->close();
+            if (!$ok) {
+                return new WP_Error('wrong_package', "Chỉ nhận gói $slug", ['status' => 400]);
+            }
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+            require_once ABSPATH . 'wp-admin/includes/misc.php';
+            require_once ABSPATH . 'wp-admin/includes/theme.php';
+            require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
+            $tmp = wp_tempnam("$slug.zip");
+            if (!@copy($files['package']['tmp_name'], $tmp)) {
+                return new WP_Error('copy_failed', 'Không chép được tệp tạm', ['status' => 500]);
+            }
+            $skin = new WP_Ajax_Upgrader_Skin();
+            $res = (new Theme_Upgrader($skin))->install($tmp, ['overwrite_package' => true]);
+            @unlink($tmp);
+            if (is_wp_error($res) || !$res) {
+                return new WP_Error('install_failed', is_wp_error($res) ? $res->get_error_message() : 'Cài thất bại', ['status' => 500]);
+            }
+            if (function_exists('opcache_reset')) {
+                @opcache_reset();
+            }
+            return ['ok' => true, 'version' => wp_get_theme($slug)->get('Version')];
         },
     ]);
 

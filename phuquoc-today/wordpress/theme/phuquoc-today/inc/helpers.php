@@ -289,7 +289,7 @@ function ds_contact()
         'zalo' => $o['zalo'] ?? '',
         'whatsapp' => $o['whatsapp'] ?? '',
         'kakao' => $o['kakao'] ?? '',
-        'email' => $o['email'] ?? get_option('admin_email'),
+        'email' => $o['email'] ?? '',
         'facebook' => $o['facebook'] ?? '',
         'address' => $o['address'] ?? '',
     ];
