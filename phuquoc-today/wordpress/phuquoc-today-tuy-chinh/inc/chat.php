@@ -421,7 +421,8 @@ add_action('rest_api_init', function () {
             @set_time_limit(280);
             $up = wp_upload_dir();
             $dir = trailingslashit($up['basedir']) . 'pq-img/';
-            $files = array_values(array_filter(glob($dir . '*.jpg') ?: [], function ($f) { return !preg_match('/-w\d+\.jpg$/', $f); }));
+            $all = (bool) $r->get_param('all');
+            $files = array_values(array_filter(glob($dir . '*.jpg') ?: [], function ($f) use ($all) { return $all || !preg_match('/-w\d+\.jpg$/', $f); }));
             sort($files);
             $off = max(0, (int) $r->get_param('offset'));
             $lim = min(20, max(1, (int) ($r->get_param('limit') ?: 8)));
@@ -445,9 +446,11 @@ add_action('rest_api_init', function () {
                         }
                     }
                 }
-                if ($w > 1920 || $before > 450000) {
+                $q = (int) ($r->get_param('q') ?: 74);
+                $thr = (int) ($r->get_param('min_bytes') ?: 450000);
+                if ($w > 1920 || $before > $thr) {
                     if ($w > 1920) $ed->resize(1920, null, false);
-                    $ed->set_quality(74);
+                    $ed->set_quality($q);
                     $tmp = $f . '.tmp.jpg';
                     $res = $ed->save($tmp, 'image/jpeg');
                     if (!is_wp_error($res) && file_exists($tmp) && filesize($tmp) < $before) {
