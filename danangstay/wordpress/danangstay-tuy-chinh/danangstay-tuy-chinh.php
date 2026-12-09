@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.20.1
+ * * Version: 3.20.3
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -862,7 +862,16 @@ add_action('wp_head', function () {
 @keyframes dsFlyTrail { to { background-position: 20px 0; } }
 @keyframes dsFlyBg { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 @keyframes dsFlyPulse { 0% { box-shadow: 0 0 0 0 rgba(0,104,255,.55); } 70%,100% { box-shadow: 0 0 0 10px rgba(0,104,255,0); } }
-@media (prefers-reduced-motion: reduce) { .ds-flybar, .ds-flybar::before, .ds-flybar::after, .ds-flybar__ic, .ds-flybar__b--z { animation: none !important; } }
+@media (max-width: 620px) {
+  body .callbar { display: flex !important; flex-direction: column; gap: 10px; left: auto !important; right: 12px !important; bottom: 182px !important; width: auto; background: none; box-shadow: none !important; z-index: 79; }
+  body .callbar a { width: 41px; height: 41px; padding: 0 !important; border-radius: 50%; font-size: 0 !important; gap: 0; background: #ea580c !important; box-shadow: 0 6px 16px rgba(0,0,0,.25); animation: dsCallRing 2.6s ease-in-out infinite; }
+  body .callbar a svg { display: none; }
+  body .callbar a::before { content: ""; width: 19px; height: 19px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z'/%3E%3C/svg%3E") center/contain no-repeat; }
+  body .callbar a + a { display: none !important; }
+  body:has(.callbar) .site-footer { padding-bottom: 0 !important; }
+}
+@keyframes dsCallRing { 0%,70%,100% { transform: rotate(0); } 74% { transform: rotate(-12deg); } 78% { transform: rotate(12deg); } 82% { transform: rotate(-8deg); } 86% { transform: rotate(8deg); } 90% { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .callbar a, .ds-flybar, .ds-flybar::before, .ds-flybar::after, .ds-flybar__ic, .ds-flybar__b--z { animation: none !important; } }
 @media (max-width: 520px) { .ds-flybar { flex-wrap: wrap; } .ds-flybar__btns { width: 100%; } .ds-flybar__b { flex: 1; text-align: center; } }
 .ds-contact { margin: 1.8em 0; padding: 20px 22px; border-radius: 12px; background: var(--sea); color: #fff; font-family: var(--sans); }
 .ds-contact__who { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
