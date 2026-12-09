@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.3.0
+ * Version: 1.4.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -439,6 +439,33 @@ add_action('rest_api_init', function () {
                 @opcache_reset();
             }
             return ['ok' => true, 'version' => wp_get_theme($slug)->get('Version')];
+        },
+    ]);
+
+    // Gắn meta giao diện cho bài (ảnh bìa, tóm tắt, số liệu nhanh, hỏi đáp) và thay {{img:key}} trong nội dung
+    register_rest_route('pqt/v1', '/post-meta/(?P<id>\\d+)', [
+        'methods' => 'POST',
+        'permission_callback' => function (WP_REST_Request $r) {
+            return current_user_can('edit_post', (int) $r['id']);
+        },
+        'callback' => function (WP_REST_Request $r) {
+            $id = (int) $r['id'];
+            if (!get_post($id)) {
+                return new WP_Error('no_post', 'Không có bài', ['status' => 404]);
+            }
+            foreach (['ds_key', 'ds_image', 'ds_summary', 'ds_facts', 'ds_faq'] as $k) {
+                $v = $r->get_param($k);
+                if ($v !== null) {
+                    update_post_meta($id, $k, $v);
+                }
+            }
+            if ($r->get_param('fill_images') && function_exists('ds_fill_images')) {
+                $p = get_post($id);
+                wp_update_post(wp_slash(['ID' => $id, 'post_content' => ds_fill_images($p->post_content)]));
+            }
+            return ['ok' => true, 'meta' => array_map(function ($k) use ($id) {
+                return get_post_meta($id, $k, true);
+            }, ['ds_key' => 'ds_key', 'ds_image' => 'ds_image'])];
         },
     ]);
 
