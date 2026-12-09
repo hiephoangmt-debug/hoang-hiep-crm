@@ -114,3 +114,13 @@ add_filter('the_content', function ($html) {
         return '<img' . $m[1] . ' src="' . $m[2] . '?v=2" srcset="' . esc_attr(implode(', ', $set)) . '" sizes="(max-width: 760px) 100vw, 760px"' . $m[4] . $lazy . '>';
     }, $html);
 }, 30);
+
+/* Serve locally mirrored copies of Wikimedia images written inline in article HTML. */
+add_filter('the_content', function ($html) {
+    if (strpos($html, 'upload.wikimedia.org') === false || !function_exists('ds_img_local')) return $html;
+    return preg_replace_callback('#(<img\b[^>]*\bsrc=")(https://upload\.wikimedia\.org/[^"]+)(")#i', function ($m) {
+        $u = html_entity_decode($m[2]);
+        $local = ds_img_local($u, 1280);
+        return $m[1] . esc_url($local) . $m[3];
+    }, $html);
+}, 25);
