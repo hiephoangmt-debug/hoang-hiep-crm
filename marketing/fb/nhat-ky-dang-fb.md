@@ -380,4 +380,6 @@
 | 09/12/2026 | TikTok | 19:45 | Casamia tổng quan (3 slide) | id 460130585 |
 | CHỜ | Sun | 10/12 | (bài web mới) Thủ tục cấp sổ hồng Sun Saphia (đã dùng làm tin phụ 09/12) / Căn duplex Spana Tower | thu-tuc-cap-so-hong-sun-saphia-residence, can-duplex-spana-tower (200) |
 | 09/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Luật Kinh doanh BĐS 48/2026 – môi giới lập DN, người nước ngoài mua sàn, CĐT không ủy quyền ký (+1 tin nhắc trong bài: Penthouse Peninsula Private; thẻ -fb của web) | /luat-kinh-doanh-bat-dong-san-48-2026/ penthouse-peninsula-private-da-nang | id 460271476 |
-| CHỜ | Hoàng Hiệp | 09/12 17:00 | (bài web 09/12 06:45) Đầu tư công Đà Nẵng 2027 – đề xuất bổ sung 30.000 tỷ (200) | dau-tu-cong-da-nang-2027 |
+| ĐÃ XẾP 09/12 17:00 | Hoàng Hiệp | 09/12 17:00 | (bài web 09/12 06:45) Đầu tư công Đà Nẵng 2027 – đề xuất bổ sung 30.000 tỷ (200) | dau-tu-cong-da-nang-2027 |
+| 09/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Đầu tư công Đà Nẵng 2027 – đề xuất bổ sung 30.000 tỷ, năm 2027 hơn 26.500 tỷ, TOD, Đông – Tây (+1 tin nhắc trong bài: Penthouse tòa C3 Capital Square; thẻ -fb của web; không link) | /dau-tu-cong-da-nang-2027/ penthouse-toa-c3-capital-square | id 460541001 |
+| CHỜ | Sun | 10/12 | (bài web 09/12 11:30 / 16:30) Chỗ đỗ ô tô Sun Saphia; Mùa mưa bão ở Sun Saphia | cho-do-o-to-sun-saphia-residence, mua-mua-bao-o-sun-saphia-residence (chờ) |
