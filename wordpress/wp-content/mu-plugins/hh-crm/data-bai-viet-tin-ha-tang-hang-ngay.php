@@ -2249,5 +2249,86 @@ HTML
 		),
 	);
 
+	/* ---------------- 09/12 09:45 – Luật Kinh doanh bất động sản số 48/2026/QH16: môi giới, người nước ngoài, mã định danh (anh Hiệp gửi bản luật) ---------------- */
+	$posts[] = array(
+		'slug'           => 'luat-kinh-doanh-bat-dong-san-48-2026',
+		'title'          => 'Luật Kinh doanh bất động sản 48/2026: môi giới phải lập doanh nghiệp, người nước ngoài được mua diện tích sàn, mã định danh điện tử',
+		'excerpt'        => 'Đọc văn bản Luật Kinh doanh bất động sản 48/2026/QH16 (hiệu lực 1/7/2027): môi giới, sàn phải lập doanh nghiệp; người nước ngoài được mua phần diện tích sàn xây dựng; chủ đầu tư không được ủy quyền ký hợp đồng; giao dịch theo 6 bước và mã định danh điện tử.',
+		'keyword'        => 'Luật Kinh doanh bất động sản 48/2026',
+		'keywords_extra' => array( 'luật kinh doanh bất động sản 2026 điểm mới', 'người nước ngoài mua condotel', 'môi giới bất động sản phải thành lập doanh nghiệp', 'mã định danh điện tử bất động sản' ),
+		'project'        => 'nobu-da-nang',
+		'schedule'       => '2026-12-09 09:45',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Pháp lý', 'Luật Kinh doanh bất động sản', 'Người nước ngoài mua nhà' ),
+		'image'          => 'plugin:img/nobu-da-nang/nobu-da-nang-toan-canh-thap-mat-tien-vo-van-kiet.jpg',
+		'image_alt'      => 'Luật Kinh doanh bất động sản 48/2026 mở cho người nước ngoài mua phần diện tích sàn trong công trình như căn hộ du lịch ven biển Đà Nẵng (phối cảnh)',
+		'content'        => <<<'HTML'
+<p><strong>Luật Kinh doanh bất động sản 48/2026</strong> (số 48/2026/QH16) được Quốc hội thông qua sáng 21/11/2026, gồm 10 chương, 63 điều và có hiệu lực từ ngày 1/7/2027 (theo Báo Xây dựng). Các quy định về đặt cọc tối đa 5% và thanh toán lần đầu không quá 30%, Hiệp đã tóm tắt trong bài <a href="/luat-kinh-doanh-bat-dong-san-sua-doi-2026/">Luật Kinh doanh bất động sản sửa đổi được thông qua</a>. Bài này đọc tiếp văn bản luật (Chương I và đầu Chương II) để nêu những điểm còn lại ảnh hưởng trực tiếp tới người mua, nhà đầu tư nước ngoài và môi giới.</p>
+<!--hh-featured-->
+<h2>Luật Kinh doanh bất động sản 48/2026: 7 điểm mới đáng chú ý</h2>
+<table>
+<tbody>
+<tr><th>Môi giới, sàn giao dịch</th><td>Tổ chức, cá nhân kinh doanh dịch vụ bất động sản phải thành lập doanh nghiệp hoặc hợp tác xã (Điều 6 khoản 3)</td></tr>
+<tr><th>Người nước ngoài</th><td>Được mua, thuê mua nhà ở và <strong>phần diện tích sàn xây dựng trong công trình xây dựng</strong>; tỷ lệ được bán do Chính phủ quy định (Điều 8)</td></tr>
+<tr><th>Chủ đầu tư ký hợp đồng</th><td>Không được ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, mua bán, thuê mua (Điều 10 khoản 7)</td></tr>
+<tr><th>Thu tiền trước</th><td>Không được thu tiền dưới mọi hình thức để bảo đảm ký hợp đồng trước khi đủ điều kiện kinh doanh (Điều 10 khoản 4)</td></tr>
+<tr><th>Quy trình giao dịch</th><td>6 bước, dùng mã định danh điện tử nếu bất động sản đã được cấp (Điều 9)</td></tr>
+<tr><th>Giấy chứng nhận</th><td>Không bắt buộc cấp cho chủ đầu tư mà cấp cho người mua (Điều 11 khoản 3)</td></tr>
+<tr><th>Hết thời hạn sở hữu</th><td>Được gia hạn và thực hiện nghĩa vụ tài chính theo pháp luật (Điều 11 khoản 4)</td></tr>
+</tbody>
+</table>
+<h2>Người nước ngoài được mua phần diện tích sàn theo Luật Kinh doanh bất động sản 48/2026</h2>
+<p>Theo Điều 8 khoản 2 của Luật Kinh doanh bất động sản 48/2026, tổ chức nước ngoài đang hoạt động hợp pháp tại Việt Nam và cá nhân nước ngoài được phép nhập cảnh được mua, thuê mua nhà ở theo pháp luật về nhà ở; được mua, thuê mua phần diện tích sàn xây dựng trong công trình xây dựng; và được thuê các loại bất động sản có sẵn. Điều 2 định nghĩa dự án bất động sản gồm cả công trình phục vụ du lịch, lưu trú, văn phòng, thương mại và công trình hỗn hợp.</p>
+<p>Nói gọn: với Luật Kinh doanh bất động sản 48/2026, nhóm sản phẩm trong công trình du lịch, lưu trú (thường gọi căn hộ du lịch, condotel) lần đầu có cửa cho khách nước ngoài theo luật. Tuy vậy, Chính phủ mới là cơ quan quy định tỷ lệ diện tích chủ đầu tư được bán cho người nước ngoài để bảo đảm quốc phòng, an ninh (Điều 8 khoản 3). Đề xuất 30% mỗi tòa của Hiệp hội Bất động sản TP.HCM chỉ là đề xuất, chưa phải quy định.</p>
+<p>Điều 10 khoản 5 nêu rõ: người nước ngoài mua, thuê mua bất động sản thì không gắn với quyền sử dụng đất; khi bán lại cho tổ chức trong nước, công dân Việt Nam thì người mua mới được mua gắn với quyền sử dụng đất.</p>
+<!--hh-img:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg|Luật Kinh doanh bất động sản 48/2026 cho phép người nước ngoài mua phần diện tích sàn trong công trình du lịch, lưu trú ven biển (phối cảnh tháp ven biển Mỹ Khê)-->
+<h2>Môi giới phải lập doanh nghiệp theo Luật Kinh doanh bất động sản 48/2026</h2>
+<p>Luật Kinh doanh bất động sản 48/2026 định nghĩa kinh doanh dịch vụ bất động sản gồm sàn giao dịch, môi giới, tư vấn và quản lý bất động sản. Theo Điều 6 khoản 3, tổ chức, cá nhân kinh doanh dịch vụ bất động sản phải thành lập doanh nghiệp (hoặc hợp tác xã) và không trong thời gian bị cấm, tạm ngừng, đình chỉ hoạt động. Báo chí đưa tin luật cũng quy định quản lý chứng chỉ hành nghề môi giới bằng mã định danh; chi tiết điều kiện hành nghề nằm ở các điều sau của luật và văn bản hướng dẫn.</p>
+<p>Với người mua, điểm này của Luật Kinh doanh bất động sản 48/2026 có lợi: giao dịch qua môi giới là doanh nghiệp có pháp nhân, có trách nhiệm rõ ràng. Với người làm nghề, nên chuẩn bị trước ngày 1/7/2027.</p>
+<h2>Chủ đầu tư theo Luật Kinh doanh bất động sản 48/2026: không ủy quyền ký, không thu tiền trước, vốn tối thiểu 15 – 20%</h2>
+<p>Điều 10 khoản 7 quy định chủ đầu tư không được ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, hợp đồng mua bán, thuê mua; dự án có từ 2 nhà đầu tư trở lên thì xác định chủ đầu tư ký theo quy định của Chính phủ. Khoản 4 cấm thu tiền dưới mọi hình thức để bảo đảm việc ký hợp đồng trước khi bất động sản đủ điều kiện đưa vào kinh doanh – tức các khoản "giữ chỗ" trước mở bán không còn hợp lệ.</p>
+<p>Về năng lực, Điều 6 khoản 2 yêu cầu doanh nghiệp kinh doanh qua dự án có vốn chủ sở hữu không thấp hơn 20% tổng vốn đầu tư với dự án dưới 20 ha, không thấp hơn 15% với dự án từ 20 ha, và phải bảo đảm tỷ lệ dư nợ tín dụng, trái phiếu trên vốn chủ sở hữu. Điều 4 buộc chủ đầu tư công khai thông tin pháp lý, hạn chế quyền sở hữu, tranh chấp, thế chấp và mẫu hợp đồng trên hệ thống thông tin về nhà ở và thị trường bất động sản trước khi bán.</p>
+<h2>Quy trình 6 bước và mã định danh điện tử trong Luật Kinh doanh bất động sản 48/2026</h2>
+<p>Điều 9 của Luật Kinh doanh bất động sản 48/2026 đặt quy trình giao dịch gồm: kiểm tra thông tin và điều kiện của bất động sản; chuẩn bị hồ sơ; xác lập giao dịch, công chứng hoặc chứng thực; thanh toán và nghĩa vụ tài chính; bàn giao; hoàn thành giao dịch, cấp giấy chứng nhận. Bất động sản đã có mã định danh điện tử thì phải dùng mã này trong suốt giao dịch; chưa có mã thì vẫn giao dịch bình thường theo quy định.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp về Luật Kinh doanh bất động sản 48/2026</h2>
+<ul>
+<li><b>Chưa áp dụng ngay:</b> Luật Kinh doanh bất động sản 48/2026 có hiệu lực từ 1/7/2027; đến lúc đó các giao dịch vẫn theo Luật Kinh doanh bất động sản 2023. Quy định chuyển tiếp cho hợp đồng ký trước ngày hiệu lực cần chờ văn bản đầy đủ.</li>
+<li><b>Căn hộ du lịch ven biển Đà Nẵng có thêm tệp khách:</b> khi Chính phủ ban hành tỷ lệ, người nước ngoài có cơ sở pháp lý mua phần diện tích sàn trong công trình du lịch, lưu trú – phân khúc dày ở trục biển Đà Nẵng.</li>
+<li><b>Dự án có thời hạn bớt lo:</b> Điều 11 khoản 4 ghi rõ bất động sản hết thời hạn sở hữu được gia hạn kèm nghĩa vụ tài chính – điểm người mua sản phẩm đất thương mại dịch vụ thường hỏi.</li>
+<li><b>Người mua an toàn hơn:</b> chủ đầu tư phải tự ký hợp đồng, không thu tiền trước khi đủ điều kiện, công khai thế chấp và mẫu hợp đồng. Khi xem dự án, hãy hỏi thẳng văn bản đủ điều kiện bán và mẫu hợp đồng đã công khai.</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng từ Luật Kinh doanh bất động sản 48/2026</h2>
+<ul>
+<li><a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a> – căn hộ hàng hiệu trên đất thương mại dịch vụ, thời hạn đến 31/12/2060; quy định người nước ngoài mua diện tích sàn và gia hạn thời hạn sở hữu liên quan trực tiếp.</li>
+<li><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> – căn hộ khách sạn thời hạn đến khoảng 10/2067, thuộc nhóm sản phẩm lưu trú được nhắc trong luật.</li>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ ven biển của Sun Group; khi luật có hiệu lực, việc đặt cọc, thanh toán và ký hợp đồng của các đợt bán sau sẽ theo khung mới (xem thêm <a href="/dat-coc-mua-sun-saphia-residence/">đặt cọc mua Sun Saphia Residence</a>).</li>
+</ul>
+<p>Hiệp sẽ cập nhật khi có văn bản hướng dẫn Luật Kinh doanh bất động sản 48/2026. Cần đọc kỹ hợp đồng, pháp lý dự án trước khi xuống tiền, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: văn bản Luật Kinh doanh bất động sản số 48/2026/QH16 (Điều 1 – 12, bản anh Hiệp cung cấp); <a href="https://baoxaydung.vn/luat-kinh-doanh-bat-dong-san-2026-nhung-diem-moi-chu-dau-tu-nguoi-mua-moi-gioi-can-biet-192261123221843913.htm">Báo Xây dựng (24/11/2026)</a> – 10 chương, 63 điều, hiệu lực 1/7/2027; <a href="https://cafeland.vn/tin-tuc/luat-kinh-doanh-bat-dong-san-sua-doi-siet-tien-dat-coc-thanh-toan-khi-mua-nha-156996.html">CafeLand (21/11/2026)</a>. Đề xuất tỷ lệ 30% cho người nước ngoài là của Hiệp hội Bất động sản TP.HCM, chưa phải quy định.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Luật Kinh doanh bất động sản 48/2026: 7 điểm mới cần biết',
+			'desc'      => 'Luật Kinh doanh bất động sản 48/2026 (hiệu lực 1/7/2027): môi giới lập doanh nghiệp, người nước ngoài mua diện tích sàn, mã định danh, gia hạn sở hữu.',
+			'points'    => array(
+				'Luật Kinh doanh bất động sản 48/2026/QH16 thông qua 21/11/2026, 10 chương, 63 điều, hiệu lực từ 1/7/2027',
+				'Tổ chức, cá nhân kinh doanh dịch vụ bất động sản (sàn, môi giới, tư vấn, quản lý) phải thành lập doanh nghiệp',
+				'Luật Kinh doanh bất động sản 48/2026: người nước ngoài được mua nhà ở và phần diện tích sàn xây dựng trong công trình; tỷ lệ do Chính phủ quy định',
+				'Chủ đầu tư không được ủy quyền ký hợp đồng đặt cọc, mua bán; không thu tiền trước khi đủ điều kiện kinh doanh',
+				'Giao dịch theo 6 bước, dùng mã định danh điện tử; bất động sản hết thời hạn sở hữu được gia hạn',
+			),
+			'faq'       => array(
+				array( 'Luật Kinh doanh bất động sản 48/2026 có hiệu lực khi nào?', 'Từ ngày 1/7/2027 (theo Báo Xây dựng). Trước thời điểm đó vẫn áp dụng Luật Kinh doanh bất động sản 2023.' ),
+				array( 'Người nước ngoài có được mua condotel theo Luật Kinh doanh bất động sản 48/2026?', 'Điều 8 cho phép cá nhân nước ngoài được nhập cảnh mua, thuê mua phần diện tích sàn xây dựng trong công trình xây dựng; tỷ lệ chủ đầu tư được bán do Chính phủ quy định, hiện chưa ban hành.' ),
+				array( 'Môi giới bất động sản cá nhân có phải lập công ty?', 'Theo Điều 6 khoản 3 Luật Kinh doanh bất động sản 48/2026, tổ chức, cá nhân kinh doanh dịch vụ bất động sản phải thành lập doanh nghiệp hoặc hợp tác xã và đáp ứng các điều kiện khác của luật.' ),
+				array( 'Hết thời hạn sở hữu căn hộ thì sao?', 'Điều 11 khoản 4 quy định bất động sản hết thời hạn sở hữu được gia hạn và thực hiện nghĩa vụ tài chính theo pháp luật về nhà ở, đất đai.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baoxaydung.vn/luat-kinh-doanh-bat-dong-san-2026-nhung-diem-moi-chu-dau-tu-nguoi-mua-moi-gioi-can-biet-192261123221843913.htm',
+			'https://cafeland.vn/tin-tuc/luat-kinh-doanh-bat-dong-san-sua-doi-siet-tien-dat-coc-thanh-toan-khi-mua-nha-156996.html',
+		),
+	);
+
 	return $posts;
 }
