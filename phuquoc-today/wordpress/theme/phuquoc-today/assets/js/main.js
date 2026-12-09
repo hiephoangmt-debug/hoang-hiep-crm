@@ -167,7 +167,9 @@
     var n = nav.getBoundingClientRect();
     var t = tools.getBoundingClientRect();
     var tooTall = Array.prototype.some.call(nav.children, function (a) { return a.offsetParent && a.getClientRects().length > 1; });
-    if (n.right > t.left - 8 || nav.scrollWidth > nav.clientWidth + 1 || bar.scrollWidth > bar.clientWidth + 1 || tooTall) document.body.classList.add('nav-compact');
+    var last = 0; Array.prototype.forEach.call(nav.children, function (a) { last = Math.max(last, a.getBoundingClientRect().right); });
+    // dropdowns (.nav__sub) are absolutely positioned and must not count as overflow
+    if (n.right > t.left - 8 || last > t.left - 8 || tooTall) document.body.classList.add('nav-compact');
   }
   fit();
   window.addEventListener('resize', fit);
