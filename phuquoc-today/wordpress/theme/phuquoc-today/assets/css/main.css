@@ -1119,3 +1119,7 @@ body.has-hero:not(.menu-open) .site-header:not(.is-solid) .lg--white { display: 
 @media (max-width: 720px) {
   .lang-hint { left: 12px !important; right: 84px !important; transform: none !important; width: auto !important; max-width: none !important; bottom: 14px !important; font-size: 13.5px; padding: 10px 12px; gap: 10px; }
 }
+
+/* v1.1.7: lining figures everywhere (no up-and-down old-style digits) */
+html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+.now__item b { font-family: var(--sans); font-weight: 600; font-size: 20px; letter-spacing: .01em; font-variant-numeric: lining-nums tabular-nums; }

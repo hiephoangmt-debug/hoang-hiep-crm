@@ -18,6 +18,7 @@ function ds_sec_strings()
     return [
         'm_dn' => ['en' => 'Phu Quoc', 'ko' => '푸꾸옥', 'zh' => '富国岛', 'ru' => 'Фукуок', 'vi' => 'Phú Quốc'],
         'm_overview' => ['en' => 'Overview', 'ja' => '概要', 'ko' => '개요', 'zh' => '概览', 'ru' => 'Обзор', 'vi' => 'Tổng quan', 'fr' => 'Vue d’ensemble', 'de' => 'Überblick'],
+        'm_hotels' => ['en' => 'Top hotels', 'ja' => 'おすすめホテル', 'ko' => '추천 호텔', 'zh' => '精选酒店', 'ru' => 'Лучшие отели', 'vi' => 'Top khách sạn', 'fr' => 'Meilleurs hôtels', 'de' => 'Top-Hotels'],
         'm_news' => ['en' => 'News', 'ja' => 'ニュース', 'ko' => '뉴스', 'zh' => '新闻', 'ru' => 'Новости', 'vi' => 'Tin tức', 'fr' => 'Actualités', 'de' => 'Neuigkeiten'],
         'm_events' => ['en' => 'Events', 'ja' => 'イベント', 'ko' => '이벤트', 'zh' => '活动', 'ru' => 'События', 'vi' => 'Sự kiện', 'fr' => 'Événements', 'de' => 'Events'],
         'm_tips' => ['en' => 'Tips', 'ja' => '旅のヒント', 'ko' => '여행 팁', 'zh' => '攻略', 'ru' => 'Советы', 'vi' => 'Kinh nghiệm', 'fr' => 'Conseils', 'de' => 'Tipps'],
@@ -84,7 +85,8 @@ function ds_menu()
         ['label' => ds_sec_t('m_news'), 'url' => ds_cat_link('news'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'news'],
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
-        ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true), 'children' => [
+        ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true) || (is_category() && ds_term_key(get_queried_object_id()) === 'hotels'), 'children' => [
+            ['label' => ds_sec_t('m_hotels'), 'url' => ds_cat_link('hotels')],
             ['label' => ds_stay_t('nav'), 'url' => ds_stays_url()],
             ['label' => ds_flight_t('nav') . ' · ' . ds_pretty_phone(ds_flight_phone()), 'url' => ds_flights_url()],
             ['label' => ds_sec_t('m_request'), 'url' => ds_stays_url() . '#reserve'],
@@ -143,34 +145,38 @@ add_action('admin_init', function () {
 
 function ds_ensure_news_cat($force = false)
 {
-    if ((!$force && get_option('ds_news_cat') === '2') || !function_exists('pll_set_term_language')) {
-        return 'News category: unchanged';
+    if ((!$force && get_option('ds_news_cat') === '3') || !function_exists('pll_set_term_language')) {
+        return 'Extra categories: unchanged';
     }
-    $names = ds_sec_strings()['m_news'];
     $map = get_option('ds_cat_map', []);
-    $group = [];
-    foreach (ds_langs() as $slug => $l) {
-        $term_slug = 'news' . ($slug === 'en' ? '' : '-' . $slug);
-        $t = get_term_by('slug', $term_slug, 'category');
-        $id = $t ? $t->term_id : 0;
-        if (!$id) {
-            $r = wp_insert_term($names[$slug], 'category', ['slug' => $term_slug]);
-            if (is_wp_error($r)) {
-                continue;
+    $n = 0;
+    foreach (['news' => 'm_news', 'hotels' => 'm_hotels'] as $key => $str) {
+        $names = ds_sec_strings()[$str];
+        $group = [];
+        foreach (ds_langs() as $slug => $l) {
+            $term_slug = $key . ($slug === 'en' ? '' : '-' . $slug);
+            $t = get_term_by('slug', $term_slug, 'category');
+            $id = $t ? $t->term_id : 0;
+            if (!$id) {
+                $r = wp_insert_term($names[$slug] ?? $names['en'], 'category', ['slug' => $term_slug]);
+                if (is_wp_error($r)) {
+                    continue;
+                }
+                $id = $r['term_id'];
             }
-            $id = $r['term_id'];
+            pll_set_term_language($id, $slug);
+            update_term_meta($id, 'ds_key', $key);
+            $group[$slug] = $id;
         }
-        pll_set_term_language($id, $slug);
-        update_term_meta($id, 'ds_key', 'news');
-        $group[$slug] = $id;
+        if ($group) {
+            pll_save_term_translations($group);
+            $map[$key] = $group;
+            $n++;
+        }
     }
-    if ($group) {
-        pll_save_term_translations($group);
-        $map['news'] = $group;
-        update_option('ds_cat_map', $map);
-        update_option('ds_news_cat', '2');
-    }
-    return 'News category ready in ' . count($group) . ' languages';
+    update_option('ds_cat_map', $map);
+    update_option('ds_news_cat', '3');
+    return 'Extra categories ready: ' . $n;
 }
 
 /* ------------------------------------------------------------------ */

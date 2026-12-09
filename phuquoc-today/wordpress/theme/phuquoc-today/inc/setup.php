@@ -185,9 +185,11 @@ function ds_run_setup()
                 'post_category' => isset($map[$m['cat']][$slug]) ? [(int) $map[$m['cat']][$slug]] : [],
             ];
             if ($found) {
-                $data['ID'] = $found[0];
-                $id = wp_update_post(wp_slash($data), true);
+                // Never overwrite an article that already exists (it may have been rewritten since).
+                $id = (int) $found[0];
                 $updated++;
+                $group[$slug] = $id;
+                continue;
             } else {
                 $data['post_name'] = ds_post_slug($key, $slug, $a['title']);
                 $data['post_date'] = gmdate('Y-m-d H:i:s', $now - (int) $m['order'] * DAY_IN_SECONDS + 7 * HOUR_IN_SECONDS);
@@ -210,7 +212,7 @@ function ds_run_setup()
             pll_save_post_translations($group);
         }
     }
-    $log[] = "Articles: {$created} created, {$updated} updated";
+    $log[] = "Articles: {$created} created, {$updated} kept as they are";
 
     // 6. Site basics.
     update_option('blogname', 'Phú Quốc Today');

@@ -149,6 +149,10 @@ function ds_img_local($url)
 
 function ds_img_remote($key, $w = 1600)
 {
+    if (is_string($key) && strpos($key, 'https://upload.wikimedia.org/') === 0) {
+        $step = $w <= 500 ? 500 : ($w <= 960 ? 960 : 1280);
+        return preg_replace('#/\d+px-#', '/' . $step . 'px-', $key);
+    }
     $map = ds_images();
     $key = ds_image_alias($key);
     $img = $map[$key] ?? $map['hero'];
