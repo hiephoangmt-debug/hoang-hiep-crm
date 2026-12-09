@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.456**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.457**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.457 (giao diện 2.16.72)
+
+- Landing FourS Tower (các trang): trên điện thoại, thanh nút Gọi ngay / Zalo / Nhận báo giá chuyển thành 3 nút tròn gọn ở góc phải dưới, không che ảnh; nút chat dời lên trên.
 
 ## Có gì mới – 2.20.456 (giao diện 2.16.72)
 
