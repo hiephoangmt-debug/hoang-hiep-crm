@@ -11,8 +11,7 @@
 <header class="site-header">
   <div class="wrap site-header__bar">
     <a class="brand" href="<?php echo esc_url(ds_home()); ?>" aria-label="Phú Quốc Today">
-      <?php get_template_part('parts/logo'); ?>
-      <span class="brand__word" translate="no">PhuQuoc<i>Today</i></span>
+      <?php get_template_part('parts/brand-header'); ?>
     </a>
 
     <nav class="nav" aria-label="<?php echo esc_attr(ds_text('menu')); ?>">

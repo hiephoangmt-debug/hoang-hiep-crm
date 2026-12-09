@@ -4,7 +4,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div>
-        <a class="brand" href="<?php echo esc_url(ds_home()); ?>"><?php get_template_part('parts/logo'); ?><span class="brand__word" translate="no">PhuQuoc<i>Today</i></span></a>
+        <a class="brand" href="<?php echo esc_url(ds_home()); ?>"><?php get_template_part('parts/brand-footer'); ?></a>
         <p><?php echo esc_html(ds_text('footer_about')); ?></p>
       </div>
       <div>

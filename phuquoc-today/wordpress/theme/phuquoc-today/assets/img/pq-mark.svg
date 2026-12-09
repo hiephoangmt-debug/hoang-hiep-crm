@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200"><defs>
+<linearGradient id="pqBlue" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#1f5fa8"/><stop offset="1" stop-color="#0a2a52"/></linearGradient>
+<linearGradient id="pqRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8fc8"/><stop offset=".6" stop-color="#14508f"/><stop offset="1" stop-color="#0a2a52"/></linearGradient>
+<linearGradient id="pqSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd58a"/><stop offset=".6" stop-color="#ff9a3c"/><stop offset="1" stop-color="#f47b20"/></linearGradient>
+<radialGradient id="pqSun" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#ffb54d"/><stop offset="1" stop-color="#f26b10"/></radialGradient>
+<linearGradient id="pqSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a86c8"/><stop offset="1" stop-color="#0a2a52"/></linearGradient>
+<clipPath id="pqIn"><circle cx="205" cy="110" r="47"/></clipPath>
+</defs>
+<g class="x-sun"><circle cx="235" cy="60" r="44" fill="url(#pqSun)"/></g>
+<path class="x-p" transform="skewX(-8) translate(14 0)" fill="url(#pqBlue)" fill-rule="evenodd" d="M22 22 H100 C134 22 152 42 152 70 C152 98 132 118 100 118 H66 L58 178 H10 Z M68 52 L64 90 H96 C110 90 118 82 118 71 C118 60 110 52 96 52 Z"/>
+<g clip-path="url(#pqIn)">
+ <rect x="150" y="60" width="110" height="100" fill="url(#pqSky)"/>
+ <circle class="x-glow" cx="226" cy="98" r="15" fill="#fff4cf" opacity=".75"/>
+ <path fill="#0a2a52" d="M205 132 C214 123 232 121 255 127 L255 145 L205 145 Z"/>
+ <rect x="226" y="101" width="7" height="25" fill="#0a2a52"/><path d="M225 101 h9 l-1.5 -6 h-6 Z" fill="#0a2a52"/><rect x="227.5" y="92" width="4" height="3" fill="#0a2a52"/>
+ <circle class="x-light" cx="229.5" cy="98" r="3" fill="#fff6b0"/>
+ <path class="x-beam" d="M229.5 98 L266 88 L266 108 Z" fill="#fff6b0" opacity=".35"/>
+ <path d="M243 127 q1 -10 3 -16" stroke="#0a2a52" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <path fill="#0a2a52" d="M246 111 q-6 -3 -11 1 q6 0 11 -1 q4 -5 11 -4 q-6 1 -11 4 q7 2 9 8 q-5 -5 -9 -8 Z"/>
+ <g class="x-w1"><path fill="url(#pqSea)" d="M110 140 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V172 H110 Z"/></g>
+ <g class="x-w2"><path fill="#ffffff" opacity=".9" d="M110 150 q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 v3 q-15 -6 -30 0 t-30 0 t-30 0 t-30 0 t-30 0 t-30 0 Z"/></g>
+</g>
+<circle class="x-ring" cx="205" cy="110" r="55" fill="none" stroke="url(#pqRing)" stroke-width="16"/>
+<path class="x-island" fill="#ffffff" stroke="#0a2a52" stroke-width="1.2" stroke-opacity=".25" d="M161 55 C168 52 176 54 184 52 C192 50 199 49 205 53 C209 56 207 61 203 63 C199 66 200 71 197 75 C194 79 195 85 193 90 C191 96 192 102 188 108 C185 113 186 120 183 126 C181 132 180 138 177 143 C175 137 176 130 174 124 C172 117 171 110 169 104 C167 97 168 90 166 84 C164 78 162 72 162 66 C162 61 159 58 161 55 Z"/>
+<path class="x-tail" fill="url(#pqRing)" d="M150 152 C186 178 232 178 270 152 C256 178 226 192 196 190 C176 189 158 174 150 152 Z"/></svg>
