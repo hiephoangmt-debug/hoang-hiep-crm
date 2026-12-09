@@ -137,12 +137,67 @@ add_action('rest_api_init', function () {
     ]);
 });
 
+/** Without an AI key: answer by pointing to the site's own articles that best match the question. */
+function pqt_chat_fold($t)
+{
+    $t = mb_strtolower(remove_accents((string) $t));
+    $t = str_replace(['đ'], ['d'], $t);
+    return preg_split('/[^\p{L}\p{N}]+/u', $t, -1, PREG_SPLIT_NO_EMPTY);
+}
+
+function pqt_chat_offline(WP_REST_Request $r)
+{
+    $lang = pqt_chat_lang($r->get_param('lang'));
+    $msgs = (array) $r->get_param('messages');
+    $last = '';
+    foreach (array_reverse($msgs) as $m) {
+        if (($m['role'] ?? '') === 'user') { $last = (string) ($m['content'] ?? ''); break; }
+    }
+    $stop = array_flip(['phu', 'quoc', 'the', 'and', 'for', 'what', 'how', 'where', 'nen', 'nao', 'gi', 'khong', 'co', 'la', 'cua', 'va', 'o', 'di', 'toi', 'minh', 'ban', 'cho', 'voi', 'nhung', 'cac', 'mot', 'is', 'in', 'to', 'of', 'a', 'i', 'my', 'do']);
+    $q = array_values(array_filter(pqt_chat_fold($last), function ($w) use ($stop) { return !isset($stop[$w]) && mb_strlen($w) > 1; }));
+    $hits = [];
+    if ($q) {
+        $args = ['post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => 200, 'no_found_rows' => true];
+        if (function_exists('pll_languages_list')) $args['lang'] = $lang;
+        foreach (get_posts($args) as $p) {
+            $title = pqt_chat_fold(get_the_title($p));
+            $body = pqt_chat_fold(get_the_excerpt($p));
+            $score = 0;
+            foreach ($q as $w) {
+                if (in_array($w, $title, true)) $score += 3;
+                if (in_array($w, $body, true)) $score += 1;
+            }
+            if ($score > 0) $hits[] = [$score, get_the_title($p), get_permalink($p)];
+        }
+        usort($hits, function ($a, $b) { return $b[0] <=> $a[0]; });
+        $hits = array_slice($hits, 0, 3);
+    }
+    $t = [
+        'vi' => ['Mình gợi ý mấy bài trên trang có thể giúp bạn:', 'Mình chưa tìm thấy bài phù hợp. Bạn thử hỏi ngắn hơn (ví dụ: "Bãi Sao", "ăn hải sản", "lịch trình 3 ngày") nhé.', 'Cần hỏi phòng, tour hay giá cụ thể, bạn nhắn Zalo/WhatsApp 0904 567 009 để được trả lời nhanh.'],
+        'en' => ['These articles on our site should help:', 'I could not find a matching article. Try a shorter question, e.g. "Sao Beach", "seafood" or "3-day itinerary".', 'For rooms, tours or exact prices, message us on WhatsApp/Zalo +84 904 567 009 for a quick reply.'],
+        'ko' => ['도움이 될 만한 글을 찾았어요:', '맞는 글을 찾지 못했어요. "사오비치", "해산물", "3일 일정"처럼 짧게 물어봐 주세요.', '객실·투어·가격 문의는 WhatsApp/Zalo +84 904 567 009 로 연락 주세요.'],
+        'ru' => ['Эти статьи на нашем сайте помогут:', 'Не нашёл подходящей статьи. Спросите короче, например «Бай Сао», «морепродукты», «маршрут на 3 дня».', 'По номерам, турам и ценам пишите в WhatsApp/Zalo +84 904 567 009.'],
+        'zh' => ['以下站内文章可能对您有帮助：', '暂未找到相关文章，请换个简短的问法，例如“星沙滩”“海鲜”“三日行程”。', '咨询房间、行程或价格，请通过 WhatsApp/Zalo +84 904 567 009 联系我们。'],
+    ][$lang];
+    if ($hits) {
+        $lines = [$t[0]];
+        foreach ($hits as $h) $lines[] = '• [' . str_replace(['[', ']'], ['(', ')'], $h[1]) . '](' . $h[2] . ')';
+        $reply = implode("\n", $lines) . "\n\n" . $t[2];
+    } else {
+        $reply = $t[1] . "\n\n" . $t[2];
+    }
+    return new WP_REST_Response(['ok' => true, 'reply' => $reply, 'mode' => 'search'], 200);
+}
+
 function pqt_chat_handle(WP_REST_Request $r)
 {
     $c = pqt_chat_cfg();
     $key = (string) get_option('pqt_ai_key', '');
-    if ($c['enabled'] !== '1' || $key === '') {
+    if ($c['enabled'] !== '1') {
         return new WP_REST_Response(['ok' => false, 'error' => 'offline'], 200);
+    }
+    if ($key === '') {
+        return pqt_chat_offline($r);
     }
     $ip = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . wp_salt());
     $hk = 'pqt_chat_h_' . substr($ip, 0, 20);
@@ -283,14 +338,15 @@ add_action('wp_footer', function () {
       KEY='pqc_'+C.lang,hist=[];
   try{hist=JSON.parse(sessionStorage.getItem(KEY)||'[]')}catch(e){}
   function esc(t){return t.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-  function link(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https?:\/\/[^\s<)]+[^\s<).,!?;:])/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')}
+  function link(t){var k=[];t=esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,function(_,a,u){k.push('<a href="'+u+'" target="_blank" rel="noopener">'+a+'</a>');return '\u0001'+(k.length-1)+'\u0001'});
+    t=t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https?:\/\/[^\s<)]+[^\s<).,!?;:])/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+    return t.replace(/\u0001(\d+)\u0001/g,function(_,i){return k[+i]})}
   function add(role,text,cls){var d=document.createElement('div');d.className='pqc__m pqc__m--'+(role==='user'?'u':'a')+(cls?' '+cls:'');d.innerHTML=link(text);log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
   function save(){try{sessionStorage.setItem(KEY,JSON.stringify(hist.slice(-20)))}catch(e){}}
   function contact(msg){add('assistant',msg+'\nZalo: '+C.zalo+'\nWhatsApp: '+C.wa)}
   function render(){log.innerHTML='';add('assistant',C.s.hi);hist.forEach(function(m){add(m.role,m.content)});
-    quick.innerHTML='';if(!hist.length&&C.ai){C.s.q.forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=function(){send(q)};quick.appendChild(b)})}
-    if(!C.ai){form.style.display='none'}}
-  function open(v){root.dataset.open=v?'1':'0';panel.hidden=!v;fab.setAttribute('aria-expanded',v?'true':'false');if(v){render();if(C.ai)input.focus()}}
+    quick.innerHTML='';if(!hist.length){C.s.q.forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=function(){send(q)};quick.appendChild(b)})}}
+  function open(v){root.dataset.open=v?'1':'0';panel.hidden=!v;fab.setAttribute('aria-expanded',v?'true':'false');if(v){render();input.focus()}}
   function send(text){text=(text||'').trim();if(!text||busy)return;busy=true;quick.innerHTML='';
     hist.push({role:'user',content:text});add('user',text);save();input.value='';
     var t=add('assistant','…','pqc__m--typing');
