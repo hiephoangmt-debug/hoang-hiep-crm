@@ -1227,3 +1227,4 @@ html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-nu
 .article-hero .wm-badge { display: none; }
 .prose .wm-badge { width: 132px; }
 @media (max-width: 720px) { .wm-badge { width: 96px; right: 10px; bottom: 10px; } }
+.tile .wm-badge, .area .wm-badge, .area__img .wm-badge, .card--lead .card__img .wm-badge { top: 12px; bottom: auto; }

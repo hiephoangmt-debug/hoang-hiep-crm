@@ -282,7 +282,8 @@
     var w = img.getAttribute('width'); if (w && +w < 160) return;
     img.dataset.wm = '1';
     var host = img.parentElement;
-    if (host.tagName === 'FIGURE' || host.tagName === 'A' || host.tagName === 'P') {
+    var abs = getComputedStyle(img).position === 'absolute' || getComputedStyle(img).position === 'fixed';
+    if (!abs && (host.tagName === 'FIGURE' || host.tagName === 'P' || (host.tagName === 'A' && host.children.length > 1))) {
       var wrap = document.createElement('span'); wrap.className = 'wm-wrap';
       img.parentNode.insertBefore(wrap, img); wrap.appendChild(img); host = wrap;
     } else if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
