@@ -267,3 +267,9 @@
     if (/^\s*(Nguồn|Sources?|출처|Источник|Источники|来源)\s*[:：]/i.test(p.textContent)) p.classList.add('is-src');
   });
 })();
+
+/* Keep the active category tab in view */
+(function () {
+  var a = document.querySelector('.filter a[aria-current]');
+  if (a && a.parentNode.scrollWidth > a.parentNode.clientWidth) a.parentNode.scrollLeft = Math.max(0, a.offsetLeft - 16);
+})();
