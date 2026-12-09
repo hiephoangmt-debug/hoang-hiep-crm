@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
- * Description: Tông màu theo hiephoangmt.com (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.19.1
+ * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
+ * * Version: 3.20.0
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -764,8 +764,30 @@ function dst_t($key)
     return $set[$key];
 }
 
-// [ds_lien_he] – hộp liên hệ Vân Trần
+// [ds_lien_he] – banner gọn "Đặt vé máy bay" (thay hộp liên hệ lớn)
 add_shortcode('ds_lien_he', function () {
+    $phone = '0909669325';
+    $intl = '84909669325';
+    $l = dst_lang();
+    $tx = [
+        'vi' => ['Đặt vé máy bay giá tốt', 'Nội địa & quốc tế · báo giá nhanh 7:00–22:00', 'Xem giá vé'],
+        'ko' => ['항공권 예약 문의', '국내선·국제선 · 빠른 견적 7:00–22:00', '항공권 보기'],
+        'en' => ['Book your flights with us', 'Domestic & international · quick quotes 7:00–22:00', 'See fares'],
+    ];
+    $s = isset($tx[$l]) ? $tx[$l] : $tx['en'];
+    $home = function_exists('pll_home_url') ? pll_home_url($l) : home_url('/');
+    $fl = trailingslashit($home) . 'flights/';
+    return '<aside class="ds-flybar" translate="no">'
+        . '<a class="ds-flybar__main" href="' . esc_url($fl) . '"><span class="ds-flybar__ic" aria-hidden="true">✈️</span>'
+        . '<span class="ds-flybar__tx"><strong>' . esc_html($s[0]) . '</strong><small>' . esc_html($s[1]) . '</small></span></a>'
+        . '<span class="ds-flybar__btns">'
+        . '<a class="ds-flybar__b ds-flybar__b--z" href="https://zalo.me/' . $phone . '" target="_blank" rel="noopener">Zalo</a>'
+        . '<a class="ds-flybar__b ds-flybar__b--w" href="https://wa.me/' . $intl . '" target="_blank" rel="noopener">WhatsApp</a>'
+        . '</span></aside>';
+});
+
+// Hộp liên hệ lớn cũ (giữ lại, không dùng trong bài): [ds_lien_he_lon]
+add_shortcode('ds_lien_he_lon', function () {
     $phone = '0909669325';
     $intl = '84909669325';
     $avatar = (string) get_option('dst_contact_avatar', '');
@@ -816,6 +838,17 @@ add_shortcode('ds_tin_moi', function ($atts) {
 add_action('wp_head', function () {
     ?>
 <style id="dst-blocks-css">
+.ds-flybar { display: flex; align-items: center; gap: 12px; margin: 1.6em 0; padding: 12px 14px; border-radius: 12px; background: var(--sea); font-family: var(--sans); text-align: left; }
+.ds-flybar a { text-decoration: none !important; }
+.ds-flybar__main { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; color: #fff !important; }
+.ds-flybar__ic { font-size: 26px; line-height: 1; flex: none; }
+.ds-flybar__tx { display: flex; flex-direction: column; min-width: 0; }
+.ds-flybar__tx strong { font-size: 16px; line-height: 1.3; color: #fff; }
+.ds-flybar__tx small { font-size: 12.5px; line-height: 1.4; color: #c9d6e6; }
+.ds-flybar__btns { display: flex; gap: 8px; flex: none; }
+.ds-flybar__b { padding: 9px 13px; border-radius: 8px; font: 600 13.5px/1 var(--sans); color: #fff !important; }
+.ds-flybar__b--z { background: #0068ff; } .ds-flybar__b--w { background: #25d366; }
+@media (max-width: 520px) { .ds-flybar { flex-wrap: wrap; } .ds-flybar__btns { width: 100%; } .ds-flybar__b { flex: 1; text-align: center; } }
 .ds-contact { margin: 1.8em 0; padding: 20px 22px; border-radius: 12px; background: var(--sea); color: #fff; font-family: var(--sans); }
 .ds-contact__who { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
 .ds-contact__who strong { font-size: 18px; color: #fff; }
@@ -2963,10 +2996,13 @@ add_action('phpmailer_init', function ($m) {
     $m->AltBody = $txt;
 }, 20);
 
-// ===== 55. Thư đặt phòng: gửi về hộp thư booking@danangstay.com.vn, đồng thời CC hiephoangmt@gmail.com =====
+// ===== 55. Thư đặt phòng: gửi về hộp thư booking@danangstay.com.vn, đồng thời CC email quản trị
+// (tùy chọn dst_booking_cc nếu có, nếu không thì email quản trị trong Cài đặt → Tổng quan) =====
 add_filter('wp_mail', function ($a) {
     if (strpos((string) $a['subject'], 'Yêu cầu đặt phòng mới') !== 0) { return $a; }
-    $main = 'booking@danangstay.com.vn'; $cc = 'hiephoangmt@gmail.com';
+    $main = 'booking@danangstay.com.vn';
+    $cc = strtolower(trim((string) (get_option('dst_booking_cc') ?: get_option('admin_email'))));
+    if ($cc === '' || $cc === $main) { $a['to'] = [$main]; return $a; }
     $to = is_array($a['to']) ? $a['to'] : array_map('trim', explode(',', (string) $a['to']));
     $to = array_values(array_unique(array_filter(array_merge([$main], array_diff(array_map('strtolower', $to), [$cc])))));
     $a['to'] = $to;
