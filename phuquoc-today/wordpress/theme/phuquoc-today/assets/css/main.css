@@ -1123,3 +1123,15 @@ body.has-hero:not(.menu-open) .site-header:not(.is-solid) .lg--white { display: 
 /* v1.1.7: lining figures everywhere (no up-and-down old-style digits) */
 html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
 .now__item b { font-family: var(--sans); font-weight: 600; font-size: 20px; letter-spacing: .01em; font-variant-numeric: lining-nums tabular-nums; }
+
+/* v1.1.9: lead story without phantom grid rows; compact 2-column footer on phones */
+@media (max-width: 960px) {
+  .journal .card--lead { display: flex; flex-direction: column; align-items: stretch; }
+  .journal .card--lead .card__img { margin-bottom: 18px; }
+}
+@media (max-width: 720px) {
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 28px 20px; padding-bottom: 36px; }
+  .footer-top > div:first-child { grid-column: 1 / -1; }
+  .site-footer ul { gap: 8px; font-size: 15px; }
+  .site-footer h4 { margin-bottom: 12px; }
+}
