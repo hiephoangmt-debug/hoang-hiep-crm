@@ -30,7 +30,7 @@ function ds_meta_description()
 
 function ds_meta_image()
 {
-    return ds_img_url(is_singular('post') ? ds_post_image_key() : 'hero', 1600);
+    return ds_img_url(is_singular('post') ? ds_post_image_key() : 'hero', 1280);
 }
 
 add_filter('pre_get_document_title', function ($title) {
@@ -63,7 +63,18 @@ add_action('wp_head', function () {
     if (!is_wp_error($url)) {
         echo '<meta property="og:url" content="' . esc_url($url) . '">' . "\n";
     }
-    echo '<meta property="og:image" content="' . esc_url(ds_meta_image()) . '">' . "\n";
+    $ogi = ds_meta_image();
+    echo '<meta property="og:image" content="' . esc_url($ogi) . '">' . "\n";
+    echo '<meta property="og:image:secure_url" content="' . esc_url($ogi) . '">' . "\n";
+    echo '<meta property="og:image:type" content="image/jpeg">' . "\n";
+    $up = wp_upload_dir(null, false);
+    $ogp = strpos($ogi, $up['baseurl']) === 0 ? $up['basedir'] . substr(strtok($ogi, '?'), strlen($up['baseurl'])) : '';
+    if ($ogp && file_exists($ogp) && ($dim = @getimagesize($ogp))) {
+        echo '<meta property="og:image:width" content="' . (int) $dim[0] . '">' . "\n";
+        echo '<meta property="og:image:height" content="' . (int) $dim[1] . '">' . "\n";
+    }
+    echo '<meta property="og:image:alt" content="' . esc_attr($title) . '">' . "\n";
+    echo '<meta name="twitter:image" content="' . esc_url($ogi) . '">' . "\n";
     echo '<meta property="og:locale" content="' . esc_attr($locale) . '">' . "\n";
     echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
     if ($route) {
