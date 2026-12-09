@@ -182,9 +182,9 @@ function pqt_chat_offline(WP_REST_Request $r)
     if ($hits) {
         $lines = [$t[0]];
         foreach ($hits as $h) $lines[] = '• [' . str_replace(['[', ']'], ['(', ')'], $h[1]) . '](' . $h[2] . ')';
-        $reply = implode("\n", $lines) . "\n\n" . $t[2];
+        $reply = implode("\n", $lines);
     } else {
-        $reply = $t[1] . "\n\n" . $t[2];
+        $reply = $t[1];
     }
     return new WP_REST_Response(['ok' => true, 'reply' => $reply, 'mode' => 'search'], 200);
 }
@@ -303,7 +303,6 @@ add_action('wp_footer', function () {
     <div class="pqc__log" aria-live="polite"></div>
     <div class="pqc__quick"></div>
     <form class="pqc__form"><input type="text" maxlength="800" placeholder="<?php echo esc_attr($s['ph']); ?>" aria-label="<?php echo esc_attr($s['ph']); ?>"><button type="submit"><?php echo esc_html($s['send']); ?></button></form>
-    <footer class="pqc__foot"><a href="<?php echo esc_url($cfg['zalo']); ?>" target="_blank" rel="noopener">Zalo</a><a href="<?php echo esc_url($cfg['wa']); ?>" target="_blank" rel="noopener">WhatsApp</a><span><?php echo esc_html($cfg['phone']); ?></span></footer>
   </section>
 </div>
 <style>
