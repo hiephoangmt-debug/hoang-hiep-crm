@@ -196,11 +196,11 @@ function ds_place_map_section()
 function ds_pj_ui($lang)
 {
     $t = [
-        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án', 'Dự án bất động sản', 'Dự án hạ tầng', 'Đường chính'],
-        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects', 'Real-estate projects', 'Infrastructure projects', 'Main roads'],
-        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트', '부동산 프로젝트', '인프라 프로젝트', '주요 도로'],
-        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов', 'Проекты недвижимости', 'Инфраструктурные проекты', 'Главные дороги'],
-        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目', '房地产项目', '基础设施项目', '主要道路'],
+        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án', 'Dự án bất động sản', 'Dự án hạ tầng', 'Đường chính', 'Hồ sơ chủ đầu tư', 'Tất cả chủ đầu tư'],
+        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects', 'Real-estate projects', 'Infrastructure projects', 'Main roads', 'Developer profile', 'All developers'],
+        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트', '부동산 프로젝트', '인프라 프로젝트', '주요 도로', '개발사 프로필', '전체 개발사'],
+        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов', 'Проекты недвижимости', 'Инфраструктурные проекты', 'Главные дороги', 'Профиль девелопера', 'Все девелоперы'],
+        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目', '房地产项目', '基础设施项目', '主要道路', '开发商简介', '全部开发商'],
     ];
     return $t[$lang] ?? $t['en'];
 }
@@ -246,6 +246,8 @@ function ds_project_map_section()
       <select id="pmapDev" class="pmap__dev"><option value=""><?php echo esc_html($ui[2]); ?> (<?php echo count($devs); ?>)</option>
         <?php foreach ($devs as $d => $n) : ?><option value="<?php echo esc_attr($d); ?>"><?php echo esc_html($d . ' · ' . $n); ?></option><?php endforeach; ?>
       </select>
+      <?php foreach ($devs as $d => $n) { $u = function_exists('ds_dev_page_url') ? ds_dev_page_url($d) : ''; if ($u) echo '<a class="pmap__devlink" data-devlink="' . esc_attr($d) . '" href="' . esc_url($u) . '" hidden>' . esc_html($ui[14]) . ' →</a>'; } // phpcs:ignore ?>
+      <?php $hub = function_exists('ds_dev_page_url') ? ds_dev_page_url('__hub__') : ''; if ($hub) : ?><a class="pmap__devlink is-hub" data-devlink="" href="<?php echo esc_url($hub); ?>"><?php echo esc_html($ui[15]); ?> →</a><?php endif; ?>
     </div>
     <?php endif; ?>
     <div class="pmap__grid">
@@ -360,6 +362,7 @@ function ds_project_map_section()
       if(el.tagName.toLowerCase()==='g'){ el.classList.toggle('is-dim',!ok); if(ok&&v){ var d=el.querySelector('.pmap__dot'); pts.push([+d.getAttribute('cx'),+d.getAttribute('cy')]); } }
       else el.style.display=ok?'':'none';
     });
+    root.querySelectorAll('[data-devlink]').forEach(function(a){ a.hidden = a.getAttribute('data-devlink')!==v; });
     pick('',false);
     if(pts.length){ var xs=pts.map(function(p){return p[0];}), ys=pts.map(function(p){return p[1];});
       var cx=(Math.min.apply(0,xs)+Math.max.apply(0,xs))/2, cy=(Math.min.apply(0,ys)+Math.max.apply(0,ys))/2;

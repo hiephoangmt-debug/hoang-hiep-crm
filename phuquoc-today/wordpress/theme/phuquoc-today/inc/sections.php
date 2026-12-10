@@ -43,6 +43,7 @@ function ds_sec_strings()
         're_map' => ['en' => 'Project map', 'ko' => '프로젝트 지도', 'zh' => '项目地图', 'ru' => 'Карта проектов', 'vi' => 'Bản đồ dự án'],
         're_market' => ['en' => 'Market & planning 2026', 'ko' => '시장·도시계획 2026', 'zh' => '2026市场与规划', 'ru' => 'Рынок и планировка 2026', 'vi' => 'Thị trường & quy hoạch 2026'],
         're_news' => ['en' => 'Real estate news', 'ko' => '부동산 뉴스', 'zh' => '房产资讯', 'ru' => 'Новости недвижимости', 'vi' => 'Tin tức bất động sản'],
+        're_dev' => ['en' => 'Developers', 'ko' => '개발사', 'zh' => '开发商', 'ru' => 'Девелоперы', 'vi' => 'Chủ đầu tư'],
         're_dn' => ['en' => 'Da Nang projects', 'ko' => '다낭 분양 프로젝트', 'zh' => '岘港楼盘', 'ru' => 'Проекты в Дананге', 'vi' => 'Dự án Đà Nẵng'],
         'm_realestate' => ['en' => 'Real estate', 'ko' => '부동산', 'zh' => '房地产', 'ru' => 'Недвижимость', 'vi' => 'Bất động sản'],
         'm_offers' => ['en' => 'Deals', 'ko' => '특가', 'zh' => '优惠', 'ru' => 'Акции', 'vi' => 'Ưu đãi'],
@@ -84,6 +85,19 @@ function ds_sec_t($key)
 
 /** Four top-level sections; a section with children opens a dropdown. */
 /** The real-estate overview article in the current language (falls back to the category). */
+/** Developer profile page (post meta pqt_dev) in the current language, or ''. "__hub__" = overview page. */
+function ds_dev_page_url($dev)
+{
+    static $map = null;
+    if ($map === null) {
+        $map = [];
+        $lang = function_exists('ds_lang') ? ds_lang() : 'vi';
+        $ids = get_posts(['post_type' => 'post', 'post_status' => 'publish', 'meta_key' => 'pqt_dev', 'posts_per_page' => 100, 'fields' => 'ids', 'lang' => $lang, 'no_found_rows' => true]);
+        foreach ($ids as $id) { $k = (string) get_post_meta($id, 'pqt_dev', true); if ($k !== '' && !isset($map[$k])) $map[$k] = get_permalink($id); }
+    }
+    return $map[$dev] ?? '';
+}
+
 function ds_re_overview_url()
 {
     $id = 1574;
@@ -113,11 +127,11 @@ function ds_menu()
             ['label' => ds_sec_t('m_offers'), 'url' => ds_cat_link('deals')],
         ]],
         ['label' => ds_sec_t('m_book'), 'url' => ds_cat_link('hotels'), 'on' => $k === 'hotels'],
-        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => $k === 'realestate', 'children' => [
+        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => $k === 'realestate', 'children' => array_merge([
             ['label' => ds_sec_t('re_market'), 'url' => ds_re_overview_url()],
             ['label' => ds_sec_t('re_map'), 'url' => ds_cat_link('realestate') . '#ban-do'],
             ['label' => ds_sec_t('re_news'), 'url' => ds_cat_link('realestate')],
-        ]],
+        ], ds_dev_page_url('__hub__') ? [['label' => ds_sec_t('re_dev'), 'url' => ds_dev_page_url('__hub__')]] : [])],
     ];
 }
 
