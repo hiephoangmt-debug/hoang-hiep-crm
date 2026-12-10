@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.20.4
+ * * Version: 3.21.0
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -436,6 +436,52 @@ add_action('rest_api_init', function () {
         },
     ]);
 
+    // Cập nhật giao diện danangstay-v3 từ tệp zip (field "package")
+    register_rest_route('danangstay/v1', '/theme-update', [
+        'methods' => 'POST',
+        'permission_callback' => function () {
+            return current_user_can('install_themes') && current_user_can('update_themes');
+        },
+        'callback' => function (WP_REST_Request $r) {
+            $slug = 'danangstay-v3';
+            $files = $r->get_file_params();
+            if (empty($files['package']['tmp_name']) || !is_uploaded_file($files['package']['tmp_name']) || !class_exists('ZipArchive')) {
+                return new WP_Error('no_file', 'Thiếu tệp package', ['status' => 400]);
+            }
+            $zip = new ZipArchive();
+            if ($zip->open($files['package']['tmp_name']) !== true) {
+                return new WP_Error('bad_zip', 'Tệp zip lỗi', ['status' => 400]);
+            }
+            $ok = $zip->locateName("$slug/style.css") !== false;
+            for ($i = 0; $ok && $i < $zip->numFiles; $i++) {
+                $n = $zip->getNameIndex($i);
+                $ok = strpos($n, "$slug/") === 0 && strpos($n, '..') === false;
+            }
+            $zip->close();
+            if (!$ok) {
+                return new WP_Error('wrong_package', "Chỉ nhận gói $slug", ['status' => 400]);
+            }
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+            require_once ABSPATH . 'wp-admin/includes/misc.php';
+            require_once ABSPATH . 'wp-admin/includes/theme.php';
+            require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
+            $tmp = wp_tempnam("$slug.zip");
+            if (!@copy($files['package']['tmp_name'], $tmp)) {
+                return new WP_Error('copy_failed', 'Không chép được tệp tạm', ['status' => 500]);
+            }
+            $skin = new WP_Ajax_Upgrader_Skin();
+            $res = (new Theme_Upgrader($skin))->install($tmp, ['overwrite_package' => true]);
+            @unlink($tmp);
+            if (is_wp_error($res) || !$res) {
+                return new WP_Error('install_failed', is_wp_error($res) ? $res->get_error_message() : 'Cài thất bại', ['status' => 500]);
+            }
+            if (function_exists('opcache_reset')) {
+                @opcache_reset();
+            }
+            return ['ok' => true, 'version' => wp_get_theme($slug)->get('Version')];
+        },
+    ]);
+
     // Tự cập nhật CHÍNH plugin này từ tệp zip gửi lên (field "package")
     register_rest_route('danangstay/v1', '/self-update', [
         'methods' => 'POST',
@@ -766,6 +812,15 @@ function dst_t($key)
 
 // [ds_lien_he] – banner gọn "Đặt vé máy bay" (thay hộp liên hệ lớn)
 add_shortcode('ds_lien_he', function () {
+    // Trong bài viết: chỉ thỉnh thoảng hiện (khoảng 1/3 số bài) và tối đa 1 lần mỗi trang.
+    if (is_singular('post')) {
+        static $shown = false;
+        $slug = (string) get_post_field('post_name', get_queried_object_id());
+        if ($shown || (crc32($slug) % 3) !== 0) {
+            return '';
+        }
+        $shown = true;
+    }
     $phone = '0909669325';
     $intl = '84909669325';
     $l = dst_lang();
