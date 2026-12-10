@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.8.0
+ * Version: 1.8.1
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -640,7 +640,7 @@ add_action('rest_api_init', function () {
                 $lat = (float) $r->get_param('lat'); $lon = (float) $r->get_param('lon');
                 if ($lat < 9.8 || $lat > 10.5 || $lon < 103.8 || $lon > 104.15) return new WP_Error('bad', 'Toạ độ ngoài Phú Quốc', ['status' => 400]);
                 $txt = function ($k) use ($r) { return sanitize_text_field((string) $r->get_param($k)); };
-                $p = ['key' => $key, 'lat' => $lat, 'lon' => $lon, 'developer' => $txt('developer'), 'source' => esc_url_raw((string) $r->get_param('source')), 'posts' => array_values(array_filter(array_map('intval', (array) $r->get_param('posts'))))];
+                $p = ['key' => $key, 'lat' => $lat, 'lon' => $lon, 'developer' => $txt('developer'), 'source' => esc_url_raw((string) $r->get_param('source')), 'posts' => array_values(array_filter(array_map('intval', (array) $r->get_param('posts')))), 'group' => in_array($r->get_param('group'), ['re', 'infra'], true) ? $r->get_param('group') : 're', 'approx' => (bool) $r->get_param('approx')];
                 foreach (['vi', 'en', 'ko', 'ru', 'zh'] as $l) {
                     foreach (['name', 'type', 'status', 'area'] as $f) $p[$f . '_' . $l] = $txt($f . '_' . $l);
                 }

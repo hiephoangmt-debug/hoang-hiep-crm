@@ -222,6 +222,10 @@ function ds_project_map_section()
     $infra = array_values(array_filter($projects, $is_infra));
     $re = array_values(array_filter($projects, function ($p) use ($is_infra) { return !$is_infra($p); }));
     $projects = array_merge($re, $infra);
+    $dev_of = function ($p) { $d = trim((string) ($p['developer'] ?? '')); if (preg_match('/\(([^)]+)\)/', $d, $m)) $d = trim($m[1]); return $d; };
+    $devs = [];
+    foreach ($projects as $p) { $d = $dev_of($p); if ($d !== '' && !$is_infra($p)) $devs[$d] = ($devs[$d] ?? 0) + 1; }
+    arsort($devs);
     $coast = ds_pm_coast();
     $pins_for = [];
     foreach ($projects as $p) {
@@ -237,6 +241,13 @@ function ds_project_map_section()
 <section class="section pmap pmap--pj" id="ban-do">
   <div class="wrap">
     <div class="section-head"><h2><?php echo esc_html($ui[0]); ?></h2><p><?php echo esc_html($ui[1]); ?></p></div>
+    <?php if (count($devs) > 1) : ?>
+    <div class="pmap__devbar"><label for="pmapDev"><?php echo esc_html($ui[4]); ?></label>
+      <select id="pmapDev" class="pmap__dev"><option value=""><?php echo esc_html($ui[2]); ?> (<?php echo count($devs); ?>)</option>
+        <?php foreach ($devs as $d => $n) : ?><option value="<?php echo esc_attr($d); ?>"><?php echo esc_html($d . ' · ' . $n); ?></option><?php endforeach; ?>
+      </select>
+    </div>
+    <?php endif; ?>
     <div class="pmap__grid">
       <div class="pmap__map">
         <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
@@ -245,7 +256,7 @@ function ds_project_map_section()
           <?php foreach ($projects as $i => $p) :
               [$x, $y] = ds_pm_xy($p['lat'], $p['lon']);
               $right = $x < 330; ?>
-            <g class="pmap__pin<?php echo $is_infra($p) ? ' pmap__pin--infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($f($p, 'name')); ?>">
+            <g class="pmap__pin<?php echo $is_infra($p) ? ' pmap__pin--infra' : ''; echo !empty($p['approx']) ? ' pmap__pin--approx' : ''; ?>" data-dev="<?php echo esc_attr($dev_of($p)); ?>" data-pin="<?php echo esc_attr($p['key']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($f($p, 'name')); ?>">
               <circle class="pmap__halo" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="14"/>
               <circle class="pmap__dot" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="9"/>
               <text class="pmap__num" x="<?php echo $x; ?>" y="<?php echo $y + 4; ?>" text-anchor="middle"><?php echo $i + 1; ?></text>
@@ -257,7 +268,7 @@ function ds_project_map_section()
           <div class="pmap__olist">
             <button type="button" class="pmap__ochip is-on" data-pin=""><?php echo esc_html($ui[2]); ?> · <?php echo count($projects); ?></button>
             <?php foreach ($projects as $i => $p) : ?>
-              <button type="button" class="pmap__ochip<?php echo $is_infra($p) ? ' is-infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b><span><?php echo esc_html($f($p, 'name')); ?></span></button>
+              <button type="button" class="pmap__ochip<?php echo $is_infra($p) ? ' is-infra' : ''; ?>" data-dev="<?php echo esc_attr($dev_of($p)); ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b><span><?php echo esc_html($f($p, 'name')); ?></span></button>
             <?php endforeach; ?>
           </div>
           <?php if ($infra) : ?><div class="pmap__olegend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span><span class="is-road"><i></i><?php echo esc_html($ui[13]); ?></span></div><?php endif; ?>
@@ -274,7 +285,7 @@ function ds_project_map_section()
               if (!$rows) continue; ?>
             <p class="pmap__chiphead<?php echo $grp[1] ? ' is-infra' : ''; ?>"><?php echo esc_html($grp[0]); ?> <span><?php echo count($rows); ?></span></p>
             <?php foreach ($rows as $i => $p) : ?>
-              <button type="button" class="pmap__chip<?php echo $grp[1] ? ' pmap__chip--infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b> <?php echo esc_html($f($p, 'name')); ?></button>
+              <button type="button" class="pmap__chip<?php echo $grp[1] ? ' pmap__chip--infra' : ''; ?>" data-dev="<?php echo esc_attr($dev_of($p)); ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b> <?php echo esc_html($f($p, 'name')); ?></button>
             <?php endforeach; ?>
           <?php endforeach; ?>
         </div>
@@ -341,6 +352,20 @@ function ds_project_map_section()
     if(a==='0') return setVB(B.slice());
     zoomTo(c[0],c[1], z*(a==='+'?1.6:1/1.6));
   }); });
+  var dsel=root.querySelector('.pmap__dev');
+  if(dsel) dsel.addEventListener('change',function(){
+    var v=dsel.value, pts=[];
+    root.querySelectorAll('[data-dev]').forEach(function(el){
+      var ok=!v||el.getAttribute('data-dev')===v;
+      if(el.tagName.toLowerCase()==='g'){ el.classList.toggle('is-dim',!ok); if(ok&&v){ var d=el.querySelector('.pmap__dot'); pts.push([+d.getAttribute('cx'),+d.getAttribute('cy')]); } }
+      else el.style.display=ok?'':'none';
+    });
+    pick('',false);
+    if(pts.length){ var xs=pts.map(function(p){return p[0];}), ys=pts.map(function(p){return p[1];});
+      var cx=(Math.min.apply(0,xs)+Math.max.apply(0,xs))/2, cy=(Math.min.apply(0,ys)+Math.max.apply(0,ys))/2;
+      var span=Math.max((Math.max.apply(0,xs)-Math.min.apply(0,xs))/B[2],(Math.max.apply(0,ys)-Math.min.apply(0,ys))/B[3]);
+      zoomTo(cx-(mob()?B[2]/2.2*.2:0),cy,Math.min(mob()?2.6:2.2,1/Math.max(span*1.6,.35))); }
+  });
   sizes(); window.addEventListener('resize',sizes);
 })();
 </script>
