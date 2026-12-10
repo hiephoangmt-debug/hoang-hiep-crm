@@ -1,0 +1,85 @@
+{
+ "tag": "TIẾN ĐỘ · CASAMIA BALANCA",
+ "title": "TIẾN ĐỘ CASAMIA",
+ "sub": "Mốc bàn giao theo chính sách bán hàng",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "T12/2026",
+   "bàn giao thô"
+  ],
+  [
+   "T3/2027",
+   "Park Home nội thất"
+  ],
+  [
+   "T6/2027",
+   "Forestside nội thất"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo CSBH CĐT (PA không vay) · Ảnh flycam công trường",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Mốc bàn giao",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "từ tháng 12/2026",
+     "script"
+    ]
+   ],
+   "dx": 120
+  }
+ ]
+}

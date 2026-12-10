@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Mua căn hộ xong",
+  "BAO GIỜ CÓ SỔ?",
+  "ai làm thủ tục?"
+ ],
+ "question": "50 ngày sau bàn giao",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/ss-ngay.jpg",
+ "data_title": [
+  "Thủ tục cấp sổ hồng",
+  "SUN SAPHIA"
+ ],
+ "rows": [
+  [
+   "50 ngày",
+   "CĐT nộp hồ sơ",
+   "Tính từ ngày bàn giao"
+  ],
+  [
+   "11/2028",
+   "Dự kiến bàn giao",
+   "Theo chủ đầu tư"
+  ],
+  [
+   "Người mua",
+   "Nộp lệ phí trước bạ",
+   "Theo thông báo cơ quan thuế"
+  ],
+  [
+   "HĐMB",
+   "Giữ đủ giấy tờ",
+   "Phiếu thu, biên lai 2%"
+  ],
+  [
+   "TMDV",
+   "Đất thương mại dịch vụ",
+   "Không phải chung cư nhà ở"
+  ]
+ ],
+ "note": "Nguồn: quy định hiện hành · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-venbien.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia Residence",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

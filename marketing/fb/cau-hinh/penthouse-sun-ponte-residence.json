@@ -1,0 +1,85 @@
+{
+ "tag": "SẢN PHẨM · SUN PONTE RESIDENCE",
+ "title": "PENTHOUSE SUN PONTE",
+ "sub": "7 căn tầng 25 – 26, nhìn trực diện sông Hàn",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "7 căn",
+   "trên 495 căn hộ"
+  ],
+  [
+   "7 m",
+   "chiều cao tầng"
+  ],
+  [
+   "25 – 26",
+   "tầng trên cùng tòa"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo sơ đồ chủ đầu tư · Phối cảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Penthouse",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "SUN PONTE",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "trần cao 7 m",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}
