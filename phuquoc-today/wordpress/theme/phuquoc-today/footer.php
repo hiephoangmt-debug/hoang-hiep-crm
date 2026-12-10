@@ -19,6 +19,7 @@
           <li><a href="<?php echo esc_url(ds_flights_url()); ?>"><?php echo esc_html(ds_flight_t('nav')); ?> · <?php echo esc_html(ds_pretty_phone(ds_flight_phone())); ?></a></li>
           <li><a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a></li>
           <li><a href="<?php echo esc_url(ds_cat_link('news')); ?>"><?php echo esc_html(ds_sec_t('m_news')); ?></a></li>
+          <li><a href="<?php echo esc_url(ds_cat_link('deals')); ?>"><?php echo esc_html(ds_sec_t('m_deals')); ?></a></li>
         </ul>
       </div>
       <div>

@@ -40,6 +40,7 @@ function ds_sec_strings()
         'press' => ['en' => 'From the press — updated automatically', 'ja' => '報道より（自動更新）', 'ko' => '언론 보도 (자동 업데이트)', 'zh' => '媒体报道（自动更新）', 'ru' => 'Из прессы — обновляется автоматически', 'vi' => 'Tin báo chí — tự động cập nhật', 'fr' => 'Dans la presse — mis à jour automatiquement', 'de' => 'Aus der Presse – automatisch aktualisiert'],
         'press_note' => ['en' => 'Headlines link to the original articles.', 'ja' => '見出しは元記事にリンクしています。', 'ko' => '제목을 누르면 원문 기사로 이동합니다.', 'zh' => '标题链接至原文。', 'ru' => 'Заголовки ведут на оригинальные статьи.', 'vi' => 'Bấm tiêu đề để đọc bài gốc.', 'fr' => 'Les titres renvoient aux articles d’origine.', 'de' => 'Die Überschriften führen zu den Originalartikeln.'],
 
+        'm_offers' => ['en' => 'Deals', 'ko' => '특가', 'zh' => '优惠', 'ru' => 'Акции', 'vi' => 'Ưu đãi'],
         'm_deals' => ['en' => 'Deals & offers', 'ko' => '특가·프로모션', 'zh' => '优惠活动', 'ru' => 'Акции и скидки', 'vi' => 'Ưu đãi & khuyến mại'],
         'ev_deals_h' => ['en' => 'Deals & offers on now', 'ko' => '진행 중인 특가·프로모션', 'zh' => '正在进行的优惠', 'ru' => 'Действующие акции', 'vi' => 'Ưu đãi & khuyến mại đang diễn ra'],
         'ev_deals_intro' => ['en' => 'Promotions from well-known resorts, hotels and attractions on the island, checked against official pages. Always confirm terms directly before booking.', 'ko' => '섬의 유명 리조트·호텔·관광지 프로모션을 공식 페이지 기준으로 정리했습니다. 예약 전 조건을 직접 확인하세요.', 'zh' => '岛上知名度假村、酒店和景点的优惠，均核对官方页面。预订前请直接确认条款。', 'ru' => 'Акции известных курортов, отелей и парков острова — по данным официальных сайтов. Перед бронированием уточняйте условия.', 'vi' => 'Chương trình khuyến mại, chính sách ưu đãi của các resort, khách sạn và khu vui chơi nổi tiếng trên đảo – đối chiếu với trang chính thức. Nên kiểm tra lại điều kiện trước khi đặt.'],
@@ -88,6 +89,7 @@ function ds_menu()
         ]],
         ['label' => ds_sec_t('m_news'), 'url' => ds_cat_link('news'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'news'],
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
+        ['label' => ds_sec_t('m_offers'), 'url' => ds_cat_link('deals'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'deals'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
         ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true) || (is_category() && ds_term_key(get_queried_object_id()) === 'hotels'), 'children' => [
             ['label' => ds_sec_t('m_hotels'), 'url' => ds_cat_link('hotels')],
