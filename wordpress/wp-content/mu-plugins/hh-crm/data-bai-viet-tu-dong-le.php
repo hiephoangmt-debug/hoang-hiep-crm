@@ -4797,6 +4797,7 @@ HTML
 	/* ---------------- 10/12 14:30 – So sánh căn hộ ven biển Võ Nguyên Giáp ---------------- */
 	$posts[] = array(
 		'slug'     => 'can-ho-ven-bien-vo-nguyen-giap',
+		'rev'      => 2, // 10/12: thêm sơ đồ vị trí.
 		'title'    => 'Căn hộ ven biển Võ Nguyên Giáp 2026: so sánh 7 dự án mặt biển Mỹ Khê – pháp lý, giá từ, giá thuê',
 		'excerpt'  => 'Căn hộ ven biển Võ Nguyên Giáp cuối 2026: so sánh 7 dự án dọc biển Mỹ Khê – Newtown Diamond, Sun Saphia Residence, Nobu, À La Carte, Times Square, Soleil Ánh Dương, Altara Suites – theo pháp lý, loại hình, giá từ và giá thuê tham khảo.',
 		'keyword'  => 'căn hộ ven biển Võ Nguyên Giáp',
@@ -4810,6 +4811,7 @@ HTML
 		'content'  => <<<HTML
 <p><strong>Căn hộ ven biển Võ Nguyên Giáp</strong> là nhóm sản phẩm được hỏi nhiều nhất ở Đà Nẵng cuối năm 2026: các tòa tháp nằm ngay trục đường biển Võ Nguyên Giáp, nhìn thẳng ra biển Mỹ Khê. Hiệp tổng hợp 7 dự án đang có hàng dọc tuyến này, từ phía Nam (Newtown Diamond) lên phía Bắc (Altara Suites), so theo bốn tiêu chí khách hay hỏi: pháp lý, loại hình, giá từ và giá thuê tham khảo.</p>
 <!--hh-featured-->
+<!--hh-img:img/da-nang/so-do-can-ho-ven-bien-vo-nguyen-giap.jpg|Sơ đồ vị trí 7 dự án căn hộ ven biển Võ Nguyên Giáp, từ Newtown Diamond đến Altara Suites (sơ đồ minh hoạ Hoàng Hiệp, không theo tỷ lệ)-->
 <h2>Bảng so sánh căn hộ ven biển Võ Nguyên Giáp</h2>
 <table>
 <thead><tr><th>Dự án</th><th>Pháp lý</th><th>Loại hình</th><th>Giá từ (tham khảo)</th><th>Giá thuê tham khảo</th></tr></thead>
