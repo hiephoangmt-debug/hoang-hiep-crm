@@ -1054,3 +1054,50 @@ body.menu-open .nav__parent svg { display: none; }
   .callbar svg { width: 18px; height: 18px; }
   body:has(.callbar) .site-footer { padding-bottom: 64px; }
 }
+/* Real-estate project map */
+.repm{background:#f4f7fb}
+.repm__head{max-width:760px;margin-bottom:22px}
+.repm__head h2{margin:6px 0 8px}
+.repm__head p{color:var(--ink-2,#41557a);margin:0}
+.repm__grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.repm__map{height:560px;border-radius:16px;overflow:hidden;background:#dfe8f2;box-shadow:0 14px 34px -26px rgba(11,36,71,.6);z-index:0}
+.repm__panel{min-width:0}
+.repm__card{display:none;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px -26px rgba(11,36,71,.6)}
+.repm__card.is-on{display:block;animation:repmIn .35s ease}
+@keyframes repmIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.repm__img{display:block;aspect-ratio:16/9;overflow:hidden;background:#e7edf5}
+.repm__img img{width:100%;height:100%;object-fit:cover;display:block}
+.repm__body{padding:18px 20px 20px}
+.repm__badge{display:inline-block;background:#e9f7ef;color:#137a3e;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;margin-bottom:10px}
+.repm__body h3{display:flex;gap:10px;align-items:center;margin:0 0 8px;font-size:22px;color:#0b2447}
+.repm__no{flex:0 0 28px;height:28px;border-radius:50%;background:#e8590c;color:#fff;font:700 13px/28px var(--sans,sans-serif);text-align:center}
+.repm__sub{color:#41557a;font-size:15px;line-height:1.55;margin:0 0 14px}
+.repm__chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.repm__chip{background:#f4f7fb;border-radius:10px;padding:9px 11px;min-width:0}
+.repm__chip b{display:block;color:#e8590c;font-size:16px;font-variant-numeric:lining-nums}
+.repm__chip span{display:block;color:#5b6b85;font-size:12.5px;overflow-wrap:anywhere}
+.repm__acts{display:flex;flex-wrap:wrap;gap:8px}
+.repm__btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;background:#0b2447;color:#fff!important;font-weight:600;font-size:14px;text-decoration:none!important}
+.repm__btn--ghost{background:#fff;color:#0b2447!important;border:1px solid #cfd9e6}
+.repm__alltitle{margin:28px 0 12px;font-size:18px}
+.repm__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.repm__list button{width:100%;display:flex;gap:8px;align-items:center;text-align:left;background:#fff;border:1px solid #dbe3ee;border-radius:10px;padding:8px 10px;font:inherit;font-size:14px;color:#0b2447;cursor:pointer}
+.repm__list button span{flex:0 0 22px;height:22px;border-radius:50%;background:#0b2447;color:#fff;font-size:11.5px;line-height:22px;text-align:center}
+.repm__list button.is-on{border-color:#e8590c;box-shadow:0 0 0 1px #e8590c}
+.repm__list button.is-on span{background:#e8590c}
+.repm__src{margin:14px 0 0;color:#7a879c;font-size:12.5px}
+.repm__pin{background:none;border:0}
+.repm__pin span{display:block;width:30px;height:30px;border-radius:50%;background:#0b2447;color:#fff;border:2px solid #fff;font:700 12.5px/26px sans-serif;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.35);transition:transform .2s}
+.repm__pin.is-on{z-index:1000!important}
+.repm__pin.is-on span{background:#e8590c;transform:scale(1.25)}
+@media (max-width:860px){.repm__grid{grid-template-columns:minmax(0,1fr)}.repm__map{height:380px}.repm__body h3{font-size:19px}}
+.repm p,.repm h3,.repm li,.repm button{text-align:left!important;hyphens:none}
+.repm__list button span,.repm__no{flex-shrink:0!important;min-width:22px;padding:0!important}
+.repm__no{min-width:28px}
+@media (max-width:860px){.repm__sub{font-size:14.5px}.repm__chip b{font-size:15px}.repm__acts .repm__btn{flex:1 1 auto;justify-content:center}}
+.repm__areas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px;padding-bottom:2px}
+.repm__areas::-webkit-scrollbar{display:none}
+.repm__areas button{flex:0 0 auto;border:1px solid #cfd9e6;background:#fff;border-radius:999px;padding:9px 16px;font:600 14px/1 var(--sans,sans-serif);color:#0b2447;cursor:pointer;white-space:nowrap}
+.repm__areas button.is-on{background:#0b2447;border-color:#0b2447;color:#fff}
+.repm__list li[hidden]{display:none}
+.repm__empty{margin:6px 0 0;color:#5b6b85}
