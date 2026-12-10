@@ -205,7 +205,7 @@ function ds_project_map_section()
         return '<a class="pmap__item" href="' . esc_url(get_permalink($post)) . '"><span class="pmap__thumb">' . ds_img(ds_post_image_key($post->ID), get_the_title($post), '120px') . '</span><span class="pmap__it"><b>' . esc_html(get_the_title($post)) . '</b><small>' . (int) ds_reading_time($post->post_content) . ' ' . esc_html($ui[9]) . '</small></span></a>';
     };
     ob_start(); ?>
-<section class="section pmap pmap--pj" id="pmap">
+<section class="section pmap pmap--pj" id="ban-do">
   <div class="wrap">
     <div class="section-head"><h2><?php echo esc_html($ui[0]); ?></h2><p><?php echo esc_html($ui[1]); ?></p></div>
     <div class="pmap__grid">
@@ -254,7 +254,7 @@ function ds_project_map_section()
 </section>
 <script>
 (function(){
-  var root=document.getElementById('pmap'); if(!root) return;
+  var root=document.getElementById('ban-do'); if(!root) return;
   var ctrls=root.querySelectorAll('[data-pin]');
   function pick(k, scroll){
     ctrls.forEach(function(c){ c.classList.toggle('is-on', c.getAttribute('data-pin')===k); });

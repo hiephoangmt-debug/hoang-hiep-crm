@@ -10,16 +10,10 @@
       <div>
         <h4><?php echo esc_html(ds_text('footer_explore')); ?></h4>
         <ul>
-          <li><a href="<?php echo esc_url(ds_cat_link('culture')); ?>"><?php echo esc_html(ds_text('nav_culture')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_cat_link('food')); ?>"><?php echo esc_html(ds_text('nav_food')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_cat_link('places')); ?>"><?php echo esc_html(ds_text('nav_places')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_cat_link('plan')); ?>"><?php echo esc_html(ds_text('nav_plan')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_article_link('wheretostay')); ?>"><?php echo esc_html(ds_text('areas_kicker')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_stays_url()); ?>"><?php echo esc_html(ds_stay_t('nav')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_flights_url()); ?>"><?php echo esc_html(ds_flight_t('nav')); ?> · <?php echo esc_html(ds_pretty_phone(ds_flight_phone())); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a></li>
+          <li><a href="<?php echo esc_url(ds_route_url('discover')); ?>"><?php echo esc_html(ds_sec_t('m_dn')); ?></a></li>
           <li><a href="<?php echo esc_url(ds_cat_link('news')); ?>"><?php echo esc_html(ds_sec_t('m_news')); ?></a></li>
-          <li><a href="<?php echo esc_url(ds_cat_link('deals')); ?>"><?php echo esc_html(ds_sec_t('m_deals')); ?></a></li>
+          <li><a href="<?php echo esc_url(ds_cat_link('hotels')); ?>"><?php echo esc_html(ds_sec_t('m_book')); ?></a></li>
+          <li><a href="<?php echo esc_url(ds_flights_url()); ?>"><?php echo esc_html(ds_flight_t('nav')); ?></a></li>
           <li><a href="<?php echo esc_url(ds_cat_link('realestate')); ?>"><?php echo esc_html(ds_sec_t('m_realestate')); ?></a></li>
         </ul>
       </div>

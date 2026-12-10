@@ -40,6 +40,10 @@ function ds_sec_strings()
         'press' => ['en' => 'From the press — updated automatically', 'ja' => '報道より（自動更新）', 'ko' => '언론 보도 (자동 업데이트)', 'zh' => '媒体报道（自动更新）', 'ru' => 'Из прессы — обновляется автоматически', 'vi' => 'Tin báo chí — tự động cập nhật', 'fr' => 'Dans la presse — mis à jour automatiquement', 'de' => 'Aus der Presse – automatisch aktualisiert'],
         'press_note' => ['en' => 'Headlines link to the original articles.', 'ja' => '見出しは元記事にリンクしています。', 'ko' => '제목을 누르면 원문 기사로 이동합니다.', 'zh' => '标题链接至原文。', 'ru' => 'Заголовки ведут на оригинальные статьи.', 'vi' => 'Bấm tiêu đề để đọc bài gốc.', 'fr' => 'Les titres renvoient aux articles d’origine.', 'de' => 'Die Überschriften führen zu den Originalartikeln.'],
 
+        're_map' => ['en' => 'Project map', 'ko' => '프로젝트 지도', 'zh' => '项目地图', 'ru' => 'Карта проектов', 'vi' => 'Bản đồ dự án'],
+        're_market' => ['en' => 'Market & planning 2026', 'ko' => '시장·도시계획 2026', 'zh' => '2026市场与规划', 'ru' => 'Рынок и планировка 2026', 'vi' => 'Thị trường & quy hoạch 2026'],
+        're_news' => ['en' => 'Real estate news', 'ko' => '부동산 뉴스', 'zh' => '房产资讯', 'ru' => 'Новости недвижимости', 'vi' => 'Tin tức bất động sản'],
+        're_dn' => ['en' => 'Da Nang projects', 'ko' => '다낭 분양 프로젝트', 'zh' => '岘港楼盘', 'ru' => 'Проекты в Дананге', 'vi' => 'Dự án Đà Nẵng'],
         'm_realestate' => ['en' => 'Real estate', 'ko' => '부동산', 'zh' => '房地产', 'ru' => 'Недвижимость', 'vi' => 'Bất động sản'],
         'm_offers' => ['en' => 'Deals', 'ko' => '특가', 'zh' => '优惠', 'ru' => 'Акции', 'vi' => 'Ưu đãi'],
         'm_deals' => ['en' => 'Deals & offers', 'ko' => '특가·프로모션', 'zh' => '优惠活动', 'ru' => 'Акции и скидки', 'vi' => 'Ưu đãi & khuyến mại'],
@@ -79,6 +83,19 @@ function ds_sec_t($key)
 /* ------------------------------------------------------------------ */
 
 /** Four top-level sections; a section with children opens a dropdown. */
+/** The real-estate overview article in the current language (falls back to the category). */
+function ds_re_overview_url()
+{
+    $id = 1574;
+    if (function_exists('pll_get_post')) {
+        $t = pll_get_post($id, ds_lang());
+        if ($t) {
+            $id = $t;
+        }
+    }
+    return get_post_status($id) === 'publish' ? get_permalink($id) : ds_cat_link('realestate');
+}
+
 function ds_menu()
 {
     $k = is_category() ? ds_term_key(get_queried_object_id()) : '';
@@ -96,7 +113,12 @@ function ds_menu()
             ['label' => ds_sec_t('m_offers'), 'url' => ds_cat_link('deals')],
         ]],
         ['label' => ds_sec_t('m_book'), 'url' => ds_cat_link('hotels'), 'on' => $k === 'hotels'],
-        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => $k === 'realestate'],
+        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => $k === 'realestate', 'children' => [
+            ['label' => ds_sec_t('re_market'), 'url' => ds_re_overview_url()],
+            ['label' => ds_sec_t('re_map'), 'url' => ds_cat_link('realestate') . '#ban-do'],
+            ['label' => ds_sec_t('re_news'), 'url' => ds_cat_link('realestate')],
+            ['label' => ds_sec_t('re_dn'), 'url' => 'https://hiephoangmt.com/' . (ds_lang() === 'vi' ? '' : (ds_lang() === 'ko' ? 'ko/' : 'en/')) . 'du-an/'],
+        ]],
     ];
 }
 
