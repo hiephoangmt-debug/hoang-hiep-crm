@@ -2330,5 +2330,90 @@ HTML
 		),
 	);
 
+
+	/* ---------------- 11/12 06:30 – Quốc lộ kết nối Đông – Tây (HĐND thông qua chủ trương 10/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'quoc-lo-dong-tay-da-nang-11251-ty',
+		'title'          => 'Quốc lộ Đông Tây Đà Nẵng: HĐND thông qua 11.251 tỷ nâng cấp QL14B, QL14G, QL40B dài hơn 150 km',
+		'excerpt'        => 'Sáng 10/12/2026, HĐND TP Đà Nẵng thông qua chủ trương đầu tư dự án cải tạo, nâng cấp các tuyến quốc lộ Đông Tây Đà Nẵng: QL14B, QL14G, QL40B dài khoảng 150 km, tổng mức đầu tư sơ bộ 11.251 tỷ đồng, thực hiện 2026 – 2032.',
+		'keyword'        => 'quốc lộ Đông Tây Đà Nẵng',
+		'keywords_extra' => array( 'Quốc lộ 14G', 'Quốc lộ 14B', 'Quốc lộ 40B', 'hạ tầng phía Tây Đà Nẵng' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-11 06:30',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Giao thông', 'HĐND', 'Quốc lộ', 'Phía Tây Đà Nẵng' ),
+		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt'      => 'Quốc lộ Đông Tây Đà Nẵng – trung tâm thành phố nhìn từ trên cao (ảnh tư liệu minh hoạ)',
+		'content'        => <<<HTML
+<p>Dự án nâng cấp <strong>quốc lộ Đông Tây Đà Nẵng</strong> chính thức có chủ trương đầu tư: sáng 10/12/2026, tại Kỳ họp thứ 7, HĐND TP Đà Nẵng thống nhất thông qua nghị quyết phê duyệt chủ trương đầu tư dự án cải tạo, nâng cấp các tuyến quốc lộ kết nối Đông – Tây, theo <a href="https://baodanang.vn/dau-tu-du-an-cai-tao-nang-cap-cac-tuyen-quoc-lo-ket-noi-dong-tay-thanh-pho-3361134.html">Báo Đà Nẵng</a>. Dự án gồm ba tuyến QL14B, QL14G và QL40B, tổng chiều dài khoảng 150 km, tổng mức đầu tư sơ bộ không quá 11.251 tỷ đồng.</p>
+<!--hh-featured-->
+<h2>Quốc lộ Đông Tây Đà Nẵng: thông tin chính</h2>
+<table>
+<tbody>
+<tr><th>Căn cứ</th><td>Tờ trình 634/TTr-UBND ngày 28/11/2026 của UBND thành phố; HĐND thông qua sáng 10/12/2026</td></tr>
+<tr><th>Nhóm dự án</th><td>Nhóm A</td></tr>
+<tr><th>Tổng chiều dài</th><td>Khoảng 150,08 km</td></tr>
+<tr><th>Tổng mức đầu tư sơ bộ</th><td>Không quá 11.251 tỷ đồng</td></tr>
+<tr><th>Nguồn vốn</th><td>Ngân sách Trung ương 6.045 tỷ đồng; ngân sách thành phố 5.206 tỷ đồng</td></tr>
+<tr><th>Bề rộng nền đường</th><td>Từ 9 m đến 34 m</td></tr>
+<tr><th>Vận tốc thiết kế</th><td>40 – 80 km/h</td></tr>
+<tr><th>Thời gian thực hiện</th><td>2026 – 2032</td></tr>
+</tbody>
+</table>
+<h2>Ba tuyến quốc lộ Đông Tây Đà Nẵng được nâng cấp</h2>
+<ul>
+<li><strong>Quốc lộ 14B</strong> – dài khoảng 41,87 km, đi qua các xã Đại Lộc, Hà Nha, Thượng Đức, Thạnh Mỹ; nối vùng đồng bằng với đường Hồ Chí Minh và QL14D lên cửa khẩu quốc tế Nam Giang.</li>
+<li><strong>Quốc lộ 14G</strong> – dài khoảng 67,6 km, qua các xã Đông Giang, Sông Kôn, Sông Vàng và Hòa Vang. Hiện tuyến chỉ có 2 làn xe, mặt cắt khoảng 7,5 m, có đoạn chỉ rộng 4 – 5 m; dự kiến xây mới 13 cây cầu.</li>
+<li><strong>Quốc lộ 40B</strong> – đoạn từ xã Trà My đến xã Nam Trà My, dài khoảng 40,61 km.</li>
+</ul>
+<!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Quốc lộ Đông Tây Đà Nẵng nối vùng núi phía Tây với trung tâm thành phố và sân bay (ảnh tư liệu minh hoạ)-->
+<h2>Bốn dự án thành phần quốc lộ Đông Tây Đà Nẵng</h2>
+<table>
+<thead><tr><th>Dự án thành phần</th><th>Vốn sơ bộ</th><th>Thời gian</th></tr></thead>
+<tbody>
+<tr><td>1. Bồi thường, hỗ trợ, tái định cư và khu tái định cư</td><td>Khoảng 2.626 tỷ đồng</td><td>2026 – 2029</td></tr>
+<tr><td>2. Đầu tư xây dựng QL14G</td><td>Khoảng 3.776 tỷ đồng</td><td>2026 – 2032</td></tr>
+<tr><td>3. Đầu tư xây dựng QL14B</td><td>Khoảng 3.206 tỷ đồng</td><td>2026 – 2032</td></tr>
+<tr><td>4. Đầu tư xây dựng QL40B</td><td>Khoảng 1.643 tỷ đồng</td><td>2026 – 2032</td></tr>
+</tbody>
+</table>
+<p>Dự án thành phần 1 do Trung tâm Phát triển quỹ đất thành phố làm chủ đầu tư; ba dự án xây dựng tuyến do Ban Quản lý dự án đầu tư xây dựng các công trình giao thông và nông nghiệp Đà Nẵng làm chủ đầu tư. Cộng bốn dự án thành phần quốc lộ Đông Tây Đà Nẵng đúng bằng 11.251 tỷ đồng.</p>
+<h2>Vì sao quốc lộ Đông Tây Đà Nẵng quan trọng?</h2>
+<p>Theo bài khảo sát của <a href="https://baodanang.vn/cho-doi-dien-mao-moi-cho-hanh-lang-ket-noi-dong-tay-3360437.html">Báo Đà Nẵng</a> ngày 4/12, sau thiên tai cuối năm 2025 thành phố đã phải chi khoảng 42,5 tỷ đồng khắc phục khẩn cấp QL40B và 5 tỷ đồng cho QL14G. Nâng cấp các tuyến này giúp rút ngắn thời gian vận chuyển từ vùng núi về sân bay quốc tế Đà Nẵng và Chu Lai, mở đường tới các điểm du lịch như Núi Thần Tài, Suối Hoa. Đây cũng là một phần của các hành lang Đông – Tây trong <a href="/quy-hoach-chung-da-nang-2050/">quy hoạch chung Đà Nẵng đến 2050</a>.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Quốc lộ Đông Tây Đà Nẵng chủ yếu đi qua vùng núi phía Tây, nên tác động trực tiếp lên giá nhà đất nội đô không lớn trong ngắn hạn. </p>
+<p>Khi quốc lộ Đông Tây Đà Nẵng hoàn thành, hưởng lợi rõ nhất là đất ở, đất dịch vụ tại các trung tâm xã dọc tuyến như Đại Lộc, Thạnh Mỹ, Hòa Vang khi đường rộng hơn và xe tải, xe du lịch lưu thông thuận tiện. Về dài hạn, hành lang Đông – Tây nối cửa khẩu Nam Giang với sân bay và biển giúp Đà Nẵng đón thêm khách đường bộ từ Lào, Thái Lan – một nguồn khách cho căn hộ du lịch ven biển. </p>
+<p>Người mua nên lưu ý quốc lộ Đông Tây Đà Nẵng mới có chủ trương đầu tư, số liệu còn sơ bộ, tiến độ kéo dài đến 2032.</p>
+<p>Cùng kỳ họp, HĐND cũng phê duyệt báo cáo nghiên cứu tiền khả thi <a href="/duong-nguyen-sinh-sac-noi-dai/">đường Nguyễn Sinh Sắc nối dài</a>. Xem thêm kế hoạch <a href="/dau-tu-cong-da-nang-2027/">đầu tư công Đà Nẵng 2027</a>.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ du lịch ven biển; hành lang Đông – Tây nối cửa khẩu Nam Giang với trung tâm và biển giúp tăng khách du lịch đường bộ, nguồn khách thuê ngắn ngày cho căn hộ ven biển.</li>
+</ul>
+<p>Hiện trên web chưa có dự án nhà ở nằm trực tiếp dọc ba tuyến quốc lộ Đông Tây Đà Nẵng; Hiệp sẽ cập nhật khi có dự án mới ở phía Tây thành phố.</p>
+<p class="src">Nguồn: Báo Đà Nẵng 10/12/2026 (HĐND thông qua chủ trương đầu tư) và 4/12/2026 (khảo sát hành lang Đông – Tây). Số liệu tổng mức đầu tư là sơ bộ.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Quốc lộ Đông Tây Đà Nẵng: 11.251 tỷ nâng cấp 150 km',
+			'desc'      => 'Quốc lộ Đông Tây Đà Nẵng: HĐND thông qua chủ trương 11.251 tỷ đồng nâng cấp QL14B, QL14G, QL40B dài khoảng 150 km, thực hiện 2026 – 2032.',
+			'points'    => array(
+				'Quốc lộ Đông Tây Đà Nẵng: HĐND thông qua chủ trương đầu tư sáng 10/12/2026',
+				'Ba tuyến QL14B (41,87 km), QL14G (67,6 km), QL40B (40,61 km), tổng khoảng 150 km',
+				'Tổng mức đầu tư sơ bộ 11.251 tỷ đồng: Trung ương 6.045 tỷ, thành phố 5.206 tỷ',
+				'Nền đường 9 – 34 m, vận tốc 40 – 80 km/h, thực hiện 2026 – 2032',
+			),
+			'faq'       => array(
+				array( 'Quốc lộ Đông Tây Đà Nẵng gồm những tuyến nào?', 'Gồm Quốc lộ 14B, Quốc lộ 14G và Quốc lộ 40B (đoạn Trà My – Nam Trà My), tổng dài khoảng 150 km.' ),
+				array( 'Tổng vốn dự án là bao nhiêu?', 'Tổng mức đầu tư sơ bộ không quá 11.251 tỷ đồng, gồm 6.045 tỷ ngân sách Trung ương và 5.206 tỷ ngân sách thành phố.' ),
+				array( 'Khi nào hoàn thành?', 'Dự án thực hiện từ năm 2026 đến năm 2032; phần bồi thường, tái định cư dự kiến 2026 – 2029.' ),
+				array( 'Quốc lộ 14G hiện rộng bao nhiêu?', 'Hiện chỉ có 2 làn xe, mặt cắt khoảng 7,5 m, có đoạn chỉ 4 – 5 m; dự án dự kiến xây mới 13 cây cầu.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/dau-tu-du-an-cai-tao-nang-cap-cac-tuyen-quoc-lo-ket-noi-dong-tay-thanh-pho-3361134.html',
+			'https://baodanang.vn/cho-doi-dien-mao-moi-cho-hanh-lang-ket-noi-dong-tay-3360437.html',
+		),
+	);
+
 	return $posts;
 }
