@@ -96,7 +96,13 @@
   "https://dantri.com.vn/bat-dong-san/suc-hut-cua-bat-dong-san-le-hoi-tai-phu-quoc-united-center-20250207121128656.htm",
   "https://cafef.vn/mgland-tro-thanh-dai-ly-phan-phoi-doc-quyen-festihome-festishop-tai-phu-quoc-united-center-188250331190351905.chn",
   "https://vnexpress.net/ra-mat-khu-nghi-duong-gan-2-600-ty-dong-tai-phu-quoc-3323999.html",
-  "https://vnexpress.net/khai-truong-khu-nghi-duong-5-sao-premier-village-tai-nam-phu-quoc-3730953.html"
+  "https://vnexpress.net/khai-truong-khu-nghi-duong-5-sao-premier-village-tai-nam-phu-quoc-3730953.html",
+  "https://vnexpress.net/bim-group-mo-ban-can-ho-nghi-duong-cao-cap-tai-phu-quoc-3572104.html",
+  "https://vietnamnet.vn/lan-dau-trao-quyen-so-huu-can-ho-nghi-duong-intercontinental-394529.html",
+  "https://dantri.com.vn/kinh-doanh/bim-group-ra-mat-khu-nghi-duong-5-sao-intercontinental-phu-quoc-long-beach-resort-20190109204854293.htm",
+  "https://vnexpress.net/mo-ban-biet-thu-nghi-duong-sonasea-villas-phu-quoc-3326126.html",
+  "https://vietnamnet.vn/dong-tho-du-an-sonasea-condotel-villas-phu-quoc-375029.html",
+  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html"
  ],
  "bai": {
   "news-fora-hot-list-2027": {
@@ -308,6 +314,20 @@
    "ko": 1794,
    "ru": 1796,
    "zh": 1798
+  },
+  "duan-intercontinental-residences-phu-quoc": {
+   "vi": 1800,
+   "en": 1802,
+   "ko": 1804,
+   "ru": 1806,
+   "zh": 1808
+  },
+  "duan-sonasea-villas-resort": {
+   "vi": 1810,
+   "en": 1812,
+   "ko": 1814,
+   "ru": 1816,
+   "zh": 1818
   }
  }
 }

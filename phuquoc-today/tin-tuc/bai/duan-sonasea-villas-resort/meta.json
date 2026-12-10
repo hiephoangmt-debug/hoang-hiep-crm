@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/mo-ban-biet-thu-nghi-duong-sonasea-villas-phu-quoc-3326126.html",
+  "https://vietnamnet.vn/dong-tho-du-an-sonasea-condotel-villas-phu-quoc-375029.html",
+  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html"
+ ],
+ "vi": {
+  "title": "Sonasea Villas & Resort Phú Quốc: tổ hợp của CEO Group ở Bãi Trường",
+  "slug": "du-an-sonasea-villas-resort-phu-quoc",
+  "excerpt": "Sonasea Villas & Resort: tổ hợp 80 ha của Tập đoàn CEO tại Bãi Trường, Phú Quốc, gồm Novotel, biệt thự Sonasea Villas, Sonasea Condotel & Villas và Sonasea Paris Villas.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sonasea Villas & Resort Phu Quoc: CEO Group complex on Long Beach",
+  "slug": "sonasea-villas-resort-phu-quoc-project",
+  "excerpt": "Sonasea Villas & Resort: CEO Group's 80-hectare complex on Long Beach, Phu Quoc, including Novotel, Sonasea Villas, Sonasea Condotel & Villas and Sonasea Paris Villas.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "소나시 빌라 & 리조트 푸꾸옥: 바이쯔엉 CEO 그룹 단지",
+  "slug": "sonasea-villas-resort-phu-quoc-project-ko",
+  "excerpt": "소나시 빌라 & 리조트: 푸꾸옥 바이쯔엉에 있는 CEO 그룹의 80ha 단지. 노보텔, 소나시 빌라, 소나시 콘도텔 & 빌라, 소나시 파리 빌라로 구성. 규모와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sonasea Villas & Resort, Фукуок: комплекс CEO Group на Лонг-Бич",
+  "slug": "sonasea-villas-resort-phu-quoc-project-ru",
+  "excerpt": "Sonasea Villas & Resort: комплекс CEO Group площадью 80 га на Лонг-Бич, Фукуок — Novotel, Sonasea Villas, Sonasea Condotel & Villas и Sonasea Paris Villas.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Sonasea Villas & Resort：CEO集团长滩综合体",
+  "slug": "sonasea-villas-resort-phu-quoc-project-zh",
+  "excerpt": "Sonasea Villas & Resort：CEO集团在富国岛长滩的80公顷综合体，包括诺富特、Sonasea Villas、Sonasea Condotel & Villas和Sonasea Paris Villas。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

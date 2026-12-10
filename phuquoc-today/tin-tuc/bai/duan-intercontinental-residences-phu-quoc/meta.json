@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/bim-group-mo-ban-can-ho-nghi-duong-cao-cap-tai-phu-quoc-3572104.html",
+  "https://vietnamnet.vn/lan-dau-trao-quyen-so-huu-can-ho-nghi-duong-intercontinental-394529.html",
+  "https://dantri.com.vn/kinh-doanh/bim-group-ra-mat-khu-nghi-duong-5-sao-intercontinental-phu-quoc-long-beach-resort-20190109204854293.htm"
+ ],
+ "vi": {
+  "title": "InterContinental Phu Quoc Long Beach Residences – Bãi Trường",
+  "slug": "du-an-intercontinental-phu-quoc-long-beach-residences",
+  "excerpt": "InterContinental Phu Quoc Long Beach Residences: 115 căn hộ nghỉ dưỡng và 5 villa của BIM Group tại Phu Quoc Marina, Bãi Trường; resort khai trương 11/1/2019.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "InterContinental Phu Quoc Long Beach Residences – Long Beach",
+  "slug": "intercontinental-phu-quoc-long-beach-residences-project",
+  "excerpt": "InterContinental Phu Quoc Long Beach Residences: BIM Group's 115 resort apartments and 5 villas at Phu Quoc Marina, Long Beach; the resort opened 11 January 2019.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "인터컨티넨탈 푸꾸옥 롱비치 레지던스 – 바이쯔엉",
+  "slug": "intercontinental-phu-quoc-long-beach-residences-project-ko",
+  "excerpt": "인터컨티넨탈 푸꾸옥 롱비치 레지던스: 바이쯔엉 푸꾸옥 마리나에 있는 BIM 그룹의 리조트 아파트 115채와 빌라 5채. 리조트는 2019년 1월 11일 개장.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "InterContinental Phu Quoc Long Beach Residences — Лонг-Бич",
+  "slug": "intercontinental-phu-quoc-long-beach-residences-project-ru",
+  "excerpt": "InterContinental Phu Quoc Long Beach Residences: 115 курортных апартаментов и 5 вилл BIM Group в Phu Quoc Marina на Лонг-Бич; курорт открыт 11 января 2019 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛洲际长滩度假公寓（InterContinental Residences）",
+  "slug": "intercontinental-phu-quoc-long-beach-residences-project-zh",
+  "excerpt": "InterContinental Phu Quoc Long Beach Residences：BIM集团在长滩富国岛码头区的115套度假公寓和5栋别墅；度假村于2019年1月11日开业。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

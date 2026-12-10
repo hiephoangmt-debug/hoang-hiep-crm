@@ -1,0 +1,46 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-truong-biet-thu-mau-regent-residences-phu-quoc-20171211175913244.htm",
+  "https://vnexpress.net/ra-mat-du-an-nghi-duong-6-sao-regent-residences-phu-quoc-3691031.html",
+  "https://vnexpress.net/bon-khu-nghi-duong-moi-cho-he-2022-4472327.html",
+  "https://tuoitre.vn/michelin-guide-gioi-thieu-khu-nghi-duong-regent-phu-quoc-20240328140254737.htm"
+ ],
+ "vi": {
+  "title": "Regent Residences Phu Quoc: biệt thự Regent tại Bãi Trường",
+  "slug": "du-an-regent-residences-phu-quoc",
+  "excerpt": "Regent Residences Phu Quoc: dự án biệt thự, sky villa và khách sạn thương hiệu Regent của BIM Group tại Phu Quoc Marina, Bãi Trường; Regent Phu Quoc đón khách từ 4/2022.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Regent Residences Phu Quoc: Regent-branded villas on Long Beach",
+  "slug": "regent-residences-phu-quoc-project",
+  "excerpt": "Regent Residences Phu Quoc: BIM Group's Regent-branded villas, sky villas and hotel at Phu Quoc Marina, Long Beach; Regent Phu Quoc welcomed its first guests in April 2022.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "리젠트 레지던스 푸꾸옥: 바이쯔엉의 리젠트 브랜드 빌라",
+  "slug": "regent-residences-phu-quoc-project-ko",
+  "excerpt": "리젠트 레지던스 푸꾸옥: 바이쯔엉 푸꾸옥 마리나에 있는 BIM 그룹의 리젠트 브랜드 빌라·스카이 빌라·호텔. 리젠트 푸꾸옥은 2022년 4월 첫 손님을 맞았습니다.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Regent Residences Phu Quoc: виллы бренда Regent на Лонг-Бич",
+  "slug": "regent-residences-phu-quoc-project-ru",
+  "excerpt": "Regent Residences Phu Quoc: виллы, скай-виллы и отель бренда Regent от BIM Group в Phu Quoc Marina на Лонг-Бич; Regent Phu Quoc принял первых гостей в апреле 2022 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛丽晶公馆（Regent Residences）：长滩丽晶品牌别墅",
+  "slug": "regent-residences-phu-quoc-project-zh",
+  "excerpt": "Regent Residences Phu Quoc：BIM集团在长滩Phu Quoc Marina的丽晶品牌别墅、空中别墅与酒店；富国岛丽晶度假村于2022年4月迎来首批客人。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}
