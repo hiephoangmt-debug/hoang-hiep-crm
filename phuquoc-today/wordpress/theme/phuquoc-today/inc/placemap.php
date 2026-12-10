@@ -227,6 +227,15 @@ function ds_project_map_section()
             </g>
           <?php endforeach; ?>
         </svg>
+        <div class="pmap__overlay">
+          <div class="pmap__olist">
+            <button type="button" class="pmap__ochip is-on" data-pin=""><?php echo esc_html($ui[2]); ?> · <?php echo count($projects); ?></button>
+            <?php foreach ($projects as $i => $p) : ?>
+              <button type="button" class="pmap__ochip<?php echo $is_infra($p) ? ' is-infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b><span><?php echo esc_html($f($p, 'name')); ?></span></button>
+            <?php endforeach; ?>
+          </div>
+          <?php if ($infra) : ?><div class="pmap__olegend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span></div><?php endif; ?>
+        </div>
         <?php if ($infra) : ?>
         <div class="pmap__legend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span></div>
         <?php endif; ?>
