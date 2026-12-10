@@ -18,6 +18,13 @@ function ds_sec_strings()
     return [
         'm_dn' => ['en' => 'Da Nang', 'ja' => 'ダナン', 'ko' => '다낭', 'zh' => '岘港', 'ru' => 'Дананг', 'vi' => 'Đà Nẵng', 'fr' => 'Da Nang', 'de' => 'Da Nang'],
         'm_overview' => ['en' => 'Overview', 'ja' => '概要', 'ko' => '개요', 'zh' => '概览', 'ru' => 'Обзор', 'vi' => 'Tổng quan', 'fr' => 'Vue d’ensemble', 'de' => 'Überblick'],
+        're_projects' => ['en' => 'Projects', 'ja' => 'プロジェクト', 'ko' => '분양 프로젝트', 'zh' => '楼盘项目', 'ru' => 'Проекты', 'vi' => 'Dự án', 'fr' => 'Projets', 'de' => 'Projekte'],
+        're_map' => ['en' => 'Project map', 'ja' => 'プロジェクトマップ', 'ko' => '프로젝트 지도', 'zh' => '项目地图', 'ru' => 'Карта проектов', 'vi' => 'Bản đồ dự án', 'fr' => 'Carte des projets', 'de' => 'Projektkarte'],
+        're_river' => ['en' => 'Han River apartments', 'ja' => 'ハン川沿いのマンション', 'ko' => '한강변 아파트', 'zh' => '韩江沿岸公寓', 'ru' => 'Квартиры у реки Хан', 'vi' => 'Căn hộ ven sông Hàn', 'fr' => 'Appartements bord de la Han', 'de' => 'Wohnungen am Han-Fluss'],
+        're_new' => ['en' => 'New launches', 'ja' => '新規販売プロジェクト', 'ko' => '신규 분양', 'zh' => '新开盘项目', 'ru' => 'Новые проекты', 'vi' => 'Dự án mới, sắp mở bán', 'fr' => 'Nouveaux lancements', 'de' => 'Neue Projekte'],
+        're_sale' => ['en' => 'Buy & sell', 'ja' => '売買', 'ko' => '매매', 'zh' => '买卖', 'ru' => 'Купля-продажа', 'vi' => 'Mua bán', 'fr' => 'Achat & vente', 'de' => 'Kaufen & Verkaufen'],
+        're_rent' => ['en' => 'For rent', 'ja' => '賃貸', 'ko' => '임대', 'zh' => '出租', 'ru' => 'Аренда', 'vi' => 'Cho thuê', 'fr' => 'Location', 'de' => 'Mieten'],
+        're_news' => ['en' => 'Real estate news', 'ja' => '不動産ニュース', 'ko' => '부동산 뉴스', 'zh' => '房产资讯', 'ru' => 'Новости недвижимости', 'vi' => 'Tin tức bất động sản', 'fr' => 'Actualités immobilières', 'de' => 'Immobilien-News'],
         'm_realestate' => ['en' => 'Real estate', 'ja' => '不動産', 'ko' => '부동산', 'zh' => '房地产', 'ru' => 'Недвижимость', 'vi' => 'Bất động sản', 'fr' => 'Immobilier', 'de' => 'Immobilien'],
         'm_news' => ['en' => 'News', 'ja' => 'ニュース', 'ko' => '뉴스', 'zh' => '新闻', 'ru' => 'Новости', 'vi' => 'Tin tức', 'fr' => 'Actualités', 'de' => 'Neuigkeiten'],
         'm_events' => ['en' => 'Events', 'ja' => 'イベント', 'ko' => '이벤트', 'zh' => '活动', 'ru' => 'События', 'vi' => 'Sự kiện', 'fr' => 'Événements', 'de' => 'Events'],
@@ -90,6 +97,14 @@ function ds_sec_t($key)
 /* Menu                                                                */
 /* ------------------------------------------------------------------ */
 
+/** Link to the owner's real-estate site, in the closest language it has (vi, en, ko). */
+function ds_hh_url($path)
+{
+    $l = ds_lang();
+    $pre = $l === 'vi' ? '' : ($l === 'ko' ? 'ko/' : 'en/');
+    return 'https://hiephoangmt.com/' . $pre . ltrim($path, '/');
+}
+
 /** Four top-level sections; a section with children opens a dropdown. */
 function ds_menu()
 {
@@ -104,7 +119,15 @@ function ds_menu()
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
         ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => ds_route() === 'stays'],
-        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'realestate'],
+        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'realestate', 'children' => [
+            ['label' => ds_sec_t('re_projects'), 'url' => ds_hh_url('du-an/')],
+            ['label' => ds_sec_t('re_map'), 'url' => ds_cat_link('realestate') . '#ban-do'],
+            ['label' => ds_sec_t('re_river'), 'url' => ds_hh_url('can-ho-ven-song-han-da-nang/')],
+            ['label' => ds_sec_t('re_new'), 'url' => ds_hh_url('du-an-can-ho-moi-da-nang/')],
+            ['label' => ds_sec_t('re_sale'), 'url' => ds_hh_url('mua-ban/')],
+            ['label' => ds_sec_t('re_rent'), 'url' => ds_hh_url('cho-thue/')],
+            ['label' => ds_sec_t('re_news'), 'url' => ds_cat_link('realestate')],
+        ]],
     ];
 }
 
