@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.21.0
+ * * Version: 3.22.0
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2268,6 +2268,26 @@ add_filter('dst_html', function ($html) {
         ['🎟️', $lang === 'ko' ? '입장권' : ($lang === 'vi' ? 'Vé tham quan' : 'Tickets'), dst_tickets_url() ?: $home],
     ];
     $avatar = (string) get_option('dst_contact_avatar', '');
+    if ($base === 'realestate') {
+        $R = [
+            'vi' => ['Dự án trên bản đồ', 'Khu vực', 'Tìm mua, thuê hay đầu tư BĐS?', 'Nhắn Hoàng Hiệp — gửi bảng giá & căn trống trong ngày.', 'Dự án', 'Mua bán', 'Cho thuê', 'Dự án, mua bán và cho thuê căn hộ, biệt thự, đất nền ở Đà Nẵng, Hội An — thông tin pháp lý, tiến độ, giá tham khảo và bản đồ vị trí từng dự án.'],
+            'ko' => ['지도 속 프로젝트', '지역', '매매·임대·투자 상담', 'Hoàng Hiệp에게 문의 — 당일 가격표·잔여 호실 안내.', '프로젝트', '매매', '임대', '다낭·호이안의 아파트, 빌라, 토지 분양·매매·임대 정보 — 법적 현황, 진행 상황, 참고 가격과 위치 지도.'],
+            'en' => ['Projects on the map', 'Areas', 'Buying, renting or investing?', 'Message Hoàng Hiệp — price lists & availability the same day.', 'Projects', 'Buy & sell', 'For rent', 'Apartments, villas and land in Da Nang and Hoi An — legal status, progress, indicative prices and a map of every project.'],
+        ];
+        $r = $R[$lang] ?? $R['en'];
+        $desc = $r[7];
+        $pre = $lang === 'vi' ? '' : ($lang === 'ko' ? 'ko/' : 'en/');
+        $nproj = function_exists('ds_repm_data') ? count(ds_repm_data()) : 0;
+        $side = '<aside class="ds-cat__side ds-cat__side--re"><div class="ds-cat__stats"><div><b>' . (int) $nproj . '</b><span>' . esc_html($r[0]) . '</span></div><div><b>4</b><span>' . esc_html($r[1]) . '</span></div></div>'
+            . '<div class="ds-cat__help"><img src="https://hiephoangmt.com/wp-content/themes/hoanghiep/assets/img/hoang-hiep-avatar.jpg" alt="Hoàng Hiệp" width="52" height="52">'
+            . '<div><strong>' . esc_html($r[2]) . '</strong><small>' . esc_html($r[3]) . '</small></div></div>'
+            . '<div class="ds-cat__btns"><a class="ds-btn ds-btn--zalo" href="https://zalo.me/84904567009" target="_blank" rel="noopener">Zalo</a><a class="ds-btn ds-btn--call" href="tel:+84904567009">📞 0904&nbsp;567&nbsp;009</a></div>'
+            . '<div class="ds-cat__svc">'
+            . '<a href="https://hiephoangmt.com/' . $pre . 'du-an/" target="_blank" rel="noopener"><span>🏢</span>' . esc_html($r[4]) . '</a>'
+            . '<a href="https://hiephoangmt.com/' . $pre . 'mua-ban/" target="_blank" rel="noopener"><span>🔑</span>' . esc_html($r[5]) . '</a>'
+            . '<a href="https://hiephoangmt.com/' . $pre . 'cho-thue/" target="_blank" rel="noopener"><span>🏠</span>' . esc_html($r[6]) . '</a>'
+            . '</div></aside>';
+    } else {
     $side = '<aside class="ds-cat__side"><div class="ds-cat__stats"><div><b>' . (int) $term->count . '</b><span>' . esc_html($h[0]) . '</span></div>'
         . ($date ? '<div><b>' . esc_html($date) . '</b><span>' . esc_html($h[1]) . '</span></div>' : '') . '</div>'
         . '<div class="ds-cat__help">' . ($avatar ? '<img src="' . esc_url($avatar) . '" alt="Vân Trần" width="52" height="52">' : '')
@@ -2278,6 +2298,7 @@ add_filter('dst_html', function ($html) {
         $side .= '<a href="' . esc_url($s[2]) . '"><span>' . $s[0] . '</span>' . esc_html($s[1]) . '</a>';
     }
     $side .= '</div></aside>';
+    }
     $html = preg_replace('#<header class="page-head">\s*<div class="wrap">(.*?)</div>\s*</header>#s',
         '<header class="page-head ds-cat"><div class="wrap ds-cat__grid"><div class="ds-cat__main">$1</div>' . str_replace(['\\', '$'], ['\\\\', '\\$'], $side) . '</div></header>', $html, 1);
     if ($desc) {
@@ -2288,7 +2309,11 @@ add_filter('dst_html', function ($html) {
         . do_shortcode('[ds_tin_moi so="6"]') . '</div><div>' . do_shortcode('[ds_quy_dinh]') . '</div></div></section>';
     $html = preg_replace('#(</section>)(\s*<section class="concierge|\s*</main>)#', '$1' . str_replace(['\\', '$'], ['\\\\', '\\$'], $more) . '$2', $html, 1);
     $css = '<style id="dst-cat-css">
-.page-head.ds-cat { padding-bottom: 48px; }
+.page-head.ds-cat { padding-top: 128px; padding-bottom: 40px; }
+.page-head.ds-cat h1 { margin: 8px 0 10px; }
+.page-head.ds-cat + .repm { padding-top: 36px; }
+.repm .repm__head h2 { font-size: clamp(30px, 3.6vw, 46px); }
+@media (max-width: 760px) { .page-head.ds-cat { padding-top: 104px; } }
 .journal { justify-content: flex-start !important; }
 .ds-cat__desc { margin-bottom: 18px !important; }
 @media (max-width: 760px) { .journal .card--lead { display: block !important; } .journal .card--lead .card__img { margin-bottom: 16px !important; } .journal .card { flex-basis: 100% !important; } }
