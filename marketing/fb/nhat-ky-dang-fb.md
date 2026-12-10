@@ -396,3 +396,5 @@
 | 10/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tiến độ Casamia | id 461689483 |
 | 10/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiến độ Casamia (3 slide) | id 461689502 |
 | CHỜ | Sun | 11/12 | (bài web 09–10/12) Chỗ đỗ ô tô (đã làm tin phụ 10/12), Mùa mưa bão, Đón giao thừa, Sun Saphia đi Huế, Siêu thị gần, Chi phí sinh hoạt; Lễ hội Quán Thế Âm (08/12); Căn tầng 25 Cora Tower | mua-mua-bao-o-sun-saphia-residence, don-giao-thua-gan-sun-saphia-residence, sun-saphia-residence-di-hue, sieu-thi-gan-sun-saphia-residence, chi-phi-sinh-hoat-o-sun-saphia-residence, le-hoi-quan-the-am-gan-sun-saphia-residence, can-tang-25-cora-tower |
+| 10/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Người nước ngoài mua căn hộ The Filmore – hạn mức 30%/tòa, 50 năm, Luật Nhà ở 2023 (+0 tin nhắc trong bài; thẻ nền xanh tự làm, nền hồ bơi rooftop) | /nguoi-nuoc-ngoai-mua-can-ho-the-filmore/ | id 461828725 |
+| CHỜ | Sun | 11/12 | (bài web 10/12 09:30, dự án Sun Group Đà Nẵng Downtown) Penthouse tháp Aurora Đà Nẵng Downtown | penthouse-thap-aurora-da-nang-downtown (200) |
