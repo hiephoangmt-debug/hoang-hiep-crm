@@ -465,3 +465,34 @@ add_action('rest_api_init', function () {
         },
     ]);
 });
+
+/* WebP copies of mirrored photos (served by the theme when present; much smaller than JPEG). */
+add_action('rest_api_init', function () {
+    register_rest_route('pqt/v1', '/webp-images', [
+        'methods' => 'POST',
+        'permission_callback' => function () { return current_user_can('manage_options'); },
+        'callback' => function (WP_REST_Request $r) {
+            @set_time_limit(280);
+            if (!wp_image_editor_supports(['mime_type' => 'image/webp'])) return new WP_Error('nowebp', 'Server cannot write WebP', ['status' => 500]);
+            $dir = trailingslashit(wp_upload_dir()['basedir']) . 'pq-img/';
+            $files = glob($dir . '*.jpg') ?: [];
+            sort($files);
+            $off = max(0, (int) $r->get_param('offset'));
+            $lim = min(40, max(1, (int) ($r->get_param('limit') ?: 20)));
+            $q = (int) ($r->get_param('q') ?: 70);
+            $out = ['total' => count($files), 'offset' => $off, 'made' => 0, 'kb_jpg' => 0, 'kb_webp' => 0, 'errors' => []];
+            foreach (array_slice($files, $off, $lim) as $f) {
+                $wf = preg_replace('/\.jpg$/', '.webp', $f);
+                if (file_exists($wf) && filemtime($wf) >= filemtime($f)) continue;
+                $ed = wp_get_image_editor($f);
+                if (is_wp_error($ed)) { $out['errors'][] = basename($f); continue; }
+                $ed->set_quality($q);
+                $res = $ed->save($wf, 'image/webp');
+                if (is_wp_error($res) || !file_exists($wf)) { $out['errors'][] = basename($f); continue; }
+                if (filesize($wf) >= filesize($f)) { unlink($wf); continue; }
+                $out['made']++; $out['kb_jpg'] += round(filesize($f) / 1024); $out['kb_webp'] += round(filesize($wf) / 1024);
+            }
+            return $out;
+        },
+    ]);
+});

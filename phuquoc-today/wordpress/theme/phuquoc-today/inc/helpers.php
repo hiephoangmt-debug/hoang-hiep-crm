@@ -196,7 +196,9 @@ function ds_image_credits()
 function ds_img($key, $alt = '', $sizes = '100vw', $attrs = [])
 {
     $srcset = [];
-    foreach ([500, 960, 1280, 1920] as $w) {
+    // Only full-width hero images (fetchpriority=high) get the big files; cards and thumbnails stop at 960px.
+    $steps = (!empty($attrs['fetchpriority']) && $sizes === '100vw') ? [500, 960, 1280, 1920] : [500, 960];
+    foreach ($steps as $w) {
         $srcset[] = esc_url(ds_img_url($key, $w)) . ' ' . $w . 'w';
     }
     $a = array_merge(['loading' => 'lazy', 'decoding' => 'async'], $attrs);
@@ -204,7 +206,7 @@ function ds_img($key, $alt = '', $sizes = '100vw', $attrs = [])
     foreach ($a as $k => $v) {
         $extra .= ' ' . $k . '="' . esc_attr($v) . '"';
     }
-    return '<img src="' . esc_url(ds_img_url($key, 1600)) . '" srcset="' . implode(', ', $srcset) . '" sizes="' . esc_attr($sizes) . '" alt="' . esc_attr($alt) . '"' . $extra . '>';
+    return '<img src="' . esc_url(ds_img_url($key, end($steps) >= 1280 ? 1600 : 960)) . '" srcset="' . implode(', ', $srcset) . '" sizes="' . esc_attr($sizes) . '" alt="' . esc_attr($alt) . '"' . $extra . '>';
 }
 
 /** Replace {{img:key}} placeholders in imported content. */
