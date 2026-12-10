@@ -113,6 +113,42 @@ def _gal(items, fit=False):
             '<div class="hst" style="grid-template-columns:repeat(%d,minmax(0,1fr))">%s</div></div>') % (' hfit' if fit else '', I3, n0, t0, t0, d0, (len(items) if len(items) <= 8 else (len(items) + 1) // 2), th)
 
 
+
+def ban_giao():
+    """Khối tiêu chuẩn bàn giao: có sẵn khi nhận nhà / chủ nhà tự chọn."""
+    sv = lambda d, c: '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="%s" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % (c, d)
+    I = {'tuong': '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 10h18M3 15h18M9 4v6M15 10v5M9 15v5"/>',
+         'wc': '<path d="M6 3h5v7H6z"/><path d="M4 10h14a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M8 14l-1 6h8l-1-6"/>',
+         'nong': '<rect x="7" y="2" width="10" height="16" rx="5"/><path d="M12 18v4M10 22h4"/><path d="M12 7v5"/><circle cx="12" cy="13" r="1.5"/>',
+         'dh': '<rect x="2" y="5" width="20" height="8" rx="2"/><path d="M5 10h14"/><path d="M7 16c0 2 2 2 2 4M12 16c0 2 2 2 2 4M17 16c0 2-2 2-2 4"/>',
+         'cua': '<rect x="5" y="2" width="14" height="20" rx="1"/><circle cx="15" cy="12" r="1.2"/>',
+         'den': '<path d="M9 18h6M10 21h4"/><path d="M12 2a6 6 0 0 0-3.5 10.9V16h7v-3.1A6 6 0 0 0 12 2z"/>',
+         'pccc': '<path d="M12 2c1 3 4 4.5 4 9a4 4 0 0 1-8 0c0-2.5 1.5-3.5 2-5 .5 1.5 1.5 2 2 2 0-2-.5-4 0-6z"/><path d="M5 22h14"/>',
+         'bep': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><circle cx="8" cy="15" r="2.2"/><circle cx="16" cy="15" r="2.2"/>',
+         'hut': '<path d="M8 3h8v5l4 4H4l4-4z"/><path d="M7 16v2M12 16v4M17 16v2"/>',
+         'giuong': '<path d="M3 18V8M3 14h18v4M21 18v-4a3 3 0 0 0-3-3h-7v3"/><circle cx="7" cy="11" r="2"/>',
+         'sofa': '<path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/>',
+         'rem': '<path d="M3 3h18M5 3v18M19 3v18"/><path d="M5 3c3 4 3 12 6 18M19 3c-3 4-3 12-6 18"/>'}
+    Y = [('tuong', 'Trần, tường, sàn', 'Đã hoàn thiện'), ('wc', 'Thiết bị vệ sinh', 'Bồn cầu, lavabo, sen tắm'), ('nong', 'Bình nóng lạnh', 'Lắp sẵn'),
+         ('dh', 'Điều hòa', 'Lắp sẵn'), ('cua', 'Cửa và khóa cửa', 'Cửa căn hộ, cửa phòng'), ('den', 'Đèn, công tắc, ổ cắm', 'Hệ thống điện hoàn chỉnh'),
+         ('pccc', 'Hệ thống phòng cháy', 'Theo tiêu chuẩn tòa nhà')]
+    N = [('bep', 'Tủ bếp, thiết bị bếp', 'Bếp nấu, lò, chậu rửa'), ('hut', 'Máy hút mùi', 'Theo thiết kế bếp'), ('giuong', 'Giường, tủ áo', 'Nội thất rời'),
+         ('sofa', 'Sofa, bàn ghế', 'Nội thất rời'), ('rem', 'Rèm, trang trí', 'Theo phong cách riêng')]
+    li = lambda L, c: ''.join('<li><i>%s</i><span><b>%s</b>%s</span></li>' % (sv(I[k], c), t, d) for k, t, d in L)
+    css = ('<style>.hbg2{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin:26px 0 6px}.hbg2>div{background:#fff;border-radius:20px;padding:20px 20px 10px;border:1px solid #eadfcb}'
+           '.hbg2 h4{margin:0;font-size:18px;color:#0A2540;display:flex;align-items:center;gap:10px}.hbg2 h4 em{font-style:normal;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:17px}'
+           '.hbg2 .y h4 em{background:#1E9E6A}.hbg2 .n h4 em{background:#E96118}.hbg2 p{margin:4px 0 8px;font-size:13.5px;color:#6B7F92;text-align:left!important}'
+           '.hbg2 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.hbg2 .n ul{grid-template-columns:1fr}'
+           '.hbg2 li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #EEF1F5;text-align:left}.hbg2 li i{width:42px;height:42px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center}'
+           '.hbg2 .y li i{background:#E7F6EF}.hbg2 .n li i{background:#FFF0E6}.hbg2 li b{display:block;font-size:15px;color:#0A2540}.hbg2 li span{font-size:12.5px;color:#6B7F92;line-height:1.35}'
+           '.hbgn{font-size:13px;color:#6B7F92;text-align:center!important;margin:6px 0 0}'
+           '@media(max-width:760px){.hbg2{grid-template-columns:1fr}.hbg2>div{padding:16px 14px 8px}.hbg2 ul,.hbg2 .n ul{grid-template-columns:1fr 1fr;gap:0 10px}.hbg2 li{gap:8px;padding:8px 0}.hbg2 li i{width:34px;height:34px;border-radius:10px}.hbg2 li i svg{width:20px;height:20px}.hbg2 li b{font-size:13.5px}.hbg2 li span{font-size:11.5px}}</style>')
+    return (css + '<div class="hgh"><b>Tiêu chuẩn bàn giao</b><span>Bàn giao liền tường · sẵn sàng hoàn thiện</span></div><div class="hbg2">'
+            '<div class="y"><h4><em>✓</em>Có sẵn khi nhận nhà</h4><p>Theo tiêu chuẩn chủ đầu tư công bố</p><ul>' + li(Y, '#1E9E6A') + '</ul></div>'
+            '<div class="n"><h4><em>+</em>Chủ nhà tự chọn</h4><p>Hoàn thiện theo mục đích ở hay cho thuê</p><ul>' + li(N, '#E96118') + '</ul></div></div>'
+            '<p class="hbgn">Ảnh nội thất bên dưới là concept gợi ý của chủ đầu tư · không nhận nhà sớm · bàn giao dự kiến 11/2028, mốc chính xác theo hợp đồng mua bán</p>')
+
+
 def _h(k, t, p=''):
     return '<div class="hs-h"><span>%s</span><h2>%s</h2>%s</div>' % (k, t, ('<p>%s</p>' % p) if p else '')
 
@@ -161,7 +197,7 @@ def body(ctx='Trang chủ'):
                     + '<div class="sw"><button type="button" class="on" data-tab="2d">2D</button><button type="button" data-tab="3d">3D</button></div></div>'
                     '<div class="tx"><b>Căn hộ %s</b><em>%s</em>%s</div></div>' % (t, d, _pop(ctx, 'căn ' + t, 'Giá căn %s →' % t)) for t, k, a2, a3, d in L)
     s += ('<section class="sec alt" id="loai-can-hs"><div class="wrap">' + _h('LOẠI CĂN', 'Studio · 1BR+ · 2BR – <b>xem 2D, 3D</b>', 'Bố cục gọn, trần cao 3,5 m, ban công nhìn ra biển hoặc phố')
-          + '<div class="hlc">' + cards + '</div>'+ '<div data-tabs><div class="hgh"><b>Nội thất căn hộ</b><span>Tự chuyển ảnh · bấm để xem lớn</span></div>'+ '<div class="htab" style="justify-content:flex-start"><button type="button" class="on" data-tab="st">Studio</button><button type="button" data-tab="br">1 phòng ngủ</button></div>'+ '<div data-pane="st">' + _gal(fit=True, items=[('ntr-studio-1', 'Căn Studio', 'Phòng ngủ'), ('ntr-studio-2', 'Căn Studio', 'Bếp và tủ đồ'), ('ntr-studio-3', 'Căn Studio', 'Giường nhìn ra ban công'), ('ntr-studio-4', 'Căn Studio', 'Góc nghỉ'), ('ntr-studio-5', 'Căn Studio', 'Phòng ngủ và TV'), ('ntr-studio-6', 'Căn Studio', 'Góc TV'), ('ntr-studio-7', 'Căn Studio', 'Lối vào'), ('ntr-studio-8', 'Căn Studio', 'Phòng tắm')]) + '</div><div data-pane="br" hidden>' + _gal(fit=True, items=[('ntr-1br-1', 'Căn 1 phòng ngủ', 'Bếp'), ('ntr-1br-2', 'Căn 1 phòng ngủ', 'Bếp và tủ'), ('ntr-1br-3', 'Căn 1 phòng ngủ', 'Bàn ăn'), ('ntr-1br-4', 'Căn 1 phòng ngủ', 'Bàn ăn cạnh ban công'), ('ntr-1br-5', 'Căn 1 phòng ngủ', 'Phòng ngủ phụ'), ('ntr-1br-6', 'Căn 1 phòng ngủ', 'Góc làm việc'), ('ntr-1br-7', 'Căn 1 phòng ngủ', 'Phòng khách'), ('ntr-1br-8', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-9', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-10', 'Căn 1 phòng ngủ', 'Tủ quần áo'), ('ntr-1br-11', 'Căn 1 phòng ngủ', 'Phòng tắm'), ('ntr-1br-12', 'Căn 1 phòng ngủ', 'Phòng tắm')]) + '</div></div>'+ '<div class="hcc">' + _pop(ctx, 'nội thất', 'Nhận bộ ảnh nội thất đầy đủ →') + '</div></div></section>')
+          + '<div class="hlc">' + cards + '</div>' + ban_giao() + '<div data-tabs><div class="hgh"><b>Nội thất căn hộ</b><span>Tự chuyển ảnh · bấm để xem lớn</span></div>'+ '<div class="htab" style="justify-content:flex-start"><button type="button" class="on" data-tab="st">Studio</button><button type="button" data-tab="br">1 phòng ngủ</button></div>'+ '<div data-pane="st">' + _gal(fit=True, items=[('ntr-studio-1', 'Căn Studio', 'Phòng ngủ'), ('ntr-studio-2', 'Căn Studio', 'Bếp và tủ đồ'), ('ntr-studio-3', 'Căn Studio', 'Giường nhìn ra ban công'), ('ntr-studio-4', 'Căn Studio', 'Góc nghỉ'), ('ntr-studio-5', 'Căn Studio', 'Phòng ngủ và TV'), ('ntr-studio-6', 'Căn Studio', 'Góc TV'), ('ntr-studio-7', 'Căn Studio', 'Lối vào'), ('ntr-studio-8', 'Căn Studio', 'Phòng tắm')]) + '</div><div data-pane="br" hidden>' + _gal(fit=True, items=[('ntr-1br-1', 'Căn 1 phòng ngủ', 'Bếp'), ('ntr-1br-2', 'Căn 1 phòng ngủ', 'Bếp và tủ'), ('ntr-1br-3', 'Căn 1 phòng ngủ', 'Bàn ăn'), ('ntr-1br-4', 'Căn 1 phòng ngủ', 'Bàn ăn cạnh ban công'), ('ntr-1br-5', 'Căn 1 phòng ngủ', 'Phòng ngủ phụ'), ('ntr-1br-6', 'Căn 1 phòng ngủ', 'Góc làm việc'), ('ntr-1br-7', 'Căn 1 phòng ngủ', 'Phòng khách'), ('ntr-1br-8', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-9', 'Căn 1 phòng ngủ', 'Phòng ngủ chính'), ('ntr-1br-10', 'Căn 1 phòng ngủ', 'Tủ quần áo'), ('ntr-1br-11', 'Căn 1 phòng ngủ', 'Phòng tắm'), ('ntr-1br-12', 'Căn 1 phòng ngủ', 'Phòng tắm')]) + '</div></div>'+ '<div class="hcc">' + _pop(ctx, 'nội thất', 'Nhận bộ ảnh nội thất đầy đủ →') + '</div></div></section>')
     # 7. Chính sách (giữ khối tài chính)
     s += ('<section class="sec" id="tai-chinh"><div class="wrap">' + _h('CHÍNH SÁCH', 'Vốn ban đầu <b>bao nhiêu</b> là sở hữu?', 'Con số có thể khiến anh/chị bất ngờ. Bảng tính đúng căn mình chọn chỉ gửi qua Zalo.')
           + '<div class="hs-pay"><div><b>???</b><span>vốn đến khi nhận nhà</span></div><div><b>Có</b><span>ngân hàng hỗ trợ lãi suất</span></div><div><b>3%</b><span>chiết khấu Early Bird</span></div></div>'
