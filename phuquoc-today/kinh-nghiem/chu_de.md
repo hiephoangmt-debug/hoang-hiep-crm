@@ -5,7 +5,7 @@ Viết xong, đổi `[ ]` thành `[x]` và thêm link bài tiếng Việt vào c
 
 ## Danh sách
 
-- [ ] CON NGƯỜI | culture | Một ngày của người làm nước mắm nhà thùng: từ ghe cá cơm đến thùng gỗ bời lời
+- [x] CON NGƯỜI | culture | Một ngày của người làm nước mắm nhà thùng: từ ghe cá cơm đến thùng gỗ bời lời → https://phuquoc-today.com/vi/mot-ngay-nguoi-lam-nuoc-mam-nha-thung-phu-quoc/
 - [ ] KINH NGHIỆM | plan | Đi Phú Quốc tự túc lần đầu: 12 điều nên biết trước khi đặt vé
 - [ ] CON NGƯỜI | culture | Ngư dân câu mực đêm: ánh đèn trên biển và những chuyến ra khơi lúc chạng vạng
 - [ ] KINH NGHIỆM | plan | Thuê xe máy ở Phú Quốc: giá tham khảo, giấy tờ, cung đường nên và không nên chạy
