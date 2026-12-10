@@ -251,6 +251,7 @@ function ds_project_map_section()
     </div>
     <?php endif; ?>
     <div class="pmap__grid">
+      <div class="pmap__left">
       <div class="pmap__map">
         <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
           <path class="pmap__land" d="<?php echo esc_attr($coast); ?>"/>
@@ -278,6 +279,38 @@ function ds_project_map_section()
         <?php if ($infra) : ?>
         <div class="pmap__legend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span><span class="is-road"><i></i><?php echo esc_html($ui[13]); ?></span></div>
         <?php endif; ?>
+      </div>
+        <?php
+          $regions = [
+              ['north', 10.30, 99, [10.38, 103.95], ['Bắc đảo', 'North island', '북부', 'Север острова', '北岛'], ['Gành Dầu · Bãi Dài · Grand World', 'Ganh Dau · Bai Dai · Grand World', '건저우 · 바이자이 · 그랜드 월드', 'Ганьзау · Байзай · Grand World', '干遮 · 长滩北 · Grand World']],
+              ['duongdong', 10.17, 10.30, [10.23, 103.97], ['Dương Đông', 'Duong Dong', '즈엉동', 'Зыонгдонг', '阳东'], ['Trung tâm · Cửa Cạn', 'Town centre · Cua Can', '시내 · 끄어깐', 'Центр · Кыакан', '市中心 · 汝干']],
+              ['baitruong', 10.07, 10.17, [10.12, 103.99], ['Bãi Trường', 'Long Beach', '롱비치', 'Лонг-Бич', '长滩'], ['Dọc biển Tây · gần sân bay', 'West coast · near the airport', '서해안 · 공항 인근', 'Западный берег · у аэропорта', '西海岸 · 近机场']],
+              ['south', 0, 10.07, [10.03, 104.02], ['Nam đảo', 'South island', '남부', 'Юг острова', '南岛'], ['An Thới · Bãi Kem · Hòn Thơm', 'An Thoi · Kem Beach · Hon Thom', '안터이 · 켐비치 · 혼텀', 'Антхой · Кем · Хонтхом', '安泰 · 奶油滩 · 香岛']],
+          ];
+          $li = ['vi' => 0, 'en' => 1, 'ko' => 2, 'ru' => 3, 'zh' => 4][$lang] ?? 1;
+          $re_n = count($re); $infra_n = count($infra);
+          $lbl = [['Dự án BĐS', 'Chủ đầu tư', 'Hạ tầng', 'Khu vực trên đảo', 'Chạm để phóng to khu vực', 'Cần bảng giá, căn trống hoặc pháp lý dự án?', 'Nhắn Hoàng Hiệp', 'dự án'],
+                  ['Projects', 'Developers', 'Infrastructure', 'Areas of the island', 'Tap to zoom into an area', 'Need prices, availability or legal details?', 'Message Hoang Hiep', 'projects'],
+                  ['부동산 프로젝트', '개발사', '인프라', '섬의 지역', '눌러서 지역 확대', '가격·잔여 호실·법적 사항이 궁금하세요?', '호앙히엡에게 문의', '개'],
+                  ['Проекты', 'Девелоперы', 'Инфраструктура', 'Районы острова', 'Нажмите, чтобы приблизить', 'Нужны цены, наличие или юр. детали?', 'Написать Хоанг Хиепу', 'проектов'],
+                  ['房地产项目', '开发商', '基础设施', '岛上区域', '点击放大该区域', '需要价格、房源或法律信息？', '联系黄协', '个项目']][$li];
+        ?>
+        <div class="pmap__extra">
+          <div class="pmap__stats">
+            <div><b><?php echo (int) $re_n; ?></b><span><?php echo esc_html($lbl[0]); ?></span></div>
+            <div><b><?php echo (int) count($devs); ?></b><span><?php echo esc_html($lbl[1]); ?></span></div>
+            <div><b><?php echo (int) $infra_n; ?></b><span><?php echo esc_html($lbl[2]); ?></span></div>
+          </div>
+          <h3 class="pmap__exh"><?php echo esc_html($lbl[3]); ?> <small><?php echo esc_html($lbl[4]); ?></small></h3>
+          <div class="pmap__regions">
+            <?php foreach ($regions as $rg) :
+                $n = count(array_filter($re, function ($p) use ($rg) { return $p['lat'] > $rg[1] && $p['lat'] <= $rg[2]; }));
+                [$rx, $ry] = ds_pm_xy($rg[3][0], $rg[3][1]); ?>
+              <button type="button" class="pmap__region" data-zoomto="<?php echo $rx . ',' . $ry; ?>"><b><?php echo esc_html($rg[4][$li]); ?></b><span><?php echo esc_html($rg[5][$li]); ?></span><em><?php echo (int) $n . ' ' . esc_html($lbl[7]); ?></em></button>
+            <?php endforeach; ?>
+          </div>
+          <a class="pmap__cta" href="https://zalo.me/84904567009" target="_blank" rel="noopener"><span><?php echo esc_html($lbl[5]); ?></span><b>Zalo · <?php echo esc_html($lbl[6]); ?> · 0904&nbsp;567&nbsp;009 →</b></a>
+        </div>
       </div>
       <div class="pmap__side">
         <div class="pmap__chips">
@@ -369,6 +402,10 @@ function ds_project_map_section()
       var span=Math.max((Math.max.apply(0,xs)-Math.min.apply(0,xs))/B[2],(Math.max.apply(0,ys)-Math.min.apply(0,ys))/B[3]);
       zoomTo(cx-(mob()?B[2]/2.2*.2:0),cy,Math.min(mob()?2.6:2.2,1/Math.max(span*1.6,.35))); }
   });
+  root.querySelectorAll('[data-zoomto]').forEach(function(b){ b.addEventListener('click',function(){
+    var c=b.getAttribute('data-zoomto').split(','); pick('',false); zoomTo(+c[0],+c[1],2.2);
+    var m=root.querySelector('.pmap__map'); if(m.getBoundingClientRect().top<70) window.scrollTo({top:m.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'});
+  }); });
   sizes(); window.addEventListener('resize',sizes);
 })();
 </script>
