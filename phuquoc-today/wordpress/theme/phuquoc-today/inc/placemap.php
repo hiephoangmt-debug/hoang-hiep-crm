@@ -40,11 +40,11 @@ function ds_pm_places()
 function ds_pm_ui($lang)
 {
     $t = [
-        'vi' => ['Bản đồ điểm đến', 'Chạm vào một điểm trên bản đồ để xem bài viết về nơi đó.', 'Tất cả', 'Toàn đảo'],
-        'en' => ['Destination map', 'Tap a place on the map to see its guides below.', 'All', 'Whole island'],
-        'ko' => ['여행지 지도', '지도에서 장소를 누르면 아래에 관련 글이 나옵니다.', '전체', '섬 전체'],
-        'ru' => ['Карта мест', 'Нажмите на место на карте — ниже появятся статьи о нём.', 'Все', 'Весь остров'],
-        'zh' => ['目的地地图', '点击地图上的地点，下方显示相关文章。', '全部', '全岛'],
+        'vi' => ['Bản đồ điểm đến', 'Chạm vào một điểm trên bản đồ để xem bài viết về nơi đó.', 'Tất cả', 'Toàn đảo', 'Đọc nhiều', 'bài viết', 'phút đọc'],
+        'en' => ['Destination map', 'Tap a place on the map to see its guides below.', 'All', 'Whole island', 'Popular guides', 'guides', 'min read'],
+        'ko' => ['여행지 지도', '지도에서 장소를 누르면 아래에 관련 글이 나옵니다.', '전체', '섬 전체', '인기 글', '개의 글', '분 읽기'],
+        'ru' => ['Карта мест', 'Нажмите на место на карте — ниже появятся статьи о нём.', 'Все', 'Весь остров', 'Популярное', 'статей', 'мин чтения'],
+        'zh' => ['目的地地图', '点击地图上的地点，下方显示相关文章。', '全部', '全岛', '热门文章', '篇文章', '分钟阅读'],
     ];
     return $t[$lang] ?? $t['en'];
 }
@@ -114,6 +114,25 @@ function ds_place_map_section()
             <button type="button" class="pmap__chip" data-pin="<?php echo esc_attr($key); ?>"><?php echo esc_html(ds_pm_name($p[2], $lang)); ?></button>
           <?php endforeach; ?>
         </div>
+        <div class="pmap__panel" aria-live="polite">
+          <?php
+          $item = function ($post) use ($ui) {
+              $o = '<a class="pmap__item" href="' . esc_url(get_permalink($post)) . '"><span class="pmap__thumb">' . ds_img(ds_post_image_key($post->ID), get_the_title($post), '120px') . '</span><span class="pmap__it"><b>' . esc_html(get_the_title($post)) . '</b><small>' . (int) ds_reading_time($post->post_content) . ' ' . esc_html($ui[6]) . '</small></span></a>';
+              return $o;
+          };
+          $groups = ['' => [$ui[4], array_slice($all, 0, 5)]];
+          foreach ($places as $key => $p) {
+              $ps = [];
+              foreach ($pins_for as $pid => $keys) { if (in_array($key, $keys, true)) $ps[] = get_post($pid); }
+              if ($ps) $groups[$key] = [ds_pm_name($p[2], $lang), $ps];
+          }
+          foreach ($groups as $gk => $g) : ?>
+            <div class="pmap__group" data-group="<?php echo esc_attr($gk); ?>"<?php echo $gk === '' ? '' : ' hidden'; ?>>
+              <h3><?php echo esc_html($g[0]); ?> <span><?php echo count($g[1]) . ' ' . esc_html($ui[5]); ?></span></h3>
+              <?php foreach ($g[1] as $gp) echo $item($gp); // phpcs:ignore ?>
+            </div>
+          <?php endforeach; ?>
+        </div>
       </div>
     </div>
     <div class="journal pmap__list" id="pmapList">
@@ -134,7 +153,8 @@ function ds_place_map_section()
   function pick(k, scroll){
     ctrls.forEach(function(c){ c.classList.toggle('is-on', c.getAttribute('data-pin')===k); });
     cards.forEach(function(c){ var on=!k||(' '+c.getAttribute('data-pins')+' ').indexOf(' '+k+' ')>-1; c.style.display=on?'':'none'; if(on) c.classList.add('is-in'); });
-    if(scroll){ var l=document.getElementById('pmapList'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
+    root.querySelectorAll('.pmap__group').forEach(function(g){ g.hidden = g.getAttribute('data-group')!==k; });
+    if(scroll && window.innerWidth<861){ var l=root.querySelector('.pmap__panel'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
   }
   ctrls.forEach(function(c){
     c.addEventListener('click',function(){ pick(c.getAttribute('data-pin'), c.tagName.toLowerCase()==='g'); });
