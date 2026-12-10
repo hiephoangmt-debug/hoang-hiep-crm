@@ -1,0 +1,85 @@
+{
+ "tag": "PHÁP LÝ · NGƯỜI NƯỚC NGOÀI MUA NHÀ",
+ "title": "THE FILMORE",
+ "sub": "Hạn mức và thời hạn sở hữu",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "30%",
+   "số căn mỗi tòa"
+  ],
+  [
+   "50 năm",
+   "thời hạn sở hữu"
+  ],
+  [
+   "206 căn",
+   "cả tòa"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Luật Nhà ở 2023 · Ảnh dự án",
+ "headline": [
+  [
+   "CASAMIA BALANCA",
+   "big",
+   0
+  ],
+  [
+   "tận mắt trước khi chọn",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Người nước ngoài mua",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "THE FILMORE",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "được không?",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}
