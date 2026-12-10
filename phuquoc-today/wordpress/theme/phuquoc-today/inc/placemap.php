@@ -172,11 +172,11 @@ function ds_place_map_section()
 function ds_pj_ui($lang)
 {
     $t = [
-        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án'],
-        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects'],
-        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트'],
-        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов'],
-        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目'],
+        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án', 'Dự án bất động sản', 'Dự án hạ tầng'],
+        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects', 'Real-estate projects', 'Infrastructure projects'],
+        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트', '부동산 프로젝트', '인프라 프로젝트'],
+        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов', 'Проекты недвижимости', 'Инфраструктурные проекты'],
+        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目', '房地产项目', '基础设施项目'],
     ];
     return $t[$lang] ?? $t['en'];
 }
@@ -193,6 +193,11 @@ function ds_project_map_section()
         foreach ([$lang, 'en', 'vi'] as $l) { if (!empty($p[$k . '_' . $l])) return (string) $p[$k . '_' . $l]; }
         return '';
     };
+    // Infrastructure first, then real estate; numbering follows this order.
+    $is_infra = function ($p) { return ($p['group'] ?? '') === 'infra' || in_array($p['key'] ?? '', ['san-bay-quoc-te-phu-quoc-mo-rong', 'nha-may-nuoc-ho-cua-can', 'khu-xu-ly-rac-dien-rac-bai-bon'], true); };
+    $infra = array_values(array_filter($projects, $is_infra));
+    $re = array_values(array_filter($projects, function ($p) use ($is_infra) { return !$is_infra($p); }));
+    $projects = array_merge($re, $infra);
     $coast = ds_pm_coast();
     $pins_for = [];
     foreach ($projects as $p) {
@@ -215,7 +220,7 @@ function ds_project_map_section()
           <?php foreach ($projects as $i => $p) :
               [$x, $y] = ds_pm_xy($p['lat'], $p['lon']);
               $right = $x < 330; ?>
-            <g class="pmap__pin" data-pin="<?php echo esc_attr($p['key']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($f($p, 'name')); ?>">
+            <g class="pmap__pin<?php echo $is_infra($p) ? ' pmap__pin--infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($f($p, 'name')); ?>">
               <circle class="pmap__halo" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="14"/>
               <circle class="pmap__dot" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="9"/>
               <text class="pmap__num" x="<?php echo $x; ?>" y="<?php echo $y + 4; ?>" text-anchor="middle"><?php echo $i + 1; ?></text>
@@ -226,8 +231,13 @@ function ds_project_map_section()
       <div class="pmap__side">
         <div class="pmap__chips">
           <button type="button" class="pmap__chip is-on" data-pin=""><?php echo esc_html($ui[2]); ?> · <?php echo count($projects) . ' ' . esc_html($ui[10]); ?></button>
-          <?php foreach ($projects as $i => $p) : ?>
-            <button type="button" class="pmap__chip" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b> <?php echo esc_html($f($p, 'name')); ?></button>
+          <?php foreach ([[$ui[11], false], [$ui[12], true]] as $grp) :
+              $rows = array_filter($projects, function ($p) use ($is_infra, $grp) { return $is_infra($p) === $grp[1]; });
+              if (!$rows) continue; ?>
+            <p class="pmap__chiphead<?php echo $grp[1] ? ' is-infra' : ''; ?>"><?php echo esc_html($grp[0]); ?> <span><?php echo count($rows); ?></span></p>
+            <?php foreach ($rows as $i => $p) : ?>
+              <button type="button" class="pmap__chip<?php echo $grp[1] ? ' pmap__chip--infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b> <?php echo esc_html($f($p, 'name')); ?></button>
+            <?php endforeach; ?>
           <?php endforeach; ?>
         </div>
         <div class="pmap__panel" aria-live="polite">
