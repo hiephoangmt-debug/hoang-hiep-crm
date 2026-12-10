@@ -1350,3 +1350,13 @@ body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important;
 .pmap__pin--infra .pmap__dot { fill: #0a2a52 !important; stroke: #fff; }
 .pmap__pin--infra .pmap__num { fill: #fff !important; }
 .pmap__pin--infra.is-on .pmap__dot { fill: #f28c28 !important; }
+/* Legend inside the project map */
+.pmap--pj .pmap__map { position: relative; }
+.pmap__legend { position: absolute; left: 14px; bottom: 14px; display: flex; flex-direction: column; gap: 6px; background: rgba(255,255,255,.92); border-radius: 12px; padding: 9px 12px; box-shadow: 0 4px 14px rgba(10,42,82,.12); font: 600 12.5px/1.2 var(--sans); color: #0a2a52; }
+.pmap__legend span { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.pmap__legend i { width: 12px; height: 12px; border-radius: 50%; background: #f28c28; border: 2px solid #fff; box-shadow: 0 0 0 1px #f28c28; }
+.pmap__legend .is-infra i { background: #0a2a52; box-shadow: 0 0 0 1px #0a2a52; }
+@media (max-width: 860px) {
+  .pmap__chiphead { display: none; }
+  .pmap__legend { left: 10px; bottom: 10px; font-size: 11.5px; padding: 7px 10px; }
+}

@@ -227,6 +227,9 @@ function ds_project_map_section()
             </g>
           <?php endforeach; ?>
         </svg>
+        <?php if ($infra) : ?>
+        <div class="pmap__legend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span></div>
+        <?php endif; ?>
       </div>
       <div class="pmap__side">
         <div class="pmap__chips">
