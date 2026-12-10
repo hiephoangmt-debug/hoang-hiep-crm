@@ -1379,3 +1379,10 @@ body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important;
   .pmap__olegend i { width: 10px; height: 10px; border-radius: 50%; background: #f28c28; }
   .pmap__olegend .is-infra i { background: #0a2a52; }
 }
+/* Main roads, towns and airport on the island maps */
+.pmap__road { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.pmap__road--primary { stroke: #c9a46a; stroke-width: 4; }
+.pmap__road--secondary { stroke: #d9c29a; stroke-width: 2.6; }
+.pmap__towns text { font: 600 13px/1 var(--sans, system-ui, sans-serif); fill: #6b5a3e; paint-order: stroke; stroke: #f3ede1; stroke-width: 4px; pointer-events: none; }
+.pmap__towns .pmap__air { font-size: 17px; fill: #0a2a52; }
+.pmap__legend .is-road i, .pmap__olegend .is-road i { width: 16px; height: 4px; border-radius: 2px; background: #c9a46a; border: 0; box-shadow: none; }

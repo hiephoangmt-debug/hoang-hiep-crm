@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/roads.php';
 /**
  * "Điểm đến" page: an island map with clickable pins; the articles for the chosen
  * place are listed underneath. Pins point at Vietnamese post IDs and Polylang
@@ -11,6 +12,28 @@ function ds_pm_xy($lat, $lon)
 {
     $k = cos(deg2rad(10.2));
     return [round(($lon - 103.80) * $k * 1290 + 122), round((10.465 - $lat) * 1290 + 20)];
+}
+
+/** Roads, airport and town names drawn under the pins. */
+function ds_pm_roads_svg($towns = true)
+{
+    $o = '<g class="pmap__roads" aria-hidden="true">';
+    foreach (['secondary', 'primary'] as $t) foreach (ds_pm_roads()[$t] as $d) $o .= '<path class="pmap__road pmap__road--' . $t . '" d="' . esc_attr($d) . '"/>';
+    $o .= '</g>';
+    if (!$towns) return $o;
+    $lang = function_exists('ds_lang') ? ds_lang() : 'vi';
+    $names = [
+        'duongdong' => [10.2170, 103.9600, ['Dương Đông', 'Duong Dong', '즈엉동', 'Зыонгдонг', '阳东']],
+        'anthoi'    => [10.0600, 104.0330, ['An Thới', 'An Thoi', '안터이', 'Антхой', '安泰']],
+        'hamninh'   => [10.1800, 104.0500, ['Hàm Ninh', 'Ham Ninh', '함닌', 'Хамнинь', '咸宁']],
+        'baithom'   => [10.3900, 104.0200, ['Bãi Thơm', 'Bai Thom', '바이텀', 'Байтхом', '拜通']],
+        'ganhdau'   => [10.3500, 103.8650, ['Gành Dầu', 'Ganh Dau', '건저우', 'Ганьзау', '干遮']],
+    ];
+    $i = ['vi' => 0, 'en' => 1, 'ko' => 2, 'ru' => 3, 'zh' => 4][$lang] ?? 1;
+    $o .= '<g class="pmap__towns" aria-hidden="true">';
+    foreach ($names as $n) { [$x, $y] = ds_pm_xy($n[0], $n[1]); $o .= '<text x="' . $x . '" y="' . $y . '">' . esc_html($n[2][$i]) . '</text>'; }
+    $o .= '</g>';
+    return $o;
 }
 
 function ds_pm_places()
@@ -90,6 +113,7 @@ function ds_place_map_section()
       <div class="pmap__map">
         <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
           <path class="pmap__land" d="<?php echo esc_attr($coast); ?>"/>
+          <?php echo ds_pm_roads_svg(false); // phpcs:ignore ?>
           <?php foreach ($places as $key => $p) :
               $hit = false;
               foreach ($pins_for as $keys) { if (in_array($key, $keys, true)) { $hit = true; break; } }
@@ -172,11 +196,11 @@ function ds_place_map_section()
 function ds_pj_ui($lang)
 {
     $t = [
-        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án', 'Dự án bất động sản', 'Dự án hạ tầng'],
-        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects', 'Real-estate projects', 'Infrastructure projects'],
-        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트', '부동산 프로젝트', '인프라 프로젝트'],
-        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов', 'Проекты недвижимости', 'Инфраструктурные проекты'],
-        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目', '房地产项目', '基础设施项目'],
+        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án', 'Dự án bất động sản', 'Dự án hạ tầng', 'Đường chính'],
+        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects', 'Real-estate projects', 'Infrastructure projects', 'Main roads'],
+        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트', '부동산 프로젝트', '인프라 프로젝트', '주요 도로'],
+        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов', 'Проекты недвижимости', 'Инфраструктурные проекты', 'Главные дороги'],
+        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目', '房地产项目', '基础设施项目', '主要道路'],
     ];
     return $t[$lang] ?? $t['en'];
 }
@@ -217,6 +241,7 @@ function ds_project_map_section()
       <div class="pmap__map">
         <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
           <path class="pmap__land" d="<?php echo esc_attr($coast); ?>"/>
+          <?php echo ds_pm_roads_svg(); // phpcs:ignore ?>
           <?php foreach ($projects as $i => $p) :
               [$x, $y] = ds_pm_xy($p['lat'], $p['lon']);
               $right = $x < 330; ?>
@@ -234,10 +259,10 @@ function ds_project_map_section()
               <button type="button" class="pmap__ochip<?php echo $is_infra($p) ? ' is-infra' : ''; ?>" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b><span><?php echo esc_html($f($p, 'name')); ?></span></button>
             <?php endforeach; ?>
           </div>
-          <?php if ($infra) : ?><div class="pmap__olegend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span></div><?php endif; ?>
+          <?php if ($infra) : ?><div class="pmap__olegend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span><span class="is-road"><i></i><?php echo esc_html($ui[13]); ?></span></div><?php endif; ?>
         </div>
         <?php if ($infra) : ?>
-        <div class="pmap__legend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span></div>
+        <div class="pmap__legend"><span><i></i><?php echo esc_html($ui[11]); ?></span><span class="is-infra"><i></i><?php echo esc_html($ui[12]); ?></span><span class="is-road"><i></i><?php echo esc_html($ui[13]); ?></span></div>
         <?php endif; ?>
       </div>
       <div class="pmap__side">
