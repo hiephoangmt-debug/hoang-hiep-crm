@@ -9,7 +9,7 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
     <h1><?php echo esc_html(single_term_title('', false) ?: ds_text('nav_journal')); ?></h1>
     <?php if ($term && !empty($term->description)) : ?><p><?php echo esc_html($term->description); ?></p><?php endif; ?>
     <nav class="filter" aria-label="<?php echo esc_attr(ds_text('nav_journal')); ?>">
-      <?php foreach (['culture' => ds_sec_t('dc_culture'), 'food' => ds_text('nav_food'), 'places' => ds_text('nav_places'), 'plan' => ds_sec_t('m_tips'), 'news' => ds_sec_t('m_news')] as $k => $label) : ?>
+      <?php foreach (['culture' => ds_sec_t('dc_culture'), 'food' => ds_text('nav_food'), 'places' => ds_text('nav_places'), 'plan' => ds_sec_t('m_tips'), 'news' => ds_sec_t('m_news'), 'realestate' => ds_sec_t('m_realestate')] as $k => $label) : ?>
         <a href="<?php echo esc_url(ds_cat_link($k)); ?>"<?php echo $k === $key ? ' aria-current="page"' : ''; ?>><?php echo esc_html($label); ?></a>
       <?php endforeach; ?>
       <a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a>

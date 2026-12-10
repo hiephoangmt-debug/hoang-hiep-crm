@@ -19,6 +19,7 @@
           <li><a href="<?php echo esc_url(ds_flights_url()); ?>"><?php echo esc_html(ds_flight_t('nav')); ?> · <?php echo esc_html(ds_pretty_phone(ds_flight_phone())); ?></a></li>
           <li><a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a></li>
           <li><a href="<?php echo esc_url(ds_cat_link('news')); ?>"><?php echo esc_html(ds_sec_t('m_news')); ?></a></li>
+          <li><a href="<?php echo esc_url(ds_cat_link('realestate')); ?>"><?php echo esc_html(ds_sec_t('m_realestate')); ?></a></li>
           <li><a href="<?php echo esc_url(ds_partner_url()); ?>" target="_blank" rel="noopener">hiephoangmt.com ↗</a></li>
         </ul>
       </div>

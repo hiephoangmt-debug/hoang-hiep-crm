@@ -18,6 +18,7 @@ function ds_sec_strings()
     return [
         'm_dn' => ['en' => 'Da Nang', 'ja' => 'ダナン', 'ko' => '다낭', 'zh' => '岘港', 'ru' => 'Дананг', 'vi' => 'Đà Nẵng', 'fr' => 'Da Nang', 'de' => 'Da Nang'],
         'm_overview' => ['en' => 'Overview', 'ja' => '概要', 'ko' => '개요', 'zh' => '概览', 'ru' => 'Обзор', 'vi' => 'Tổng quan', 'fr' => 'Vue d’ensemble', 'de' => 'Überblick'],
+        'm_realestate' => ['en' => 'Real estate', 'ja' => '不動産', 'ko' => '부동산', 'zh' => '房地产', 'ru' => 'Недвижимость', 'vi' => 'Bất động sản', 'fr' => 'Immobilier', 'de' => 'Immobilien'],
         'm_news' => ['en' => 'News', 'ja' => 'ニュース', 'ko' => '뉴스', 'zh' => '新闻', 'ru' => 'Новости', 'vi' => 'Tin tức', 'fr' => 'Actualités', 'de' => 'Neuigkeiten'],
         'm_events' => ['en' => 'Events', 'ja' => 'イベント', 'ko' => '이벤트', 'zh' => '活动', 'ru' => 'События', 'vi' => 'Sự kiện', 'fr' => 'Événements', 'de' => 'Events'],
         'm_tips' => ['en' => 'Tips', 'ja' => '旅のヒント', 'ko' => '여행 팁', 'zh' => '攻略', 'ru' => 'Советы', 'vi' => 'Kinh nghiệm', 'fr' => 'Conseils', 'de' => 'Tipps'],
@@ -103,6 +104,7 @@ function ds_menu()
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
         ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => ds_route() === 'stays'],
+        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'realestate'],
     ];
 }
 
@@ -152,14 +154,15 @@ add_filter('pre_get_document_title', function ($title) {
 /* ------------------------------------------------------------------ */
 
 add_action('admin_init', function () {
-    if (get_option('ds_news_cat') === '1' || !function_exists('pll_set_term_language')) {
+    if (get_option('ds_news_cat') === '2' || !function_exists('pll_set_term_language')) {
         return;
     }
-    $names = ds_sec_strings()['m_news'];
     $map = get_option('ds_cat_map', []);
+    foreach (['news' => 'm_news', 'realestate' => 'm_realestate'] as $ckey => $sk) {
+    $names = ds_sec_strings()[$sk];
     $group = [];
     foreach (ds_langs() as $slug => $l) {
-        $term_slug = 'news' . ($slug === 'en' ? '' : '-' . $slug);
+        $term_slug = $ckey . ($slug === 'en' ? '' : '-' . $slug);
         $t = get_term_by('slug', $term_slug, 'category');
         $id = $t ? $t->term_id : 0;
         if (!$id) {
@@ -170,15 +173,16 @@ add_action('admin_init', function () {
             $id = $r['term_id'];
         }
         pll_set_term_language($id, $slug);
-        update_term_meta($id, 'ds_key', 'news');
+        update_term_meta($id, 'ds_key', $ckey);
         $group[$slug] = $id;
     }
     if ($group) {
         pll_save_term_translations($group);
-        $map['news'] = $group;
-        update_option('ds_cat_map', $map);
-        update_option('ds_news_cat', '1');
+        $map[$ckey] = $group;
     }
+    }
+    update_option('ds_cat_map', $map);
+    update_option('ds_news_cat', '2');
 });
 
 /* ------------------------------------------------------------------ */

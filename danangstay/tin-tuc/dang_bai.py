@@ -2,7 +2,7 @@
 
 python3 dang_bai.py <file.html> "<Tiêu đề>" "<slug>" "<Mô tả 140-160 ký tự>" [--lang vi] [--cat news] [--tags quy-dinh-moi] [--dich-cua 213]
 
---cat   : news | plan | places | food | culture   (mặc định news)
+--cat   : news | plan | places | food | culture | realestate   (mặc định news)
 --lang  : vi | ko | en                            (mặc định vi)
 --tags  : slug thẻ, cách nhau dấu phẩy; thẻ chưa có sẽ được tạo
 --dich-cua : ID bài gốc (vd bản VI) để liên kết bản dịch qua Polylang
@@ -16,9 +16,9 @@ import argparse, json, os, re, sys, urllib.request, urllib.parse
 
 BASE = "https://danangstay.com.vn/wp-json"
 CATS = {  # slug gốc -> ID theo ngôn ngữ
-    "vi": {"news": 129, "plan": 91, "places": 75, "food": 59, "culture": 43},
-    "ko": {"news": 120, "plan": 85, "places": 69, "food": 53, "culture": 37},
-    "en": {"news": 115},
+    "vi": {"news": 129, "plan": 91, "places": 75, "food": 59, "culture": 43, "realestate": 210},
+    "ko": {"news": 120, "plan": 85, "places": 69, "food": 53, "culture": 37, "realestate": 201},
+    "en": {"news": 115, "realestate": 196},
 }
 
 
