@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://tuoitre.vn/saigontimes/tan-a-dai-thanh-ra-mat-khu-do-thi-meyhomes-capital-phu-quoc-106200662.htm",
+  "https://vnexpress.net/ra-mat-giai-doan-2-du-an-meyhomes-capital-phu-quoc-4479897.html",
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html"
+ ],
+ "vi": {
+  "title": "Meyhomes Capital Phú Quốc: khu đô thị của Tân Á Đại Thành ở An Thới",
+  "slug": "du-an-meyhomes-capital-phu-quoc",
+  "excerpt": "Meyhomes Capital Phú Quốc: khu đô thị của Tân Á Đại Thành – Meyland (Meygroup) tại An Thới, ra mắt năm 2020, giai đoạn 2 Crystal City 52,22 ha; nhiều phân khu đã vận hành.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Meyhomes Capital Phu Quoc: Tan A Dai Thanh township in An Thoi",
+  "slug": "meyhomes-capital-phu-quoc-project",
+  "excerpt": "Meyhomes Capital Phu Quoc: a Tan A Dai Thanh – Meyland (Meygroup) township in An Thoi, launched in 2020, with a 52.22-hectare Crystal City phase 2; several zones in operation.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "메이홈즈 캐피털 푸꾸옥: 안터이의 떤아다이탄 도시 단지",
+  "slug": "meyhomes-capital-phu-quoc-project-ko",
+  "excerpt": "메이홈즈 캐피털 푸꾸옥: 안터이에 있는 떤아다이탄–메이랜드(메이그룹)의 도시 단지. 2020년 출시, 2단계 크리스털 시티 52.22ha, 여러 구역 운영 중. 규모와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Meyhomes Capital Phu Quoc: город-квартал Tan A Dai Thanh в Антхое",
+  "slug": "meyhomes-capital-phu-quoc-project-ru",
+  "excerpt": "Meyhomes Capital Phu Quoc: городской квартал Tan A Dai Thanh – Meyland (Meygroup) в Антхое, запущен в 2020 году; вторая очередь Crystal City — 52,22 га; часть зон уже работает.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Meyhomes Capital：新亚大成在安泰的新城区",
+  "slug": "meyhomes-capital-phu-quoc-project-zh",
+  "excerpt": "Meyhomes Capital Phu Quoc：新亚大成–Meyland（Meygroup）在安泰的城区项目，2020年推出，二期Crystal City占地52.22公顷，多个分区已运营。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

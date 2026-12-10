@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "kembeach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/ngoi-lang-nhiet-doi-sun-tropical-village-thu-hut-gioi-thuong-luu-4374503.html",
+  "https://tuoitre.vn/sun-tropical-village-manh-ghep-moi-day-hap-luc-cua-he-sinh-thai-nam-phu-quoc-20211027121708496.htm",
+  "https://vnexpress.net/sun-tropical-village-hap-luc-moi-cua-he-sinh-thai-nam-phu-quoc-4377693.html"
+ ],
+ "vi": {
+  "title": "Sun Tropical Village: làng biệt thự nhiệt đới ở Bãi Kem",
+  "slug": "du-an-sun-tropical-village-phu-quoc",
+  "excerpt": "Sun Tropical Village: khu biệt thự khoảng 14 ha, 346 căn phong cách Tropical – Indochine của Sun Property (Sun Group) cạnh Bãi Kem, Nam Phú Quốc, ra mắt 29/10/2021.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Tropical Village: tropical villa village at Kem Beach",
+  "slug": "sun-tropical-village-phu-quoc-project",
+  "excerpt": "Sun Tropical Village: Sun Property's (Sun Group) roughly 14-hectare estate of 346 Tropical-Indochine villas beside Kem Beach, southern Phu Quoc, launched on 29 October 2021.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "썬 트로피컬 빌리지: 껨 해변의 열대 빌라 마을",
+  "slug": "sun-tropical-village-phu-quoc-project-ko",
+  "excerpt": "썬 트로피컬 빌리지: 푸꾸옥 남부 껨 해변 옆에 있는 썬 프로퍼티(썬그룹)의 약 14ha, 트로피컬-인도차이나 양식 빌라 346채 단지. 2021년 10월 29일 공식 출시.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Tropical Village: тропическая вилльная деревня у пляжа Кем",
+  "slug": "sun-tropical-village-phu-quoc-project-ru",
+  "excerpt": "Sun Tropical Village: посёлок Sun Property (Sun Group) около 14 га из 346 вилл в стиле Tropical-Indochine у пляжа Кем на юге Фукуока; официальный запуск — 29 октября 2021 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Sun Tropical Village：Kem海滩热带别墅村",
+  "slug": "sun-tropical-village-phu-quoc-project-zh",
+  "excerpt": "Sun Tropical Village：Sun Property（Sun Group）在富国岛南部Kem海滩旁约14公顷、346栋热带-印度支那风格别墅的社区，2021年10月29日正式推出。本文整理规模与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

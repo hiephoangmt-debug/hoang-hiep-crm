@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/bim-land-gioi-thieu-du-an-biet-thu-nghi-duong-tai-phu-quoc-3897189.html",
+  "https://dantri.com.vn/bat-dong-san/sailing-club-villas-phu-quoc-diem-sang-bat-dong-san-dau-nam-2019-20190319145636185.htm",
+  "https://vnexpress.net/hanh-trinh-truyen-cam-hung-cho-nha-dau-tu-cua-sailing-club-4522318.html"
+ ],
+ "vi": {
+  "title": "Sailing Club Villas Phu Quoc: 130 biệt thự tại Phu Quoc Marina",
+  "slug": "du-an-sailing-club-villas-phu-quoc",
+  "excerpt": "Sailing Club Villas Phu Quoc: dự án 130 biệt thự nghỉ dưỡng trên 7,5 ha của BIM Land tại Phu Quoc Marina, Bãi Trường, giới thiệu tháng 3/2019, Sailing Club Leisure Group quản lý.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sailing Club Villas Phu Quoc: 130 villas at Phu Quoc Marina",
+  "slug": "sailing-club-villas-phu-quoc-project",
+  "excerpt": "Sailing Club Villas Phu Quoc: BIM Land's 130 resort villas on 7.5 hectares at Phu Quoc Marina, Long Beach, introduced in March 2019 and managed by Sailing Club Leisure Group.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "세일링 클럽 빌라 푸꾸옥: 푸꾸옥 마리나 빌라 130채",
+  "slug": "sailing-club-villas-phu-quoc-project-ko",
+  "excerpt": "세일링 클럽 빌라 푸꾸옥: 바이쯔엉 푸꾸옥 마리나에 있는 BIM Land의 7.5ha 리조트 빌라 130채. 2019년 3월 공개, 세일링 클럽 레저 그룹 관리. 규모와 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sailing Club Villas Phu Quoc: 130 вилл в Phu Quoc Marina",
+  "slug": "sailing-club-villas-phu-quoc-project-ru",
+  "excerpt": "Sailing Club Villas Phu Quoc: 130 курортных вилл BIM Land на 7,5 га в Phu Quoc Marina на Лонг-Бич; проект представлен в марте 2019 года, управление — Sailing Club Leisure Group.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Sailing Club Villas：Phu Quoc Marina的130栋别墅",
+  "slug": "sailing-club-villas-phu-quoc-project-zh",
+  "excerpt": "Sailing Club Villas Phu Quoc：BIM Land在长滩Phu Quoc Marina占地7.5公顷的130栋度假别墅，2019年3月推出，由Sailing Club Leisure Group管理。本文整理规模与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

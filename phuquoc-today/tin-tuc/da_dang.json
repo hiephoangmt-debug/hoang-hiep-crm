@@ -102,7 +102,21 @@
   "https://dantri.com.vn/kinh-doanh/bim-group-ra-mat-khu-nghi-duong-5-sao-intercontinental-phu-quoc-long-beach-resort-20190109204854293.htm",
   "https://vnexpress.net/mo-ban-biet-thu-nghi-duong-sonasea-villas-phu-quoc-3326126.html",
   "https://vietnamnet.vn/dong-tho-du-an-sonasea-condotel-villas-phu-quoc-375029.html",
-  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html"
+  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html",
+  "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-truong-biet-thu-mau-regent-residences-phu-quoc-20171211175913244.htm",
+  "https://vnexpress.net/ra-mat-du-an-nghi-duong-6-sao-regent-residences-phu-quoc-3691031.html",
+  "https://vnexpress.net/bon-khu-nghi-duong-moi-cho-he-2022-4472327.html",
+  "https://tuoitre.vn/michelin-guide-gioi-thieu-khu-nghi-duong-regent-phu-quoc-20240328140254737.htm",
+  "https://vnexpress.net/bim-land-gioi-thieu-du-an-biet-thu-nghi-duong-tai-phu-quoc-3897189.html",
+  "https://dantri.com.vn/bat-dong-san/sailing-club-villas-phu-quoc-diem-sang-bat-dong-san-dau-nam-2019-20190319145636185.htm",
+  "https://vnexpress.net/hanh-trinh-truyen-cam-hung-cho-nha-dau-tu-cua-sailing-club-4522318.html",
+  "https://vnexpress.net/ngoi-lang-nhiet-doi-sun-tropical-village-thu-hut-gioi-thuong-luu-4374503.html",
+  "https://tuoitre.vn/sun-tropical-village-manh-ghep-moi-day-hap-luc-cua-he-sinh-thai-nam-phu-quoc-20211027121708496.htm",
+  "https://vnexpress.net/sun-tropical-village-hap-luc-moi-cua-he-sinh-thai-nam-phu-quoc-4377693.html",
+  "https://tuoitre.vn/saigontimes/tan-a-dai-thanh-ra-mat-khu-do-thi-meyhomes-capital-phu-quoc-106200662.htm",
+  "https://vnexpress.net/ra-mat-giai-doan-2-du-an-meyhomes-capital-phu-quoc-4479897.html",
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html",
+  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html"
  ],
  "bai": {
   "news-fora-hot-list-2027": {
@@ -328,6 +342,41 @@
    "ko": 1814,
    "ru": 1816,
    "zh": 1818
+  },
+  "duan-regent-residences-phu-quoc": {
+   "vi": 1820,
+   "en": 1822,
+   "ko": 1824,
+   "ru": 1826,
+   "zh": 1828
+  },
+  "duan-sailing-club-villas-phu-quoc": {
+   "vi": 1830,
+   "en": 1832,
+   "ko": 1834,
+   "ru": 1836,
+   "zh": 1838
+  },
+  "duan-sun-tropical-village": {
+   "vi": 1840,
+   "en": 1842,
+   "ko": 1844,
+   "ru": 1846,
+   "zh": 1848
+  },
+  "duan-meyhomes-capital-phu-quoc": {
+   "vi": 1850,
+   "en": 1852,
+   "ko": 1854,
+   "ru": 1856,
+   "zh": 1858
+  },
+  "duan-the-residence-phu-quoc": {
+   "vi": 1860,
+   "en": 1862,
+   "ko": 1864,
+   "ru": 1866,
+   "zh": 1868
   }
  }
 }

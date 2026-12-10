@@ -1,0 +1,43 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html"
+ ],
+ "vi": {
+  "title": "The Residence Phu Quoc: biệt thự biển và TR Mall ở Bãi Trường",
+  "slug": "du-an-the-residence-phu-quoc",
+  "excerpt": "The Residence Phu Quoc: dự án biệt thự nghỉ dưỡng của Hạ tầng Đô thị Corporation tại Bãi Trường, Phú Quốc, vận hành từ 2023, có trung tâm thương mại TR Mall.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "The Residence Phu Quoc: beach villas and TR Mall on Long Beach",
+  "slug": "the-residence-phu-quoc-project",
+  "excerpt": "The Residence Phu Quoc: a villa resort by Ha Tang Do Thi Corporation on Long Beach, Phu Quoc, operating since 2023, with the TR Mall shopping centre.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "더 레지던스 푸꾸옥: 바이쯔엉의 해변 빌라와 TR 몰",
+  "slug": "the-residence-phu-quoc-project-ko",
+  "excerpt": "더 레지던스 푸꾸옥: 푸꾸옥 바이쯔엉에 있는 하땅도티 코퍼레이션의 빌라 리조트. 2023년부터 운영, TR 몰 쇼핑센터 포함. 현황과 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "The Residence Phu Quoc: виллы у моря и TR Mall на Лонг-Бич",
+  "slug": "the-residence-phu-quoc-project-ru",
+  "excerpt": "The Residence Phu Quoc: вилльный курорт Ha Tang Do Thi Corporation на Лонг-Бич, Фукуок, работает с 2023 года, есть торговый центр TR Mall. Статус и юридические нюансы.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛The Residence：长滩海滨别墅与TR Mall",
+  "slug": "the-residence-phu-quoc-project-zh",
+  "excerpt": "The Residence Phu Quoc：Hạ tầng Đô thị Corporation在富国岛长滩的别墅度假项目，2023年起运营，配有TR Mall购物中心。本文整理现状与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}
