@@ -4793,6 +4793,83 @@ HTML
 		'sources'  => array( 'https://thoibaonganhang.vn/shophouse-peninsula-da-nang-tung-chinh-sach-uu-dai-voi-gia-ban-chi-tu-79-trieum2-169394.html', 'https://nongnghiepmoitruong.vn/tiem-nang-dau-tu-doc-ton-cua-shophouse-khoi-de-peninsula-da-nang-d769657.html' ),
 	);
 
+
+	/* ---------------- 10/12 14:30 – So sánh căn hộ ven biển Võ Nguyên Giáp ---------------- */
+	$posts[] = array(
+		'slug'     => 'can-ho-ven-bien-vo-nguyen-giap',
+		'title'    => 'Căn hộ ven biển Võ Nguyên Giáp 2026: so sánh 7 dự án mặt biển Mỹ Khê – pháp lý, giá từ, giá thuê',
+		'excerpt'  => 'Căn hộ ven biển Võ Nguyên Giáp cuối 2026: so sánh 7 dự án dọc biển Mỹ Khê – Newtown Diamond, Sun Saphia Residence, Nobu, À La Carte, Times Square, Soleil Ánh Dương, Altara Suites – theo pháp lý, loại hình, giá từ và giá thuê tham khảo.',
+		'keyword'  => 'căn hộ ven biển Võ Nguyên Giáp',
+		'keywords_extra' => array( 'căn hộ mặt biển Mỹ Khê', 'so sánh căn hộ ven biển Đà Nẵng', 'căn hộ sở hữu lâu dài ven biển' ),
+		'project'  => 'sun-saphia-residence',
+		'schedule' => '2026-12-10 14:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Căn hộ ven biển', 'Võ Nguyên Giáp', 'Biển Mỹ Khê', 'Sun Saphia Residence', 'Nobu Residences' ),
+		'image'    => 'plugin:img/sun-saphia/sun-saphia-phoi-canh-thap-bien-hoang-hon.jpg',
+		'image_alt' => 'Căn hộ ven biển Võ Nguyên Giáp – tòa tháp Sun Saphia Residence nhìn biển Mỹ Khê lúc hoàng hôn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Căn hộ ven biển Võ Nguyên Giáp</strong> là nhóm sản phẩm được hỏi nhiều nhất ở Đà Nẵng cuối năm 2026: các tòa tháp nằm ngay trục đường biển Võ Nguyên Giáp, nhìn thẳng ra biển Mỹ Khê. Hiệp tổng hợp 7 dự án đang có hàng dọc tuyến này, từ phía Nam (Newtown Diamond) lên phía Bắc (Altara Suites), so theo bốn tiêu chí khách hay hỏi: pháp lý, loại hình, giá từ và giá thuê tham khảo.</p>
+<!--hh-featured-->
+<h2>Bảng so sánh căn hộ ven biển Võ Nguyên Giáp</h2>
+<table>
+<thead><tr><th>Dự án</th><th>Pháp lý</th><th>Loại hình</th><th>Giá từ (tham khảo)</th><th>Giá thuê tham khảo</th></tr></thead>
+<tbody>
+<tr><td><a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a></td><td>Sở hữu lâu dài</td><td>Căn hộ chung cư 1 – 3PN</td><td>Từ 70 triệu/m², 1PN từ 3,5 tỷ</td><td>20 – 35 triệu/tháng (dự kiến)</td></tr>
+<tr><td><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a></td><td>50 năm, đến 09/2076</td><td>Căn hộ thương mại dịch vụ studio, 1PN+, 2PN</td><td>Từ 70 triệu/m², từ 2,13 tỷ</td><td>15 – 25 triệu/tháng (dự kiến từ 11/2028)</td></tr>
+<tr><td><a href="/du-an/nobu-da-nang/">Nobu Residences</a></td><td>Đến 31/12/2060</td><td>Căn hộ khách sạn hàng hiệu studio – 3PN, Sky Villa</td><td>Từ 145 triệu/m², từ 5,6 tỷ</td><td>Cam kết 6%/năm 2 năm đầu, sau đó chia 40% doanh thu</td></tr>
+<tr><td>À La Carte</td><td>Sở hữu lâu dài</td><td>Căn hộ khách sạn 1 – 3PN</td><td>Từ 80 triệu/m², từ 5,4 tỷ</td><td>15 – 26 triệu/tháng</td></tr>
+<tr><td><a href="/du-an/times-square-da-nang/">Times Square</a></td><td>Sở hữu lâu dài (4 tòa CT1, CT2, CT3, CT7)</td><td>Căn hộ cao cấp studio – 3PN, penthouse</td><td>Từ 135 triệu/m²</td><td>25 – 55 triệu/tháng (dự kiến)</td></tr>
+<tr><td><a href="/du-an/wyndham-soleil-da-nang/">Soleil Ánh Dương</a></td><td>Đến khoảng 10/2067</td><td>Căn hộ khách sạn studio, 1PN, 2PN</td><td>Từ 85 triệu/m², từ 2,5 tỷ</td><td>18 – 35 triệu/tháng</td></tr>
+<tr><td>Altara Suites</td><td>Sở hữu lâu dài (sổ hồng)</td><td>Căn hộ chung cư / dịch vụ 1PN+, 2PN</td><td>Từ 85 triệu/m², từ 5,3 tỷ</td><td>22 – 32 triệu/tháng</td></tr>
+</tbody>
+</table>
+<p>Giá căn hộ ven biển Võ Nguyên Giáp trong bảng là mức "giá từ" tham khảo trên thị trường tháng 12/2026, thay đổi theo giỏ hàng, tầng, hướng nhìn và chính sách từng thời điểm. Giá thuê là mức kỳ vọng tham khảo, chưa trừ phí quản lý, phí vận hành và thuế.</p>
+<!--hh-img:img/newtown/newtown-diamond-toa-thap-ven-bien-truong-sa.jpg|Căn hộ ven biển Võ Nguyên Giáp phía Nam – tòa tháp Newtown Diamond (phối cảnh chủ đầu tư)-->
+<h2>Pháp lý căn hộ ven biển Võ Nguyên Giáp: lâu dài hay có thời hạn?</h2>
+<p>Đây là khác biệt lớn nhất giữa các dự án căn hộ ven biển Võ Nguyên Giáp. Newtown Diamond, Times Square, À La Carte và Altara Suites được giới thiệu là sở hữu lâu dài. Ba dự án còn lại trên đất thương mại dịch vụ, có thời hạn: Nobu Residences đến 31/12/2060, Soleil Ánh Dương đến khoảng tháng 10/2067, Sun Saphia Residence 50 năm từ 17/09/2026, tức đến khoảng 09/2076.</p>
+<p>Với dự án có thời hạn, người mua không đăng ký thường trú, chỉ đăng ký tạm trú – xem bài <a href="/dang-ky-thuong-tru-sun-saphia-residence/">đăng ký thường trú Sun Saphia Residence</a>. Đổi lại, giá vào thường thấp hơn và phù hợp mục đích nghỉ dưỡng, cho thuê.</p>
+<h2>Giá căn hộ ven biển Võ Nguyên Giáp: ba nhóm rõ rệt</h2>
+<ul>
+<li><strong>Nhóm vốn vừa (từ khoảng 2 – 3,5 tỷ):</strong> Sun Saphia Residence (từ 2,13 tỷ), Soleil Ánh Dương (từ 2,5 tỷ), Newtown Diamond (1PN từ 3,5 tỷ).</li>
+<li><strong>Nhóm trung cao (từ khoảng 5 tỷ):</strong> Altara Suites, À La Carte.</li>
+<li><strong>Nhóm hàng hiệu, cao cấp (từ 135 triệu/m² trở lên):</strong> Nobu Residences, Times Square.</li>
+</ul>
+<!--hh-img:img/sun-saphia/sun-saphia-phoi-canh-dem-toa-thap-ven-bien.jpg|Sun Saphia Residence – căn hộ ven biển Võ Nguyên Giáp có mức vào thấp nhất nhóm, từ 2,13 tỷ (phối cảnh chủ đầu tư)-->
+<h2>Cho thuê: căn hộ ven biển Võ Nguyên Giáp nào hợp?</h2>
+<p>Nobu Residences là dự án duy nhất trong nhóm có chương trình cam kết rõ: 6%/năm trong 2 năm đầu, từ năm thứ 3 chia 40% doanh thu, ủy thác vận hành bắt buộc 10 năm – hợp người muốn thu nhập thụ động và không tự quản lý. Các dự án còn lại để chủ căn tự cho thuê hoặc chọn đơn vị vận hành, giá thuê tham khảo 15 – 55 triệu/tháng tùy loại căn và vị trí. Studio, 1PN vốn nhỏ thường dễ lấp đầy hơn với khách du lịch ngắn ngày.</p>
+<!--hh-img:img/nobu-da-nang/nobu-da-nang-phoi-canh-thap-ven-bien-my-khe.jpg|Nobu Residences – căn hộ hàng hiệu ven biển Mỹ Khê, có chương trình cam kết cho thuê (phối cảnh chủ đầu tư)-->
+<h2>Chọn căn hộ ven biển Võ Nguyên Giáp theo mục đích</h2>
+<ul>
+<li><strong>Mua để ở lâu dài, cần sổ hồng:</strong> Newtown Diamond, Times Square, Altara Suites.</li>
+<li><strong>Vốn từ 2 – 3 tỷ, đầu tư cho thuê:</strong> Sun Saphia Residence, Soleil Ánh Dương.</li>
+<li><strong>Tài sản hàng hiệu, thu nhập thụ động:</strong> Nobu Residences.</li>
+</ul>
+<p>Khách đang cân nhắc cũng có thể xem thêm bài <a href="/nobu-hay-the-legend-can-ho-cao-cap-da-nang/">Nobu hay The Legend</a> và <a href="/dau-tu-cho-thue-da-nang-so-sanh-loai-hinh/">đầu tư cho thuê Đà Nẵng nên chọn loại hình nào</a>.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Trục căn hộ ven biển Võ Nguyên Giáp đã gần kín quỹ đất mặt biển, nên mỗi dự án mới ra hàng đều được so trực tiếp với hàng xóm. Hiệp khuyên khách đừng chỉ so giá trên mét vuông: hãy đặt cạnh nhau thời hạn sở hữu, tổng tiền một căn, chi phí vận hành và cách cho thuê. Một căn 2 tỷ có thời hạn 50 năm và một căn 5 tỷ sở hữu lâu dài phục vụ hai mục đích rất khác nhau.</p>
+<p>Cần bảng giá, giỏ hàng và chính sách đang áp dụng của từng dự án, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: tổng hợp thông tin thị trường tháng 12/2026 và dữ liệu dự án trên hiephoangmt.com; thời hạn sở hữu Nobu theo <a href="https://noburesidencesdanang.vn/">trang chính thức dự án</a>. Giá và giá thuê mang tính tham khảo, có thể thay đổi theo giỏ hàng, tầng, hướng và chính sách từng thời điểm.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Căn hộ ven biển Võ Nguyên Giáp 2026: so sánh 7 dự án',
+			'desc'      => 'Căn hộ ven biển Võ Nguyên Giáp 2026: so sánh 7 dự án mặt biển Mỹ Khê theo pháp lý lâu dài hay có thời hạn, loại hình, giá từ và giá thuê tham khảo.',
+			'points'    => array(
+				'Căn hộ ven biển Võ Nguyên Giáp: 7 dự án dọc biển Mỹ Khê, từ Newtown Diamond đến Altara Suites',
+				'4 dự án sở hữu lâu dài; Nobu đến 2060, Soleil đến 2067, Sun Saphia đến 2076',
+				'Giá vào thấp nhất: Sun Saphia Residence từ 2,13 tỷ; cao nhất: Nobu từ 145 triệu/m²',
+				'Nobu có cam kết 6%/năm 2 năm đầu, ủy thác vận hành 10 năm',
+			),
+			'faq'       => array(
+				array( 'Căn hộ ven biển Võ Nguyên Giáp nào sở hữu lâu dài?', 'Newtown Diamond, Times Square, À La Carte và Altara Suites được giới thiệu là sở hữu lâu dài; Nobu, Soleil Ánh Dương, Sun Saphia Residence có thời hạn.' ),
+				array( 'Căn hộ ven biển Võ Nguyên Giáp giá rẻ nhất bao nhiêu?', 'Theo giá tham khảo tháng 12/2026, Sun Saphia Residence có mức vào từ khoảng 2,13 tỷ, tiếp theo là Soleil Ánh Dương từ 2,5 tỷ.' ),
+				array( 'Dự án nào có cam kết cho thuê?', 'Nobu Residences cam kết 6%/năm trong 2 năm đầu, từ năm 3 chia 40% doanh thu, ủy thác bắt buộc 10 năm.' ),
+				array( 'Mua căn hộ ven biển có đăng ký thường trú được không?', 'Dự án sở hữu lâu dài đăng ký thường trú được; dự án trên đất thương mại dịch vụ có thời hạn chỉ đăng ký tạm trú.' ),
+			),
+		),
+		'sources'  => array( 'https://noburesidencesdanang.vn/' ),
+	);
+
 	return $posts;
 }
 
