@@ -1424,3 +1424,4 @@ body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important;
 .pmap__cta span { font: 500 14px/1.3 var(--sans); opacity: .95; }
 .pmap__cta b { font: 700 16px/1.3 var(--sans); }
 @media (max-width: 860px) { .pmap__regions { grid-template-columns: 1fr 1fr; } .pmap__stats b { font-size: 26px; } }
+@media (min-width: 861px) { .pmap--pj .pmap__chips { max-height: 440px; overflow-y: auto; padding-right: 6px; align-content: flex-start; scrollbar-width: thin; } }
