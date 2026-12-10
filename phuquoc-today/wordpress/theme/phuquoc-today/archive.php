@@ -8,12 +8,18 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
     <span class="kicker"><?php echo esc_html(ds_text('journal_kicker')); ?></span>
     <h1><?php echo esc_html(single_term_title('', false) ?: ds_text('nav_journal')); ?></h1>
     <?php if ($term && !empty($term->description)) : ?><p><?php echo esc_html($term->description); ?></p><?php endif; ?>
+    <?php if ($key === 'realestate') : ?>
+    <nav class="filter" aria-label="<?php echo esc_attr(ds_sec_t('m_realestate')); ?>">
+      <?php foreach (ds_menu() as $m) { if (!empty($m['children']) && $m['url'] === ds_cat_link('realestate')) { foreach ($m['children'] as $c) { $cur = $c['url'] === ds_cat_link('realestate'); echo '<a href="' . esc_url($c['url']) . '"' . ($cur ? ' aria-current="page"' : '') . '>' . esc_html($c['label']) . '</a>'; } } } ?>
+    </nav>
+    <?php else : ?>
     <nav class="filter" aria-label="<?php echo esc_attr(ds_text('nav_journal')); ?>">
+      <a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a>
       <?php foreach (['culture' => ds_sec_t('dc_culture'), 'food' => ds_text('nav_food'), 'places' => ds_text('nav_places'), 'plan' => ds_sec_t('m_tips'), 'news' => ds_sec_t('m_news'), 'hotels' => ds_sec_t('m_hotels')] as $k => $label) : ?>
         <a href="<?php echo esc_url(ds_cat_link($k)); ?>"<?php echo $k === $key ? ' aria-current="page"' : ''; ?>><?php echo esc_html($label); ?></a>
       <?php endforeach; ?>
-      <a href="<?php echo esc_url(ds_route_url('events')); ?>"><?php echo esc_html(ds_sec_t('m_events')); ?></a>
     </nav>
+    <?php endif; ?>
   </div>
 </header>
 
