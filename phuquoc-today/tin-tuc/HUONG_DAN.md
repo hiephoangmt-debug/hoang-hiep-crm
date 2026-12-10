@@ -79,7 +79,7 @@ Hai buổi mỗi tuần, ngoài tin báo, tìm thêm **chính sách, ưu đãi �
 **Hết hạn:** ưu đãi đã hết hạn hoặc không còn trên trang chính thức thì bỏ.
 
 **Cách viết:**
-- Gom 3–6 ưu đãi còn hiệu lực thành 1 bài dạng "Ưu đãi Phú Quốc tuần này: …" (`cat` = "news", key `news-uu-dai-<yyyy-mm-dd>`). Hoặc 1 bài riêng nếu ưu đãi rất lớn.
+- Gom 3–6 ưu đãi còn hiệu lực thành 1 bài dạng "Ưu đãi Phú Quốc tuần này: …" (`cat` = "deals" – chuyên mục "Ưu đãi & khuyến mại", hiện trên trang Sự kiện; key `deals-uu-dai-<yyyy-mm-dd>`). Hoặc 1 bài riêng nếu ưu đãi rất lớn.
 - Viết khách quan, không khen quá lời, không so sánh chê nơi khác.
 - Thêm 1 câu nhắc khách kiểm tra lại điều kiện trực tiếp với khách sạn trước khi đặt.
 - Golden Mountain: chỉ đưa vào nếu có ưu đãi thật được công bố.
@@ -112,3 +112,18 @@ Ngoài tin tức, mỗi ngày đăng **1 bài** theo dòng `[ ]` đầu tiên tr
 **Key thư mục:** `bai/<culture|plan|places|food>-<ten-ngan>/`. Đăng bằng `python3 dang_tin.py <key>` (đủ 5 thứ tiếng như tin tức).
 
 **Lưu:** commit cả `kinh-nghiem/chu_de.md`.
+
+## Trang Sự kiện (/vi/events/) và chuyên mục Ưu đãi
+
+**Thêm sự kiện có ngày cụ thể:** khi tin báo hoặc trang chính thức nêu một sự kiện có ngày cụ thể ở Phú Quốc (lễ hội, countdown, show, giải chạy, hội chợ, tiệc mùa lễ của resort lớn…), thêm vào lịch bằng lệnh:
+
+```
+curl -s -H "X-PQ-Token: x" -H "Content-Type: application/json" -d '{"key":"<khoá-không-dấu-duy-nhất>","title_en":"...","title_vi":"...","start":"YYYY-MM-DD","end":"YYYY-MM-DD hoặc rỗng","city":"danang|hoian|hue","venue":"...","desc_en":"...","desc_vi":"...","source":"<link nguồn>","recurring":""}' https://phuquoc-today.com/wp-json/pqt/v1/event
+```
+
+- **Mã vùng (`city`):** danang = Bắc đảo (Gành Dầu, Grand World, Bãi Dài); hoian = Dương Đông, Bãi Trường, Ông Lang; hue = Nam đảo (An Thới, Bãi Kem, Bãi Sao, Hòn Thơm, Sunset Town).
+- **Không trùng:** gửi lại cùng `key` thì cập nhật, không tạo trùng. Thêm `"delete":true` để xoá.
+- **Chỉ ngày đã xác minh:** chưa có ngày chính thức thì không thêm.
+
+**Khi lịch sự kiện ít:** nếu trang Sự kiện có dưới 3 sự kiện sắp diễn ra trong 30 ngày tới thì làm bài ưu đãi ngay hôm đó, kể cả không phải thứ Hai hay thứ Năm. Bài ưu đãi đăng vào chuyên mục `deals` và tự hiện trên trang Sự kiện.
+- **Đếm sự kiện:** `curl -s https://phuquoc-today.com/vi/events/ | grep -c 'class="ev"'`. Kết quả gồm cả sự kiện đã qua; xem thêm phần "Sắp diễn ra".

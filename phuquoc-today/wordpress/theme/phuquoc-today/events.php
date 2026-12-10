@@ -18,6 +18,19 @@ foreach ($upcoming as $row) {
   </div>
 </header>
 
+<?php if (!$groups) : ?>
+<?php $deals = ds_deals_posts(6); $deals_shown = true; if ($deals) : ?>
+<section class="section section--ivory section--tight ev-deals">
+  <div class="wrap">
+    <div class="section-head"><div><h2><?php echo esc_html(ds_sec_t('ev_deals_h')); ?></h2><p class="lede"><?php echo esc_html(ds_sec_t('ev_deals_intro')); ?></p></div>
+    <a class="link-arrow" href="<?php echo esc_url(ds_cat_link('deals')); ?>"><?php echo esc_html(ds_sec_t('ev_deals_more')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a></div>
+    <div class="journal"><?php foreach ($deals as $p) {
+        ds_card($p);
+    } ?></div>
+  </div>
+</section>
+<?php endif; ?>
+<?php endif; ?>
 <section class="section section--dark section--tight">
   <div class="wrap">
     <h2 class="stats__h"><?php echo esc_html(ds_sec_t('stats_title')); ?></h2>
@@ -57,4 +70,17 @@ foreach ($upcoming as $row) {
   </div>
 </section>
 
+<?php if ($groups) : ?>
+<?php $deals = ds_deals_posts(6); if ($deals) : ?>
+<section class="section section--ivory section--tight ev-deals">
+  <div class="wrap">
+    <div class="section-head"><div><h2><?php echo esc_html(ds_sec_t('ev_deals_h')); ?></h2><p class="lede"><?php echo esc_html(ds_sec_t('ev_deals_intro')); ?></p></div>
+    <a class="link-arrow" href="<?php echo esc_url(ds_cat_link('deals')); ?>"><?php echo esc_html(ds_sec_t('ev_deals_more')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a></div>
+    <div class="journal"><?php foreach ($deals as $p) {
+        ds_card($p);
+    } ?></div>
+  </div>
+</section>
+<?php endif; ?>
+<?php endif; ?>
 <?php get_footer();

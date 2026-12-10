@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.5.8
+ * Version: 1.6.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -468,6 +468,56 @@ add_action('rest_api_init', function () {
             return ['ok' => true, 'meta' => array_map(function ($k) use ($id) {
                 return get_post_meta($id, $k, true);
             }, ['ds_key' => 'ds_key', 'ds_image' => 'ds_image'])];
+        },
+    ]);
+
+    // Thêm/sửa sự kiện trên trang Sự kiện (khoá "key" để không tạo trùng)
+    register_rest_route('pqt/v1', '/event', [
+        'methods' => 'POST',
+        'permission_callback' => function () {
+            return current_user_can('edit_posts');
+        },
+        'callback' => function (WP_REST_Request $r) {
+            $key = sanitize_key((string) $r->get_param('key'));
+            $title = sanitize_text_field((string) $r->get_param('title_en'));
+            if ($key === '' || $title === '') {
+                return new WP_Error('bad', 'Cần key và title_en', ['status' => 400]);
+            }
+            $found = get_posts(['post_type' => 'ds_event', 'post_status' => 'any', 'meta_key' => '_dse_key', 'meta_value' => $key, 'posts_per_page' => 1, 'lang' => '']);
+            if ($r->get_param('delete')) {
+                if ($found) {
+                    wp_delete_post($found[0]->ID, true);
+                }
+                return ['ok' => true, 'deleted' => (bool) $found];
+            }
+            $id = $found ? $found[0]->ID : wp_insert_post(['post_type' => 'ds_event', 'post_status' => 'publish', 'post_title' => $title]);
+            if (is_wp_error($id)) {
+                return $id;
+            }
+            if ($found) {
+                wp_update_post(['ID' => $id, 'post_title' => $title, 'post_status' => 'publish']);
+            }
+            $date = function ($v) {
+                return preg_match('/^\d{4}-\d{2}-\d{2}$/', (string) $v) ? $v : '';
+            };
+            $city = (string) $r->get_param('city');
+            $vals = [
+                'key' => $key,
+                'start' => $date($r->get_param('start')),
+                'end' => $date($r->get_param('end')),
+                'city' => in_array($city, ['danang', 'hoian', 'hue'], true) ? $city : 'danang',
+                'venue' => sanitize_text_field((string) $r->get_param('venue')),
+                'title_vi' => sanitize_text_field((string) $r->get_param('title_vi')),
+                'desc_en' => sanitize_textarea_field((string) $r->get_param('desc_en')),
+                'desc_vi' => sanitize_textarea_field((string) $r->get_param('desc_vi')),
+                'recurring' => sanitize_text_field((string) $r->get_param('recurring')),
+                'source' => esc_url_raw((string) $r->get_param('source')),
+            ];
+            foreach ($vals as $k => $v) {
+                update_post_meta($id, '_dse_' . $k, $v);
+            }
+            update_post_meta($id, '_dse_sort', $vals['start'] ?: '9999-12-31');
+            return ['ok' => true, 'id' => $id];
         },
     ]);
 

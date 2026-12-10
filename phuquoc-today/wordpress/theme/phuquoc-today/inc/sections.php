@@ -40,6 +40,10 @@ function ds_sec_strings()
         'press' => ['en' => 'From the press — updated automatically', 'ja' => '報道より（自動更新）', 'ko' => '언론 보도 (자동 업데이트)', 'zh' => '媒体报道（自动更新）', 'ru' => 'Из прессы — обновляется автоматически', 'vi' => 'Tin báo chí — tự động cập nhật', 'fr' => 'Dans la presse — mis à jour automatiquement', 'de' => 'Aus der Presse – automatisch aktualisiert'],
         'press_note' => ['en' => 'Headlines link to the original articles.', 'ja' => '見出しは元記事にリンクしています。', 'ko' => '제목을 누르면 원문 기사로 이동합니다.', 'zh' => '标题链接至原文。', 'ru' => 'Заголовки ведут на оригинальные статьи.', 'vi' => 'Bấm tiêu đề để đọc bài gốc.', 'fr' => 'Les titres renvoient aux articles d’origine.', 'de' => 'Die Überschriften führen zu den Originalartikeln.'],
 
+        'm_deals' => ['en' => 'Deals & offers', 'ko' => '특가·프로모션', 'zh' => '优惠活动', 'ru' => 'Акции и скидки', 'vi' => 'Ưu đãi & khuyến mại'],
+        'ev_deals_h' => ['en' => 'Deals & offers on now', 'ko' => '진행 중인 특가·프로모션', 'zh' => '正在进行的优惠', 'ru' => 'Действующие акции', 'vi' => 'Ưu đãi & khuyến mại đang diễn ra'],
+        'ev_deals_intro' => ['en' => 'Promotions from well-known resorts, hotels and attractions on the island, checked against official pages. Always confirm terms directly before booking.', 'ko' => '섬의 유명 리조트·호텔·관광지 프로모션을 공식 페이지 기준으로 정리했습니다. 예약 전 조건을 직접 확인하세요.', 'zh' => '岛上知名度假村、酒店和景点的优惠，均核对官方页面。预订前请直接确认条款。', 'ru' => 'Акции известных курортов, отелей и парков острова — по данным официальных сайтов. Перед бронированием уточняйте условия.', 'vi' => 'Chương trình khuyến mại, chính sách ưu đãi của các resort, khách sạn và khu vui chơi nổi tiếng trên đảo – đối chiếu với trang chính thức. Nên kiểm tra lại điều kiện trước khi đặt.'],
+        'ev_deals_more' => ['en' => 'All deals', 'ko' => '특가 전체 보기', 'zh' => '全部优惠', 'ru' => 'Все акции', 'vi' => 'Xem tất cả ưu đãi'],
         'ev_kicker' => ['en' => 'What’s on', 'ja' => 'イベント情報', 'ko' => '행사 정보', 'zh' => '活动日历', 'ru' => 'Афиша', 'vi' => 'Lịch sự kiện', 'fr' => 'Agenda', 'de' => 'Veranstaltungen'],
         'ev_title' => ['en' => 'Festivals & events in <em>Phu Quoc</em>', 'ko' => '<em>푸꾸옥</em> 축제와 행사', 'zh' => '<em>富国岛</em>节庆与活动', 'ru' => 'Праздники и события на <em>Фукуоке</em>', 'vi' => 'Lễ hội & sự kiện ở <em>Phú Quốc</em>'],
         'ev_intro' => ['en' => 'Festivals, holidays and events on Phu Quoc island with official dates and sources. Past events move down automatically.', 'ko' => '공식 일정과 출처를 담은 푸꾸옥 축제·행사 달력. 지난 행사는 자동으로 아래로 이동합니다.', 'zh' => '富国岛节庆、假日与活动，附官方日期和来源。已结束的活动会自动下移。', 'ru' => 'Праздники, выходные и события на острове Фукуок с официальными датами и источниками. Прошедшие события автоматически опускаются вниз.', 'vi' => 'Lịch lễ hội, sự kiện trên đảo Phú Quốc có ngày chính thức và nguồn dẫn. Sự kiện đã qua tự động chuyển xuống dưới.'],
@@ -145,12 +149,12 @@ add_action('admin_init', function () {
 
 function ds_ensure_news_cat($force = false)
 {
-    if ((!$force && get_option('ds_news_cat') === '3') || !function_exists('pll_set_term_language')) {
+    if ((!$force && get_option('ds_news_cat') === '4') || !function_exists('pll_set_term_language')) {
         return 'Extra categories: unchanged';
     }
     $map = get_option('ds_cat_map', []);
     $n = 0;
-    foreach (['news' => 'm_news', 'hotels' => 'm_hotels'] as $key => $str) {
+    foreach (['news' => 'm_news', 'hotels' => 'm_hotels', 'deals' => 'm_deals'] as $key => $str) {
         $names = ds_sec_strings()[$str];
         $group = [];
         foreach (ds_langs() as $slug => $l) {
@@ -175,8 +179,24 @@ function ds_ensure_news_cat($force = false)
         }
     }
     update_option('ds_cat_map', $map);
-    update_option('ds_news_cat', '3');
+    update_option('ds_news_cat', '4');
     return 'Extra categories ready: ' . $n;
+}
+
+add_action('init', function () {
+    if (get_option('ds_news_cat') !== '4' && function_exists('pll_set_term_language')) {
+        ds_ensure_news_cat(true);
+    }
+}, 30);
+
+/** Latest posts in the Deals category for the current language. */
+function ds_deals_posts($n = 6)
+{
+    $t = ds_cat_term('deals');
+    if (!$t) {
+        return [];
+    }
+    return get_posts(['post_type' => 'post', 'cat' => $t->term_id, 'posts_per_page' => $n, 'no_found_rows' => true]);
 }
 
 /* ------------------------------------------------------------------ */
