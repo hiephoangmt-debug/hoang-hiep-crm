@@ -83,3 +83,32 @@ Hai buổi mỗi tuần, ngoài tin báo, tìm thêm **chính sách, ưu đãi �
 - Viết khách quan, không khen quá lời, không so sánh chê nơi khác.
 - Thêm 1 câu nhắc khách kiểm tra lại điều kiện trực tiếp với khách sạn trước khi đặt.
 - Golden Mountain: chỉ đưa vào nếu có ưu đãi thật được công bố.
+
+## Bài hằng ngày: kinh nghiệm và con người Phú Quốc
+
+Ngoài tin tức, mỗi ngày đăng **1 bài** theo dòng `[ ]` đầu tiên trong `phuquoc-today/kinh-nghiem/chu_de.md`. Chủ đề xen kẽ CON NGƯỜI và KINH NGHIỆM.
+
+**Bài CON NGƯỜI (`cat` = "culture"):**
+- Giọng văn mộc, có hồn, như bài "Người Phú Quốc: hiền như nước vịnh mùa khô" (`/vi/nguoi-phu-quoc-hien-hoa/`), không quảng cáo.
+- Mở bằng một cảnh cụ thể: âm thanh, mùi, ánh sáng, việc tay đang làm. Kể quy trình nghề và nhịp sống bằng dữ kiện thật, có nguồn (báo, trang chính quyền, trang di sản).
+- Cuối bài viết vài câu cho cả hai người đọc: người địa phương thấy mình trong đó, người ngoài muốn đến xem.
+- **Không bịa:**
+  - không tên thật, không câu trích như phỏng vấn thật;
+  - nhân vật là "một chú ghe", "bà cụ bán cá"… và ghi rõ đây là lời kể;
+  - không số liệu không nguồn.
+- **Không chê:** không viết điều có thể làm người địa phương phật lòng.
+
+**Bài KINH NGHIỆM (`cat` = "plan", "places" hoặc "food"):**
+- 1.000–1.500 chữ, thực tế: bảng, lịch trình, giá chỉ ghi "tham khảo" kèm nguồn và thời điểm.
+- Phần "Câu hỏi thường gặp" đưa vào `faq` của meta.json.
+- Kiểm tra site chưa có bài cùng chủ đề trước khi viết (tìm bằng `wp/v2/posts?search=`). Đã có thì đánh `[x] (đã có)` và lấy dòng kế.
+
+**Dòng có [DS]:** thêm 1 đoạn tự nhiên và 1 link sang danangstay.com.vn. Bản vi dùng `/vi/` (ví dụ https://danangstay.com.vn/vi/flights/ hoặc một bài kinh nghiệm Đà Nẵng liên quan). Bản en và ko dùng trang tiếng Anh và `/ko/` tương ứng.
+- Viết như gợi ý thêm điểm đến, không bán hàng.
+- Bài không có [DS] thì không link DanangStay.
+
+**Bài con người hoặc có cảm xúc:** dùng ảnh làng chài, ghe, chợ, nhà thùng, rẫy tiêu. Khoá ảnh: boats, fishsauce, pepper, seafood, dinhcau, nightmarket, hoặc ảnh Wikimedia đúng chủ đề.
+
+**Key thư mục:** `bai/<culture|plan|places|food>-<ten-ngan>/`. Đăng bằng `python3 dang_tin.py <key>` (đủ 5 thứ tiếng như tin tức).
+
+**Lưu:** commit cả `kinh-nghiem/chu_de.md`.
