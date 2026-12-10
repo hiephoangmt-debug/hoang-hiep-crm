@@ -17,6 +17,7 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
   </div>
 </header>
 
+<?php if ($key === 'realestate' && !is_paged()) echo ds_project_map_section(); // phpcs:ignore ?>
 <?php if ($key === 'places' && !is_paged()) : echo ds_place_map_section(); // phpcs:ignore ?>
 <?php else : ?>
 <section class="section">

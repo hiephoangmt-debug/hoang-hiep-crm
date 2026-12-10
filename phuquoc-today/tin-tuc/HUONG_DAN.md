@@ -142,3 +142,14 @@ mkdir -p ~/pqt && cd ~/pqt && curl -s https://phuquoc-today.com/wp-json/pqt/v1/t
 cd ~/pqt && rm -f t.zip && zip -qr t.zip tin-tuc kinh-nghiem facebook logo -x 'tin-tuc/bai/*' && curl -s -F "package=@t.zip" https://phuquoc-today.com/wp-json/pqt/v1/toolkit
 ```
 Kết quả phải có `"ok":true`. Nếu sửa chính file HUONG_DAN.md thì cũng lưu như vậy.
+
+## Bất động sản (cat "realestate") và bản đồ dự án
+
+- **Lịch:** thứ Ba và thứ Sáu, hoặc khi có tin BĐS Phú Quốc quan trọng (dự án được duyệt, khởi công, bàn giao; quy hoạch; pháp lý; báo cáo thị trường). Key `realestate-<ten-ngan>-<yyyy-mm-dd>`.
+- **Giọng văn:** trung lập như tin tức. Mỗi số liệu (giá, nguồn cung, tỷ lệ hấp thụ, giao dịch) ghi nguồn và thời điểm. Không quảng cáo, không khuyên mua, không số điện thoại môi giới, không bịa giá. Không nhắc Golden Mountain trong bài BĐS.
+- **Ảnh:** không dùng ảnh phối cảnh của chủ đầu tư hay ảnh báo; dùng ảnh Wikimedia giấy phép tự do.
+- **Bản đồ dự án** (trang /vi/category/realestate-vi/): mỗi dự án lớn có nguồn tin cậy được thêm/cập nhật bằng
+```
+curl -s -H "Content-Type: application/json" -d '{"key":"<slug>","lat":10.xx,"lon":103.xx,"developer":"...","source":"<link>","posts":[<ID bài tiếng Việt>],"name_vi":"...","name_en":"...","name_ko":"...","name_ru":"...","name_zh":"...","type_vi":"...","type_en":"...","status_vi":"...","status_en":"...","area_vi":"...","area_en":"..."}' https://phuquoc-today.com/wp-json/pqt/v1/project
+```
+  Gửi lại cùng key để cập nhật (ví dụ thêm ID bài mới vào `posts`, đổi `status`). `"delete":true` để xoá. Xem danh sách: `curl -s https://phuquoc-today.com/wp-json/pqt/v1/project`. Toạ độ phải đúng vị trí dự án (tra nominatim.openstreetmap.org, 1 lần/giây); không chắc trong khoảng 1 km thì không thêm.

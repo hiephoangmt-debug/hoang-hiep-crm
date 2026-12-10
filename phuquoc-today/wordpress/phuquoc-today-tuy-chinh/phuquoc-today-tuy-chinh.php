@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.7.0
+ * Version: 1.8.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -616,6 +616,38 @@ add_action('rest_api_init', function () {
                     return new WP_Error('io', 'Không lưu được', ['status' => 500]);
                 }
                 return ['ok' => true, 'size' => filesize($p)];
+            },
+        ],
+    ]);
+});
+
+/* Dự án bất động sản cho bản đồ trang Bất động sản (lưu trong option pqt_projects). */
+add_action('rest_api_init', function () {
+    register_rest_route('pqt/v1', '/project', [
+        [
+            'methods' => 'GET',
+            'permission_callback' => '__return_true',
+            'callback' => function () { return array_values((array) get_option('pqt_projects', [])); },
+        ],
+        [
+            'methods' => 'POST',
+            'permission_callback' => function () { return current_user_can('edit_posts'); },
+            'callback' => function (WP_REST_Request $r) {
+                $key = sanitize_key((string) $r->get_param('key'));
+                if ($key === '') return new WP_Error('bad', 'Cần key', ['status' => 400]);
+                $all = (array) get_option('pqt_projects', []);
+                if ($r->get_param('delete')) { unset($all[$key]); update_option('pqt_projects', $all, false); return ['ok' => true, 'deleted' => $key]; }
+                $lat = (float) $r->get_param('lat'); $lon = (float) $r->get_param('lon');
+                if ($lat < 9.8 || $lat > 10.5 || $lon < 103.8 || $lon > 104.15) return new WP_Error('bad', 'Toạ độ ngoài Phú Quốc', ['status' => 400]);
+                $txt = function ($k) use ($r) { return sanitize_text_field((string) $r->get_param($k)); };
+                $p = ['key' => $key, 'lat' => $lat, 'lon' => $lon, 'developer' => $txt('developer'), 'source' => esc_url_raw((string) $r->get_param('source')), 'posts' => array_values(array_filter(array_map('intval', (array) $r->get_param('posts'))))];
+                foreach (['vi', 'en', 'ko', 'ru', 'zh'] as $l) {
+                    foreach (['name', 'type', 'status', 'area'] as $f) $p[$f . '_' . $l] = $txt($f . '_' . $l);
+                }
+                if ($p['name_en'] === '' && $p['name_vi'] === '') return new WP_Error('bad', 'Cần name_vi hoặc name_en', ['status' => 400]);
+                $all[$key] = $p;
+                update_option('pqt_projects', $all, false);
+                return ['ok' => true, 'key' => $key, 'count' => count($all)];
             },
         ],
     ]);

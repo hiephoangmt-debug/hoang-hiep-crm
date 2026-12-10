@@ -1299,3 +1299,11 @@ html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-nu
 /* Faint centred watermark on every photo (corner badge stays) */
 .wm-mid { position: absolute; left: 50%; top: 50%; width: 42%; max-width: 360px; min-width: 110px; aspect-ratio: 420 / 82; transform: translate(-50%, -50%); background: url("../img/wm.png") no-repeat center / contain; opacity: .2; pointer-events: none; z-index: 1; }
 .pmap__thumb .wm-badge, .pmap__thumb .wm-mid { display: none; }
+.pmap--pj .pmap__num { font: 700 11px/1 var(--sans, system-ui, sans-serif); fill: #fff; pointer-events: none; }
+.pmap--pj .pmap__chip b { color: #f28c28; margin-right: 2px; }
+.pmap--pj .pmap__chip.is-on b { color: #ffd2a6; }
+.pmap__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 4px 0 14px; padding: 12px 14px; background: #f4f7fb; border-radius: 12px; }
+.pmap__facts div { min-width: 0; }
+.pmap__facts dt { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #6b7c93; }
+.pmap__facts dd { margin: 2px 0 0; font-size: 14px; color: #0a2a52; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 520px) { .pmap__facts { grid-template-columns: 1fr; } }

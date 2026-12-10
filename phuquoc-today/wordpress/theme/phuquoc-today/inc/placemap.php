@@ -165,3 +165,108 @@ function ds_place_map_section()
 <?php
     return ob_get_clean();
 }
+
+/* ------------------------------------------------------------------ */
+/* Bất động sản: bản đồ dự án (dữ liệu option pqt_projects).           */
+/* ------------------------------------------------------------------ */
+function ds_pj_ui($lang)
+{
+    $t = [
+        'vi' => ['Bản đồ dự án', 'Chạm vào một dự án để xem thông tin và bài viết liên quan.', 'Tất cả', 'Tin bất động sản mới', 'Chủ đầu tư', 'Loại hình', 'Tình trạng', 'Quy mô', 'Nguồn', 'phút đọc', 'dự án'],
+        'en' => ['Project map', 'Tap a project to see its details and related articles.', 'All', 'Latest real-estate news', 'Developer', 'Type', 'Status', 'Size', 'Source', 'min read', 'projects'],
+        'ko' => ['프로젝트 지도', '프로젝트를 누르면 정보와 관련 글이 나옵니다.', '전체', '최신 부동산 소식', '개발사', '유형', '현황', '규모', '출처', '분 읽기', '개 프로젝트'],
+        'ru' => ['Карта проектов', 'Нажмите на проект, чтобы увидеть данные и статьи.', 'Все', 'Свежие новости недвижимости', 'Девелопер', 'Тип', 'Статус', 'Масштаб', 'Источник', 'мин чтения', 'проектов'],
+        'zh' => ['项目地图', '点击项目查看信息与相关文章。', '全部', '最新房地产资讯', '开发商', '类型', '状态', '规模', '来源', '分钟阅读', '个项目'],
+    ];
+    return $t[$lang] ?? $t['en'];
+}
+
+function ds_project_map_section()
+{
+    $lang = ds_lang();
+    $ui = ds_pj_ui($lang);
+    $projects = array_values((array) get_option('pqt_projects', []));
+    $term = ds_cat_term('realestate');
+    $all = $term ? get_posts(['post_type' => 'post', 'cat' => $term->term_id, 'posts_per_page' => 60, 'lang' => $lang, 'no_found_rows' => true]) : [];
+    if (!$projects) return '';
+    $f = function ($p, $k) use ($lang) {
+        foreach ([$lang, 'en', 'vi'] as $l) { if (!empty($p[$k . '_' . $l])) return (string) $p[$k . '_' . $l]; }
+        return '';
+    };
+    $coast = ds_pm_coast();
+    $pins_for = [];
+    foreach ($projects as $p) {
+        foreach ((array) ($p['posts'] ?? []) as $vid) {
+            $id = function_exists('pll_get_post') ? (int) pll_get_post($vid, $lang) : $vid;
+            if ($id && get_post_status($id) === 'publish') $pins_for[$id][] = $p['key'];
+        }
+    }
+    $item = function ($post) use ($ui) {
+        return '<a class="pmap__item" href="' . esc_url(get_permalink($post)) . '"><span class="pmap__thumb">' . ds_img(ds_post_image_key($post->ID), get_the_title($post), '120px') . '</span><span class="pmap__it"><b>' . esc_html(get_the_title($post)) . '</b><small>' . (int) ds_reading_time($post->post_content) . ' ' . esc_html($ui[9]) . '</small></span></a>';
+    };
+    ob_start(); ?>
+<section class="section pmap pmap--pj" id="pmap">
+  <div class="wrap">
+    <div class="section-head"><h2><?php echo esc_html($ui[0]); ?></h2><p><?php echo esc_html($ui[1]); ?></p></div>
+    <div class="pmap__grid">
+      <div class="pmap__map">
+        <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
+          <path class="pmap__land" d="<?php echo esc_attr($coast); ?>"/>
+          <?php foreach ($projects as $i => $p) :
+              [$x, $y] = ds_pm_xy($p['lat'], $p['lon']);
+              $right = $x < 330; ?>
+            <g class="pmap__pin" data-pin="<?php echo esc_attr($p['key']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($f($p, 'name')); ?>">
+              <circle class="pmap__halo" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="14"/>
+              <circle class="pmap__dot" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="9"/>
+              <text class="pmap__num" x="<?php echo $x; ?>" y="<?php echo $y + 4; ?>" text-anchor="middle"><?php echo $i + 1; ?></text>
+            </g>
+          <?php endforeach; ?>
+        </svg>
+      </div>
+      <div class="pmap__side">
+        <div class="pmap__chips">
+          <button type="button" class="pmap__chip is-on" data-pin=""><?php echo esc_html($ui[2]); ?> · <?php echo count($projects) . ' ' . esc_html($ui[10]); ?></button>
+          <?php foreach ($projects as $i => $p) : ?>
+            <button type="button" class="pmap__chip" data-pin="<?php echo esc_attr($p['key']); ?>"><b><?php echo $i + 1; ?></b> <?php echo esc_html($f($p, 'name')); ?></button>
+          <?php endforeach; ?>
+        </div>
+        <div class="pmap__panel" aria-live="polite">
+          <div class="pmap__group" data-group="">
+            <h3><?php echo esc_html($ui[3]); ?></h3>
+            <?php foreach (array_slice($all, 0, 5) as $gp) echo $item($gp); // phpcs:ignore ?>
+          </div>
+          <?php foreach ($projects as $i => $p) : ?>
+            <div class="pmap__group" data-group="<?php echo esc_attr($p['key']); ?>" hidden>
+              <h3><?php echo esc_html(($i + 1) . '. ' . $f($p, 'name')); ?></h3>
+              <dl class="pmap__facts">
+                <?php foreach ([[$ui[4], $p['developer'] ?? ''], [$ui[5], $f($p, 'type')], [$ui[7], $f($p, 'area')], [$ui[6], $f($p, 'status')]] as $row) : if ($row[1] === '') continue; ?>
+                  <div><dt><?php echo esc_html($row[0]); ?></dt><dd><?php echo esc_html($row[1]); ?></dd></div>
+                <?php endforeach; ?>
+                <?php if (!empty($p['source'])) : ?><div><dt><?php echo esc_html($ui[8]); ?></dt><dd><a href="<?php echo esc_url($p['source']); ?>" target="_blank" rel="nofollow noopener"><?php echo esc_html(wp_parse_url($p['source'], PHP_URL_HOST)); ?></a></dd></div><?php endif; ?>
+              </dl>
+              <?php foreach ($pins_for as $pid => $keys) { if (in_array($p['key'], $keys, true)) echo $item(get_post($pid)); } // phpcs:ignore ?>
+            </div>
+          <?php endforeach; ?>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var root=document.getElementById('pmap'); if(!root) return;
+  var ctrls=root.querySelectorAll('[data-pin]');
+  function pick(k, scroll){
+    ctrls.forEach(function(c){ c.classList.toggle('is-on', c.getAttribute('data-pin')===k); });
+    root.querySelectorAll('.pmap__group').forEach(function(g){ g.hidden = g.getAttribute('data-group')!==k; });
+    if(scroll && window.innerWidth<861){ var l=root.querySelector('.pmap__panel'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
+  }
+  ctrls.forEach(function(c){
+    c.addEventListener('click',function(){ pick(c.getAttribute('data-pin'), c.tagName.toLowerCase()==='g'); });
+    c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(c.getAttribute('data-pin'), true); } });
+  });
+})();
+</script>
+<?php
+    return ob_get_clean();
+}
