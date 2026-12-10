@@ -1,0 +1,62 @@
+# Tin tức tự động – phuquoc-today.com
+
+Mỗi sáng, một phiên Claude theo lịch quét báo, chọn 1–2 tin về Phú Quốc, viết lại bằng 5 thứ tiếng và đăng vào chuyên mục **Tin tức**.
+
+## Công cụ
+
+| File | Việc |
+|---|---|
+| `lay_tin.py` | Đọc RSS của Tuổi Trẻ, VnExpress, VietNamNet, Dân trí, Báo Văn hóa (72 giờ). Chỉ giữ tin có nhắc Phú Quốc và các địa danh trên đảo. Bỏ tin đã đăng (`da_dang.json` và tìm trên site). |
+| `dang_tin.py <key>` | Đăng `bai/<key>/` lên web: 5 bản vi, en, ko, ru, zh. Nối bản dịch, gắn ảnh bìa, tóm tắt và hỏi đáp. Lưu ảnh Wikimedia về máy chủ. Ghi `ids.json` và `da_dang.json`. |
+| `clean.py` | Làm sạch trước khi đăng: bỏ tên người tư vấn và KakaoTalk, sửa câu tiếng Nga. |
+| `da_dang.json` | Link bài báo gốc đã dùng và ID bài đã đăng. |
+| `bai/news-christmas-new-year-2027/` | Bài mẫu để theo cấu trúc file. |
+
+## Chọn tin
+
+- **Ưu tiên lần lượt:** hạ tầng và quy hoạch (sân bay, cảng, đường, điện nước, đặc khu, APEC 2027), quy định mới cho du khách, đường bay mới, sự kiện và lễ hội, khu du lịch hoặc khách sạn mới mở, thời tiết và mùa du lịch, số liệu du lịch.
+- **Bỏ:**
+  - tin chính trị, tai nạn, hình sự;
+  - tin bán bất động sản hoặc quảng cáo dự án;
+  - tin chỉ nhắc Phú Quốc thoáng qua (ví dụ APEC ở tỉnh khác).
+- **Chống trùng:** hai báo cùng đưa một việc thì gộp một bài, ghi cả hai nguồn. Bài cùng chủ đề đã có trên site trong 10 ngày thì bỏ, tra bằng `curl -s "https://phuquoc-today.com/wp-json/wp/v2/posts?search=<từ khoá>&_fields=id,title,date"`.
+- **Không đủ tin tốt:** đăng 1 hoặc 0 bài. Không viết cho đủ số.
+
+## Viết bài
+
+- **Bản tiếng Việt `vi.html`:** 700–1.100 chữ, HTML thuần (p, h2, h3, ul, ol, table, strong, figure).
+  - Đoạn mở 2–3 câu trả lời ngay "chuyện gì, ở đâu, khi nào".
+  - 3–5 mục h2, trong đó bắt buộc có: "Ý nghĩa với du khách" (hoặc tên tương tự) và "Gợi ý cho chuyến đi".
+  - Câu chữ của mình, không chép nguyên câu báo.
+  - Giữ đúng ngày, giờ, số tiền, tên công trình. Không bịa số. Chỗ nguồn chưa rõ thì ghi "theo kế hoạch" hoặc "dự kiến".
+- **Nguồn tham khảo:** cuối bài có h2 "Nguồn tham khảo" với `<ul class="ds-sources"><li>Tên báo – <a href="LINK GỐC" target="_blank" rel="noopener nofollow">Tiêu đề gốc</a> (ngày)</li></ul>`.
+- **Liên kết trong site:** 2–3 link nội bộ tới bài phuquoc-today liên quan (tìm bằng `wp/v2/posts?search=`). Dùng link đúng ngôn ngữ của từng bản.
+- **Bán hàng nhẹ nhàng:**
+  - Không chèn số điện thoại, không tên người tư vấn.
+  - Chỉ khi tin liên quan Bắc đảo, Grand World hoặc chỗ ở thì có thể thêm 1 câu tự nhiên nhắc tới bài Golden Mountain.
+  - Banner gợi ý chỗ nghỉ do theme tự chèn, không cần thêm.
+- **Bản en, ko, ru, zh:** viết lại tự nhiên cho từng nhóm khách, cùng dữ kiện, không dịch máy. Mục nguồn lần lượt là "Sources", "참고 자료", "Источники", "参考来源".
+- **meta.json:** theo mẫu trong `dang_tin.py`. Mỗi ngôn ngữ có:
+  - `title`: 50–70 ký tự, có "Phú Quốc" hoặc tên tương ứng;
+  - `slug`: không dấu, ngắn. en không hậu tố; các ngôn ngữ khác thêm `-ko`, `-ru`, `-zh`; vi để không hậu tố hoặc thêm `-vi`;
+  - `excerpt`: 140–160 ký tự;
+  - `summary`: 3–4 ý;
+  - `faq`: 3–4 câu.
+- **Trường `cat` và `nguon`:** `cat` = "news"; `nguon` = danh sách link bài gốc.
+
+## Ảnh
+
+- **Không dùng ảnh của báo.**
+- **Ảnh bìa (`image`):** dùng khoá ảnh có sẵn của theme: beach, hero, sunset, saobeach, kembeach, dinhcau, nightmarket, seafood, fishsauce, pepper, boats, grandworld, river, islands, prison, venice, coast. Hoặc dùng link `upload.wikimedia.org` của ảnh CC0, PD, CC BY, CC BY-SA đúng chủ đề (đã mở xem bằng Read).
+- **Ảnh trong bài (tuỳ chọn):** `<figure class="wide"><img src="<link wikimedia>" alt="<mô tả đúng>" loading="lazy"><figcaption><chú thích> · Ảnh: <tác giả>, Wikimedia Commons</figcaption></figure>`. Không gán sai địa danh, không ảnh có người là chủ thể chính.
+
+## Đăng
+
+```
+cd phuquoc-today/tin-tuc
+python3 dang_tin.py <key>
+```
+
+- **Khoá API:** `X-PQ-Token` do proxy gắn. Không in khoá.
+- **Kiểm tra:** mở link bản vi trả HTTP 200 và có ảnh bìa.
+- **Lưu:** commit `bai/<key>/`, `da_dang.json` rồi push nhánh `claude/phuquoc-today`.
