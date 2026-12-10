@@ -118,7 +118,27 @@
   "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html",
   "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html",
   "https://vnexpress.net/xuat-hien-san-pham-nghi-duong-gia-ban-tu-4-8-ty-dong-tai-phu-quoc-4761303.html",
-  "https://vnexpress.net/70-biet-thu-lagom-phu-quoc-da-co-khach-dat-mua-4802007.html"
+  "https://vnexpress.net/70-biet-thu-lagom-phu-quoc-da-co-khach-dat-mua-4802007.html",
+  "https://dantri.com.vn/bat-dong-san/chu-dau-tu-vinh-phat-ra-mat-du-an-lumera-beach-tai-phu-quoc-20231002123126498.htm",
+  "https://cafef.vn/du-an-lumera-beach-tai-phu-quoc-chinh-thuc-ra-mat-188231003072647298.chn",
+  "https://tuoitre.vn/milton-group-va-nhung-du-an-bat-dong-san-dau-tien-20201005151825954.htm",
+  "https://cafef.vn/milton-pathway-shophouse-khu-nha-pho-thuong-mai-lay-cam-hung-tu-colmar-20201012111631037.chn",
+  "https://vnexpress.net/dau-an-milton-tai-nhung-diem-du-lich-doc-dao-4165785.html",
+  "https://dantri.com.vn/bat-dong-san/nam-group-ra-mat-36-san-pham-doc-nhat-cua-du-an-wyndham-garden-phu-quoc-20200624215230267.htm",
+  "https://cafef.vn/nam-group-ra-mat-36-can-biet-thu-bien-cuoi-cung-tai-du-an-wyndham-garden-phu-quoc-20200625173044839.chn",
+  "https://dantri.com.vn/bat-dong-san/nam-group-ban-giao-wyndham-phu-quoc-dep-hon-phoi-canh-20220317140118008.htm",
+  "https://vnexpress.net/meypearl-harmony-ra-mat-thap-can-ho-huong-bien-tai-phu-quoc-5052726.html",
+  "https://vnexpress.net/100-can-ho-bien-cuoi-cung-tai-meypearl-harmony-phu-quoc-5070217.html",
+  "https://vnexpress.net/sun-group-ra-mat-du-an-nghi-duong-sun-premier-village-the-eden-bay-3747140.html",
+  "https://vnexpress.net/suc-hut-tu-hon-dao-thien-duong-tai-phu-quoc-4442601.html",
+  "https://vnexpress.net/hon-thom-paradise-island-net-ve-gop-them-su-sang-trong-cho-dao-ngoc-4448855.html",
+  "https://vnexpress.net/5-gia-tri-tao-hap-luc-cho-phan-khu-the-sailing-bay-4453498.html",
+  "https://vnexpress.net/kien-truc-dong-duong-o-khach-san-mini-phu-quoc-waterfront-3505446.html",
+  "https://dantri.com.vn/nha-dat/boutique-hotel-khach-san-tai-phuc-quoc-voi-phong-cach-kien-truc-doc-dao-mang-dau-an-dong-duong-20161129133402665.htm",
+  "https://dantri.com.vn/bat-dong-san/ttc-phu-quoc-khoi-cong-xay-dung-khu-phuc-hop-selavia-giai-doan-2-20250218113349454.htm",
+  "https://cafef.vn/ttc-phu-quoc-tang-toc-voi-le-khoi-cong-xay-dung-selavia-giai-doan-2-18825021816445774.chn",
+  "https://tuoitre.vn/ra-mat-giai-doan-2-du-an-sun-premier-village-kem-beach-resort-1350001.htm",
+  "https://vnexpress.net/sun-group-hop-tac-voi-tap-doan-quan-ly-khach-san-hang-dau-the-gioi-4192097.html"
  ],
  "bai": {
   "news-fora-hot-list-2027": {
@@ -386,6 +406,69 @@
    "ko": 1874,
    "ru": 1876,
    "zh": 1878
+  },
+  "duan-lumera-beach-phu-quoc": {
+   "vi": 1880,
+   "en": 1882,
+   "ko": 1884,
+   "ru": 1886,
+   "zh": 1888
+  },
+  "duan-milton-pathway-shophouse-phu-quoc": {
+   "vi": 1890,
+   "en": 1892,
+   "ko": 1894,
+   "ru": 1896,
+   "zh": 1898
+  },
+  "duan-wyndham-garden-phu-quoc-villas": {
+   "vi": 1900,
+   "en": 1902,
+   "ko": 1904,
+   "ru": 1906,
+   "zh": 1908
+  },
+  "duan-meypearl-harmony-phu-quoc": {
+   "vi": 1910,
+   "en": 1912,
+   "ko": 1914,
+   "ru": 1916,
+   "zh": 1918
+  },
+  "duan-sun-premier-village-the-eden-bay": {
+   "vi": 1920,
+   "en": 1922,
+   "ko": 1924,
+   "ru": 1926,
+   "zh": 1928
+  },
+  "duan-hon-thom-paradise-island": {
+   "vi": 1930,
+   "en": 1932,
+   "ko": 1934,
+   "ru": 1936,
+   "zh": 1938
+  },
+  "duan-phu-quoc-waterfront": {
+   "vi": 1940,
+   "en": 1942,
+   "ko": 1944,
+   "ru": 1946,
+   "zh": 1948
+  },
+  "duan-selavia-phu-quoc": {
+   "vi": 1950,
+   "en": 1952,
+   "ko": 1954,
+   "ru": 1956,
+   "zh": 1958
+  },
+  "duan-sun-premier-village-kem-beach-resort": {
+   "vi": 1960,
+   "en": 1962,
+   "ko": 1964,
+   "ru": 1966,
+   "zh": 1968
   }
  }
 }
