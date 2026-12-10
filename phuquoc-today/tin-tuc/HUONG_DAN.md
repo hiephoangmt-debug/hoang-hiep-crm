@@ -60,3 +60,26 @@ python3 dang_tin.py <key>
 - **Khoá API:** `X-PQ-Token` do proxy gắn. Không in khoá.
 - **Kiểm tra:** mở link bản vi trả HTTP 200 và có ảnh bìa.
 - **Lưu:** commit `bai/<key>/`, `da_dang.json` rồi push nhánh `claude/phuquoc-today`.
+
+## Ưu đãi của khu du lịch và resort (thứ Hai và thứ Năm)
+
+Hai buổi mỗi tuần, ngoài tin báo, tìm thêm **chính sách, ưu đãi đang chạy** của các khu du lịch, resort và khách sạn ở Phú Quốc. Ví dụ: combo phòng kèm vé, miễn phí trẻ em, giảm giá mùa thấp điểm, ưu đãi cho khách dự sự kiện, vé VinWonders/Safari/cáp treo Hòn Thơm giảm giá, đường bay mới có giá khuyến mãi.
+
+**Nguồn hợp lệ:** chỉ trang chính thức của resort hoặc khu du lịch (mục Offers, Ưu đãi, Promotions), thông cáo trên báo lớn, trang hãng bay. Không lấy từ đại lý, hội nhóm hay trang rao vặt.
+
+**Mỗi ưu đãi phải ghi rõ:**
+- tên nơi áp dụng;
+- nội dung ưu đãi;
+- thời gian đặt và thời gian lưu trú hoặc sử dụng;
+- điều kiện chính;
+- link trang chính thức.
+
+**Giá:** chỉ ghi giá khi trang chính thức công bố, kèm câu "giá tham khảo theo công bố ngày …".
+
+**Hết hạn:** ưu đãi đã hết hạn hoặc không còn trên trang chính thức thì bỏ.
+
+**Cách viết:**
+- Gom 3–6 ưu đãi còn hiệu lực thành 1 bài dạng "Ưu đãi Phú Quốc tuần này: …" (`cat` = "news", key `news-uu-dai-<yyyy-mm-dd>`). Hoặc 1 bài riêng nếu ưu đãi rất lớn.
+- Viết khách quan, không khen quá lời, không so sánh chê nơi khác.
+- Thêm 1 câu nhắc khách kiểm tra lại điều kiện trực tiếp với khách sạn trước khi đặt.
+- Golden Mountain: chỉ đưa vào nếu có ưu đãi thật được công bố.
