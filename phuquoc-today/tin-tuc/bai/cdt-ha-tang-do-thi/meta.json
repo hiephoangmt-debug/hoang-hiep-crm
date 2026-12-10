@@ -1,0 +1,52 @@
+{
+ "cat": "realestate",
+ "image": "river",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/xuat-hien-san-pham-nghi-duong-gia-ban-tu-4-8-ty-dong-tai-phu-quoc-4761303.html",
+  "https://vnexpress.net/70-biet-thu-lagom-phu-quoc-da-co-khach-dat-mua-4802007.html",
+  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html",
+  "https://cafef.vn/ha-tang-do-thi-corporation-cong-bo-thong-tin-du-an-bung-goi-verdura-estate-188250821191901075.chn",
+  "https://cafef.vn/worldvills-property-phan-phoi-bung-goi-verdura-estate-don-song-dau-tu-phu-quoc-188250828171525919.chn",
+  "https://vnexpress.net/urban-retreat-khong-gian-nghi-duong-xanh-giua-do-thi-4936103.html",
+  "https://cafef.vn/khai-truong-sales-gallery-club-house-du-an-bung-goi-verdura-estate-188251021061915561.chn",
+  "https://cafef.vn/bung-goi-verdura-estate-mo-chang-phat-trien-moi-huong-toi-van-hanh-vao-nam-2028-188260917170035256.chn",
+  "https://tuoitre.vn/cong-trinh-condotel-officetel-se-duoc-cap-giay-chung-nhan-20230404114813396.htm"
+ ],
+ "pqt_dev": "HTĐT Corp",
+ "vi": {
+  "title": "Hạ Tầng Đô Thị Corporation (Hata Homes) ở Phú Quốc: hồ sơ chủ đầu tư",
+  "slug": "chu-dau-tu-ha-tang-do-thi-phu-quoc",
+  "excerpt": "Hồ sơ Hạ Tầng Đô Thị Corporation (HTĐT Corp, thương hiệu Hata Homes) tại Phú Quốc: The Residence, Lagom, Bung Goi Verdura Estate, các cơ sở đang vận hành và điều cần kiểm tra.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Ha Tang Do Thi Corporation (Hata Homes) in Phu Quoc: developer profile",
+  "slug": "ha-tang-do-thi-developer-profile-phu-quoc",
+  "excerpt": "Ha Tang Do Thi Corporation (HTDT Corp, brand Hata Homes) in Phu Quoc: The Residence, Lagom, Bung Goi Verdura Estate, its operating venues and what buyers should check.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥의 하떵도티 코퍼레이션(Hata Homes): 개발사 프로필",
+  "slug": "ha-tang-do-thi-developer-profile-phu-quoc-ko",
+  "excerpt": "하떵도티 코퍼레이션(HTDT Corp, 브랜드 Hata Homes)의 푸꾸옥 프로필: 더 레지던스, 라곰, 붕고이 베르두라 에스테이트, 운영 시설, 구매 전 확인할 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Ha Tang Do Thi Corporation (Hata Homes) на Фукуоке: профиль застройщика",
+  "slug": "ha-tang-do-thi-developer-profile-phu-quoc-ru",
+  "excerpt": "Ha Tang Do Thi Corporation (HTDT Corp, бренд Hata Homes) на Фукуоке: The Residence, Lagom, Bung Goi Verdura Estate, действующие объекты и что проверить покупателю.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "城市基建公司（Hata Homes）在富国岛：开发商档案",
+  "slug": "ha-tang-do-thi-developer-profile-phu-quoc-zh",
+  "excerpt": "Hạ Tầng Đô Thị Corporation（HTDT Corp，品牌Hata Homes）在富国岛的档案：The Residence、Lagom、Bung Goi Verdura Estate、运营设施及买家核查事项。",
+  "summary": [],
+  "faq": []
+ }
+}

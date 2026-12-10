@@ -1,0 +1,60 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/kien-truc-dong-duong-o-khach-san-mini-phu-quoc-waterfront-3505446.html",
+  "https://vnexpress.net/bim-group-mo-ban-can-ho-nghi-duong-cao-cap-tai-phu-quoc-3572104.html",
+  "https://vietnamnet.vn/lan-dau-trao-quyen-so-huu-can-ho-nghi-duong-intercontinental-394529.html",
+  "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-truong-biet-thu-mau-regent-residences-phu-quoc-20171211175913244.htm",
+  "https://vnexpress.net/ra-mat-du-an-nghi-duong-6-sao-regent-residences-phu-quoc-3691031.html",
+  "https://dantri.com.vn/kinh-doanh/bim-group-ra-mat-khu-nghi-duong-5-sao-intercontinental-phu-quoc-long-beach-resort-20190109204854293.htm",
+  "https://dantri.com.vn/bat-dong-san/sailing-club-villas-phu-quoc-diem-sang-bat-dong-san-dau-nam-2019-20190319145636185.htm",
+  "https://vnexpress.net/bim-land-gioi-thieu-du-an-biet-thu-nghi-duong-tai-phu-quoc-3897189.html",
+  "https://cafef.vn/phu-quoc-marina-khu-phuc-hop-giai-tri-all-in-one-hang-dau-viet-nam-20191112111232609.chn",
+  "https://vnexpress.net/bon-khu-nghi-duong-moi-cho-he-2022-4472327.html",
+  "https://vnexpress.net/hanh-trinh-truyen-cam-hung-cho-nha-dau-tu-cua-sailing-club-4522318.html",
+  "https://tuoitre.vn/michelin-guide-gioi-thieu-khu-nghi-duong-regent-phu-quoc-20240328140254737.htm",
+  "https://tuoitre.vn/bim-land-chu-loat-du-an-bat-dong-san-o-ha-long-va-phu-quoc-kinh-doanh-ra-sao-20240901154657543.htm",
+  "https://vnexpress.net/chu-tich-kiem-nha-sang-lap-bim-group-qua-doi-4813678.html",
+  "https://dantri.com.vn/kinh-doanh/sau-30-nam-phat-trien-bim-group-mo-rong-he-sinh-thai-do-thi-du-lich-va-nang-luong-20260314191119061.htm",
+  "https://vnexpress.net/bim-land-khai-truong-khu-nghi-duong-park-hyatt-dau-tien-o-viet-nam-5154304.html",
+  "https://dantri.com.vn/bat-dong-san/bim-land-khai-truong-park-hyatt-phu-quoc-noi-chuan-muc-quoc-te-gap-go-ban-sac-viet-20261209142808367.htm"
+ ],
+ "pqt_dev": "BIM Group",
+ "vi": {
+  "title": "BIM Group ở Phú Quốc: hồ sơ chủ đầu tư Phu Quoc Marina",
+  "slug": "chu-dau-tu-bim-group-phu-quoc",
+  "excerpt": "Hồ sơ BIM Group và BIM Land tại Phú Quốc: lịch sử, lãnh đạo, khu Phu Quoc Marina ở Bãi Trường, Regent, InterContinental, Park Hyatt và điều cần kiểm tra khi mua.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "BIM Group in Phu Quoc: developer profile of Phu Quoc Marina",
+  "slug": "bim-group-developer-profile-phu-quoc",
+  "excerpt": "BIM Group and BIM Land in Phu Quoc: history, leadership, the Phu Quoc Marina complex on Long Beach, Regent, InterContinental, Park Hyatt and what buyers should check.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥의 BIM Group: 푸꾸옥 마리나 개발사 프로필",
+  "slug": "bim-group-developer-profile-phu-quoc-ko",
+  "excerpt": "푸꾸옥의 BIM Group·BIM Land 프로필: 연혁, 경영진, 롱비치(바이쯔엉)의 푸꾸옥 마리나 단지, 리젠트, 인터컨티넨탈, 파크 하얏트, 그리고 구매 전 확인할 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "BIM Group на Фукуоке: профиль застройщика Phu Quoc Marina",
+  "slug": "bim-group-developer-profile-phu-quoc-ru",
+  "excerpt": "BIM Group и BIM Land на Фукуоке: история, руководство, комплекс Phu Quoc Marina на Лонг-Бич, Regent, InterContinental, Park Hyatt и что проверить покупателю.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "BIM集团在富国岛：富国码头（Phu Quoc Marina）开发商档案",
+  "slug": "bim-group-developer-profile-phu-quoc-zh",
+  "excerpt": "BIM集团与BIM Land在富国岛的档案：发展历程、管理层、长滩的富国码头综合区、丽晶、洲际、柏悦，以及买家需要核查的事项。",
+  "summary": [],
+  "faq": []
+ }
+}

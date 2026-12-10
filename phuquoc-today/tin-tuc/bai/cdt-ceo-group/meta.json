@@ -1,0 +1,50 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/mo-ban-biet-thu-nghi-duong-sonasea-villas-phu-quoc-3326126.html",
+  "https://vietnamnet.vn/dong-tho-du-an-sonasea-condotel-villas-phu-quoc-375029.html",
+  "https://vietnamnet.vn/vn/bat-dong-san/thi-truong/phu-quoc-bi-bam-nat-bai-truong-thanh-chien-truong-453974.html",
+  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html",
+  "https://vnexpress.net/ceo-group-2-thap-ky-gay-dung-doanh-nghiep-da-nganh-4376785.html",
+  "https://cafef.vn/dcdcd-ceo-group-nam-2025-khong-dat-muc-tieu-tang-truong-nong-ma-phat-trien-ben-vung-188250509111916551.chn",
+  "https://tuoitre.vn/cong-trinh-condotel-officetel-se-duoc-cap-giay-chung-nhan-20230404114813396.htm"
+ ],
+ "pqt_dev": "CEO Group",
+ "vi": {
+  "title": "Tập đoàn CEO ở Phú Quốc: hồ sơ chủ đầu tư Sonasea Bãi Trường",
+  "slug": "chu-dau-tu-ceo-group-phu-quoc",
+  "excerpt": "Hồ sơ Tập đoàn CEO (CEO Group, mã HNX: CEO) tại Phú Quốc: lịch sử, lãnh đạo, tổ hợp Sonasea 80 ha ở Bãi Trường, các khách sạn đang vận hành và điều cần kiểm tra.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "CEO Group in Phu Quoc: developer profile of Sonasea, Long Beach",
+  "slug": "ceo-group-developer-profile-phu-quoc",
+  "excerpt": "CEO Group (HNX: CEO) in Phu Quoc: history, leadership, the 80-hectare Sonasea complex on Long Beach, its operating hotels and what buyers should check.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥의 CEO Group: 롱비치 소나시(Sonasea) 개발사 프로필",
+  "slug": "ceo-group-developer-profile-phu-quoc-ko",
+  "excerpt": "푸꾸옥의 CEO Group(HNX: CEO) 프로필: 연혁, 경영진, 롱비치 80ha 소나시 단지, 운영 중인 호텔, 구매 전 확인할 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "CEO Group на Фукуоке: профиль застройщика Sonasea, Лонг-Бич",
+  "slug": "ceo-group-developer-profile-phu-quoc-ru",
+  "excerpt": "CEO Group (HNX: CEO) на Фукуоке: история, руководство, комплекс Sonasea на 80 га на Лонг-Бич, действующие отели и что проверить покупателю.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "CEO集团在富国岛：长滩Sonasea开发商档案",
+  "slug": "ceo-group-developer-profile-phu-quoc-zh",
+  "excerpt": "CEO集团（HNX：CEO）在富国岛的档案：发展历程、管理层、长滩80公顷Sonasea综合区、运营中的酒店及买家需核查事项。",
+  "summary": [],
+  "faq": []
+ }
+}

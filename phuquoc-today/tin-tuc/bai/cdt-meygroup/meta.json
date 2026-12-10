@@ -1,0 +1,53 @@
+{
+ "cat": "realestate",
+ "image": "sunset",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://tuoitre.vn/saigontimes/tan-a-dai-thanh-ra-mat-khu-do-thi-meyhomes-capital-phu-quoc-106200662.htm",
+  "https://vnexpress.net/ra-mat-giai-doan-2-du-an-meyhomes-capital-phu-quoc-4479897.html",
+  "https://vnexpress.net/thanh-tuu-phat-trien-da-linh-vuc-cua-tan-a-dai-thanh-4486454.html",
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-duoc-day-nhanh-tien-do-ban-giao-nha-4528077.html",
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html",
+  "https://vnexpress.net/meypearl-harmony-ra-mat-thap-can-ho-huong-bien-tai-phu-quoc-5052726.html",
+  "https://cafef.vn/cac-huyen-thoai-nganh-san-xuat-cua-viet-nam-nhu-hoa-phat-tan-a-dai-thanh-bitis-kido-dang-lam-bat-dong-san-ra-sao-188260415195530766.chn",
+  "https://vnexpress.net/100-can-ho-bien-cuoi-cung-tai-meypearl-harmony-phu-quoc-5070217.html",
+  "https://dantri.com.vn/bat-dong-san/meygroup-vao-top-10-doanh-nghiep-bat-dong-san-trien-vong-nhat-viet-nam-20260603215618907.htm",
+  "https://cafef.vn/ai-nu-9x-cua-chu-tich-tan-a-dai-thanh-21-tuoi-vao-ban-dieu-hanh-22-tuoi-lam-ceo-nha-may-70-trieu-usd-nay-phu-trach-de-che-bat-dong-san-188260917103454726.chn"
+ ],
+ "pqt_dev": "Meygroup",
+ "vi": {
+  "title": "Meygroup (Tân Á Đại Thành) ở Phú Quốc: hồ sơ chủ đầu tư Meyhomes",
+  "slug": "chu-dau-tu-meygroup-phu-quoc",
+  "excerpt": "Hồ sơ Meygroup – mảng bất động sản của Tân Á Đại Thành – tại Phú Quốc: lịch sử, lãnh đạo, đại đô thị Meyhomes Capital, Meypearl Harmony và điều cần kiểm tra khi mua.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Meygroup (Tan A Dai Thanh) in Phu Quoc: developer profile of Meyhomes",
+  "slug": "meygroup-developer-profile-phu-quoc",
+  "excerpt": "Meygroup, the property arm of Tan A Dai Thanh, in Phu Quoc: history, leadership, the Meyhomes Capital township, Meypearl Harmony and what buyers should check.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥의 Meygroup(떤아다이타인): 메이홈스 개발사 프로필",
+  "slug": "meygroup-developer-profile-phu-quoc-ko",
+  "excerpt": "떤아다이타인의 부동산 계열사 Meygroup의 푸꾸옥 프로필: 연혁, 경영진, 메이홈스 캐피털 신도시, 메이펄 하모니, 구매 전 확인할 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Meygroup (Tan A Dai Thanh) на Фукуоке: профиль застройщика Meyhomes",
+  "slug": "meygroup-developer-profile-phu-quoc-ru",
+  "excerpt": "Meygroup — девелопер группы Tan A Dai Thanh — на Фукуоке: история, руководство, городской район Meyhomes Capital, Meypearl Harmony и что проверить покупателю.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Meygroup（新亚大城）在富国岛：Meyhomes开发商档案",
+  "slug": "meygroup-developer-profile-phu-quoc-zh",
+  "excerpt": "新亚大城集团旗下房地产公司Meygroup在富国岛的档案：发展历程、管理层、Meyhomes Capital新城区、Meypearl Harmony及买家需核查事项。",
+  "summary": [],
+  "faq": []
+ }
+}

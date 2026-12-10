@@ -1,0 +1,50 @@
+{
+ "cat": "realestate",
+ "image": "boats",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://tuoitre.vn/vo-dai-gia-dang-van-thanh-rut-cong-ty-mia-duong-lon-nhat-viet-nam-co-nu-tuong-moi-20240714131737536.htm",
+  "https://cafef.vn/tap-doan-ttc-45-nam-vi-cong-dong-phat-trien-dia-phuong-188240729163655289.chn",
+  "https://tuoitre.vn/tap-doan-ttc-45-nam-hanh-trinh-phat-trien-xanh-20240729165442263.htm",
+  "https://dantri.com.vn/bat-dong-san/ttc-phu-quoc-khoi-cong-xay-dung-khu-phuc-hop-selavia-giai-doan-2-20250218113349454.htm",
+  "https://cafef.vn/ttc-phu-quoc-tang-toc-voi-le-khoi-cong-xay-dung-selavia-giai-doan-2-18825021816445774.chn",
+  "https://cafef.vn/huynh-bich-ngoc-bong-hong-vang-2025-va-hanh-trinh-46-nam-cung-tap-doan-ttc-188251022191135952.chn",
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html"
+ ],
+ "pqt_dev": "TTC Group",
+ "vi": {
+  "title": "Tập đoàn TTC ở Phú Quốc: hồ sơ chủ đầu tư Selavia Vịnh Đầm",
+  "slug": "chu-dau-tu-ttc-group-phu-quoc",
+  "excerpt": "Hồ sơ Tập đoàn TTC (Thành Thành Công) tại Phú Quốc: lịch sử từ 1979, lãnh đạo, TTC Phú Quốc (Toàn Hải Vân), khu phức hợp Selavia ở Vịnh Đầm và điều cần kiểm tra khi mua.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "TTC Group in Phu Quoc: developer profile of Selavia, Dam Bay",
+  "slug": "ttc-group-developer-profile-phu-quoc",
+  "excerpt": "TTC Group (Thanh Thanh Cong) in Phu Quoc: history since 1979, leadership, TTC Phu Quoc (Toan Hai Van), the Selavia complex on Dam Bay and what buyers should check.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥의 TTC 그룹: 빈담 셀라비아 개발사 프로필",
+  "slug": "ttc-group-developer-profile-phu-quoc-ko",
+  "excerpt": "TTC 그룹(타인타인꽁)의 푸꾸옥 프로필: 1979년 이후 연혁, 경영진, TTC 푸꾸옥(또안하이번), 빈담의 셀라비아 단지, 구매 전 확인할 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "TTC Group на Фукуоке: профиль застройщика Selavia, залив Дам",
+  "slug": "ttc-group-developer-profile-phu-quoc-ru",
+  "excerpt": "TTC Group (Тхань Тхань Конг) на Фукуоке: история с 1979 года, руководство, TTC Phu Quoc (Toan Hai Van), комплекс Selavia в заливе Дам и что проверить покупателю.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "TTC集团在富国岛：潭湾Selavia开发商档案",
+  "slug": "ttc-group-developer-profile-phu-quoc-zh",
+  "excerpt": "TTC集团（成成功）在富国岛的档案：1979年以来的历程、管理层、TTC富国（全海云）、潭湾Selavia综合区及买家核查事项。",
+  "summary": [],
+  "faq": []
+ }
+}

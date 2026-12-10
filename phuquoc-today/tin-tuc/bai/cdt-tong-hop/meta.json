@@ -1,0 +1,64 @@
+{
+ "cat": "realestate",
+ "image": "hero",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html",
+  "https://vnexpress.net/khoi-cong-du-an-cap-treo-dai-nhat-the-gioi-3274234.html",
+  "https://vnexpress.net/vingroup-khai-truong-sieu-quan-the-giai-tri-nghi-duong-tai-phu-quoc-4266185.html",
+  "https://vnexpress.net/bim-land-khai-truong-khu-nghi-duong-park-hyatt-dau-tien-o-viet-nam-5154304.html",
+  "https://vnexpress.net/bim-group-theo-duoi-chien-luoc-phat-trien-ben-vung-4792212.html",
+  "https://vnexpress.net/bim-group-mo-ban-can-ho-nghi-duong-cao-cap-tai-phu-quoc-3572104.html",
+  "https://vnexpress.net/ceo-group-2-thap-ky-gay-dung-doanh-nghiep-da-nganh-4376785.html",
+  "https://vnexpress.net/tap-doan-ceo-khai-truong-hai-du-an-nghi-duong-cao-cap-tai-phu-quoc-3926193.html",
+  "https://tuoitre.vn/saigontimes/tan-a-dai-thanh-ra-mat-khu-do-thi-meyhomes-capital-phu-quoc-106200662.htm",
+  "https://vnexpress.net/meypearl-harmony-ra-mat-thap-can-ho-huong-bien-tai-phu-quoc-5052726.html",
+  "https://vnexpress.net/xuat-hien-san-pham-nghi-duong-gia-ban-tu-4-8-ty-dong-tai-phu-quoc-4761303.html",
+  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html",
+  "https://vnexpress.net/urban-retreat-khong-gian-nghi-duong-xanh-giua-do-thi-4936103.html",
+  "https://dantri.com.vn/bat-dong-san/ttc-phu-quoc-khoi-cong-xay-dung-khu-phuc-hop-selavia-giai-doan-2-20250218113349454.htm",
+  "https://tuoitre.vn/mvenpick-resort-waverly-phu-quoc-chinh-thuc-mo-cua-don-khach-20200306163429935.htm",
+  "https://vnexpress.net/phu-long-ra-mat-quan-the-nghi-duong-tai-phu-quoc-4029864.html",
+  "https://dantri.com.vn/bat-dong-san/nam-group-ra-mat-36-san-pham-doc-nhat-cua-du-an-wyndham-garden-phu-quoc-20200624215230267.htm",
+  "https://tuoitre.vn/milton-group-va-nhung-du-an-bat-dong-san-dau-tien-20201005151825954.htm",
+  "https://dantri.com.vn/bat-dong-san/chu-dau-tu-vinh-phat-ra-mat-du-an-lumera-beach-tai-phu-quoc-20231002123126498.htm",
+  "https://cafef.vn/vingroup-cua-ty-phu-pham-nhat-vuong-de-xuat-go-vuong-loat-du-an-tai-hon-dao-duoc-menh-danh-dep-nhat-chau-a-188260616135853632.chn",
+  "https://tuoitre.vn/cong-trinh-condotel-officetel-se-duoc-cap-giay-chung-nhan-20230404114813396.htm"
+ ],
+ "pqt_dev": "__hub__",
+ "vi": {
+  "title": "Chủ đầu tư bất động sản Phú Quốc: so sánh các tập đoàn",
+  "slug": "chu-dau-tu-bat-dong-san-phu-quoc",
+  "excerpt": "Tổng hợp các chủ đầu tư bất động sản ở Phú Quốc: Sun Group, Vingroup, BIM Group, CEO Group, Meygroup, HTĐT Corp, TTC… Bảng so sánh dự án, phân khúc và tình trạng.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Phu Quoc real estate developers: who builds what on the island",
+  "slug": "phu-quoc-real-estate-developers",
+  "excerpt": "A guide to Phu Quoc property developers: Sun Group, Vingroup, BIM Group, CEO Group, Meygroup, HTDT Corp, TTC and more, with a comparison of projects, segments and status.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥 부동산 개발사 총정리: 그룹별 프로젝트 비교",
+  "slug": "phu-quoc-real-estate-developers-ko",
+  "excerpt": "푸꾸옥 부동산 개발사 총정리: 선그룹, 빈그룹, BIM그룹, CEO그룹, 메이그룹, HTĐT, TTC 등의 프로젝트, 상품군, 현황을 한 표로 비교했습니다.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Застройщики Фукуока: кто и что строит на острове",
+  "slug": "phu-quoc-real-estate-developers-ru",
+  "excerpt": "Застройщики Фукуока: Sun Group, Vingroup, BIM Group, CEO Group, Meygroup, HTĐT Corp, TTC и другие — сравнение проектов, сегментов и статуса в одной таблице.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛房地产开发商汇总：各集团项目对比",
+  "slug": "phu-quoc-real-estate-developers-zh",
+  "excerpt": "富国岛房地产开发商汇总：太阳集团、Vingroup、BIM集团、CEO集团、Meygroup、HTĐT、TTC等的项目、产品类型与现状一表对比。",
+  "summary": [],
+  "faq": []
+ }
+}
