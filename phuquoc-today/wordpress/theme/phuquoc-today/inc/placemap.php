@@ -252,6 +252,7 @@ function ds_project_map_section()
             </g>
           <?php endforeach; ?>
         </svg>
+        <div class="pmap__zoom"><button type="button" data-zoom="+" aria-label="Zoom in">+</button><button type="button" data-zoom="-" aria-label="Zoom out">−</button><button type="button" data-zoom="0" aria-label="Reset">⤢</button></div>
         <div class="pmap__overlay">
           <div class="pmap__olist">
             <button type="button" class="pmap__ochip is-on" data-pin=""><?php echo esc_html($ui[2]); ?> · <?php echo count($projects); ?></button>
@@ -302,16 +303,45 @@ function ds_project_map_section()
 <script>
 (function(){
   var root=document.getElementById('ban-do'); if(!root) return;
-  var ctrls=root.querySelectorAll('[data-pin]');
+  var ctrls=root.querySelectorAll('[data-pin]'), svg=root.querySelector('.pmap__map svg');
+  var B=[40,10,540,720], vb=B.slice(), z=1, anim=null;
+  function mob(){ return window.innerWidth<861; }
+  function sizes(){
+    var m=mob()?1.55:1;
+    root.querySelectorAll('.pmap__map g.pmap__pin').forEach(function(g){ g.style.transform='scale('+(m/Math.pow(z,.85)).toFixed(3)+')'; });
+    root.querySelectorAll('.pmap__towns text').forEach(function(t){ t.style.transform='scale('+(1/Math.pow(z,.7)).toFixed(3)+')'; });
+  }
+  function setVB(t){
+    if(anim) cancelAnimationFrame(anim);
+    var f=vb.slice(), t0=performance.now();
+    (function step(now){ var p=Math.min(1,(now-t0)/450), e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+      vb=f.map(function(v,i){ return v+(t[i]-v)*e; }); z=B[2]/vb[2];
+      svg.setAttribute('viewBox',vb.map(function(v){return v.toFixed(1);}).join(' ')); sizes();
+      if(p<1) anim=requestAnimationFrame(step); })(t0);
+  }
+  function zoomTo(cx,cy,nz){
+    nz=Math.max(1,Math.min(4,nz)); var w=B[2]/nz, h=B[3]/nz;
+    var x=Math.max(B[0],Math.min(B[0]+B[2]-w,cx-w/2)), y=Math.max(B[1],Math.min(B[1]+B[3]-h,cy-h/2));
+    setVB([x,y,w,h]);
+  }
+  function center(){ return [vb[0]+vb[2]/2, vb[1]+vb[3]/2]; }
   function pick(k, scroll){
     ctrls.forEach(function(c){ c.classList.toggle('is-on', c.getAttribute('data-pin')===k); });
     root.querySelectorAll('.pmap__group').forEach(function(g){ g.hidden = g.getAttribute('data-group')!==k; });
-    if(scroll && window.innerWidth<861){ var l=root.querySelector('.pmap__panel'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
+    var d=k&&root.querySelector('g.pmap__pin[data-pin="'+k+'"] .pmap__dot');
+    if(d){ var nz=mob()?2.6:1.8; zoomTo(+d.getAttribute('cx')-(mob()?B[2]/nz*.22:0), +d.getAttribute('cy'), nz); } else setVB(B.slice());
+    if(scroll && mob()){ var l=root.querySelector('.pmap__panel'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
   }
   ctrls.forEach(function(c){
     c.addEventListener('click',function(){ pick(c.getAttribute('data-pin'), c.tagName.toLowerCase()==='g'); });
     c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(c.getAttribute('data-pin'), true); } });
   });
+  root.querySelectorAll('[data-zoom]').forEach(function(b){ b.addEventListener('click',function(){
+    var a=b.getAttribute('data-zoom'), c=center();
+    if(a==='0') return setVB(B.slice());
+    zoomTo(c[0],c[1], z*(a==='+'?1.6:1/1.6));
+  }); });
+  sizes(); window.addEventListener('resize',sizes);
 })();
 </script>
 <?php

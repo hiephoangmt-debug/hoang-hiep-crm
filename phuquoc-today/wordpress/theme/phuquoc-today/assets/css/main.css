@@ -1386,3 +1386,14 @@ body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important;
 .pmap__towns text { font: 600 13px/1 var(--sans, system-ui, sans-serif); fill: #6b5a3e; paint-order: stroke; stroke: #f3ede1; stroke-width: 4px; pointer-events: none; }
 .pmap__towns .pmap__air { font-size: 17px; fill: #0a2a52; }
 .pmap__legend .is-road i, .pmap__olegend .is-road i { width: 16px; height: 4px; border-radius: 2px; background: #c9a46a; border: 0; box-shadow: none; }
+/* Project map: readable numbers, zoom */
+.pmap--pj .pmap__num { stroke: none !important; font-size: 11px; }
+.pmap--pj g.pmap__pin, .pmap--pj .pmap__towns text { transform-box: fill-box; transform-origin: center; }
+.pmap__road { vector-effect: non-scaling-stroke; }
+.pmap--pj .pmap__road--primary { stroke-width: 3px; }
+.pmap--pj .pmap__road--secondary { stroke-width: 2px; }
+.pmap--pj .pmap__map svg { overflow: hidden; }
+.pmap__zoom { position: absolute; top: 12px; right: 12px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
+.pmap__zoom button { width: 40px; height: 40px; border-radius: 12px; border: 1px solid #dbe3ee; background: rgba(255,255,255,.95); color: #0a2a52; font: 700 22px/1 var(--sans); cursor: pointer; box-shadow: 0 3px 10px rgba(10,42,82,.12); display: flex; align-items: center; justify-content: center; }
+.pmap__zoom button[data-zoom="0"] { font-size: 18px; }
+.pmap--pj .pmap__pin.is-on .pmap__num { fill: #fff !important; }
