@@ -40,6 +40,7 @@ function ds_sec_strings()
         'press' => ['en' => 'From the press — updated automatically', 'ja' => '報道より（自動更新）', 'ko' => '언론 보도 (자동 업데이트)', 'zh' => '媒体报道（自动更新）', 'ru' => 'Из прессы — обновляется автоматически', 'vi' => 'Tin báo chí — tự động cập nhật', 'fr' => 'Dans la presse — mis à jour automatiquement', 'de' => 'Aus der Presse – automatisch aktualisiert'],
         'press_note' => ['en' => 'Headlines link to the original articles.', 'ja' => '見出しは元記事にリンクしています。', 'ko' => '제목을 누르면 원문 기사로 이동합니다.', 'zh' => '标题链接至原文。', 'ru' => 'Заголовки ведут на оригинальные статьи.', 'vi' => 'Bấm tiêu đề để đọc bài gốc.', 'fr' => 'Les titres renvoient aux articles d’origine.', 'de' => 'Die Überschriften führen zu den Originalartikeln.'],
 
+        'm_realestate' => ['en' => 'Real estate', 'ko' => '부동산', 'zh' => '房地产', 'ru' => 'Недвижимость', 'vi' => 'Bất động sản'],
         'm_offers' => ['en' => 'Deals', 'ko' => '특가', 'zh' => '优惠', 'ru' => 'Акции', 'vi' => 'Ưu đãi'],
         'm_deals' => ['en' => 'Deals & offers', 'ko' => '특가·프로모션', 'zh' => '优惠活动', 'ru' => 'Акции и скидки', 'vi' => 'Ưu đãi & khuyến mại'],
         'ev_deals_h' => ['en' => 'Deals & offers on now', 'ko' => '진행 중인 특가·프로모션', 'zh' => '正在进行的优惠', 'ru' => 'Действующие акции', 'vi' => 'Ưu đãi & khuyến mại đang diễn ra'],
@@ -92,6 +93,7 @@ function ds_menu()
         ['label' => ds_sec_t('m_offers'), 'url' => ds_cat_link('deals'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'deals'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
         ['label' => ds_sec_t('m_book'), 'url' => ds_cat_link('hotels'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'hotels'],
+        ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'realestate'],
     ];
 }
 
@@ -146,12 +148,12 @@ add_action('admin_init', function () {
 
 function ds_ensure_news_cat($force = false)
 {
-    if ((!$force && get_option('ds_news_cat') === '4') || !function_exists('pll_set_term_language')) {
+    if ((!$force && get_option('ds_news_cat') === '5') || !function_exists('pll_set_term_language')) {
         return 'Extra categories: unchanged';
     }
     $map = get_option('ds_cat_map', []);
     $n = 0;
-    foreach (['news' => 'm_news', 'hotels' => 'm_hotels', 'deals' => 'm_deals'] as $key => $str) {
+    foreach (['news' => 'm_news', 'hotels' => 'm_hotels', 'deals' => 'm_deals', 'realestate' => 'm_realestate'] as $key => $str) {
         $names = ds_sec_strings()[$str];
         $group = [];
         foreach (ds_langs() as $slug => $l) {
@@ -176,12 +178,12 @@ function ds_ensure_news_cat($force = false)
         }
     }
     update_option('ds_cat_map', $map);
-    update_option('ds_news_cat', '4');
+    update_option('ds_news_cat', '5');
     return 'Extra categories ready: ' . $n;
 }
 
 add_action('init', function () {
-    if (get_option('ds_news_cat') !== '4' && function_exists('pll_set_term_language')) {
+    if (get_option('ds_news_cat') !== '5' && function_exists('pll_set_term_language')) {
         ds_ensure_news_cat(true);
     }
 }, 30);
