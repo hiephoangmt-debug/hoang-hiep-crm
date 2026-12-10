@@ -1148,3 +1148,8 @@ body.menu-open .nav__parent svg { display: none; }
 .rehub-cta__btn--zalo{background:#0068ff;border-color:#0068ff}
 @media (max-width:900px){.rehub__grid{grid-template-columns:minmax(0,1fr)}.rehub__thumb{flex-basis:120px}.rehub__txt strong{font-size:16px}.rehub__txt em{display:none}}
 @media (max-width:520px){.rehub__types{grid-template-columns:1fr}.rehub-cta__btns{width:100%}.rehub-cta__btn{flex:1;justify-content:center}}
+
+/* Compact mobile menu: every section fits on one screen, sub-items as chips */
+body.menu-open .nav a { font-size: 22px; padding: 8px 0; }
+body.menu-open .nav__sub { display: flex !important; flex-wrap: wrap; gap: 6px; padding: 2px 0 10px !important; }
+body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important; padding: 6px 12px !important; border: 1px solid var(--line) !important; border-radius: 999px; color: var(--ink, #0b2447) !important; background: rgba(255,255,255,.6); white-space: nowrap; }
