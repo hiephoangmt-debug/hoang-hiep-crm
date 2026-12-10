@@ -289,5 +289,9 @@
     } else if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
     var b = document.createElement('span'); b.className = 'wm-badge'; b.setAttribute('aria-hidden', 'true');
     host.appendChild(b);
+    if (!host.closest('.pmap__thumb')) {
+      var mid = document.createElement('span'); mid.className = 'wm-mid'; mid.setAttribute('aria-hidden', 'true');
+      host.appendChild(mid);
+    }
   });
 })();

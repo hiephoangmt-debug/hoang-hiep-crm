@@ -1295,3 +1295,7 @@ html, body, .display, h1, h2, h3, h4, .lede, .prose, .map text { font-variant-nu
 .pmap__it b { font-size: 15px; line-height: 1.35; color: #0a2a52; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .pmap__it small { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b7c93; }
 .pmap__item:hover b { color: #c2410c; }
+
+/* Faint centred watermark on every photo (corner badge stays) */
+.wm-mid { position: absolute; left: 50%; top: 50%; width: 42%; max-width: 360px; min-width: 110px; aspect-ratio: 420 / 82; transform: translate(-50%, -50%); background: url("../img/wm.png") no-repeat center / contain; opacity: .2; pointer-events: none; z-index: 1; }
+.pmap__thumb .wm-badge, .pmap__thumb .wm-mid { display: none; }
