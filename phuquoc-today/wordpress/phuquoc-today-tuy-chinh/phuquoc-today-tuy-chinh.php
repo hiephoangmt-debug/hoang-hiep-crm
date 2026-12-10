@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phú Quốc Today – Tùy chỉnh
  * Description: Đi kèm giao diện Phú Quốc Today: thông tin liên hệ (Zalo, WhatsApp…), nhận yêu cầu đặt phòng từ form trên web (lưu vào mục "Yêu cầu đặt phòng" và gửi email), khóa API cho trợ lý (đăng bài, ảnh, bản dịch).
- * Version: 1.6.0
+ * Version: 1.7.0
  * Requires PHP: 7.4
  * Author: Phú Quốc Today
  */
@@ -573,3 +573,50 @@ function pqt_self_update(WP_REST_Request $r)
     }
     return ['ok' => true, 'version' => get_plugin_data(WP_PLUGIN_DIR . '/' . $file, false, false)['Version']];
 }
+
+/* Bộ công cụ cho các việc chạy tự động (lưu riêng, chỉ tải được khi có khóa API). */
+function pqt_toolkit_path() {
+    $u = wp_upload_dir();
+    $dir = trailingslashit($u['basedir']) . 'pqt-private';
+    if (!is_dir($dir)) {
+        wp_mkdir_p($dir);
+    }
+    if (!file_exists($dir . '/.htaccess')) {
+        file_put_contents($dir . '/.htaccess', "Require all denied\nDeny from all\n");
+        file_put_contents($dir . '/index.php', "<?php // silence\n");
+    }
+    return $dir . '/toolkit.zip';
+}
+add_action('rest_api_init', function () {
+    register_rest_route('pqt/v1', '/toolkit', [
+        [
+            'methods' => 'GET',
+            'permission_callback' => function () { return current_user_can('edit_posts'); },
+            'callback' => function () {
+                $p = pqt_toolkit_path();
+                if (!file_exists($p)) {
+                    return new WP_Error('none', 'Chưa có bộ công cụ', ['status' => 404]);
+                }
+                return ['ok' => true, 'size' => filesize($p), 'updated' => gmdate('c', filemtime($p)), 'zip_b64' => base64_encode(file_get_contents($p))];
+            },
+        ],
+        [
+            'methods' => 'POST',
+            'permission_callback' => function () { return current_user_can('edit_posts'); },
+            'callback' => function (WP_REST_Request $r) {
+                $f = $r->get_file_params();
+                if (empty($f['package']['tmp_name'])) {
+                    return new WP_Error('bad', 'Thiếu file package', ['status' => 400]);
+                }
+                if ($f['package']['size'] > 20 * 1024 * 1024) {
+                    return new WP_Error('big', 'File quá lớn', ['status' => 400]);
+                }
+                $p = pqt_toolkit_path();
+                if (!move_uploaded_file($f['package']['tmp_name'], $p) && !copy($f['package']['tmp_name'], $p)) {
+                    return new WP_Error('io', 'Không lưu được', ['status' => 500]);
+                }
+                return ['ok' => true, 'size' => filesize($p)];
+            },
+        ],
+    ]);
+});

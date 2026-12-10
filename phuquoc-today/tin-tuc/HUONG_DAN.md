@@ -59,7 +59,7 @@ python3 dang_tin.py <key>
 
 - **Khoá API:** `X-PQ-Token` do proxy gắn. Không in khoá.
 - **Kiểm tra:** mở link bản vi trả HTTP 200 và có ảnh bìa.
-- **Lưu:** commit `bai/<key>/`, `da_dang.json` rồi push nhánh `claude/phuquoc-today`.
+- **Lưu:** chạy bước "Lưu bộ công cụ" ở cuối file (cập nhật `da_dang.json` lên web). Thư mục `bai/` không cần lưu.
 
 ## Ưu đãi của khu du lịch và resort (thứ Hai và thứ Năm)
 
@@ -111,7 +111,7 @@ Ngoài tin tức, mỗi ngày đăng **1 bài** theo dòng `[ ]` đầu tiên tr
 
 **Key thư mục:** `bai/<culture|plan|places|food>-<ten-ngan>/`. Đăng bằng `python3 dang_tin.py <key>` (đủ 5 thứ tiếng như tin tức).
 
-**Lưu:** commit cả `kinh-nghiem/chu_de.md`.
+**Lưu:** đánh dấu dòng đã làm trong `kinh-nghiem/chu_de.md` rồi chạy bước "Lưu bộ công cụ".
 
 ## Trang Sự kiện (/vi/events/) và chuyên mục Ưu đãi
 
@@ -127,3 +127,18 @@ curl -s -H "X-PQ-Token: x" -H "Content-Type: application/json" -d '{"key":"<kho�
 
 **Khi lịch sự kiện ít:** nếu trang Sự kiện có dưới 3 sự kiện sắp diễn ra trong 30 ngày tới thì làm bài ưu đãi ngay hôm đó, kể cả không phải thứ Hai hay thứ Năm. Bài ưu đãi đăng vào chuyên mục `deals` và tự hiện trên trang Sự kiện.
 - **Đếm sự kiện:** `curl -s https://phuquoc-today.com/vi/events/ | grep -c 'class="ev"'`. Kết quả gồm cả sự kiện đã qua; xem thêm phần "Sắp diễn ra".
+
+## Lấy và lưu bộ công cụ (việc chạy tự động không có repo)
+
+Bộ công cụ (thư mục `tin-tuc`, `kinh-nghiem`, `facebook/tao_anh_fb.py`, logo) được cất trên web, chỉ tải được khi có khóa API (proxy tự gắn khóa).
+
+**Lấy về:**
+```
+mkdir -p ~/pqt && cd ~/pqt && curl -s https://phuquoc-today.com/wp-json/pqt/v1/toolkit | python3 -c "import json,sys,base64;open('t.zip','wb').write(base64.b64decode(json.load(sys.stdin)['zip_b64']))" && unzip -oq t.zip && rm t.zip
+```
+
+**Lưu bộ công cụ** (bắt buộc sau mỗi lượt có đăng bài, để lần sau không đăng trùng và không viết lại chủ đề cũ):
+```
+cd ~/pqt && rm -f t.zip && zip -qr t.zip tin-tuc kinh-nghiem facebook logo -x 'tin-tuc/bai/*' && curl -s -F "package=@t.zip" https://phuquoc-today.com/wp-json/pqt/v1/toolkit
+```
+Kết quả phải có `"ok":true`. Nếu sửa chính file HUONG_DAN.md thì cũng lưu như vậy.
