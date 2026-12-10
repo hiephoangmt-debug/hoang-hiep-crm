@@ -458,6 +458,33 @@ section p:not(.center):not(.slogan):not(.trust):not(.cvmail):not(.kw),section li
 .fab a.fab-tip{animation:fabtip2 10s 25s 1 both!important}
 @keyframes fabtip2{0%{opacity:0;transform:translateY(10px);visibility:hidden}6%,85%{opacity:1;transform:none;visibility:visible}100%{opacity:0;visibility:hidden}}
 .sticky{transition:transform .25s}.sticky.hide{transform:translateY(110%)}
+
+/* Hiệu ứng 12/2026 */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vtout .3s ease both}::view-transition-new(root){animation:vtin .45s ease both}
+@keyframes vtout{to{opacity:0;transform:translateY(-12px)}}@keyframes vtin{from{opacity:0;transform:translateY(16px)}}
+body{animation:pgin .55s ease both}@keyframes pgin{from{opacity:0}}
+body.leaving{opacity:0;transform:translateY(-10px);transition:opacity .28s,transform .28s}
+.rot{display:inline-block;position:relative;vertical-align:bottom;perspective:600px}.rot .rw{position:absolute;left:0;top:0}.rot .rw.on{position:relative}.nb b .cnt{display:inline;font-size:inherit;color:inherit;margin:0;line-height:inherit}
+.rot .rw{opacity:0;transform:rotateX(-90deg);transform-origin:50% 50% -18px;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .4s;white-space:nowrap;-webkit-text-fill-color:#FF8A3D;color:#FF8A3D}
+.rot .rw.on{opacity:1;transform:none}
+.rot .rw.out{opacity:0;transform:rotateX(90deg)}
+.nl{perspective:1200px}
+.fc{cursor:pointer;outline:none}
+.fi{display:grid;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;height:100%}
+.fc.flip .fi{transform:rotateY(180deg)}
+@media(hover:hover){.fc:hover .fi{transform:rotateY(180deg)}}
+.ff,.fb{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(21,36,90,.08);min-height:150px}
+.ff{display:flex;flex-direction:column;justify-content:center;gap:8px;background:linear-gradient(135deg,#1B2D6B,#26408F);border:0}
+.ff .q{color:#fff!important;font-size:17px!important}
+.ff .ic{width:34px;height:34px;border-radius:50%;background:#f47c20;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ff .hint{color:#FFB98F;font-size:13px;font-weight:700}
+.fb{transform:rotateY(180deg);border-top:4px solid var(--orange)}
+.nl>.fc{background:none;border:0;padding:0;box-shadow:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.nb>div{transition:transform .3s}.nb>div:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.fi,.rot .rw{transition:none}body{animation:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
 </style>
 <link rel="canonical" href="https://www.tuyendungsaledanang.com/">
 <script type="application/ld+json">{"@type": "Organization", "name": "Tuyển Sale Đà Nẵng", "url": "https://www.tuyendungsaledanang.com/", "telephone": "+84904567009", "email": "hiephoangmt@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "23–25 Nguyễn Phước Lan", "addressLocality": "Đà Nẵng", "addressCountry": "VN"}, "@context": "https://schema.org"}</script>
@@ -487,7 +514,7 @@ section p:not(.center):not(.slogan):not(.trust):not(.cvmail):not(.kw),section li
     <div class="h-main">
       <span class="badge"><i class="dot"></i> Đang tuyển Sale BĐS Đà Nẵng · Tháng 12/2026</span>
       <p class="kw">Tuyển Sale BĐS Đà Nẵng 2027</p>
-      <h1 class="hb">Bạn chỉ cần bán.<br><em>Khách hàng, chúng tôi lo.</em></h1>
+      <h1 class="hb">Bạn chỉ cần bán.<br><em><span class="rot" aria-hidden="false"><span class="rw on">Khách hàng</span><span class="rw">Quảng cáo</span><span class="rw">Data</span><span class="rw">Đào tạo</span><span class="rw">Pháp lý</span></span>, chúng tôi lo.</em></h1>
       <p class="pay">Lương + hoa hồng + <b>thưởng marketing tới 10 triệu</b> mỗi giao dịch</p>
       <ul class="hchk">
         <li><b>Có khách:</b> công ty chạy quảng cáo, chia data cho cả đội</li>
@@ -541,12 +568,12 @@ section p:not(.center):not(.slogan):not(.trust):not(.cvmail):not(.kw),section li
 
 <section class="numbar" aria-label="Con số nổi bật">
   <div class="wrap nb">
-    <div><b>10<i>tr</i></b><span>thưởng marketing tối đa mỗi giao dịch, cộng hoa hồng</span></div>
-    <div><b>100<i>%</i></b><span>chi phí quảng cáo có thể được công ty chi</span></div>
-    <div><b>12<i>giờ</i></b><span>từ lúc nhận data công ty tới lúc khách chốt, deal nhanh nhất</span></div>
-    <div><b>3<i>tháng</i></b><span>xét lương và cấp bậc một lần, không chờ thâm niên</span></div>
+    <div><b><span class="cnt" data-to="10">10</span><i>tr</i></b><span>thưởng marketing tối đa mỗi giao dịch, cộng hoa hồng</span></div>
+    <div><b><span class="cnt" data-to="100">100</span><i>%</i></b><span>chi phí quảng cáo có thể được công ty chi</span></div>
+    <div><b><span class="cnt" data-to="12">12</span><i>giờ</i></b><span>từ lúc nhận data công ty tới lúc khách chốt, deal nhanh nhất</span></div>
+    <div><b><span class="cnt" data-to="3">3</span><i>tháng</i></b><span>xét lương và cấp bậc một lần, không chờ thâm niên</span></div>
     <div><b>10–20<i>tr</i></b><span>lương trưởng phòng mỗi tháng, chưa tính thưởng</span></div>
-    <div><b>100<i>+</i></b><span>người trong đội cùng ra quân, cùng đi du lịch</span></div>
+    <div><b><span class="cnt" data-to="100">100</span><i>+</i></b><span>người trong đội cùng ra quân, cùng đi du lịch</span></div>
   </div>
 </section>
 
@@ -558,12 +585,12 @@ section p:not(.center):not(.slogan):not(.trust):not(.cvmail):not(.kw),section li
       <p class="lead">Đây là những câu ứng viên hỏi Hiệp nhiều nhất. Trả lời thẳng, không vòng vo.</p>
     </div>
     <div class="nl">
-      <div><p class="q">“Vào làm mà không có khách thì sao?”</p><p class="a">Marketing đầu tổng chạy quảng cáo và chia data xuống cả đội. Người mới vào cũng có khách thật để tư vấn.</p></div>
-      <div><p class="q">“Có phải tự bỏ tiền chạy quảng cáo không?”</p><p class="a">Không bắt buộc. Muốn tự chạy thêm thì công ty hỗ trợ 50–100% chi phí, giải ngân ngay khi đề xuất.</p></div>
-      <div><p class="q">“Chưa biết gì về BĐS, có bị bỏ mặc không?”</p><p class="a">Đào tạo từ con số 0: sản phẩm, pháp lý, tìm khách, chốt. Có người kèm trong giao dịch đầu tiên.</p></div>
-      <div><p class="q">“Thu nhập có bấp bênh không?”</p><p class="a">Lương + hoa hồng + thưởng marketing tới 10 triệu mỗi giao dịch. Cứ 3 tháng xét lương và cấp bậc một lần.</p></div>
-      <div><p class="q">“Công ty có đàng hoàng không?”</p><p class="a">Hợp đồng lao động, BHYT, BHXH đầy đủ. Văn phòng thật ở 23–25 Nguyễn Phước Lan. Bán dự án Sun Group, Vinhomes, Đạt Phương.</p></div>
-      <div><p class="q">“Phỏng vấn có áp lực không?”</p><p class="a">Bước đầu chỉ là một cuộc gọi 15 phút với Giám đốc kinh doanh. Bạn hỏi, Hiệp trả lời. Không cam kết, không mất phí.</p></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Vào làm mà không có khách thì sao?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Vào làm mà không có khách thì sao?”</p><p class="a">Marketing đầu tổng chạy quảng cáo và chia data xuống cả đội. Người mới vào cũng có khách thật để tư vấn.</p></div></div></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Có phải tự bỏ tiền chạy quảng cáo không?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Có phải tự bỏ tiền chạy quảng cáo không?”</p><p class="a">Không bắt buộc. Muốn tự chạy thêm thì công ty hỗ trợ 50–100% chi phí, giải ngân ngay khi đề xuất.</p></div></div></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Chưa biết gì về BĐS, có bị bỏ mặc không?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Chưa biết gì về BĐS, có bị bỏ mặc không?”</p><p class="a">Đào tạo từ con số 0: sản phẩm, pháp lý, tìm khách, chốt. Có người kèm trong giao dịch đầu tiên.</p></div></div></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Thu nhập có bấp bênh không?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Thu nhập có bấp bênh không?”</p><p class="a">Lương + hoa hồng + thưởng marketing tới 10 triệu mỗi giao dịch. Cứ 3 tháng xét lương và cấp bậc một lần.</p></div></div></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Công ty có đàng hoàng không?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Công ty có đàng hoàng không?”</p><p class="a">Hợp đồng lao động, BHYT, BHXH đầy đủ. Văn phòng thật ở 23–25 Nguyễn Phước Lan. Bán dự án Sun Group, Vinhomes, Đạt Phương.</p></div></div></div>
+      <div class="fc" tabindex="0" role="button" aria-label="Lật thẻ xem câu trả lời"><div class="fi"><div class="ff"><span class="ic">?</span><p class="q">“Phỏng vấn có áp lực không?”</p><span class="hint">Chạm để xem câu trả lời ↻</span></div><div class="fb"><p class="q">“Phỏng vấn có áp lực không?”</p><p class="a">Bước đầu chỉ là một cuộc gọi 15 phút với Giám đốc kinh doanh. Bạn hỏi, Hiệp trả lời. Không cam kết, không mất phí.</p></div></div></div>
     </div>
     <div class="center" style="margin-top:22px"><a class="btn" href="#dang-ky">Còn thắc mắc? Để lại số, Hiệp gọi lại →</a></div>
   </div>
@@ -1075,5 +1102,15 @@ if(location.hash==='#hoi-dap-nhanh')open(false);
 </script>
 <!--/hhchat-->
 <script>(function(){var f=document.getElementById('dang-ky'),st=document.querySelector('.sticky');if(!f||!st||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){st.classList.toggle('hide',e[0].isIntersecting)}).observe(f)})();</script>
+<script>(function(){var R=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var w=document.querySelectorAll('.rot .rw'),i=0;if(w.length&&!R)setInterval(function(){var a=w[i];a.classList.remove('on');a.classList.add('out');i=(i+1)%w.length;var b=w[i];b.classList.remove('out');void b.offsetWidth;b.classList.add('on');setTimeout(function(){a.classList.remove('out')},600)},2200);
+document.querySelectorAll('.fc').forEach(function(c){function t(){c.classList.toggle('flip')}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+if(!('IntersectionObserver' in window)||R)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');io.unobserve(el);if(el.classList.contains('numbar'))el.querySelectorAll('.cnt').forEach(function(n){var to=+n.dataset.to,t0=null;function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/1200,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}n.textContent='0';requestAnimationFrame(f)})})},{threshold:.15});
+document.querySelectorAll('.sec .wrap>*,.nl>.fc,.nb>div').forEach(function(el,j){el.classList.add('rv');if(el.parentNode.classList.contains('nl')||el.parentNode.classList.contains('nb'))el.style.transitionDelay=(Array.prototype.indexOf.call(el.parentNode.children,el)%6*90)+'ms';io.observe(el)});
+var nb=document.querySelector('.numbar');if(nb)io.observe(nb);
+if(!document.startViewTransition&&!('onpagereveal' in window))document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target||e.ctrlKey||e.metaKey||e.shiftKey)return;var u=new URL(a.href,location.href);if(u.host!==location.host||u.pathname===location.pathname)return;e.preventDefault();document.body.classList.add('leaving');setTimeout(function(){location.href=u.href},260)});
+window.addEventListener('pageshow',function(){document.body.classList.remove('leaving')});
+})();</script>
 </body>
 </html>
