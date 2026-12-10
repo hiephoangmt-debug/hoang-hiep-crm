@@ -311,8 +311,8 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
         }
         ?>
         <?php if ( count( $dd_rows ) >= 2 ) : ?>
-        <dl class="dd-spec"><?php foreach ( $dd_rows as $r ) : ?><div><dt><?php echo $e( $r[0] ); ?></dt><dd><?php echo $e( $r[1] ); ?></dd></div><?php endforeach; ?></dl>
-        <style>.dd-spec{margin:16px 0 0;border:1px solid rgba(0,0,0,.08);border-radius:14px;overflow:hidden;background:#fff}.dd-spec div{display:grid;grid-template-columns:minmax(120px,38%) 1fr;border-top:1px solid rgba(0,0,0,.07)}.dd-spec div:first-child{border-top:0}.dd-spec dt{padding:11px 14px;font-weight:700;font-size:14.5px;background:rgba(0,0,0,.03);line-height:1.45}.dd-spec dd{margin:0;padding:11px 14px;font-size:14.5px;line-height:1.5;text-align:left}</style>
+        <dl class="dd-spec"><?php foreach ( $dd_rows as $r ) : ?><div><dt><?php echo $e( $r[0] ); ?></dt><dd><?php echo implode( '<br>', array_map( $e, explode( ' · ', $r[1] ) ) ); // phpcs:ignore -- từng phần đã thoát. ?></dd></div><?php endforeach; ?></dl>
+        <style>.dd-spec{margin:16px 0 0;border:1px solid rgba(0,0,0,.08);border-radius:14px;overflow:hidden;background:#fff}.dd-spec div{display:grid;grid-template-columns:minmax(120px,38%) 1fr;border-top:1px solid rgba(0,0,0,.07)}.dd-spec div:first-child{border-top:0}.dd-spec dt{padding:11px 14px;font-weight:700;font-size:14.5px;background:rgba(0,0,0,.03);line-height:1.45}.dd-spec dd{margin:0;padding:11px 14px;font-size:14.5px;line-height:1.55;text-align:left!important;hyphens:none}.dd-spec dt{text-align:left!important}</style>
         <?php elseif ( $m( 'hh_p_design_desc' ) || $excerpt ) : ?><p class="lead"><?php echo $e( $short( $m( 'hh_p_design_desc' ) ?: $excerpt, 520 ) ); ?></p><?php endif; ?>
         <?php if ( $highl ) : ?><ul class="list-ok" style="grid-template-columns:1fr;margin-top:14px"><?php foreach ( array_slice( $highl, 0, 5 ) as $h ) : ?><li><?php echo $e( $h ); ?></li><?php endforeach; ?></ul><?php endif; ?>
       </div>
