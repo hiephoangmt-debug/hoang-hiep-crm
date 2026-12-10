@@ -122,11 +122,9 @@ function ds_menu()
         ['label' => ds_sec_t('m_realestate'), 'url' => ds_cat_link('realestate'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'realestate', 'children' => [
             ['label' => ds_sec_t('re_projects'), 'url' => ds_hh_url('du-an/')],
             ['label' => ds_sec_t('re_map'), 'url' => ds_cat_link('realestate') . '#ban-do'],
-            ['label' => ds_sec_t('re_river'), 'url' => ds_hh_url('can-ho-ven-song-han-da-nang/')],
-            ['label' => ds_sec_t('re_new'), 'url' => ds_hh_url('du-an-can-ho-moi-da-nang/')],
             ['label' => ds_sec_t('re_sale'), 'url' => ds_hh_url('mua-ban/')],
             ['label' => ds_sec_t('re_rent'), 'url' => ds_hh_url('cho-thue/')],
-            ['label' => ds_sec_t('re_news'), 'url' => ds_cat_link('realestate')],
+            ['label' => ds_sec_t('m_news'), 'url' => ds_cat_link('realestate')],
         ]],
     ];
 }
