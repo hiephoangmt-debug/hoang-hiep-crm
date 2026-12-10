@@ -117,7 +117,6 @@ function ds_menu()
             ['label' => ds_sec_t('re_market'), 'url' => ds_re_overview_url()],
             ['label' => ds_sec_t('re_map'), 'url' => ds_cat_link('realestate') . '#ban-do'],
             ['label' => ds_sec_t('re_news'), 'url' => ds_cat_link('realestate')],
-            ['label' => ds_sec_t('re_dn'), 'url' => 'https://hiephoangmt.com/' . (ds_lang() === 'vi' ? '' : (ds_lang() === 'ko' ? 'ko/' : 'en/')) . 'du-an/'],
         ]],
     ];
 }
