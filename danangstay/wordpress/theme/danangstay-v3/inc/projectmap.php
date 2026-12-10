@@ -105,7 +105,7 @@ function ds_project_map_section()
       <?php foreach ($pins as $i => $p) : ?><li data-a="<?php echo esc_attr($p[3]); ?>"><button type="button" data-i="<?php echo (int) $i; ?>"<?php echo $i === 0 ? ' class="is-on"' : ''; ?>><span><?php echo (int) $i + 1; ?></span><?php echo esc_html($p[2]); ?></button></li><?php endforeach; ?>
     </ol>
     <p class="repm__empty" hidden><?php echo esc_html(ds_repm_t('a_empty')); ?></p>
-    <p class="repm__src"><?php echo esc_html(ds_repm_t('src')); ?> · © OpenStreetMap, © CARTO</p>
+    <p class="repm__src"><?php echo esc_html(ds_repm_t('src')); ?> · © OpenStreetMap</p>
   </div>
 </section>
 <script>
@@ -117,6 +117,7 @@ function ds_project_map_section()
     cards.forEach(function(c){c.classList.toggle('is-on', +c.dataset.i===i);});
     btns.forEach(function(b){b.classList.toggle('is-on', +b.dataset.i===i);});
     markers.forEach(function(m,k){ var el=m.getElement&&m.getElement(); if(el) el.classList.toggle('is-on',k===i); });
+    if(map) setTimeout(function(){map.invalidateSize();},50);
     if(map&&fly) map.flyTo([pins[i][0],pins[i][1]], Math.max(map.getZoom(),14), {duration:.6});
     if(innerWidth<861 && fly!=='pin'){} 
   }
@@ -133,7 +134,7 @@ function ds_project_map_section()
   function init(){
     var L=window.L; if(!L||map) return;
     map=L.map('repmMap',{scrollWheelZoom:false, zoomControl:true});
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:19,subdomains:'abcd',attribution:'© OpenStreetMap, © CARTO'}).addTo(map);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     var b=[];
     pins.forEach(function(p,i){
       var m=L.marker([p[0],p[1]],{icon:L.divIcon({className:'repm__pin'+(i===0?' is-on':''),html:'<span>'+(i+1)+'</span>',iconSize:[30,30],iconAnchor:[15,15]}),title:p[2]}).addTo(map);

@@ -1101,3 +1101,10 @@ body.menu-open .nav__parent svg { display: none; }
 .repm__areas button.is-on{background:#0b2447;border-color:#0b2447;color:#fff}
 .repm__list li[hidden]{display:none}
 .repm__empty{margin:6px 0 0;color:#5b6b85}
+.repm__grid{align-items:stretch}
+.repm__map{height:auto;min-height:540px}
+.repm__panel{display:flex}
+.repm__card.is-on{display:flex;flex-direction:column;width:100%}
+.repm__card .repm__body{flex:1;display:flex;flex-direction:column}
+.repm__card .repm__acts{margin-top:auto}
+@media (max-width:860px){.repm__map{min-height:0;height:380px}}
