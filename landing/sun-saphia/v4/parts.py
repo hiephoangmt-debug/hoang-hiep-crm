@@ -42,14 +42,14 @@ def sh(num, ey, title, ring='o'):
             '<h2 class="dp">%s</h2></div></div>') % (ring, num, ey, title)
 
 import datetime as _dt
-EVENT_MODE = _dt.date.today() <= _dt.date(2026, 12, 5)
-EV_TITLE = 'Giữ chỗ miễn phí sự kiện 05/12'
-EV_NOTE = 'Để lại số Zalo: nhận thư mời, giỏ căn view đẹp và bảng giá dự kiến trong 15 phút. Không thu tiền giữ chỗ.'
-EV_BTN = 'GIỮ CHỖ 05/12 QUA ZALO →'
-EV_CTA = '🎟 Giữ chỗ 05/12 – nhận giỏ căn'
+EVENT_MODE = _dt.date.today() <= _dt.date(2026, 12, 11)   # Sun Talk 14:00 ngày 11/12
+EV_TITLE = 'Đăng ký tham dự Sun Talk 11/12'
+EV_NOTE = 'Để lại số Zalo: nhận thư mời Sun Talk 14:00 ngày 11/12 tại Sun Gallery – góc nhìn từ chủ đầu tư và chuyên gia thị trường về Đà Nẵng 2027.'
+EV_BTN = 'ĐĂNG KÝ SUN TALK QUA ZALO →'
+EV_CTA = '🎙 Đăng ký Sun Talk 11/12'
 
 NHU_CAU_OPTS = ('<option value="">Chọn nhu cầu</option><option>Mua để ở</option><option>Đầu tư cho thuê</option>'
-                '<option>Nghỉ dưỡng cho gia đình</option><option>Tham dự sự kiện 05/12</option><option>Tìm hiểu thêm</option>')
+                '<option>Nghỉ dưỡng cho gia đình</option><option>Tham dự Sun Talk 11/12</option><option>Tìm hiểu thêm</option>')
 
 def form(fid, label, title='Nhận bảng giá Sun Saphia Residence',
          note='Bảng giá, mặt bằng tầng, chính sách – gửi qua Zalo ngay khi chủ đầu tư công bố.',
@@ -105,7 +105,7 @@ def header(cur, base, logo, cta='#dang-ky', menu=True, toc=None):
         M = [(base + '/#tong-quan', 'Tổng quan', False), (base + '/quy-hoach', 'Vị trí', False), (base + '/mat-bang', 'Mặt bằng', False)]
     hb = ('<button type="button" class="hbg" aria-label="Mở menu" aria-expanded="false"><i></i><i></i><i></i></button>'
           '<div class="mdr" hidden><div class="mdg">' + ''.join('<a href="%s"%s>%s</a>' % (u, ' class="on" aria-current="page"' if on else '', t) for u, t, on in M) + '</div>'
-          '<div class="mdc"><a class="btn" href="#" data-pop data-keep data-interest="Menu – giữ chỗ 05/12">Giữ chỗ 05/12</a><a class="mdz" href="' + ZALO + '" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>'
+          '<div class="mdc"><a class="btn" href="#" data-pop data-keep data-interest="Menu – Sun Talk 11/12">Đăng ký Sun Talk</a><a class="mdz" href="' + ZALO + '" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>'
           '<style>.hbg,.mdr{display:none}@media(max-width:760px){header.top .wrap.tb{flex-wrap:nowrap!important;position:relative}header.top .mnav{display:none!important}'
           '.hbg{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:8px;border:0;border-radius:12px;background:rgba(255,255,255,.12);cursor:pointer;flex:none}'
           '.hbg i{display:block;width:22px;height:2.5px;margin:0 auto;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}'
@@ -147,7 +147,7 @@ def footer(base, pages=True):
             '<p class="fsm" style="font-size:12.5px;line-height:1.55;opacity:.85">Trang thông tin do Hoàng Hiệp – TATILAND, <a href="' + MAIN + '/phap-ly#dai-ly">đại lý phân phối chính thức</a> thực hiện; không phải website chủ đầu tư. Hình ảnh minh họa. '
             'Hotline/Zalo <a href="tel:%s">%s</a> · <a href="' + MAIN + '/chinh-sach-bao-mat">Bảo mật</a></p></div></footer>'
             '<script>(function(){var H=document.documentElement,t=0;function f(){t=0;H.classList.toggle("scl",scrollY>innerHeight*.55)}addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(f)},{passive:true});f()})();</script>'
-) % (links, TEL, TEL_S) + ('<a class="pill" href="#" data-pop data-interest="Thanh nổi – giữ chỗ 05/12">🎟 Giữ chỗ 05/12 · <span id="pillD">còn vài ngày</span></a><script>(function(){var d=Math.ceil((Date.parse("2026-12-05T00:00:00+07:00")-Date.now())/864e5),e=document.getElementById("pillD");if(e)e.textContent=d>1?"còn "+d+" ngày":d===1?"ngày mai":"hôm nay"})();</script>' if EVENT_MODE else '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>')
+) % (links, TEL, TEL_S) + ('<a class="pill" href="#" data-pop data-interest="Thanh nổi – Sun Talk 11/12">🎙 Đăng ký Sun Talk 11/12 · <span id="pillD">sắp diễn ra</span></a><script>(function(){var d=Math.ceil((Date.parse("2026-12-11T00:00:00+07:00")-Date.now())/864e5),e=document.getElementById("pillD");if(e)e.textContent=d>1?"còn "+d+" ngày":d===1?"ngày mai 14:00":"hôm nay 14:00"})();</script>' if EVENT_MODE else '<a class="pill" href="#dang-ky">📩 Nhận bảng giá ngay khi công bố</a>')
 
 MIENTRU = ('<p style="margin-top:16px;font-size:13.5px;color:#557585">Trang thông tin dự án do Hoàng Phạm Đình Hiệp – Giám đốc kinh doanh TATILAND (Công ty CP Đầu tư Địa ốc TATI) thực hiện, không phải website của chủ đầu tư. '
            'Thông tin, hình ảnh tổng hợp từ tài liệu giới thiệu dự án và nguồn công khai, mang tính tham khảo; bảng giá, chính sách và thông tin chính thức theo công bố của Chủ đầu tư và Hợp đồng mua bán. Hình ảnh phối cảnh, tiện ích là minh họa.</p>')

@@ -173,7 +173,7 @@ def body(ctx='Trang chủ'):
     # 2. Tổng quan
     s += ('<section class="sec alt" id="tong-quan"><div class="wrap">' + _h('TỔNG QUAN DỰ ÁN', 'Những <b>con số</b> làm nên Sun Saphia', 'Một tòa tháp duy nhất ở giao lộ Võ Nguyên Giáp – trục biển đẹp nhất Đà Nẵng')
           + '<div class="hk2"><div><b>30</b><span>tầng</span></div><div><b>782</b><span>căn hộ</span></div><div><b>~300 m</b><span>ra bãi tắm Sơn Thủy</span></div><div><b>3,5 m</b><span>chiều cao tầng</span></div>'
-          '<div><b>3</b><span>loại căn: Studio, 1BR+, 2BR</span></div><div><b>Cấp I</b><span>công trình, niên hạn 100 năm</span></div><div><b>1.088</b><span>booking trong 1 buổi</span></div><div><b>05/12</b><span>sự kiện mở bán</span></div></div>'
+          '<div><b>3</b><span>loại căn: Studio, 1BR+, 2BR</span></div><div><b>Cấp I</b><span>công trình, niên hạn 100 năm</span></div><div><b>1.088</b><span>booking trong 1 buổi</span></div><div><b>11/12</b><span>Sun Talk · 14:00</span></div></div>'
           '<div class="hcdt"><i>🏢</i><div><b>Chủ đầu tư Sun Group</b><p>Nhà phát triển của Bà Nà Hills, Cầu Vàng, InterContinental Sơn Trà – thương hiệu đứng sau những biểu tượng du lịch của Đà Nẵng.</p></div></div>'
           '<div class="hgh"><b>Phối cảnh dự án</b><span>Tự chuyển ảnh · bấm để xem lớn</span></div>' + _gal([('pc-tt1', 'Toàn cảnh trục biển', 'Tòa tháp giữa công viên và biển'), ('pc-tt3', 'Mặt biển Sơn Thủy', 'Nhìn từ phía biển'), ('pc-a18', 'Bình minh trên biển', 'Phối cảnh từ trên cao'), ('pc-a12', 'Đêm ven biển', 'Ánh đèn trục Võ Nguyên Giáp'), ('pc-tt4', 'Hướng thành phố', 'Nhìn về Ngũ Hành Sơn'), ('pc-a22', 'Tòa tháp 30 tầng', 'Kiến trúc cảm hứng Chăm Pa'), ('pc-a11', 'Tòa tháp về đêm', 'Điểm nhấn trục biển'), ('pc-a1', 'Khối đế shop tầng 1', 'Ăn uống, mua sắm dưới chân nhà')]) + '<div class="hcc">' + _pop(ctx, 'tổng quan', 'Nhận hồ sơ dự án qua Zalo') + '</div></div></section>')
     # 3. Vị trí – bản đồ vẽ sẵn (data/vi-tri-ban-do.html)
@@ -226,7 +226,7 @@ def offer(ctx='Trang chủ'):
     return ('<section class="sec" id="dang-ky"><div class="wrap"><div class="hs-off"><div><div class="hs-h" style="text-align:left;margin:0 0 14px"><span>ĐỂ LẠI SỐ ZALO – NHẬN NGAY</span>'
             '<h2>3 tài liệu <b>chỉ gửi qua Zalo</b></h2></div><ul>'
             '<li>📋 Bảng giá dự kiến &amp; lịch thanh toán<em>Đúng căn, đúng tầng anh/chị quan tâm</em></li>'
-            '<li>🌅 Giỏ căn view biển, view pháo hoa còn trống<em>Căn đẹp được chọn trước tại sự kiện 05/12</em></li>'
+            '<li>🌅 Giỏ căn view biển, view pháo hoa còn trống<em>Cập nhật theo giỏ hàng thực tế sau mở bán</em></li>'
             '<li>💰 Bảng dòng tiền cho thuê<em>Giá thuê, lấp đầy, lợi nhuận dự kiến từng loại căn</em></li></ul>'
             '<p style="margin-top:12px">Hoặc nhắn thẳng <a href="' + ZALO + '" target="_blank" rel="noopener"><b>Zalo ' + TEL_S + '</b></a></p></div>'
             + form('cuoi', ctx + ' – form cuối trang', h='h3') + '</div></div></section>')

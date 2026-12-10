@@ -48,14 +48,14 @@ EVBAR = ('<div id="evbar" class="evb" role="region" aria-label="Thư mời sự 
          '.evb i{font-style:normal}.evb .m{display:none}'
          '@media(max-width:700px){.evb{font-size:13px}.evb .q,.evb .l{display:none}.evb .m{display:inline}.evb .t{flex:1 1 100%}.evb .w{padding:7px 36px 8px 10px;gap:5px 8px}.evb .k{font-size:12px;padding:2px 8px}.evb button.go{padding:6px 14px;font-size:13px}}'
          '@media(prefers-reduced-motion:reduce){.evb button.go{animation:none}}</style>'
-         '<div class="w"><span class="t">🔥 <b>MỞ BÁN 05/12 · 08:30</b><i class="l"> · sự kiện giới thiệu dự án tại</i><i class="m"> ·</i> <b>Royal Lotus Đà Nẵng</b><i class="l"> · Early Bird chiết khấu 3%</i></span>'
-         '<span class="q">· Đã có 1.088 booking tại sự kiện Hà Nội</span><span class="k" id="evk"></span>'
-         '<button type="button" class="go" data-evreg data-interest="Dải thông báo – giữ suất mở bán 05/12 + Early Bird 3%" data-ev-t="Sự kiện giới thiệu dự án – Nâng tầm phong vị sống" data-ev-d="05/12 · 08:30 · Royal Lotus Đà Nẵng" data-ev-n="Ngày mở bán chính thức">Giữ suất ưu tiên</button></div>'
-         '<button type="button" class="x" aria-label="Ẩn thông báo" onclick="this.parentNode.remove();try{sessionStorage.setItem(\'evx0512\',1)}catch(e){}">×</button>'
-         '<script>(function(){var b=document.getElementById("evbar"),end=Date.parse("2026-12-05T12:00:00+07:00"),n=Date.now();'
-         'try{if(sessionStorage.getItem("evx0512"))n=end}catch(e){}if(n>=end){b.remove();return}'
-         'var d=Math.ceil((Date.parse("2026-12-05T00:00:00+07:00")-n)/864e5),k=document.getElementById("evk");'
-         'k.textContent=d>1?"Còn "+d+" ngày":d===1?"Ngày mai":"Hôm nay"})();</script></div>')
+         '<div class="w"><span class="t">🎙 <b>SUN TALK 11/12 · 14:00</b><i class="l"> · Cất cánh cùng Đà Nẵng 2027 tại</i><i class="m"> ·</i> <b>Sun Gallery</b><i class="l"> · 01 Phan Đăng Lưu</i></span>'
+         '<span class="q">· Góc nhìn từ chủ đầu tư và chuyên gia thị trường</span><span class="k" id="evk"></span>'
+         '<button type="button" class="go" data-evreg data-interest="Dải thông báo – Sun Talk 11/12" data-ev-t="Sun Talk – Cất cánh cùng Đà Nẵng 2027" data-ev-d="11/12 · 14:00 · Sun Gallery, 01 Phan Đăng Lưu" data-ev-n="Góc nhìn từ chủ đầu tư và chuyên gia thị trường">Đăng ký tham dự</button></div>'
+         '<button type="button" class="x" aria-label="Ẩn thông báo" onclick="this.parentNode.remove();try{sessionStorage.setItem(\'evx1112\',1)}catch(e){}">×</button>'
+         '<script>(function(){var b=document.getElementById("evbar"),end=Date.parse("2026-12-11T15:00:00+07:00"),n=Date.now();'
+         'try{if(sessionStorage.getItem("evx1112"))n=end}catch(e){}if(n>=end){b.remove();return}'
+         'var d=Math.ceil((Date.parse("2026-12-11T00:00:00+07:00")-n)/864e5),k=document.getElementById("evk");'
+         'k.textContent=d>1?"Còn "+d+" ngày":d===1?"Ngày mai 14:00":"Hôm nay 14:00"})();</script></div>')
 
 
 X360_SHA = '5927be980b7599dcda44062cd2b50736f20ba844'
@@ -128,19 +128,19 @@ def _event_mode(h):
     if not parts.EVENT_MODE:
         return h
     h = re.sub(r'(<(a|button)\b[^>]*\bdata-pop\b[^>]*>)(?!🎟)[^<]+(</\2>)', lambda m: m.group(0) if 'data-keep' in m.group(1) else m.group(1) + parts.EV_CTA + m.group(3), h)
-    h = h.replace('Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp', 'Giữ chỗ <b>miễn phí</b> sự kiện 05/12')
-    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li>', '<li>Nhận thư mời, giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · Royal Lotus Đà Nẵng</li>')
+    h = h.replace('Nhận <b>bảng giá gốc</b> &amp; mặt bằng căn đẹp', 'Đăng ký tham dự <b>Sun Talk</b> 11/12')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Ưu tiên chọn căn view biển trước ngày mở bán</li>', '<li>Nhận thư mời Sun Talk qua Zalo trong 15 phút</li><li>14:00 thứ Sáu 11/12 · Sun Gallery, 01 Phan Đăng Lưu</li>')
     h = h.replace('<button class="btn" type="submit">Nhận thông tin ngay</button>', '<button class="btn" type="submit">GIỮ CHỖ QUA ZALO →</button>')
-    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Hướng dẫn chọn căn và đặt chỗ theo quy trình chính thức</li><li>Đăng ký nhận thông tin miễn phí</li>', '<li>Nhận thư mời và giỏ căn view đẹp qua Zalo trong 15 phút</li><li>08:30 thứ Bảy 05/12 · tầng 2 Royal Lotus Đà Nẵng</li><li>Ca sĩ Tùng Dương · 8 giải quay số · không thu tiền giữ chỗ</li>')
-    h = h.replace('Bảng giá gốc · gửi qua Zalo', 'Sự kiện 05/12 · còn ít suất')
+    h = h.replace('<li>Gửi qua Zalo ngay khi chủ đầu tư công bố</li><li>Hướng dẫn chọn căn và đặt chỗ theo quy trình chính thức</li><li>Đăng ký nhận thông tin miễn phí</li>', '<li>Nhận thư mời Sun Talk qua Zalo trong 15 phút</li><li>14:00 thứ Sáu 11/12 · Sun Gallery, 01 Phan Đăng Lưu</li><li>Góc nhìn chủ đầu tư và chuyên gia thị trường</li>')
+    h = h.replace('Bảng giá gốc · gửi qua Zalo', 'Sun Talk 11/12 · 14:00')
     for anchor, fid, lab in (('id="tong-quan"', 'q1', 'Web – form nhanh sau ảnh đầu'), ('id="tam-view"', 'q2', 'Web – form nhanh sau tiện ích')):
         i = h.find(anchor)
         if i < 0 or 'data-form="%s"' % lab in h:
             continue
         i = h.rfind('<section', 0, i)
-        blk = ('<section class="sec qf"><div class="wrap qfg"><div class="qfi"><img src="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/3dc938c7fd88f603b074152b5103f2ddce254af1/landing/sun-saphia/v4/img/thu-moi-05-12-540.webp" alt="Thư mời sự kiện giới thiệu Sun Saphia Residence 05/12" loading="lazy" decoding="async">'
-               '<div class="qft"><span class="qfe">🎟 Sự kiện 05.12.2026</span><b>Nâng tầm phong vị sống</b><p>08:30 thứ Bảy · tầng 2 Royal Lotus Đà Nẵng</p>'
-               '<ul><li>Giỏ căn view biển đẹp nhất</li><li>Bảng giá dự kiến &amp; lịch thanh toán</li><li>Chính sách Early Bird</li><li>Ca sĩ Tùng Dương · 8 giải quay thưởng</li></ul></div></div>'
+        blk = ('<section class="sec qf"><div class="wrap qfg"><div class="qfi"><img src="https://raw.githubusercontent.com/hiephoangmt-debug/hoang-hiep-crm/7d7b90d5407312fe3d3a93a3df62dba8be8fa57e/landing/sun-saphia/v4/img/sun-talk-1112-540.webp" alt="Poster Sun Talk – Cất cánh cùng Đà Nẵng 2027, 14:00 ngày 11/12/2026 tại Sun Gallery" loading="lazy" decoding="async">'
+               '<div class="qft"><span class="qfe">🎙 Sun Talk 11.12.2026</span><b>Cất cánh cùng Đà Nẵng 2027</b><p>14:00 thứ Sáu · Sun Gallery, 01 Phan Đăng Lưu</p>'
+               '<ul><li>Góc nhìn từ chủ đầu tư</li><li>Chuyên gia thị trường Đà Nẵng</li><li>Giỏ căn còn lại sau mở bán</li><li>Bảng giá &amp; lịch thanh toán</li></ul></div></div>'
                + parts.form(fid, lab, h='h2') + '</div></section>')
         if 'qfg{' not in h:
             blk = ('<style>.qfg{max-width:1040px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:26px;align-items:stretch}.qfg>*{margin:0!important;max-width:none!important;width:auto!important}'
