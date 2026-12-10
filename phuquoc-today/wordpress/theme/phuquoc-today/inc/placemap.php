@@ -1,0 +1,147 @@
+<?php
+/**
+ * "Điểm đến" page: an island map with clickable pins; the articles for the chosen
+ * place are listed underneath. Pins point at Vietnamese post IDs and Polylang
+ * finds the translation for the language being read.
+ */
+if (!defined('ABSPATH')) exit;
+
+/** Same projection as the coastline in ds_map_svg() (viewBox 640 x 760). */
+function ds_pm_xy($lat, $lon)
+{
+    $k = cos(deg2rad(10.2));
+    return [round(($lon - 103.80) * $k * 1290 + 122), round((10.465 - $lat) * 1290 + 20)];
+}
+
+function ds_pm_places()
+{
+    // key => [lat, lon, [vi, en, ko, ru, zh], [Vietnamese post IDs], label side]
+    return [
+        'ganhdau'   => [10.3740, 103.8470, ['Mũi Gành Dầu', 'Ganh Dau Cape', '건저우 곶', 'Мыс Ганьзау', '干遮角'], [1231], 'end'],
+        'grandworld' => [10.3380, 103.8560, ['Grand World', 'Grand World', '그랜드 월드', 'Grand World', '珍珠岛大世界'], [566], 'end'],
+        'safari'    => [10.3330, 103.8900, ['Vinpearl Safari', 'Vinpearl Safari', '빈펄 사파리', 'Сафари Vinpearl', '珍珠野生动物园'], [542], 'start'],
+        'baidai'    => [10.3000, 103.8560, ['Bãi Dài', 'Dai Beach', '바이자이 해변', 'Пляж Бай Зай', '长滩（Bãi Dài）'], [1237], 'end'],
+        'rachvem'   => [10.3735, 103.9370, ['Rạch Vẹm', 'Rach Vem', '락벰', 'Рач Вем', '海星滩'], [554], 'start'],
+        'rachtram'  => [10.3550, 103.9800, ['Rạch Tràm', 'Rach Tram', '락짬', 'Рач Чам', '拉占渔村'], [1243], 'start'],
+        'park'      => [10.2900, 103.9900, ['Vườn quốc gia', 'National Park', '국립공원', 'Нацпарк', '国家公园'], [1249], 'start'],
+        'duongdong' => [10.2167, 103.9600, ['Dương Đông', 'Duong Dong', '즈엉동', 'Зыонг Донг', '阳东'], [430, 436, 29], 'end'],
+        'hamninh'   => [10.1800, 104.0500, ['Hàm Ninh', 'Ham Ninh', '함닌', 'Хам Нинь', '咸宁渔村'], [1170], 'start'],
+        'suoitranh' => [10.1580, 104.0230, ['Suối Tranh', 'Suoi Tranh', '수오이짠 폭포', 'Водопад Суой Чань', '苏奥伊占瀑布'], [530], 'end'],
+        'hoquoc'    => [10.0920, 104.0430, ['Chùa Hộ Quốc', 'Ho Quoc Pagoda', '호꾸옥 사원', 'Пагода Хо Куок', '护国寺'], [536], 'start'],
+        'baisao'    => [10.0573, 104.0367, ['Bãi Sao', 'Sao Beach', '사오 해변', 'Пляж Сао', '星沙滩'], [524], 'start'],
+        'baikhem'   => [10.0400, 104.0280, ['Bãi Khem', 'Khem Beach', '켐 해변', 'Пляж Кем', '金沙滩'], [1164], 'start'],
+        'nhatu'     => [10.0470, 104.0150, ['Nhà tù Phú Quốc', 'Phu Quoc Prison', '푸꾸옥 감옥', 'Тюрьма Фукуок', '富国监狱'], [1152], 'end'],
+        'sunset'    => [10.0150, 104.0000, ['Sunset Town', 'Sunset Town', '선셋 타운', 'Sunset Town', '日落小镇'], [548], 'end'],
+        'anthoi'    => [10.0260, 104.0120, ['An Thới', 'An Thoi', '안터이', 'Ан Тхой', '安泰'], [1158], 'start'],
+        'honthom'   => [9.9540, 104.0176, ['Hòn Thơm & 4 đảo', 'Hon Thom & islands', '혼텀·4섬', 'Хон Тхом и острова', '香岛与群岛'], [1146, 560, 442], 'start'],
+    ];
+}
+
+function ds_pm_ui($lang)
+{
+    $t = [
+        'vi' => ['Bản đồ điểm đến', 'Chạm vào một điểm trên bản đồ để xem bài viết về nơi đó.', 'Tất cả', 'Toàn đảo'],
+        'en' => ['Destination map', 'Tap a place on the map to see its guides below.', 'All', 'Whole island'],
+        'ko' => ['여행지 지도', '지도에서 장소를 누르면 아래에 관련 글이 나옵니다.', '전체', '섬 전체'],
+        'ru' => ['Карта мест', 'Нажмите на место на карте — ниже появятся статьи о нём.', 'Все', 'Весь остров'],
+        'zh' => ['目的地地图', '点击地图上的地点，下方显示相关文章。', '全部', '全岛'],
+    ];
+    return $t[$lang] ?? $t['en'];
+}
+
+function ds_pm_name($names, $lang)
+{
+    $i = ['vi' => 0, 'en' => 1, 'ko' => 2, 'ru' => 3, 'zh' => 4][$lang] ?? 1;
+    return $names[$i];
+}
+
+/** Coastline paths reused from the home-page map. */
+function ds_pm_coast()
+{
+    static $d = null;
+    if ($d === null) {
+        $d = '';
+        if (function_exists('ds_map_svg') && preg_match('#class="map__coast" d="([^"]+)"#', ds_map_svg(), $m)) $d = $m[1];
+    }
+    return $d;
+}
+
+function ds_place_map_section()
+{
+    $lang = ds_lang();
+    $ui = ds_pm_ui($lang);
+    $places = ds_pm_places();
+    $pins_for = []; // translated post ID => [place keys]
+    foreach ($places as $key => $p) {
+        foreach ($p[3] as $vid) {
+            $id = function_exists('pll_get_post') ? (int) pll_get_post($vid, $lang) : $vid;
+            if ($id && get_post_status($id) === 'publish') $pins_for[$id][] = $key;
+        }
+    }
+    // Every other article in the category is listed too, tagged "whole island".
+    $term = ds_cat_term('places');
+    $all = $term ? get_posts(['post_type' => 'post', 'cat' => $term->term_id, 'posts_per_page' => 80, 'lang' => $lang, 'no_found_rows' => true]) : [];
+    $coast = ds_pm_coast();
+    ob_start(); ?>
+<section class="section pmap" id="pmap">
+  <div class="wrap">
+    <div class="section-head"><h2><?php echo esc_html($ui[0]); ?></h2><p><?php echo esc_html($ui[1]); ?></p></div>
+    <div class="pmap__grid">
+      <div class="pmap__map">
+        <svg viewBox="40 10 540 720" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php echo esc_attr($ui[0]); ?>">
+          <path class="pmap__land" d="<?php echo esc_attr($coast); ?>"/>
+          <?php foreach ($places as $key => $p) :
+              $hit = false;
+              foreach ($pins_for as $keys) { if (in_array($key, $keys, true)) { $hit = true; break; } }
+              if (!$hit) continue;
+              [$x, $y] = ds_pm_xy($p[0], $p[1]);
+              $right = $p[4] === 'start'; ?>
+            <g class="pmap__pin" data-pin="<?php echo esc_attr($key); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr(ds_pm_name($p[2], $lang)); ?>">
+              <circle class="pmap__halo" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="14"/>
+              <circle class="pmap__dot" cx="<?php echo $x; ?>" cy="<?php echo $y; ?>" r="7"/>
+              <text x="<?php echo $x + ($right ? 12 : -12); ?>" y="<?php echo $y + 5; ?>" text-anchor="<?php echo $right ? 'start' : 'end'; ?>"><?php echo esc_html(ds_pm_name($p[2], $lang)); ?></text>
+            </g>
+          <?php endforeach; ?>
+        </svg>
+      </div>
+      <div class="pmap__side">
+        <div class="pmap__chips">
+          <button type="button" class="pmap__chip is-on" data-pin=""><?php echo esc_html($ui[2]); ?></button>
+          <?php foreach ($places as $key => $p) :
+              $hit = false;
+              foreach ($pins_for as $keys) { if (in_array($key, $keys, true)) { $hit = true; break; } }
+              if (!$hit) continue; ?>
+            <button type="button" class="pmap__chip" data-pin="<?php echo esc_attr($key); ?>"><?php echo esc_html(ds_pm_name($p[2], $lang)); ?></button>
+          <?php endforeach; ?>
+        </div>
+      </div>
+    </div>
+    <div class="journal pmap__list" id="pmapList">
+      <?php foreach ($all as $post) {
+          $keys = $pins_for[$post->ID] ?? ['island'];
+          ob_start();
+          ds_card($post);
+          $html = ob_get_clean();
+          echo preg_replace('#<a class="card#', '<a data-pins="' . esc_attr(implode(' ', $keys)) . '" class="card', $html, 1); // phpcs:ignore
+      } ?>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var root=document.getElementById('pmap'); if(!root) return;
+  var cards=root.querySelectorAll('#pmapList .card'), ctrls=root.querySelectorAll('[data-pin]');
+  function pick(k, scroll){
+    ctrls.forEach(function(c){ c.classList.toggle('is-on', c.getAttribute('data-pin')===k); });
+    cards.forEach(function(c){ var on=!k||(' '+c.getAttribute('data-pins')+' ').indexOf(' '+k+' ')>-1; c.style.display=on?'':'none'; if(on) c.classList.add('is-in'); });
+    if(scroll){ var l=document.getElementById('pmapList'); window.scrollTo({top:l.getBoundingClientRect().top+window.scrollY-90,behavior:'smooth'}); }
+  }
+  ctrls.forEach(function(c){
+    c.addEventListener('click',function(){ pick(c.getAttribute('data-pin'), c.tagName.toLowerCase()==='g'); });
+    c.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(c.getAttribute('data-pin'), true); } });
+  });
+})();
+</script>
+<?php
+    return ob_get_clean();
+}

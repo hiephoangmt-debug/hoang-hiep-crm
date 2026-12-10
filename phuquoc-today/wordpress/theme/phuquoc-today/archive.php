@@ -17,6 +17,8 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
   </div>
 </header>
 
+<?php if ($key === 'places' && !is_paged()) : echo ds_place_map_section(); // phpcs:ignore ?>
+<?php else : ?>
 <section class="section">
   <div class="wrap">
     <?php if (have_posts()) : ?>
@@ -41,5 +43,6 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
     } ?>
   </div>
 </section>
+<?php endif; ?>
 
 <?php get_footer();
