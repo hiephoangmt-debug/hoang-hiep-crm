@@ -146,12 +146,12 @@ function ds_img_local($url, $w = 0)
         $step = $w <= 500 ? 500 : ($w <= 960 ? 960 : 1280);
         $v = 'pq-img/' . md5($url) . '-w' . $step . '.jpg';
         if (file_exists(trailingslashit($up['basedir']) . $v)) {
-            return trailingslashit($up['baseurl']) . $v . '?v=2';
+            return trailingslashit($up['baseurl']) . $v . '?v=3';
         }
     }
     $file = 'pq-img/' . md5($url) . '.' . $ext;
     if (file_exists(trailingslashit($up['basedir']) . $file)) {
-        return trailingslashit($up['baseurl']) . $file . '?v=2';
+        return trailingslashit($up['baseurl']) . $file . '?v=3';
     }
     return $url;
 }
