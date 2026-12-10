@@ -91,12 +91,7 @@ function ds_menu()
         ['label' => ds_sec_t('m_events'), 'url' => ds_route_url('events'), 'on' => ds_route() === 'events'],
         ['label' => ds_sec_t('m_offers'), 'url' => ds_cat_link('deals'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'deals'],
         ['label' => ds_sec_t('m_tips'), 'url' => ds_cat_link('plan'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'plan'],
-        ['label' => ds_sec_t('m_book'), 'url' => ds_stays_url(), 'on' => in_array(ds_route(), ['stays', 'flights'], true) || (is_category() && ds_term_key(get_queried_object_id()) === 'hotels'), 'children' => [
-            ['label' => ds_sec_t('m_hotels'), 'url' => ds_cat_link('hotels')],
-            ['label' => ds_stay_t('nav'), 'url' => ds_stays_url()],
-            ['label' => ds_flight_t('nav') . ' · ' . ds_pretty_phone(ds_flight_phone()), 'url' => ds_flights_url()],
-            ['label' => ds_sec_t('m_request'), 'url' => ds_stays_url() . '#reserve'],
-        ]],
+        ['label' => ds_sec_t('m_book'), 'url' => ds_cat_link('hotels'), 'on' => is_category() && ds_term_key(get_queried_object_id()) === 'hotels'],
     ];
 }
 

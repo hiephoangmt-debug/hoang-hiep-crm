@@ -97,6 +97,59 @@ add_filter('the_content', function ($html) {
     return $html . $banner;
 }, 20);
 
+
+function ds_fly_texts($lang)
+{
+    $all = [
+        'vi' => ['Đặt vé máy bay đi Phú Quốc', 'Nội địa & quốc tế · báo giá nhanh 7:00–22:00', 'Xem giá vé'],
+        'en' => ['Book flights to Phu Quoc', 'Domestic & international · quick quotes 7am–10pm', 'Check fares'],
+        'ko' => ['푸꾸옥 항공권 예약', '국내선·국제선 · 7:00–22:00 빠른 견적', '요금 보기'],
+        'ru' => ['Авиабилеты на Фукуок', 'Внутренние и международные · быстрый расчёт 7:00–22:00', 'Узнать цены'],
+        'zh' => ['预订飞往富国岛的机票', '国内及国际航线 · 7:00–22:00 快速报价', '查看票价'],
+    ];
+    return $all[$lang] ?? $all['en'];
+}
+
+function ds_fly_banner()
+{
+    if (!function_exists('ds_flights_url')) return '';
+    $lang = ds_lang();
+    $t = ds_fly_texts($lang);
+    $ph = preg_replace('/\D/', '', ds_flight_phone());
+    $intl = '84' . ltrim($ph, '0');
+    $zl = 'https://zalo.me/' . $ph;
+    $wa = 'https://wa.me/' . $intl;
+    ob_start(); ?>
+<aside class="flybar" aria-label="<?php echo esc_attr($t[0]); ?>">
+  <a class="flybar__main" href="<?php echo esc_url(ds_flights_url()); ?>">
+    <span class="flybar__plane" aria-hidden="true">✈</span>
+    <span class="flybar__txt"><strong><?php echo esc_html($t[0]); ?></strong><small><?php echo esc_html($t[1]); ?></small></span>
+  </a>
+  <span class="flybar__btns">
+    <?php if ($lang === 'vi') : ?><a class="flybar__b flybar__b--zl" href="<?php echo esc_url($zl); ?>" target="_blank" rel="noopener nofollow">Zalo</a><?php endif; ?>
+    <a class="flybar__b flybar__b--wa" href="<?php echo esc_url($wa); ?>" target="_blank" rel="noopener nofollow">WhatsApp</a>
+    <a class="flybar__b flybar__b--go" href="<?php echo esc_url(ds_flights_url()); ?>"><?php echo esc_html($t[2]); ?> →</a>
+  </span>
+</aside>
+<?php
+    return ob_get_clean();
+}
+
+/* Occasional flight banner: about one article in four that has no stay banner, news included. */
+add_filter('the_content', function ($html) {
+    if (!is_singular('post') || !in_the_loop() || !is_main_query()) return $html;
+    $id = get_the_ID();
+    if (ds_promo_is_hotel_post($id) || (crc32((string) get_post_field('post_name', $id)) % 4) !== 1) return $html;
+    if ($id % 3 === 0 && !has_category(['news', 'news-vi', 'news-ko', 'news-ru', 'news-zh'], $id)) return $html;
+    $b = ds_fly_banner();
+    if (!$b) return $html;
+    if (preg_match_all('#<h2\b#i', $html, $m, PREG_OFFSET_CAPTURE) && count($m[0]) >= 3) {
+        $pos = $m[0][1][1];
+        return substr($html, 0, $pos) . $b . substr($html, $pos);
+    }
+    return $html . $b;
+}, 21);
+
 /* Give article photos a srcset of the smaller compressed copies, so phones load ~500–960px files. */
 add_filter('the_content', function ($html) {
     $up = wp_upload_dir(null, false);
@@ -124,3 +177,22 @@ add_filter('the_content', function ($html) {
         return $m[1] . esc_url($local) . $m[3];
     }, $html);
 }, 25);
+
+
+/* Pinned ("ghim") articles: WordPress sticky posts in the current language, shown first. */
+function ds_pinned_posts()
+{
+    $ids = array_map('intval', (array) get_option('sticky_posts', []));
+    if (!$ids) return [];
+    return get_posts(['post_type' => 'post', 'post__in' => $ids, 'posts_per_page' => 2, 'lang' => ds_lang(), 'orderby' => 'post__in', 'no_found_rows' => true]);
+}
+
+/* On the first page of a category/home listing, move pinned articles to the top. */
+add_filter('the_posts', function ($posts, $q) {
+    if (is_admin() || !$q->is_main_query() || $q->is_singular() || (int) $q->get('paged') > 1 || !($q->is_category() || $q->is_home())) return $posts;
+    $ids = array_map('intval', (array) get_option('sticky_posts', []));
+    if (!$ids || !$posts) return $posts;
+    $top = []; $rest = [];
+    foreach ($posts as $p) { if (in_array((int) $p->ID, $ids, true)) $top[] = $p; else $rest[] = $p; }
+    return array_merge($top, $rest);
+}, 10, 2);

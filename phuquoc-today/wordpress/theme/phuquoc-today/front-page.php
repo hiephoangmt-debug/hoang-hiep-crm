@@ -1,7 +1,8 @@
 <?php
 get_header();
 
-$latest = get_posts(['post_type' => 'post', 'posts_per_page' => 7, 'lang' => ds_lang(), 'no_found_rows' => true]);
+$pinned = ds_pinned_posts();
+$latest = array_merge($pinned, get_posts(['post_type' => 'post', 'posts_per_page' => 7 - count($pinned), 'post__not_in' => wp_list_pluck($pinned, 'ID'), 'lang' => ds_lang(), 'no_found_rows' => true]));
 $feature_link = ds_article_link('south');
 $tiles = [
     'culture' => ['dinhcau', 'theme_culture', 'theme_culture_d'],
