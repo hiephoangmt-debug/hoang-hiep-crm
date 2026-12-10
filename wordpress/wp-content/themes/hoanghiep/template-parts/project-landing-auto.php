@@ -303,7 +303,17 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
       <div class="rv">
         <span class="eyebrow">Tổng quan dự án</span>
         <h2 class="title" id="h-tq">Tổng quan <em><?php echo $e( $short_name ); ?></em></h2>
-        <?php if ( $m( 'hh_p_design_desc' ) || $excerpt ) : ?><p class="lead"><?php echo $e( $short( $m( 'hh_p_design_desc' ) ?: $excerpt, 520 ) ); ?></p><?php endif; ?>
+        <?php
+        // Mô tả thiết kế dạng "Nhãn | Nội dung" mỗi dòng → bảng gọn 2 cột (dễ đọc trên điện thoại hơn đoạn văn dày số).
+        $dd_rows = array();
+        foreach ( preg_split( '/\R/', (string) $m( 'hh_p_design_desc' ) ) as $ln ) {
+          if ( false !== strpos( $ln, ' | ' ) ) { $dd_rows[] = array_map( 'trim', explode( ' | ', $ln, 2 ) ); }
+        }
+        ?>
+        <?php if ( count( $dd_rows ) >= 2 ) : ?>
+        <dl class="dd-spec"><?php foreach ( $dd_rows as $r ) : ?><div><dt><?php echo $e( $r[0] ); ?></dt><dd><?php echo $e( $r[1] ); ?></dd></div><?php endforeach; ?></dl>
+        <style>.dd-spec{margin:16px 0 0;border:1px solid rgba(0,0,0,.08);border-radius:14px;overflow:hidden;background:#fff}.dd-spec div{display:grid;grid-template-columns:minmax(120px,38%) 1fr;border-top:1px solid rgba(0,0,0,.07)}.dd-spec div:first-child{border-top:0}.dd-spec dt{padding:11px 14px;font-weight:700;font-size:14.5px;background:rgba(0,0,0,.03);line-height:1.45}.dd-spec dd{margin:0;padding:11px 14px;font-size:14.5px;line-height:1.5;text-align:left}</style>
+        <?php elseif ( $m( 'hh_p_design_desc' ) || $excerpt ) : ?><p class="lead"><?php echo $e( $short( $m( 'hh_p_design_desc' ) ?: $excerpt, 520 ) ); ?></p><?php endif; ?>
         <?php if ( $highl ) : ?><ul class="list-ok" style="grid-template-columns:1fr;margin-top:14px"><?php foreach ( array_slice( $highl, 0, 5 ) as $h ) : ?><li><?php echo $e( $h ); ?></li><?php endforeach; ?></ul><?php endif; ?>
       </div>
       <?php if ( $over_img ) : ?><img class="rv" src="<?php echo esc_url( $url( $over_img, 'large' ) ); ?>" alt="<?php echo esc_attr( $alt( $over_img ) ); ?>" loading="lazy" decoding="async"><?php endif; ?>

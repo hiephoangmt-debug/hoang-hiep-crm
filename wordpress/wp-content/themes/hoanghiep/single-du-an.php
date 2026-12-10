@@ -408,7 +408,7 @@ while ( have_posts() ) :
 				<?php endif; ?>
 				<?php do_action( 'hh_project_map_plan', get_the_ID() ); ?>
 				<?php if ( hh_meta( 'hh_p_design_desc' ) ) : ?>
-					<p class="prose"><?php echo nl2br( esc_html( hh_meta( 'hh_p_design_desc' ) ) ); ?></p>
+					<p class="prose"><?php echo nl2br( esc_html( str_replace( ' | ', ': ', hh_meta( 'hh_p_design_desc' ) ) ) ); ?></p>
 				<?php endif; ?>
 				<?php if ( $floor_plans ) : ?>
 					<h3 class="block__sub">Mặt bằng tầng, tòa, phân khu <?php echo esc_html( $title ); ?></h3>
