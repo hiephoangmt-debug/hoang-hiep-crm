@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "kembeach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/sun-group-mo-ban-biet-thu-nghi-duong-condotel-tai-phu-quoc-3551084.html",
+  "https://vietnamnet.vn/khai-truong-condotel-sat-bien-dep-me-man-o-nam-phu-quoc-492121.html",
+  "https://vnexpress.net/sun-group-khai-truong-khach-san-5-sao-ben-bien-bai-khem-3847716.html"
+ ],
+ "vi": {
+  "title": "Premier Residences Phu Quoc Emerald Bay: condotel Bãi Khem",
+  "slug": "du-an-premier-residences-phu-quoc-emerald-bay",
+  "excerpt": "Premier Residences Phu Quoc Emerald Bay: condotel 745 phòng của Sun Group bên Bãi Khem, An Thới, Phú Quốc, khai trương 1/12/2018, AccorHotels vận hành.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Premier Residences Phu Quoc Emerald Bay: Kem Beach condotel",
+  "slug": "premier-residences-phu-quoc-emerald-bay-project",
+  "excerpt": "Premier Residences Phu Quoc Emerald Bay: Sun Group's 745-room condotel on Kem Beach, An Thoi, Phu Quoc, opened on 1 December 2018 and run by AccorHotels.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "프리미어 레지던스 푸꾸옥 에메랄드 베이: 껨 해변 콘도텔",
+  "slug": "premier-residences-phu-quoc-emerald-bay-project-ko",
+  "excerpt": "프리미어 레지던스 푸꾸옥 에메랄드 베이: 푸꾸옥 안터이 껨 해변에 있는 썬그룹의 745실 콘도텔. 2018년 12월 1일 개장, 아코르호텔스 운영. 규모와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Premier Residences Phu Quoc Emerald Bay: кондотель на пляже Кем",
+  "slug": "premier-residences-phu-quoc-emerald-bay-project-ru",
+  "excerpt": "Premier Residences Phu Quoc Emerald Bay: кондотель Sun Group на 745 номеров на пляже Кем, Антхой, Фукуок, открыт 1 декабря 2018 года, управляет AccorHotels.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Premier Residences Emerald Bay：Kem海滩公寓式酒店",
+  "slug": "premier-residences-phu-quoc-emerald-bay-project-zh",
+  "excerpt": "Premier Residences Phu Quoc Emerald Bay：Sun Group在富国岛安泰Kem海滩的745间公寓式酒店，2018年12月1日开业，由雅高酒店集团管理。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

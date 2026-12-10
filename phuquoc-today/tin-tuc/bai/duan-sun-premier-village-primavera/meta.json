@@ -1,0 +1,46 @@
+{
+ "cat": "realestate",
+ "image": "sunset",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/sun-premier-village-primavera-mang-cam-hung-thiet-ke-vung-dia-trung-hai-4128381.html",
+  "https://dantri.com.vn/kinh-doanh/tai-hien-mot-amalfi-ben-bo-bien-nam-phu-quoc-20190502183529823.htm",
+  "https://vnexpress.net/sun-property-ky-vong-thuc-day-kinh-doanh-thuong-mai-phu-quoc-4445775.html",
+  "https://vnexpress.net/sun-group-ra-mat-du-an-can-ho-lien-ke-to-hop-apec-phu-quoc-4987755.html"
+ ],
+ "vi": {
+  "title": "Sun Premier Village Primavera Phú Quốc: shophouse Sunset Town",
+  "slug": "du-an-sun-premier-village-primavera-phu-quoc",
+  "excerpt": "Sun Premier Village Primavera ở An Thới, Phú Quốc: tổ hợp shophouse, khách sạn mini phong cách Amalfi dưới ga cáp treo Hòn Thơm, chủ đầu tư Sun Group.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Premier Village Primavera Phu Quoc: Sunset Town shophouses",
+  "slug": "sun-premier-village-primavera-phu-quoc-project",
+  "excerpt": "Sun Premier Village Primavera, An Thoi, Phu Quoc: Sun Group's Amalfi-style shophouse and mini-hotel complex at the Hon Thom cable car station, Sunset Town.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "썬 프리미어 빌리지 프리마베라 푸꾸옥: 선셋타운 샵하우스 프로젝트",
+  "slug": "sun-premier-village-primavera-phu-quoc-project-ko",
+  "excerpt": "푸꾸옥 안터이의 썬 프리미어 빌리지 프리마베라: 혼텀 케이블카 정류장 아래 아말피 스타일 샵하우스·미니호텔 단지. 개발사 썬그룹, 선셋타운의 중심부입니다. 위치와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Premier Village Primavera, Фукуок: шопхаусы Sunset Town",
+  "slug": "sun-premier-village-primavera-phu-quoc-project-ru",
+  "excerpt": "Sun Premier Village Primavera в Антхой, Фукуок: шопхаусы и мини-отели Sun Group в стиле Амальфи у станции канатной дороги Хонтхом, сердце Sunset Town.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Sun Premier Village Primavera：日落小镇商铺项目",
+  "slug": "sun-premier-village-primavera-phu-quoc-project-zh",
+  "excerpt": "富国岛安泰Sun Premier Village Primavera：Sun Group开发的阿马尔菲风格商铺与迷你酒店综合体，位于香岛缆车站下方，是日落小镇的核心区域。本文整理位置、产品、法律注意事项与常见问题。",
+  "summary": [],
+  "faq": []
+ }
+}

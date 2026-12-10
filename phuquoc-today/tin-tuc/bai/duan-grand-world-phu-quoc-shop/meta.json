@@ -1,0 +1,70 @@
+{
+ "cat": "realestate",
+ "image": "grandworld",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/du-an-grand-world-phu-quoc-do-vincom-retail-van-hanh-3999392.html",
+  "https://vnexpress.net/shop-thuong-mai-grand-world-phu-quoc-ban-giao-4072331.html",
+  "https://dantri.com.vn/du-lich/nha-dau-tu-quan-tam-festishop-don-co-hoi-kinh-doanh-o-phu-quoc-20250114163611931.htm"
+ ],
+ "vi": {
+  "title": "Shop thương mại Grand World Phú Quốc: quy mô, bàn giao, pháp lý",
+  "slug": "du-an-shop-thuong-mai-grand-world-phu-quoc",
+  "excerpt": "Shop thương mại Grand World Phú Quốc ở Bãi Dài: 979 căn shop, ba phân khu, bàn giao từ tháng 3/2020, đơn vị vận hành, giá lúc ra mắt và pháp lý cần kiểm tra.",
+  "summary": [
+   "Khu phố thương mại trong tổ hợp Grand World, Bãi Dài, xã Gành Dầu cũ, Bắc đảo Phú Quốc.",
+   "979 căn shop diện tích 70–120 m², chia ba phân khu The Shanghai, The Indochine, The Mallorca.",
+   "Chủ đầu tư NewVision bắt đầu bàn giao shop từ đầu tháng 3/2020; Vincom Retail lo cho thuê, Vinpearl vận hành.",
+   "Báo chí không nêu loại đất và thời hạn sở hữu; cần kiểm tra giấy chứng nhận từng căn."
+  ],
+  "faq": []
+ },
+ "en": {
+  "title": "Grand World Phu Quoc shophouses: size, handover, legal status",
+  "slug": "grand-world-phu-quoc-shophouses-project",
+  "excerpt": "Grand World Phu Quoc shophouses at Bai Dai: 979 retail units in three zones, handed over from March 2020, operators, launch price and the legal points to check.",
+  "summary": [
+   "Retail street inside the Grand World complex at Bai Dai, former Ganh Dau commune, north Phu Quoc.",
+   "979 shop units of 70–120 m² in three zones: The Shanghai, The Indochine and The Mallorca.",
+   "Developer NewVision began handing over shops in early March 2020; Vincom Retail leases, Vinpearl operates.",
+   "News reports do not state land type or ownership term; check each unit's certificate."
+  ],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥 그랜드월드 상가(숍하우스): 규모·인도·법적 지위",
+  "slug": "grand-world-phu-quoc-shophouses-project-ko",
+  "excerpt": "푸꾸옥 바이자이 그랜드월드 상가 979호, 3개 구역, 2020년 3월부터 인도, 운영사, 분양 당시 가격, 그리고 구매 전에 확인해야 할 법적 사항을 정리했습니다. 출처를 함께 표기했습니다.",
+  "summary": [
+   "푸꾸옥 북부 바이자이(옛 간저우 사) 그랜드월드 단지 안의 상가 거리입니다.",
+   "70–120㎡ 상가 979호, 더 상하이·더 인도차이나·더 마요르카 3개 구역.",
+   "개발사 뉴비전이 2020년 3월 초부터 인도 시작, 빈컴 리테일이 임대, 빈펄이 운영.",
+   "언론 보도에는 토지 유형과 소유 기간이 없어 호실별 증서 확인이 필요합니다."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "title": "Торговые шопхаусы Grand World на Фукуоке: масштаб, сдача, право",
+  "slug": "grand-world-phu-quoc-shophouses-project-ru",
+  "excerpt": "Шопхаусы Grand World на пляже Бай Зай, Фукуок: 979 помещений в трёх зонах, передача с марта 2020 года, операторы, стартовая цена и что проверить юридически.",
+  "summary": [
+   "Торговая улица в комплексе Grand World на пляже Бай Зай (бывшая община Ганьзау), север Фукуока.",
+   "979 помещений площадью 70–120 м² в трёх зонах: The Shanghai, The Indochine, The Mallorca.",
+   "Застройщик NewVision начал передачу в начале марта 2020 года; аренду ведёт Vincom Retail, комплекс — Vinpearl.",
+   "В прессе нет данных о типе земли и сроке владения — проверяйте свидетельство каждого объекта."
+  ],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛大世界（Grand World）商铺：规模、交付与产权",
+  "slug": "grand-world-phu-quoc-shophouses-project-zh",
+  "excerpt": "富国岛长滩大世界商业街共979间商铺，分三个主题区，2020年3月起交付。本文整理开发商、运营方、开盘价格及购买前需核实的产权要点，并附越南主流媒体来源，供参考。",
+  "summary": [
+   "位于富国岛北部长滩（原Ganh Dau乡）大世界综合体内的商业街。",
+   "979间商铺，面积70–120平方米，分为上海、印度支那、马略卡三个主题区。",
+   "开发商NewVision于2020年3月初开始交付；Vincom Retail负责招租，Vinpearl负责运营。",
+   "媒体未说明土地类型和产权年限，须逐间核对证书。"
+  ],
+  "faq": []
+ }
+}

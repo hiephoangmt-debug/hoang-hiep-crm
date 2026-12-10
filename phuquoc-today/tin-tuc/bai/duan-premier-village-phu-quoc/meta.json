@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "kembeach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/ra-mat-khu-nghi-duong-gan-2-600-ty-dong-tai-phu-quoc-3323999.html",
+  "https://vnexpress.net/sun-group-mo-ban-biet-thu-nghi-duong-condotel-tai-phu-quoc-3551084.html",
+  "https://vnexpress.net/khai-truong-khu-nghi-duong-5-sao-premier-village-tai-nam-phu-quoc-3730953.html"
+ ],
+ "vi": {
+  "title": "Premier Village Phu Quoc Resort: biệt thự Mũi Ông Đội",
+  "slug": "du-an-premier-village-phu-quoc-resort",
+  "excerpt": "Premier Village Phu Quoc Resort: dự án biệt thự nghỉ dưỡng 73 ha của Sun Group tại Mũi Ông Đội, An Thới, khai trương 1/4/2018 với 227 biệt thự hai tầng.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Premier Village Phu Quoc Resort: villas on Ong Doi Cape",
+  "slug": "premier-village-phu-quoc-resort-project",
+  "excerpt": "Premier Village Phu Quoc Resort: Sun Group's 73-hectare villa resort on Ong Doi Cape, An Thoi, opened on 1 April 2018 with 227 two-storey villas.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "프리미어 빌리지 푸꾸옥 리조트: 옹도이 곶 빌라",
+  "slug": "premier-village-phu-quoc-resort-project-ko",
+  "excerpt": "프리미어 빌리지 푸꾸옥 리조트: 안터이 옹도이 곶에 있는 썬그룹의 73ha 빌라 리조트. 2018년 4월 1일 2층 빌라 227채로 개장. 규모와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Premier Village Phu Quoc Resort: виллы на мысе Онгдой",
+  "slug": "premier-village-phu-quoc-resort-project-ru",
+  "excerpt": "Premier Village Phu Quoc Resort: вилльный курорт Sun Group площадью 73 га на мысе Онгдой, Антхой, открыт 1 апреля 2018 года — 227 двухэтажных вилл.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Premier Village度假村：翁对角别墅",
+  "slug": "premier-village-phu-quoc-resort-project-zh",
+  "excerpt": "Premier Village Phu Quoc Resort：Sun Group在安泰翁对角的73公顷别墅度假村，2018年4月1日开业，共227栋两层别墅。本文整理规模与产权注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

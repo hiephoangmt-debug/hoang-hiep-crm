@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/sun-group-ra-mat-du-an-can-ho-lien-ke-to-hop-apec-phu-quoc-4987755.html",
+  "https://vnexpress.net/sun-group-sap-trien-khai-9-thap-can-ho-tai-phu-quoc-4994569.html",
+  "https://vnexpress.net/phu-quoc-khoi-cong-hai-du-an-12-000-phong-can-ho-phuc-vu-apec-2027-5011001.html"
+ ],
+ "vi": {
+  "title": "Khu đô thị hỗn hợp Bãi Đất Đỏ Phú Quốc: căn hộ cạnh tổ hợp APEC",
+  "slug": "du-an-khu-do-thi-hon-hop-bai-dat-do-phu-quoc",
+  "excerpt": "Khu đô thị hỗn hợp Bãi Đất Đỏ của Sun Group ở An Thới, Phú Quốc: hơn 88 ha, vốn khoảng 64.000 tỷ đồng, gần 6.500 phòng lưu trú, liền kề Trung tâm Hội nghị APEC.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Bai Dat Do mixed-use township, Phu Quoc: units next to APEC hub",
+  "slug": "bai-dat-do-mixed-use-township-phu-quoc-project",
+  "excerpt": "Sun Group's Bai Dat Do mixed-use township in An Thoi, Phu Quoc: over 88 ha, about VND 64 trillion, nearly 6,500 rooms, next to the APEC Conference Centre.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "바이 덧도 복합 신도시 푸꾸옥: APEC 단지 옆 아파트 프로젝트",
+  "slug": "bai-dat-do-mixed-use-township-phu-quoc-project-ko",
+  "excerpt": "푸꾸옥 안터이 바이 덧도의 썬그룹 복합 신도시: 88ha 이상, 총투자 약 64조 동, 객실 약 6,500실 계획, APEC 컨벤션센터와 인접. 착공 일정과 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Район Байдатдо, Фукуок: квартиры рядом с комплексом АТЭС",
+  "slug": "bai-dat-do-mixed-use-township-phu-quoc-project-ru",
+  "excerpt": "Многофункциональный район Байдатдо от Sun Group в Антхое, Фукуок: более 88 га, около 64 трлн донгов, почти 6500 номеров, рядом Центр конференций АТЭС.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Đất Đỏ海滩综合新城区：APEC会议中心旁的公寓",
+  "slug": "bai-dat-do-mixed-use-township-phu-quoc-project-zh",
+  "excerpt": "Sun Group在富国岛安泰Đất Đỏ海滩开发的综合新城区：占地88公顷以上，总投资约64万亿越盾，规划近6500间客房，紧邻APEC会议中心。本文整理进度与法律注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

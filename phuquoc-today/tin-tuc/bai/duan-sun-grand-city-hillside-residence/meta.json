@@ -1,0 +1,47 @@
+{
+ "cat": "realestate",
+ "image": "sunset",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vietnamnet.vn/toa-can-ho-cao-tang-dau-tien-o-nam-phu-quoc-co-gi-dac-biet-713936.html",
+  "https://vnexpress.net/diem-nhan-khu-phuc-hop-sun-grand-city-hillside-residence-tai-phu-quoc-4251879.html",
+  "https://vnexpress.net/sun-property-ra-mat-thap-can-ho-the-sky-4430096.html",
+  "https://vnexpress.net/sun-group-ra-mat-du-an-can-ho-lien-ke-to-hop-apec-phu-quoc-4987755.html",
+  "https://vnexpress.net/can-ho-huong-bien-phu-quoc-hut-nha-dau-tu-5052021.html"
+ ],
+ "vi": {
+  "title": "Sun Grand City Hillside Residence Phú Quốc: căn hộ Sunset Town",
+  "slug": "du-an-sun-grand-city-hillside-residence-phu-quoc",
+  "excerpt": "Sun Grand City Hillside Residence: tổ hợp căn hộ cao tầng The Hill, The Sea, The Sky và shophouse The Center trên đồi ở Sunset Town, An Thới, Phú Quốc.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Grand City Hillside Residence Phu Quoc: Sunset Town flats",
+  "slug": "sun-grand-city-hillside-residence-phu-quoc-project",
+  "excerpt": "Sun Grand City Hillside Residence: The Hill, The Sea and The Sky apartment towers plus The Center shophouses on the hill above Sunset Town, An Thoi, Phu Quoc.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "썬 그랜드 시티 힐사이드 레지던스 푸꾸옥: 선셋타운 아파트",
+  "slug": "sun-grand-city-hillside-residence-phu-quoc-project-ko",
+  "excerpt": "썬 그랜드 시티 힐사이드 레지던스: 푸꾸옥 안터이 선셋타운 언덕 위의 고층 아파트 더 힐·더 씨·더 스카이와 샵하우스 더 센터. 개발사, 위치, 법적 지위, 임대 운영 현황 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Grand City Hillside Residence, Фукуок: квартиры Sunset Town",
+  "slug": "sun-grand-city-hillside-residence-phu-quoc-project-ru",
+  "excerpt": "Sun Grand City Hillside Residence: башни The Hill, The Sea, The Sky и шопхаусы The Center на холме над Sunset Town, Антхой, Фукуок. Застройщик, статус, право.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Sun Grand City Hillside Residence：日落小镇公寓",
+  "slug": "sun-grand-city-hillside-residence-phu-quoc-project-zh",
+  "excerpt": "Sun Grand City Hillside Residence：位于富国岛安泰日落小镇山坡上的The Hill、The Sea、The Sky高层公寓及The Center店屋，介绍开发商、位置、产权与租赁运营情况。",
+  "summary": [],
+  "faq": []
+ }
+}

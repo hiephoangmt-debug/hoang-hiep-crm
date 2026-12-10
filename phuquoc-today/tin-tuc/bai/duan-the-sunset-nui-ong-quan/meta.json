@@ -1,0 +1,46 @@
+{
+ "cat": "realestate",
+ "image": "sunset",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/sun-group-sap-trien-khai-9-thap-can-ho-tai-phu-quoc-4994569.html",
+  "https://vietnamnet.vn/ra-mat-phan-khu-the-sunset-tai-thi-tran-hoang-hon-phu-quoc-2476366.html",
+  "https://vnexpress.net/phu-quoc-khoi-cong-hai-du-an-12-000-phong-can-ho-phuc-vu-apec-2027-5011001.html",
+  "https://vnexpress.net/can-ho-huong-bien-phu-quoc-hut-nha-dau-tu-5052021.html"
+ ],
+ "vi": {
+  "title": "The Sunset – Núi Ông Quán Phú Quốc: căn hộ mới của Sun Group",
+  "slug": "du-an-the-sunset-nui-ong-quan-phu-quoc",
+  "excerpt": "The Sunset và khu đô thị Núi Ông Quán: dự án căn hộ của Sun Group trên sườn núi cạnh Sunset Town, An Thới, Phú Quốc; khởi công 1/2026, khoảng 5.200 căn hộ dịch vụ.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "The Sunset – Ong Quan Hill, Phu Quoc: Sun Group's new apartments",
+  "slug": "the-sunset-ong-quan-hill-phu-quoc-project",
+  "excerpt": "The Sunset and the Ong Quan Hill township: Sun Group apartments on the hillside next to Sunset Town, An Thoi, Phu Quoc; groundbreaking Jan 2026, ~5,200 serviced units.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "더 선셋 – 옹꽌 산 푸꾸옥: 썬그룹 신규 아파트 프로젝트",
+  "slug": "the-sunset-ong-quan-hill-phu-quoc-project-ko",
+  "excerpt": "더 선셋과 옹꽌 산 신도시: 푸꾸옥 안터이 선셋타운 옆 산비탈의 썬그룹 아파트. 2026년 1월 착공, 서비스 아파트 약 5,200세대 계획. 규모와 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "The Sunset – гора Онгкуан, Фукуок: новые квартиры Sun Group",
+  "slug": "the-sunset-ong-quan-hill-phu-quoc-project-ru",
+  "excerpt": "The Sunset и район на горе Онгкуан: квартиры Sun Group на склоне рядом с Sunset Town, Антхой, Фукуок; старт стройки в январе 2026, около 5200 сервисных квартир.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛The Sunset – 翁宽山：Sun Group新公寓项目",
+  "slug": "the-sunset-ong-quan-hill-phu-quoc-project-zh",
+  "excerpt": "The Sunset与翁宽山新城区：Sun Group在富国岛安泰日落小镇旁山坡上开发的公寓，2026年1月动工，计划约5200套服务式公寓。本文整理规模、进度与法律注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

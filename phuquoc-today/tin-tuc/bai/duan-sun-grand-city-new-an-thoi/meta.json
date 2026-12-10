@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "islands",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://tuoitre.vn/chinh-thuc-mo-ban-du-an-sun-grand-city-new-an-thoi-20190909155002027.htm",
+  "https://vietnamnet.vn/sun-property-ban-giao-so-do-cho-cu-dan-sun-grand-city-new-an-thoi-2131575.html"
+ ],
+ "vi": {
+  "title": "Sun Grand City New An Thới Phú Quốc: 862 nhà phố, đã có sổ đỏ",
+  "slug": "du-an-sun-grand-city-new-an-thoi-phu-quoc",
+  "excerpt": "Sun Grand City New An Thới: khu đô thị 35 ha của Sun Group ở An Thới, Phú Quốc, 862 nhà phố thương mại và liền kề 5 tầng, đủ điều kiện cấp sổ đỏ từ 2022.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Grand City New An Thoi, Phu Quoc: 862 townhouses with titles",
+  "slug": "sun-grand-city-new-an-thoi-phu-quoc-project",
+  "excerpt": "Sun Grand City New An Thoi: Sun Group's 35 ha township in An Thoi, Phu Quoc, with 862 five-storey shophouses and townhouses, eligible for land titles since 2022.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "썬 그랜드 시티 뉴 안터이 푸꾸옥: 타운하우스 862채, 소유권 증서 발급",
+  "slug": "sun-grand-city-new-an-thoi-phu-quoc-project-ko",
+  "excerpt": "썬 그랜드 시티 뉴 안터이: 푸꾸옥 안터이에 있는 썬그룹의 35ha 신도시. 5층 샵하우스·타운하우스 862채로 구성되며 2022년부터 토지사용권 증서 발급 요건을 갖췄습니다.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Grand City New An Thoi, Фукуок: 862 таунхауса с документами",
+  "slug": "sun-grand-city-new-an-thoi-phu-quoc-project-ru",
+  "excerpt": "Sun Grand City New An Thoi: район Sun Group площадью 35 га в Антхое, Фукуок, — 862 пятиэтажных шопхауса и таунхауса; свидетельства оформляются с 2022 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛Sun Grand City New An Thoi：862套联排店屋，已发红本",
+  "slug": "sun-grand-city-new-an-thoi-phu-quoc-project-zh",
+  "excerpt": "Sun Grand City New An Thoi：Sun Group在富国岛安泰开发的35公顷新城区，共862套五层店屋与联排住宅，开发商称自2022年起具备发放土地使用权证（红本）条件。",
+  "summary": [],
+  "faq": []
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/ra-mat-du-an-sun-secret-valley-tai-phu-quoc-4454981.html",
+  "https://vnexpress.net/ra-mat-du-an-sun-secret-valley-phu-quoc-4461106.html",
+  "https://vnexpress.net/nha-pho-thuong-mai-mat-tien-15m-tai-sun-secret-valley-4469328.html",
+  "https://vnexpress.net/sun-secret-valley-dinh-hinh-chat-song-tinh-te-khac-biet-4490382.html",
+  "https://vnexpress.net/sun-group-va-hanh-trinh-khai-mo-thung-lung-bi-an-tai-bai-dai-4484444.html"
+ ],
+ "vi": {
+  "title": "Sun Secret Valley Phú Quốc ở Bãi Dài: sản phẩm, vị trí, pháp lý",
+  "slug": "du-an-sun-secret-valley-phu-quoc",
+  "excerpt": "Sun Secret Valley của Sun Property ở Bãi Dài, Bắc đảo Phú Quốc: phân khu The Avenue và The Oceana, retail villa mặt tiền 15 m, vị trí, tiến độ và điều cần kiểm tra.",
+  "summary": [
+   "Dự án bất động sản nghỉ dưỡng, thương mại dịch vụ của Sun Property (Sun Group) tại Bãi Dài, xã Gành Dầu cũ.",
+   "Ra mắt ngày 7/5/2022 tại Hà Nội và TP HCM; Công ty CP Starbay Việt Nam là đơn vị đồng phát triển.",
+   "Sản phẩm: shophouse, shop villa, retail villa (mặt tiền 15 m), biệt thự biển phân khu The Oceana.",
+   "Báo chí không công bố tổng diện tích, số căn, giá và hình thức sở hữu."
+  ],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Secret Valley Phu Quoc at Bai Dai: products, location, legal",
+  "slug": "sun-secret-valley-phu-quoc-project",
+  "excerpt": "Sun Secret Valley by Sun Property at Bai Dai, north Phu Quoc: The Avenue and The Oceana zones, 15 m-frontage retail villas, location, progress and what to check.",
+  "summary": [
+   "A resort and commercial-service property project by Sun Property (Sun Group) at Bai Dai, former Ganh Dau commune.",
+   "Launched on 7 May 2022 in Hanoi and HCM City; Starbay Vietnam JSC is co-developer.",
+   "Products: shophouses, shop villas, retail villas (15 m frontage) and beach villas in The Oceana.",
+   "Total area, unit count, prices and ownership type have not been published in the press."
+  ],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥 바이자이 선 시크릿 밸리: 상품·위치·법적 지위",
+  "slug": "sun-secret-valley-phu-quoc-project-ko",
+  "excerpt": "푸꾸옥 북부 바이자이의 선 프로퍼티 개발 선 시크릿 밸리: 디 애비뉴와 디 오셔나 구역, 전면 15m 리테일 빌라, 위치, 진행 상황과 구매 전 확인할 점을 정리했습니다.",
+  "summary": [
+   "선 프로퍼티(선그룹)가 옛 간저우 사 바이자이에서 개발하는 리조트·상업서비스 부동산입니다.",
+   "2022년 5월 7일 하노이·호찌민에서 출시, 스타베이 베트남이 공동 개발사입니다.",
+   "상품: 숍하우스, 숍 빌라, 리테일 빌라(전면 15m), 디 오셔나 구역의 해변 빌라.",
+   "총면적, 호수, 가격, 소유 형태는 언론에 공개되지 않았습니다."
+  ],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Secret Valley на Бай Зай, Фукуок: объекты, место, право",
+  "slug": "sun-secret-valley-phu-quoc-project-ru",
+  "excerpt": "Sun Secret Valley от Sun Property на пляже Бай Зай, север Фукуока: зоны The Avenue и The Oceana, ритейл-виллы с фасадом 15 м, расположение, ход работ и проверки.",
+  "summary": [
+   "Курортно-коммерческий проект Sun Property (Sun Group) на пляже Бай Зай, бывшая община Ганьзау.",
+   "Презентация 7 мая 2022 года в Ханое и Хошимине; соразработчик — Starbay Vietnam JSC.",
+   "Объекты: шопхаусы, шоп-виллы, ритейл-виллы (фасад 15 м) и пляжные виллы в зоне The Oceana.",
+   "Общая площадь, число объектов, цены и форма владения в прессе не раскрывались."
+  ],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国岛长滩Sun Secret Valley：产品、位置与法律状况",
+  "slug": "sun-secret-valley-phu-quoc-project-zh",
+  "excerpt": "Sun Property在富国岛北部长滩开发的Sun Secret Valley：The Avenue与The Oceana分区、15米面宽零售别墅、位置、进度及购买前需核实的事项，附VnExpress报道来源。",
+  "summary": [
+   "Sun Property（太阳集团）在原Ganh Dau乡长滩开发的度假及商业服务房地产项目。",
+   "2022年5月7日在河内和胡志明市同步发布；Starbay越南股份公司为联合开发商。",
+   "产品：商铺、商铺别墅、零售别墅（面宽15米）及The Oceana区的海滨别墅。",
+   "总面积、套数、价格和产权形式均未见媒体公布。"
+  ],
+  "faq": []
+ }
+}
