@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('DS_VER', '1.7.3');
+define('DS_VER', '1.8.0');
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/visuals.php';

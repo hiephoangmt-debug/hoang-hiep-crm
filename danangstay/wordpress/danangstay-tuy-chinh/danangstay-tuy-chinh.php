@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.22.0
+ * * Version: 3.22.1
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -2307,7 +2307,9 @@ add_filter('dst_html', function ($html) {
     // khối đọc thêm + quy định cuối trang
     $more = '<section class="section ds-cat-more"><div class="wrap ds-cat-more__grid"><div><span class="kicker">' . esc_html($h[4]) . '</span><h2>' . esc_html($h[5]) . '</h2>'
         . do_shortcode('[ds_tin_moi so="6"]') . '</div><div>' . do_shortcode('[ds_quy_dinh]') . '</div></div></section>';
+    if ($base !== 'realestate') {
     $html = preg_replace('#(</section>)(\s*<section class="concierge|\s*</main>)#', '$1' . str_replace(['\\', '$'], ['\\\\', '\\$'], $more) . '$2', $html, 1);
+    }
     $css = '<style id="dst-cat-css">
 .page-head.ds-cat { padding-top: 128px; padding-bottom: 40px; }
 .page-head.ds-cat h1 { margin: 8px 0 10px; }

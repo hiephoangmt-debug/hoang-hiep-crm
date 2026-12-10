@@ -118,7 +118,7 @@ function ds_project_map_section()
     btns.forEach(function(b){b.classList.toggle('is-on', +b.dataset.i===i);});
     markers.forEach(function(m,k){ var el=m.getElement&&m.getElement(); if(el) el.classList.toggle('is-on',k===i); });
     if(map) setTimeout(function(){map.invalidateSize();},50);
-    if(map&&fly) map.flyTo([pins[i][0],pins[i][1]], Math.max(map.getZoom(),14), {duration:.6});
+    if(map&&fly&&window.__repmFly) window.__repmFly(i);
     if(innerWidth<861 && fly!=='pin'){} 
   }
   btns.forEach(function(b){ b.addEventListener('click',function(){ show(+b.dataset.i,true); var p=root.querySelector('.repm__panel'); if(innerWidth<861&&p) p.scrollIntoView({behavior:'smooth',block:'start'}); }); });
@@ -128,32 +128,107 @@ function ds_project_map_section()
     root.querySelectorAll('.repm__list li').forEach(function(li){ var ok=!a||li.dataset.a===a; li.hidden=!ok; if(ok&&first<0) first=+li.querySelector('button').dataset.i; });
     root.querySelector('.repm__empty').hidden=first>=0;
     if(first>=0) show(first,false);
-    if(map){ if(a&&areas[a]) map.flyToBounds(areas[a],{padding:[20,20],duration:.7}); else map.flyToBounds(allB,{padding:[24,24],duration:.7}); }
+    if(map){ if(a&&areas[a]) map.flyToBounds(areas[a],{padding:[20,20],duration:.7}); else map.flyToBounds(core,{padding:[10,10],duration:.7}); }
   }); });
   var allB=pins.map(function(p){return [p[0],p[1]];});
+  var cluster=null, core=[[15.995,108.205],[16.09,108.27]];
   function init(){
     var L=window.L; if(!L||map) return;
-    map=L.map('repmMap',{scrollWheelZoom:false, zoomControl:true});
+    map=L.map('repmMap',{scrollWheelZoom:false, zoomControl:false, tap:true});
+    L.control.zoom({position:'topright'}).addTo(map);
+    map.on('click focus',function(){ map.scrollWheelZoom.enable(); root.classList.add('is-live'); });
+    map.on('mouseout',function(){ map.scrollWheelZoom.disable(); root.classList.remove('is-live'); });
     var src=[['https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}','Tiles © Esri'],['https://tile.openstreetmap.org/{z}/{x}/{y}.png','© OpenStreetMap']], si=0, bad=0, layer;
     function base(){ if(layer) map.removeLayer(layer); bad=0; layer=L.tileLayer(src[si][0],{maxZoom:19,attribution:src[si][1]}).addTo(map);
       layer.on('tileerror',function(){ if(++bad>4 && si<src.length-1){ si++; base(); } }); }
     base();
-    var b=[];
+    cluster = L.markerClusterGroup ? L.markerClusterGroup({showCoverageOnHover:false, maxClusterRadius:42, spiderfyOnMaxZoom:true,
+      iconCreateFunction:function(c){ return L.divIcon({className:'repm__cl',html:'<span>'+c.getChildCount()+'</span>',iconSize:[40,40],iconAnchor:[20,20]}); }}) : null;
     pins.forEach(function(p,i){
-      var m=L.marker([p[0],p[1]],{icon:L.divIcon({className:'repm__pin'+(i===0?' is-on':''),html:'<span>'+(i+1)+'</span>',iconSize:[30,30],iconAnchor:[15,15]}),title:p[2]}).addTo(map);
+      var m=L.marker([p[0],p[1]],{icon:L.divIcon({className:'repm__pin'+(i===0?' is-on':''),html:'<span>'+(i+1)+'</span>',iconSize:[28,28],iconAnchor:[14,14]}),title:p[2]});
+      m.bindTooltip(p[2],{direction:'top',offset:[0,-14]});
       m.on('click',function(){ show(i,false); var p=root.querySelector('.repm__panel'); if(innerWidth<861&&p) p.scrollIntoView({behavior:'smooth',block:'start'}); });
-      markers.push(m); b.push([p[0],p[1]]);
+      markers.push(m); (cluster||map).addLayer ? (cluster? cluster.addLayer(m) : m.addTo(map)) : 0;
     });
-    map.fitBounds(b,{padding:[24,24]});
+    if(cluster) map.addLayer(cluster);
+    map.fitBounds(core,{padding:[10,10]});
   }
+  window.__repmFly=function(i){ var m=markers[i]; if(!m||!map) return; if(cluster&&cluster.zoomToShowLayer){ cluster.zoomToShowLayer(m,function(){ markers.forEach(function(x,k){var e=x.getElement&&x.getElement(); if(e) e.classList.toggle('is-on',k===i);}); }); } else map.flyTo(m.getLatLng(),15); };
   function load(){
-    if(window.L){init();return;}
-    var c=document.createElement('link');c.rel='stylesheet';c.href=<?php echo wp_json_encode(get_template_directory_uri() . '/assets/vendor/leaflet/leaflet.css'); ?>;document.head.appendChild(c);
-    var s=document.createElement('script');s.src=<?php echo wp_json_encode(get_template_directory_uri() . '/assets/vendor/leaflet/leaflet.js'); ?>;s.onload=init;document.head.appendChild(s);
+    if(window.L&&window.L.markerClusterGroup){init();return;}
+    ['leaflet.css','MarkerCluster.css'].forEach(function(f){var c=document.createElement('link');c.rel='stylesheet';c.href=<?php echo wp_json_encode(get_template_directory_uri() . '/assets/vendor/leaflet/'); ?>+f;document.head.appendChild(c);});
+    var s=document.createElement('script');s.src=<?php echo wp_json_encode(get_template_directory_uri() . '/assets/vendor/leaflet/'); ?>+'leaflet.js';s.onload=function(){ var t=document.createElement('script'); t.src=<?php echo wp_json_encode(get_template_directory_uri() . '/assets/vendor/leaflet/'); ?>+'leaflet.markercluster.js'; t.onload=init; t.onerror=init; document.head.appendChild(t); };document.head.appendChild(s);
   }
   if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){io.disconnect();load();} },{rootMargin:'400px'}); io.observe(root); } else load();
 })();
 </script>
+<?php
+    return ob_get_clean();
+}
+
+/** Lower part of the real-estate page: news list, browse by type/developer, contact band. */
+function ds_re_hub_section()
+{
+    $l = ds_lang();
+    $tl = $l === 'vi' ? 'vi' : ($l === 'ko' ? 'ko' : 'en');
+    $pre = $tl === 'vi' ? '' : $tl . '/';
+    $H = 'https://hiephoangmt.com/' . $pre;
+    $T = [
+        'vi' => ['Tin tức & phân tích', 'Thị trường bất động sản', 'Tìm theo loại hình', 'Chủ đầu tư', 'Cần bảng giá, căn trống hoặc tư vấn pháp lý?', 'Hoàng Hiệp gửi bảng giá cập nhật, giỏ hàng và chính sách từng dự án qua Zalo trong ngày.', 'Xem tất cả dự án', 'phút đọc', 'Tất cả chủ đầu tư'],
+        'en' => ['News & analysis', 'Real estate market', 'Browse by type', 'Developers', 'Need price lists, availability or legal advice?', 'Hoàng Hiệp sends updated price lists, available units and payment plans for each project on Zalo the same day.', 'See all projects', 'min read', 'All developers'],
+        'ko' => ['뉴스 & 분석', '부동산 시장', '유형별 찾기', '개발사', '가격표·잔여 호실·법률 상담이 필요하세요?', 'Hoàng Hiệp이 프로젝트별 최신 가격표와 잔여 호실, 결제 조건을 당일 Zalo로 보내드립니다.', '전체 프로젝트 보기', '분 읽기', '전체 개발사'],
+    ][$tl];
+    $types = [
+        ['🏙️', ['vi' => 'Căn hộ sở hữu lâu dài', 'en' => 'Freehold apartments', 'ko' => '영구 소유 아파트'], 'loai-du-an/can-ho-so-huu-lau-dai/'],
+        ['🌉', ['vi' => 'Căn hộ ven sông Hàn', 'en' => 'Han River apartments', 'ko' => '한강변 아파트'], 'can-ho-ven-song-han-da-nang/'],
+        ['🏨', ['vi' => 'Căn hộ khách sạn – condotel', 'en' => 'Condotels', 'ko' => '콘도텔'], 'can-ho-khach-san-condotel-da-nang/'],
+        ['🏝️', ['vi' => 'Biệt thự nghỉ dưỡng', 'en' => 'Resort villas', 'ko' => '리조트 빌라'], 'loai-du-an/biet-thu/'],
+        ['🏪', ['vi' => 'Nhà phố – Shophouse', 'en' => 'Shophouses', 'ko' => '숍하우스'], 'loai-du-an/shophouse/'],
+        ['📐', ['vi' => 'Đất nền', 'en' => 'Land plots', 'ko' => '토지'], 'loai-du-an/dat-nen/'],
+    ];
+    $devs = [['Sun Group', 'sun-group'], ['Vingroup', 'vingroup'], ['BRG Group', 'brg-group'], ['FPT City', 'do-thi-fpt-da-nang'], ['VinaCapital', 'vinacapital'], ['Đạt Phương', 'dat-phuong'], ['New Town', 'new-town']];
+    $posts = get_posts(['post_type' => 'post', 'numberposts' => 6, 'lang' => $l, 'category' => (ds_cat_term('realestate') ? ds_cat_term('realestate')->term_id : 0)]);
+    ob_start(); ?>
+<section class="section rehub">
+  <div class="wrap rehub__grid">
+    <div class="rehub__news">
+      <span class="kicker"><?php echo esc_html($T[0]); ?></span>
+      <h2><?php echo esc_html($T[1]); ?></h2>
+      <div class="rehub__list">
+        <?php foreach ($posts as $p) :
+            $img = get_the_post_thumbnail_url($p, 'medium_large');
+            $words = str_word_count(wp_strip_all_tags($p->post_content));
+            $min = max(3, (int) round(count(preg_split('/\s+/u', wp_strip_all_tags($p->post_content))) / 220)); ?>
+          <a class="rehub__item" href="<?php echo esc_url(get_permalink($p)); ?>">
+            <?php if ($img) : ?><span class="rehub__thumb"><img src="<?php echo esc_url($img); ?>" alt="" loading="lazy"></span><?php endif; ?>
+            <span class="rehub__txt"><small><?php echo esc_html(get_the_date('d/m/Y', $p)); ?> · <?php echo (int) $min . ' ' . esc_html($T[7]); ?></small><strong><?php echo esc_html(get_the_title($p)); ?></strong><em><?php echo esc_html(wp_trim_words(get_the_excerpt($p), 26)); ?></em></span>
+          </a>
+        <?php endforeach; ?>
+      </div>
+    </div>
+    <aside class="rehub__side">
+      <h3><?php echo esc_html($T[2]); ?></h3>
+      <div class="rehub__types">
+        <?php foreach ($types as $t) : ?><a href="<?php echo esc_url($H . $t[2]); ?>" target="_blank" rel="noopener"><span><?php echo $t[0]; // phpcs:ignore ?></span><?php echo esc_html($t[1][$tl]); ?></a><?php endforeach; ?>
+      </div>
+      <h3><?php echo esc_html($T[3]); ?></h3>
+      <div class="rehub__devs">
+        <?php foreach ($devs as $d) : ?><a href="<?php echo esc_url($H . 'chu-dau-tu/' . $d[1] . '/'); ?>" target="_blank" rel="noopener"><?php echo esc_html($d[0]); ?></a><?php endforeach; ?>
+        <a class="rehub__all" href="<?php echo esc_url($H . 'chu-dau-tu/'); ?>" target="_blank" rel="noopener"><?php echo esc_html($T[8]); ?> →</a>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="rehub-cta">
+  <div class="wrap rehub-cta__in">
+    <img src="https://hiephoangmt.com/wp-content/themes/hoanghiep/assets/img/hoang-hiep-avatar.jpg" alt="Hoàng Hiệp" width="72" height="72" loading="lazy">
+    <div class="rehub-cta__txt"><strong><?php echo esc_html($T[4]); ?></strong><span><?php echo esc_html($T[5]); ?></span></div>
+    <div class="rehub-cta__btns">
+      <a class="rehub-cta__btn rehub-cta__btn--zalo" href="https://zalo.me/84904567009" target="_blank" rel="noopener">Zalo · 0904&nbsp;567&nbsp;009</a>
+      <a class="rehub-cta__btn" href="<?php echo esc_url($H . 'du-an/'); ?>" target="_blank" rel="noopener"><?php echo esc_html($T[6]); ?> ↗</a>
+    </div>
+  </div>
+</section>
 <?php
     return ob_get_clean();
 }

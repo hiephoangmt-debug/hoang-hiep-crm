@@ -30,7 +30,8 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
   </div>
 </header>
 
-<?php if ($key === 'realestate' && !is_paged()) { echo ds_project_map_section(); } // phpcs:ignore ?>
+<?php if ($key === 'realestate' && !is_paged()) : echo ds_project_map_section(); echo ds_re_hub_section(); // phpcs:ignore
+else : ?>
 
 <section class="section">
   <div class="wrap">
@@ -56,6 +57,7 @@ $key = $term && isset($term->term_id) ? ds_term_key($term->term_id) : '';
     } ?>
   </div>
 </section>
+<?php endif; ?>
 
-<?php get_template_part('parts/concierge'); ?>
+<?php if ($key !== 'realestate') { get_template_part('parts/concierge'); } ?>
 <?php get_footer();
