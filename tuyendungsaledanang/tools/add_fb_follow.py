@@ -2,7 +2,7 @@
 Chạy lại không bị nhân đôi. Dùng: python3 tools/add_fb_follow.py"""
 import glob, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FB = 'https://www.facebook.com/profile.php?id=1509370688917506'
+FB = 'https://www.facebook.com/1509370688917506'
 SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:#fff;flex:none"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v1.9H8v3.2h2.6V21h3.4v-9.3h2.6l.4-3.2H14z"/></svg>'
 FOOT = (f'<!--fbf--><p style="margin:14px 0 0"><a href="{FB}" target="_blank" rel="noopener" '
         f'style="display:inline-flex;align-items:center;gap:8px;background:#1877F2;color:#fff;font-weight:800;'
