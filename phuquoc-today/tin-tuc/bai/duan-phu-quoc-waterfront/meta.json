@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/kien-truc-dong-duong-o-khach-san-mini-phu-quoc-waterfront-3505446.html",
+  "https://dantri.com.vn/nha-dat/boutique-hotel-khach-san-tai-phuc-quoc-voi-phong-cach-kien-truc-doc-dao-mang-dau-an-dong-duong-20161129133402665.htm"
+ ],
+ "vi": {
+  "title": "Phú Quốc Waterfront: 142 khách sạn mini của BIM Group ở Bãi Trường",
+  "slug": "du-an-phu-quoc-waterfront-bim-group",
+  "excerpt": "Phú Quốc Waterfront của BIM Group: 142 boutique hotel dạng nhà phố, đất 70–145 m², kiến trúc Đông Dương, thuộc giai đoạn 1 khu phức hợp Phu Quoc Marina ở Bãi Trường (2016).",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Phu Quoc Waterfront: BIM Group's 142 boutique hotels on Long Beach",
+  "slug": "phu-quoc-waterfront-project",
+  "excerpt": "Phu Quoc Waterfront by BIM Group: 142 townhouse-style boutique hotels on 70–145 m² plots in Indochine style, part of phase 1 of the Phu Quoc Marina complex on Long Beach (2016).",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "푸꾸옥 워터프런트: BIM그룹의 롱비치 부티크 호텔 142채",
+  "slug": "phu-quoc-waterfront-project-ko",
+  "excerpt": "BIM그룹의 푸꾸옥 워터프런트: 대지 70~145m²의 타운하우스형 부티크 호텔 142채, 인도차이나 양식, 롱비치 푸꾸옥 마리나 복합단지 1단계(2016). 구성과 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Phu Quoc Waterfront: 142 бутик-отеля BIM Group на Лонг-Бич",
+  "slug": "phu-quoc-waterfront-project-ru",
+  "excerpt": "Phu Quoc Waterfront от BIM Group: 142 бутик-отеля в формате таунхаусов на участках 70–145 м² в индокитайском стиле, первый этап комплекса Phu Quoc Marina на Лонг-Бич (2016).",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国Waterfront：BIM集团长滩142栋精品酒店",
+  "slug": "phu-quoc-waterfront-project-zh",
+  "excerpt": "BIM集团的Phu Quoc Waterfront：142栋联排式精品酒店，地块70–145平方米，印度支那建筑风格，属长滩Phu Quoc Marina综合体一期（2016年）。本文整理构成与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

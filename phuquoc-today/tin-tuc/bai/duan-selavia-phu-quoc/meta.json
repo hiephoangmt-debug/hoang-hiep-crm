@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://dantri.com.vn/bat-dong-san/ttc-phu-quoc-khoi-cong-xay-dung-khu-phuc-hop-selavia-giai-doan-2-20250218113349454.htm",
+  "https://cafef.vn/ttc-phu-quoc-tang-toc-voi-le-khoi-cong-xay-dung-selavia-giai-doan-2-18825021816445774.chn"
+ ],
+ "vi": {
+  "title": "Selavia Phú Quốc: khu phức hợp của TTC Phú Quốc ở Vịnh Đầm",
+  "slug": "du-an-selavia-phu-quoc",
+  "excerpt": "Selavia của TTC Phú Quốc (TTC Group) ở Vịnh Đầm, xã Dương Tơ: biệt thự, shophouse, căn hộ nghỉ dưỡng, ra mắt giữa 2021; khởi công giai đoạn 2 ngày 16/2/2025 cùng Coteccons.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Selavia Phu Quoc: TTC Phu Quoc's complex on Dam Bay",
+  "slug": "selavia-phu-quoc-project",
+  "excerpt": "Selavia by TTC Phu Quoc (TTC Group) on Dam Bay, Duong To: villas, shophouses and resort apartments, launched mid-2021; phase 2 broke ground on 16 February 2025 with Coteccons.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "셀라비아 푸꾸옥: TTC 푸꾸옥의 빈담만 복합단지",
+  "slug": "selavia-phu-quoc-project-ko",
+  "excerpt": "TTC 푸꾸옥(TTC그룹)의 셀라비아: 즈엉떠 빈담만의 빌라·숍하우스·리조트 아파트 복합단지. 2021년 중반 출시, 2025년 2월 16일 코텍콘스와 2단계 착공. 위치와 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Selavia Phu Quoc: комплекс TTC Phu Quoc в бухте Виньдам",
+  "slug": "selavia-phu-quoc-project-ru",
+  "excerpt": "Selavia от TTC Phu Quoc (TTC Group) в бухте Виньдам, Зыонгто: виллы, шопхаусы, курортные апартаменты; запуск в середине 2021 года, второй этап заложен 16 февраля 2025 года с Coteccons.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Selavia富国岛：TTC富国在Vịnh Đầm的综合体",
+  "slug": "selavia-phu-quoc-project-zh",
+  "excerpt": "TTC富国（TTC集团）开发的Selavia：位于阳苏社Vịnh Đầm海湾，含别墅、商铺住宅、度假公寓，2021年年中推出，2025年2月16日与Coteccons开工二期。本文整理位置与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

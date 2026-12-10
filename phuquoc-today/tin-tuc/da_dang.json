@@ -116,7 +116,9 @@
   "https://tuoitre.vn/saigontimes/tan-a-dai-thanh-ra-mat-khu-do-thi-meyhomes-capital-phu-quoc-106200662.htm",
   "https://vnexpress.net/ra-mat-giai-doan-2-du-an-meyhomes-capital-phu-quoc-4479897.html",
   "https://vnexpress.net/meyhomes-capital-phu-quoc-them-loi-the-khai-thac-nho-apec-2027-5047008.html",
-  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html"
+  "https://vnexpress.net/thanh-toan-50-nhan-ban-giao-biet-thu-bien-phu-quoc-4874074.html",
+  "https://vnexpress.net/xuat-hien-san-pham-nghi-duong-gia-ban-tu-4-8-ty-dong-tai-phu-quoc-4761303.html",
+  "https://vnexpress.net/70-biet-thu-lagom-phu-quoc-da-co-khach-dat-mua-4802007.html"
  ],
  "bai": {
   "news-fora-hot-list-2027": {
@@ -377,6 +379,13 @@
    "ko": 1864,
    "ru": 1866,
    "zh": 1868
+  },
+  "duan-lagom-phu-quoc": {
+   "vi": 1870,
+   "en": 1872,
+   "ko": 1874,
+   "ru": 1876,
+   "zh": 1878
   }
  }
 }

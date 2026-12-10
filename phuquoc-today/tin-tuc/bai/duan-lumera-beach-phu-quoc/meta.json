@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "coast",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://dantri.com.vn/bat-dong-san/chu-dau-tu-vinh-phat-ra-mat-du-an-lumera-beach-tai-phu-quoc-20231002123126498.htm",
+  "https://cafef.vn/du-an-lumera-beach-tai-phu-quoc-chinh-thuc-ra-mat-188231003072647298.chn"
+ ],
+ "vi": {
+  "title": "Lumera Beach Phú Quốc: shopstay, biệt thự biển cạnh sân bay",
+  "slug": "du-an-lumera-beach-phu-quoc",
+  "excerpt": "Lumera Beach của Công ty CP Đầu tư Vinh Phát: 5,7 ha ở Dương Tơ, giáp đường Trần Hưng Đạo và 400 m biển Bãi Trường, gần sân bay Phú Quốc; khởi công, ra mắt 10/2023.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Lumera Beach Phu Quoc: shopstays and beach villas by the airport",
+  "slug": "lumera-beach-phu-quoc-project",
+  "excerpt": "Lumera Beach by Vinh Phat Investment JSC: 5.7 ha in Duong To between Tran Hung Dao road and 400 m of Long Beach, next to Phu Quoc airport; groundbreaking and launch in October 2023.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "루메라 비치 푸꾸옥: 공항 옆 숍스테이·해변 빌라",
+  "slug": "lumera-beach-phu-quoc-project-ko",
+  "excerpt": "빈팟 투자의 루메라 비치: 즈엉터 지역 5.7ha, 쩐흥다오 도로와 바이쯔엉 해변 400m 사이, 푸꾸옥 공항 인근. 2023년 10월 착공·출시. 상품 구성과 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Lumera Beach Phu Quoc: шопстеи и виллы у аэропорта",
+  "slug": "lumera-beach-phu-quoc-project-ru",
+  "excerpt": "Lumera Beach от Vinh Phat Investment: 5,7 га в Зыонгто между улицей Чан Хынг Дао и 400 м пляжа Бай Чыонг, рядом с аэропортом Фукуока; закладка и запуск — октябрь 2023 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Lumera Beach富国岛：机场旁商住店屋与海景别墅",
+  "slug": "lumera-beach-phu-quoc-project-zh",
+  "excerpt": "Lumera Beach由Vinh Phát投资股份公司开发：位于阳汤（Dương Tơ）5.7公顷，介于陈兴道路与400米长滩海岸之间，紧邻富国机场；2023年10月动工并推出。本文整理产品与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

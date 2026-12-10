@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/xuat-hien-san-pham-nghi-duong-gia-ban-tu-4-8-ty-dong-tai-phu-quoc-4761303.html",
+  "https://vnexpress.net/70-biet-thu-lagom-phu-quoc-da-co-khach-dat-mua-4802007.html"
+ ],
+ "vi": {
+  "title": "Lagom Phu Quoc: 81 biệt thự song lập, tứ lập ở Bãi Trường",
+  "slug": "du-an-lagom-phu-quoc",
+  "excerpt": "Lagom Phu Quoc của Hạ Tầng Đô Thị Corporation: 1,1 ha, 81 biệt thự song lập và tứ lập 2 tầng ở Bãi Trường, cách biển khoảng 100 m, ra mắt tháng 7/2024.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Lagom Phu Quoc: 81 twin and quad villas on Long Beach",
+  "slug": "lagom-phu-quoc-project",
+  "excerpt": "Lagom Phu Quoc by Ha Tang Do Thi Corporation: 1.1 hectares, 81 two-storey semi-detached and quadruplex villas about 100 m from Long Beach (Bai Truong), launched in July 2024.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "라곰 푸꾸옥: 바이쯔엉 해변 81채 듀플렉스·4세대 빌라",
+  "slug": "lagom-phu-quoc-project-ko",
+  "excerpt": "하떵도티 코퍼레이션의 라곰 푸꾸옥: 1.1ha, 2층 세미디태치·4세대 연립 빌라 81채. 바이쯔엉(롱비치) 해변에서 약 100m, 2024년 7월 출시. 규모·가격 보도·법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Lagom Phu Quoc: 81 спаренная вилла на пляже Бай Чыонг",
+  "slug": "lagom-phu-quoc-project-ru",
+  "excerpt": "Lagom Phu Quoc от Ha Tang Do Thi Corporation: 1,1 га, 81 двухэтажная вилла (дуплексы и квадрохаусы) примерно в 100 м от пляжа Бай Чыонг; старт продаж — июль 2024 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Lagom Phu Quoc：长滩81栋双拼及四拼别墅",
+  "slug": "lagom-phu-quoc-project-zh",
+  "excerpt": "Lagom Phu Quoc由Hạ Tầng Đô Thị Corporation开发：占地1.1公顷，81栋两层双拼及四拼别墅，距富国岛长滩（Bãi Trường）约100米，2024年7月推出。本文整理规模、报道价格与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

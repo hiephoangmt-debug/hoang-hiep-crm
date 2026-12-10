@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "islands",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/suc-hut-tu-hon-dao-thien-duong-tai-phu-quoc-4442601.html",
+  "https://vnexpress.net/hon-thom-paradise-island-net-ve-gop-them-su-sang-trong-cho-dao-ngoc-4448855.html",
+  "https://vnexpress.net/5-gia-tri-tao-hap-luc-cho-phan-khu-the-sailing-bay-4453498.html"
+ ],
+ "vi": {
+  "title": "Hon Thom Paradise Island: tổ hợp biệt thự của Sun Group trên Hòn Thơm",
+  "slug": "du-an-hon-thom-paradise-island",
+  "excerpt": "Hon Thom Paradise Island của Sun Property (Sun Group) trên đảo Hòn Thơm: biệt thự thương mại, boutique hotel ở phân khu The Sailing Bay bên Bãi Trào, ra mắt tháng 3/2022.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Hon Thom Paradise Island: Sun Group villas on Hon Thom",
+  "slug": "hon-thom-paradise-island-project",
+  "excerpt": "Hon Thom Paradise Island by Sun Property (Sun Group) on Hon Thom island: commercial villas and boutique hotels in The Sailing Bay zone on Bai Trao beach, launched March 2022.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "혼텀 파라다이스 아일랜드: 썬그룹의 혼텀섬 빌라 단지",
+  "slug": "hon-thom-paradise-island-project-ko",
+  "excerpt": "썬 프로퍼티(썬그룹)의 혼텀 파라다이스 아일랜드: 혼텀섬 바이짜오 해변 \"더 세일링 베이\"의 상업 빌라·부티크 호텔, 2022년 3월 출시. 구성과 위치, 법적 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Hon Thom Paradise Island: виллы Sun Group на острове Хонтхом",
+  "slug": "hon-thom-paradise-island-project-ru",
+  "excerpt": "Hon Thom Paradise Island от Sun Property (Sun Group) на острове Хонтхом: коммерческие виллы и бутик-отели зоны The Sailing Bay у пляжа Бай Чао; запуск — март 2022 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "香岛天堂岛：Sun Group香岛别墅综合体",
+  "slug": "hon-thom-paradise-island-project-zh",
+  "excerpt": "Sun Property（Sun Group）在香岛（Hòn Thơm）开发的Hon Thom Paradise Island：Bãi Trào海滩The Sailing Bay分区的商业别墅与精品酒店，2022年3月推出。本文整理构成与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

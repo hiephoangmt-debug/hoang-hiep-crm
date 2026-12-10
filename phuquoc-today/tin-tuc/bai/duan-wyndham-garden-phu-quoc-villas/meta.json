@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://dantri.com.vn/bat-dong-san/nam-group-ra-mat-36-san-pham-doc-nhat-cua-du-an-wyndham-garden-phu-quoc-20200624215230267.htm",
+  "https://cafef.vn/nam-group-ra-mat-36-can-biet-thu-bien-cuoi-cung-tai-du-an-wyndham-garden-phu-quoc-20200625173044839.chn",
+  "https://dantri.com.vn/bat-dong-san/nam-group-ban-giao-wyndham-phu-quoc-dep-hon-phoi-canh-20220317140118008.htm"
+ ],
+ "vi": {
+  "title": "Wyndham Garden Phú Quốc: 153 biệt thự của Nam Group ở Bãi Trường",
+  "slug": "du-an-wyndham-garden-phu-quoc-nam-group",
+  "excerpt": "Wyndham Garden Phú Quốc của Nam Group: 7,4 ha, 153 biệt thự hồ bơi riêng ở trung tâm Bãi Trường, ra mắt 2019, bàn giao 12/3/2022, do Wyndham Hotel Group quản lý.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Wyndham Garden Phu Quoc: Nam Group's 153 villas on Long Beach",
+  "slug": "wyndham-garden-phu-quoc-villas-project",
+  "excerpt": "Wyndham Garden Phu Quoc by Nam Group: 7.4 ha, 153 private-pool villas in central Long Beach, launched 2019, handed over on 12 March 2022, managed by Wyndham Hotel Group.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "윈덤 가든 푸꾸옥: 남그룹의 바이쯔엉 빌라 153채",
+  "slug": "wyndham-garden-phu-quoc-villas-project-ko",
+  "excerpt": "남그룹의 윈덤 가든 푸꾸옥: 바이쯔엉 중심 7.4ha에 전용 수영장 빌라 153채. 2019년 출시, 2022년 3월 12일 인도, 윈덤 호텔 그룹이 관리. 규모·일정·확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Wyndham Garden Phu Quoc: 153 виллы Nam Group на Бай Чыонг",
+  "slug": "wyndham-garden-phu-quoc-villas-project-ru",
+  "excerpt": "Wyndham Garden Phu Quoc от Nam Group: 7,4 га, 153 виллы с бассейнами в центре пляжа Бай Чыонг; запуск в 2019 году, передача владельцам 12 марта 2022 года, управление — Wyndham Hotel Group.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "富国温德姆花园：Nam Group长滩153栋别墅",
+  "slug": "wyndham-garden-phu-quoc-villas-project-zh",
+  "excerpt": "Nam Group开发的富国温德姆花园（Wyndham Garden Phú Quốc）：长滩中心7.4公顷、153栋私人泳池别墅，2019年推出，2022年3月12日交房，由温德姆酒店集团管理。",
+  "summary": [],
+  "faq": []
+ }
+}

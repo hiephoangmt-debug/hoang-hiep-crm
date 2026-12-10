@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "islands",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/sun-group-ra-mat-du-an-nghi-duong-sun-premier-village-the-eden-bay-3747140.html",
+  "https://vnexpress.net/ra-mat-khu-nghi-duong-gan-2-600-ty-dong-tai-phu-quoc-3323999.html"
+ ],
+ "vi": {
+  "title": "Sun Premier Village The Eden Bay: 51 biệt thự ở Mũi Ông Đội",
+  "slug": "du-an-sun-premier-village-the-eden-bay",
+  "excerpt": "Sun Premier Village The Eden Bay của Sun Group: 51 biệt thự trên ghềnh đá, sườn đồi và trong rừng ở tận cùng Mũi Ông Đội, Nam Phú Quốc, ra mắt ngày 8/5/2018.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Sun Premier Village The Eden Bay: 51 villas on Ong Doi Cape",
+  "slug": "sun-premier-village-the-eden-bay-project",
+  "excerpt": "Sun Premier Village The Eden Bay by Sun Group: 51 villas on rocks, hillside and forest at the tip of Ong Doi Cape, southern Phu Quoc, launched on 8 May 2018.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "썬 프리미어 빌리지 더 에덴 베이: 옹도이곶 빌라 51채",
+  "slug": "sun-premier-village-the-eden-bay-project-ko",
+  "excerpt": "썬그룹의 썬 프리미어 빌리지 더 에덴 베이: 푸꾸옥 남부 옹도이곶 끝의 바위·언덕·숲 속 빌라 51채, 2018년 5월 8일 출시. 상품 구성과 출시 당시 정책, 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Sun Premier Village The Eden Bay: 51 вилла на мысе Онгдой",
+  "slug": "sun-premier-village-the-eden-bay-project-ru",
+  "excerpt": "Sun Premier Village The Eden Bay от Sun Group: 51 вилла на скалах, склоне и в лесу на самом конце мыса Онгдой на юге Фукуока; запуск — 8 мая 2018 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Sun Premier Village The Eden Bay：翁对角51栋别墅",
+  "slug": "sun-premier-village-the-eden-bay-project-zh",
+  "excerpt": "Sun Group的Sun Premier Village The Eden Bay：位于富国岛南部翁对角（Mũi Ông Đội）尽头，51栋分布在礁石、山坡和林间的别墅，2018年5月8日推出。本文整理产品与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

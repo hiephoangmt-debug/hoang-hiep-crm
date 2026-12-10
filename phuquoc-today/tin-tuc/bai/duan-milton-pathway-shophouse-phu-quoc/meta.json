@@ -1,0 +1,45 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://tuoitre.vn/milton-group-va-nhung-du-an-bat-dong-san-dau-tien-20201005151825954.htm",
+  "https://cafef.vn/milton-pathway-shophouse-khu-nha-pho-thuong-mai-lay-cam-hung-tu-colmar-20201012111631037.chn",
+  "https://vnexpress.net/dau-an-milton-tai-nhung-diem-du-lich-doc-dao-4165785.html"
+ ],
+ "vi": {
+  "title": "Milton Pathway Shophouse: 44 nhà phố trong Milton Europa Village",
+  "slug": "du-an-milton-pathway-shophouse-phu-quoc",
+  "excerpt": "Milton Pathway Shophouse: 44 căn nhà phố thương mại phong cách làng Colmar (Pháp) trong khu Milton Europa Village hơn 82 ha ở Bãi Trường, cạnh Pullman Phú Quốc, giới thiệu năm 2020.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Milton Pathway Shophouse: 44 shophouses in Milton Europa Village",
+  "slug": "milton-pathway-shophouse-phu-quoc-project",
+  "excerpt": "Milton Pathway Shophouse: 44 Colmar-style shophouses inside Milton Europa Village, an 82-hectare complex on Long Beach next to Pullman Phu Quoc; introduced in 2020.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "밀튼 패스웨이 샵하우스: 밀튼 유로파 빌리지 상가주택 44채",
+  "slug": "milton-pathway-shophouse-phu-quoc-project-ko",
+  "excerpt": "밀튼 패스웨이 샵하우스: 풀만 푸꾸옥이 있는 바이쯔엉의 82ha 밀튼 유로파 빌리지 안, 프랑스 콜마르풍 상가주택 44채. 2020년 소개. 단지 구성과 확인 사항 정리.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Milton Pathway Shophouse: 44 шопхауса в Milton Europa Village",
+  "slug": "milton-pathway-shophouse-phu-quoc-project-ru",
+  "excerpt": "Milton Pathway Shophouse: 44 шопхауса в стиле Кольмара внутри Milton Europa Village (более 82 га) на пляже Бай Чыонг рядом с Pullman Phu Quoc; проект представлен в 2020 году.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Milton Pathway Shophouse：Milton Europa Village内44套店屋",
+  "slug": "milton-pathway-shophouse-phu-quoc-project-zh",
+  "excerpt": "Milton Pathway Shophouse：位于长滩82公顷Milton Europa Village内、紧邻富国铂尔曼度假村的44套法国科尔马风格店屋，2020年推出。本文整理综合体构成与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}

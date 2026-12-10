@@ -1,0 +1,44 @@
+{
+ "cat": "realestate",
+ "image": "beach",
+ "date": "2026-12-10",
+ "nguon": [
+  "https://vnexpress.net/meypearl-harmony-ra-mat-thap-can-ho-huong-bien-tai-phu-quoc-5052726.html",
+  "https://vnexpress.net/100-can-ho-bien-cuoi-cung-tai-meypearl-harmony-phu-quoc-5070217.html"
+ ],
+ "vi": {
+  "title": "Meypearl Harmony Phú Quốc: căn hộ biển Bãi Trường của Meygroup",
+  "slug": "du-an-meypearl-harmony-phu-quoc",
+  "excerpt": "Meypearl Harmony: ba tòa căn hộ của Meygroup trong đô thị Meyhomes Capital, cách biển Bãi Trường khoảng 150 m; tòa The Ocean Cruise 344 căn ra mắt tháng 3/2026.",
+  "summary": [],
+  "faq": []
+ },
+ "en": {
+  "title": "Meypearl Harmony Phu Quoc: Meygroup sea-view flats near Long Beach",
+  "slug": "meypearl-harmony-phu-quoc-project",
+  "excerpt": "Meypearl Harmony: Meygroup's three-tower apartment project inside Meyhomes Capital, about 150 m from Long Beach (Bai Truong); The Ocean Cruise tower of 344 units launched in March 2026.",
+  "summary": [],
+  "faq": []
+ },
+ "ko": {
+  "title": "메이펄 하모니 푸꾸옥: 메이그룹의 바이쯔엉 오션뷰 아파트",
+  "slug": "meypearl-harmony-phu-quoc-project-ko",
+  "excerpt": "메이펄 하모니: 메이홈즈 캐피털 내 메이그룹의 3개 동 아파트, 바이쯔엉 해변에서 약 150m. 344세대 규모 더 오션 크루즈 동이 2026년 3월 출시. 핵심 정보와 확인 사항.",
+  "summary": [],
+  "faq": []
+ },
+ "ru": {
+  "title": "Meypearl Harmony Phu Quoc: квартиры у пляжа Бай Чыонг",
+  "slug": "meypearl-harmony-phu-quoc-project-ru",
+  "excerpt": "Meypearl Harmony: три башни Meygroup в городке Meyhomes Capital, примерно в 150 м от пляжа Бай Чыонг; башня The Ocean Cruise на 344 квартиры выведена в продажу в марте 2026 года.",
+  "summary": [],
+  "faq": []
+ },
+ "zh": {
+  "title": "Meypearl Harmony富国岛：Meygroup长滩海景公寓",
+  "slug": "meypearl-harmony-phu-quoc-project-zh",
+  "excerpt": "Meypearl Harmony：Meygroup在Meyhomes Capital新城内的三栋公寓，距长滩（Bãi Trường）约150米；344套的The Ocean Cruise楼于2026年3月推出。本文整理关键信息与注意事项。",
+  "summary": [],
+  "faq": []
+ }
+}
