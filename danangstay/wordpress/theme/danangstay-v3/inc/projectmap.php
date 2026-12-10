@@ -105,7 +105,7 @@ function ds_project_map_section()
       <?php foreach ($pins as $i => $p) : ?><li data-a="<?php echo esc_attr($p[3]); ?>"><button type="button" data-i="<?php echo (int) $i; ?>"<?php echo $i === 0 ? ' class="is-on"' : ''; ?>><span><?php echo (int) $i + 1; ?></span><?php echo esc_html($p[2]); ?></button></li><?php endforeach; ?>
     </ol>
     <p class="repm__empty" hidden><?php echo esc_html(ds_repm_t('a_empty')); ?></p>
-    <p class="repm__src"><?php echo esc_html(ds_repm_t('src')); ?> · © OpenStreetMap</p>
+    <p class="repm__src"><?php echo esc_html(ds_repm_t('src')); ?> · Esri, © OpenStreetMap</p>
   </div>
 </section>
 <script>
@@ -134,7 +134,10 @@ function ds_project_map_section()
   function init(){
     var L=window.L; if(!L||map) return;
     map=L.map('repmMap',{scrollWheelZoom:false, zoomControl:true});
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    var src=[['https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}','Tiles © Esri'],['https://tile.openstreetmap.org/{z}/{x}/{y}.png','© OpenStreetMap']], si=0, bad=0, layer;
+    function base(){ if(layer) map.removeLayer(layer); bad=0; layer=L.tileLayer(src[si][0],{maxZoom:19,attribution:src[si][1]}).addTo(map);
+      layer.on('tileerror',function(){ if(++bad>4 && si<src.length-1){ si++; base(); } }); }
+    base();
     var b=[];
     pins.forEach(function(p,i){
       var m=L.marker([p[0],p[1]],{icon:L.divIcon({className:'repm__pin'+(i===0?' is-on':''),html:'<span>'+(i+1)+'</span>',iconSize:[30,30],iconAnchor:[15,15]}),title:p[2]}).addTo(map);
