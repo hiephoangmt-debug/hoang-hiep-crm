@@ -2491,5 +2491,89 @@ HTML
 		),
 	);
 
+	/* ---------------- 12/12 06:30 – 7 khu tái định cư cao tốc nội thị Đà Nẵng – Chu Lai ---------------- */
+	$posts[] = array(
+		'slug'           => 'tai-dinh-cu-cao-toc-noi-thi-da-nang',
+		'title'          => 'Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai: 7 khu, 248,85 ha, 5.362 lô đất, vốn 7.112 tỷ đồng',
+		'excerpt'        => 'Đà Nẵng trình chủ trương đầu tư 7 khu tái định cư tại Điện Bàn Đông, Điện Bàn, Duy Nghĩa, Thăng Bình, Thăng An, Nam Phước – khoảng 248,85 ha, 5.362 lô đất ở, vốn ngân sách 7.112 tỷ đồng – phục vụ giải tỏa tuyến đường kết nối tốc độ cao trung tâm Đà Nẵng – Chu Lai.',
+		'keyword'        => 'tái định cư cao tốc nội thị',
+		'keywords_extra' => array( 'khu tái định cư Đà Nẵng Chu Lai', 'tuyến đường kết nối tốc độ cao Đà Nẵng Chu Lai', 'giải tỏa đường 129', 'đất nền Điện Bàn Đông' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-12 06:30',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'HĐND', 'Cao tốc nội thị', 'Tái định cư', 'Chu Lai' ),
+		'image'          => 'plugin:img/da-nang/duy-xuyen-flycam-song-thu-bon-cau-cua-dai-hoi-an.jpg',
+		'image_alt'      => 'Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai: vùng ven biển Duy Xuyên, Hội An nhìn từ trên cao (ảnh thật)',
+		'content'        => <<<HTML
+<p>Dự án <strong>tái định cư cao tốc nội thị</strong> Đà Nẵng – Chu Lai đã có quy mô cụ thể. Theo <a href="https://baodanang.vn/du-kien-dau-tu-hon-7-100-ty-dong-xay-dung-7-khu-tai-dinh-cu-phuc-vu-du-an-cao-toc-noi-thi-da-nang-chu-lai-3360271.html" target="_blank" rel="noopener">Báo Đà Nẵng</a> và <a href="https://thanhnien.vn/bao-gio-khoi-cong-tuyen-duong-ket-noi-toc-do-cao-o-da-nang-185261203173747256.htm" target="_blank" rel="noopener">Thanh Niên</a>, thành phố dự kiến đầu tư 7 khu tái định cư với tổng diện tích khoảng 248,85 ha, tạo khoảng 5.362 lô đất ở, tổng mức đầu tư khoảng 7.112 tỷ đồng từ ngân sách thành phố, thực hiện từ năm 2026 đến 2030.</p>
+<p>Chiều 2/12/2026, Ban Đô thị HĐND thành phố đã thẩm tra chủ trương đầu tư dự án để trình Kỳ họp thứ 7 (kỳ họp cuối năm, khai mạc ngày 8/12). Một số trang tin đưa tin HĐND đã thông qua chủ trương này ngày 10/12; Hiệp chưa đọc được toàn văn nghị quyết nên bài viết theo nội dung tờ trình đã được báo chí công bố.</p>
+<!--hh-featured-->
+<h2>Tái định cư cao tốc nội thị: 7 khu ở đâu, quy mô bao nhiêu?</h2>
+<table>
+<thead><tr><th>Hạng mục tái định cư cao tốc nội thị</th><th>Nội dung</th></tr></thead>
+<tbody>
+<tr><td>Tên dự án</td><td>Khu tái định cư phục vụ giải tỏa tuyến đường kết nối tốc độ cao từ trung tâm thành phố Đà Nẵng đến Chu Lai và các dự án lân cận</td></tr>
+<tr><td>Vị trí</td><td>Phường Điện Bàn Đông, Điện Bàn; các xã Duy Nghĩa, Thăng Bình, Thăng An, Nam Phước</td></tr>
+<tr><td>Số khu</td><td>7 khu tái định cư</td></tr>
+<tr><td>Diện tích</td><td>Khoảng 248,85 ha</td></tr>
+<tr><td>Số lô đất ở</td><td>Khoảng 5.362 lô</td></tr>
+<tr><td>Tổng mức đầu tư</td><td>Khoảng 7.112 tỷ đồng, vốn ngân sách thành phố</td></tr>
+<tr><td>Thời gian</td><td>2026 – 2030</td></tr>
+<tr><td>Giải phóng mặt bằng</td><td>Giao UBND các xã, phường trực tiếp thực hiện</td></tr>
+</tbody>
+</table>
+<p>Các khu tái định cư cao tốc nội thị trải dọc vùng Điện Bàn – Duy Xuyên – Thăng Bình – Quế Sơn cũ, tức đoạn giữa của tuyến, nơi đường mở mới qua phía tây sông Trường Giang. Vị trí từng lô, giá đất tái định cư và tiêu chuẩn được bố trí chưa được công bố.</p>
+<h2>Tuyến cần tái định cư cao tốc nội thị đi qua đâu?</h2>
+<p>Theo Thanh Niên, tuyến đường cần tái định cư cao tốc nội thị dài khoảng 87,6 km, đi qua 11 xã, phường, chia làm 2 đoạn:</p>
+<ul>
+<li><strong>Đoạn 1 (khoảng 46,9 km):</strong> bám đường Lê Văn Hiến hiện trạng đến nút giao Phạm Như Xương, sau đó mở mới theo quy hoạch giao thông Quảng Nam cũ, đi phía tây sông Trường Giang đến nút giao Bình Sa và đường ĐT619; khoảng 9,5 km trùng đường hiện hữu.</li>
+<li><strong>Đoạn 2 (khoảng 41,8 km):</strong> cơ bản đi theo đường ven biển 129 hiện trạng, nâng cấp, mở rộng thành đường cao tốc đô thị, có đường gom và dải cây xanh cách ly.</li>
+<li><strong>Quy mô:</strong> phân kỳ đầu tư, trước mắt làm tuyến chính 6 làn xe, mỗi bên 3 làn.</li>
+</ul>
+<!--hh-img:img/da-nang/duy-xuyen-flycam-song-thu-bon-cau-cua-dai-hoi-an.jpg|Vùng ven biển Duy Xuyên – Hội An, nơi tuyến và các khu tái định cư cao tốc nội thị đi qua (ảnh thật)-->
+<h2>Mốc tiến độ tái định cư cao tốc nội thị và khởi công tuyến</h2>
+<ul>
+<li><strong>Trước 25/3/2027:</strong> bàn giao mặt bằng đợt đầu (tổng cộng 4 đợt) cho nhà đầu tư thực hiện tuyến đường.</li>
+<li><strong>Trước 29/3/2027:</strong> khởi công tuyến đường – mốc lãnh đạo UBND thành phố yêu cầu không thay đổi.</li>
+<li><strong>Trước 30/6/2030:</strong> hoàn thành, đưa toàn bộ tuyến vào hoạt động.</li>
+<li><strong>Các khu tái định cư:</strong> Sở Tài chính và Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên hoàn thiện hồ sơ, đẩy nhanh thẩm định; chủ tịch UBND xã, phường lấy ý kiến, tạo đồng thuận của người dân.</li>
+</ul>
+<p>Ban Đô thị HĐND lưu ý các địa phương kiểm soát chặt quản lý đất đai và trật tự xây dựng dọc tuyến, tránh lập hồ sơ đất sai quy định hoặc xây dựng trái phép để trục lợi bồi thường, gây đội vốn. Đây là lưu ý đáng chú ý với người đang mua bán đất trong phạm vi tuyến và các khu tái định cư cao tốc nội thị.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Tái định cư cao tốc nội thị là bước bắt buộc trước khi tuyến khởi công. Việc có quy mô 5.362 lô và nguồn vốn ngân sách rõ ràng cho thấy thành phố đang chuẩn bị mặt bằng nghiêm túc cho mốc 29/3/2027. Với thị trường, tuyến 6 làn nối trung tâm Đà Nẵng xuống Chu Lai sẽ rút ngắn thời gian đi lại, có lợi cho cả căn hộ ven biển Ngũ Hành Sơn lẫn đất nền phía Nam.</p>
+<p>Ngược lại, người mua đất dọc vùng Điện Bàn, Duy Nghĩa, Thăng Bình, Nam Phước cần thận trọng hơn: thửa đất có thể nằm trong phạm vi thu hồi, hoặc trong chính 7 khu tái định cư cao tốc nội thị. Trước khi xuống tiền, nên xin thông tin quy hoạch tại UBND xã, phường; tránh mua đất chưa rõ pháp lý với kỳ vọng được bồi thường, vì thành phố đã yêu cầu kiểm soát hồ sơ đất phát sinh.</p>
+<p>Đọc thêm: <a href="/cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen/">hướng tuyến cao tốc nội thị Đà Nẵng – Chu Lai</a> và <a href="/mat-cat-cao-toc-noi-thi-da-nang-quy-dat-tod/">mặt cắt, quỹ đất dọc cao tốc nội thị</a>.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ Sun Group tại Ngũ Hành Sơn, gần đường Lê Văn Hiến là điểm đầu của tuyến; khi tuyến thông, cư dân đi Hội An, Tam Kỳ, Chu Lai nhanh hơn.</li>
+<li><a href="/du-an/khu-do-thi-1a-1b-dien-ngoc/">Khu đô thị 1A 1B Điện Ngọc</a> – thuộc phường Điện Bàn Đông, một trong các địa phương có khu tái định cư; hạ tầng kết nối được đầu tư đồng bộ hơn.</li>
+<li><a href="/du-an/nam-hoi-an-city/">Nam Hội An City</a> – vùng ven biển Duy Xuyên cũ, gần đoạn tuyến đi qua Duy Nghĩa.</li>
+<li><a href="/du-an/vinh-an-hoa-city/">Vịnh An Hòa City</a> – cạnh sân bay Chu Lai, điểm cuối tuyến; thời gian về trung tâm Đà Nẵng được rút ngắn khi tuyến hoàn thành.</li>
+</ul>
+<p class="src">Nguồn về tái định cư cao tốc nội thị: Báo Đà Nẵng ngày 2/12/2026 (Ban Đô thị HĐND thẩm tra chủ trương đầu tư) và Thanh Niên ngày 3/12/2026. Vị trí từng khu, số lô từng khu và giá đất tái định cư chưa được công bố chính thức.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Tái định cư cao tốc nội thị: 7 khu, 5.362 lô đất',
+			'desc'      => 'Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai: 7 khu ở Điện Bàn, Duy Nghĩa, Thăng Bình, Nam Phước; 248,85 ha, 5.362 lô, vốn 7.112 tỷ đồng.',
+			'points'    => array(
+				'Tái định cư cao tốc nội thị: 7 khu, khoảng 248,85 ha, 5.362 lô đất ở',
+				'Vị trí: Điện Bàn Đông, Điện Bàn, Duy Nghĩa, Thăng Bình, Thăng An, Nam Phước',
+				'Vốn ngân sách thành phố khoảng 7.112 tỷ đồng, thực hiện 2026 – 2030',
+				'Tuyến dài khoảng 87,6 km, khởi công trước 29/3/2027, hoàn thành trước 30/6/2030',
+			),
+			'faq'       => array(
+				array( 'Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai có bao nhiêu khu?', '7 khu tái định cư, tổng diện tích khoảng 248,85 ha, dự kiến khoảng 5.362 lô đất ở.' ),
+				array( 'Các khu tái định cư nằm ở đâu?', 'Tại phường Điện Bàn Đông, Điện Bàn và các xã Duy Nghĩa, Thăng Bình, Thăng An, Nam Phước.' ),
+				array( 'Vốn đầu tư bao nhiêu?', 'Khoảng 7.112 tỷ đồng từ ngân sách thành phố, thực hiện từ năm 2026 đến 2030.' ),
+				array( 'Khi nào tuyến cao tốc nội thị khởi công?', 'Thành phố yêu cầu khởi công trước ngày 29/3/2027 và hoàn thành trước ngày 30/6/2030.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/du-kien-dau-tu-hon-7-100-ty-dong-xay-dung-7-khu-tai-dinh-cu-phuc-vu-du-an-cao-toc-noi-thi-da-nang-chu-lai-3360271.html',
+			'https://thanhnien.vn/bao-gio-khoi-cong-tuyen-duong-ket-noi-toc-do-cao-o-da-nang-185261203173747256.htm',
+		),
+	);
+
 	return $posts;
 }
