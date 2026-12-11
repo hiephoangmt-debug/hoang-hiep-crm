@@ -510,5 +510,101 @@
  "✔ Đang mở bán · bàn giao dự kiến từ 30/3/2027": [
   "✔ On sale · handover expected from March 30, 2027",
   "✔ 분양 중 · 2027년 3월 30일부터 입주(인도) 예정"
+ ],
+ "Diện tích đất": [
+  "Land area",
+  "대지 면적"
+ ],
+ "7.167,5 m²": [
+  "7,167.5 m²",
+  "7,167.5 m²"
+ ],
+ "Tổng diện tích sàn": [
+  "Total floor area",
+  "총 연면적"
+ ],
+ "92.651,8 m²": [
+  "92,651.8 m²",
+  "92,651.8 m²"
+ ],
+ "Mật độ xây dựng": [
+  "Building density",
+  "건폐율"
+ ],
+ "44%": [
+  "44%",
+  "44%"
+ ],
+ "Quy mô": [
+  "Scale",
+  "규모"
+ ],
+ "941 căn hộ": [
+  "941 apartments",
+  "941세대"
+ ],
+ "30 tầng nổi": [
+  "30 floors above ground",
+  "지상 30층"
+ ],
+ "3 tầng hầm (khoảng 19.000 m²)": [
+  "3 basements (about 19,000 m²)",
+  "지하 3층 (약 19,000 m²)"
+ ],
+ "Chiều cao căn hộ": [
+  "Ceiling height",
+  "천장 높이"
+ ],
+ "3,25 m": [
+  "3.25 m",
+  "3.25 m"
+ ],
+ "Thang máy": [
+  "Elevators",
+  "엘리베이터"
+ ],
+ "14 thang tốc độ cao Mitsubishi / Otis / Fujitec": [
+  "14 high-speed Mitsubishi / Otis / Fujitec elevators",
+  "미쓰비시 / 오티스 / 후지텍 고속 엘리베이터 14대"
+ ],
+ "2 thang hàng": [
+  "2 service elevators",
+  "화물용 2대"
+ ],
+ "Kính – nhôm": [
+  "Glass – aluminium",
+  "유리 – 알루미늄"
+ ],
+ "Nhôm hệ E100": [
+  "E100 aluminium system",
+  "E100 알루미늄 시스템"
+ ],
+ "kính hộp Low-E dày 27,4 mm": [
+  "27.4 mm Low-E insulated glass",
+  "27.4mm 로이 복층유리"
+ ],
+ "Lan can ban công": [
+  "Balcony railing",
+  "발코니 난간"
+ ],
+ "Inox 304 và kính cường lực 17,5 mm": [
+  "304 stainless steel and 17.5 mm tempered glass",
+  "304 스테인리스와 17.5mm 강화유리"
+ ],
+ "cao tối thiểu 1,4 m": [
+  "at least 1.4 m high",
+  "최소 높이 1.4m"
+ ],
+ "Điện – nước": [
+  "Power – water",
+  "전기 – 수도"
+ ],
+ "Máy phát dự phòng 100% công suất": [
+  "100% backup generator capacity",
+  "100% 용량 비상 발전기"
+ ],
+ "hệ lọc nước tổng": [
+  "central water filtration",
+  "중앙 정수 시스템"
  ]
 }

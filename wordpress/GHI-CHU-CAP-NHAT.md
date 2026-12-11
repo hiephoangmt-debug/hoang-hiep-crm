@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.461**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.462**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.462 (giao diện 2.16.72)
+
+- Peninsula Đà Nẵng: thêm 7 layout căn hộ (1PN 45 – 48 m², 2PN 62 – 96 m², 3PN 106 m²; đã xoá mã căn), bảng thông số kỹ thuật, đơn vị thiết kế – tổng thầu, tiêu chuẩn bàn giao chi tiết, ngân hàng bảo lãnh, phí quản lý, giá thuê tham khảo.
+- Kho ảnh tư liệu Đà Nẵng: thêm ảnh trung tâm hành chính – sông Hàn và bãi biển Mỹ Khê.
 
 ## Có gì mới – 2.20.461 (giao diện 2.16.72)
 
