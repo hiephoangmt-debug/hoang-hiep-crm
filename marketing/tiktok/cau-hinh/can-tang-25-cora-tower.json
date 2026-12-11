@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Căn tầng đỉnh",
+  "CORA TOWER",
+  "có gì lạ?"
+ ],
+ "question": "Tầng 25 hai tòa A1, A2",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/gia-cora-tower-sun-neo-city.jpg",
+ "data_title": [
+  "Căn tầng 25",
+  "CORA TOWER"
+ ],
+ "rows": [
+  [
+   "48 căn",
+   "Tầng 25",
+   "24 căn mỗi tòa"
+  ],
+  [
+   "51,9 – 88,6",
+   "m² thông thủy",
+   "1PN đến 2PN+1"
+  ],
+  [
+   "87 – 88,6",
+   "m² căn 1PN lớn",
+   "Rộng hơn nhiều căn 2PN"
+  ],
+  [
+   "300 tr",
+   "Đặt cọc",
+   "CSBH 11/2026"
+  ],
+  [
+   "30/7/2027",
+   "Bàn giao",
+   "Dự kiến"
+  ]
+ ],
+ "note": "Nguồn: layout tầng 25 CĐT 11/2026 · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/gia-cora-tower-sun-neo-city.jpg",
+ "photo_caption": "Phối cảnh Cora Tower, Sun NeO City",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

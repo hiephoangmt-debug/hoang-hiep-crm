@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "CUỐI TUẦN · CASAMIA BALANCA",
+ "title": "THAM QUAN DỰ ÁN",
+ "sub": "Thứ Bảy, Chủ nhật 12 – 13/12",
+ "stats": [
+  [
+   "31,1 ha",
+   "khu đô thị"
+  ],
+  [
+   "2",
+   "phân khu biệt thự"
+  ],
+  [
+   "T12/2026",
+   "bàn giao thô"
+  ]
+ ],
+ "note": "Hẹn lịch trước qua Zalo · Ảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Cuối tuần này",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "đi xem tận nơi",
+     "script"
+    ]
+   ],
+   "dx": 140
+  }
+ ]
+}

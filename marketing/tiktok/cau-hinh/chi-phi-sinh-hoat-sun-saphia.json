@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Ở căn hộ biển",
+  "MỖI THÁNG",
+  "tốn bao nhiêu?"
+ ],
+ "question": "Sun Saphia Residence",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/ss-ngay.jpg",
+ "data_title": [
+  "Chi phí sinh hoạt",
+  "SUN SAPHIA"
+ ],
+ "rows": [
+  [
+   "1.901 đ",
+   "Điện bậc 1",
+   "100 kWh đầu, từ 1/11/2026"
+  ],
+  [
+   "~419 nghìn",
+   "Điện studio",
+   "200 kWh, chưa VAT"
+  ],
+  [
+   "~998 nghìn",
+   "Điện căn 2PN",
+   "400 kWh, chưa VAT"
+  ],
+  [
+   "4.550 đ",
+   "Nước bậc 1",
+   "1 – 10 m³, DAWACO"
+  ],
+  [
+   "Theo m²",
+   "Phí quản lý",
+   "Chờ BQL công bố"
+  ]
+ ],
+ "note": "Nguồn: Báo Chính phủ, Thanh Niên · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-hoanghon.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia Residence",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "HỎI NHANH · CASAMIA BALANCA",
+ "title": "HỎI ĐÁP NHANH",
+ "sub": "5 câu anh chị hay hỏi khi xem dự án",
+ "stats": [
+  [
+   "300 tr",
+   "đặt cọc"
+  ],
+  [
+   "70%",
+   "vay, HTLS 0% 24 tháng"
+  ],
+  [
+   "T12/2026",
+   "bàn giao thô"
+  ]
+ ],
+ "note": "Theo CSBH CĐT, áp dụng đến khi có CSBH thay thế · Ảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "5 câu hỏi nhanh",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CASAMIA BALANCA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "trả lời gọn",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}

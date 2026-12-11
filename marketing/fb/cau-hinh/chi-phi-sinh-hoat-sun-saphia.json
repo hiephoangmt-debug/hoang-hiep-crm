@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "SỐNG · SUN SAPHIA RESIDENCE",
+ "title": "CHI PHÍ SINH HOẠT",
+ "sub": "Điện, nước, phí quản lý mỗi tháng",
+ "stats": [
+  [
+   "1.901 đ",
+   "điện bậc 1 /kWh"
+  ],
+  [
+   "4.550 đ",
+   "nước bậc 1 /m³"
+  ],
+  [
+   "~419 k",
+   "điện studio 200 kWh"
+  ]
+ ],
+ "note": "Biểu giá điện từ 1/11/2026, nước DAWACO · Phối cảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Ở Sun Saphia",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "MỖI THÁNG",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "tốn bao nhiêu?",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}
