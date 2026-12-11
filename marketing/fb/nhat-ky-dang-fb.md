@@ -413,3 +413,8 @@
 | 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tham quan Casamia cuối tuần (3 slide) | id 463239871 |
 | 11/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Quốc lộ Đông Tây Đà Nẵng – HĐND thông qua 11.251 tỷ nâng cấp QL14B, QL14G, QL40B (+0 tin nhắc trong bài; thẻ -fb của web; 1 link ở bình luận) | id 463375540 /quoc-lo-dong-tay-da-nang-11251-ty/ |
 | CHỜ | Sun | 12/12 | (bài web 11/12 09:30) Căn tầng 22 S-Light Tower | can-tang-22-s-light-tower (200) |
+| 11/12/2026 | Hoàng Hiệp | 17:00 | VIDEO (anh Hiệp gửi, thay bài tổng hợp 17:00): Trung tâm tài chính quốc tế Đà Nẵng – vì sao không dồn hết về TP.HCM (3:31, dọc; không link) | id 463388631 |
+| 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 17:05 | Video TTTC Đà Nẵng | id 463388792 |
+| 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 17:15 | Video TTTC Đà Nẵng | id 463388814 |
+| 11/12/2026 | YouTube (brand Sun) | 17:20 | Video TTTC Đà Nẵng (video thường vì dài 3:31) | id 463388834 |
+| CHỜ | Hoàng Hiệp | 12/12 11:00 | Bài tổng hợp chiều 11/12 dời sang 11:00 ngày 12/12 (nhường chỗ video TTTC) | |
