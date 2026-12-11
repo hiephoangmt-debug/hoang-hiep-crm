@@ -2415,5 +2415,81 @@ HTML
 		),
 	);
 
+
+	/* ---------------- 11/12 14:00 – Chất vấn HĐND: 69 dự án chưa bàn giao hạ tầng (9/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'ban-giao-ha-tang-khu-do-thi-da-nang',
+		'title'          => 'Bàn giao hạ tầng khu đô thị Đà Nẵng: 69 dự án hoàn thành nhưng chưa bàn giao, năm 2027 công khai chủ đầu tư chây ì',
+		'excerpt'        => 'Phiên chất vấn HĐND TP Đà Nẵng ngày 9/12/2026: 69 dự án khu đô thị, khu dân cư cơ bản hoàn thành nhưng chưa bàn giao hạ tầng kỹ thuật. Năm 2027 thành phố ưu tiên bàn giao nhóm đã nghiệm thu và công khai chủ đầu tư chậm trễ.',
+		'keyword'        => 'bàn giao hạ tầng khu đô thị Đà Nẵng',
+		'keywords_extra' => array( 'khu đô thị chưa bàn giao hạ tầng', 'chất vấn HĐND Đà Nẵng', 'hạ tầng xã hội khu đô thị' ),
+		'project'        => 'kdt-sinh-thai-hoa-xuan',
+		'schedule'       => '2026-12-11 14:00',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'HĐND', 'Sở Xây dựng', 'Hạ tầng', 'Khu đô thị' ),
+		'image'          => 'plugin:img/da-nang/trung-tam-hanh-chinh-song-han-toan-canh-tren-cao.jpg',
+		'image_alt'      => 'Bàn giao hạ tầng khu đô thị Đà Nẵng – toàn cảnh trung tâm thành phố (ảnh minh hoạ)',
+		'content'        => <<<HTML
+<p>Câu chuyện <strong>bàn giao hạ tầng khu đô thị Đà Nẵng</strong> được đưa ra phiên chất vấn sáng 9/12/2026 tại Kỳ họp thứ 7 HĐND thành phố. Theo <a href="https://vnexpress.net/cham-ban-giao-ha-tang-un-tac-giao-thong-lam-nong-phien-chat-van-hdnd-da-nang-5154302.html">VnExpress</a> và <a href="https://baodanang.vn/da-nang-quyet-liet-xu-ly-cac-bat-cap-ve-ha-tang-va-giao-thong-do-thi-3361030.html">Báo Đà Nẵng</a>, Giám đốc Sở Xây dựng Lê Thành Hưng thừa nhận nhiều khu đô thị đã có người ở nhiều năm nhưng hạ tầng kỹ thuật vẫn chưa giao cho chính quyền quản lý.</p>
+<!--hh-featured-->
+<h2>Bàn giao hạ tầng khu đô thị Đà Nẵng: các con số chính</h2>
+<table>
+<thead><tr><th>Nhóm dự án</th><th>Tình trạng</th></tr></thead>
+<tbody>
+<tr><td>32 dự án khu đô thị, khu dân cư vốn ngoài ngân sách</td><td>Cơ bản hoàn thành, chưa bàn giao hạ tầng; 20 dự án đã kiểm tra nghiệm thu, 12 dự án chưa</td></tr>
+<tr><td>37 dự án khu dân cư, tái định cư vốn ngân sách</td><td>Thi công cơ bản hoàn thành, chưa bàn giao</td></tr>
+<tr><td>18 dự án</td><td>Mới bàn giao một phần hạ tầng</td></tr>
+<tr><td>118 dự án</td><td>Chưa có thông tin đầy đủ do chủ đầu tư chưa báo cáo (theo VnExpress)</td></tr>
+</tbody>
+</table>
+<p>Cộng hai nhóm đầu, việc bàn giao hạ tầng khu đô thị Đà Nẵng đang chậm ở 69 dự án hoàn thành nhưng chưa bàn giao hạ tầng kỹ thuật cho thành phố.</p>
+<h2>Chậm bàn giao hạ tầng khu đô thị Đà Nẵng: người dân gặp khó gì?</h2>
+<p>Đại biểu Nguyễn Đình Khánh Vân nêu các khu Nam Việt Á, Phước Lý, Bàu Mạc, Tân Cường Thành, Hòa Minh 5 ở phường Hòa Khánh: đường, chiếu sáng, vệ sinh môi trường không được duy tu thường xuyên, nhất là mùa mưa bão. Trường học, bệnh viện, công viên chậm so với cam kết của chủ đầu tư. Đại biểu Vũ Quang Hùng dẫn trường hợp khu đô thị Hòa Xuân dân cư đông nhưng phụ huynh vẫn phải đưa con đi học xa.</p>
+<!--hh-img:img/da-nang/trung-tam-hanh-chinh-song-han-toan-canh-tren-cao.jpg|Bàn giao hạ tầng khu đô thị Đà Nẵng là nội dung nóng tại kỳ họp HĐND thành phố tháng 12/2026 (ảnh minh hoạ)-->
+<h2>Lộ trình xử lý bàn giao hạ tầng khu đô thị Đà Nẵng</h2>
+<ul>
+<li><strong>Năm 2027:</strong> ưu tiên bàn giao 20 dự án ngoài ngân sách đã nghiệm thu và 37 công trình vốn ngân sách đã quyết toán; công khai danh sách chủ đầu tư chậm trễ, kéo dài việc bàn giao.</li>
+<li><strong>2027 – 2030:</strong> tháo gỡ đất đai, bồi thường, giải phóng mặt bằng, nghĩa vụ tài chính; xây dựng cơ sở dữ liệu số dùng chung.</li>
+<li><strong>Chủ đầu tư giải thể, phá sản:</strong> Sở Tài chính, Sở Xây dựng phối hợp xã, phường lập phương án duy tu tạm thời bằng ngân sách thành phố.</li>
+<li><strong>Chế tài:</strong> xử phạt hành chính, chấm dứt hoạt động dự án theo Luật Đầu tư 2025, thu hồi đất nếu quá thời hạn gia hạn 24 tháng theo Luật Đất đai 2024.</li>
+</ul>
+<p>Để đẩy nhanh bàn giao hạ tầng khu đô thị Đà Nẵng, Sở Xây dựng đang tham mưu quy định để xã, phường tiếp nhận và quản lý hạ tầng theo thẩm quyền. Thành phố dự kiến đầu tư 9 công viên trọng điểm với kinh phí 1.860 tỷ đồng, trước mắt bố trí vốn cho công viên An Hải.</p>
+<h2>Ngoài bàn giao hạ tầng khu đô thị Đà Nẵng: ùn tắc giao thông</h2>
+<p>Thành phố có 41 điểm ùn tắc hoặc có nguy cơ ùn tắc; bãi đỗ xe mới đạt khoảng 23% quy hoạch đến năm 2030. Quý I/2027, Sở chọn 3 – 4 hành lang (Lê Duẩn, Nguyễn Văn Linh, Điện Biên Phủ, Trường Chinh) để đo đếm, phấn đấu giảm ít nhất 10% thời gian đi lại; đến năm 2030 có ít nhất 5 bãi đỗ xe và giảm 50% số điểm ùn tắc. Xem thêm <a href="/quoc-lo-dong-tay-da-nang-11251-ty/">quốc lộ Đông Tây Đà Nẵng</a> được thông qua cùng kỳ họp.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Với người mua, việc bàn giao hạ tầng khu đô thị Đà Nẵng quyết định chất lượng sống hằng ngày: đường có được duy tu, đèn có sáng, trường học có kịp xây. Khu đô thị đã bàn giao cho phường thường được quản lý đều đặn hơn, giá nhà đất cũng ổn định hơn.</p>
+<p>Khi chọn đất nền hay nhà phố trong khu đô thị, anh chị nên hỏi rõ hạ tầng đã nghiệm thu và bàn giao chưa, trường học, công viên theo quy hoạch đã khởi công chưa. Danh sách chủ đầu tư chậm bàn giao hạ tầng khu đô thị Đà Nẵng được công khai năm 2027 sẽ là thông tin tham khảo hữu ích trước khi xuống tiền.</p>
+<p>Đọc thêm: <a href="/truong-tieu-hoc-cong-lap-hoa-xuan/">trường tiểu học công lập Hòa Xuân</a> và <a href="/gia-dat-nam-viet-a-da-nang-10-2026/">giá đất Nam Việt Á</a>.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/kdt-sinh-thai-hoa-xuan/">Khu đô thị sinh thái Hòa Xuân</a> – khu được đại biểu nêu về thiếu trường học khi bàn giao hạ tầng khu đô thị Đà Nẵng còn chậm; tiến độ hạ tầng xã hội ảnh hưởng trực tiếp đến người ở.</li>
+<li><a href="/du-an/khu-do-thi-nam-viet-a/">Khu đô thị Nam Việt Á</a> – nằm trong nhóm khu dân cư ở lâu năm nhưng hạ tầng chưa bàn giao cho phường.</li>
+<li><a href="/du-an/cora-tower/">Cora Tower</a> và <a href="/du-an/spana-tower/">Spana Tower</a> – căn hộ Sun Group tại Hòa Xuân, hưởng lợi khi trường học, công viên khu vực được đầu tư đúng cam kết.</li>
+</ul>
+<p class="src">Nguồn về bàn giao hạ tầng khu đô thị Đà Nẵng: VnExpress và Báo Đà Nẵng ngày 9/12/2026 (phiên chất vấn Kỳ họp thứ 7 HĐND TP Đà Nẵng). Mức phạt cụ thể các nguồn ghi khác nhau nên Hiệp chưa đưa vào bài.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Bàn giao hạ tầng khu đô thị Đà Nẵng: 69 dự án chậm',
+			'desc'      => 'Bàn giao hạ tầng khu đô thị Đà Nẵng: 69 dự án hoàn thành nhưng chưa bàn giao; năm 2027 ưu tiên nhóm đã nghiệm thu, công khai chủ đầu tư chây ì.',
+			'points'    => array(
+				'Bàn giao hạ tầng khu đô thị Đà Nẵng: 32 dự án ngoài ngân sách và 37 dự án vốn ngân sách chưa bàn giao',
+				'Khu Nam Việt Á, Phước Lý, Bàu Mạc, Hòa Xuân được nêu tại phiên chất vấn 9/12/2026',
+				'Năm 2027: ưu tiên bàn giao nhóm đã nghiệm thu, công khai chủ đầu tư chậm trễ',
+				'Chế tài: xử phạt, chấm dứt dự án, thu hồi đất quá 24 tháng gia hạn',
+			),
+			'faq'       => array(
+				array( 'Đà Nẵng có bao nhiêu dự án chưa bàn giao hạ tầng?', 'Theo Sở Xây dựng, 69 dự án (32 vốn ngoài ngân sách, 37 vốn ngân sách) cơ bản hoàn thành nhưng chưa bàn giao hạ tầng kỹ thuật.' ),
+				array( 'Khi nào các dự án được bàn giao?', 'Năm 2027 thành phố ưu tiên bàn giao 20 dự án đã nghiệm thu và 37 công trình vốn ngân sách đã quyết toán.' ),
+				array( 'Chủ đầu tư chậm bàn giao bị xử lý thế nào?', 'Bị công khai danh sách, xử phạt hành chính; có thể chấm dứt dự án hoặc thu hồi đất nếu quá thời hạn gia hạn.' ),
+				array( 'Người mua nên kiểm tra gì?', 'Hỏi rõ hạ tầng đã nghiệm thu, bàn giao chưa; trường học, công viên theo quy hoạch đã khởi công chưa.' ),
+			),
+		),
+		'sources'        => array(
+			'https://vnexpress.net/cham-ban-giao-ha-tang-un-tac-giao-thong-lam-nong-phien-chat-van-hdnd-da-nang-5154302.html',
+			'https://baodanang.vn/da-nang-quyet-liet-xu-ly-cac-bat-cap-ve-ha-tang-va-giao-thong-do-thi-3361030.html',
+		),
+	);
+
 	return $posts;
 }
