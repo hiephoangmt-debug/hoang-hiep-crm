@@ -395,7 +395,19 @@
 | 10/12/2026 | Casamia | 19:30 | Tiến độ Casamia – mốc bàn giao theo CSBH (thô T12/2026, NT T3/T6 2027) – thẻ (flycam) + 3 ảnh (xe điện, nhà vườn phố đêm, toàn cảnh) | id 461689463 |
 | 10/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tiến độ Casamia | id 461689483 |
 | 10/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiến độ Casamia (3 slide) | id 461689502 |
-| CHỜ | Sun | 11/12 | (bài web 09–10/12) Chỗ đỗ ô tô (đã làm tin phụ 10/12), Mùa mưa bão, Đón giao thừa, Sun Saphia đi Huế, Siêu thị gần, Chi phí sinh hoạt; Lễ hội Quán Thế Âm (08/12); Căn tầng 25 Cora Tower | mua-mua-bao-o-sun-saphia-residence, don-giao-thua-gan-sun-saphia-residence, sun-saphia-residence-di-hue, sieu-thi-gan-sun-saphia-residence, chi-phi-sinh-hoat-o-sun-saphia-residence, le-hoi-quan-the-am-gan-sun-saphia-residence, can-tang-25-cora-tower |
+| CHỜ | Sun | 11/12 | (bài web 09–10/12) Chỗ đỗ ô tô (đã làm tin phụ 10/12), Mùa mưa bão, Đón giao thừa, Sun Saphia đi Huế, (Siêu thị gần, Chi phí sinh hoạt: ĐÃ DÙNG 11/12); (Lễ hội Quán Thế Âm: BỎ QUA quá 3 ngày) Lễ hội Quán Thế Âm (08/12); Căn tầng 25 Cora Tower | mua-mua-bao-o-sun-saphia-residence, don-giao-thua-gan-sun-saphia-residence, sun-saphia-residence-di-hue, sieu-thi-gan-sun-saphia-residence, chi-phi-sinh-hoat-o-sun-saphia-residence, le-hoi-quan-the-am-gan-sun-saphia-residence, can-tang-25-cora-tower |
 | 10/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Người nước ngoài mua căn hộ The Filmore – hạn mức 30%/tòa, 50 năm, Luật Nhà ở 2023 (+0 tin nhắc trong bài; thẻ nền xanh tự làm, nền hồ bơi rooftop) | /nguoi-nuoc-ngoai-mua-can-ho-the-filmore/ | id 461828725 |
 | CHỜ | Sun | 11/12 | (bài web 10/12 09:30, dự án Sun Group Đà Nẵng Downtown) Penthouse tháp Aurora Đà Nẵng Downtown | penthouse-thap-aurora-da-nang-downtown (200) |
 | 10/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Căn hộ ven biển Võ Nguyên Giáp – so sánh 7 dự án theo pháp lý và giá từ (bỏ phần cam kết thuê/giá thuê; +0 tin nhắc trong bài; thẻ -fb của web; không link) | /can-ho-ven-bien-vo-nguyen-giap/ | id 462108740 |
+| 11/12/2026 | Sun | 09:00 | Chi phí sinh hoạt Sun Saphia (điện từ 1/11/2026, nước DAWACO, phí QL chờ công bố; có ghi chú đất TMDV) – thẻ nền xanh; bình luận kèm siêu thị gần | id 463239625 /chi-phi-sinh-hoat-o-sun-saphia-residence/ /sieu-thi-gan-sun-saphia-residence/ |
+| 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Chi phí sinh hoạt Sun Saphia | id 463239638 |
+| 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Chi phí sinh hoạt Sun Saphia (3 slide) | id 463239662 |
+| 11/12/2026 | Casamia | 09:30 | Hỏi đáp nhanh 5 câu (vị trí, loại căn, cọc, vay, bàn giao) – thẻ + 3 ảnh (phòng khách sum họp, góc đọc sách, biệt thự hồ bơi ven sông) | id 463239689 /du-an/casamia-balanca-hoi-an/ |
+| 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Hỏi đáp nhanh Casamia | id 463239702 |
+| 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Hỏi đáp nhanh Casamia (3 slide) | id 463239732 |
+| 11/12/2026 | Sun | 19:00 | Căn tầng 25 Cora Tower (48 căn, 51,9–88,6 m², cọc 300 tr, bàn giao dự kiến 30/7/2027) – thẻ nền xanh; bình luận kèm penthouse Spana/Cora/S-Light | id 463239751 /can-tang-25-cora-tower/ |
+| 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Căn tầng 25 Cora | id 463239775 |
+| 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Căn tầng 25 Cora (3 slide) | id 463239801 |
+| 11/12/2026 | Casamia | 19:30 | Tham quan cuối tuần 12–13/12 – thẻ (hoàng hôn sông Cổ Cò) + 3 ảnh (nhà vườn ven sông, tập thể dục ven hồ, pickleball) | id 463239821 /du-an/casamia-balanca-hoi-an/ |
+| 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tham quan Casamia cuối tuần | id 463239835 |
+| 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tham quan Casamia cuối tuần (3 slide) | id 463239871 |
