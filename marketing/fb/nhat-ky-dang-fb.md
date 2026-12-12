@@ -423,3 +423,4 @@
 | 12/12/2026 | Sun | 19:00 | Đón giao thừa gần Sun Saphia (464687500, có ghi chú pháp lý TMDV) – Threads 19:05 (464687520), TikTok 19:15 (464687546) | /don-giao-thua-gan-sun-saphia-residence/ + Thêm /sun-saphia-residence-va-dau-tu-cong-2027/ |
 | 12/12/2026 | Casamia | 19:30 | Rừng dừa 3,6 ha (464708922) – Threads 19:35 (464710078), TikTok 19:45 (464710172) | /du-an/casamia-balanca-hoi-an/ (bài rừng dừa web còn 404 lúc 07:13) |
 | BỎ QUA | Sun | 12/12 | Mùa mưa bão Sun Saphia; Sun Saphia đi Huế (quá 3 ngày) | |
+| 12/12/2026 | Hoàng Hiệp | 09:25 | VIDEO Ga đường sắt tốc độ cao Đà Nẵng (bản dọc v6, id 464755734) – Threads 09:27 (464755944), TikTok 09:30 (464756016), YouTube 09:33 bản NGANG v6 (464756209, có chương mục) | HH hôm nay: video + tổng hợp 11:00 = đủ 2 bài, BỎ 17:00 |
