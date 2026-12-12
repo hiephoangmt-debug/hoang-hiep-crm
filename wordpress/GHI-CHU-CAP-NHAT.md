@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.463**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.464**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.464 (giao diện 2.16.72)
+
+- Casamia Balanca: đưa rừng dừa Bảy Mẫu, vịnh Cửa Đại – sông Cổ Cò, sân bay Đà Nẵng – Chu Lai và hành lang du lịch ven biển lên 4 ô kết nối đầu tiên của mục Vị trí.
 
 ## Có gì mới – 2.20.463 (giao diện 2.16.72)
 

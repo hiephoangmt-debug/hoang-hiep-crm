@@ -13,7 +13,7 @@ function hh_casamia_balanca_1226_meta() {
 	return array(
 		'hh_p_highlights'   => "Khu đô thị sinh thái 31,1 ha tại Cẩm Thanh, Hội An – bên sông Cổ Cò, phía Đông Nam là vịnh Cửa Đại\n8 ha cây xanh – mặt nước, trong đó 3,6 ha rừng dừa nước tự nhiên được giữ nguyên, bảo tồn trong quy hoạch\nLiền kề rừng dừa Bảy Mẫu (gần 100 ha) – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An\nCẩm Thanh: làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20)\n5 công viên chủ đề: Wellness, Sport Park, Grand Central Park, Floral Park, Nipa Park\nClubhouse (fitness & pool), sân pickleball, bể bơi tiêu chuẩn Olympic, hồ vô cực\nKhách sạn 5*, sky bar, trung tâm hội nghị, bể bơi vô cực ven sông\nBiệt thự ven kênh có hồ bơi riêng, bến thuyền trước nhà\nTrục ven biển Võ Chí Công – hướng sân bay Đà Nẵng và sân bay Chu Lai\nĐã cấp sổ hồng (giấy chứng nhận) cho các lô đất ở – tháng 8/2026",
 		'hh_p_amenities_in' => "Clubhouse: fitness & pool cho cư dân\nCông viên Wellness: vườn yoga, đường dạo sinh thái\nSport Park: sân bóng rổ, hệ thống sân Pickleball\nGrand Central Park: quảng trường, hồ vô cực, trạm đọc, co-working space, coffee & bistro, gym & fitness, zone game\nBể bơi tiêu chuẩn Olympic, khu vui chơi trẻ em, khu gym ngoài trời\nFloral Park: công viên hoa giấy\nNipa Park: đường dạo rừng dừa nước, cầu cảng, lầu vọng cảnh, tiểu cảnh check-in\n3,6 ha rừng dừa nước tự nhiên được bảo tồn\nCổng chào hoa giấy\nTrung tâm thương mại\nTrường mầm non quốc tế\nBungalow ven sông\nBể bơi vô cực\nKhách sạn 5*\nSky bar\nTrung tâm hội nghị\nBến du thuyền",
-		'hh_p_connections'  => "Rừng dừa Bảy Mẫu | Liền kề dự án – gần 100 ha, vùng đệm Khu dự trữ sinh quyển Cù Lao Chàm – Hội An\nSông Cổ Cò – vịnh Cửa Đại | Phía Đông Nam dự án: bến thuyền, cầu cảng, ra biển Cửa Đại, An Bàng\nPhố cổ Hội An | Di sản văn hóa thế giới UNESCO\nĐường ven biển Võ Chí Công | Trục chính nối Đà Nẵng – Hội An – Tam Kỳ – Chu Lai\nSân bay quốc tế Đà Nẵng | Theo trục ven biển Võ Chí Công – Trường Sa về phía Bắc\nSân bay Chu Lai | Theo trục Võ Chí Công về phía Nam\nHành lang du lịch ven biển | Đà Nẵng – Hội An – Hoiana (Duy Xuyên) – Vinpearl Nam Hội An (Thăng Bình) – biển Tam Thanh (Tam Kỳ)\nCổng chào hoa giấy | Lối vào chính từ đường Võ Chí Công",
+		'hh_p_connections'  => "Rừng dừa Bảy Mẫu | Liền kề dự án – gần 100 ha, vùng đệm Khu dự trữ sinh quyển Cù Lao Chàm – Hội An\nVịnh Cửa Đại – sông Cổ Cò | Phía Đông Nam dự án: bến thuyền, cầu cảng, ra biển Cửa Đại, An Bàng\nSân bay Đà Nẵng – sân bay Chu Lai | Hai đầu trục ven biển Võ Chí Công – Trường Sa, nối Đà Nẵng – Hội An – Tam Kỳ – Chu Lai\nHành lang du lịch ven biển | Mỹ Khê – Ngũ Hành Sơn – phố cổ Hội An – Hoiana (Duy Xuyên) – Vinpearl Nam Hội An (Thăng Bình) – biển Tam Thanh (Tam Kỳ)\nPhố cổ Hội An | Di sản văn hóa thế giới UNESCO\nCổng chào hoa giấy | Lối vào chính từ đường Võ Chí Công",
 	);
 }
 
@@ -58,7 +58,7 @@ add_filter(
 );
 
 function hh_casamia_balanca_1226_apply() {
-	if ( get_option( 'hh_casamia_balanca_1226' ) ) {
+	if ( get_option( 'hh_casamia_balanca_1226b' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'casamia-balanca-hoi-an', OBJECT, 'du-an' );
@@ -77,7 +77,7 @@ function hh_casamia_balanca_1226_apply() {
 			)
 		);
 	}
-	update_option( 'hh_casamia_balanca_1226', 1, false );
+	update_option( 'hh_casamia_balanca_1226b', 1, false );
 	do_action( 'litespeed_purge_all' );
 }
 add_action( 'init', 'hh_casamia_balanca_1226_apply', 99 );
