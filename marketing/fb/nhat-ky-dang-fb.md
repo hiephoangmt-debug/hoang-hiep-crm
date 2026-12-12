@@ -417,10 +417,12 @@
 | 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 11:12 | Video TTTC Đà Nẵng | id 463389777 |
 | 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 11:15 | Video TTTC Đà Nẵng | id 463389800 |
 | 11/12/2026 | YouTube (brand Sun) | 11:18 | Video TTTC Đà Nẵng (video thường vì dài 3:31) | id 463389833 |
-| CHỜ | Hoàng Hiệp | 12/12 11:00 | Bài tổng hợp chiều 11/12 dời sang 11:00 ngày 12/12 (nhường chỗ video TTTC) | |
+| ĐÃ DÙNG 12/12 11:00 | Hoàng Hiệp | | Bài tổng hợp chiều 11/12 dời sang 11:00 ngày 12/12 | |
 | 12/12/2026 | Sun | 09:00 | Căn tầng 22 S-Light Tower (id 464687203) – Threads 09:05 (464687332), TikTok 09:15 (464687363) | /can-tang-22-s-light-tower/ + Thêm /shop-khoi-de-cora-tower/ |
 | 12/12/2026 | Casamia | 09:30 | Biệt thự compound Hội An (464687407) – Threads 09:35 (464687430), TikTok 09:45 (464687466) | /biet-thu-compound-hoi-an-casamia-balanca/ |
 | 12/12/2026 | Sun | 19:00 | Đón giao thừa gần Sun Saphia (464687500, có ghi chú pháp lý TMDV) – Threads 19:05 (464687520), TikTok 19:15 (464687546) | /don-giao-thua-gan-sun-saphia-residence/ + Thêm /sun-saphia-residence-va-dau-tu-cong-2027/ |
 | 12/12/2026 | Casamia | 19:30 | Rừng dừa 3,6 ha (464708922) – Threads 19:35 (464710078), TikTok 19:45 (464710172) | /du-an/casamia-balanca-hoi-an/ (bài rừng dừa web còn 404 lúc 07:13) |
 | BỎ QUA | Sun | 12/12 | Mùa mưa bão Sun Saphia; Sun Saphia đi Huế (quá 3 ngày) | |
 | 12/12/2026 | Hoàng Hiệp | 09:25 | VIDEO Ga đường sắt tốc độ cao Đà Nẵng (bản dọc v6, id 464755734) – Threads 09:27 (464755944), TikTok 09:30 (464756016), YouTube 09:33 bản NGANG v6 (464756209, có chương mục) | HH hôm nay: video + tổng hợp 11:00 = đủ 2 bài, BỎ 17:00 |
+| 12/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai, 7 khu 5.362 lô (+1 tin nhắc trong bài: bàn giao hạ tầng 69 khu đô thị) – id 464807084 | /tai-dinh-cu-cao-toc-noi-thi-da-nang/ ban-giao-ha-tang-khu-do-thi-da-nang |
+| CHỜ | Sun | sau | shophouse-khoi-de-capital-square (web 12/12 09:30) – xem có thuộc trang Sun không | |
