@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "SỐNG · SUN SAPHIA RESIDENCE",
+ "title": "ĐÓN GIAO THỪA",
+ "sub": "Lễ hội Chào năm mới Đà Nẵng 2027",
+ "stats": [
+  [
+   "5 ngày",
+   "lễ hội 30/12 – 3/1"
+  ],
+  [
+   "23 giờ",
+   "thuyền hoa sông Hàn"
+  ],
+  [
+   "15 – 20'",
+   "từ dự án ra cầu Rồng"
+  ]
+ ],
+ "note": "Theo kế hoạch lễ hội, VietnamPlus · Phối cảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Giao thừa này",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐI ĐÂU?",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "gần Sun Saphia",
+     "script"
+    ]
+   ],
+   "dx": 150
+  }
+ ]
+}

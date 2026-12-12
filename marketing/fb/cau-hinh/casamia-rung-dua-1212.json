@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "MẢNG XANH · CASAMIA BALANCA",
+ "title": "RỪNG DỪA",
+ "sub": "Lõi xanh giữ nguyên trong quy hoạch",
+ "stats": [
+  [
+   "3,6 ha",
+   "rừng dừa bảo tồn"
+  ],
+  [
+   "8 ha",
+   "cây xanh, mặt nước"
+  ],
+  [
+   "~100 ha",
+   "rừng dừa Bảy Mẫu"
+  ]
+ ],
+ "note": "Theo thông số chủ đầu tư, Báo Người Lao Động · Ảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Giữa khu biệt thự",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "3,6 HA RỪNG DỪA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "giữ nguyên",
+     "script"
+    ]
+   ],
+   "dx": 160
+  }
+ ]
+}

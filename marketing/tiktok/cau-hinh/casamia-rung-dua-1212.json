@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Biệt thự Hội An",
+  "3,6 HA RỪNG DỪA",
+  "giữ nguyên?"
+ ],
+ "question": "Casamia Balanca",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-biet-thu-ven-kenh.jpg",
+ "data_title": [
+  "Rừng dừa",
+  "CASAMIA BALANCA"
+ ],
+ "rows": [
+  [
+   "3,6 ha",
+   "Rừng dừa",
+   "Bảo tồn trong quy hoạch"
+  ],
+  [
+   "8 ha",
+   "Cây xanh, mặt nước",
+   "Theo thông số CĐT"
+  ],
+  [
+   "~100 ha",
+   "Rừng dừa Bảy Mẫu",
+   "Liền kề dự án"
+  ],
+  [
+   "31,1 ha",
+   "Toàn khu",
+   "Cẩm Thanh, Hội An"
+  ]
+ ],
+ "note": "Nguồn: CĐT, Báo Người Lao Động · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-thien-bai-co.jpg",
+ "photo_caption": "Ảnh dự án Casamia Balanca",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "31,1 ha mà",
+  "CHỈ 363 CĂN",
+  "có gì lạ?"
+ ],
+ "question": "Biệt thự compound Hội An",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-dap-xe-noi-khu.jpg",
+ "data_title": [
+  "Compound",
+  "CASAMIA BALANCA"
+ ],
+ "rows": [
+  [
+   "31,1 ha",
+   "Toàn khu",
+   "Cẩm Thanh, Hội An"
+  ],
+  [
+   "363",
+   "Sản phẩm",
+   "Biệt thự và shophouse"
+  ],
+  [
+   "~12",
+   "Mỗi ha",
+   "Còn lại đường, kênh, công viên"
+  ],
+  [
+   "3",
+   "Phân khu",
+   "La Suna Park, La Palma, La Riva"
+  ],
+  [
+   "Sổ hồng",
+   "Pháp lý",
+   "Đất ở đô thị từng lô"
+  ]
+ ],
+ "note": "Nguồn: thông tin CĐT · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-phong-khach-gia-dinh.jpg",
+ "photo_caption": "Ảnh dự án Casamia Balanca",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
