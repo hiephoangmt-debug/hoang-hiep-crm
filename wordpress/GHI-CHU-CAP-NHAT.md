@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.464**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.465**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.465 (giao diện 2.16.72)
+
+- Casamia Balanca: số liệu chuẩn theo Quyết định 553/QĐ-UBND (quy hoạch 1/500) và Q&A chủ đầu tư – khoảng 9 ha cây xanh – mặt nước (29%), đất dừa nước 3,72 ha, mật độ gộp 23,1%, bảng cơ cấu sử dụng đất; 363 sản phẩm 5 dòng (Park Home, The Boutique, Park Villa, Forestside Villa, Waterside Villa); 5 công viên Hill, Sport, Grand Central, Floral, Nipa; tiến độ Clubhouse, hội nghị, khách sạn.
+- Biểu đồ cơ cấu sử dụng đất 2017 – 2019 cho bài phân tích quy hoạch 1/500; sơ đồ hành lang ven biển cập nhật số liệu.
 
 ## Có gì mới – 2.20.464 (giao diện 2.16.72)
 

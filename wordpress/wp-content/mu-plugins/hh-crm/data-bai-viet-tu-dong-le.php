@@ -4872,54 +4872,56 @@ HTML
 		'sources'  => array( 'https://noburesidencesdanang.vn/' ),
 	);
 
-	/* ---------------- 12/12 08:00 – Rừng dừa Casamia Balanca: 3,6 ha bảo tồn, 8 ha cây xanh – mặt nước (thông số CĐT) ---------------- */
+	/* ---------------- 12/12 19:30 – Rừng dừa Casamia Balanca: 3,72 ha đất dừa nước, ~9 ha cây xanh – mặt nước (QĐ 553/QĐ-UBND, Q&A CĐT) ---------------- */
 	$posts[] = array(
-		'slug'     => 'rung-dua-casamia-balanca-3-6-ha',
-		'title'    => 'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được bảo tồn, 8 ha cây xanh – mặt nước sát rừng dừa Bảy Mẫu',
-		'excerpt'  => 'Theo thông số chủ đầu tư, Casamia Balanca giữ nguyên 3,6 ha rừng dừa nước tự nhiên và dành 8 ha cho cây xanh – mặt nước, nằm liền kề rừng dừa Bảy Mẫu gần 100 ha tại Cẩm Thanh, Hội An.',
+		'slug'     => 'rung-dua-casamia-balanca',
+		'title'    => 'Rừng dừa Casamia Balanca: 3,72 ha đất dừa nước được bảo tồn, khoảng 9 ha cây xanh – mặt nước theo quy hoạch 1/500',
+		'excerpt'  => 'Theo quy hoạch 1/500 (Quyết định 553/QĐ-UBND), Casamia Balanca có 37.193,47 m² đất dừa nước được bảo tồn toàn bộ và khoảng 9 ha cây xanh – mặt nước (gần 29% diện tích), liền kề rừng dừa Bảy Mẫu gần 100 ha.',
 		'keyword'  => 'rừng dừa Casamia Balanca',
-		'keywords_extra' => array( 'Casamia Balanca 8 ha cây xanh', 'rừng dừa Bảy Mẫu', 'biệt thự sinh thái Hội An' ),
+		'keywords_extra' => array( 'Casamia Balanca cây xanh mặt nước', 'rừng dừa Bảy Mẫu', 'biệt thự sinh thái Hội An' ),
 		'project'  => 'casamia-balanca-hoi-an',
-		'schedule' => '2026-12-12 08:00',
+		'schedule' => '2026-12-12 21:30',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Casamia Balanca', 'Rừng dừa Bảy Mẫu', 'Cẩm Thanh', 'Biệt thự Hội An' ),
 		'image'    => 'plugin:img/casamia-balanca/casamia-balanca-flycam-toan-canh-thi-cong.jpg',
 		'image_alt' => 'Rừng dừa Casamia Balanca – flycam thực tế khu đô thị bên sông, nhìn ra vịnh Cửa Đại',
 		'content'  => <<<HTML
-<p><strong>Rừng dừa Casamia Balanca</strong> là điểm khác biệt lớn nhất của khu đô thị sinh thái 31,1 ha tại Cẩm Thanh, Hội An. Theo thông số chủ đầu tư Đạt Phương, dự án giữ nguyên <strong>3,6 ha rừng dừa nước tự nhiên</strong> trong quy hoạch và dành tổng cộng <strong>8 ha cho cây xanh – mặt nước</strong>. Ranh dự án nằm liền kề rừng dừa Bảy Mẫu – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.</p>
-<p>Đây là hai con số Hiệp dùng thống nhất khi tư vấn: 8 ha cây xanh – mặt nước và 3,6 ha rừng dừa bảo tồn. Khách nhớ được hai con số này sẽ hình dung đúng quy mô mảng xanh, thay vì các tỷ lệ phần trăm mỗi nơi ghi một kiểu.</p>
+<p><strong>Rừng dừa Casamia Balanca</strong> là điểm khác biệt lớn nhất của khu đô thị sinh thái 31,1 ha tại Cẩm Thanh, Hội An. Theo quy hoạch chi tiết 1/500 (Quyết định 553/QĐ-UBND ngày 04/3/2019), dự án có <strong>37.193,47 m² đất dừa nước (khoảng 3,72 ha)</strong> – quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng – và tổng cộng <strong>khoảng 9 ha cây xanh – mặt nước</strong>, gần 29% diện tích. Ranh dự án nằm liền kề rừng dừa Bảy Mẫu – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.</p>
+<p>Hiệp lấy số liệu theo văn bản quy hoạch và bộ Q&amp;A của chủ đầu tư (4/2026), không dùng số làm tròn trên tài liệu quảng cáo: khoảng 9 ha cây xanh – mặt nước và 3,72 ha đất dừa nước.</p>
 <!--hh-featured-->
 <h2>Rừng dừa Casamia Balanca: các thông số chính</h2>
 <table>
 <thead><tr><th>Hạng mục</th><th>Thông số</th></tr></thead>
 <tbody>
-<tr><td>Quy mô dự án</td><td>31,1 ha – Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ)</td></tr>
-<tr><td>Cây xanh – mặt nước</td><td>8 ha (theo thông số chủ đầu tư)</td></tr>
-<tr><td>Rừng dừa Casamia Balanca được bảo tồn</td><td>3,6 ha, giữ nguyên trong quy hoạch</td></tr>
+<tr><td>Quy mô dự án</td><td>311.073,73 m² (31,1 ha) – Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ)</td></tr>
+<tr><td>Đất cây xanh</td><td>47.935,89 m² (15,4%)</td></tr>
+<tr><td>Mặt nước</td><td>42.272,33 m² (13,6%)</td></tr>
+<tr><td>Cây xanh – mặt nước (Q&amp;A chủ đầu tư)</td><td>90.613,8 m² (~29,1%)</td></tr>
+<tr><td>Rừng dừa Casamia Balanca (đất dừa nước)</td><td>37.193,47 m² – bảo tồn toàn bộ dừa nước hiện trạng</td></tr>
 <tr><td>Liền kề</td><td>Rừng dừa Bảy Mẫu, gần 100 ha</td></tr>
 <tr><td>Phía Đông Nam</td><td>Vịnh Cửa Đại, sông Cổ Cò</td></tr>
 <tr><td>Pháp lý</td><td>Đã cấp giấy chứng nhận cho các lô đất ở (tháng 8/2026)</td></tr>
 </tbody>
 </table>
-<h2>Vì sao rừng dừa Casamia Balanca 3,6 ha được giữ lại?</h2>
+<h2>Vì sao rừng dừa Casamia Balanca được giữ lại?</h2>
 <p>Rừng dừa nước là hệ sinh thái nước lợ đặc trưng của vùng cửa sông Cẩm Thanh, nơi sông Thu Bồn, sông Trường Giang và sông Lộ Cảnh Giang gặp biển. Theo <a href="https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm" target="_blank" rel="noopener">Báo Người Lao Động</a>, rừng dừa Bảy Mẫu rộng gần 100 ha, giữ nhiều nét của hệ sinh thái rừng ngập mặn cửa sông, được xem như "lá phổi" điều hòa khí hậu cho Hội An.</p>
-<p>Thay vì san lấp, quy hoạch giữ 3,6 ha rừng dừa nước tự nhiên làm lõi xanh. Phần rừng dừa Casamia Balanca này nối liền về mặt cảnh quan với rừng dừa Bảy Mẫu bên ngoài, nên cư dân nhìn thấy dừa nước, kênh rạch và mặt nước ngay trong khu ở chứ không phải đi xa.</p>
+<p>Thay vì san lấp, quy hoạch 1/500 ghi rõ: bảo tồn toàn bộ diện tích dừa nước hiện trạng, gồm rừng dừa tập trung tại ô F5, và trồng bổ sung dừa nước ở phía Tây Bắc, Tây Nam (ô F1 – F4). Phần rừng dừa Casamia Balanca này nối liền về mặt cảnh quan với rừng dừa Bảy Mẫu bên ngoài, nên cư dân nhìn thấy dừa nước, kênh rạch và mặt nước ngay trong khu ở chứ không phải đi xa.</p>
 <!--hh-img:img/casamia-balanca/casamia-balanca-flycam-toan-canh-thi-cong.jpg|Rừng dừa Casamia Balanca nhìn từ flycam thực tế: dãy nhà vườn, kênh nội khu, phía xa là vịnh Cửa Đại và biển-->
-<h2>Quanh rừng dừa Casamia Balanca: 8 ha cây xanh – mặt nước gồm những gì?</h2>
+<h2>Quanh rừng dừa Casamia Balanca: 9 ha cây xanh – mặt nước gồm những gì?</h2>
 <ul>
 <li><strong>Nipa Park:</strong> đường dạo trong rừng dừa Casamia Balanca, cầu cảng, lầu vọng cảnh.</li>
 <li><strong>Floral Park:</strong> công viên hoa giấy, cổng chào hoa giấy ở lối vào chính.</li>
-<li><strong>Wellness:</strong> vườn yoga, đường dạo sinh thái, bãi cỏ thiền.</li>
-<li><strong>Grand Central Park:</strong> quảng trường, hồ vô cực, bể bơi tiêu chuẩn Olympic.</li>
+<li><strong>Hill Park, Sport Park:</strong> công viên chủ đề, sân bóng rổ, cụm 7 sân pickleball.</li>
+<li><strong>Grand Central Park:</strong> quảng trường, không gian trung tâm của khu đô thị.</li>
 <li><strong>Kênh nội khu và sông Cổ Cò:</strong> biệt thự ven kênh có bến thuyền trước nhà.</li>
 </ul>
 <p>Danh sách tiện ích chi tiết theo từng công viên xem tại bài <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>. Trong bài này Hiệp chỉ tập trung vào phần mảng xanh và mặt nước.</p>
-<!--hh-img:img/casamia-balanca/casamia-balanca-ho-boi-vuon-dua.jpg|Hồ bơi giữa hàng dừa và trụ hoa giấy – một phần mảng xanh 8 ha của Casamia Balanca (ảnh thực tế)-->
+<!--hh-img:img/casamia-balanca/casamia-balanca-ho-boi-vuon-dua.jpg|Hồ bơi giữa hàng dừa và trụ hoa giấy – một phần mảng xanh – mặt nước khoảng 9 ha của Casamia Balanca (ảnh thực tế)-->
 <h2>Rừng dừa Casamia Balanca và không gian sống thực tế</h2>
 <p>Casamia Balanca đã có hạ tầng, nhà vườn và tiện ích hiện hữu. Ảnh flycam thực tế cho thấy các dãy nhà vườn, kênh nội khu, sân thể thao và phần rừng dừa Casamia Balanca nằm sát sông, phía xa là vịnh Cửa Đại. Cư dân có thể chơi pickleball, đạp xe, chạy bộ trên đường nội khu rợp bóng cây và dùng fitness &amp; pool tại Clubhouse.</p>
 <!--hh-img:img/casamia-balanca/casamia-balanca-san-pickleball.jpg|Sân pickleball nội khu Casamia Balanca (ảnh thực tế)-->
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
-<p>Ở Hội An, đất ở có rừng dừa tự nhiên và mặt nước ngay trong khu là thứ không thể tạo thêm. Vì vậy rừng dừa Casamia Balanca và mảng xanh 8 ha là lợi thế dài hạn: giữ nhiệt độ mát hơn, giảm bê tông hóa, và tạo trải nghiệm "ở trong thiên nhiên" mà khách thuê nghỉ dưỡng sẵn sàng trả giá cao hơn.</p>
+<p>Ở Hội An, đất ở có rừng dừa tự nhiên và mặt nước ngay trong khu là thứ không thể tạo thêm. Vì vậy rừng dừa Casamia Balanca và mảng xanh – mặt nước khoảng 9 ha là lợi thế dài hạn: giữ nhiệt độ mát hơn, giảm bê tông hóa, và tạo trải nghiệm "ở trong thiên nhiên" mà khách thuê nghỉ dưỡng sẵn sàng trả giá cao hơn.</p>
 <p>Với người mua để ở, nên ưu tiên căn gần rừng dừa Casamia Balanca (Nipa Park) hoặc ven kênh nếu thích yên tĩnh; căn gần Grand Central Park nếu muốn đi bộ tới bể bơi, gym. Với người mua cho thuê, các căn view rừng dừa hoặc mặt nước thường dễ chụp ảnh, dễ bán phòng hơn trên các nền tảng lưu trú.</p>
 <p>Đọc thêm: <a href="/chinh-sach-ban-hang-casamia-balanca/">chính sách bán hàng Casamia Balanca</a> và <a href="/phap-ly-so-hong-casamia-balanca/">pháp lý sổ hồng Casamia Balanca</a>.</p>
 <h2>Dự án liên quan</h2>
@@ -4927,20 +4929,20 @@ HTML
 <li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – trang dự án: bảng hàng Park Home, Forestside Villa, chính sách mới nhất.</li>
 <li><a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> – khu biệt thự sinh thái đã bàn giao cùng vùng rừng dừa Cẩm Thanh.</li>
 </ul>
-<p class="src">Nguồn: thông số chủ đầu tư Đạt Phương (8 ha cây xanh – mặt nước, 3,6 ha rừng dừa nước tự nhiên được bảo tồn); Báo Người Lao Động (rừng dừa Bảy Mẫu gần 100 ha). Ảnh: flycam và ảnh tiện ích thực tế tại dự án.</p>
+<p class="src">Nguồn: Quyết định 553/QĐ-UBND ngày 04/3/2019 của UBND tỉnh Quảng Nam (cơ cấu sử dụng đất 1/500); Q&amp;A Casamia Balanca của chủ đầu tư (21/4/2026); Báo Người Lao Động (rừng dừa Bảy Mẫu gần 100 ha). Ảnh: flycam và ảnh tiện ích thực tế tại dự án.</p>
 HTML
 		,
 		'seo'      => array(
-			'seo_title' => 'Rừng dừa Casamia Balanca: 3,6 ha bảo tồn, 8 ha xanh',
-			'desc'      => 'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được bảo tồn, 8 ha cây xanh – mặt nước, liền kề rừng dừa Bảy Mẫu gần 100 ha tại Cẩm Thanh.',
+			'seo_title' => 'Rừng dừa Casamia Balanca: 3,72 ha dừa nước, 9 ha xanh',
+			'desc'      => 'Rừng dừa Casamia Balanca: 3,72 ha đất dừa nước bảo tồn, khoảng 9 ha cây xanh – mặt nước theo quy hoạch 1/500, liền kề rừng dừa Bảy Mẫu tại Cẩm Thanh.',
 			'points'    => array(
-				'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được giữ nguyên trong quy hoạch',
-				'8 ha cây xanh – mặt nước theo thông số chủ đầu tư',
+				'Rừng dừa Casamia Balanca: 37.193,47 m² đất dừa nước, bảo tồn toàn bộ theo quy hoạch 1/500',
+				'Khoảng 9 ha cây xanh – mặt nước (gần 29% diện tích)',
 				'Liền kề rừng dừa Bảy Mẫu gần 100 ha – vùng đệm Khu dự trữ sinh quyển',
 				'Phía Đông Nam là vịnh Cửa Đại, sông Cổ Cò',
 			),
 			'faq'       => array(
-				array( 'Casamia Balanca có bao nhiêu ha cây xanh – mặt nước?', 'Theo thông số chủ đầu tư, dự án có 8 ha cây xanh – mặt nước, trong đó 3,6 ha rừng dừa nước tự nhiên được bảo tồn.' ),
+				array( 'Casamia Balanca có bao nhiêu ha cây xanh – mặt nước?', 'Theo quy hoạch 1/500, đất cây xanh 47.935,89 m² và mặt nước 42.272,33 m² – khoảng 9 ha, gần 29% diện tích; trong đó đất dừa nước 37.193,47 m².' ),
 				array( 'Casamia Balanca có gần rừng dừa Bảy Mẫu không?', 'Có. Dự án nằm liền kề rừng dừa Bảy Mẫu, rộng gần 100 ha, vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.' ),
 				array( 'Rừng dừa trong dự án dùng làm gì?', 'Là lõi xanh Nipa Park với đường dạo rừng dừa nước, cầu cảng, lầu vọng cảnh cho cư dân.' ),
 				array( 'Dự án đã có tiện ích thực tế chưa?', 'Đã có hạ tầng, nhà vườn, hồ bơi, sân pickleball, đường nội khu và Clubhouse hiện hữu.' ),
@@ -4959,7 +4961,7 @@ HTML
 		'keyword'  => 'Cẩm Thanh top 50 làng đẹp nhất',
 		'keywords_extra' => array( 'làng Cẩm Thanh Hội An', 'Forbes làng đẹp nhất thế giới 2025', 'sống ở Cẩm Thanh' ),
 		'project'  => 'casamia-balanca-hoi-an',
-		'schedule' => '2026-12-12 15:00',
+		'schedule' => '2026-12-13 15:00',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Cẩm Thanh', 'Hội An', 'Casamia Balanca', 'Du lịch cộng đồng' ),
 		'image'    => 'plugin:img/casamia-hoi-an/casamia-hoi-an-duong-noi-khu-hang-dua.jpg',
@@ -4988,17 +4990,17 @@ HTML
 <p>Các mô hình du lịch cộng đồng như thuyền thúng, lớp học nấu ăn, homestay cùng sản phẩm từ dừa và hải sản gần bờ đã biến hệ sinh thái rừng dừa thành nguồn thu nhập lâu dài cho người dân. Nhờ đó áp lực khai thác thiên nhiên giảm đi so với mô hình du lịch đại trà.</p>
 <p>Ngày 22/9/2025, UBND phường Hội An Đông công bố đưa vào hoạt động bến thủy nội địa du lịch Thanh Tam, phục vụ lượng khách ngày càng tăng đến khu di tích Cẩm Thanh – rừng dừa Bảy Mẫu. Danh hiệu Cẩm Thanh top 50 làng đẹp nhất thế giới được kỳ vọng giúp địa phương xây dựng thương hiệu điểm đến "xanh – di sản – bền vững".</p>
 <h2>Sống ở Cẩm Thanh top 50 làng đẹp nhất: chọn bất động sản nào?</h2>
-<p>Cẩm Thanh nằm trong vùng đệm sinh quyển nên đất ở mới rất hạn chế, chủ yếu trong các khu đô thị sinh thái đã có quy hoạch. Khu đô thị Cồn Tiến – <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca</a> rộng 31,1 ha, có 8 ha cây xanh – mặt nước và 3,6 ha rừng dừa nước tự nhiên được bảo tồn (theo thông số chủ đầu tư), liền kề rừng dừa Bảy Mẫu. Đây là lựa chọn cho ai muốn sống giữa không gian làng quê Cẩm Thanh nhưng vẫn có tiện ích đô thị như Clubhouse, sân pickleball, bể bơi, trường mầm non.</p>
+<p>Cẩm Thanh nằm trong vùng đệm sinh quyển nên đất ở mới rất hạn chế, chủ yếu trong các khu đô thị sinh thái đã có quy hoạch. Khu đô thị Cồn Tiến – <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca</a> rộng 31,1 ha, có khoảng 9 ha cây xanh – mặt nước và 3,72 ha đất dừa nước được bảo tồn (theo quy hoạch 1/500), liền kề rừng dừa Bảy Mẫu. Đây là lựa chọn cho ai muốn sống giữa không gian làng quê Cẩm Thanh nhưng vẫn có tiện ích đô thị như Clubhouse, sân pickleball, bể bơi, trường mầm non.</p>
 <!--hh-img:img/casamia-balanca/casamia-balanca-dap-xe-quang-truong.jpg|Đạp xe quanh quảng trường hồ nước cổng chào Casamia Balanca tại Cẩm Thanh (ảnh thực tế)-->
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
 <p>Danh hiệu Cẩm Thanh top 50 làng đẹp nhất thế giới là "chứng nhận" quốc tế cho chất lượng sống và giá trị du lịch của khu vực. Với bất động sản, nó có hai tác động: lượng khách lưu trú dài ngày tăng, kéo theo nhu cầu thuê biệt thự, nhà vườn; và quỹ đất ở bị giới hạn vì vùng đệm sinh quyển phải được bảo vệ.</p>
-<p>Hiệp khuyên khách chọn sản phẩm có pháp lý rõ (đã có sổ), nằm trong khu quy hoạch đồng bộ, tránh mua đất nhỏ lẻ chưa rõ quy hoạch trong vùng đệm. Đọc thêm: <a href="/rung-dua-casamia-balanca-3-6-ha/">rừng dừa Casamia Balanca</a> và <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>.</p>
+<p>Hiệp khuyên khách chọn sản phẩm có pháp lý rõ (đã có sổ), nằm trong khu quy hoạch đồng bộ, tránh mua đất nhỏ lẻ chưa rõ quy hoạch trong vùng đệm. Đọc thêm: <a href="/rung-dua-casamia-balanca/">rừng dừa Casamia Balanca</a> và <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>.</p>
 <h2>Dự án liên quan</h2>
 <ul>
 <li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – khu đô thị sinh thái đang mở bán tại Cẩm Thanh, liền kề rừng dừa Bảy Mẫu.</li>
 <li><a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> – khu biệt thự sinh thái đã bàn giao tại Võng Nhi, Cẩm Thanh.</li>
 </ul>
-<p class="src">Nguồn: Báo Người Lao Động (theo UBND phường Hội An Đông) về danh sách Top 50 làng đẹp nhất thế giới 2025 của Forbes; thông số dự án theo chủ đầu tư Đạt Phương. Ảnh thực tế tại các khu Casamia ở Cẩm Thanh.</p>
+<p class="src">Nguồn: Báo Người Lao Động (theo UBND phường Hội An Đông) về danh sách Top 50 làng đẹp nhất thế giới 2025 của Forbes; thông số dự án theo Quyết định 553/QĐ-UBND (quy hoạch 1/500) và Q&amp;A của chủ đầu tư. Ảnh thực tế tại các khu Casamia ở Cẩm Thanh.</p>
 HTML
 		,
 		'seo'      => array(
@@ -5008,7 +5010,7 @@ HTML
 				'Cẩm Thanh top 50 làng đẹp nhất thế giới 2025, hạng 20 (Forbes)',
 				'Ngôi làng duy nhất của Việt Nam trong danh sách',
 				'Rừng dừa Bảy Mẫu gần 100 ha, cùng đồng lúa, lũy tre, đường làng',
-				'Casamia Balanca: 8 ha cây xanh – mặt nước, 3,6 ha rừng dừa bảo tồn tại Cẩm Thanh',
+				'Casamia Balanca: khoảng 9 ha cây xanh – mặt nước, 3,72 ha đất dừa nước bảo tồn tại Cẩm Thanh',
 			),
 			'faq'       => array(
 				array( 'Cẩm Thanh xếp hạng bao nhiêu trong Top 50 làng đẹp nhất thế giới?', 'Hạng 20 trong danh sách năm 2025 của Forbes và là ngôi làng duy nhất của Việt Nam.' ),
@@ -5033,13 +5035,13 @@ HTML
 		'schedule' => '2026-12-13 09:00',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Casamia Balanca', 'Hội An', 'Võ Chí Công', 'Hành lang ven biển' ),
-		'image'    => 'plugin:img/casamia-balanca/so-do-hanh-lang-du-lich-ven-bien-casamia-balanca.jpg',
+		'image'    => 'plugin:img/casamia-balanca/so-do-hanh-lang-ven-bien-casamia-balanca.jpg',
 		'image_alt' => 'Vị trí Casamia Balanca trên sơ đồ hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai (sơ đồ minh hoạ)',
 		'content'  => <<<HTML
 <p><strong>Vị trí Casamia Balanca</strong> nằm ở điểm giữa của dải du lịch ven biển dài nhất miền Trung: từ biển Mỹ Khê, Ngũ Hành Sơn, qua phố cổ Hội An, Cẩm Thanh, xuống Hoiana, Vinpearl Nam Hội An, biển Tam Thanh và sân bay Chu Lai. Dự án thuộc Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ), liền kề rừng dừa Bảy Mẫu, phía Đông Nam là vịnh Cửa Đại và sông Cổ Cò.</p>
 <p>Hiệp vẽ lại sơ đồ dưới đây để khách thấy rõ chuỗi điểm đến kéo dài suốt bờ biển, thay vì chỉ nhìn một khu đất trên ảnh vệ tinh.</p>
 <!--hh-featured-->
-<!--hh-img:img/casamia-balanca/so-do-hanh-lang-du-lich-ven-bien-casamia-balanca.jpg|Vị trí Casamia Balanca trên hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai (sơ đồ minh hoạ, không theo tỷ lệ)-->
+<!--hh-img:img/casamia-balanca/so-do-hanh-lang-ven-bien-casamia-balanca.jpg|Vị trí Casamia Balanca trên hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai (sơ đồ minh hoạ, không theo tỷ lệ)-->
 <h2>Vị trí Casamia Balanca: xung quanh có gì?</h2>
 <table>
 <thead><tr><th>Hướng</th><th>Điểm kết nối</th></tr></thead>
@@ -5089,6 +5091,134 @@ HTML
 		),
 		'sources'  => array(
 			'https://thanhnien.vn/bao-gio-khoi-cong-tuyen-duong-ket-noi-toc-do-cao-o-da-nang-185261203173747256.htm',
+		),
+	);
+
+	/* ---------------- 12/12 10:30 – Phân tích quy hoạch 1/500 Casamia Balanca (QĐ 553/QĐ-UBND 2019 + Q&A CĐT 4/2026) ---------------- */
+	$posts[] = array(
+		'slug'     => 'quy-hoach-1-500-casamia-balanca',
+		'title'    => 'Quy hoạch 1/500 Casamia Balanca: đọc kỹ từng con số – 311.073 m², 29% cây xanh mặt nước, 363 sản phẩm và những điểm khác biệt',
+		'excerpt'  => 'Phân tích quy hoạch 1/500 Casamia Balanca theo Quyết định 553/QĐ-UBND (2019) và bộ Q&A của chủ đầu tư (4/2026): cơ cấu đất, thay đổi so với bản 2017, mật độ, tầng cao, 363 sản phẩm, nhà ở xã hội 684 căn và các con số cần đối chiếu.',
+		'keyword'  => 'quy hoạch 1/500 Casamia Balanca',
+		'keywords_extra' => array( 'khu đô thị Cồn Tiến', 'Quyết định 553/QĐ-UBND Cồn Tiến', 'mật độ xây dựng Casamia Balanca', 'cơ cấu sản phẩm Casamia Balanca' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2026-12-12 10:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia Balanca', 'Quy hoạch 1/500', 'Cồn Tiến', 'Hội An' ),
+		'image'    => 'plugin:img/casamia-balanca/co-cau-su-dung-dat-quy-hoach-1-500-casamia-balanca.jpg',
+		'image_alt' => 'Quy hoạch 1/500 Casamia Balanca – biểu đồ cơ cấu sử dụng đất bản 2017 và điều chỉnh 2019',
+		'content'  => <<<HTML
+<p><strong>Quy hoạch 1/500 Casamia Balanca</strong> (tên pháp lý: Khu đô thị Cồn Tiến, xã Cẩm Thanh cũ, nay là phường Hội An Đông) được UBND tỉnh Quảng Nam phê duyệt lần đầu bằng Quyết định 3534/QĐ-UBND ngày 03/10/2017 và điều chỉnh cục bộ bằng Quyết định 553/QĐ-UBND ngày 04/3/2019. Bài này Hiệp đọc lại toàn bộ con số trong quyết định 2019, đối chiếu với bộ Q&amp;A chủ đầu tư phát hành ngày 21/4/2026, để anh chị có một bộ số liệu chuẩn theo văn bản – thay vì các con số làm tròn trên tài liệu quảng cáo.</p>
+<!--hh-featured-->
+<h2>Cơ cấu đất trong quy hoạch 1/500 Casamia Balanca</h2>
+<table>
+<thead><tr><th>Loại đất (QĐ 553/QĐ-UBND)</th><th>Diện tích</th><th>Tỷ lệ</th></tr></thead>
+<tbody>
+<tr><td>Đất ở – trong đó đất nhà ở xã hội 23.934,36 m², liền kề 1: 6.170,91 m², liền kề 2: 27.636,70 m², biệt thự: 61.822,89 m²</td><td>119.564,86 m²</td><td>38,4%</td></tr>
+<tr><td>Đất cây xanh – trong đó dừa nước 37.193,47 m², cây xanh 10.742,42 m²</td><td>47.935,89 m²</td><td>15,4%</td></tr>
+<tr><td>Mặt nước</td><td>42.272,33 m²</td><td>13,6%</td></tr>
+<tr><td>Thương mại – dịch vụ (D1 – D4)</td><td>28.009,34 m²</td><td>9,0%</td></tr>
+<tr><td>Hạ tầng kỹ thuật chung</td><td>53.240,06 m²</td><td>17,1%</td></tr>
+<tr><td>Đất chỉnh trang (khu dân cư hiện trạng)</td><td>11.751,38 m²</td><td>3,8%</td></tr>
+<tr><td>Nhà trẻ / bãi đỗ xe / đất chuyên dùng</td><td>3.352,55 / 3.119,38 / 1.827,94 m²</td><td>1,1 / 1,0 / 0,6%</td></tr>
+<tr><td><strong>Tổng</strong></td><td><strong>311.073,73 m²</strong></td><td><strong>100%</strong></td></tr>
+</tbody>
+</table>
+<p>Cộng đất cây xanh và mặt nước được 90.208,22 m² – khoảng <strong>9 ha, gần 29%</strong> diện tích. Bộ Q&amp;A của chủ đầu tư ghi 90.613,8 m² (~29,1%) và đất ở 119.307,3 m² (~38,3%), lệch vài trăm m² so với quyết định 2019 – nhiều khả năng do đo đạc, cắm mốc hoặc điều chỉnh nhỏ sau này.</p>
+<!--hh-img:img/casamia-balanca/co-cau-su-dung-dat-quy-hoach-1-500-casamia-balanca.jpg|Quy hoạch 1/500 Casamia Balanca: cơ cấu sử dụng đất bản duyệt 2017 so với điều chỉnh 2019 (biểu đồ Hoàng Hiệp vẽ từ QĐ 553/QĐ-UBND)-->
+<h2>Quy hoạch 1/500 Casamia Balanca: bản 2017 và bản điều chỉnh 2019 khác nhau thế nào?</h2>
+<ul>
+<li><strong>Mặt nước trong quy hoạch 1/500 Casamia Balanca giảm 1,49 ha</strong> (57.208,61 → 42.272,33 m², từ 18,4% xuống 13,6%) – thay đổi lớn nhất.</li>
+<li><strong>Thêm 2,39 ha đất nhà ở xã hội</strong> (ô X1 – X3) – bản 2017 không có. Đây chính là dự án nhà ở xã hội 684 căn khởi công ngày 14/7/2026.</li>
+<li><strong>Bỏ 0,85 ha đất tái định cư</strong>, thêm 1,18 ha đất chỉnh trang cho khu dân cư hiện trạng.</li>
+<li><strong>Đất biệt thự giảm 1,15 ha</strong> (73.345,77 → 61.822,89 m²); thêm nhóm liền kề 1 (6.170,91 m²).</li>
+<li><strong>Thương mại – dịch vụ tăng 0,55 ha</strong> (lên 28.009,34 m², 9%) – quỹ đất cho khách sạn, hội nghị, thương mại.</li>
+<li><strong>Đất dừa nước tăng nhẹ</strong> (36.742,20 → 37.193,47 m²); quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng (ô F5) và trồng bổ sung ở ô F1 – F4.</li>
+</ul>
+<h2>Mật độ, tầng cao, kích thước lô theo quy hoạch 1/500 Casamia Balanca</h2>
+<table>
+<thead><tr><th>Chỉ tiêu</th><th>Quy hoạch 1/500 Casamia Balanca (2019)</th><th>Q&amp;A chủ đầu tư (2026)</th></tr></thead>
+<tbody>
+<tr><td>Mật độ xây dựng</td><td>Theo từng lô: biệt thự 42 – 53%, liền kề 2: 47 – 63%, liền kề 1: 78 – 83%</td><td>Gộp toàn khu khoảng 23,1%; Park Villa 40,25 – 52,68%, Forestside/Waterside 46,28 – 51,5%, Park Home 59,92%, The Boutique 69 – 71%</td></tr>
+<tr><td>Tầng cao</td><td>Tối đa 3 tầng (quy định tính cả tầng kỹ thuật)</td><td>2 – 3 tầng + tầng kỹ thuật, cao 10,2 – 13,5 m</td></tr>
+<tr><td>Diện tích lô</td><td>Liền kề 1: 110 – 135 m²; liền kề 2: 200 – 350 m²; biệt thự: 360 – 500 m²</td><td>169 – 336 m² tùy dòng sản phẩm</td></tr>
+<tr><td>Số lô / sản phẩm</td><td>319 lô thương mại (52 + 106 + 161) + nhà ở xã hội</td><td>363 sản phẩm</td></tr>
+<tr><td>Kiến trúc</td><td>Mái dốc, hoặc mái dốc kết hợp mái bằng phủ cây xanh</td><td>Mid-century / Modern Tropical Minimalism</td></tr>
+</tbody>
+</table>
+<p>Hai cột cho thấy cách chia lô hiện nay khác quy hoạch 1/500 Casamia Balanca bản 2019: lô nhỏ hơn, nhiều sản phẩm hơn. Lấy 119.307,3 m² đất ở trừ 23.934,36 m² nhà ở xã hội còn khoảng 95.373 m²; chia cho 363 sản phẩm được trung bình khoảng 263 m²/lô – khớp với dải 169 – 336 m² trong Q&amp;A. Hiệp chưa thấy văn bản điều chỉnh sau năm 2019 trong hồ sơ được cung cấp, nên khi mua căn cụ thể anh chị nên xem bản vẽ tổng mặt bằng và giấy chứng nhận của chính lô đó.</p>
+<h2>363 sản phẩm trên nền quy hoạch 1/500 Casamia Balanca</h2>
+<table>
+<thead><tr><th>Dòng</th><th>Loại hình</th><th>Số căn</th><th>Tỷ trọng</th><th>Diện tích đất</th></tr></thead>
+<tbody>
+<tr><td>Forestside Villa</td><td>Song lập / đơn lập</td><td>106</td><td>29,2%</td><td>250 – 336 m²</td></tr>
+<tr><td>Park Home</td><td>Song lập</td><td>97</td><td>26,7%</td><td>178 m²</td></tr>
+<tr><td>Waterside Villa</td><td>Song lập / đơn lập</td><td>67</td><td>18,5%</td><td>250 – 336 m²</td></tr>
+<tr><td>Park Villa</td><td>Song lập</td><td>47</td><td>12,9%</td><td>208 – 218 m²</td></tr>
+<tr><td>The Boutique</td><td>Liền kề</td><td>46</td><td>12,7%</td><td>169 – 178 m²</td></tr>
+</tbody>
+</table>
+<p>Gần một nửa sản phẩm (173 căn, 47,7%) là biệt thự cạnh rừng dừa hoặc ven nước (Forestside, Waterside). Theo Q&amp;A, dự án chia 3 phân khu La Suna, La Palma, La Riva; lòng sông giữa hai dãy nhà rộng trung bình khoảng 20 m, sâu khoảng 2 m (lên xuống theo thủy triều).</p>
+<h2>Liên tưởng để dễ hình dung quy hoạch 1/500 Casamia Balanca</h2>
+<ul>
+<li><strong>9 ha cây xanh – mặt nước</strong> trong quy hoạch 1/500 Casamia Balanca tương đương khoảng 12 – 13 sân bóng đá tiêu chuẩn (105 × 68 m).</li>
+<li><strong>Đất dừa nước 3,72 ha</strong> ≈ 5 sân bóng; bằng khoảng 3,7% diện tích rừng dừa Bảy Mẫu (gần 100 ha) liền kề.</li>
+<li><strong>Bình quân mỗi sản phẩm</strong> thương mại có khoảng 250 m² cây xanh – mặt nước của khu (90.613,8 m² chia 363) – gần bằng diện tích một lô biệt thự.</li>
+<li><strong>Quy mô so với các dự án cùng chủ đầu tư:</strong> Casamia Balanca (31,1 ha) gấp đôi <a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> (15,6 ha, đất ở khoảng 6 ha – cùng tỷ lệ đất ở khoảng 38%) và gần gấp 5 lần <a href="/du-an/casamia-calm-hoi-an/">Casamia Calm</a> (khoảng 6,4 ha, đất ở khoảng 36%, cây xanh – mặt nước khoảng 25%).</li>
+</ul>
+<h2>Hạ tầng kỹ thuật trong quy hoạch 1/500 Casamia Balanca</h2>
+<ul>
+<li><strong>Giao thông:</strong> trục nối đường đối ngoại rộng 24 m, phố chính 17,5 m, tuyến nhánh 9,5 – 13,5 m; đấu nối đường dẫn cầu Cửa Đại (nay là trục Võ Chí Công); thêm lối vào du thuyền bằng đường thủy (theo Q&amp;A).</li>
+<li><strong>San nền:</strong> cao độ trung bình +2,30 m, cao nhất +2,50 m; quy hoạch ghi chiều sâu mặt nước trung bình 1,5 m.</li>
+<li><strong>Điện:</strong> nhu cầu khoảng 3.800 kVA, 8 trạm biến áp, toàn bộ lưới điện đi ngầm.</li>
+<li><strong>Nước:</strong> cấp khoảng 650 m³/ngày đêm từ nhà máy nước Hội An; nước thải khoảng 245 m³/ngày đêm, thu gom về trạm xử lý; rác khoảng 1,61 tấn/ngày đêm.</li>
+</ul>
+<h2>Quy hoạch 1/500 Casamia Balanca: những con số cần đối chiếu</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Quy hoạch 1/500 Casamia Balanca / hồ sơ</th><th>Tài liệu bán hàng</th></tr></thead>
+<tbody>
+<tr><td>Cây xanh – mặt nước</td><td>~9,02 ha (QĐ 553) · 9,06 ha (Q&amp;A)</td><td>Có tài liệu ghi "8 ha"</td></tr>
+<tr><td>Rừng dừa bảo tồn</td><td>Đất dừa nước 3,72 ha (QĐ 553)</td><td>Có tài liệu ghi "3,6 ha"</td></tr>
+<tr><td>Tên sông phía Đông, Nam</td><td>Quyết định ghi "sông Đế Võng"; có hành lang luồng sông Cổ Cò</td><td>Sông Cổ Cò, vịnh Cửa Đại</td></tr>
+<tr><td>Độ sâu mặt nước</td><td>Trung bình 1,5 m (QĐ 553)</td><td>Khoảng 2 m theo thủy triều (Q&amp;A)</td></tr>
+<tr><td>Thời hạn sử dụng đất</td><td>Giấy chứng nhận lô SL3 (8/2026) đứng tên chủ đầu tư ghi đến 18/6/2069</td><td>Q&amp;A ghi "lâu dài"</td></tr>
+<tr><td>Tầng cao</td><td>Tối đa 3 tầng, tính cả tầng kỹ thuật</td><td>2 – 3 tầng + tầng kỹ thuật</td></tr>
+</tbody>
+</table>
+<p>Con số "3,6 ha" có thể là riêng ô rừng dừa tập trung F5; quyết định không ghi diện tích từng ô nên Hiệp chưa kiểm chứng được. Thời hạn ghi trên sổ khi sang tên cho người mua phụ thuộc quy định hiện hành – nên hỏi rõ trước khi ký.</p>
+<h2>Nhà ở xã hội 684 căn trong quy hoạch 1/500 Casamia Balanca</h2>
+<p>Ô đất nhà ở xã hội khoảng 23.935 m² trong quy hoạch 1/500 Casamia Balanca bản 2019 đã được triển khai: theo <a href="https://baodanang.vn/khoi-cong-du-an-nha-o-xa-hoi-quy-mo-dau-tu-700-ty-dong-tai-khu-do-thi-con-tien-3344256.html" target="_blank" rel="noopener">Báo Đà Nẵng</a>, ngày 14/7/2026 dự án nhà ở xã hội tại Khu đô thị Cồn Tiến khởi công, gồm 4 khối chung cư 7 tầng, khoảng 684 căn, tổng vốn khoảng 700 tỷ đồng, thực hiện từ quý III/2026 đến quý IV/2028. Với cư dân biệt thự, khối nhà ở xã hội mang lại cộng đồng đông hơn, dịch vụ quanh khu sầm uất hơn; ngược lại, ai muốn sự riêng tư tuyệt đối nên chọn dãy xa ô X1 – X3.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Đọc kỹ quy hoạch 1/500 Casamia Balanca, điểm mạnh nhất là tỷ lệ gần 29% cây xanh – mặt nước, mật độ gộp khoảng 23,1% và quy định bảo tồn toàn bộ dừa nước – những chỉ tiêu khó tìm ở khu đô thị ven biển. Điểm cần lưu ý là cách chia lô thực tế khác bản 2019 và vài con số trên tài liệu bán hàng chưa khớp văn bản. Khi tư vấn, Hiệp dùng số theo quy hoạch 1/500 Casamia Balanca và Q&amp;A, đồng thời gửi khách bản vẽ lô cụ thể để đối chiếu.</p>
+<p>Đọc thêm: <a href="/phap-ly-so-hong-casamia-balanca/">pháp lý sổ hồng Casamia Balanca</a>, <a href="/chinh-sach-ban-hang-casamia-balanca/">chính sách bán hàng Casamia Balanca</a> và <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>.</p>
+<h2>Dự án liên quan</h2>
+<ul>
+<li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – bảng thông số theo quy hoạch 1/500 Casamia Balanca, 5 dòng sản phẩm, chính sách mới nhất.</li>
+<li><a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> và <a href="/du-an/casamia-calm-hoi-an/">Casamia Calm</a> – hai dự án đã bàn giao của cùng chủ đầu tư.</li>
+</ul>
+<p class="src">Nguồn: Quyết định 553/QĐ-UBND ngày 04/3/2019 của UBND tỉnh Quảng Nam (điều chỉnh cục bộ và Quy định quản lý xây dựng theo quy hoạch chi tiết 1/500 Khu đô thị Cồn Tiến); Q&amp;A dự án Casamia Balanca của chủ đầu tư (21/4/2026); Báo Đà Nẵng ngày 14/7/2026. Số liệu Casamia Hội An, Casamia Calm theo trang dự án trên hiephoangmt.com.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Quy hoạch 1/500 Casamia Balanca: 29% xanh, 363 căn',
+			'desc'      => 'Quy hoạch 1/500 Casamia Balanca theo QĐ 553/QĐ-UBND: 311.073 m², gần 29% cây xanh – mặt nước, mật độ gộp 23,1%, 363 sản phẩm và các số cần đối chiếu.',
+			'points'    => array(
+				'Quy hoạch 1/500 Casamia Balanca: 311.073,73 m², đất ở 38,4%, cây xanh 15,4%, mặt nước 13,6%',
+				'Điều chỉnh 2019: mặt nước giảm 1,49 ha, thêm 2,39 ha nhà ở xã hội, bỏ đất tái định cư',
+				'Q&A 2026: 363 sản phẩm, 5 dòng, mật độ gộp khoảng 23,1%',
+				'Đất dừa nước 37.193,47 m² – bảo tồn toàn bộ dừa nước hiện trạng',
+				'Nhà ở xã hội 684 căn trong khu Cồn Tiến khởi công 14/7/2026',
+			),
+			'faq'       => array(
+				array( 'Quy hoạch 1/500 Casamia Balanca được duyệt khi nào?', 'Lần đầu theo Quyết định 3534/QĐ-UBND ngày 03/10/2017, điều chỉnh cục bộ theo Quyết định 553/QĐ-UBND ngày 04/3/2019 của UBND tỉnh Quảng Nam.' ),
+				array( 'Casamia Balanca có bao nhiêu cây xanh – mặt nước?', 'Đất cây xanh 47.935,89 m² và mặt nước 42.272,33 m² – khoảng 9 ha, gần 29% diện tích.' ),
+				array( 'Mật độ xây dựng Casamia Balanca là bao nhiêu?', 'Mật độ gộp toàn khu khoảng 23,1% theo chủ đầu tư; mật độ từng lô từ khoảng 40% (biệt thự) đến 71% (liền kề).' ),
+				array( 'Casamia Balanca có bao nhiêu sản phẩm?', '363 sản phẩm: Forestside Villa 106, Park Home 97, Waterside Villa 67, Park Villa 47, The Boutique 46.' ),
+				array( 'Trong khu có nhà ở xã hội không?', 'Có. Ô đất khoảng 2,39 ha, dự án khoảng 684 căn, 4 khối 7 tầng, khởi công 14/7/2026.' ),
+			),
+		),
+		'sources'  => array(
+			'https://baodanang.vn/khoi-cong-du-an-nha-o-xa-hoi-quy-mo-dau-tu-700-ty-dong-tai-khu-do-thi-con-tien-3344256.html',
 		),
 	);
 
