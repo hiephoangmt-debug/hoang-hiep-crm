@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.465**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.466**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.466 (giao diện 2.16.72)
+
+- Casamia Balanca: số liệu lấy Q&A chủ đầu tư làm chính (cây xanh, mặt nước 90.613,8 m² ~29,1%; đất ở 119.307,3 m²), đối chiếu quy hoạch 1/500 (QĐ 553/QĐ-UBND); bài phân tích có bảng đối chiếu Q&A – 1/500.
 
 ## Có gì mới – 2.20.465 (giao diện 2.16.72)
 

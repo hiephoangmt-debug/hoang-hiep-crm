@@ -23,7 +23,7 @@ function hh_casamia_balanca_1226_meta() {
 		'hh_p_density'      => 'Mật độ xây dựng gộp khoảng 23,1% (theo chủ đầu tư)',
 		'hh_p_designer'     => 'Quy hoạch: EnCity; kiến trúc & cảnh quan: KTS Võ Trọng Nghĩa; giám sát: Coninco – Thăng Long',
 		'hh_p_manager'      => 'Bpmax – phí dịch vụ dự kiến 10.000 đ/m² đất/tháng',
-		'hh_p_highlights'   => "Khu đô thị sinh thái 31,1 ha (311.073,73 m²) tại Cẩm Thanh, Hội An – bên sông Cổ Cò, hướng vịnh Cửa Đại\nKhoảng 9 ha cây xanh – mặt nước (~29%) theo quy hoạch 1/500: 4,79 ha cây xanh (trong đó 3,72 ha đất dừa nước, bảo tồn toàn bộ dừa nước hiện trạng) và 4,23 ha mặt nước\nMật độ xây dựng gộp khoảng 23,1%; nhà 2 – 3 tầng + tầng kỹ thuật\nLiền kề rừng dừa Bảy Mẫu (gần 100 ha) – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An\nCẩm Thanh: làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20)\n5 công viên chủ đề đã hoàn thành: Hill Park, Sport Park, Grand Central Park, Floral Park, Nipa Park\nCụm 7 sân pickleball, sân bóng rổ, trường mầm non; Clubhouse (nhà hàng, bể bơi vô cực, gym, game zone, co-working)\n363 sản phẩm: Park Home, The Boutique, Park Villa, Forestside Villa, Waterside Villa\nTrục ven biển Võ Chí Công – hướng sân bay Đà Nẵng và sân bay Chu Lai\nĐã cấp sổ hồng (giấy chứng nhận) cho các lô đất ở – tháng 8/2026",
+		'hh_p_highlights'   => "Khu đô thị sinh thái 31,1 ha (311.073,73 m²) tại Cẩm Thanh, Hội An – bên sông Cổ Cò, hướng vịnh Cửa Đại\nCây xanh, mặt nước 90.613,8 m² (~29,1%) theo chủ đầu tư – khớp quy hoạch 1/500 (90.208 m²); đất dừa nước 3,72 ha, bảo tồn toàn bộ dừa nước hiện trạng\nMật độ xây dựng gộp khoảng 23,1%; nhà 2 – 3 tầng + tầng kỹ thuật\nLiền kề rừng dừa Bảy Mẫu (gần 100 ha) – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An\nCẩm Thanh: làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20)\n5 công viên chủ đề đã hoàn thành: Hill Park, Sport Park, Grand Central Park, Floral Park, Nipa Park\nCụm 7 sân pickleball, sân bóng rổ, trường mầm non; Clubhouse (nhà hàng, bể bơi vô cực, gym, game zone, co-working)\n363 sản phẩm: Park Home, The Boutique, Park Villa, Forestside Villa, Waterside Villa\nTrục ven biển Võ Chí Công – hướng sân bay Đà Nẵng và sân bay Chu Lai\nĐã cấp sổ hồng (giấy chứng nhận) cho các lô đất ở – tháng 8/2026",
 		'hh_p_amenities_in' => "Hill Park, Sport Park, Grand Central Park, Floral Park, Nipa Park – 5 công viên chủ đề (đã hoàn thành)\nNipa Park: đường dạo rừng dừa nước, cầu cảng, lầu vọng cảnh\nĐất dừa nước 3,72 ha – bảo tồn toàn bộ dừa nước hiện trạng (quy hoạch 1/500)\nCụm 7 sân pickleball (tháng 5/2026), sân bóng rổ\nKhu vui chơi trẻ em, gym ngoài trời (đã hoàn thành)\nTrường mầm non (đã hoàn thành)\nClubhouse: nhà hàng, bể bơi vô cực, gym, game zone, co-working (chủ đầu tư dự kiến khai trương 9/2026)\nTrung tâm hội nghị, khách sạn 5* (dự kiến 2027)\nTrung tâm thương mại (chủ đầu tư đang đàm phán đối tác)\nLối vào du thuyền bằng đường thủy\nCổng chào hoa giấy",
 		'hh_p_connections'  => "Rừng dừa Bảy Mẫu | Liền kề dự án – gần 100 ha, vùng đệm Khu dự trữ sinh quyển Cù Lao Chàm – Hội An\nVịnh Cửa Đại – sông Cổ Cò | Phía Đông Nam dự án: lối vào du thuyền, ra biển Cửa Đại, An Bàng\nSân bay Đà Nẵng – sân bay Chu Lai | Hai đầu trục ven biển Võ Chí Công – Trường Sa, nối Đà Nẵng – Hội An – Tam Kỳ – Chu Lai\nHành lang du lịch ven biển | Mỹ Khê – Ngũ Hành Sơn – phố cổ Hội An – Hoiana (Duy Xuyên) – Vinpearl Nam Hội An (Thăng Bình) – biển Tam Thanh (Tam Kỳ)\nPhố cổ Hội An | Di sản văn hóa thế giới UNESCO\nCổng chào hoa giấy | Lối vào chính từ đường Võ Chí Công",
 		'hh_p_design_desc'  => "Tổng diện tích | 311.073,73 m² (31,1 ha) – Quyết định 553/QĐ-UBND ngày 04/3/2019\nĐất ở | 119.564,86 m² (38,4%) · gồm 23.934,36 m² đất nhà ở xã hội\nĐất cây xanh | 47.935,89 m² (15,4%) · dừa nước 37.193,47 m² · cây xanh 10.742,42 m²\nMặt nước | 42.272,33 m² (13,6%)\nThương mại – dịch vụ | 28.009,34 m² (9,0%)\nNhà trẻ | 3.352,55 m² (1,1%)\nHạ tầng kỹ thuật | 53.240,06 m² (17,1%) · bãi đỗ xe 3.119,38 m²\nMật độ xây dựng gộp | Khoảng 23,1% (theo chủ đầu tư)\nTầng cao | 2 – 3 tầng + tầng kỹ thuật; cao khoảng 10,2 – 13,5 m",
@@ -35,7 +35,7 @@ function hh_casamia_balanca_1226_meta() {
 function hh_casamia_balanca_1226_block() {
 	return <<<'HTML'
 <h2>Số liệu quy hoạch 1/500: khoảng 9 ha cây xanh – mặt nước</h2>
-<p>Theo Quyết định 553/QĐ-UBND ngày 04/3/2019 (điều chỉnh cục bộ quy hoạch chi tiết 1/500 Khu đô thị Cồn Tiến), dự án rộng 311.073,73 m², trong đó <strong>đất cây xanh 47.935,89 m²</strong> (15,4%) và <strong>mặt nước 42.272,33 m²</strong> (13,6%) – cộng lại khoảng <strong>9 ha, gần 29% diện tích</strong>. Riêng <strong>đất dừa nước 37.193,47 m² (khoảng 3,72 ha)</strong>, quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng. Bộ Q&amp;A của chủ đầu tư (4/2026) ghi đất cây xanh, mặt nước 90.613,8 m² (~29,1%) và mật độ xây dựng gộp khoảng 23,1%.</p>
+<p>Theo bộ Q&amp;A của chủ đầu tư (4/2026), đất cây xanh, mặt nước là <strong>90.613,8 m² (~29,1%)</strong>, mật độ xây dựng gộp khoảng 23,1%. Đối chiếu Quyết định 553/QĐ-UBND ngày 04/3/2019 (điều chỉnh cục bộ quy hoạch chi tiết 1/500 Khu đô thị Cồn Tiến): dự án rộng 311.073,73 m², trong đó <strong>đất cây xanh 47.935,89 m²</strong> (15,4%) và <strong>mặt nước 42.272,33 m²</strong> (13,6%) – cộng lại khoảng <strong>9 ha, gần 29% diện tích</strong>. Riêng <strong>đất dừa nước 37.193,47 m² (khoảng 3,72 ha)</strong>, quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng.</p>
 <p>Dự án nằm liền kề rừng dừa Bảy Mẫu (gần 100 ha) – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An – tại Cẩm Thanh, ngôi làng duy nhất của Việt Nam lọt Top 50 làng đẹp nhất thế giới 2025 do Forbes bình chọn (hạng 20).</p>
 
 <h2>363 sản phẩm, 5 dòng nhà</h2>
@@ -80,6 +80,12 @@ function hh_casamia_balanca_1226_content( $html ) {
 			$html = substr( $html, 0, $a ) . ltrim( substr( $html, $b + 5 ) );
 		}
 	}
+	// Bản 2.20.465: đoạn mở đầu lấy QĐ 553 làm chính – đổi sang Q&A làm chính, QĐ 553 để đối chiếu.
+	$html = str_replace(
+		array( '<p>Theo Quyết định 553/QĐ-UBND ngày 04/3/2019 (điều chỉnh cục bộ quy hoạch chi tiết 1/500 Khu đô thị Cồn Tiến), dự án rộng 311.073,73 m², trong đó', ' Bộ Q&amp;A của chủ đầu tư (4/2026) ghi đất cây xanh, mặt nước 90.613,8 m² (~29,1%) và mật độ xây dựng gộp khoảng 23,1%.</p>' ),
+		array( '<p>Theo bộ Q&amp;A của chủ đầu tư (4/2026), đất cây xanh, mặt nước là <strong>90.613,8 m² (~29,1%)</strong>, mật độ xây dựng gộp khoảng 23,1%. Đối chiếu Quyết định 553/QĐ-UBND ngày 04/3/2019 (điều chỉnh cục bộ quy hoạch chi tiết 1/500 Khu đô thị Cồn Tiến): dự án rộng 311.073,73 m², trong đó', '</p>' ),
+		$html
+	);
 	if ( false !== strpos( $html, '<h2>Số liệu quy hoạch 1/500' ) ) {
 		return $html;
 	}
@@ -108,7 +114,7 @@ add_filter(
 );
 
 function hh_casamia_balanca_1226_apply() {
-	if ( get_option( 'hh_casamia_balanca_1226c' ) ) {
+	if ( get_option( 'hh_casamia_balanca_1226d' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'casamia-balanca-hoi-an', OBJECT, 'du-an' );
@@ -127,7 +133,7 @@ function hh_casamia_balanca_1226_apply() {
 			)
 		);
 	}
-	update_option( 'hh_casamia_balanca_1226c', 1, false );
+	update_option( 'hh_casamia_balanca_1226d', 1, false );
 	do_action( 'litespeed_purge_all' );
 }
 add_action( 'init', 'hh_casamia_balanca_1226_apply', 99 );

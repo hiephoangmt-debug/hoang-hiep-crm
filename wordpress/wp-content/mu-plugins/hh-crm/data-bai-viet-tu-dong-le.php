@@ -5126,6 +5126,26 @@ HTML
 </table>
 <p>Cộng đất cây xanh và mặt nước được 90.208,22 m² – khoảng <strong>9 ha, gần 29%</strong> diện tích. Bộ Q&amp;A của chủ đầu tư ghi 90.613,8 m² (~29,1%) và đất ở 119.307,3 m² (~38,3%), lệch vài trăm m² so với quyết định 2019 – nhiều khả năng do đo đạc, cắm mốc hoặc điều chỉnh nhỏ sau này.</p>
 <!--hh-img:img/casamia-balanca/co-cau-su-dung-dat-quy-hoach-1-500-casamia-balanca.jpg|Quy hoạch 1/500 Casamia Balanca: cơ cấu sử dụng đất bản duyệt 2017 so với điều chỉnh 2019 (biểu đồ Hoàng Hiệp vẽ từ QĐ 553/QĐ-UBND)-->
+<h2>Đối chiếu số liệu Q&amp;A với quy hoạch 1/500 Casamia Balanca</h2>
+<p>Hiệp lấy bộ Q&amp;A của chủ đầu tư (21/4/2026) làm số liệu chính, rồi kiểm từng con số với quy hoạch 1/500 Casamia Balanca (Quyết định 553/QĐ-UBND):</p>
+<table>
+<thead><tr><th>Chỉ tiêu</th><th>Q&amp;A chủ đầu tư</th><th>Quy hoạch 1/500 (QĐ 553)</th><th>Kết quả</th></tr></thead>
+<tbody>
+<tr><td>Diện tích dự án</td><td>31,1 ha</td><td>311.073,73 m²</td><td>Khớp</td></tr>
+<tr><td>Đất ở</td><td>119.307,3 m² (~38,3%)</td><td>119.564,86 m² (38,4%)</td><td>Lệch 257,56 m² (0,2%)</td></tr>
+<tr><td>Cây xanh, mặt nước</td><td>90.613,8 m² (~29,1%)</td><td>47.935,89 + 42.272,33 = 90.208,22 m² (29,0%)</td><td>Lệch 405,58 m² (0,4%)</td></tr>
+<tr><td>Mật độ xây dựng</td><td>Gộp khoảng 23,1%</td><td>Không ghi mật độ gộp, chỉ ghi từng lô</td><td>Chưa đối chiếu được</td></tr>
+<tr><td>Rừng dừa</td><td>Không ghi diện tích</td><td>Đất dừa nước 37.193,47 m², bảo tồn toàn bộ</td><td>Dùng số quy hoạch</td></tr>
+<tr><td>Số sản phẩm</td><td>363</td><td>319 lô thương mại (52 + 106 + 161)</td><td>Khác – cách chia lô đã đổi</td></tr>
+<tr><td>Diện tích lô</td><td>169 – 336 m²</td><td>110 – 135 / 200 – 350 / 360 – 500 m²</td><td>Khác</td></tr>
+<tr><td>Tầng cao</td><td>2 – 3 tầng + tầng kỹ thuật</td><td>Tối đa 3 tầng, tính cả tầng kỹ thuật</td><td>Cần hỏi rõ</td></tr>
+<tr><td>Độ sâu mặt nước</td><td>Trung bình 2 m (theo thủy triều)</td><td>Trung bình 1,5 m</td><td>Lệch</td></tr>
+<tr><td>Điện, nước, cây đường phố</td><td>Điện, viễn thông đi ngầm; nước nhà máy Hội An; cây cách lề 0,6 – 1 m</td><td>Lưới điện đi ngầm; nước nhà máy Hội An; cây cách lề 0,6 – 1 m</td><td>Khớp</td></tr>
+<tr><td>Trường mầm non, khách sạn – hội nghị</td><td>Mầm non đã xong; khách sạn 5*, hội nghị dự kiến 2027</td><td>Đất nhà trẻ 3.352,55 m²; đất thương mại – dịch vụ 28.009,34 m²</td><td>Khớp quỹ đất</td></tr>
+<tr><td>Nhà ở xã hội</td><td>Không nhắc</td><td>23.934,36 m² (ô X1 – X3)</td><td>Đã khởi công 684 căn (7/2026)</td></tr>
+</tbody>
+</table>
+<p>Theo quy hoạch 1/500 Casamia Balanca, hai chỉ tiêu quan trọng nhất – đất ở và cây xanh, mặt nước – lệch dưới 0,5% so với Q&amp;A, có thể do đo đạc, cắm mốc. Phần khác thật sự là cách chia lô và số sản phẩm: Q&amp;A phản ánh phương án bán hàng hiện nay, khác quy hoạch 1/500 Casamia Balanca bản 2019.</p>
 <h2>Quy hoạch 1/500 Casamia Balanca: bản 2017 và bản điều chỉnh 2019 khác nhau thế nào?</h2>
 <ul>
 <li><strong>Mặt nước trong quy hoạch 1/500 Casamia Balanca giảm 1,49 ha</strong> (57.208,61 → 42.272,33 m², từ 18,4% xuống 13,6%) – thay đổi lớn nhất.</li>
