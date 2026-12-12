@@ -455,6 +455,8 @@ html:not([data-kv=hn]) .kv-hn,html:not([data-kv=dn]) .kv-dn,html[data-kv] .kv-de
 .fbf-btn{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px;white-space:nowrap}.fbf-btn:hover{background:#0f63d4}
 @media(max-width:700px){.fbf .wrap{margin:0 16px;padding:16px}.fbf-btn{width:100%;justify-content:center}}
 .ft-fb{display:inline-flex;align-items:center;gap:6px;color:#fff!important;background:#1877f2;padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+.phook{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:4px 0 22px}.phook button{border:0;cursor:pointer;font-family:inherit;text-align:left}.phook .ph-main{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:16px;padding:10px 18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.phook .ph-k{font-size:15px;font-weight:600}.phook .ph-main b{font-size:40px;line-height:1;font-weight:800;color:#ffb066;letter-spacing:-.5px}.phook sup{font-size:13px;color:#ffd2a8}.phook .ph-sub{background:#f47c20;color:#fff;border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:600;box-shadow:0 8px 20px rgba(244,124,32,.35)}.phook .ph-sub b{font-weight:800}.phook .ph-note{color:rgba(255,255,255,.78);font-size:11.5px;line-height:1.45;max-width:560px}@media(max-width:700px){.phook .ph-main b{font-size:34px}.phook .ph-sub{font-size:13.5px}}
+.fabc{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s}.fabc.on{opacity:1;pointer-events:auto;transform:none}
 </style>
 <script>
 (function(){try{var q=new URLSearchParams(location.search),k=(q.get('kv')||'').toLowerCase(),hs=location.hash;
@@ -490,15 +492,30 @@ if(k==='hn'||k==='dn')document.documentElement.setAttribute('data-kv',k);}catch(
     <div>
     <div class="kv-def"><span class="eye">Casamia Balanca Hội An · KĐT Cồn Tiến</span>
     <h1><small>Biệt thự &amp; nhà vườn compound bên sông Cổ Cò</small>Phố cổ, biển và sông.<br><em>Đều ngay cạnh nhà.</em></h1>
-    <p class="sub">10 phút ra <b>phố cổ Hội An</b>, vài phút ra <b>biển An Bàng, Cửa Đại</b>. Sông Cổ Cò được dẫn vào tận trong khu bằng kênh nội khu 20m, sát <b>rừng dừa Bảy Mẫu</b>. Khu đô thị compound cao ráo, hạ tầng đồng bộ, <b>nhà đã xây hiện hữu</b>, không phải chờ.</p></div>
+    <p class="sub">10 phút ra <b>phố cổ Hội An</b>, vài phút ra <b>biển An Bàng, Cửa Đại</b>. Sông Cổ Cò được dẫn vào tận trong khu bằng kênh nội khu 20m, sát <b>rừng dừa Bảy Mẫu</b>. Khu đô thị compound cao ráo, hạ tầng đồng bộ, <b>nhà đã xây hiện hữu</b>, không phải chờ.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div></div>
     <div class="kv-hn"><span class="eye">Casamia Balanca Hội An · dành cho khách ở xa</span>
     <h1><small>Biệt thự sổ hồng lâu dài tại Hội An</small>Ở xa vẫn <em>yên tâm sở hữu.</em></h1>
-    <p class="sub">Chủ đầu tư Đạt Phương vận hành và <b>thuê lại theo chính sách</b> (căn đủ điều kiện), <b>miễn phí quản lý 2 năm</b>, 10 đêm lưu trú mỗi năm*. Một tài sản có sổ, để giữ và để lại cho con cháu.</p></div>
+    <p class="sub">Chủ đầu tư Đạt Phương vận hành và <b>thuê lại theo chính sách</b> (căn đủ điều kiện), <b>miễn phí quản lý 2 năm</b>, 10 đêm lưu trú mỗi năm*. Một tài sản có sổ, để giữ và để lại cho con cháu.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div></div>
     <div class="kv-dn"><span class="eye">Casamia Balanca Hội An · khách Hội An – Đà Nẵng</span>
     <h1><small>Khu nhà ở có ban quản lý, bên sông Cổ Cò</small>Đừng tin quảng cáo. <em>Đến xem trong ngày.</em></h1>
-    <p class="sub">Cổng an ninh, trường mầm non theo quy hoạch trong khu, khoảng 10 phút ra phố cổ. Mùa mưa này, mời anh/chị đến xem <b>cao độ nền và hạ tầng thực tế</b>.</p></div>
+    <p class="sub">Cổng an ninh, trường mầm non theo quy hoạch trong khu, khoảng 10 phút ra phố cổ. Mùa mưa này, mời anh/chị đến xem <b>cao độ nền và hạ tầng thực tế</b>.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div></div>
     <div class="btns">
-      <button class="btn btn-o js-open kv-def" data-title="Nhận bảng giá &amp; căn còn trống tháng 10/2026" data-need="Bảng giá tháng 10/2026">Nhận bảng giá &amp; căn còn trống</button>
+      <button class="btn btn-o js-open kv-def" data-title="Nhận bảng giá &amp; căn còn trống tháng 12/2026" data-need="Bảng giá tháng 12/2026">Nhận bảng giá &amp; căn còn trống</button>
       <button class="btn btn-w js-open kv-def" data-title="Đặt lịch xem nhà mẫu cuối tuần" data-need="Đặt lịch xem nhà mẫu">Đặt lịch xem nhà mẫu</button>
       <button class="btn btn-o js-open kv-hn" data-title="Xem dự án qua video call" data-need="Video call xem dự án (khách ở xa)">Xem dự án qua video call</button>
       <button class="btn btn-w js-open kv-hn" data-title="Đặt lịch đón tại sân bay Đà Nẵng" data-need="Đón sân bay Đà Nẵng">Đón tại sân bay Đà Nẵng</button>
@@ -508,16 +525,16 @@ if(k==='hn'||k==='dn')document.documentElement.setAttribute('data-kv',k);}catch(
     <div class="chips"><span><b>Nhà xây</b> hiện hữu</span><span>Compound <b>363 căn</b></span><span><b>Sổ hồng</b> lâu dài</span></div>
     </div>
     <form class="hero-form f" data-form="Trang chủ – Form đầu trang" novalidate>
-      <div class="kv-def"><b class="hf-t">Xem giá căn đẹp trước khi hết</b>
-      <span class="hf-s">Em gửi bảng giá từng căn + danh sách căn còn trống qua Zalo trong 5 phút.</span></div>
+      <div class="kv-def"><b class="hf-t">Nhận danh sách căn từ 10,4 tỷ</b>
+      <span class="hf-s">Bảng giá từng căn đã trừ chiết khấu + căn còn trống, em gửi qua Zalo trong 5 phút.</span></div>
       <div class="kv-hn"><b class="hf-t">Xem dự án qua video call</b>
       <span class="hf-s">Em gọi video đi một vòng nhà mẫu, kèm bảng giá và mẫu hợp đồng thuê lại để anh/chị đọc trước.</span></div>
       <div class="kv-dn"><b class="hf-t">Đặt lịch xem thực tế</b>
       <span class="hf-s">Hẹn tại nhà mẫu hoặc đón tận nhà. Mưa vẫn đi xem, xem luôn hạ tầng sau mưa.</span></div>
       <input name="phone" type="tel" inputmode="tel" placeholder="Số Zalo của anh/chị *" autocomplete="tel" aria-label="Số điện thoại" required>
-      <input type="hidden" name="need" value="Bảng giá + căn còn trống (đầu trang)">
+      <input type="hidden" name="need" value="Danh sách căn từ 10,4 tỷ (form đầu trang)">
       <p class="err" role="alert"></p>
-      <button class="btn btn-o" type="submit"><span class="kv-def">Gửi bảng giá cho tôi →</span><span class="kv-hn">Đặt lịch video call →</span><span class="kv-dn">Giữ lịch xem →</span></button>
+      <button class="btn btn-o" type="submit"><span class="kv-def">Gửi danh sách căn giá tốt →</span><span class="kv-hn">Đặt lịch video call →</span><span class="kv-dn">Giữ lịch xem →</span></button>
       <small>✓ Miễn phí &nbsp;·&nbsp; ✓ Không làm phiền &nbsp;·&nbsp; ✓ Tư vấn trực tiếp: Hoàng Hiệp</small>
     </form>
   </div>
@@ -967,6 +984,7 @@ if(k==='hn'||k==='dn')document.documentElement.setAttribute('data-kv',k);}catch(
   </form>
 </div>
 <button class="fabc js-open" data-title="Nhận bảng giá &amp; căn còn trống" data-need="Bảng giá (nút nổi)">🔥 Nhận bảng giá</button>
+<script>(function(){var b=document.querySelector('.fabc');if(!b)return;function f(){b.classList.toggle('on',scrollY>innerHeight*0.9)}addEventListener('scroll',f,{passive:true});f()})();</script>
 <div class="qdock" id="qdock" aria-label="Liên hệ nhanh">
   <a class="qd-chat" href="#hoi-ngay" aria-label="Chat với tư vấn viên" onclick="if(window.gtag)gtag('event','fab_chat_click');if(window.CasamiaChat){CasamiaChat.open();return false}"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.4 1.2 4.6 3.1 6.1L4.4 21l3.6-1.8c1.2.4 2.6.6 4 .6 5.5 0 10-3.9 10-8.6S17.5 3 12 3zm-4.5 10a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8zm4.5 0a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8zm4.5 0a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8z"/></svg></a>
   <a class="qd-zalo" href="https://zalo.me/0904567009" target="_blank" rel="noopener" aria-label="Chat Zalo 0904 567 009" onclick="if(window.gtag)gtag('event','fab_zalo_click')">Zalo</a>

@@ -727,6 +727,7 @@
 .fbf-btn{display:inline-flex;align-items:center;gap:8px;background:#1877f2;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px;white-space:nowrap}.fbf-btn:hover{background:#0f63d4}
 @media(max-width:700px){.fbf .wrap{margin:0 16px;padding:16px}.fbf-btn{width:100%;justify-content:center}}
 .ft-fb{display:inline-flex;align-items:center;gap:6px;color:#fff!important;background:#1877f2;padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+.phook{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:4px 0 22px}.phook button{border:0;cursor:pointer;font-family:inherit;text-align:left}.phook .ph-main{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:16px;padding:10px 18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.phook .ph-k{font-size:15px;font-weight:600}.phook .ph-main b{font-size:40px;line-height:1;font-weight:800;color:#ffb066;letter-spacing:-.5px}.phook sup{font-size:13px;color:#ffd2a8}.phook .ph-sub{background:#f47c20;color:#fff;border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:600;box-shadow:0 8px 20px rgba(244,124,32,.35)}.phook .ph-sub b{font-weight:800}.phook .ph-note{color:rgba(255,255,255,.78);font-size:11.5px;line-height:1.45;max-width:560px}@media(max-width:700px){.phook .ph-main b{font-size:34px}.phook .ph-sub{font-size:13.5px}}
 </style>
 <script>
   // Có JavaScript: bật hiệu ứng hiện dần. Chốt an toàn: sau 2,5 giây mọi khối tự hiện dù mã phía sau có lỗi.
@@ -800,18 +801,33 @@ html:not([data-kv=hn]) .kv-hn,html:not([data-kv=dn]) .kv-dn,html[data-kv] .kv-de
       <div class="kv-hn">
       <h1 class="serif"><span class="eyebrow" style="display:flex;font-family:'Be Vietnam Pro',sans-serif;margin-bottom:14px">Biệt thự Casamia Balanca · dành cho khách ở xa</span>Ở xa vẫn yên tâm sở hữu.<br><em>Có sổ, có người lo vận hành.</em></h1>
       <p class="sub">Biệt thự sổ hồng lâu dài tại Hội An của Tập đoàn Đạt Phương. Chủ đầu tư vận hành và thuê lại theo chính sách (căn đủ điều kiện), miễn phí quản lý 2 năm. Một tài sản để giữ, và để lại cho con cháu.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div>
       <div class="hline"><div><b>Sổ</b><span>sở hữu lâu dài</span></div><div><b>2 năm</b><span>miễn phí quản lý</span></div><div><b>10 đêm</b><span>lưu trú/năm*</span></div><div><b>1h20</b><span>bay từ Hà Nội</span></div></div>
       <div class="ctas"><button class="btn btn-orange js-open" data-title="Xem dự án qua video call" data-need="Video call xem dự án (khách ở xa)">Xem dự án qua video call</button><button class="btn btn-ghost js-open" data-title="Đặt lịch đón tại sân bay Đà Nẵng" data-need="Đón sân bay Đà Nẵng đi xem dự án">Đón tại sân bay Đà Nẵng</button></div>
     </div>
     <div class="kv-dn">
       <h1 class="serif"><span class="eyebrow" style="display:flex;font-family:'Be Vietnam Pro',sans-serif;margin-bottom:14px">Biệt thự Casamia Balanca · khách Hội An – Đà Nẵng</span>Đừng tin quảng cáo.<br><em>Đến xem tận mắt, trong ngày.</em></h1>
       <p class="sub">Khu nhà ở có ban quản lý, có cổng an ninh, trường mầm non theo quy hoạch trong khu, cách phố cổ khoảng 10 phút. Mùa mưa này, mời anh/chị đến xem cao độ nền và hạ tầng thực tế.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div>
       <div class="hline"><div><b>10'</b><span>tới phố cổ</span></div><div><b>Trường</b><span>mầm non theo quy hoạch</span></div><div><b>Có</b><span>ban quản lý</span></div><div><b>Nhà mẫu</b><span>xem được ngay</span></div></div>
       <div class="ctas"><button class="btn btn-orange js-open" data-title="Đặt lịch đi xem trong ngày" data-need="Đi xem thực tế trong ngày (khách Hội An–ĐN)">Đi xem trong ngày</button><button class="btn btn-ghost js-open" data-title="Đăng ký xem dự án ngay mùa mưa" data-need="Xem dự án mùa mưa">Xem ngay mùa mưa</button></div>
     </div>
     <div class="kv-def">
       <h1 class="serif"><span class="eyebrow" style="display:flex;font-family:'Be Vietnam Pro',sans-serif;margin-bottom:14px">Bất động sản Hội An · sổ hồng lâu dài</span><span class="js-count" data-to="31.1" data-dec="1">31,1</span> ha sông nước &amp; rừng dừa.<br><em>Chỉ 363 gia đình.</em></h1>
       <p class="sub">10 phút ra phố cổ Hội An, vài phút ra biển An Bàng, Cửa Đại. Sông Cổ Cò dẫn vào tận trong khu, sát rừng dừa Bảy Mẫu. Khu compound cao ráo, đồng bộ, nhà đã xây hiện hữu, không phải chờ.</p>
+      <div class="phook">
+      <button type="button" class="ph-main js-open" data-title="Nhận danh sách căn giá từ 10,4 tỷ" data-need="Căn giá tốt từ 10,4 tỷ (dải giá đầu trang)"><span class="ph-k">Biệt thự Hội An chỉ từ</span><b>10,4 tỷ</b><sup>¹</sup></button>
+      <button type="button" class="ph-sub js-open" data-title="Nhận danh sách căn hoàn thiện sẵn chiết khấu 15%" data-need="Căn hoàn thiện cơ bản CK 15% từ 11,9 tỷ (dải giá đầu trang)">Hoàn thiện sẵn từ <b>11,9 tỷ</b><sup>²</sup> · chiết khấu 15% · cọc 300 triệu</button>
+      <small class="ph-note">¹ Park Home nhận thô, đã trừ chiết khấu 3,5 tỷ (CSBH 09/2026). ² Park Home dãy SL1-2 hoàn thiện cơ bản, thanh toán nhanh 95% (CSBH 11/2026). Giá gồm VAT, áp dụng căn trong danh sách CĐT.</small>
+    </div>
       <div class="hline">
         <div><b><span class="js-count" data-to="363" data-dec="0">363</span></b><span>căn biệt thự</span></div>
         <div><b>10'</b><span>tới phố cổ</span></div>
@@ -828,8 +844,8 @@ html:not([data-kv=hn]) .kv-hn,html:not([data-kv=dn]) .kv-dn,html[data-kv] .kv-de
     <div class="card-form lux-form" id="form-top">
       <form class="js-lead" data-form="Hero">
         <div class="kv-def"><span class="form-kicker">Dành riêng cho khách quan tâm</span>
-        <h3 class="serif">Đăng ký tham quan riêng</h3>
-        <p class="form-sub">Nhận mặt bằng, bảng giá căn còn trống và lịch xem nhà mẫu. Em gửi qua Zalo trong 5 phút.</p></div>
+        <h3 class="serif">Nhận danh sách căn từ 10,4 tỷ</h3>
+        <p class="form-sub">Bảng giá từng căn đã trừ chiết khấu, căn còn trống và lịch xem nhà mẫu. Em gửi qua Zalo trong 5 phút.</p></div>
         <div class="kv-hn"><span class="form-kicker">Ở Hà Nội vẫn xem được</span>
         <h3 class="serif">Xem dự án qua video call</h3>
         <p class="form-sub">Em gọi video đi một vòng nhà mẫu và các phân khu. Kèm bảng giá, mẫu hợp đồng thuê lại để anh/chị đọc trước.</p></div>
@@ -846,7 +862,7 @@ html:not([data-kv=hn]) .kv-hn,html:not([data-kv=dn]) .kv-dn,html[data-kv] .kv-de
           <option>Đầu tư nhận tiền thuê hằng tháng</option>
         </select></label>
         <div class="form-err"></div>
-        <button class="btn btn-orange btn-block"><span class="kv-def">Giữ lịch tham quan</span><span class="kv-hn">Đặt lịch video call</span><span class="kv-dn">Giữ lịch xem</span></button>
+        <button class="btn btn-orange btn-block"><span class="kv-def">Gửi danh sách căn cho tôi</span><span class="kv-hn">Đặt lịch video call</span><span class="kv-dn">Giữ lịch xem</span></button>
         <p class="micro">Thông tin được bảo mật, chỉ dùng để tư vấn dự án.</p>
       </form>
     </div>
