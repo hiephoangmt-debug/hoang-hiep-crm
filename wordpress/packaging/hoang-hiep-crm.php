@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hoàng Hiệp CRM
  * Description: Dự án, nhà đất mua bán / cho thuê, khách hàng tiềm năng và dữ liệu dự án Đà Nẵng cho hiephoangmt.com. Dùng kèm giao diện Hoàng Hiệp.
- * Version: 2.20.462
+ * Version: 2.20.463
  * Author: Hoàng Hiệp
  * Requires PHP: 7.4
  */
@@ -14,7 +14,7 @@ if ( defined( 'HH_CRM_VERSION' ) ) {
 	return;
 }
 
-define( 'HH_CRM_VERSION', '2.20.462' );
+define( 'HH_CRM_VERSION', '2.20.463' );
 define( 'HH_CRM_DIR', __DIR__ . '/hh-crm/' );
 define( 'HH_CRM_URL', plugin_dir_url( __FILE__ ) . 'hh-crm/' );
 
@@ -174,6 +174,7 @@ require HH_CRM_DIR . 'data-thoi-han-nobu-soleil-1226.php';
 require HH_CRM_DIR . 'data-sun-saphia-dai-dien-1226.php';
 require HH_CRM_DIR . 'data-c3-thiet-ke-1226.php';
 require HH_CRM_DIR . 'data-peninsula-12-2026.php';
+require HH_CRM_DIR . 'data-casamia-balanca-1226.php';
 require HH_CRM_DIR . 'data-fours-tien-do-12-2026.php';
 require HH_CRM_DIR . 'data-nobu-11-2026.php';
 require HH_CRM_DIR . 'data-nobu-noi-that-1311.php';

@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.462**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.463**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.463 (giao diện 2.16.72)
+
+- Casamia Balanca: thống nhất thông số theo chủ đầu tư – 8 ha cây xanh – mặt nước, 3,6 ha rừng dừa nước tự nhiên được bảo tồn; rừng dừa Bảy Mẫu liền kề; phía Đông Nam là vịnh Cửa Đại – sông Cổ Cò; thêm sân bay Đà Nẵng, sân bay Chu Lai, hành lang du lịch ven biển (Hoiana, Vinpearl Nam Hội An, Tam Thanh), Clubhouse.
+- Sơ đồ hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai cho bài vị trí Casamia Balanca.
 
 ## Có gì mới – 2.20.462 (giao diện 2.16.72)
 

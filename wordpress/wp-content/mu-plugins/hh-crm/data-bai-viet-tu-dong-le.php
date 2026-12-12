@@ -4872,6 +4872,226 @@ HTML
 		'sources'  => array( 'https://noburesidencesdanang.vn/' ),
 	);
 
+	/* ---------------- 12/12 08:00 – Rừng dừa Casamia Balanca: 3,6 ha bảo tồn, 8 ha cây xanh – mặt nước (thông số CĐT) ---------------- */
+	$posts[] = array(
+		'slug'     => 'rung-dua-casamia-balanca-3-6-ha',
+		'title'    => 'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được bảo tồn, 8 ha cây xanh – mặt nước sát rừng dừa Bảy Mẫu',
+		'excerpt'  => 'Theo thông số chủ đầu tư, Casamia Balanca giữ nguyên 3,6 ha rừng dừa nước tự nhiên và dành 8 ha cho cây xanh – mặt nước, nằm liền kề rừng dừa Bảy Mẫu gần 100 ha tại Cẩm Thanh, Hội An.',
+		'keyword'  => 'rừng dừa Casamia Balanca',
+		'keywords_extra' => array( 'Casamia Balanca 8 ha cây xanh', 'rừng dừa Bảy Mẫu', 'biệt thự sinh thái Hội An' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2026-12-12 08:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia Balanca', 'Rừng dừa Bảy Mẫu', 'Cẩm Thanh', 'Biệt thự Hội An' ),
+		'image'    => 'plugin:img/casamia-balanca/casamia-balanca-flycam-toan-canh-thi-cong.jpg',
+		'image_alt' => 'Rừng dừa Casamia Balanca – flycam thực tế khu đô thị bên sông, nhìn ra vịnh Cửa Đại',
+		'content'  => <<<HTML
+<p><strong>Rừng dừa Casamia Balanca</strong> là điểm khác biệt lớn nhất của khu đô thị sinh thái 31,1 ha tại Cẩm Thanh, Hội An. Theo thông số chủ đầu tư Đạt Phương, dự án giữ nguyên <strong>3,6 ha rừng dừa nước tự nhiên</strong> trong quy hoạch và dành tổng cộng <strong>8 ha cho cây xanh – mặt nước</strong>. Ranh dự án nằm liền kề rừng dừa Bảy Mẫu – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.</p>
+<p>Đây là hai con số Hiệp dùng thống nhất khi tư vấn: 8 ha cây xanh – mặt nước và 3,6 ha rừng dừa bảo tồn. Khách nhớ được hai con số này sẽ hình dung đúng quy mô mảng xanh, thay vì các tỷ lệ phần trăm mỗi nơi ghi một kiểu.</p>
+<!--hh-featured-->
+<h2>Rừng dừa Casamia Balanca: các thông số chính</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Thông số</th></tr></thead>
+<tbody>
+<tr><td>Quy mô dự án</td><td>31,1 ha – Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ)</td></tr>
+<tr><td>Cây xanh – mặt nước</td><td>8 ha (theo thông số chủ đầu tư)</td></tr>
+<tr><td>Rừng dừa Casamia Balanca được bảo tồn</td><td>3,6 ha, giữ nguyên trong quy hoạch</td></tr>
+<tr><td>Liền kề</td><td>Rừng dừa Bảy Mẫu, gần 100 ha</td></tr>
+<tr><td>Phía Đông Nam</td><td>Vịnh Cửa Đại, sông Cổ Cò</td></tr>
+<tr><td>Pháp lý</td><td>Đã cấp giấy chứng nhận cho các lô đất ở (tháng 8/2026)</td></tr>
+</tbody>
+</table>
+<h2>Vì sao rừng dừa Casamia Balanca 3,6 ha được giữ lại?</h2>
+<p>Rừng dừa nước là hệ sinh thái nước lợ đặc trưng của vùng cửa sông Cẩm Thanh, nơi sông Thu Bồn, sông Trường Giang và sông Lộ Cảnh Giang gặp biển. Theo <a href="https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm" target="_blank" rel="noopener">Báo Người Lao Động</a>, rừng dừa Bảy Mẫu rộng gần 100 ha, giữ nhiều nét của hệ sinh thái rừng ngập mặn cửa sông, được xem như "lá phổi" điều hòa khí hậu cho Hội An.</p>
+<p>Thay vì san lấp, quy hoạch giữ 3,6 ha rừng dừa nước tự nhiên làm lõi xanh. Phần rừng dừa Casamia Balanca này nối liền về mặt cảnh quan với rừng dừa Bảy Mẫu bên ngoài, nên cư dân nhìn thấy dừa nước, kênh rạch và mặt nước ngay trong khu ở chứ không phải đi xa.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-flycam-toan-canh-thi-cong.jpg|Rừng dừa Casamia Balanca nhìn từ flycam thực tế: dãy nhà vườn, kênh nội khu, phía xa là vịnh Cửa Đại và biển-->
+<h2>Quanh rừng dừa Casamia Balanca: 8 ha cây xanh – mặt nước gồm những gì?</h2>
+<ul>
+<li><strong>Nipa Park:</strong> đường dạo trong rừng dừa Casamia Balanca, cầu cảng, lầu vọng cảnh.</li>
+<li><strong>Floral Park:</strong> công viên hoa giấy, cổng chào hoa giấy ở lối vào chính.</li>
+<li><strong>Wellness:</strong> vườn yoga, đường dạo sinh thái, bãi cỏ thiền.</li>
+<li><strong>Grand Central Park:</strong> quảng trường, hồ vô cực, bể bơi tiêu chuẩn Olympic.</li>
+<li><strong>Kênh nội khu và sông Cổ Cò:</strong> biệt thự ven kênh có bến thuyền trước nhà.</li>
+</ul>
+<p>Danh sách tiện ích chi tiết theo từng công viên xem tại bài <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>. Trong bài này Hiệp chỉ tập trung vào phần mảng xanh và mặt nước.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-ho-boi-vuon-dua.jpg|Hồ bơi giữa hàng dừa và trụ hoa giấy – một phần mảng xanh 8 ha của Casamia Balanca (ảnh thực tế)-->
+<h2>Rừng dừa Casamia Balanca và không gian sống thực tế</h2>
+<p>Casamia Balanca đã có hạ tầng, nhà vườn và tiện ích hiện hữu. Ảnh flycam thực tế cho thấy các dãy nhà vườn, kênh nội khu, sân thể thao và phần rừng dừa Casamia Balanca nằm sát sông, phía xa là vịnh Cửa Đại. Cư dân có thể chơi pickleball, đạp xe, chạy bộ trên đường nội khu rợp bóng cây và dùng fitness &amp; pool tại Clubhouse.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-san-pickleball.jpg|Sân pickleball nội khu Casamia Balanca (ảnh thực tế)-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Ở Hội An, đất ở có rừng dừa tự nhiên và mặt nước ngay trong khu là thứ không thể tạo thêm. Vì vậy rừng dừa Casamia Balanca và mảng xanh 8 ha là lợi thế dài hạn: giữ nhiệt độ mát hơn, giảm bê tông hóa, và tạo trải nghiệm "ở trong thiên nhiên" mà khách thuê nghỉ dưỡng sẵn sàng trả giá cao hơn.</p>
+<p>Với người mua để ở, nên ưu tiên căn gần rừng dừa Casamia Balanca (Nipa Park) hoặc ven kênh nếu thích yên tĩnh; căn gần Grand Central Park nếu muốn đi bộ tới bể bơi, gym. Với người mua cho thuê, các căn view rừng dừa hoặc mặt nước thường dễ chụp ảnh, dễ bán phòng hơn trên các nền tảng lưu trú.</p>
+<p>Đọc thêm: <a href="/chinh-sach-ban-hang-casamia-balanca/">chính sách bán hàng Casamia Balanca</a> và <a href="/phap-ly-so-hong-casamia-balanca/">pháp lý sổ hồng Casamia Balanca</a>.</p>
+<h2>Dự án liên quan</h2>
+<ul>
+<li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – trang dự án: bảng hàng Park Home, Forestside Villa, chính sách mới nhất.</li>
+<li><a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> – khu biệt thự sinh thái đã bàn giao cùng vùng rừng dừa Cẩm Thanh.</li>
+</ul>
+<p class="src">Nguồn: thông số chủ đầu tư Đạt Phương (8 ha cây xanh – mặt nước, 3,6 ha rừng dừa nước tự nhiên được bảo tồn); Báo Người Lao Động (rừng dừa Bảy Mẫu gần 100 ha). Ảnh: flycam và ảnh tiện ích thực tế tại dự án.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Rừng dừa Casamia Balanca: 3,6 ha bảo tồn, 8 ha xanh',
+			'desc'      => 'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được bảo tồn, 8 ha cây xanh – mặt nước, liền kề rừng dừa Bảy Mẫu gần 100 ha tại Cẩm Thanh.',
+			'points'    => array(
+				'Rừng dừa Casamia Balanca: 3,6 ha rừng dừa nước tự nhiên được giữ nguyên trong quy hoạch',
+				'8 ha cây xanh – mặt nước theo thông số chủ đầu tư',
+				'Liền kề rừng dừa Bảy Mẫu gần 100 ha – vùng đệm Khu dự trữ sinh quyển',
+				'Phía Đông Nam là vịnh Cửa Đại, sông Cổ Cò',
+			),
+			'faq'       => array(
+				array( 'Casamia Balanca có bao nhiêu ha cây xanh – mặt nước?', 'Theo thông số chủ đầu tư, dự án có 8 ha cây xanh – mặt nước, trong đó 3,6 ha rừng dừa nước tự nhiên được bảo tồn.' ),
+				array( 'Casamia Balanca có gần rừng dừa Bảy Mẫu không?', 'Có. Dự án nằm liền kề rừng dừa Bảy Mẫu, rộng gần 100 ha, vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.' ),
+				array( 'Rừng dừa trong dự án dùng làm gì?', 'Là lõi xanh Nipa Park với đường dạo rừng dừa nước, cầu cảng, lầu vọng cảnh cho cư dân.' ),
+				array( 'Dự án đã có tiện ích thực tế chưa?', 'Đã có hạ tầng, nhà vườn, hồ bơi, sân pickleball, đường nội khu và Clubhouse hiện hữu.' ),
+			),
+		),
+		'sources'  => array(
+			'https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm',
+		),
+	);
+
+	/* ---------------- 12/12 15:00 – Cẩm Thanh Top 50 làng đẹp nhất thế giới (Forbes 2025) ---------------- */
+	$posts[] = array(
+		'slug'     => 'cam-thanh-top-50-lang-dep-nhat-the-gioi',
+		'title'    => 'Cẩm Thanh top 50 làng đẹp nhất thế giới: không chỉ rừng dừa, thuyền thúng – mà là đồng lúa, lũy tre, nếp sống làng quê',
+		'excerpt'  => 'Cẩm Thanh (Hội An) đứng hạng 20 trong Top 50 làng đẹp nhất thế giới 2025 do Forbes bình chọn – ngôi làng duy nhất của Việt Nam. Ngoài rừng dừa Bảy Mẫu, Cẩm Thanh còn có đồng lúa, lũy tre, đường làng và nhịp sống chậm.',
+		'keyword'  => 'Cẩm Thanh top 50 làng đẹp nhất',
+		'keywords_extra' => array( 'làng Cẩm Thanh Hội An', 'Forbes làng đẹp nhất thế giới 2025', 'sống ở Cẩm Thanh' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2026-12-12 15:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Cẩm Thanh', 'Hội An', 'Casamia Balanca', 'Du lịch cộng đồng' ),
+		'image'    => 'plugin:img/casamia-hoi-an/casamia-hoi-an-duong-noi-khu-hang-dua.jpg',
+		'image_alt' => 'Cẩm Thanh top 50 làng đẹp nhất thế giới – đường hàng dừa trong khu Casamia tại Cẩm Thanh, Hội An (ảnh thực tế)',
+		'content'  => <<<HTML
+<p>Thông tin <strong>Cẩm Thanh top 50 làng đẹp nhất</strong> thế giới đã khiến ngôi làng ven Hội An được chú ý trở lại. Theo <a href="https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm" target="_blank" rel="noopener">Báo Người Lao Động</a>, tháng 9/2025 tạp chí Forbes công bố danh sách 50 làng đẹp nhất thế giới năm 2025, trong đó Cẩm Thanh xếp hạng 20 và là ngôi làng duy nhất của Việt Nam được vinh danh.</p>
+<p>Nhắc đến Cẩm Thanh, nhiều người chỉ nghĩ đến rừng dừa và thuyền thúng. Nhưng điều làm nên một ngôi làng top 50 là cả một nếp sống: đồng lúa, lũy tre, đường làng, miếu thờ và những con người sống chậm bên sông.</p>
+<!--hh-featured-->
+<h2>Cẩm Thanh top 50 làng đẹp nhất: vì sao được chọn?</h2>
+<table>
+<thead><tr><th>Đặc điểm</th><th>Nội dung</th></tr></thead>
+<tbody>
+<tr><td>Cẩm Thanh top 50 làng đẹp nhất – xếp hạng</td><td>Hạng 20/50 làng đẹp nhất thế giới 2025 (Forbes), đại diện duy nhất của Việt Nam</td></tr>
+<tr><td>Địa hình</td><td>"Cuối sông đầu biển" – nơi sông Thu Bồn, Trường Giang, Lộ Cảnh Giang đổ ra biển</td></tr>
+<tr><td>Hệ sinh thái</td><td>Nước lợ, vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An</td></tr>
+<tr><td>Rừng dừa Bảy Mẫu</td><td>Gần 100 ha, được bao quanh bởi cồn cát, cù lao</td></tr>
+<tr><td>Cảnh quan làng</td><td>Sông, đồng lúa, lũy tre, cụm dừa, đình miếu, đường làng</td></tr>
+<tr><td>Du lịch cộng đồng</td><td>Thuyền thúng, lớp nấu ăn, homestay, sản phẩm từ dừa, hải sản gần bờ</td></tr>
+</tbody>
+</table>
+<h2>Cẩm Thanh top 50 làng đẹp nhất không chỉ nhờ rừng dừa: đồng lúa, lũy tre, nếp sống</h2>
+<p>Theo mô tả của địa phương, sông nước, ruộng lúa, lũy tre, cụm dừa, nơi thờ tự truyền thống và những con đường làng đã cùng nhau dệt nên Cẩm Thanh như một bức tranh thủy mặc. Sáng sớm, người dân ra đồng, ra sông; chiều xuống, xe đạp chậm rãi trên đường làng giữa hai bên lúa xanh. Đây là nhịp sống làm nên Cẩm Thanh top 50 làng đẹp nhất, và là thứ khách nước ngoài tìm đến để trải nghiệm.</p>
+<p>Rừng dừa Bảy Mẫu và thuyền thúng chỉ là một phần. Khi giới thiệu Cẩm Thanh top 50 làng đẹp nhất thế giới với khách mua nhà, Hiệp thường nhấn mạnh phần "làng": không khí trong lành, không gian thấp tầng, cộng đồng gắn bó, cách phố cổ Hội An một quãng ngắn nhưng yên tĩnh hơn hẳn.</p>
+<!--hh-img:img/casamia-hoi-an/casamia-hoi-an-duong-noi-khu-hang-dua.jpg|Cẩm Thanh top 50 làng đẹp nhất thế giới – đường hàng dừa trong khu biệt thự sinh thái tại Cẩm Thanh (ảnh thực tế)-->
+<h2>Du lịch cộng đồng giữ Cẩm Thanh top 50 làng đẹp nhất</h2>
+<p>Các mô hình du lịch cộng đồng như thuyền thúng, lớp học nấu ăn, homestay cùng sản phẩm từ dừa và hải sản gần bờ đã biến hệ sinh thái rừng dừa thành nguồn thu nhập lâu dài cho người dân. Nhờ đó áp lực khai thác thiên nhiên giảm đi so với mô hình du lịch đại trà.</p>
+<p>Ngày 22/9/2025, UBND phường Hội An Đông công bố đưa vào hoạt động bến thủy nội địa du lịch Thanh Tam, phục vụ lượng khách ngày càng tăng đến khu di tích Cẩm Thanh – rừng dừa Bảy Mẫu. Danh hiệu Cẩm Thanh top 50 làng đẹp nhất thế giới được kỳ vọng giúp địa phương xây dựng thương hiệu điểm đến "xanh – di sản – bền vững".</p>
+<h2>Sống ở Cẩm Thanh top 50 làng đẹp nhất: chọn bất động sản nào?</h2>
+<p>Cẩm Thanh nằm trong vùng đệm sinh quyển nên đất ở mới rất hạn chế, chủ yếu trong các khu đô thị sinh thái đã có quy hoạch. Khu đô thị Cồn Tiến – <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca</a> rộng 31,1 ha, có 8 ha cây xanh – mặt nước và 3,6 ha rừng dừa nước tự nhiên được bảo tồn (theo thông số chủ đầu tư), liền kề rừng dừa Bảy Mẫu. Đây là lựa chọn cho ai muốn sống giữa không gian làng quê Cẩm Thanh nhưng vẫn có tiện ích đô thị như Clubhouse, sân pickleball, bể bơi, trường mầm non.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-dap-xe-quang-truong.jpg|Đạp xe quanh quảng trường hồ nước cổng chào Casamia Balanca tại Cẩm Thanh (ảnh thực tế)-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Danh hiệu Cẩm Thanh top 50 làng đẹp nhất thế giới là "chứng nhận" quốc tế cho chất lượng sống và giá trị du lịch của khu vực. Với bất động sản, nó có hai tác động: lượng khách lưu trú dài ngày tăng, kéo theo nhu cầu thuê biệt thự, nhà vườn; và quỹ đất ở bị giới hạn vì vùng đệm sinh quyển phải được bảo vệ.</p>
+<p>Hiệp khuyên khách chọn sản phẩm có pháp lý rõ (đã có sổ), nằm trong khu quy hoạch đồng bộ, tránh mua đất nhỏ lẻ chưa rõ quy hoạch trong vùng đệm. Đọc thêm: <a href="/rung-dua-casamia-balanca-3-6-ha/">rừng dừa Casamia Balanca</a> và <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca 5 công viên</a>.</p>
+<h2>Dự án liên quan</h2>
+<ul>
+<li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – khu đô thị sinh thái đang mở bán tại Cẩm Thanh, liền kề rừng dừa Bảy Mẫu.</li>
+<li><a href="/du-an/casamia-hoi-an/">Casamia Hội An</a> – khu biệt thự sinh thái đã bàn giao tại Võng Nhi, Cẩm Thanh.</li>
+</ul>
+<p class="src">Nguồn: Báo Người Lao Động (theo UBND phường Hội An Đông) về danh sách Top 50 làng đẹp nhất thế giới 2025 của Forbes; thông số dự án theo chủ đầu tư Đạt Phương. Ảnh thực tế tại các khu Casamia ở Cẩm Thanh.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Cẩm Thanh top 50 làng đẹp nhất: hạng 20 Forbes 2025',
+			'desc'      => 'Cẩm Thanh top 50 làng đẹp nhất thế giới 2025, hạng 20 theo Forbes: không chỉ rừng dừa Bảy Mẫu mà còn đồng lúa, lũy tre, nếp sống làng quê Hội An.',
+			'points'    => array(
+				'Cẩm Thanh top 50 làng đẹp nhất thế giới 2025, hạng 20 (Forbes)',
+				'Ngôi làng duy nhất của Việt Nam trong danh sách',
+				'Rừng dừa Bảy Mẫu gần 100 ha, cùng đồng lúa, lũy tre, đường làng',
+				'Casamia Balanca: 8 ha cây xanh – mặt nước, 3,6 ha rừng dừa bảo tồn tại Cẩm Thanh',
+			),
+			'faq'       => array(
+				array( 'Cẩm Thanh xếp hạng bao nhiêu trong Top 50 làng đẹp nhất thế giới?', 'Hạng 20 trong danh sách năm 2025 của Forbes và là ngôi làng duy nhất của Việt Nam.' ),
+				array( 'Cẩm Thanh có gì ngoài rừng dừa?', 'Đồng lúa, lũy tre, đình miếu, đường làng, nơi ba con sông gặp biển và các mô hình du lịch cộng đồng.' ),
+				array( 'Rừng dừa Bảy Mẫu rộng bao nhiêu?', 'Gần 100 ha, là vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An.' ),
+				array( 'Muốn sống ở Cẩm Thanh nên chọn dự án nào?', 'Nên chọn khu quy hoạch đồng bộ, pháp lý rõ như Casamia Balanca, liền kề rừng dừa Bảy Mẫu.' ),
+			),
+		),
+		'sources'  => array(
+			'https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm',
+		),
+	);
+
+	/* ---------------- 13/12 09:00 – Vị trí Casamia Balanca trên hành lang du lịch ven biển ---------------- */
+	$posts[] = array(
+		'slug'     => 'vi-tri-casamia-balanca-hanh-lang-ven-bien',
+		'title'    => 'Vị trí Casamia Balanca trên hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai: sát Bảy Mẫu, hướng vịnh Cửa Đại',
+		'excerpt'  => 'Vị trí Casamia Balanca: liền kề rừng dừa Bảy Mẫu, phía Đông Nam là vịnh Cửa Đại – sông Cổ Cò, nằm giữa chuỗi điểm đến ven biển từ Đà Nẵng qua Hội An, Hoiana, Vinpearl Nam Hội An đến biển Tam Thanh, nối sân bay Đà Nẵng và sân bay Chu Lai.',
+		'keyword'  => 'vị trí Casamia Balanca',
+		'keywords_extra' => array( 'hành lang du lịch ven biển Đà Nẵng Hội An', 'Casamia Balanca sân bay Chu Lai', 'đường Võ Chí Công' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2026-12-13 09:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia Balanca', 'Hội An', 'Võ Chí Công', 'Hành lang ven biển' ),
+		'image'    => 'plugin:img/casamia-balanca/so-do-hanh-lang-du-lich-ven-bien-casamia-balanca.jpg',
+		'image_alt' => 'Vị trí Casamia Balanca trên sơ đồ hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai (sơ đồ minh hoạ)',
+		'content'  => <<<HTML
+<p><strong>Vị trí Casamia Balanca</strong> nằm ở điểm giữa của dải du lịch ven biển dài nhất miền Trung: từ biển Mỹ Khê, Ngũ Hành Sơn, qua phố cổ Hội An, Cẩm Thanh, xuống Hoiana, Vinpearl Nam Hội An, biển Tam Thanh và sân bay Chu Lai. Dự án thuộc Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ), liền kề rừng dừa Bảy Mẫu, phía Đông Nam là vịnh Cửa Đại và sông Cổ Cò.</p>
+<p>Hiệp vẽ lại sơ đồ dưới đây để khách thấy rõ chuỗi điểm đến kéo dài suốt bờ biển, thay vì chỉ nhìn một khu đất trên ảnh vệ tinh.</p>
+<!--hh-featured-->
+<!--hh-img:img/casamia-balanca/so-do-hanh-lang-du-lich-ven-bien-casamia-balanca.jpg|Vị trí Casamia Balanca trên hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai (sơ đồ minh hoạ, không theo tỷ lệ)-->
+<h2>Vị trí Casamia Balanca: xung quanh có gì?</h2>
+<table>
+<thead><tr><th>Hướng</th><th>Điểm kết nối</th></tr></thead>
+<tbody>
+<tr><td>Liền kề vị trí Casamia Balanca</td><td>Rừng dừa Bảy Mẫu gần 100 ha – vùng đệm Khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An</td></tr>
+<tr><td>Đông Nam</td><td>Vịnh Cửa Đại, sông Cổ Cò – bến thuyền, cầu cảng, ra biển Cửa Đại, An Bàng</td></tr>
+<tr><td>Tây Bắc</td><td>Phố cổ Hội An – Di sản văn hóa thế giới UNESCO</td></tr>
+<tr><td>Phía Bắc</td><td>Trục ven biển Võ Chí Công – Trường Sa về Ngũ Hành Sơn, biển Mỹ Khê, trung tâm và sân bay quốc tế Đà Nẵng</td></tr>
+<tr><td>Phía Nam</td><td>Qua cầu Cửa Đại tới Hoiana (Duy Xuyên), Vinpearl Nam Hội An (Thăng Bình), biển Tam Thanh (Tam Kỳ), sân bay Chu Lai</td></tr>
+<tr><td>Ngoài khơi</td><td>Cù Lao Chàm</td></tr>
+</tbody>
+</table>
+<h2>Vị trí Casamia Balanca giữa hành lang du lịch ven biển</h2>
+<p>Dải ven biển từ Đà Nẵng xuống Chu Lai tập trung dày đặc các khu nghỉ dưỡng, sân golf và điểm đến: dải resort Non Nước – Ngũ Hành Sơn, phố cổ Hội An, rừng dừa Bảy Mẫu, quần thể Hoiana ở Duy Xuyên, Vinpearl Nam Hội An ở Thăng Bình, làng bích họa Tam Thanh ở Tam Kỳ. Khách du lịch thường di chuyển dọc trục này trong một chuyến đi, nên một căn nhà nằm giữa chuỗi sẽ dễ khai thác cho thuê hơn.</p>
+<p>Vị trí Casamia Balanca ở ngay "nút giữa": lên phía Bắc là Hội An và Đà Nẵng, xuống phía Nam qua cầu Cửa Đại là Hoiana và các khu nghỉ dưỡng mới. Hai đầu chuỗi là hai sân bay: sân bay quốc tế Đà Nẵng và sân bay Chu Lai.</p>
+<h2>Giao thông tới vị trí Casamia Balanca: Võ Chí Công và cao tốc nội thị</h2>
+<p>Với vị trí Casamia Balanca, trục đường ven biển Võ Chí Công là lối vào chính, cổng chào hoa giấy của dự án mở ra trục này. Theo <a href="https://thanhnien.vn/bao-gio-khoi-cong-tuyen-duong-ket-noi-toc-do-cao-o-da-nang-185261203173747256.htm" target="_blank" rel="noopener">Thanh Niên</a>, thành phố đang chuẩn bị tuyến đường kết nối tốc độ cao từ trung tâm Đà Nẵng đến Chu Lai dài khoảng 87,6 km, yêu cầu khởi công trước ngày 29/3/2027 và hoàn thành trước ngày 30/6/2030. Đoạn phía Nam cơ bản nâng cấp đường ven biển 129 hiện trạng.</p>
+<p>Khi tuyến này hoàn thành, thời gian từ vị trí Casamia Balanca về trung tâm Đà Nẵng hay xuống sân bay Chu Lai đều được rút ngắn. Chi tiết xem bài <a href="/tai-dinh-cu-cao-toc-noi-thi-da-nang/">tái định cư cao tốc nội thị Đà Nẵng – Chu Lai</a> và <a href="/cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen/">hướng tuyến cao tốc nội thị</a>.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-flycam-toan-canh-thi-cong.jpg|Flycam thực tế Casamia Balanca: dự án bên sông, phía xa là vịnh Cửa Đại và biển-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Nhiều video, tài liệu chỉ nói Casamia Balanca "gần phố cổ". Thực ra lợi thế lớn hơn là vị trí nằm giữa cả một hành lang du lịch ven biển, sát rừng dừa Bảy Mẫu và hướng vịnh Cửa Đại. Từ vị trí Casamia Balanca, người mua để nghỉ dưỡng có thể đi phố cổ, ra biển An Bàng, chơi golf Hoiana trong cùng một ngày; người mua cho thuê có tệp khách du lịch đi dọc cả chuỗi.</p>
+<p>Điểm cần lưu ý: khoảng cách thực tế đến từng điểm phụ thuộc giờ cao điểm và tuyến đường; Hiệp khuyên khách đến xem vị trí Casamia Balanca một lần, chạy thử từ sân bay Đà Nẵng xuống Cẩm Thanh để tự cảm nhận.</p>
+<h2>Dự án liên quan</h2>
+<ul>
+<li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – trang dự án, bảng hàng và chính sách mới nhất.</li>
+<li><a href="/du-an/hoiana-resort-golf/">Hoiana Resort &amp; Golf</a> – quần thể nghỉ dưỡng phía Nam cầu Cửa Đại.</li>
+<li><a href="/du-an/vinpearl-nam-hoi-an-villa/">Vinpearl Nam Hội An</a> – khu nghỉ dưỡng ven biển Thăng Bình trên cùng hành lang.</li>
+</ul>
+<p class="src">Nguồn: thông số và vị trí dự án theo chủ đầu tư Đạt Phương; Thanh Niên ngày 3/12/2026 (tuyến đường kết nối tốc độ cao Đà Nẵng – Chu Lai). Sơ đồ do Hoàng Hiệp vẽ minh hoạ, không theo tỷ lệ.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vị trí Casamia Balanca: nối 2 sân bay, sát Bảy Mẫu',
+			'desc'      => 'Vị trí Casamia Balanca: liền kề rừng dừa Bảy Mẫu, Đông Nam là vịnh Cửa Đại – sông Cổ Cò, giữa hành lang du lịch ven biển Đà Nẵng – Hội An – Chu Lai.',
+			'points'    => array(
+				'Vị trí Casamia Balanca: liền kề rừng dừa Bảy Mẫu, Đông Nam là vịnh Cửa Đại – sông Cổ Cò',
+				'Nằm giữa chuỗi điểm đến Mỹ Khê – Hội An – Hoiana – Vinpearl Nam Hội An – Tam Thanh',
+				'Hai đầu hành lang: sân bay quốc tế Đà Nẵng và sân bay Chu Lai',
+				'Cao tốc nội thị Đà Nẵng – Chu Lai dự kiến khởi công trước 29/3/2027',
+			),
+			'faq'       => array(
+				array( 'Casamia Balanca nằm ở đâu?', 'Tại Khu đô thị Cồn Tiến, phường Hội An Đông (xã Cẩm Thanh cũ), liền kề rừng dừa Bảy Mẫu, bên sông Cổ Cò.' ),
+				array( 'Phía Đông Nam dự án là gì?', 'Là vịnh Cửa Đại và sông Cổ Cò, có bến thuyền, cầu cảng ra biển Cửa Đại, An Bàng.' ),
+				array( 'Từ Casamia Balanca đi sân bay nào?', 'Theo trục ven biển lên sân bay quốc tế Đà Nẵng ở phía Bắc hoặc xuống sân bay Chu Lai ở phía Nam.' ),
+				array( 'Gần dự án có khu nghỉ dưỡng nào?', 'Hoiana ở Duy Xuyên, Vinpearl Nam Hội An ở Thăng Bình, dải resort Ngũ Hành Sơn và biển Tam Thanh.' ),
+			),
+		),
+		'sources'  => array(
+			'https://thanhnien.vn/bao-gio-khoi-cong-tuyen-duong-ket-noi-toc-do-cao-o-da-nang-185261203173747256.htm',
+		),
+	);
+
 	return $posts;
 }
 
