@@ -259,13 +259,6 @@
   footer b{color:#fff}
 
   /* Mobile sticky bar */
-  .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:8px;gap:8px}
-  .mbar a,.mbar button{flex:1;padding:12px 6px;border-radius:10px;font:inherit;font-weight:700;font-size:14px;text-align:center;text-decoration:none;border:0;cursor:pointer}
-  .mbar .c1{background:var(--soft);color:var(--navy)}
-  .mbar .c4{background:#fff;color:var(--navy);border:1.5px solid var(--navy)!important}
-  .mbar a,.mbar button{min-width:0;white-space:nowrap}
-  .mbar .c2{background:var(--navy);color:#fff}
-  .mbar .c3{background:var(--orange);color:#fff;flex:1.4}
 
   /* Modal */
   .modal{position:fixed;inset:0;z-index:100;background:rgba(7,29,64,.72);display:none;align-items:center;justify-content:center;padding:16px}
@@ -657,7 +650,6 @@
     .checks{grid-template-columns:1fr}
     section{padding:60px 0}
     .visual{min-height:260px}
-    .mbar{display:flex}
   }
   @media(max-width:480px){
     .hero{padding:44px 0 80px}
@@ -728,6 +720,22 @@
 @media(max-width:700px){.fbf .wrap{margin:0 16px;padding:16px}.fbf-btn{width:100%;justify-content:center}}
 .ft-fb{display:inline-flex;align-items:center;gap:6px;color:#fff!important;background:#1877f2;padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
 .phook{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:4px 0 22px}.phook button{border:0;cursor:pointer;font-family:inherit;text-align:left}.phook .ph-main{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:16px;padding:10px 18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.phook .ph-k{font-size:15px;font-weight:600}.phook .ph-main b{font-size:40px;line-height:1;font-weight:800;color:#ffb066;letter-spacing:-.5px}.phook sup{font-size:13px;color:#ffd2a8}.phook .ph-sub{background:#f47c20;color:#fff;border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:600;box-shadow:0 8px 20px rgba(244,124,32,.35)}.phook .ph-sub b{font-weight:800}.phook .ph-note{color:rgba(255,255,255,.78);font-size:11.5px;line-height:1.45;max-width:560px}@media(max-width:700px){.phook .ph-main b{font-size:34px}.phook .ph-sub{font-size:13.5px}}
+.qdock{position:fixed;right:14px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;gap:12px}.qdock a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;text-decoration:none;border:3px solid #fff;box-shadow:0 8px 22px rgba(11,42,91,.28);font-weight:800;font-size:15px;font-family:inherit}.qdock .qd-chat{background:var(--navy);color:#fff}.qdock .qd-zalo{background:#0068ff;color:#fff}.qdock .qd-call{background:var(--orange);color:#fff;animation:pulse 2.6s infinite}
+.qtease{position:fixed;right:84px;bottom:calc(120px + env(safe-area-inset-bottom));z-index:61;width:300px;max-width:calc(100vw - 104px);background:#fff;border-radius:16px 16px 4px 16px;box-shadow:0 18px 40px rgba(11,42,91,.28);padding:14px 14px 12px;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;transition:opacity .3s,transform .3s;font-family:inherit;color:#1b2a41}
+.qtease.on{opacity:1;transform:none}
+.qt-x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;line-height:1;color:#8a96a8;cursor:pointer;padding:4px}
+.qt-h{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.qt-av{width:34px;height:34px;border-radius:50%;background:#0b2a5b;color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;position:relative}
+.qt-av::after{content:"";position:absolute;right:0;bottom:0;width:9px;height:9px;border-radius:50%;background:#22c55e;border:2px solid #fff}
+.qt-h b{display:block;font-size:14px}.qt-h small{display:block;font-size:11.5px;color:#6b7686}
+.qt-msg{background:#f1f4f9;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45;cursor:pointer}
+.qt-text{display:none}.qtease.typed .qt-text{display:inline}.qtease.typed .qt-typing{display:none}
+.qt-typing i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#9aa6b8;animation:qtb 1s infinite}.qt-typing i:nth-child(2){animation-delay:.15s}.qt-typing i:nth-child(3){animation-delay:.3s}
+@keyframes qtb{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.qt-chips{display:none;flex-wrap:wrap;gap:6px;margin-top:10px}.qtease.typed .qt-chips{display:flex}
+.qt-chips button{border:1.5px solid #f47c20;background:#fff;color:#c45d0c;border-radius:999px;padding:6px 11px;font:600 12.5px inherit;font-family:inherit;cursor:pointer}
+.qt-chips button:first-child{background:#f47c20;color:#fff}
+body.dbar-on .qdock{bottom:88px}body.dbar-on .qtease{bottom:190px}
 </style>
 <script>
   // Có JavaScript: bật hiệu ứng hiện dần. Chốt an toàn: sau 2,5 giây mọi khối tự hiện dù mã phía sau có lỗi.
@@ -1641,13 +1649,50 @@ html:not([data-kv=hn]) .kv-hn,html:not([data-kv=dn]) .kv-dn,html[data-kv] .kv-de
   </div>
 </div>
 
-<!-- Thanh liên hệ trên điện thoại -->
-<div class="mbar">
-  <a class="c1 js-tel" href="#">Gọi</a>
-  <a class="c2 js-zalo" href="#" target="_blank" rel="noopener">Zalo</a>
-  <button class="c4 js-chat" type="button">Chat</button>
-  <button class="c3 js-open" data-title="Nhận bảng giá & bảng tính dòng tiền" data-need="">Nhận bảng giá</button>
+<!-- Nút liên hệ nổi bên phải + lời chào chat tự bật -->
+<div class="qdock" id="qdock" aria-label="Liên hệ nhanh">
+  <a class="qd-chat" href="#hoi-ngay" aria-label="Chat với tư vấn viên" onclick="if(window.gtag)gtag('event','fab_chat_click');if(window.CasamiaChat){CasamiaChat.open();return false}"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.4 1.2 4.6 3.1 6.1L4.4 21l3.6-1.8c1.2.4 2.6.6 4 .6 5.5 0 10-3.9 10-8.6S17.5 3 12 3zm-4.5 10a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8zm4.5 0a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8zm4.5 0a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8z"/></svg></a>
+  <a class="qd-zalo" href="https://zalo.me/0904567009" target="_blank" rel="noopener" aria-label="Chat Zalo 0904 567 009" onclick="if(window.gtag)gtag('event','fab_zalo_click')">Zalo</a>
+  <a class="qd-call" href="tel:0904567009" aria-label="Gọi hotline 0904 567 009" onclick="if(window.gtag)gtag('event','fab_call_click')"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg></a>
 </div>
+<script>
+/* Nếu LadiPage đã tự chèn bộ nút Zalo/Gọi nổi riêng thì ẩn bộ này để không bị trùng */
+setTimeout(function(){try{var d=document.getElementById('qdock');if(!d)return;var a=document.querySelectorAll('a[href*="zalo.me"],a[href^="tel:"]');for(var i=0;i<a.length;i++){var e=a[i];if(d.contains(e))continue;var r=e.getBoundingClientRect();if(!r.width||r.width>90||r.right<innerWidth-120)continue;var n=e,f=false;while(n&&n!==document.body){if(getComputedStyle(n).position==='fixed'){f=n.getBoundingClientRect().width<200;break}n=n.parentElement}if(f){d.style.display='none';return}}}catch(_){}},3000);
+</script>
+<div class="qtease" id="qtease" role="dialog" aria-label="Tin nhắn từ tư vấn viên" hidden>
+  <button class="qt-x" type="button" aria-label="Đóng">×</button>
+  <div class="qt-h"><span class="qt-av">HH</span><span><b>Hoàng Hiệp</b><small>Tư vấn Casamia Balanca · đang trực</small></span></div>
+  <div class="qt-msg"><span class="qt-typing"><i></i><i></i><i></i></span><span class="qt-text">Dạ em chào anh/chị 👋 Anh/chị đang tìm biệt thự để ở hay để cho thuê ạ? Em gửi nhanh danh sách căn đang còn từ 10,4 tỷ nhé.</span></div>
+  <div class="qt-chips">
+    <button type="button" data-q="Cho em xem danh sách căn từ 10,4 tỷ">Căn từ 10,4 tỷ</button>
+    <button type="button" data-q="Vay ngân hàng lãi 0% thì mỗi tháng trả thế nào?">Vay lãi 0% thế nào?</button>
+    <button type="button" data-q="Em muốn đặt lịch đi xem nhà mẫu">Đặt lịch xem nhà</button>
+  </div>
+</div>
+<script>
+(function(){
+  var t=document.getElementById('qtease'); if(!t) return;
+  var KEY='casamia_qtease'; try{ if(sessionStorage.getItem(KEY)) return; }catch(_){}
+  var shown=false;
+  function busy(){ var m=document.querySelector('.modal.open,#modal.open,.lchat.full'); return !!m; }
+  function show(){
+    if(shown||busy()) return; var d=document.getElementById('qdock'); if(d&&getComputedStyle(d).display==='none') return;
+    shown=true; try{sessionStorage.setItem(KEY,'1')}catch(_){}
+    t.hidden=false; requestAnimationFrame(function(){t.classList.add('on')});
+    setTimeout(function(){t.classList.add('typed')},1400);
+    if(window.gtag) gtag('event','chat_teaser_show');
+  }
+  function hide(){ t.classList.remove('on'); setTimeout(function(){t.hidden=true},300); }
+  function ask(q){ hide(); if(window.gtag) gtag('event','chat_teaser_click');
+    if(window.CasamiaChat){ q?CasamiaChat.ask(q):CasamiaChat.open(); } else location.hash='hoi-ngay'; }
+  t.querySelector('.qt-x').onclick=function(e){e.stopPropagation();hide()};
+  t.querySelector('.qt-msg').onclick=function(){ask('')};
+  [].forEach.call(t.querySelectorAll('.qt-chips button'),function(b){b.onclick=function(){ask(b.getAttribute('data-q'))}});
+  setTimeout(show,9000);
+  addEventListener('scroll',function(){ if(scrollY>innerHeight*1.2) show(); },{passive:true});
+})();
+</script>
+
 
 <!-- Popup form -->
 <div class="modal" id="modal" role="dialog" aria-modal="true">
@@ -1774,7 +1819,7 @@ const API_BASE = "";
   }));
   // Thanh liên hệ cố định (máy tính): hiện sau khi cuộn qua màn hình đầu
   const dbar = $('.dbar'), heroEl = $('.hero');
-  if (dbar && heroEl) window.addEventListener('scroll', () => dbar.classList.toggle('show', window.scrollY > heroEl.offsetHeight - 80), { passive: true });
+  if (dbar && heroEl) window.addEventListener('scroll', () => { const on = window.scrollY > heroEl.offsetHeight - 80; dbar.classList.toggle('show', on); document.body.classList.toggle('dbar-on', on && getComputedStyle(dbar).display !== 'none'); }, { passive: true });
   $('.x', modal).onclick = closeModal;
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
