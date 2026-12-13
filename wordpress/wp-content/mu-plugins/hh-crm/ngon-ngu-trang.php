@@ -163,7 +163,9 @@ function hh_tl_is_canonical() {
 	}
 	$obj = get_queried_object();
 	$url = '';
-	if ( $obj instanceof WP_Post ) {
+	if ( function_exists( 'hh_cdt_key' ) && get_query_var( 'hh_cdt' ) ) { // Trang chủ đầu tư /chu-dau-tu/…/.
+		$url = hh_cdt_key() ? hh_cdt_url( hh_cdt_key() ) : '';
+	} elseif ( $obj instanceof WP_Post ) {
 		if ( 'publish' !== $obj->post_status ) {
 			return false;
 		}
