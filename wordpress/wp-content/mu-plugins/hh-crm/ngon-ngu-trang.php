@@ -153,6 +153,34 @@ function hh_tl_title( $vi ) {
 	return implode( '', $parts );
 }
 
+/**
+ * Trang đang xem (bản Việt tương ứng) có phải đường dẫn chính tắc không: bài / dự án, danh mục, khu vực, chủ đầu tư,
+ * trang lưu trữ. Sai (VD thiếu dấu "/" cuối, có ?tham số, trang bị gộp) → không gắn hreflang.
+ */
+function hh_tl_is_canonical() {
+	if ( is_paged() || ( isset( $_SERVER['QUERY_STRING'] ) && '' !== (string) $_SERVER['QUERY_STRING'] ) ) { // phpcs:ignore
+		return false;
+	}
+	$obj = get_queried_object();
+	$url = '';
+	if ( $obj instanceof WP_Post ) {
+		if ( 'publish' !== $obj->post_status ) {
+			return false;
+		}
+		$url = get_permalink( $obj );
+	} elseif ( $obj instanceof WP_Term ) {
+		$url = get_term_link( $obj );
+	} elseif ( $obj instanceof WP_Post_Type ) {
+		$url = get_post_type_archive_link( $obj->name );
+	} elseif ( $obj instanceof WP_User ) {
+		$url = get_author_posts_url( $obj->ID );
+	}
+	if ( ! $url || is_wp_error( $url ) ) {
+		return false;
+	}
+	return untrailingslashit( (string) wp_parse_url( $url, PHP_URL_PATH ) ) === untrailingslashit( hh_tl_path() ) && '/' === substr( hh_tl_path(), -1 );
+}
+
 /** Trang hiện tại có bảng dịch riêng không (để gắn hreflang ở bản tiếng Việt). */
 function hh_tl_has_page_dict() {
 	$key = preg_replace( '#[^a-z0-9_-]#', '', str_replace( '/', '__', strtolower( trim( hh_tl_path(), '/' ) ) ) );
@@ -369,7 +397,9 @@ add_filter( 'rank_math/opengraph/facebook/og_locale', static fn( $l ) => hh_tl()
 add_action(
 	'wp_head',
 	static function () {
-		if ( is_front_page() || is_404() || is_search() || ( function_exists( 'hh_project_en_pair' ) && hh_project_en_pair() ) || ! ( hh_tl() || hh_tl_has_page_dict() ) || ! hh_tl_path_ok( hh_tl_path() ) ) {
+		// Bản Việt và bản /en/, /ko/ dùng CÙNG điều kiện → hreflang luôn hai chiều (kể cả trang danh mục, khu vực, chủ đầu tư).
+		// Chỉ gắn khi trang đang xem là đường dẫn chính tắc (không gắn cho trang sẽ chuyển hướng / trang phụ).
+		if ( is_front_page() || is_404() || is_search() || is_feed() || ( function_exists( 'hh_project_en_pair' ) && hh_project_en_pair() ) || ! hh_tl_path_ok( hh_tl_path() ) || ! hh_tl_is_canonical() ) {
 			return;
 		}
 		foreach ( array( 'vi', 'en', 'ko' ) as $code ) {

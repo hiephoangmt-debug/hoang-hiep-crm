@@ -417,6 +417,7 @@ add_action(
 			}
 			wp_mkdir_p( dirname( $it[0] ) );
 			file_put_contents( $it[0], $body );
+			@chmod( $it[0], 0644 ); // phpcs:ignore -- Ảnh phải đọc được công khai (tránh 403).
 			++$done;
 			$bytes += strlen( $body );
 		}
@@ -500,6 +501,22 @@ add_action(
 					return '' !== $hash && '' !== $key && hash_equals( $hash, hash( 'sha256', $key ) );
 				},
 				'callback'            => static function ( $req ) {
+					$anh = (string) $req->get_param( 'anh' );
+					if ( '' !== $anh && hh_su_safe_path( $anh ) && preg_match( '#^[a-z0-9/_-]+\.(jpe?g|png|webp)$#', $anh ) ) { // Chẩn đoán 1 ảnh plugin (quyền tệp).
+						$f = HH_CRM_DIR . 'img/' . $anh;
+						clearstatcache();
+						if ( '1' === (string) $req->get_param( 'sua' ) && is_file( $f ) ) {
+							@chmod( $f, 0644 ); // phpcs:ignore
+							@chmod( dirname( $f ), 0755 ); // phpcs:ignore
+							clearstatcache();
+						}
+						return array(
+							'co'    => is_file( $f ),
+							'kb'    => is_file( $f ) ? (int) ( filesize( $f ) / 1024 ) : 0,
+							'quyen' => is_file( $f ) ? substr( sprintf( '%o', fileperms( $f ) ), -4 ) : '',
+							'thu_muc' => is_dir( dirname( $f ) ) ? substr( sprintf( '%o', fileperms( dirname( $f ) ) ), -4 ) : '',
+						);
+					}
 					if ( '1' === (string) $req->get_param( 'nhat_ky' ) ) { // Xem nhật ký Tự cập nhật (không có dữ liệu riêng tư).
 						$next = wp_next_scheduled( 'hh_su_after' );
 						return array(
@@ -660,3 +677,24 @@ function hh_su_page() {
 	</div>
 	<?php
 }
+
+/* Một lần (13/12/2026): ảnh plugin bị 403 do quyền tệp → đặt lại 0644 cho ảnh, 0755 cho thư mục ảnh. */
+add_action(
+	'hh_su_after',
+	static function () {
+		if ( get_option( 'hh_img_perm_fix_1226' ) ) {
+			return;
+		}
+		update_option( 'hh_img_perm_fix_1226', 1, false );
+		$n  = 0;
+		$it = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( HH_CRM_DIR . 'img', FilesystemIterator::SKIP_DOTS ), RecursiveIteratorIterator::SELF_FIRST );
+		foreach ( $it as $f ) {
+			$want = $f->isDir() ? 0755 : 0644;
+			if ( ( $f->getPerms() & 0777 ) !== $want && @chmod( $f->getPathname(), $want ) ) { // phpcs:ignore
+				++$n;
+			}
+		}
+		hh_su_log( 'Sửa quyền ảnh plugin: ' . $n . ' tệp / thư mục đặt lại để xem được công khai.' );
+	},
+	5
+);

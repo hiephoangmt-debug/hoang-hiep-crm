@@ -367,3 +367,22 @@ add_action(
 	10,
 	3
 );
+
+/*
+ * Ảnh / liên kết nội bộ lưu trong bài dạng http:// (bài đăng bằng cron) → https:// khi xuất trang
+ * (Ahrefs: "HTTPS page links to HTTP").
+ */
+foreach ( array( 'the_content', 'the_excerpt', 'post_thumbnail_html', 'wp_get_attachment_url' ) as $hh_https_f ) {
+	add_filter(
+		$hh_https_f,
+		static function ( $html ) {
+			if ( ! is_string( $html ) || false === strpos( $html, 'http:' ) ) {
+				return $html;
+			}
+			$host = (string) wp_parse_url( home_url(), PHP_URL_HOST );
+			return '' === $host ? $html : preg_replace( '#http:(//|\\\\/\\\\/)(www\.)?' . preg_quote( $host, '#' ) . '#i', 'https:$1$2' . $host, $html );
+		},
+		999
+	);
+}
+unset( $hh_https_f );

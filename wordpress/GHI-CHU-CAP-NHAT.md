@@ -1,7 +1,13 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.468**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.469**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.469 (giao diện 2.16.72)
+
+- SEO (Ahrefs 13/12): hreflang vi/en/ko/x-default hai chiều ở mọi trang có bản dịch (cả khu vực, loại dự án, chủ đầu tư), chỉ gắn trên đường dẫn chính tắc.
+- Ảnh trong bài luôn https://; sửa link hỏng bài studio ven biển → /can-ho-khach-san-condotel-da-nang/.
+- Ảnh plugin bị 403: đặt lại quyền tệp ảnh (0644) và thư mục (0755).
 
 ## Có gì mới – 2.20.468 (giao diện 2.16.72)
 

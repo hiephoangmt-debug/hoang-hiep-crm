@@ -15,7 +15,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 	/* ---------------- 20/10 – Studio ven biển ---------------- */
 	$posts[] = array(
 		'slug'     => 'studio-ven-bien-da-nang-gia-mua-gia-thue-2026',
-		'rev'     => 4, // 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
+		'rev'     => 5, // 13/12: sửa link hỏng sang /can-ho-khach-san-condotel-da-nang/. 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
 		'title'    => 'Studio ven biển Đà Nẵng 2026: giá mua, giá thuê, dòng tiền và 513 studio Sun Saphia Residence',
 		'excerpt'  => 'Studio ven biển Đà Nẵng 2026: căn 30 – 38 m² gần biển Mỹ Khê, Sơn Thủy giá khoảng 2,3 – 3,7 tỷ; cách tính lợi suất cho thuê và những dự án đang có studio như Sun Saphia, Sun Costa, Wyndham Soleil.',
 		'keyword'  => 'studio ven biển Đà Nẵng',
@@ -66,7 +66,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 <h2>Studio Sun Saphia so với mặt bằng studio ven biển Đà Nẵng</h2>
 <p>Theo thông tin chủ đầu tư ngày 28/10/2026, studio 30 m² tầng 15 của Sun Saphia Residence có giá dự kiến khoảng 2,13 – 2,85 tỷ (phương án có vay, chưa VAT và 2% phí bảo trì) – thuộc nhóm tổng tiền thấp của studio ven biển Đà Nẵng trong bảng trên, chủ yếu vì diện tích nhỏ. Điểm cần tính là bàn giao dự kiến 11/2028, nên trước thời điểm đó chưa có tiền thuê. Chi tiết ở bài <a href="/gia-sun-saphia-residence-bao-nhieu/">giá dự kiến Sun Saphia Residence</a>.</p>
 <p>Nhận định của Hoàng Hiệp: studio ven biển Đà Nẵng hợp với người muốn sở hữu căn biển đầu tiên với tổng tiền vừa phải và chấp nhận lợi suất cho thuê ở mức mặt bằng chung. Nếu cần dòng tiền ngay, căn đã bàn giao ở Mỹ Khê có lợi thế; nếu chờ được, dự án mới ở Sơn Thủy cho thời gian thanh toán dài hơn.</p>
-<p>Xem thêm: <a href="/condotel-can-ho-dich-vu-da-nang-tong-hop-gia-2026/">tổng hợp condotel, căn hộ dịch vụ Đà Nẵng 2026</a>, <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">giá thuê căn hộ biển Mỹ Khê theo dự án</a>.</p>
+<p>Xem thêm: <a href="/can-ho-khach-san-condotel-da-nang/">tổng hợp condotel, căn hộ dịch vụ Đà Nẵng 2026</a>, <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">giá thuê căn hộ biển Mỹ Khê theo dự án</a>.</p>
 {$cta}
 HTML
 		,
