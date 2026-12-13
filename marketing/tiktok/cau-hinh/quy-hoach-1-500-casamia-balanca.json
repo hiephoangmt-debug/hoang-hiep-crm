@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Quy hoạch 1/500",
+  "ĐỌC TỪNG CON SỐ",
+  "Casamia Balanca"
+ ],
+ "question": "Quy hoạch 1/500 Casamia Balanca",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-flycam-toan-canh-thi-cong.jpg",
+ "data_title": [
+  "Quy hoạch 1/500",
+  "CASAMIA BALANCA"
+ ],
+ "rows": [
+  [
+   "311.073 m²",
+   "Tổng diện tích",
+   "QĐ 553/QĐ-UBND 2019"
+  ],
+  [
+   "38,4%",
+   "Đất ở",
+   "119.564,86 m²"
+  ],
+  [
+   "~29%",
+   "Cây xanh, mặt nước",
+   "Khoảng 9 ha"
+  ],
+  [
+   "37.193 m²",
+   "Đất dừa nước",
+   "Bảo tồn toàn bộ"
+  ],
+  [
+   "363",
+   "Sản phẩm",
+   "Theo Q&A CĐT 4/2026"
+  ]
+ ],
+ "note": "Nguồn: QĐ 553/QĐ-UBND 04/3/2019, Q&A CĐT 21/4/2026",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/casamia-balanca-biet-thu-ven-kenh.jpg",
+ "photo_caption": "Casamia Balanca, Hội An",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

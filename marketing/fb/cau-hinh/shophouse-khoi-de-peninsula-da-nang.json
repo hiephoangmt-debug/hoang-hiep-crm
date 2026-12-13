@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "THỊ TRƯỜNG · VEN SÔNG HÀN",
+ "title": "SHOPHOUSE KHỐI ĐẾ",
+ "sub": "Peninsula Đà Nẵng · Lê Văn Duyệt",
+ "stats": [
+  [
+   "10 căn",
+   "shop 2 tầng"
+  ],
+  [
+   "269 m²",
+   "căn lớn nhất"
+  ],
+  [
+   "79 tr/m²",
+   "giá từ (báo chí)"
+  ]
+ ],
+ "note": "Theo báo chí, tham khảo · Phối cảnh khối đế",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Shophouse khối đế",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "PENINSULA",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "hai mặt tiền",
+     "script"
+    ]
+   ],
+   "dx": 120
+  }
+ ]
+}

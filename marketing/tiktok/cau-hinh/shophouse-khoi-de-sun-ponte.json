@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Shop chân tòa",
+  "TRẦN CAO 7 M",
+  "bên cầu Rồng?"
+ ],
+ "question": "Shophouse khối đế Sun Ponte",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d13/sun-ponte-shophouse-khoi-de-ve-dem.jpg",
+ "data_title": [
+  "Shophouse khối đế",
+  "SUN PONTE"
+ ],
+ "rows": [
+  [
+   "26 shop",
+   "Khối đế",
+   "Tầng 1 – 2 tòa 26 tầng"
+  ],
+  [
+   "7 m",
+   "Trần tầng 1",
+   "Tầng 2 cao 4,5 m"
+  ],
+  [
+   "40 – 56 m²",
+   "Shop nhỏ",
+   "Có thể làm gác (CĐT duyệt)"
+  ],
+  [
+   "101,8 – 308,2 m²",
+   "Mặt Trần Hưng Đạo",
+   "Nhìn sông Hàn"
+  ],
+  [
+   "~4,6 tỷ",
+   "Shop ~40,7 m²",
+   "Chào bán 10/2026, tham khảo"
+  ]
+ ],
+ "note": "Nguồn: sơ đồ chiều cao tầng CĐT, chào bán 10/2026 · tham khảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d13/sun-ponte-nhin-tu-cau-rong.jpg",
+ "photo_caption": "Sun Ponte bên cầu Rồng (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
