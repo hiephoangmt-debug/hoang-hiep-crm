@@ -500,6 +500,14 @@ add_action(
 					return '' !== $hash && '' !== $key && hash_equals( $hash, hash( 'sha256', $key ) );
 				},
 				'callback'            => static function ( $req ) {
+					if ( '1' === (string) $req->get_param( 'nhat_ky' ) ) { // Xem nhật ký Tự cập nhật (không có dữ liệu riêng tư).
+						$next = wp_next_scheduled( 'hh_su_after' );
+						return array(
+							'v'       => HH_CRM_VERSION,
+							'cho_nhap' => $next ? wp_date( 'H:i:s d/m', $next ) : '',
+							'log'     => array_map( static fn( $e ) => wp_date( 'H:i d/m', (int) $e[0] ) . ' – ' . $e[1], array_slice( (array) get_option( 'hh_su_log', array() ), -10 ) ),
+						);
+					}
 					$diag = sanitize_title( (string) $req->get_param( 'du_an' ) );
 					if ( $diag ) { // Chẩn đoán ảnh của 1 dự án (không có dữ liệu riêng tư).
 						$pp = get_page_by_path( $diag, OBJECT, 'du-an' );
