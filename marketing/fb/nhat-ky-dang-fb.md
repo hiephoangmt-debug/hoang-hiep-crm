@@ -426,3 +426,10 @@
 | 12/12/2026 | Hoàng Hiệp | 09:25 | VIDEO Ga đường sắt tốc độ cao Đà Nẵng (bản dọc v6, id 464755734) – Threads 09:27 (464755944), TikTok 09:30 (464756016), YouTube 09:33 bản NGANG v6 (464756209, có chương mục) | HH hôm nay: video + tổng hợp 11:00 = đủ 2 bài, BỎ 17:00 |
 | 12/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Tái định cư cao tốc nội thị Đà Nẵng – Chu Lai, 7 khu 5.362 lô (+1 tin nhắc trong bài: bàn giao hạ tầng 69 khu đô thị) – id 464807084 | /tai-dinh-cu-cao-toc-noi-thi-da-nang/ ban-giao-ha-tang-khu-do-thi-da-nang |
 | CHỜ | Sun | sau | shophouse-khoi-de-capital-square (web 12/12 09:30) – xem có thuộc trang Sun không | |
+| 13/12/2026 | Hoàng Hiệp | 12:35 (trễ do phiên khởi động lại) | TỔNG HỢP: Shophouse khối đế Peninsula Đà Nẵng + phụ Capital Square | 465901348 |
+| 13/12/2026 | Sun | 13:00 (trễ) | Shophouse khối đế Sun Ponte (album 4 ảnh) | 465901454; Threads 13:05 465901476; TikTok 13:15 465901503 |
+| 13/12/2026 | Casamia | 13:30 (trễ) | Quy hoạch 1/500 Casamia Balanca | 465901651; Threads 13:35 465901676; TikTok 13:45 465901714 |
+| 13/12/2026 | Sun | 19:00 | Sun Saphia Residence hay nhà phố cho thuê (có ghi chú pháp lý TMDV, không số lợi nhuận) | 465901770; Threads 19:05 465901810; TikTok 19:15 465901854 |
+| 13/12/2026 | Casamia | 19:30 | Vị trí Casamia Balanca hành lang ven biển | 465902329; Threads 19:35 465902343; TikTok 19:45 465902361 |
+| 13/12/2026 | Sun | — | CHỜ (chưa dùng): xe-buyt, di-tam-ky, ho-boi, di-ga-da-nang, tang-truong, penthouse Aurora | — |
+| 13/12/2026 | Hoàng Hiệp | — | ĐÃ DÙNG làm tin phụ: Capital Square | — |
