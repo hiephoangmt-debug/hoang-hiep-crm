@@ -433,3 +433,5 @@
 | 13/12/2026 | Casamia | 19:30 | Vị trí Casamia Balanca hành lang ven biển | 465902329; Threads 19:35 465902343; TikTok 19:45 465902361 |
 | 13/12/2026 | Sun | — | CHỜ (chưa dùng): xe-buyt, di-tam-ky, ho-boi, di-ga-da-nang, tang-truong, penthouse Aurora | — |
 | 13/12/2026 | Hoàng Hiệp | — | ĐÃ DÙNG làm tin phụ: Capital Square | — |
+| 13/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Cẩm Thanh top 50 làng đẹp nhất thế giới (+0 tin nhắc trong bài, không link) | /cam-thanh-top-50-lang-dep-nhat-the-gioi/ – 466044467 |
+| CHỜ | Sun | — | (bài web 11/12 20:30) Shophouse khối đế Spana Tower (Sun NeO City) – để trang Sun | /shophouse-khoi-de-spana-tower/ |
