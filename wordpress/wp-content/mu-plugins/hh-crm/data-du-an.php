@@ -635,6 +635,7 @@ function hh_import_projects() {
 	}
 	$created = 0;
 	$updated = 0;
+	$skipped = 0;
 	// Chi tiết bổ sung (vị trí, liên kết vùng, tiện ích, tiến độ…) ở data-du-an-chi-tiet.php.
 	$details = function_exists( 'hh_project_enrichment' ) ? hh_project_enrichment() : array();
 	$dataset = hh_project_dataset(); // Tính một lần (mỗi lần gọi chạy lại mọi bộ lọc dữ liệu).
@@ -649,7 +650,7 @@ function hh_import_projects() {
 		$sig      = md5( serialize( $p ) );
 		$existing = get_page_by_path( $p['slug'], OBJECT, 'du-an' );
 		if ( $existing && ! $full && get_post_meta( $existing->ID, '_hh_import_sig', true ) === $sig ) {
-			++$updated;
+			++$skipped; // Dữ liệu không đổi → không ghi lại.
 			continue;
 		}
 		if ( $existing ) {
@@ -792,7 +793,7 @@ function hh_import_projects() {
 	if ( function_exists( 'hh_units_import_bundled' ) ) {
 		hh_units_import_bundled(); // Phiếu tính giá chủ đầu tư đóng gói (ptg/) → bảng tính từng dự án.
 	}
-	return array( $created, $updated, $news, $listings );
+	return array( $created, $updated, $news, $listings, $skipped );
 }
 
 /**
@@ -845,8 +846,14 @@ function hh_import_page() {
 		}
 		try {
 			$GLOBALS['hh_import_full'] = ! empty( $_POST['hh_import_full'] );
+			hh_cache_collect_start();
 			$result = hh_import_projects();
-			do_action( 'litespeed_purge_all' ); // Xoá bộ nhớ đệm (cả bản điện thoại) để trang mới hiện ngay.
+			$ids    = hh_cache_collect_stop();
+			if ( ! empty( $GLOBALS['hh_import_full'] ) ) {
+				hh_cache_purge_full( 'nhập lại toàn bộ' ); // Nhập lại toàn bộ (bấm tay) → xoá toàn bộ như trước.
+			} else {
+				hh_cache_purge_ids( $ids, 'nhập dữ liệu' ); // Chỉ trang vừa đổi (cả bản điện thoại).
+			}
 		} catch ( \Throwable $e ) {
 			$error = $e->getMessage() . ' (' . basename( $e->getFile() ) . ':' . $e->getLine() . ')';
 		}

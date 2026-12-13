@@ -211,7 +211,7 @@ add_action(
 		}
 		if ( isset( $_POST['pub'] ) ) {
 			update_option( 'hh_mbbd_duyet_' . $slug, '1' === $_POST['pub'] ? 1 : 0, false );
-			do_action( 'litespeed_purge_all' );
+			hh_mbbd_purge( $slug );
 			wp_send_json_success();
 		}
 		if ( ! empty( $_POST['reset'] ) ) {
@@ -231,7 +231,17 @@ add_action(
 			wp_send_json_error( null, 400 );
 		}
 		update_option( 'hh_mbbd3_' . $slug, $v, false );
-		do_action( 'litespeed_purge_all' );
+		hh_mbbd_purge( $slug );
 		wp_send_json_success();
 	}
 );
+
+/** Lưu vị trí mặt bằng → chỉ xoá đệm trang dự án đó. */
+function hh_mbbd_purge( $slug ) {
+	$p = get_page_by_path( $slug, OBJECT, 'du-an' );
+	if ( $p && function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( array( $p->ID ), 'mặt bằng' );
+	} else {
+		do_action( 'litespeed_purge_all' );
+	}
+}

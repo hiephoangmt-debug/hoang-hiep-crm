@@ -167,7 +167,7 @@ function hh_su_run_inner( $force ) {
 		if ( hh_su_local_sha( $abs, $cache ) === $sha ) {
 			continue;
 		}
-		$item = array( $abs, $src, $sha, $rel );
+		$item = array( $abs, $src, $sha, $rel, $grp );
 		if ( hh_su_is_code( $rel ) ) {
 			$code[] = $item;
 		} else {
@@ -185,7 +185,15 @@ function hh_su_run_inner( $force ) {
 		}
 		$msg[] = 'đã cập nhật ' . count( $code ) . ' tệp code lên ' . $v['version'];
 		update_option( 'hh_su_need_import', 1, false );
-		wp_schedule_single_event( time() + 5, 'hh_su_after' );
+		// Danh sách tệp vừa đổi (cộng dồn) → lượt sau cập nhật biết trang nào cần xoá đệm.
+		$changed = (array) get_option( 'hh_su_changed_files', array() );
+		foreach ( $code as $it ) {
+			$changed[] = array( $it[4], $it[3] );
+		}
+		update_option( 'hh_su_changed_files', array_slice( $changed, -2000 ), false );
+		// Gộp các bản sát nhau: luôn hẹn lại 10 phút sau bản code mới nhất → nhập dữ liệu + xoá đệm một lần ở cuối.
+		wp_clear_scheduled_hook( 'hh_su_after' );
+		wp_schedule_single_event( time() + 10 * MINUTE_IN_SECONDS, 'hh_su_after' );
 	}
 	update_option( 'hh_su_applied', $v['manifest_sha'], false );
 	update_option( 'hh_su_img_queue', array( 'base' => $base, 'items' => $imgs ), false );
@@ -348,11 +356,36 @@ add_action(
 		if ( function_exists( 'set_time_limit' ) ) {
 			@set_time_limit( 300 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 		}
+		$files = (array) get_option( 'hh_su_changed_files', array() );
+		delete_option( 'hh_su_changed_files' );
 		try {
+			// Chỉ dự án / bài có dữ liệu thật sự đổi mới được ghi (so chữ ký dữ liệu) → gom ID các trang đổi.
 			$GLOBALS['hh_import_full'] = false;
-			$r = function_exists( 'hh_import_projects' ) ? hh_import_projects() : null;
-			do_action( 'litespeed_purge_all' );
-			hh_su_log( 'Đã nhập / cập nhật dữ liệu (bản ' . HH_CRM_VERSION . ')' . ( is_array( $r ) ? ': ' . (int) $r[0] . ' dự án mới, ' . (int) $r[1] . ' dự án cập nhật, ' . (int) ( $r[2] ?? 0 ) . ' bài mới' : '' ) . ' và xoá bộ nhớ đệm LiteSpeed.' );
+			hh_cache_collect_start();
+			$r   = function_exists( 'hh_import_projects' ) ? hh_import_projects() : null;
+			$ids = hh_cache_collect_stop();
+			$t   = hh_cache_targets_from_files( $files );
+			$ids = array_values( array_unique( array_merge( $ids, $t['ids'] ) ) );
+			// Đổi cách hiển thị chung (giao diện, hoặc HH_CACHE_FLUSH đổi giá trị) → xoá toàn bộ một lần.
+			$flush = defined( 'HH_CACHE_FLUSH' ) ? (string) HH_CACHE_FLUSH : '';
+			$prev  = get_option( 'hh_cache_flush', null );
+			$full  = $t['full'] || ( '' !== $flush && null !== $prev && $prev !== $flush );
+			update_option( 'hh_cache_flush', $flush, false );
+			if ( $full ) {
+				hh_cache_purge_full( 'cập nhật giao diện' );
+				$cache = 'xoá toàn bộ bộ nhớ đệm (giao diện chung đổi) và cho Crawler chạy lại';
+			} elseif ( $ids ) {
+				$n     = hh_cache_purge_ids( $ids, 'cập nhật dữ liệu' );
+				$cache = 'xoá đệm ' . $n . ' trang vừa đổi + trang chủ, danh sách; nạp lại ngay';
+			} else {
+				$cache = 'không trang nào đổi – giữ nguyên bộ nhớ đệm';
+			}
+			$sum = is_array( $r ) ? (int) $r[0] . ' dự án mới, ' . (int) $r[1] . ' dự án đổi dữ liệu, ' . (int) ( $r[4] ?? 0 ) . ' dự án không đổi (bỏ qua), ' . (int) ( $r[2] ?? 0 ) . ' bài mới' : '';
+			if ( is_array( $r ) && ! $r[0] && ! $r[1] && ! ( $r[2] ?? 0 ) && ! $ids && ! $full ) {
+				hh_su_log( 'Bản ' . HH_CRM_VERSION . ': dữ liệu không đổi – bỏ qua nhập, giữ nguyên bộ nhớ đệm.' );
+			} else {
+				hh_su_log( 'Đã nhập dữ liệu (bản ' . HH_CRM_VERSION . ( count( $files ) ? ', gộp ' . count( $files ) . ' tệp code' : '' ) . '): ' . $sum . '; ' . $cache . '.' );
+			}
 		} catch ( \Throwable $e ) {
 			hh_su_log( 'Nhập dữ liệu lỗi: ' . $e->getMessage() . ' (' . basename( $e->getFile() ) . ':' . $e->getLine() . ')' );
 		}
@@ -394,7 +427,7 @@ add_action(
 			if ( function_exists( 'hh_img_links_requeue_all' ) ) {
 				hh_img_links_requeue_all(); // Gắn ảnh mới vào dự án (lượt nhập dữ liệu trước chạy khi ảnh chưa về).
 			}
-			do_action( 'litespeed_purge_all' );
+			// Không xoá toàn bộ: dự án nào được gắn ảnh mới sẽ tự xoá đệm trang của nó (image-links.php).
 		}
 		if ( $done ) {
 			hh_su_log( 'Đã tải ' . $done . ' ảnh mới' . ( $left ? ', còn ' . count( $left ) . ' ảnh' : '' ) . '.' );
@@ -476,7 +509,7 @@ add_action(
 						if ( '1' === (string) $req->get_param( 'chay' ) && function_exists( 'hh_img_links_run_now' ) ) {
 							hh_img_links_requeue_all();
 							hh_img_links_run_now( 20 ); // Gắn ảnh ngay khoảng 20 giây, không chờ WP-Cron.
-							do_action( 'litespeed_purge_all' );
+							hh_cache_purge_ids( array( $pp->ID ), 'gắn ảnh' );
 						}
 						$done = (array) get_post_meta( $pp->ID, '_hh_img_links', true );
 						$st   = array();

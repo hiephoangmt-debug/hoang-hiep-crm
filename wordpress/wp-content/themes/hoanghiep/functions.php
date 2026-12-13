@@ -57,6 +57,9 @@ function hoanghiep_purge_on_update() {
 		return;
 	}
 	update_option( 'hoanghiep_cache_ver', $now, true );
+	if ( function_exists( 'hh_cache_purge_full' ) ) {
+		return; // Plugin Hoàng Hiệp CRM tự xoá đệm đúng trang sau mỗi lần cập nhật (không xoá toàn bộ mỗi bản).
+	}
 	do_action( 'litespeed_purge_all' );
 }
 

@@ -1,7 +1,13 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.466**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.467**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.467 (giao diện 2.16.72)
+
+- Tăng tốc web: tự cập nhật không còn xoá toàn bộ bộ nhớ đệm LiteSpeed mỗi bản. Nhập dữ liệu chỉ ghi dự án / bài thật sự đổi; chỉ xoá đệm đúng các trang đó + trang chủ, danh sách, rồi nạp lại ngay (máy tính + điện thoại) và cho LiteSpeed Crawler chạy lại.
+- Gộp các bản code sát nhau: nhập dữ liệu và xoá đệm chạy một lần, 10 phút sau bản mới nhất.
+- Tự đăng bài, gắn ảnh dự án, lưu mặt bằng: chỉ xoá đệm trang liên quan. Nhật ký ghi rõ "dữ liệu không đổi – giữ nguyên bộ nhớ đệm".
 
 ## Có gì mới – 2.20.466 (giao diện 2.16.72)
 

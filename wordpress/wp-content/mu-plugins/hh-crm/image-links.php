@@ -147,6 +147,9 @@ function hh_img_links_import( $post_id, $limit = 2 ) {
 		++$added;
 	}
 	update_post_meta( $post_id, '_hh_img_links', $done );
+	if ( $added && function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( array( $post_id ), 'gắn ảnh' ); // Chỉ trang dự án vừa có ảnh mới.
+	}
 	return array( $added, $errors );
 }
 

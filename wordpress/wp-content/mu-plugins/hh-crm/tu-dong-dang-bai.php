@@ -125,6 +125,9 @@ function hh_auto_posts_run( $force = false ) {
 	$revs = (array) get_option( 'hh_auto_posts_rev', array() ); // Phiên bản nội dung đã áp dụng cho từng bài.
 	$tz   = new DateTimeZone( 'Asia/Ho_Chi_Minh' );
 	$made = 0;
+	if ( function_exists( 'hh_cache_collect_start' ) ) {
+		hh_cache_collect_start(); // Gom bài vừa đăng / sửa → chỉ xoá đệm đúng các trang đó.
+	}
 	foreach ( (array) $index['posts'] as $item ) {
 		$slug = sanitize_title( (string) ( $item['slug'] ?? '' ) );
 		$at   = date_create( (string) ( $item['publish'] ?? '' ), $tz );
@@ -187,8 +190,20 @@ function hh_auto_posts_run( $force = false ) {
 	update_option( 'hh_auto_posts_done', $done, false );
 	update_option( 'hh_auto_posts_rev', $revs, false );
 	hh_auto_posts_schedule_next( $index, $done );
+	$ids = function_exists( 'hh_cache_collect_stop' ) ? hh_cache_collect_stop() : array();
 	if ( $made ) {
-		do_action( 'litespeed_purge_all' ); // Xoá bộ nhớ đệm LiteSpeed để bài mới hiện ngay.
+		// Bài mới / bài sửa + dự án được gắn bài + trang chủ, tin tức (không xoá toàn bộ web).
+		foreach ( $ids as $pid ) {
+			$proj = (int) get_post_meta( $pid, 'hh_post_project', true );
+			if ( $proj ) {
+				$ids[] = $proj;
+			}
+		}
+		if ( function_exists( 'hh_cache_purge_ids' ) ) {
+			hh_cache_purge_ids( $ids, 'tự đăng bài' );
+		} else {
+			do_action( 'litespeed_purge_all' );
+		}
 	}
 	delete_transient( 'hh_auto_posts_lock' );
 	return $made;
