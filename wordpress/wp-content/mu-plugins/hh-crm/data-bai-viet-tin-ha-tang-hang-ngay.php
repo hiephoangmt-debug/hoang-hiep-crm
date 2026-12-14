@@ -2578,7 +2578,7 @@ HTML
 	/* ---------------- 14/12 10:30 – Aeon Mall Hòa Xuân: quy mô theo thiết kế ---------------- */
 	$posts[] = array(
 		'slug'           => 'aeon-mall-hoa-xuan',
-		'rev'            => 2, // 14/12: đăng lại để chèn 2 ảnh phối cảnh (ảnh lên web sau bài).
+		'rev'            => 3, // 14/12 tối: thêm ảnh thực tế cổng công trường (Kajima Việt Nam).
 		'title'          => 'Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân',
 		'excerpt'        => 'Aeon Mall Hòa Xuân theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m², khu đất 101.800 m², vốn hơn 4.300 tỷ đồng; lớn gấp khoảng 3,5 lần Aeon Mall Thanh Khê. Phối cảnh mới và tác động tới bất động sản Hòa Xuân, Cẩm Lệ.',
 		'keyword'        => 'Aeon Mall Hòa Xuân',
@@ -2609,8 +2609,10 @@ HTML
 <p>Phối cảnh cho thấy khối nhà dài với mặt tiền lam trắng lượn sóng, khối kính tròn ở giữa làm lối vào chính. Phía trước là bãi đỗ xe rộng, nhiều dãy mái che lắp pin mặt trời và hàng dừa dọc lối đi.</p>
 <p>Bên trong là sảnh trung tâm có giếng trời mái kính, ban công các tầng uốn lượn và khu bậc ngồi xen cây xanh nối các tầng bằng thang cuốn. Đây là kiểu không gian vừa mua sắm vừa làm nơi gặp gỡ, tổ chức sự kiện.</p>
 <!--hh-img:img/da-nang/aeon-mall-hoa-xuan-phoi-canh-sanh-trung-tam.jpg|Sảnh trung tâm Aeon Mall Hòa Xuân: giếng trời, bậc ngồi cây xanh, thang cuốn (ảnh phối cảnh)-->
-<h2>Tiến độ: vẫn chờ khởi công</h2>
-<p>Theo <a href="https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html" target="_blank" rel="noopener">CafeLand</a>, lãnh đạo thành phố yêu cầu chủ đầu tư hoàn tất thủ tục để khởi công trong tháng 11/2026. Đến ngày 14/12/2026, Hoàng Hiệp chưa thấy thông tin chính thức về lễ khởi công. Hai tuyến đường bao quanh khu đất cơ bản đã xong giao thông, chiếu sáng, cây xanh.</p>
+<h2>Tiến độ: đã dựng cổng công trường, đang san nền</h2>
+<!--hh-img:img/da-nang/aeon-mall-hoa-xuan-cong-cong-truong-12-2026.jpg|Cổng công trường Aeon Mall Đà Nẵng Hòa Xuân, biển ghi nhà thầu Kajima Việt Nam; bên trong đang san nền (ảnh thực tế 12/2026)-->
+<p>Ảnh thực tế tháng 12/2026: khu đất đã được rào tôn, dựng cổng công trường ghi "Dự án: Trung tâm thương mại AEON MALL Đà Nẵng Hòa Xuân", kèm logo AEON MALL và <strong>Kajima Việt Nam</strong> – đơn vị thi công theo biển công trình. Bên trong là các đống đất san nền và máy đào đang làm việc.</p>
+<p>Theo <a href="https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html" target="_blank" rel="noopener">CafeLand</a>, lãnh đạo thành phố yêu cầu chủ đầu tư hoàn tất thủ tục để khởi công trong tháng 11/2026. Đến ngày 14/12/2026, công trường đã dựng cổng và đang san nền, nhưng Hoàng Hiệp chưa thấy thông tin chính thức về lễ khởi công. Hai tuyến đường bao quanh khu đất cơ bản đã xong giao thông, chiếu sáng, cây xanh.</p>
 <p>Thời điểm khai trương, diện tích cho thuê chính thức và danh sách gian hàng sẽ được chủ đầu tư công bố sau. Từ khởi công đến khai trương một trung tâm thương mại cỡ này thường mất vài năm.</p>
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
 <p>Aeon Mall Hòa Xuân là tiện ích thương mại lớn nhất mà khu Nam Đà Nẵng đang chờ. AEON MALL Thanh Khê đón hơn 550.000 lượt khách trong 10 ngày đầu (theo CafeLand), cho thấy sức hút của mô hình này. Khi cơ sở Hòa Xuân lớn gấp khoảng 3,5 lần đi vào hoạt động, Hòa Xuân, Cẩm Lệ sẽ có thêm việc làm, dòng khách và nhu cầu thuê nhà.</p>
