@@ -152,3 +152,6 @@ VÍ DỤ:
 - (Penthouse Nobu) "Ở penthouse tầng 41 Nobu có cái lợi:\nĐói bụng thì đi thang máy lên 1 tầng là tới nhà hàng Nobu 🙂\nCái hại: đói bụng thì đi thang máy lên 1 tầng là tới nhà hàng Nobu 🙂"
 - (Casamia) "Kỳ vọng nghỉ hưu: nhà có vườn, sát sông, sáng đánh pickleball 🌿\nThực tế: …cũng là Casamia luôn, chỉ khác là chưa nghỉ hưu 🙂"
 - (Đặt cọc) "Khách: Anh cọc luôn 50% cho chắc nha em.\nSale: Dạ luật cho tối đa 5% thôi anh ơi 🙂\nKhách: …Vậy em giữ hộ anh 45% còn lại 😌"
+
+## HIẾN PHÁP KÊNH HOÀNG HIỆP (anh Hiệp gửi bộ 7 prompt Facebook Growth 14/12/2026)
+Xem `marketing/fb/hien-phap-kenh-hoang-hiep.md`: 3 trụ cột, 10 nỗi đau, lịch 30 ngày 15/12/2026–13/01/2027 (2 bài/ngày, tỷ lệ 4-3-2-1), hook, phễu inbox. Luật cũ trong file này vẫn ưu tiên khi vênh. CHƯA đổi cách viết bài tự động (bài ngắn + chi tiết xuống bình luận) cho tới khi anh Hiệp duyệt.
