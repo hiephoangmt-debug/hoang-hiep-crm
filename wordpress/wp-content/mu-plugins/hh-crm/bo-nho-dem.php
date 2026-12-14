@@ -93,6 +93,11 @@ function hh_cache_purge_ids( $ids, $reason = '' ) {
 		$link = get_permalink( $id );
 		if ( $link ) {
 			$urls[] = $link;
+			// Bản dịch /en/…, /ko/… là đường dẫn riêng → xoá đệm luôn.
+			$path = (string) wp_parse_url( $link, PHP_URL_PATH );
+			foreach ( array( 'en', 'ko' ) as $lc ) {
+				do_action( 'litespeed_purge_url', home_url( '/' . $lc . $path ) );
+			}
 		}
 	}
 	foreach ( hh_cache_common_urls() as $u ) {
@@ -179,6 +184,14 @@ function hh_cache_targets_from_files( $files ) {
 	foreach ( (array) $files as $f ) {
 		list( $grp, $rel ) = array_pad( (array) $f, 2, '' );
 		if ( 'p' === $grp ) {
+			// Bảng dịch riêng của một trang: hh-crm/tr/<loại>/<slug>.json → trang đó (cả /en/, /ko/).
+			if ( preg_match( '#(^|/)tr/([a-z0-9_-]+)/([a-z0-9-]+)\.json$#', $rel, $m ) && 'duong-dan' !== $m[2] ) {
+				$tp = get_page_by_path( $m[3], OBJECT, $m[2] );
+				if ( $tp ) {
+					$ids[] = (int) $tp->ID;
+				}
+				continue;
+			}
 			$ids = array_merge( $ids, hh_cache_ids_from_data_file( $rel ) );
 			continue;
 		}

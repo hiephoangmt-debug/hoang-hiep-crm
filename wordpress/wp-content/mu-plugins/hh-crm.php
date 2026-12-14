@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hoàng Hiệp CRM
  * Description: Dự án, nhà đất mua bán / cho thuê và khách hàng tiềm năng cho hiephoangmt.com.
- * Version: 2.20.474
+ * Version: 2.20.475
  * Author: Hoàng Hiệp
  */
 
@@ -13,9 +13,9 @@ if ( defined( 'HH_CRM_VERSION' ) ) {
 	return;
 }
 
-define( 'HH_CRM_VERSION', '2.20.474' );
+define( 'HH_CRM_VERSION', '2.20.475' );
 // Đổi giá trị này khi một bản đổi cách hiển thị chung của web → xoá toàn bộ bộ nhớ đệm một lần.
-define( 'HH_CACHE_FLUSH', '2026-12-13c' ); // 13/12: hreflang hai chiều (cả trang chủ đầu tư), ảnh https.
+define( 'HH_CACHE_FLUSH', '2026-12-14' ); // 14/12: dịch lịch thanh toán (en/ko).
 define( 'HH_CRM_DIR', __DIR__ . '/hh-crm/' );
 define( 'HH_CRM_URL', WPMU_PLUGIN_URL . '/hh-crm/' );
 

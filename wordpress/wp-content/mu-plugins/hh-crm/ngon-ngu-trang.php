@@ -96,6 +96,9 @@ function hh_tl_dict() {
 			$dict[ $vi ] = array( (string) ( $tr[0] ?? '' ), (string) ( $tr[1] ?? '' ) );
 		}
 	}
+	foreach ( hh_tl_pay_terms() as $vi => $tr ) {
+		$dict[ $vi ] = $tr;
+	}
 	if ( function_exists( 'hh_lang_page_dict' ) ) {
 		foreach ( hh_lang_page_dict() as $vi => $tr ) {
 			$dict[ $vi ] = array( (string) ( $tr[0] ?? '' ), (string) ( $tr[1] ?? '' ) );
@@ -476,3 +479,28 @@ add_filter(
 	},
 	99
 );
+
+/** Nhãn của lịch thanh toán (hh_payment_schedule): đợt, mốc, "Đã trả N%", "mỗi tháng × N". */
+function hh_tl_pay_terms() {
+	$t = array(
+		'Đặt cọc:'  => array( 'Deposit:', '계약금:' ),
+		'Đặt cọc'   => array( 'Deposit', '계약금' ),
+		'Không Vay' => array( 'Without loan', '대출 없음' ),
+		'Không vay' => array( 'Without loan', '대출 없음' ),
+		'Vay'       => array( 'With bank loan', '은행 대출' ),
+		'ký HĐMB'   => array( 'sign SPA', '매매계약 체결' ),
+		'bàn giao'  => array( 'handover', '인도' ),
+		'nhận GCN'  => array( 'title deed', '소유권 증서 수령' ),
+		'mỗi tháng' => array( 'per month', '매월' ),
+	);
+	for ( $i = 1; $i <= 200; $i++ ) {
+		$n                       = $i / 2;
+		$vi                      = rtrim( rtrim( number_format( $n, 1, ',', '' ), '0' ), ',' );
+		$en                      = rtrim( rtrim( number_format( $n, 1, '.', '' ), '0' ), '.' );
+		$t[ 'Đã trả ' . $vi . '%' ] = array( 'Paid ' . $en . '%', '누계 ' . $en . '%' );
+	}
+	for ( $i = 2; $i <= 36; $i++ ) {
+		$t[ 'mỗi tháng × ' . $i ] = array( 'per month × ' . $i, '매월 × ' . $i );
+	}
+	return $t;
+}
