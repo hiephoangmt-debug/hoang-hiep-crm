@@ -226,6 +226,21 @@ $nav = array_filter(
 if ( $parent ) {
 	unset( $nav['to-hop'] );
 }
+// Thanh mục lục trên cùng: gọn 4 mục (anh Hiệp 14/12/2026) – Tổng quan, Vị trí, Mặt bằng, Chính sách.
+// $nav vẫn giữ đủ để quyết định mục nào được hiện trong trang.
+$nav_top = array_filter(
+	array(
+		'tong-quan'  => 'Tổng quan',
+		'vi-tri'     => 'Vị trí',
+		'mat-bang'   => isset( $nav['mat-bang'] ) ? 'Mặt bằng' : '',
+	)
+);
+foreach ( array( 'thanh-toan', 'bang-gia', 'giao-dich' ) as $hh_k ) {
+	if ( isset( $nav[ $hh_k ] ) ) {
+		$nav_top[ $hh_k ] = 'Chính sách';
+		break;
+	}
+}
 $brand_top = $short_name;
 $brand_sub = trim( preg_replace( '/^.*?,\s*/u', '', (string) $m( 'hh_p_address' ) ) ) ?: 'Đà Nẵng';
 if ( mb_strlen( $brand_sub ) > 34 ) {
@@ -238,7 +253,7 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
     <a class="home-link" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Về trang chủ Hoàng Hiệp" title="Về trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
     <a class="brand" href="#top"><b><?php echo $e( mb_strtoupper( mb_strlen( $brand_top ) > 22 ? preg_replace( '/[\s\-–—:|,.]+$/u', '', implode( ' ', array_slice( preg_split( '/\s+/u', $brand_top ), 0, 3 ) ) ) : $brand_top ) ); ?></b><small><?php echo $e( $brand_sub ); ?></small></a>
     <nav class="nav" aria-label="Mục lục">
-      <?php foreach ( $nav as $k => $lb ) : ?><a href="#<?php echo esc_attr( $k ); ?>"><?php echo $e( $lb ); ?></a><?php endforeach; ?>
+      <?php foreach ( $nav_top as $k => $lb ) : ?><a href="#<?php echo esc_attr( $k ); ?>"><?php echo $e( $lb ); ?></a><?php endforeach; ?>
       <a class="nav-out" href="<?php echo esc_url( home_url( '/' ) ); ?>">← Trang chủ</a><a class="nav-out" href="<?php echo esc_url( home_url( '/du-an/' ) ); ?>">Tất cả dự án</a>
     </nav>
     <?php if ( function_exists( 'hh_lang_switch_url' ) ) : // Chuyển ngôn ngữ: EN có bản viết riêng thì mở bản đó, còn lại bản dịch tự động (giữ thuật ngữ BĐS chuẩn). ?>
