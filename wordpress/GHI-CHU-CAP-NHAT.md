@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.72** + plugin Hoàng Hiệp CRM **2.20.472**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.73** + plugin Hoàng Hiệp CRM **2.20.473**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.473 (giao diện 2.16.73)
+
+- Lịch thanh toán dự án dễ đọc: gom theo sản phẩm (bấm mở từng nhóm), mỗi phương án (không vay / vay) là một cột các đợt: tỷ lệ – tháng – mốc (ký HĐMB, bàn giao, nhận GCN) và "Đã trả" cộng dồn; đặt cọc hiện riêng phía trên. Áp dụng tự động cho dự án có lịch nhiều đợt (VD Casamia Balanca).
 
 ## Có gì mới – 2.20.472 (giao diện 2.16.72)
 

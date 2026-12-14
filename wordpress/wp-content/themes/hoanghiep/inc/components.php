@@ -658,3 +658,122 @@ function hoanghiep_capital_cards( $post_id = null ) {
 	return ob_get_clean();
 }
 add_shortcode( 'hh_von_tu_co', static fn() => hoanghiep_capital_cards() );
+
+/**
+ * Lịch thanh toán dễ đọc: dòng "Tên phương án | 20% T9/26 (ký HĐMB) · 25% T10/26 · … | Ghi chú".
+ * Gom theo sản phẩm (phần trước " – "), mỗi phương án là một cột các đợt: tỷ lệ – thời điểm – mốc, kèm cộng dồn.
+ * Dữ liệu không có dấu " · " (bảng đợt thường) → bảng cũ.
+ */
+function hh_payment_schedule( $rows ) {
+	if ( ! $rows ) {
+		return;
+	}
+	$steps_rows = array_filter( $rows, static fn( $r ) => false !== strpos( (string) ( $r[1] ?? '' ), ' · ' ) );
+	if ( count( $steps_rows ) < 2 ) {
+		hh_data_table( array( 'Đợt', 'Thời điểm', 'Tỷ lệ' ), $rows );
+		return;
+	}
+	$intro  = array();
+	$groups = array();
+	foreach ( $rows as $r ) {
+		$name = trim( (string) ( $r[0] ?? '' ) );
+		if ( false === strpos( (string) ( $r[1] ?? '' ), ' · ' ) ) {
+			$intro[] = $r;
+			continue;
+		}
+		$parts = preg_split( '/\s+–\s+/u', $name, 2 );
+		$group = $parts[0];
+		$opt   = $parts[1] ?? $name;
+		$groups[ $group ][] = array( 'opt' => $opt, 'steps' => hh_payment_steps( (string) $r[1] ), 'note' => trim( (string) ( $r[2] ?? '' ) ) );
+	}
+	static $css = false;
+	if ( ! $css ) {
+		$css = true;
+		echo '<style>.pay{display:grid;gap:12px;margin:8px 0 16px}.pay__intro{background:#fff7ef;border:1px solid #f1d7bf;border-radius:12px;padding:10px 14px;font-size:.95rem}.pay__intro b{color:#c2410c}.pay__grp{border:1px solid #e7e2da;border-radius:14px;background:#fff;overflow:hidden}.pay__grp>summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:8px}.pay__grp>summary::-webkit-details-marker{display:none}.pay__grp>summary::after{content:"+";font-size:1.3rem;color:#c2410c}.pay__grp[open]>summary::after{content:"–"}.pay__opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:0 12px 12px}.pay__opt{border:1px solid #efeae3;border-radius:12px;padding:10px 12px;background:#fcfbf9}.pay__opt h4{margin:0 0 6px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:#1e2a3a}.pay__steps{list-style:none;margin:0;padding:0}.pay__steps li{display:grid;grid-template-columns:64px 1fr auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed #e7e2da;font-size:.93rem}.pay__steps li:last-child{border-bottom:0}.pay__pct{font-weight:800;color:#c2410c;font-size:1.02rem}.pay__pct small{display:block;font-weight:600;font-size:.7rem;color:#9a6b4b}.pay__when b{display:block;font-weight:600}.pay__when span{display:inline-block;margin-top:2px;font-size:.75rem;background:#1e2a3a;color:#fff;border-radius:999px;padding:1px 8px}.pay__cum{font-size:.78rem;color:#6b7280;text-align:right;white-space:nowrap}.pay__note{margin:8px 0 0;font-size:.85rem;color:#7c2d12;background:#fff3e8;border-radius:8px;padding:6px 10px}</style>';
+	}
+	echo '<div class="pay">';
+	foreach ( $intro as $r ) {
+		printf( '<p class="pay__intro"><b>%s:</b> %s%s</p>', esc_html( $r[0] ), esc_html( $r[1] ?? '' ), ! empty( $r[2] ) ? ' – ' . esc_html( $r[2] ) : '' );
+	}
+	$first = true;
+	foreach ( $groups as $group => $opts ) {
+		printf( '<details class="pay__grp"%s><summary>%s</summary><div class="pay__opts">', $first ? ' open' : '', esc_html( $group ) );
+		$first = false;
+		foreach ( $opts as $o ) {
+			printf( '<div class="pay__opt"><h4>%s</h4><ol class="pay__steps">', esc_html( function_exists( 'mb_convert_case' ) ? mb_convert_case( $o['opt'], MB_CASE_TITLE, 'UTF-8' ) : $o['opt'] ) );
+			$cum = 0.0;
+			$ok  = true;
+			foreach ( $o['steps'] as $s ) {
+				if ( null === $s['total'] ) {
+					$ok = false;
+				} else {
+					$cum += $s['total'];
+				}
+				printf(
+					'<li><span class="pay__pct">%s%s</span><span class="pay__when"><b>%s</b>%s</span><span class="pay__cum">%s</span></li>',
+					esc_html( $s['pct'] ),
+					$s['each'] ? '<small>' . esc_html( $s['each'] ) . '</small>' : '',
+					esc_html( $s['when'] ),
+					$s['tag'] ? '<span>' . esc_html( $s['tag'] ) . '</span>' : '',
+					$ok ? esc_html( 'Đã trả ' . rtrim( rtrim( number_format( $cum, 1, ',', '' ), '0' ), ',' ) . '%' ) : ''
+				);
+			}
+			echo '</ol>';
+			if ( $o['note'] ) {
+				printf( '<p class="pay__note">%s</p>', esc_html( $o['note'] ) );
+			}
+			echo '</div>';
+		}
+		echo '</div></details>';
+	}
+	echo '</div>';
+}
+
+/** "20% T9/26 (ký HĐMB)" / "5% mỗi tháng T1 – T4/27" → tỷ lệ, thời điểm, mốc, tổng % của đợt. */
+function hh_payment_steps( $text ) {
+	$out = array();
+	foreach ( preg_split( '/\s+·\s+/u', trim( $text ) ) as $p ) {
+		$p   = trim( $p );
+		$tag = '';
+		if ( preg_match( '/\(([^)]+)\)\s*$/u', $p, $m ) ) {
+			$tag = trim( $m[1] );
+			$p   = trim( substr( $p, 0, -strlen( $m[0] ) ) );
+		}
+		$pct  = '';
+		$rest = $p;
+		if ( preg_match( '/^(\d+(?:[.,]\d+)?)\s*%\s*(.*)$/u', $p, $m ) ) {
+			$pct  = $m[1] . '%';
+			$rest = trim( $m[2] );
+		}
+		$each  = '';
+		$times = 1;
+		if ( preg_match( '/^mỗi tháng\s+(.+)$/u', $rest, $m ) ) {
+			$rest  = trim( $m[1] );
+			$each  = 'mỗi tháng';
+			$times = hh_payment_months( $rest );
+			if ( $times ) {
+				$each = 'mỗi tháng × ' . $times;
+			}
+		}
+		$num   = '' !== $pct ? (float) str_replace( ',', '.', $pct ) : null;
+		$out[] = array(
+			'pct'   => '' !== $pct ? $pct : '–',
+			'each'  => $each,
+			'when'  => '' !== $rest ? $rest : $tag,
+			'tag'   => '' !== $rest ? $tag : '',
+			'total' => null === $num || ( $each && ! $times ) ? null : $num * $times,
+		);
+	}
+	return $out;
+}
+
+/** Số tháng trong khoảng "T1 – T4/27", "T12/26 – T3/27"; 0 nếu không đọc được. */
+function hh_payment_months( $range ) {
+	if ( ! preg_match( '#^T(\d{1,2})(?:/(\d{2}))?\s*[–-]\s*T(\d{1,2})/(\d{2})$#u', trim( $range ), $m ) ) {
+		return 0;
+	}
+	$y2 = (int) $m[4];
+	$y1 = '' !== $m[2] ? (int) $m[2] : $y2;
+	$n  = ( $y2 * 12 + (int) $m[3] ) - ( $y1 * 12 + (int) $m[1] ) + 1;
+	return $n > 0 && $n <= 36 ? $n : 0;
+}

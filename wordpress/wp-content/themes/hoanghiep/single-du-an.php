@@ -482,7 +482,7 @@ while ( have_posts() ) :
 					<?php endif; ?>
 					<?php if ( $payment ) : ?>
 						<h3 class="block__sub">Lịch thanh toán gốc</h3>
-						<?php hh_data_table( array( 'Đợt', 'Thời điểm', 'Tỷ lệ' ), $payment ); ?>
+						<?php hh_payment_schedule( $payment ); ?>
 					<?php endif; ?>
 				<?php else : ?>
 					<h2 class="block__title">Giá bán &amp; chính sách <?php echo esc_html( $title ); ?><?php echo hh_parse_vn_date( hh_meta( 'hh_p_offer_start' ) ) ? ' – <span class="block__title-em">áp dụng từ ' . esc_html( wp_date( 'd/m/Y', hh_parse_vn_date( hh_meta( 'hh_p_offer_start' ) ) ) ) . '</span>' : ''; // phpcs:ignore ?></h2>
@@ -523,7 +523,7 @@ while ( have_posts() ) :
 					<?php endif; ?>
 					<h3 class="block__sub">Lịch thanh toán</h3>
 					<?php if ( $payment ) : ?>
-						<?php hh_data_table( array( 'Đợt', 'Thời điểm', 'Tỷ lệ' ), $payment ); ?>
+						<?php hh_payment_schedule( $payment ); ?>
 					<?php else : ?>
 						<?php hh_pending( 'Lịch thanh toán chuẩn và các phương án thanh toán nhanh / vay ngân hàng đang được cập nhật.', '' ); ?>
 					<?php endif; ?>
