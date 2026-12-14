@@ -62,6 +62,7 @@ function hh_dataset_sun_group_da_nang( $projects ) {
 	$projects[] = array(
 		'slug'    => 'spana-tower',
 		'fix_meta' => array(
+			'hh_p_handover'     => array( '30/06/2027 (dự kiến)' ),
 			'hh_p_highlights'   => array( "Pháp lý đầy đủ: Sở Xây dựng xác nhận nhà ở hình thành trong tương lai đủ điều kiện bán (VB 7111/SXD-QLN, 05/5/2026)\nNgân hàng VietinBank cam kết phát hành bảo lãnh cho người mua (07/5/2026); dự án không thế chấp khi ký HĐMB\nĐất ở đô thị (đất xây dựng chung cư), 2 sổ riêng cho lô A1-3 và A1-4\nSở Xây dựng thẩm định báo cáo nghiên cứu khả thi (VB 6978/SXD-CPXD, 29/4/2026)\nQuy hoạch chi tiết 1/500 điều chỉnh (QĐ 365/QĐ-UBND phường Hòa Xuân, 11/3/2026); chủ trương đầu tư điều chỉnh (QĐ 206/QĐ-UBND TP Đà Nẵng, 13/01/2026)\nHợp đồng mua bán theo mẫu đã đăng ký với Sở Công Thương (TB 1737/TB-SCT, 09/4/2026)\nNgay chân cầu Hòa Xuân, ven sông Cẩm Lệ – 2 tòa 22 tầng, 1.237 căn, tiện ích trọn tầng 2" ),
 			'hh_p_developer'    => array( 'Tập đoàn Sun Group (Sun Property phát triển)' ),
 			'hh_p_address'      => array( 'Mặt tiền Nguyễn Phước Lan, chân cầu Hòa Xuân, khu đô thị Sun NeO City, Đà Nẵng' ),
@@ -75,11 +76,11 @@ function hh_dataset_sun_group_da_nang( $projects ) {
 			'hh_p_shop_desc'    => 'Tầng 1 – 2 bố trí shophouse khối đế và tiện ích nội khu.',
 		),
 		'title'   => 'Spana Tower Hòa Xuân',
-		'fix_excerpt' => 'Hai tòa căn hộ A1.3 và A1.4 của Sun Group ngay chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan: 22 tầng, khoảng 1.281 căn từ Studio đến Penthouse, khối đế shophouse và tiện ích.',
+		'fix_excerpt' => array( 'Hai tòa căn hộ A1.3 và A1.4 của Sun Group ngay chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan: 22 tầng, khoảng 1.281 căn từ Studio đến Penthouse, khối đế shophouse và tiện ích.', 'Spana Tower – 2 tòa căn hộ S1 (lô A1-3) và S2 (lô A1-4) của Sun Group ngay chân cầu Hòa Xuân, ven sông Cẩm Lệ: 22 tầng + tum, 1.237 căn từ Studio đến 3PN, shophouse khối đế. Sở Xây dựng xác nhận đủ điều kiện bán (5/5/2026), bảo lãnh VietinBank.' ), // 14/12: viết lại dễ hiểu.
 		'type'    => 'can-ho-so-huu-lau-dai',
 		'area'    => 'cam-le',
 		'parent'  => 'sun-neo-city',
-		'excerpt' => 'Spana Tower – 2 tòa căn hộ S1 (lô A1-3) và S2 (lô A1-4) của Sun Group ngay chân cầu Hòa Xuân, ven sông Cẩm Lệ: 22 tầng + tum, 1.237 căn từ Studio đến 3PN, shophouse khối đế. Sở Xây dựng xác nhận đủ điều kiện bán (5/5/2026), bảo lãnh VietinBank.',
+		'excerpt' => 'Căn hộ Sun Group ngay chân cầu Hòa Xuân, nhìn ra sông Cẩm Lệ. 2 tòa 22 tầng, 1.237 căn từ Studio đến 3PN. Đã đủ điều kiện bán, có bảo lãnh ngân hàng VietinBank. Trả đủ 70% là nhận nhà ở từ 30/06/2027.',
 		'meta'    => array(
 			'hh_p_status'      => 'dang-mo-ban',
 			'hh_p_developer'   => 'Công ty CP Tập đoàn Mặt Trời (Sun Group), Sun Property phát triển',
@@ -94,7 +95,7 @@ function hh_dataset_sun_group_da_nang( $projects ) {
 			'hh_p_floors'      => '22 tầng + tum, 2 tầng hầm, cao 85,95 m',
 			'hh_p_units'       => '1.237 căn hộ (S1: 661 căn, S2: 576 căn)',
 			'hh_p_ownership'   => 'Sở hữu lâu dài',
-			'hh_p_handover'    => '30/06/2027 (dự kiến)',
+			'hh_p_handover'    => 'Nhận nhà 30/06/2027 (dự kiến)', // Sun Early Key; bàn giao hoàn thiện theo tiến độ không vay dự kiến 30/06/2029.
 			'hh_p_unit_types'  => "Studio – tòa S2 | 31,6 m² (tim tường 35,51 m²) | – | Liên hệ\n1PN+ – tòa S2 | 54,2 m² (tim tường 58,71 m²) | 1 | Liên hệ\n2PN – tòa S1 | 62,2 m² (tim tường 67,2 m²) | 2 | Liên hệ\n2PN – tòa S1 | 65,6 m² (tim tường 71,4 m²) | 2 | Liên hệ\n2PN – tòa S1 | 75,1 m² (tim tường 80,4 m²) | 2 | Liên hệ\n2PN – tòa S2 | 78,7 m² (tim tường 84,75 m²) | 2 | Liên hệ\n3PN – tòa S2 | 76,8 m² (tim tường 83,5 m²) | 3 | Liên hệ\n3PN – tòa S1 | 95,5 m² (tim tường 102,1 m²) | 3 | Liên hệ\nShophouse tầng 1 | 46,5 – 140,4 m² | – | Liên hệ",
 			'hh_p_shop_desc'   => 'Tầng 1 mỗi tòa (S1, S2) bố trí khoảng 24 – 25 căn shophouse mặt đường, diện tích 46,5 – 140,4 m²; tầng 2 là tiện ích nội khu (bể bơi, gym & spa, co-working, cafe, khu trẻ em).',
 			'hh_p_penthouse_desc' => 'Có căn Penthouse trên các tầng cao – liên hệ để nhận danh sách căn.',

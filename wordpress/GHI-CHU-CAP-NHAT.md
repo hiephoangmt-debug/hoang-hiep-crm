@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.481**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.75** + plugin Hoàng Hiệp CRM **2.20.482**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.482 (giao diện 2.16.75)
+
+- Spana Tower: đoạn giới thiệu đầu trang viết lại ngắn, dễ hiểu (bỏ mã lô, nêu rõ đủ điều kiện bán, bảo lãnh VietinBank, trả 70% nhận nhà từ 30/06/2027); nhãn đầu trang đổi thành "nhận nhà 30/06/2027".
+- Nhãn tình trạng dự án: không lặp chữ "bàn giao" khi mốc đã ghi "Nhận nhà…" hoặc "Bàn giao…".
 
 ## Có gì mới – 2.20.481 (giao diện 2.16.74)
 

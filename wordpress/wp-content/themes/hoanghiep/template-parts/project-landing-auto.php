@@ -266,7 +266,7 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
 <section class="hero" aria-labelledby="h1">
   <div class="container">
     <div>
-      <?php if ( $status || '1' === $m( 'hh_p_sold_out' ) ) : ?><span class="badge-ok">✔ <?php echo $e( '1' === $m( 'hh_p_sold_out' ) ? 'Đã bán hết từ chủ đầu tư' : $status . ( $m( 'hh_p_handover' ) ? ' · bàn giao ' . hh_lcfirst( $short( $m( 'hh_p_handover' ), 30 ) ) : '' ) ); ?></span><?php endif; ?>
+      <?php if ( $status || '1' === $m( 'hh_p_sold_out' ) ) : ?><span class="badge-ok">✔ <?php echo $e( '1' === $m( 'hh_p_sold_out' ) ? 'Đã bán hết từ chủ đầu tư' : $status . ( $m( 'hh_p_handover' ) ? ' · ' . ( preg_match( '/^(nhận nhà|bàn giao)/iu', $m( 'hh_p_handover' ) ) ? '' : 'bàn giao ' ) . hh_lcfirst( $short( $m( 'hh_p_handover' ), 34 ) ) : '' ) ); ?></span><?php endif; ?>
       <?php if ( $parent ) : ?><p style="margin:10px 0 0"><a href="<?php echo esc_url( get_permalink( $parent ) ); ?>" style="color:var(--gold2);font-weight:600;text-decoration:none">Thuộc tổ hợp <?php echo $e( get_the_title( $parent ) ); ?> →</a></p><?php endif; ?>
       <h1 id="h1"><?php echo $name_html( ( $hh_ov['h1'] ?? '' ) ?: $title ); // phpcs:ignore WordPress.Security.EscapeOutput -- đã escape. ?></h1>
       <?php if ( $sub ) : ?><p class="sub"><?php echo $e( $sub ); ?></p><?php endif; ?>
