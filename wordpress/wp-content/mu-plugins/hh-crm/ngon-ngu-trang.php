@@ -141,6 +141,7 @@ function hh_tl_pattern( $k, $i ) {
 		'#^Ưu đãi đang áp dụng · cập nhật (\d{1,2}/\d{4})$#u'    => array( 'Current offers · updated {1}', '현재 혜택 · {1} 업데이트' ),
 		'#^Ảnh thực tế công trường · (\d{1,2}/\d{4})$#u'         => array( 'Actual site photos · {1}', '현장 실사 · {1}' ),
 		'#^Cập nhật (\d{1,2}/\d{1,2}/\d{4})$#u'                 => array( 'Updated {1}', '{1} 업데이트' ),
+		'#^Khi nào (.+) bàn giao\?$#u'                          => array( 'When will {1} be handed over?', '{1} 인도 시기는 언제인가요?' ),
 		'#^([^·]{2,40}) · (\d{1,2}/\d{1,2}/\d{4})$#u'           => array( '{1} · {2}', '{1} · {2}' ),
 	);
 	foreach ( $pats as $re => $tr ) {
