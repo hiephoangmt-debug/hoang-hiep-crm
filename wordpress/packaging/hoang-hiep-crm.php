@@ -179,6 +179,7 @@ require HH_CRM_DIR . 'data-c3-thiet-ke-1226.php';
 require HH_CRM_DIR . 'data-peninsula-12-2026.php';
 require HH_CRM_DIR . 'data-casamia-balanca-1226.php';
 require HH_CRM_DIR . 'data-spana-csbh-12-2026.php';
+require HH_CRM_DIR . 'data-s-light-phap-ly-12-2026.php';
 require HH_CRM_DIR . 'data-fours-tien-do-12-2026.php';
 require HH_CRM_DIR . 'data-nobu-11-2026.php';
 require HH_CRM_DIR . 'data-nobu-noi-that-1311.php';
