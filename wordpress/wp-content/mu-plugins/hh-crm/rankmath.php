@@ -31,12 +31,13 @@ function hh_rm_project_overrides() {
 		'cora-tower' => array(
 			'kw'     => 'Cora Tower Đà Nẵng,Sun Cora Tower,Cora Tower,bảng giá Cora Tower',
 			'kw_old' => array( 'Cora Tower Đà Nẵng,Cora Tower,giá Cora Tower', 'Cora Tower Đà Nẵng,Cora Tower,bảng giá Cora Tower' ),
-			'title' => 'Sun Cora Tower Đà Nẵng: Giá từ 2,42 tỷ, chính sách %s',
+			'title' => 'Căn hộ Sun Cora Tower Đà Nẵng: Giá từ 2,42 tỷ, CSBH %s', // GSC 14/12: "căn hộ cora đà nẵng".
 		),
 		'the-legend-da-nang' => array(
-			'kw'     => 'The Legend Đà Nẵng,The Legend City Đà Nẵng,bảng giá The Legend Đà Nẵng',
-			'kw_old' => array( 'The Legend Đà Nẵng,The Legend City Đà Nẵng,giá The Legend Đà Nẵng', 'The Legend Đà Nẵng,The Legend Sun Group,giá The Legend Đà Nẵng' ),
-			'title' => 'The Legend Đà Nẵng (Legend City): Giá, chính sách %s',
+			// GSC 14/12/2026: 66 lượt hiển thị/2 tuần, 0 click; "the legend đà nẵng giá" vị trí 4,5, "giá bán the legend đà nẵng" ~25 → thêm "giá bán".
+			'kw'     => 'The Legend Đà Nẵng,The Legend City Đà Nẵng,giá bán The Legend Đà Nẵng,bảng giá The Legend Đà Nẵng',
+			'kw_old' => array( 'The Legend Đà Nẵng,The Legend City Đà Nẵng,bảng giá The Legend Đà Nẵng', 'The Legend Đà Nẵng,The Legend City Đà Nẵng,giá The Legend Đà Nẵng', 'The Legend Đà Nẵng,The Legend Sun Group,giá The Legend Đà Nẵng' ),
+			'title' => 'The Legend Đà Nẵng (Legend City): Giá bán, CSBH %s',
 		),
 		'capital-square-da-nang' => array(
 			'kw'    => 'Capital Square Đà Nẵng,Capital Square,bảng giá Capital Square',
@@ -77,8 +78,11 @@ function hh_rm_project_overrides() {
 			'kw' => 'FUTA Kim An,FUTA Kim An Đà Nẵng,H&A Residence,căn hộ Võ Văn Kiệt',
 			'h1' => 'FUTA Kim An Đà Nẵng',
 		),
+		// GSC 14/12/2026: khách gõ "sun fours", "căn hộ fours tower đà nẵng" (vị trí ~48) – trang chưa có tiêu đề riêng.
 		'fours-tower' => array(
-			'kw' => 'FourS Tower,FourS Tower Đà Nẵng,Four S Tower,giá FourS Tower',
+			'kw'     => 'FourS Tower Đà Nẵng,Sun FourS Tower,FourS Tower,giá FourS Tower',
+			'kw_old' => array( 'FourS Tower,FourS Tower Đà Nẵng,Four S Tower,giá FourS Tower' ),
+			'title'  => 'Căn hộ Sun FourS Tower Đà Nẵng: Giá, chính sách %s',
 		),
 		'spana-tower' => array(
 			'kw'    => 'Spana Tower,Spana Tower Hòa Xuân,Spana Tower Đà Nẵng,Sun Spana Tower',
