@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.484**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.485**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.485 (giao diện 2.16.77)
+
+- S-Light Tower: pháp lý theo hồ sơ chủ đầu tư (Sở Xây dựng xác nhận 830 căn đủ điều kiện bán – VB 17777/SXD-QLN 26/9/2026, bảo lãnh VietinBank, sổ đất ở đô thị, thẩm định BCNCKT, QHCT 1/500, chủ trương, hợp đồng mẫu); quy mô 3 hầm + 22 tầng, cao 85,95 m; 4 ảnh phối cảnh từ tờ giới thiệu. Không đăng bản quét giấy tờ.
 
 ## Có gì mới – 2.20.484 (giao diện 2.16.77)
 
