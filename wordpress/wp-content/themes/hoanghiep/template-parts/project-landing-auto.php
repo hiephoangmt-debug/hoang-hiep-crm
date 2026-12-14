@@ -752,7 +752,7 @@ $gd_link = static fn( $need, $title, $txt, $cls = 'btn btn-gold gd-btn' ) => '<a
     <?php if ( $pol_cards ) : ?><div class="pol-grid rv"><?php foreach ( $pol_cards as list( $num, $txt ) ) : ?><div><b><?php echo $e( $num ); ?></b><span><?php echo $e( $txt ); ?></span></div><?php endforeach; ?></div><?php endif; ?>
     <?php if ( $pol_text ) : ?><ul class="list-ok rv" style="margin-top:16px"><?php foreach ( $pol_text as $pl ) : ?><li><?php echo $e( $pl ); ?></li><?php endforeach; ?></ul><?php endif; ?>
     <?php if ( $payment && function_exists( 'hh_payment_schedule' ) && count( array_filter( $payment, static fn( $r ) => false !== strpos( (string) ( $r[1] ?? '' ), ' · ' ) ) ) >= 2 ) : ?>
-    <div class="rv" style="margin-top:18px"><?php hh_payment_schedule( $payment ); // Lịch thanh toán từng phương án: đợt – tháng – mốc, cộng dồn. ?></div>
+    <div style="margin-top:18px"><?php hh_payment_schedule( $payment ); // Lịch thanh toán từng phương án: đợt – tháng – mốc, cộng dồn. ?></div>
     <?php elseif ( $payment ) : ?>
     <div class="tbl-wrap"><table class="tbl">
       <thead><tr><th>Đợt</th><th>Thời điểm</th><th>Tỷ lệ</th></tr></thead>
