@@ -41,6 +41,7 @@ function hh_posts_quy_hoach_chung_2050( $posts ) {
 <tr><td>Dân số toàn thành phố (gồm khu lấn biển)</td><td>khoảng 5,5 triệu người</td><td>trên 6,5 triệu người</td></tr>
 <tr><td>Dân số thường trú</td><td>khoảng 4,7 triệu người</td><td>khoảng 5,4 triệu người</td></tr>
 <tr><td>Khách du lịch lưu trú</td><td>105 – 110 triệu lượt</td><td>130 – 135 triệu lượt</td></tr>
+<tr><td>Đất xây dựng</td><td>khoảng 167.760 – 173.840 ha</td><td>khoảng 192.250 – 196.230 ha</td></tr>
 </tbody>
 </table>
 
@@ -92,6 +93,9 @@ function hh_posts_quy_hoach_chung_2050( $posts ) {
 <li><strong>Đường sắt:</strong> đường sắt Bắc – Nam, đường sắt tốc độ cao và đường sắt đô thị (metro/LRT); phát triển các khu đô thị TOD quanh nhà ga.</li>
 <li><strong>Logistics:</strong> Trung tâm logistics quốc gia Chu Lai tại Núi Thành.</li>
 </ul>
+
+<h2>Không gian xanh trong quy hoạch chung Đà Nẵng 2050</h2>
+<p>Theo infographic của Cổng thông tin điện tử TP Đà Nẵng, quy hoạch dành khoảng <strong>5.870 – 5.970 ha đất cây xanh sử dụng công cộng cấp đô thị</strong> và khoảng <strong>1.830 – 1.930 ha công viên chuyên đề</strong>. Định hướng đi kèm: bảo vệ nguồn nước, tăng khả năng thoát nước để giảm ngập, giữ cảnh quan đồi núi phía Tây và phố cổ Hội An, Mỹ Sơn.</p>
 
 <h2>Phân kỳ thực hiện quy hoạch chung Đà Nẵng 2050</h2>
 <table>

@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.485**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.486**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.486 (giao diện 2.16.77)
+
+- Bài Quy hoạch chung Đà Nẵng 2050: bổ sung đất xây dựng 2040/2050, đất cây xanh công cộng 5.870 – 5.970 ha, công viên chuyên đề 1.830 – 1.930 ha (theo infographic Cổng TTĐT TP Đà Nẵng); kèm bản dịch.
 
 ## Có gì mới – 2.20.485 (giao diện 2.16.77)
 
