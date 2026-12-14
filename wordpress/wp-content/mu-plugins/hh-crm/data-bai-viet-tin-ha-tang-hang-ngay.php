@@ -2575,5 +2575,81 @@ HTML
 		),
 	);
 
+	/* ---------------- 14/12 10:30 – Aeon Mall Hòa Xuân: quy mô theo thiết kế ---------------- */
+	$posts[] = array(
+		'slug'           => 'aeon-mall-hoa-xuan',
+		'title'          => 'Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân',
+		'excerpt'        => 'Aeon Mall Hòa Xuân theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m², khu đất 101.800 m², vốn hơn 4.300 tỷ đồng; lớn gấp khoảng 3,5 lần Aeon Mall Thanh Khê. Phối cảnh mới và tác động tới bất động sản Hòa Xuân, Cẩm Lệ.',
+		'keyword'        => 'Aeon Mall Hòa Xuân',
+		'keywords_extra' => array( 'Aeon Mall Đà Nẵng Hòa Xuân', 'trung tâm thương mại Hòa Xuân', 'căn hộ gần Aeon Mall Hòa Xuân', 'bất động sản Hòa Xuân 2027' ),
+		'project'        => 'sun-neo-city',
+		'schedule'       => '2026-12-14 10:30',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Aeon Mall', 'Hòa Xuân', 'Trung tâm thương mại', 'Cẩm Lệ' ),
+		'image'          => 'plugin:img/da-nang/aeon-mall-hoa-xuan-phoi-canh-mat-tien-chinh.jpg',
+		'image_alt'      => 'Aeon Mall Hòa Xuân – phối cảnh mặt tiền chính và bãi đỗ xe mái pin mặt trời',
+		'content'        => <<<HTML
+<p><strong>Aeon Mall Hòa Xuân</strong> đã có hình ảnh phối cảnh và thông số thiết kế rõ hơn. Theo thiết kế được giới thiệu, trung tâm thương mại AEON MALL Đà Nẵng Hòa Xuân gồm <strong>1 tầng hầm, 5 tầng cao</strong>, tổng diện tích sàn xây dựng <strong>gần 127.000 m²</strong>. Theo <a href="https://theleader.vn/bim-group-hop-tac-cung-aeon-mall-tai-du-an-4300-ty-dong-d45889.html" target="_blank" rel="noopener">The Leader</a>, con số chính xác là khoảng 126.740 m² sàn trên khu đất khoảng 101.800 m², tổng vốn khoảng 4.381 tỷ đồng.</p>
+<p>Đây là trung tâm AEON MALL thứ hai tại Đà Nẵng, sau AEON MALL Thanh Khê khai trương ngày 3/7/2026. Báo Đại biểu Nhân dân cho biết cơ sở Hòa Xuân được kỳ vọng lớn gấp khoảng 3,5 lần cơ sở Thanh Khê.</p>
+<!--hh-featured-->
+<h2>Aeon Mall Hòa Xuân: thông số chính</h2>
+<table>
+<tr><th>Hạng mục</th><th>Thông tin</th></tr>
+<tr><td>Quy mô công trình</td><td>1 tầng hầm, 5 tầng cao (theo thiết kế)</td></tr>
+<tr><td>Tổng diện tích sàn</td><td>Gần 127.000 m² (khoảng 126.740 m²)</td></tr>
+<tr><td>Diện tích khai thác cho thuê</td><td>Khoảng 59.000 m² theo thiết kế giới thiệu; chủ đầu tư chưa công bố danh sách gian hàng</td></tr>
+<tr><td>Khu đất</td><td>Khoảng 101.800 m² tại phường Hòa Xuân, thuê trả tiền một lần</td></tr>
+<tr><td>Tổng vốn</td><td>Hơn 4.300 tỷ đồng (khoảng 4.381 tỷ)</td></tr>
+<tr><td>Đối tác</td><td>AEONMALL Việt Nam ký hợp tác với BIM Group ngày 11/5/2026</td></tr>
+<tr><td>Pháp lý</td><td>Giấy chứng nhận đăng ký đầu tư cấp tháng 4/2026</td></tr>
+</table>
+<!--hh-img:img/da-nang/aeon-mall-hoa-xuan-phoi-canh-mat-tien-goc.jpg|Aeon Mall Hòa Xuân – phối cảnh góc mặt tiền, khối kính tròn ở giữa (ảnh phối cảnh)-->
+<h2>Thiết kế: mặt tiền lượn sóng, sảnh giếng trời</h2>
+<p>Phối cảnh cho thấy khối nhà dài với mặt tiền lam trắng lượn sóng, khối kính tròn ở giữa làm lối vào chính. Phía trước là bãi đỗ xe rộng, nhiều dãy mái che lắp pin mặt trời và hàng dừa dọc lối đi.</p>
+<p>Bên trong là sảnh trung tâm có giếng trời mái kính, ban công các tầng uốn lượn và khu bậc ngồi xen cây xanh nối các tầng bằng thang cuốn. Đây là kiểu không gian vừa mua sắm vừa làm nơi gặp gỡ, tổ chức sự kiện.</p>
+<!--hh-img:img/da-nang/aeon-mall-hoa-xuan-phoi-canh-sanh-trung-tam.jpg|Sảnh trung tâm Aeon Mall Hòa Xuân: giếng trời, bậc ngồi cây xanh, thang cuốn (ảnh phối cảnh)-->
+<h2>Tiến độ: vẫn chờ khởi công</h2>
+<p>Theo <a href="https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html" target="_blank" rel="noopener">CafeLand</a>, lãnh đạo thành phố yêu cầu chủ đầu tư hoàn tất thủ tục để khởi công trong tháng 11/2026. Đến ngày 14/12/2026, Hoàng Hiệp chưa thấy thông tin chính thức về lễ khởi công. Hai tuyến đường bao quanh khu đất cơ bản đã xong giao thông, chiếu sáng, cây xanh.</p>
+<p>Thời điểm khai trương, diện tích cho thuê chính thức và danh sách gian hàng sẽ được chủ đầu tư công bố sau. Từ khởi công đến khai trương một trung tâm thương mại cỡ này thường mất vài năm.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Aeon Mall Hòa Xuân là tiện ích thương mại lớn nhất mà khu Nam Đà Nẵng đang chờ. AEON MALL Thanh Khê đón hơn 550.000 lượt khách trong 10 ngày đầu (theo CafeLand), cho thấy sức hút của mô hình này. Khi cơ sở Hòa Xuân lớn gấp khoảng 3,5 lần đi vào hoạt động, Hòa Xuân, Cẩm Lệ sẽ có thêm việc làm, dòng khách và nhu cầu thuê nhà.</p>
+<p>Tuy vậy, Aeon Mall Hòa Xuân mới ở bước chuẩn bị khởi công. Người mua nên so giá theo khoảng cách thật tới khu đất và tiến độ thật của công trình, tránh trả giá "sát Aeon" quá sớm. Căn hộ đã có pháp lý, tiến độ rõ trong cùng khu Hòa Xuân sẽ hưởng lợi rõ nhất khi trung tâm hoạt động.</p>
+<p>Đọc thêm: <a href="/cong-bo-quy-hoach-chung-2050-aeon-mall-hoa-xuan/">kế hoạch công bố quy hoạch chung 2050 và Aeon Mall Hòa Xuân</a>, <a href="/du-an/sun-neo-city/">khu đô thị Sun NeO City Hòa Xuân</a>.</p>
+<!--hh-img:img/spana-tower/spana-tower-tien-do-11-2026-2-toa-ven-song-cau-hoa-xuan.jpg|Tiến độ Spana Tower bên sông Cẩm Lệ, chân cầu Hòa Xuân – cùng khu vực Aeon Mall Hòa Xuân (ảnh thật 11/2026)-->
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/sun-neo-city/">Sun NeO City</a> – khu đô thị Sun Group ven sông Cẩm Lệ, chân cầu Hòa Xuân; cùng phường với Aeon Mall Hòa Xuân.</li>
+<li><a href="/du-an/spana-tower/">Spana Tower</a> – tòa căn hộ trong Sun NeO City, mặt tiền Nguyễn Phước Lan; cư dân và khách thuê hưởng lợi trực tiếp từ tiện ích mua sắm mới.</li>
+<li><a href="/du-an/cora-tower/">Cora Tower</a> – căn hộ và shop khối đế tại Sun NeO City; shop khối đế có thêm dòng khách khi khu Hòa Xuân đông dân hơn.</li>
+<li><a href="/du-an/s-light-tower/">S-Light Tower</a> – căn hộ Sun Group trong cùng khu đô thị, phù hợp khách mua để ở gần trung tâm thương mại mới.</li>
+<li><a href="/du-an/fours-tower/">Sun FourS Tower</a> – cụm căn hộ Sun Group khu Nam Hòa Xuân, cách khu Hòa Xuân qua sông.</li>
+</ul>
+<p>Cần bảng giá căn hộ Sun Group tại Hòa Xuân hoặc so khoảng cách một căn cụ thể tới khu đất Aeon Mall Hòa Xuân, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn về Aeon Mall Hòa Xuân: thông số thiết kế (1 hầm, 5 tầng, gần 127.000 m² sàn, khoảng 59.000 m² cho thuê) theo tài liệu giới thiệu dự án anh Hiệp nhận ngày 14/12/2026; The Leader (diện tích đất, sàn, vốn, hợp tác BIM Group); CafeLand (kế hoạch khởi công tháng 11/2026, hạ tầng quanh khu đất, AEON MALL Thanh Khê); Báo Đại biểu Nhân dân (quy mô gấp 3,5 lần Thanh Khê). Ảnh: phối cảnh Aeon Mall Hòa Xuân; ảnh thật tiến độ Spana Tower 11/2026.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Aeon Mall Hòa Xuân: 5 tầng, gần 127.000 m² sàn',
+			'desc'      => 'Aeon Mall Hòa Xuân có 1 hầm, 5 tầng, gần 127.000 m² sàn trên khu đất 101.800 m², vốn hơn 4.300 tỷ; tiến độ khởi công và tác động tới Hòa Xuân.',
+			'points'    => array(
+				'Aeon Mall Hòa Xuân: 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m²',
+				'Khu đất khoảng 101.800 m², vốn hơn 4.300 tỷ đồng, hợp tác cùng BIM Group',
+				'Lớn gấp khoảng 3,5 lần AEON MALL Thanh Khê (khai trương 3/7/2026)',
+				'Dự kiến khởi công tháng 11/2026, đến 14/12 chưa có thông tin chính thức về lễ khởi công',
+			),
+			'faq'       => array(
+				array( 'Aeon Mall Hòa Xuân rộng bao nhiêu?', 'Theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng diện tích sàn gần 127.000 m² trên khu đất khoảng 101.800 m².' ),
+				array( 'Aeon Mall Hòa Xuân khi nào khởi công?', 'Thành phố yêu cầu chủ đầu tư hoàn tất thủ tục để khởi công trong tháng 11/2026; đến 14/12/2026 chưa có thông tin chính thức về lễ khởi công.' ),
+				array( 'Vốn đầu tư Aeon Mall Hòa Xuân là bao nhiêu?', 'Hơn 4.300 tỷ đồng (khoảng 4.381 tỷ), AEONMALL Việt Nam hợp tác cùng BIM Group.' ),
+				array( 'Căn hộ nào gần Aeon Mall Hòa Xuân?', 'Các tòa căn hộ Sun Group trong khu đô thị Sun NeO City như Spana Tower, Cora Tower, S-Light Tower cùng phường Hòa Xuân.' ),
+			),
+		),
+		'sources'        => array(
+			'https://theleader.vn/bim-group-hop-tac-cung-aeon-mall-tai-du-an-4300-ty-dong-d45889.html',
+			'https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html',
+			'https://daibieunhandan.vn/print/10422610.html',
+		),
+	);
+
 	return $posts;
 }
