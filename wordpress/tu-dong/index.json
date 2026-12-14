@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-07T09:48:50+00:00",
+    "updated": "2026-12-14T12:02:19+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -2120,6 +2120,12 @@
             "publish": "2026-12-14 10:30",
             "file": "bai/aeon-mall-hoa-xuan.txt",
             "rev": 2
+        },
+        {
+            "slug": "bep-park-home-casamia-balanca",
+            "title": "Bếp Park Home Casamia Balanca: quầy đảo cong ốp gạch thẻ đỏ đất nung giữa nền gỗ trung tính",
+            "publish": "2026-12-15 09:30",
+            "file": "bai/bep-park-home-casamia-balanca.txt"
         }
     ]
 }

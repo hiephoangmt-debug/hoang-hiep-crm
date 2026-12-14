@@ -4872,6 +4872,86 @@ HTML
 		'sources'  => array( 'https://noburesidencesdanang.vn/' ),
 	);
 
+	/* ---------------- 15/12 09:30 – Bếp Park Home Casamia Balanca: quầy cong ốp gạch thẻ đỏ đất nung (ảnh CĐT 14/12) ---------------- */
+	$posts[] = array(
+		'slug'     => 'bep-park-home-casamia-balanca',
+		'title'    => 'Bếp Park Home Casamia Balanca: quầy đảo cong ốp gạch thẻ đỏ đất nung giữa nền gỗ trung tính',
+		'excerpt'  => 'Chủ đầu tư Casamia Balanca vừa công bố hình ảnh bếp Park Home: tủ và kệ gỗ tông trung tính, điểm nhấn là quầy đảo bo cong ốp gạch thẻ nhỏ màu đỏ đất nung, hoàn thiện thủ công. Hiệp tóm tắt chi tiết thiết kế và những điều nên hỏi khi chọn gói nội thất.',
+		'keyword'  => 'bếp Park Home Casamia Balanca',
+		'keywords_extra' => array( 'Park Home Casamia Balanca nội thất', 'gạch thẻ đỏ đất nung', 'biệt thự song lập Hội An' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2026-12-15 09:30',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia Balanca', 'Park Home', 'Nội thất', 'Biệt thự Hội An' ),
+		'image'    => 'plugin:img/casamia-balanca/casamia-balanca-park-home-quay-bep-gach-the-do.jpg',
+		'image_alt' => 'Bếp Park Home Casamia Balanca với quầy đảo cong ốp gạch thẻ đỏ đất nung (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Bếp Park Home Casamia Balanca</strong> vừa được chủ đầu tư công bố bộ hình ảnh mới (14/12/2026). Tổng thể bếp dùng gam gỗ sáng và màu trung tính; điểm nhấn là <strong>quầy đảo bo cong ốp gạch thẻ nhỏ màu đỏ đất nung</strong> – vật liệu quen thuộc nhưng được phối màu và ốp theo đường cong để tạo nét riêng cho không gian.</p>
+<p>Park Home là dòng song lập với 97 căn, đất 178 m², nằm ven các công viên chủ đề của <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a>. Bài này tóm tắt chi tiết bếp theo hình ảnh chủ đầu tư công bố.</p>
+<!--hh-featured-->
+<h2>Bếp Park Home Casamia Balanca có gì?</h2>
+<table>
+<thead><tr><th>Hạng mục</th><th>Theo hình ảnh chủ đầu tư</th></tr></thead>
+<tbody>
+<tr><td>Tông màu chủ đạo</td><td>Gỗ sáng, trung tính (be, kem)</td></tr>
+<tr><td>Tủ bếp</td><td>Tủ dưới và tủ cao mặt gỗ, kệ treo trần và kệ âm tường có đèn hắt</td></tr>
+<tr><td>Quầy đảo</td><td>Bo cong một đầu, ốp gạch thẻ nhỏ màu đỏ đất nung, có chỗ ngồi ăn nhanh</td></tr>
+<tr><td>Mặt bếp</td><td>Mặt đá sáng màu, chậu rửa và vòi tông vàng đồng</td></tr>
+<tr><td>Kết nối</td><td>Vách kính lớn nhìn ra sân vườn</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/casamia-balanca/casamia-balanca-park-home-quay-bep-view-vuon.jpg|Quầy bếp gạch thẻ đỏ đất nung Park Home nhìn ra vườn qua vách kính (phối cảnh chủ đầu tư)-->
+<h2>Gạch thẻ đỏ đất nung: vì sao là điểm nhấn của bếp Park Home Casamia Balanca?</h2>
+<p>Giữa nền gỗ và màu trung tính, sắc đỏ đất nung tạo điểm nhìn ấm cho khu bếp – nơi gia đình tụ họp nhiều nhất. Theo chủ đầu tư, đây là gạch thẻ thủ công, đòi hỏi tỉ mỉ khi hoàn thiện: từ màu, hình dáng viên gạch đến cách ốp theo đường cong của quầy. Màu đỏ đất nung cũng gợi chất liệu ngói, gạch quen thuộc của phố cổ Hội An.</p>
+<!--hh-img:img/casamia-balanca/casamia-balanca-park-home-quay-bep-duong-cong.jpg|Đường cong quầy bếp Park Home ốp gạch thẻ thủ công, mặt đá sáng màu (ảnh chủ đầu tư)-->
+<h2>Quầy đảo cong của bếp Park Home Casamia Balanca dùng thế nào?</h2>
+<ul>
+<li><strong>Nấu cùng nhau:</strong> quầy đảo đặt giữa bếp, người nấu, người sơ chế đứng hai phía.</li>
+<li><strong>Ăn sáng nhanh:</strong> có ghế quầy, không cần bày bàn ăn chính.</li>
+<li><strong>Đường cong:</strong> bo tròn một đầu, đi lại quanh quầy thoáng và an toàn hơn với trẻ nhỏ.</li>
+</ul>
+<!--hh-img:img/casamia-balanca/casamia-balanca-park-home-bep-gia-dinh.jpg|Gia đình nấu ăn bên quầy đảo gạch thẻ trong bếp Park Home Casamia Balanca (ảnh chủ đầu tư)-->
+<h2>Bếp Park Home Casamia Balanca trong tổng thể căn nhà</h2>
+<p>Bếp Park Home Casamia Balanca nằm ở tầng trệt, nối liền phòng ăn và mở ra sân vườn bằng vách kính lớn. Cách bố trí này giúp người nấu vẫn nhìn thấy trẻ chơi ngoài sân và đón ánh sáng tự nhiên cả ngày. Với nhà song lập đất 178 m², khu bếp – ăn là không gian sinh hoạt chung lớn nhất, nên việc chọn vật liệu có điểm nhấn như gạch thẻ đỏ đất nung giúp căn nhà có dấu ấn riêng mà không cần nhiều đồ trang trí.</p>
+<table>
+<thead><tr><th>Dòng sản phẩm</th><th>Loại hình</th><th>Số căn</th><th>Diện tích đất</th></tr></thead>
+<tbody>
+<tr><td>Park Home</td><td>Song lập</td><td>97</td><td>178 m²</td></tr>
+<tr><td>The Boutique</td><td>Liền kề</td><td>46</td><td>169 – 178 m²</td></tr>
+<tr><td>Park Villa</td><td>Song lập</td><td>47</td><td>208 – 218 m²</td></tr>
+<tr><td>Forestside Villa</td><td>Song lập / đơn lập</td><td>106</td><td>250 – 336 m²</td></tr>
+<tr><td>Waterside Villa</td><td>Song lập / đơn lập</td><td>67</td><td>250 – 336 m²</td></tr>
+</tbody>
+</table>
+<p>Park Home là dòng có số căn nhiều nhất trong 363 sản phẩm của dự án, diện tích vừa phải nên phù hợp gia đình 3 thế hệ ở thật hoặc khách mua để cho thuê nghỉ dưỡng dài ngày tại Cẩm Thanh – ngôi làng được <a href="https://tuoitre.vn/nld/print/cam-thanh-celebrated-as-one-of-the-worlds-50-most-stunning-tourist-villages-196251007122135376.htm" target="_blank" rel="noopener">Forbes xếp vào Top 50 làng du lịch đẹp nhất thế giới 2025</a>. Khách thuê dài ngày thường nấu ăn tại nhà, nên bếp Park Home Casamia Balanca rộng, đủ tiện nghi là lợi thế khi cho thuê.</p>
+<h2>Bếp Park Home Casamia Balanca: lưu ý khi sử dụng gạch thẻ</h2>
+<ul>
+<li><strong>Vệ sinh mạch gạch:</strong> gạch thẻ nhỏ có nhiều đường ron; nên lau định kỳ ở khu vực gần chậu rửa và bếp nấu.</li>
+<li><strong>Mặt quầy:</strong> mặt đá sáng màu dễ thấy vết bẩn từ dầu, cà phê; nên lau ngay sau khi dùng.</li>
+<li><strong>Giữ đồng bộ:</strong> nếu muốn thay đổi bếp sau này, nên giữ quầy gạch thẻ làm điểm nhấn vì đó là chi tiết khó thay thế.</li>
+</ul>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Bếp Park Home Casamia Balanca theo hướng ấm, mộc, hợp với gia đình ở thật hoặc cho thuê nghỉ dưỡng dài ngày. Hình ảnh trong bài là phối cảnh và ảnh chủ đầu tư công bố. Khi chọn căn, anh chị nên hỏi rõ gói bàn giao: căn <strong>bàn giao thô</strong> hay <strong>có nội thất</strong>, quầy đảo gạch thẻ và thiết bị bếp có nằm trong gói hay không, và thương hiệu thiết bị cụ thể. Chính sách Park Home hiện có cả phương án nhận thô và phương án full nội thất – xem chi tiết trên <a href="/du-an/casamia-balanca-hoi-an/">trang dự án Casamia Balanca</a>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Bếp Park Home Casamia Balanca 2026: quầy gạch thẻ đỏ',
+			'desc'      => 'Bếp Park Home Casamia Balanca: tủ gỗ trung tính, quầy đảo bo cong ốp gạch thẻ đỏ đất nung thủ công, view vườn. Những điều nên hỏi về gói nội thất.',
+			'points'    => array(
+				'Bếp Park Home Casamia Balanca: gỗ sáng, màu trung tính',
+				'Quầy đảo bo cong ốp gạch thẻ đỏ đất nung thủ công',
+				'Vách kính lớn nhìn ra sân vườn',
+				'Nên hỏi rõ gói bàn giao thô hay có nội thất',
+			),
+			'faq'       => array(
+				array( 'Bếp Park Home Casamia Balanca có điểm gì nổi bật?', 'Quầy đảo bo cong ốp gạch thẻ nhỏ màu đỏ đất nung, đặt giữa tổng thể tủ gỗ và màu trung tính, theo hình ảnh chủ đầu tư công bố 14/12/2026.' ),
+				array( 'Park Home Casamia Balanca có bao nhiêu căn?', 'Park Home là dòng song lập gồm 97 căn, đất 178 m², ven các công viên chủ đề của dự án.' ),
+				array( 'Mua Park Home có kèm nội thất bếp không?', 'Tuỳ phương án: chính sách Park Home có cả nhận thô và full nội thất. Nên hỏi rõ quầy đảo và thiết bị bếp có trong gói bàn giao hay không.' ),
+			),
+		),
+		'sources'  => array(),
+	);
+
 	/* ---------------- 12/12 19:30 – Rừng dừa Casamia Balanca: 3,72 ha đất dừa nước, ~9 ha cây xanh – mặt nước (QĐ 553/QĐ-UBND, Q&A CĐT) ---------------- */
 	$posts[] = array(
 		'slug'     => 'rung-dua-casamia-balanca',
