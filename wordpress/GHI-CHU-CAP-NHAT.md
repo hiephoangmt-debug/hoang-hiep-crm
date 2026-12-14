@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.476**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.477**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.477 (giao diện 2.16.74)
+
+- Bản tiếng Anh, tiếng Hàn: dịch các nút, nhãn còn tiếng Việt ở mọi trang dự án (Thuê, mua bán lại căn; Ký gửi; Giỏ hàng chuyển nhượng · cập nhật…; "N phút đọc"…) – câu có tên dự án dịch theo mẫu; tái dùng bản dịch có sẵn cho tiêu đề bài ở thẻ liên quan.
+- Gồm luôn bản sửa 2.20.476 (đoạn giới thiệu Casamia Balanca theo Q&A).
 
 ## Có gì mới – 2.20.476 (giao diện 2.16.74)
 

@@ -112,7 +112,53 @@ function hh_tl_text( $vi ) {
 	$d = hh_tl_dict();
 	$k = trim( preg_replace( '/\s+/u', ' ', (string) $vi ) );
 	$i = 'ko' === hh_tl_out() ? 1 : 0;
-	return '' !== $k && isset( $d[ $k ] ) ? (string) $d[ $k ][ $i ] : '';
+	if ( '' !== $k && isset( $d[ $k ] ) ) {
+		return (string) $d[ $k ][ $i ];
+	}
+	return '' !== $k ? hh_tl_pattern( $k, $i ) : '';
+}
+
+/**
+ * Câu theo mẫu có tên dự án / ngày tháng (nút, nhãn lặp lại ở mọi trang dự án): "Thuê căn {tên}", "{ngày} · N phút đọc"…
+ * Tên trong câu: có bản dịch thì dùng, không thì bỏ dấu như tên riêng.
+ */
+function hh_tl_pattern( $k, $i ) {
+	static $busy = false;
+	if ( $busy || ! preg_match( '/[^\x00-\x7F]/', $k ) ) {
+		return '';
+	}
+	$pats = array(
+		'#^Thuê căn (.+)$#u'                                  => array( 'Rent a unit at {1}', '{1} 임대' ),
+		'#^Mua lại căn (.+)$#u'                               => array( 'Buy a resale unit at {1}', '{1} 재매매 매수' ),
+		'#^Cần thuê căn (.+)$#u'                              => array( 'I want to rent at {1}', '{1} 임차 희망' ),
+		'#^Cần mua lại căn (.+)$#u'                           => array( 'I want to buy a resale unit at {1}', '{1} 재매매 매수 희망' ),
+		'#^Có căn (.+) cần cho thuê$#u'                       => array( 'I have a unit at {1} to rent out', '{1} 세대 임대 희망' ),
+		'#^Có căn (.+) cần bán$#u'                            => array( 'I have a unit at {1} to sell', '{1} 세대 매도 희망' ),
+		'#^Nhận thông tin dự án (.+)$#u'                      => array( 'Get information on {1}', '{1} 정보 받기' ),
+		'#^(\d{1,2}/\d{1,2}/\d{4}) · (\d+) phút đọc$#u'       => array( '{1} · {2} min read', '{1} · {2}분 읽기' ),
+		'#^(\d+) phút đọc$#u'                                => array( '{1} min read', '{1}분 읽기' ),
+		'#^Giỏ hàng chuyển nhượng · cập nhật (\d{1,2}/\d{4})$#u' => array( 'Resale listings · updated {1}', '재매매 매물 · {1} 업데이트' ),
+		'#^Ưu đãi đang áp dụng · cập nhật (\d{1,2}/\d{4})$#u'    => array( 'Current offers · updated {1}', '현재 혜택 · {1} 업데이트' ),
+		'#^Ảnh thực tế công trường · (\d{1,2}/\d{4})$#u'         => array( 'Actual site photos · {1}', '현장 실사 · {1}' ),
+		'#^Cập nhật (\d{1,2}/\d{1,2}/\d{4})$#u'                 => array( 'Updated {1}', '{1} 업데이트' ),
+	);
+	foreach ( $pats as $re => $tr ) {
+		if ( ! preg_match( $re, $k, $m ) ) {
+			continue;
+		}
+		$busy = true;
+		$out  = $tr[ $i ];
+		foreach ( array_slice( $m, 1 ) as $n => $v ) {
+			$t = preg_match( '/^[\d\/]+$/', $v ) ? '' : hh_tl_text( $v );
+			if ( '' === $t ) {
+				$t = function_exists( 'remove_accents' ) ? remove_accents( $v ) : $v;
+			}
+			$out = str_replace( '{' . ( $n + 1 ) . '}', $t, $out );
+		}
+		$busy = false;
+		return $out;
+	}
+	return '';
 }
 
 /**
