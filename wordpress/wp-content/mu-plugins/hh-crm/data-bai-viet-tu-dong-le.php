@@ -4872,6 +4872,84 @@ HTML
 		'sources'  => array( 'https://noburesidencesdanang.vn/' ),
 	);
 
+	/* ---------------- 14/12 21:45 – Giá penthouse Spana Tower tầng 22 tòa S1 (bảng giá CĐT 12/2026; không ghi mã căn) ---------------- */
+	$posts[] = array(
+		'slug'     => 'gia-penthouse-spana-tower-tang-22',
+		'title'    => 'Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ',
+		'excerpt'  => 'Bảng giá tầng 22 (tầng penthouse) tòa S1 Spana Tower tháng 12/2026 có 3 mức theo cách thanh toán: vay, thanh toán theo tiến độ và thanh toán sớm. Căn 1PN 53,3 m² thông thủy chỉ từ khoảng 3,72 tỷ (thanh toán sớm); căn 2PN lớn nhất 96,5 m² khoảng 7,43 – 8,40 tỷ. Hiệp tổng hợp theo loại căn, không ghi mã căn.',
+		'keyword'  => 'giá penthouse Spana Tower',
+		'keywords_extra' => array( 'Spana Tower tầng 22', 'bảng giá Spana Tower tháng 12', 'căn hộ Sun NeO City Hòa Xuân' ),
+		'project'  => 'spana-tower',
+		'schedule' => '2026-12-14 21:45',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Spana Tower', 'Sun NeO City', 'Hòa Xuân', 'Bảng giá' ),
+		'image'    => 'plugin:img/spana-tower/spana-tower-phoi-canh-tren-cao-ven-song.jpg',
+		'image_alt' => 'Giá penthouse Spana Tower – phối cảnh 2 tòa S1, S2 ven sông Cẩm Lệ, Hòa Xuân',
+		'content'  => <<<HTML
+<p><strong>Giá penthouse Spana Tower</strong> tầng 22 tòa S1 vừa có bảng giá tháng 12/2026. Đây là tầng trên cùng của tòa (tầng penthouse), gồm căn 1 phòng ngủ và 2 phòng ngủ, diện tích thông thủy từ 52,3 m² đến 96,5 m². Giá penthouse Spana Tower mỗi căn có <strong>3 mức</strong> tuỳ cách thanh toán: vay ngân hàng, thanh toán theo tiến độ và thanh toán sớm.</p>
+<p>Hiệp tổng hợp theo loại căn và diện tích, không ghi mã căn. Giá là giá tham khảo (dấu "~" trên bảng giá), giá chính thức theo phiếu tính giá từng căn tại thời điểm đặt chỗ.</p>
+<!--hh-featured-->
+<h2>Bảng giá penthouse Spana Tower tầng 22 tòa S1 (12/2026)</h2>
+<p>Bảng dưới tóm tắt giá penthouse Spana Tower theo loại căn, mỗi dòng gồm các căn cùng diện tích và mức giá tương đương.</p>
+<table>
+<thead><tr><th>Loại căn</th><th>Diện tích (tim tường / thông thủy)</th><th>Số căn</th><th>Giá vay</th><th>Giá theo tiến độ</th><th>Giá thanh toán sớm</th></tr></thead>
+<tbody>
+<tr><td>1PN – dãy phía Đông Bắc</td><td>57,8 / 53,3 m²</td><td>6</td><td>~4,21 tỷ</td><td>~4,00 tỷ</td><td>~3,72 tỷ</td></tr>
+<tr><td>1PN – đầu dãy Đông Bắc</td><td>57,8 / 53,3 m²</td><td>2</td><td>~4,80 tỷ</td><td>~4,56 tỷ</td><td>~4,24 tỷ</td></tr>
+<tr><td>1PN – dãy phía Tây Nam</td><td>57,0 – 57,8 / 52,3 – 53,3 m²</td><td>8</td><td>~5,57 tỷ</td><td>~5,30 tỷ</td><td>~4,93 tỷ</td></tr>
+<tr><td>1PN lớn</td><td>70,1 / 65,3 m²</td><td>3</td><td>~5,41 – 6,99 tỷ</td><td>~5,14 – 6,65 tỷ</td><td>~4,78 – 6,19 tỷ</td></tr>
+<tr><td>2PN</td><td>67,4 – 71,1 / 61,5 – 64,6 m²</td><td>3</td><td>~5,63 – 6,75 tỷ</td><td>~5,34 – 6,42 tỷ</td><td>~4,97 – 5,97 tỷ</td></tr>
+<tr><td>2PN</td><td>74,2 – 79,0 / 66,8 – 72,4 m²</td><td>2</td><td>~7,33 – 7,94 tỷ</td><td>~6,97 – 7,56 tỷ</td><td>~6,49 – 7,03 tỷ</td></tr>
+<tr><td>2PN góc lớn</td><td>101,2 – 104,5 / 93,2 – 96,5 m²</td><td>2</td><td>~8,40 – 8,81 tỷ</td><td>~7,98 – 8,37 tỷ</td><td>~7,43 – 7,78 tỷ</td></tr>
+</tbody>
+</table>
+<p>Bảng giá ghi 26 căn có giá trên tầng 22; một căn 1PN 60,5 m² thông thủy không ghi giá. Hướng Đông Bắc / Tây Nam theo la bàn trên mặt bằng tầng.</p>
+<h2>Giá penthouse Spana Tower: 3 mức giá khác nhau thế nào?</h2>
+<ul>
+<li><strong>Giá vay:</strong> mức cao nhất, áp dụng khi khách vay ngân hàng (vay tối đa 70%, có hỗ trợ lãi suất theo chính sách).</li>
+<li><strong>Giá theo tiến độ:</strong> thấp hơn giá vay khoảng 5%, áp dụng khi tự thanh toán theo các đợt (không vay).</li>
+<li><strong>Giá thanh toán sớm:</strong> thấp hơn giá vay khoảng 11 – 12%, áp dụng khi thanh toán sớm 95% trong hạn chính sách (tháng 12/2026: hạn 25/12) – xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</li>
+</ul>
+<p>Ví dụ căn 1PN 53,3 m² dãy Đông Bắc: vay khoảng 4,21 tỷ, theo tiến độ khoảng 4,00 tỷ, thanh toán sớm khoảng 3,72 tỷ – chênh gần 500 triệu giữa mức cao nhất và thấp nhất. Chi tiết các đợt thanh toán xem trên <a href="/du-an/spana-tower/">trang dự án Spana Tower</a>.</p>
+<!--hh-img:img/spana-tower/spana-tower-tien-do-11-2026-2-toa-ven-song-cau-hoa-xuan.jpg|Tiến độ Spana Tower tháng 11/2026: 2 tòa bên sông Cẩm Lệ, chân cầu Hòa Xuân (ảnh thực tế)-->
+<h2>Vì sao cùng diện tích mà giá penthouse Spana Tower chênh nhau?</h2>
+<p>Cùng căn 1PN 53,3 m² thông thủy nhưng dãy phía Tây Nam có giá vay khoảng 5,57 tỷ, cao hơn dãy phía Đông Bắc (khoảng 4,21 tỷ) khoảng 1,36 tỷ, tức gần 32%. Mức chênh lớn như vậy thường đến từ hướng nhìn và vị trí căn trên tầng. Bảng giá không ghi lý do, nên khi chọn căn anh chị nên hỏi rõ view thực tế của từng dãy (sông, cầu, nội khu) trước khi quyết định.</p>
+<p>Với căn 1PN 70,1 m², giá dao động từ khoảng 5,41 tỷ đến 6,99 tỷ – cũng do vị trí căn. Các căn 2PN góc gần 100 m² là nhóm giá cao nhất tầng, khoảng 7,43 – 8,81 tỷ tuỳ cách thanh toán.</p>
+<h2>Đơn giá penthouse Spana Tower tính theo m² thông thủy</h2>
+<table>
+<thead><tr><th>Loại căn</th><th>Giá thanh toán sớm</th><th>Đơn giá (khoảng, triệu/m² thông thủy)</th></tr></thead>
+<tbody>
+<tr><td>1PN 53,3 m² dãy Đông Bắc</td><td>~3,72 tỷ</td><td>~70</td></tr>
+<tr><td>1PN 53,3 m² dãy Tây Nam</td><td>~4,93 tỷ</td><td>~92</td></tr>
+<tr><td>2PN 64,6 m²</td><td>~4,97 – 5,40 tỷ</td><td>~77 – 84</td></tr>
+<tr><td>2PN 96,5 m² góc</td><td>~7,43 tỷ</td><td>~77</td></tr>
+</tbody>
+</table>
+<p>Tính theo m² thông thủy, giá penthouse Spana Tower dãy Đông Bắc rẻ nhất tầng. Đơn giá do Hiệp tự tính từ bảng giá (giá chia diện tích thông thủy), làm tròn, chỉ để so sánh.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Giá penthouse Spana Tower tầng 22 cho thấy chênh lệch theo dãy rất lớn: cùng diện tích, dãy rẻ hơn có thể tiết kiệm hơn 1 tỷ. Người mua ở thật nên ưu tiên căn hợp hướng nắng, gió; người mua cho thuê nên so tiền chênh với mức giá thuê có thể tăng thêm nhờ view.</p>
+<p>Nếu có sẵn tiền, thanh toán sớm trước 25/12/2026 giúp giảm khoảng 11 – 12% so với giá vay. Khi so giá penthouse Spana Tower với các tầng thấp hơn, nên so cùng cách thanh toán. Hợp đồng mua bán căn hộ hình thành trong tương lai thực hiện theo <a href="https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx" target="_blank" rel="noopener">Luật Kinh doanh bất động sản</a>; nên đối chiếu phiếu tính giá và tiến độ thanh toán từng căn trước khi ký.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Giá penthouse Spana Tower tầng 22: 1PN từ ~3,72 tỷ',
+			'desc'      => 'Giá penthouse Spana Tower tầng 22 tòa S1 (12/2026): 1PN 53,3 m² từ ~3,72 tỷ, 2PN góc 96,5 m² ~7,43 – 8,81 tỷ; 3 mức giá vay, tiến độ, thanh toán sớm.',
+			'points'    => array(
+				'Tầng 22 tòa S1 là tầng penthouse: 1PN và 2PN, 52,3 – 96,5 m² thông thủy',
+				'3 mức giá: vay, theo tiến độ (thấp hơn ~5%), thanh toán sớm (thấp hơn ~11 – 12%)',
+				'1PN 53,3 m² chỉ từ ~3,72 tỷ (thanh toán sớm)',
+				'Cùng diện tích, dãy Tây Nam cao hơn dãy Đông Bắc khoảng 32%',
+			),
+			'faq'       => array(
+				array( 'Giá penthouse Spana Tower tầng 22 bao nhiêu?', 'Theo bảng giá tháng 12/2026, căn 1PN 53,3 m² thông thủy từ khoảng 3,72 tỷ (thanh toán sớm) đến khoảng 5,57 tỷ (vay); căn 2PN góc 93,2 – 96,5 m² khoảng 7,43 – 8,81 tỷ.' ),
+				array( 'Vì sao mỗi căn có 3 mức giá?', 'Giá thay đổi theo cách thanh toán: vay ngân hàng (cao nhất), thanh toán theo tiến độ (thấp hơn khoảng 5%) và thanh toán sớm 95% (thấp hơn khoảng 11 – 12%).' ),
+				array( 'Tầng penthouse Spana Tower có những loại căn nào?', 'Tầng 22 tòa S1 có căn 1 phòng ngủ (52,3 – 65,3 m² thông thủy) và 2 phòng ngủ (61,5 – 96,5 m² thông thủy).' ),
+				array( 'Hạn thanh toán sớm tháng 12 là khi nào?', 'Theo chính sách tháng 12/2026, hạn thanh toán sớm 95% là 25/12/2026.' ),
+			),
+		),
+		'sources'  => array( 'https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx' ),
+	);
+
 	/* ---------------- 15/12 09:30 – Bếp Park Home Casamia Balanca: quầy cong ốp gạch thẻ đỏ đất nung (ảnh CĐT 14/12) ---------------- */
 	$posts[] = array(
 		'slug'     => 'bep-park-home-casamia-balanca',
