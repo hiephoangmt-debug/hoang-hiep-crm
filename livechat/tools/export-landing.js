@@ -28,6 +28,9 @@ html = html.replace(/(['"])img\/([\w.-]+\.(?:jpe?g|png|webp))\1/g, (m, q, f) => 
   return `${q}data:image/${ext};base64,${fs.readFileSync(path.join(pub, 'img', f)).toString('base64')}${q}`;
 });
 
+// Ảnh GitHub raw → WebP nén trên CDN jsDelivr (xem tools/cdn-img.js)
+html = require('./cdn-img').toCdn(html);
+
 const { hotline, zalo } = config.project;
 html = html
   .replace("const PREVIEW = false;", `const PREVIEW = ${api || gas ? 'false' : 'true'};`)
