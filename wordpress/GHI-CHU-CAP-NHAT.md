@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.492 – 14/12/2026
+- Sơ đồ 3 – 3 – 2 – 4: thêm QL14H (Hội An – Nam Phước – Nông Sơn) theo dữ liệu OpenStreetMap.
+
 ## 2.20.491 – 14/12/2026
 - Sơ đồ 3 – 3 – 2 – 4 vẽ lại trên nền OpenStreetMap; trục, hành lang bám mặt đường thực tế (định tuyến OSRM trên dữ liệu OSM), nét mảnh.
 
