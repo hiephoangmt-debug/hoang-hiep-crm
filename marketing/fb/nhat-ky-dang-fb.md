@@ -435,3 +435,17 @@
 | 13/12/2026 | Hoàng Hiệp | — | ĐÃ DÙNG làm tin phụ: Capital Square | — |
 | 13/12/2026 | Hoàng Hiệp | 17:00 | TỔNG HỢP: Cẩm Thanh top 50 làng đẹp nhất thế giới (+0 tin nhắc trong bài, không link) | /cam-thanh-top-50-lang-dep-nhat-the-gioi/ – 466044467 |
 | CHỜ | Sun | — | (bài web 11/12 20:30) Shophouse khối đế Spana Tower (Sun NeO City) – để trang Sun | /shophouse-khoi-de-spana-tower/ |
+| 14/12/2026 | Sun | 09:00 | (bài web 11/12 20:30, hết CHỜ) Shophouse khối đế Spana Tower – album 4 ảnh phối cảnh/tiến độ không chữ | /shophouse-khoi-de-spana-tower/ – 466938563 |
+| 14/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Spana shophouse – bản ngắn, 1 ảnh | 466940257 |
+| 14/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Spana shophouse – BỘ 3 ẢNH | 466940299 |
+| 14/12/2026 | Casamia (blogId 8074284) | 09:30 | Tiện ích 5 công viên – thẻ -fb của web + 3 ảnh (yoga bãi cỏ, pickleball, đạp xe nội khu) | /tien-ich-casamia-balanca-5-cong-vien/ – 466940354 |
+| 14/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Tiện ích Casamia – bản ngắn, 1 ảnh | 466944652 |
+| 14/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Tiện ích Casamia – BỘ 3 ẢNH | 466944946 |
+| 14/12/2026 | Sun | 19:00 | (bài web 13/12 18:30) Tăng trưởng Đà Nẵng và Sun Saphia – thẻ nền xanh tự làm, có ghi chú pháp lý TMDV | /tang-truong-da-nang-va-sun-saphia-residence/ – 466945149 |
+| 14/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Tăng trưởng Đà Nẵng – bản ngắn, 1 ảnh | 466945279 |
+| 14/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Tăng trưởng Đà Nẵng – BỘ 3 ẢNH | 466945415 |
+| 14/12/2026 | Casamia (blogId 8074284) | 19:30 | So sánh biệt thự Hội An – ven sông hay mặt biển – thẻ nền xanh + 3 ảnh (biệt thự hồ bơi ven sông, phòng ngủ ban công, ban công dãy nhà) | /du-an/casamia-balanca-hoi-an/ – 466945612 |
+| 14/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | So sánh biệt thự Hội An – bản ngắn, 1 ảnh | 466945763 |
+| 14/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | So sánh biệt thự Hội An – BỘ 3 ẢNH | 466945941 |
+| BỎ QUA (quá 3 ngày) | Sun | 14/12 | Penthouse Aurora (10/12), Ironman (11/12), Mùa tắm biển (11/12), The Filmore (bài tiếng Anh 10/12) | penthouse-thap-aurora-da-nang-downtown, ironman-gan-sun-saphia-residence, mua-tam-bien-gan-sun-saphia-residence, the-filmore-da-nang-penthouse |
+| CHỜ | Sun | 15/12 | Xe buýt, Đi Tam Kỳ, Hồ bơi (12/12), Đi ga Đà Nẵng (13/12), Giáng sinh, Khách Nga (14/12 – web còn 404 lúc 08:20), Đường bay Bangkok (14/12 18:30) | xe-buyt-gan-sun-saphia-residence, sun-saphia-residence-di-tam-ky, ho-boi-sun-saphia-residence, sun-saphia-residence-di-ga-da-nang, giang-sinh-gan-sun-saphia-residence, khach-nga-va-sun-saphia-residence, duong-bay-bangkok-va-sun-saphia-residence |
