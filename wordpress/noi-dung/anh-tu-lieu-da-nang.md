@@ -14,6 +14,11 @@ Không cắt ghép thêm logo, không dùng làm ảnh của một dự án cụ
 | `duy-xuyen-flycam-song-thu-bon-cau-cua-dai-hoi-an.jpg` | Flycam từ bờ Duy Xuyên nhìn về cầu Cửa Đại, sông Thu Bồn, Hội An và biển Cửa Đại – dãy nhà phố ven sông là Nam Hội An City (1200×750, anh Hiệp gửi 07/11/2026; ảnh đại diện dự án nam-hoi-an-city) | Duy Xuyên, Nam Hội An, Cửa Đại, đường ven biển 129, tái định cư – đường sắt tốc độ cao qua Duy Xuyên |
 | `trung-tam-hanh-chinh-song-han-toan-canh-tren-cao.jpg` | Toàn cảnh trung tâm Đà Nẵng trên cao: Trung tâm hành chính thành phố, sông Hàn, cầu Thuận Phước, cầu Rồng, biển Mỹ Khê phía xa (1564×1047, anh Hiệp gửi 11/12/2026). Ảnh có dấu hiệu dựng/chỉnh – ghi "ảnh minh hoạ", không ghi "ảnh thực tế" | Hạ tầng, quy hoạch trung tâm, chính sách thành phố, HĐND/UBND, thị trường BĐS Đà Nẵng nói chung |
 | `bai-bien-my-khe-thap-can-ho-ven-bien-thuc-te.jpg` | Bãi biển Mỹ Khê ban ngày, ghế nằm, chòi lá, phía sau là dãy tháp căn hộ – khách sạn ven biển đang xây và đã vận hành (1109×1478, ảnh dọc, anh Hiệp gửi 11/12/2026) | Du lịch biển, căn hộ ven biển Võ Nguyên Giáp, cho thuê ngắn ngày, mùa du lịch, thị trường condotel |
+| `aeon-mall-hoa-xuan-phoi-canh-mat-tien-chinh.jpg` | Phối cảnh Aeon Mall Hòa Xuân – mặt tiền chính, bãi đỗ xe có mái pin mặt trời (1280×426, anh Hiệp gửi 14/12/2026). Ghi "ảnh phối cảnh". Có biển hiệu AEON của chính trung tâm. Dùng cho bài Hòa Xuân, Cẩm Lệ, tiện ích thương mại phía Nam. |
+| `aeon-mall-hoa-xuan-phoi-canh-mat-tien-goc.jpg` | Phối cảnh Aeon Mall Hòa Xuân – góc mặt tiền và khối kính tròn (1280×426, anh Hiệp gửi 14/12/2026). Ghi "ảnh phối cảnh". |
+| `aeon-mall-hoa-xuan-phoi-canh-sanh-trung-tam.jpg` | Phối cảnh sảnh trung tâm Aeon Mall Hòa Xuân – giếng trời, bậc ngồi cây xanh, thang cuốn (1600×784, anh Hiệp gửi 14/12/2026). Ghi "ảnh phối cảnh". |
+
+Thông số Aeon Mall Hòa Xuân (anh Hiệp gửi 14/12/2026, theo thiết kế): 1 tầng hầm, 5 tầng cao, tổng diện tích sàn xây dựng gần 127.000 m², diện tích khai thác cho thuê khoảng 59.000 m². Khi viết bài nên đối chiếu thêm nguồn báo chí.
 
 Ảnh thực tế khác có sẵn trong plugin, dùng được cho tin chung về Đà Nẵng:
 - `img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg` – sông Hàn và cầu Rồng nhìn từ trên cao, 11/2026.
