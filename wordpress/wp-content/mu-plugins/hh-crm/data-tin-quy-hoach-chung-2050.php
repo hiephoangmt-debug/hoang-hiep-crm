@@ -47,6 +47,7 @@ function hh_posts_quy_hoach_chung_2050( $posts ) {
 </table>
 
 <h2>Mô hình 3 vùng – 3 cực – 2 trục – 4 hành lang</h2>
+<!--hh-img:img/tin-tuc/so-do-cau-truc-3-3-2-4-quy-hoach-chung-da-nang-2050.jpg|Sơ đồ cấu trúc 3 – 3 – 2 – 4 của quy hoạch chung Đà Nẵng 2050: 3 vùng, 3 cực, 2 trục Bắc – Nam và 4 hành lang Đông – Tây trên nền bản đồ thật (sơ đồ minh hoạ, Hoàng Hiệp vẽ theo QĐ 2016/QĐ-TTg)-->
 <p>Đây là "bộ khung" không gian của quy hoạch chung Đà Nẵng 2050 cho toàn thành phố sau hợp nhất.</p>
 <p><strong>3 vùng:</strong> vùng ven biển phía Đông (công nghiệp, dịch vụ, đô thị); vùng trung du, miền núi phía Tây (sinh thái, nông nghiệp, di sản); vùng biển phía Đông cùng quần đảo Hoàng Sa và các hải đảo.</p>
 <p><strong>3 cực phát triển:</strong></p>

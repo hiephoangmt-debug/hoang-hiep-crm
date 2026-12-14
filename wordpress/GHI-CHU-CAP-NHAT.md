@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.488 – 14/12/2026
+- Bài Quy hoạch chung Đà Nẵng 2050: thêm sơ đồ cấu trúc 3 – 3 – 2 – 4 vẽ trên nền bản đồ thật (bờ biển, biên giới Việt – Lào, đô thị theo tọa độ), nội dung đúng QĐ 2016/QĐ-TTg; chú thích EN/KO.
+
 ## Có gì mới – 2.20.487 (giao diện 2.16.77)
 
 - Infographic Quy hoạch chung Đà Nẵng 2050 (thiết kế riêng Hoàng Hiệp) chèn đầu bài quy hoạch chung.
