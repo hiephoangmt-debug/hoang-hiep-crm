@@ -422,12 +422,12 @@ function hh_project_dataset() {
 		array(
 			'slug'    => 'casamia-balanca-hoi-an',
 			'fix_meta'    => array( 'hh_p_units' => '297 biệt thự, 74 shophouse, 3 tòa khách sạn' ),
-			'fix_excerpt' => 'Khu đô thị sinh thái 31,1 ha của Đạt Phương tại Cẩm Thanh, Hội An: 297 biệt thự, 74 shophouse, 3 khách sạn, ra mắt tháng 6/2025.',
+			'fix_excerpt' => array( 'Khu đô thị sinh thái 31,1 ha của Đạt Phương tại Cẩm Thanh, Hội An: 297 biệt thự, 74 shophouse, 3 khách sạn, ra mắt tháng 6/2025.', 'Khu đô thị sinh thái 31,1 ha của Đạt Phương tại Cẩm Thanh, Hội An: 363 sản phẩm thấp tầng gồm 173 biệt thự đơn lập, 116 song lập, 74 shophouse, ra mắt tháng 6/2025.' ), // 14/12: cơ cấu theo Q&A chủ đầu tư.
 			'title'   => 'Casamia Balanca Hội An',
 			'type'    => array( 'to-hop', 'biet-thu' ),
 			'area'    => 'hoi-an',
 			'hot'     => true,
-			'excerpt' => 'Khu đô thị sinh thái 31,1 ha của Đạt Phương tại Cẩm Thanh, Hội An: 363 sản phẩm thấp tầng gồm 173 biệt thự đơn lập, 116 song lập, 74 shophouse, ra mắt tháng 6/2025.',
+			'excerpt' => 'Khu đô thị sinh thái 31,1 ha của Đạt Phương tại Cẩm Thanh, Hội An: 363 sản phẩm thấp tầng thuộc 5 dòng Park Home, The Boutique, Park Villa, Forestside Villa và Waterside Villa, ra mắt tháng 6/2025.',
 			'meta'    => array(
 				'hh_p_status'     => 'dang-mo-ban',
 				'hh_p_developer'  => 'Tập đoàn Đạt Phương',
@@ -435,7 +435,7 @@ function hh_project_dataset() {
 				'hh_p_type'       => 'Biệt thự sinh thái, shophouse',
 				'hh_p_address'    => 'Xã Cẩm Thanh, Hội An (Quảng Nam cũ), Đà Nẵng',
 				'hh_p_scale'      => '31,1 ha',
-				'hh_p_units'      => '363 sản phẩm thấp tầng: 173 biệt thự đơn lập, 116 biệt thự song lập, 74 shophouse',
+				'hh_p_units'      => '363 sản phẩm thấp tầng: Park Home 97, The Boutique 46, Park Villa 47, Forestside Villa 106, Waterside Villa 67',
 				'hh_p_legal'      => 'Sổ đỏ',
 				'hh_p_ownership'  => 'Sở hữu lâu dài',
 				'hh_p_start'      => 'Ra mắt tháng 6/2025',
