@@ -255,6 +255,9 @@
     var heads = [].map.call(t.querySelectorAll('thead th, tr:first-child th'), function (th) { return th.textContent.trim(); });
     if (!heads.length) return;
     t.classList.add('t-stack');
+    // Long cells wrap; wide tables get balanced columns instead of overflowing
+    t.querySelectorAll('td').forEach(function (td) { if (td.textContent.trim().length > 26) td.classList.add('t-long'); });
+    if (heads.length >= 4) t.classList.add('t-wide');
     t.querySelectorAll('tbody tr').forEach(function (tr) {
       [].forEach.call(tr.children, function (td, i) { if (heads[i]) td.setAttribute('data-label', heads[i]); });
     });
