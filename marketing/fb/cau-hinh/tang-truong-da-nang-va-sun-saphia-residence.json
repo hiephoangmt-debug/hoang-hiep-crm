@@ -1,0 +1,85 @@
+{
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "headline": [
+  [
+   "X",
+   "big",
+   0
+  ],
+  [
+   "y",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "tag": "THỊ TRƯỜNG · SUN SAPHIA RESIDENCE",
+ "title": "TĂNG TRƯỞNG ĐÀ NẴNG",
+ "sub": "Góc nhìn cho Sun Saphia Residence",
+ "stats": [
+  [
+   "11,29%",
+   "GRDP 2026"
+  ],
+  [
+   "Gấp 3",
+   "vốn FDI 2026"
+  ],
+  [
+   "+24,2%",
+   "DV bất động sản"
+  ]
+ ],
+ "note": "Theo Tuổi Trẻ 4/12, Báo Xây dựng 8/12/2026 · Phối cảnh dự án",
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Tăng trưởng",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐÀ NẴNG",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "và căn hộ biển",
+     "script"
+    ]
+   ],
+   "dx": 120
+  }
+ ]
+}

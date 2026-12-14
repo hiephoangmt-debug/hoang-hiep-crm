@@ -1,0 +1,44 @@
+{
+ "hook": [
+  "Shop chân cầu",
+  "HÒA XUÂN",
+  "mặt tiền 7,5 m?"
+ ],
+ "question": "Shophouse khối đế Spana Tower",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d14/spana-tower-hoang-hon-khoi-de-thuong-mai.jpg",
+ "data_title": [
+  "Shophouse khối đế",
+  "SPANA TOWER"
+ ],
+ "rows": [
+  [
+   "~6,2 m",
+   "Mặt tiền điển hình",
+   "Căn ~88 m²"
+  ],
+  [
+   "~7,5 m",
+   "Mặt tiền căn góc",
+   "Theo từng căn"
+  ],
+  [
+   "46 – 148 m²",
+   "Cả dãy shop",
+   "2 tòa S1, S2 cao 22 tầng"
+  ],
+  [
+   "~24 – 25",
+   "Shop mỗi tòa",
+   "Tầng 2 là tiện ích nội khu"
+  ],
+  [
+   "30/6/2027",
+   "Bàn giao dự kiến",
+   "Có bảo lãnh ngân hàng"
+  ]
+ ],
+ "note": "Nguồn: mặt bằng kích thước CĐT · giá shop: liên hệ",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d14/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg",
+ "photo_caption": "Spana Tower bên cầu Hòa Xuân (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
