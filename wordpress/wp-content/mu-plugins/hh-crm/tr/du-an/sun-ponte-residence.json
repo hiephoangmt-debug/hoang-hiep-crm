@@ -342,5 +342,33 @@
  "✔ Đang bàn giao · bàn giao đang bàn giao căn hộ tòa tháp": [
   "✔ Handing over · tower apartments currently being handed over",
   "✔ 입주(인도) 중 · 타워 아파트 인도 진행 중"
+ ],
+ "4 căn đang cho thuê · từ 14 triệu/tháng đến 45 triệu/tháng": [
+  "4 units for rent · from 14 to 45 million VND/month",
+  "임대 4세대 · 월 1,400만~4,500만 동"
+ ],
+ "Studio 26 – 30 m²: 11 – 17 triệu/tháng · 1PN+ 49 – 50 m²: 18 – 27 triệu/tháng · 2PN 68 – 78 m²: 25 – 38 triệu/tháng · 2PN 91 m²: 45 – 50 triệu/tháng · 3PN 91 m²: khoảng 48 triệu/tháng (bảng giá cho thuê 11/2026, full nội thất, tham khảo)": [
+  "Studio 26 – 30 m²: 11 – 17 million/month · 1BR+ 49 – 50 m²: 18 – 27 million/month · 2BR 68 – 78 m²: 25 – 38 million/month · 2BR 91 m²: 45 – 50 million/month · 3BR 91 m²: about 48 million VND/month (rental price list 11/2026, fully furnished, reference)",
+  "스튜디오 26~30㎡: 월 1,100만~1,700만 · 1룸+ 49~50㎡: 1,800만~2,700만 · 2룸 68~78㎡: 2,500만~3,800만 · 2룸 91㎡: 4,500만~5,000만 · 3룸 91㎡: 약 4,800만 동 (2026년 11월 임대가표, 풀옵션, 참고)"
+ ],
+ "1 căn đang chuyển nhượng": [
+  "1 unit for resale",
+  "재매매 1세대"
+ ],
+ "Studio/1PN khoảng 2,96 – 4,49 tỷ": [
+  "Studio/1BR about 2.96 – 4.49 billion VND",
+  "스튜디오/1룸 약 29억 6천만~44억 9천만 동"
+ ],
+ "1PN+ khoảng 3,6 – 4,9 tỷ": [
+  "1BR+ about 3.6 – 4.9 billion VND",
+  "1룸+ 약 36억~49억 동"
+ ],
+ "2PN khoảng 4,3 – 6,9 tỷ": [
+  "2BR about 4.3 – 6.9 billion VND",
+  "2룸 약 43억~69억 동"
+ ],
+ "3PN khoảng 5,6 – 10 tỷ (≈ 70 – 112 triệu/m²)": [
+  "3BR about 5.6 – 10 billion VND (≈ 70 – 112 million VND/m²)",
+  "3룸 약 56억~100억 동 (㎡당 약 7,000만~1억 1,200만 동)"
  ]
 }

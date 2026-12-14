@@ -123,8 +123,8 @@ function hh_tl_text( $vi ) {
  * Tên trong câu: có bản dịch thì dùng, không thì bỏ dấu như tên riêng.
  */
 function hh_tl_pattern( $k, $i ) {
-	static $busy = false;
-	if ( $busy || ! preg_match( '/[^\x00-\x7F]/', $k ) ) {
+	static $depth = 0;
+	if ( $depth > 1 || ! preg_match( '/[^\x00-\x7F]/', $k ) ) {
 		return '';
 	}
 	$pats = array(
@@ -142,13 +142,15 @@ function hh_tl_pattern( $k, $i ) {
 		'#^Ảnh thực tế công trường · (\d{1,2}/\d{4})$#u'         => array( 'Actual site photos · {1}', '현장 실사 · {1}' ),
 		'#^Cập nhật (\d{1,2}/\d{1,2}/\d{4})$#u'                 => array( 'Updated {1}', '{1} 업데이트' ),
 		'#^Khi nào (.+) bàn giao\?$#u'                          => array( 'When will {1} be handed over?', '{1} 인도 시기는 언제인가요?' ),
+		'#^(.+) · bấm để phóng to\.$#u'                         => array( '{1} · tap to zoom.', '{1} · 눌러서 확대.' ),
+		'#^Tòa ([A-Z0-9.]+) · Tầng ([0-9 –-]+)$#u'                => array( 'Tower {1} · Floors {2}', '{1}동 · {2}층' ),
 		'#^([^·]{2,40}) · (\d{1,2}/\d{1,2}/\d{4})$#u'           => array( '{1} · {2}', '{1} · {2}' ),
 	);
 	foreach ( $pats as $re => $tr ) {
 		if ( ! preg_match( $re, $k, $m ) ) {
 			continue;
 		}
-		$busy = true;
+		++$depth;
 		$out  = $tr[ $i ];
 		foreach ( array_slice( $m, 1 ) as $n => $v ) {
 			$t = preg_match( '/^[\d\/]+$/', $v ) ? '' : hh_tl_text( $v );
@@ -157,7 +159,7 @@ function hh_tl_pattern( $k, $i ) {
 			}
 			$out = str_replace( '{' . ( $n + 1 ) . '}', $t, $out );
 		}
-		$busy = false;
+		--$depth;
 		return $out;
 	}
 	return '';

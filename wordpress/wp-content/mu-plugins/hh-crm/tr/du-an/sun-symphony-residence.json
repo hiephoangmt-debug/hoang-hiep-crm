@@ -854,5 +854,29 @@
  "✔ Đang bàn giao · bàn giao căn hộ S1, S2, S3: đang bàn giao": [
   "✔ Handover under way · handover of apartments S1, S2, S3: under way",
   "✔ 입주(인도) 진행 중 · S1, S2, S3 아파트 인도: 진행 중"
+ ],
+ "1PN – 2PN khoảng 12 – 25 triệu/tháng": [
+  "1 – 2BR about 12 – 25 million VND/month",
+  "1~2룸 월 약 1,200만~2,500만 동"
+ ],
+ "3PN khoảng 10 – 40 triệu/tháng tùy nội thất, view": [
+  "3BR about 10 – 40 million VND/month depending on furnishing and view",
+  "3룸 월 약 1,000만~4,000만 동 (인테리어·조망에 따라)"
+ ],
+ "Studio từ khoảng 3,2 – 3,6 tỷ": [
+  "Studio from about 3.2 – 3.6 billion VND",
+  "스튜디오 약 32억~36억 동부터"
+ ],
+ "1PN+ từ 4,5 tỷ": [
+  "1BR+ from 4.5 billion VND",
+  "1룸+ 45억 동부터"
+ ],
+ "2PN khoảng 6 – 8 tỷ": [
+  "2BR about 6 – 8 billion VND",
+  "2룸 약 60억~80억 동"
+ ],
+ "3PN từ 8,2 tỷ (≈ 69 – 125 triệu/m²)": [
+  "3BR from 8.2 billion VND (≈ 69 – 125 million VND/m²)",
+  "3룸 82억 동부터 (㎡당 약 6,900만~1억 2,500만 동)"
  ]
 }

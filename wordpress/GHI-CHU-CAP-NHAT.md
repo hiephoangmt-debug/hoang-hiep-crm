@@ -1,7 +1,12 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.477**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.478**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.478 (giao diện 2.16.74)
+
+- Bản tiếng Anh, tiếng Hàn: dịch thêm khoảng 430 câu còn tiếng Việt – tiêu đề, mô tả bài ở thẻ liên quan và trang chuyên mục, trang Chính sách & bảng tính, nội dung riêng 57 trang dự án (giá, giỏ hàng, pháp lý, tiện ích, mặt bằng).
+- Mẫu câu tự dịch: "Khi nào … bàn giao?", "Chuyên mục · ngày", "… · bấm để phóng to.", "Tòa A · Tầng …".
 
 ## Có gì mới – 2.20.477 (giao diện 2.16.74)
 
