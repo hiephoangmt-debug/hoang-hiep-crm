@@ -499,13 +499,15 @@ if ( ! $parent ) {
     <?php if ( $floors ) : ?>
       <?php
       // Chia theo tòa: "… tòa S1 …" / "S1 · Tầng 3"; ảnh không ghi tòa thuộc tòa của ảnh liền trước. Nhãn gọn: "Tầng 17, 19, 21".
-      $names = array_unique( array_filter( array( $title, $short_name, trim( preg_replace( '/^Tổ hợp\s+/u', '', $title ) ), $parent ? get_the_title( $parent ) : '' ) ) );
+      $names = array_unique( array_filter( array( $title, $short_name, trim( preg_replace( '/^Tổ hợp\s+/u', '', $title ) ), trim( preg_replace( '/\s+(?:Hòa Xuân|Hội An|Đà Nẵng|Quảng Nam|Sơn Trà|Ngũ Hành Sơn|Hải Châu)$/u', '', $title ) ), $parent ? get_the_title( $parent ) : '' ) ) );
+      usort( $names, static fn( $a, $b ) => mb_strlen( $b ) <=> mb_strlen( $a ) ); // Tên dài trước.
       $fl    = array();
       $prev  = '';
       foreach ( $floors as $i => $img ) {
           $t   = $cap( $img );
-          $toa = preg_match( '/\b(?:tòa|toà|tháp|block|khối)\s+([A-Za-z]{0,3}\d{0,2}[A-Za-z]?)\b/iu', $t, $x ) && '' !== $x[1] ? mb_strtoupper( $x[1] ) : ( preg_match( '/^([A-Z]{1,2}\d{1,2})\s*[·–—-]\s/u', $t, $x ) ? $x[1] : $prev );
-          $lb  = $t;
+          $t0  = preg_replace( '/^\s*(?i:mặt bằng)\s+/u', '', $t ); // "Mặt bằng S2 – Tầng 1" → "S2 – Tầng 1".
+          $toa = preg_match( '/\b(?:tòa|toà|tháp|block|khối)\s+([A-Za-z]{0,3}\d{0,2}[A-Za-z]?)\b/iu', $t, $x ) && '' !== $x[1] ? mb_strtoupper( $x[1] ) : ( preg_match( '/^([A-Z]{1,2}\d{1,2})\s*[·–—-]\s/u', $t0, $x ) ? $x[1] : $prev );
+          $lb  = $t0;
           foreach ( $names as $n ) {
               $lb = str_ireplace( $n, '', $lb );
           }
