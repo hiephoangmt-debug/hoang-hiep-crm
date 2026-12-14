@@ -82,7 +82,7 @@ function hh_rm_project_overrides() {
 		'fours-tower' => array(
 			'kw'     => 'FourS Tower Đà Nẵng,Sun FourS Tower,FourS Tower,giá FourS Tower',
 			'kw_old' => array( 'FourS Tower,FourS Tower Đà Nẵng,Four S Tower,giá FourS Tower' ),
-			'title'  => 'Căn hộ Sun FourS Tower Đà Nẵng: Giá, chính sách %s',
+			// Tiêu đề FourS đặt trong data-tra-loi-nhanh-11-2026.php (có giá từ 1,98 tỷ).
 		),
 		'spana-tower' => array(
 			'kw'    => 'Spana Tower,Spana Tower Hòa Xuân,Spana Tower Đà Nẵng,Sun Spana Tower',
@@ -241,10 +241,13 @@ function hh_rm_sync_project_title( $post ) {
 
 /** Điền từ khóa cho dự án đang trống (chạy một lần mỗi phiên bản plugin, và khi lưu dự án). */
 add_action( 'admin_init', 'hh_rm_fill_keywords' );
-function hh_rm_fill_keywords() {
-	if ( get_option( 'hh_rm_kw_done' ) === HH_CRM_VERSION || ! current_user_can( 'edit_posts' ) ) {
+// Sau mỗi lần tự cập nhật: áp tiêu đề / từ khoá mới ngay (không chờ anh vào trang quản trị), xoá đệm đúng trang đổi.
+add_action( 'hh_su_after', static fn() => hh_rm_fill_keywords( true ), 20 );
+function hh_rm_fill_keywords( $force = false ) {
+	if ( get_option( 'hh_rm_kw_done' ) === HH_CRM_VERSION || ( ! $force && ! current_user_can( 'edit_posts' ) ) ) {
 		return;
 	}
+	$changed = array();
 	$ids = get_posts(
 		array(
 			'post_type'      => 'du-an',
@@ -274,9 +277,16 @@ function hh_rm_fill_keywords() {
 		if ( '' === $cur || $cur === hh_rm_project_keywords_legacy( get_post( $id ) ) ) {
 			update_post_meta( $id, 'rank_math_focus_keyword', hh_rm_project_keywords( get_post( $id ) ) );
 		}
+		$before = (string) get_post_meta( $id, 'rank_math_title', true );
 		hh_rm_sync_project_title( get_post( $id ) );
+		if ( (string) get_post_meta( $id, 'rank_math_title', true ) !== $before ) {
+			$changed[] = $id;
+		}
 	}
 	update_option( 'hh_rm_kw_done', HH_CRM_VERSION, false );
+	if ( $changed && function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( $changed, 'tiêu đề SEO' );
+	}
 }
 
 add_action(

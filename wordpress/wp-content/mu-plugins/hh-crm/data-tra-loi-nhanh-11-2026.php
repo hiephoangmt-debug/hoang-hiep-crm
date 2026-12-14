@@ -45,8 +45,9 @@ add_filter(
 			}
 			// Tiêu đề FourS: tháng cập nhật + cụm "giá bán FourS Tower Đà Nẵng" (người tìm hay gõ).
 			if ( 'fours-tower' === ( $p['slug'] ?? '' ) ) {
-				$projects[ $i ]['meta']['rank_math_title']     = 'Giá bán FourS Tower Đà Nẵng: từ 1,98 tỷ, chính sách T11/2026';
-				$projects[ $i ]['fix_meta']['rank_math_title'] = array_values( array_unique( array_merge( (array) ( $p['fix_meta']['rank_math_title'] ?? array() ), array( 'FourS Tower Đà Nẵng: Giá & Chính sách Tòa F2 T10/2026' ) ) ) );
+				// GSC 14/12/2026: khách gõ "sun fours", "căn hộ fours tower đà nẵng" → thêm "Căn hộ Sun".
+				$projects[ $i ]['meta']['rank_math_title']     = 'Căn hộ Sun FourS Tower Đà Nẵng: Giá từ 1,98 tỷ, CSBH 12/2026';
+				$projects[ $i ]['fix_meta']['rank_math_title'] = array_values( array_unique( array_merge( (array) ( $p['fix_meta']['rank_math_title'] ?? array() ), array( 'Giá bán FourS Tower Đà Nẵng: từ 1,98 tỷ, chính sách T11/2026', 'FourS Tower Đà Nẵng: Giá & Chính sách Tòa F2 T10/2026' ) ) ) );
 			}
 			// FourS F2: căn đã giữ chỗ trước 26/10/2026 vẫn hưởng thanh toán sớm (anh Hiệp xác nhận 09/11/2026).
 			if ( 'fours-tower-f2-thap-mai' === ( $p['slug'] ?? '' ) && ! empty( $p['meta']['hh_p_policy'] ) ) {
