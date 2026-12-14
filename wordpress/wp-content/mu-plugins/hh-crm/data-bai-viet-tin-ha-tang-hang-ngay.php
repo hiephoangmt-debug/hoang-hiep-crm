@@ -2654,5 +2654,83 @@ HTML
 		),
 	);
 
+
+	/* ---------------- 15/12 06:30 – Quy hoạch không gian ngầm Đà Nẵng đến 2050 (QĐ 5572/QĐ-UBND 4/12/2026, Báo Đà Nẵng 8/12) ---------------- */
+	$posts[] = array(
+		'slug'           => 'quy-hoach-khong-gian-ngam-da-nang',
+		'title'          => 'Quy hoạch không gian ngầm Đà Nẵng đến 2050: phạm vi 11.870 km², đô thị đa tầng theo TOD, lập đồ án trong 6 tháng',
+		'excerpt'        => 'Quyết định 5572/QĐ-UBND ngày 4/12/2026 phê duyệt nhiệm vụ quy hoạch không gian ngầm Đà Nẵng đến 2050, tầm nhìn 2075: phạm vi toàn thành phố khoảng 11.870 km², ưu tiên lõi Đà Nẵng, Điện Bàn, Tam Kỳ, Núi Thành, ga đường sắt đô thị; đồ án lập trong 6 tháng.',
+		'keyword'        => 'quy hoạch không gian ngầm Đà Nẵng',
+		'keywords_extra' => array( 'Quyết định 5572/QĐ-UBND', 'đô thị TOD Đà Nẵng', 'bãi đỗ xe ngầm Đà Nẵng', 'đường sắt đô thị Đà Nẵng' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-15 06:30',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Quy hoạch', 'Không gian ngầm', 'TOD', 'Đường sắt đô thị' ),
+		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt'      => 'Quy hoạch không gian ngầm Đà Nẵng – lõi đô thị hai bờ sông Hàn nhìn từ trên cao',
+		'content'        => <<<HTML
+<p><strong>Quy hoạch không gian ngầm Đà Nẵng</strong> đến năm 2050, tầm nhìn 2075 đã có nhiệm vụ được phê duyệt. Theo <a href="https://baodanang.vn/quy-hoach-khong-gian-ngam-theo-huong-da-chuc-nang-3360868.html" target="_blank" rel="noopener">Báo Đà Nẵng (8/12/2026)</a>, UBND thành phố ban hành Quyết định 5572/QĐ-UBND ngày 4/12/2026 phê duyệt Nhiệm vụ Quy hoạch không gian ngầm thành phố, nhằm khai thác hiệu quả tài nguyên đất, phát triển đồng bộ hạ tầng và mở rộng không gian phát triển đô thị.</p>
+<p>Đây mới là bước <strong>phê duyệt nhiệm vụ</strong> (đề cương, yêu cầu nghiên cứu); đồ án quy hoạch cụ thể sẽ được lập trong tối đa 6 tháng. Hiệp tóm tắt theo trích yếu báo chí, chưa đọc được toàn văn quyết định.</p>
+<!--hh-featured-->
+<h2>Quy hoạch không gian ngầm Đà Nẵng: các điểm chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Theo Quyết định 5572/QĐ-UBND</th></tr></thead>
+<tbody>
+<tr><td>Thời hạn quy hoạch</td><td>Đến năm 2050, tầm nhìn đến năm 2075</td></tr>
+<tr><td>Phạm vi</td><td>Toàn bộ địa giới thành phố, khoảng 11.870,34 km², và vùng biển thuộc phạm vi quản lý</td></tr>
+<tr><td>Khu vực ưu tiên</td><td>Đô thị Đà Nẵng, Điện Bàn, Tam Kỳ, Núi Thành, đô thị mới, đô thị lấn biển, trung tâm thương mại – dịch vụ, ga đường sắt đô thị, nút giao thông trọng điểm</td></tr>
+<tr><td>Mô hình</td><td>Đô thị đa tầng, đa lõi, đa lớp; gắn với phát triển đô thị theo giao thông công cộng (TOD)</td></tr>
+<tr><td>Hạng mục nghiên cứu</td><td>Tuyến đường sắt đô thị, nhà ga, hầm đường bộ, bãi đỗ xe ngầm, hạ tầng kỹ thuật ngầm dùng chung</td></tr>
+<tr><td>Đơn vị lập / thẩm định</td><td>Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên Đà Nẵng lập; Sở Xây dựng thẩm định</td></tr>
+<tr><td>Thời gian lập đồ án</td><td>Không quá 6 tháng kể từ ngày nhiệm vụ được duyệt (không tính thời gian thẩm định, phê duyệt)</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/da-nang/trung-tam-hanh-chinh-song-han-toan-canh-tren-cao.jpg|Quy hoạch không gian ngầm Đà Nẵng ưu tiên lõi đô thị trung tâm hai bờ sông Hàn (ảnh minh hoạ)-->
+<h2>Quy hoạch không gian ngầm Đà Nẵng: đô thị đa tầng theo TOD nghĩa là gì?</h2>
+<p>TOD (phát triển đô thị theo định hướng giao thông công cộng) là cách tổ chức đô thị quanh nhà ga: mật độ cao, nhiều chức năng trong bán kính đi bộ tới ga. Với quy hoạch không gian ngầm Đà Nẵng, thành phố định hướng hình thành các <strong>tổ hợp ngầm đa chức năng</strong> kết hợp giao thông, thương mại và dịch vụ – ví dụ nhà ga ngầm nối thẳng với trung tâm thương mại, bãi đỗ xe dưới quảng trường.</p>
+<p>Theo quy hoạch không gian ngầm Đà Nẵng, nhiệm vụ cũng khuyến khích bố trí bãi đỗ xe, công trình thương mại, dịch vụ ngầm ở vị trí phù hợp, và phát triển <strong>hạ tầng kỹ thuật ngầm dùng chung</strong> (hào, tuy nen kỹ thuật) để hạn chế đào xới mặt đường nhiều lần.</p>
+<h2>Điều kiện khi triển khai quy hoạch không gian ngầm Đà Nẵng</h2>
+<ul>
+<li>Phù hợp điều kiện địa chất, thủy văn và thích ứng biến đổi khí hậu.</li>
+<li>Bảo vệ nguồn nước ngầm, cây xanh, di tích lịch sử – văn hóa.</li>
+<li>Dự trữ không gian cho nhu cầu phát triển lâu dài.</li>
+</ul>
+<p>Quy hoạch không gian ngầm Đà Nẵng là một phần của hệ thống quy hoạch triển khai <a href="/quy-hoach-chung-da-nang-2050/">Quy hoạch chung Đà Nẵng đến 2050</a> – theo kế hoạch được công bố tại hội nghị sáng 15/12/2026. Các tuyến metro, LRT trong quy hoạch chung sẽ là "xương sống" cho phần ngầm.</p>
+<!--hh-img:img/da-nang/song-han-cau-quay-trung-tam-ve-dem.jpg|Trung tâm Đà Nẵng về đêm – khu vực được ưu tiên phát triển không gian ngầm, nhà ga và bãi đỗ xe ngầm (ảnh minh hoạ)-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p><b>Lợi thế dài hạn cho bất động sản gần nhà ga:</b> khi quy hoạch không gian ngầm Đà Nẵng xác định vị trí nhà ga, hầm, bãi đỗ xe ngầm, giá trị đất và căn hộ quanh ga thường được định hình lại. Người mua nên theo dõi đồ án (dự kiến lập trong khoảng 6 tháng) để biết chính xác vị trí ga.</p>
+<p><b>Chưa nên "đón sóng" quá sớm:</b> đây mới là nhiệm vụ quy hoạch; từ đồ án đến đầu tư xây dựng đường sắt đô thị, tổ hợp ngầm còn nhiều năm và phụ thuộc vốn – xem thêm <a href="/dau-tu-cong-da-nang-2027/">kế hoạch đầu tư công Đà Nẵng 2027</a>. Giá rao "sát ga metro" cần đối chiếu với quy hoạch được duyệt.</p>
+<p><b>Đỗ xe là điểm nghẽn của lõi trung tâm:</b> nếu quy hoạch không gian ngầm Đà Nẵng đưa bãi đỗ xe ngầm vào triển khai, sẽ giúp các khu phố thương mại, căn hộ trung tâm khai thác cho thuê thuận lợi hơn.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – theo quy hoạch đã công bố, cách nhà ga đường sắt đô thị số 09 khoảng 500 m; vị trí ga cụ thể sẽ rõ hơn khi có đồ án không gian ngầm.</li>
+<li><a href="/du-an/capital-square-toa-c3/">Capital Square – Tòa C3</a> – mặt tiền Trần Hưng Đạo bờ Đông sông Hàn, thuộc lõi đô thị Đà Nẵng – khu vực quy hoạch không gian ngầm Đà Nẵng ưu tiên tổ hợp ngầm, bãi đỗ xe ngầm.</li>
+<li><a href="/du-an/the-legend-da-nang/">The Legend Đà Nẵng</a> – căn hộ chân cầu Rồng, bờ Đông sông Hàn, hưởng lợi nếu hạ tầng ngầm, giao thông công cộng trung tâm được đầu tư.</li>
+<li><a href="/du-an/spana-tower/">Spana Tower</a> – khu Hòa Xuân thuộc đô thị Đà Nẵng mở rộng phía Nam, nằm trong phạm vi nghiên cứu.</li>
+</ul>
+<p class="src">Nguồn: Báo Đà Nẵng 8/12/2026 – Quyết định 5572/QĐ-UBND ngày 4/12/2026 của UBND TP Đà Nẵng (theo trích yếu). Ảnh: tư liệu Đà Nẵng.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Quy hoạch không gian ngầm Đà Nẵng 2050: 11.870 km²',
+			'desc'      => 'Quy hoạch không gian ngầm Đà Nẵng đến 2050 (QĐ 5572/QĐ-UBND): phạm vi 11.870 km², đô thị đa tầng theo TOD, ga metro, bãi đỗ xe ngầm, lập đồ án 6 tháng.',
+			'points'    => array(
+				'Quyết định 5572/QĐ-UBND ngày 4/12/2026 phê duyệt nhiệm vụ quy hoạch không gian ngầm Đà Nẵng đến 2050, tầm nhìn 2075',
+				'Phạm vi toàn thành phố khoảng 11.870,34 km² và vùng biển quản lý',
+				'Ưu tiên Đà Nẵng, Điện Bàn, Tam Kỳ, Núi Thành, ga đường sắt đô thị, nút giao trọng điểm',
+				'Mô hình đô thị đa tầng, đa lõi, đa lớp theo TOD; đồ án lập trong 6 tháng',
+			),
+			'faq'       => array(
+				array( 'Quy hoạch không gian ngầm Đà Nẵng được duyệt khi nào?', 'UBND TP Đà Nẵng ban hành Quyết định 5572/QĐ-UBND ngày 4/12/2026 phê duyệt nhiệm vụ quy hoạch không gian ngầm đến năm 2050, tầm nhìn 2075.' ),
+				array( 'Không gian ngầm Đà Nẵng ưu tiên ở đâu?', 'Các đô thị Đà Nẵng, Điện Bàn, Tam Kỳ, Núi Thành, đô thị mới, đô thị lấn biển, trung tâm thương mại – dịch vụ, ga đường sắt đô thị và nút giao thông trọng điểm.' ),
+				array( 'Khi nào có đồ án quy hoạch không gian ngầm?', 'Thời gian lập đồ án không quá 6 tháng kể từ ngày nhiệm vụ được duyệt, chưa tính thời gian thẩm định và phê duyệt.' ),
+				array( 'Ai lập quy hoạch không gian ngầm Đà Nẵng?', 'Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên Đà Nẵng tổ chức lập, Sở Xây dựng thẩm định.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/quy-hoach-khong-gian-ngam-theo-huong-da-chuc-nang-3360868.html',
+		),
+	);
+
 	return $posts;
 }
