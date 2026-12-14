@@ -453,3 +453,7 @@
 | 14/12/2026 | Hoàng Hiệp | 17:00 | VIDEO (anh Hiệp gửi 16:32, thay bài tổng hợp): Đà Nẵng có đủ 5 mảnh ghép của Dubai? – Threads 17:05, TikTok 17:10, YouTube Shorts 17:15 | Drive 1pLn1D-wZB6Ee1GawastA7QIpF1qY7fAw – 467352958 |
 | CHỜ | Hoàng Hiệp | 15/12 11:00 | (bài web 14/12 10:30) Aeon Mall Hòa Xuân – dời vì video thay bài 17:00 | /aeon-mall-hoa-xuan/ (200) |
 | CHỜ | Sun | 15/12 | (bài web 14/12) Giáng sinh, Khách Nga gần Sun Saphia | giang-sinh-gan-sun-saphia-residence, khach-nga-va-sun-saphia-residence |
+| 15/12/2026 | Casamia | 09:30 | VIDEO (anh Hiệp gửi Drive 14/12, "sáng mai lên Casamia, tiktok, threads, youtube"): Cẩm Thanh top 50 – Casamia Balanca bên rừng dừa Bảy Mẫu, ảnh bìa riêng (467998948) – thay bài Casamia sáng | /du-an/casamia-balanca-hoi-an/ |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Video Cẩm Thanh – Casamia (467999034) | /du-an/casamia-balanca-hoi-an/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Video Cẩm Thanh – Casamia, ảnh bìa riêng (467999401) | – |
+| 15/12/2026 | YouTube Shorts (brand Sun) | 09:50 | Video Cẩm Thanh – Casamia, ảnh bìa riêng (468623493) | /du-an/casamia-balanca-hoi-an/ |
