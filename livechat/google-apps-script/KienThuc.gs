@@ -40,6 +40,7 @@ Quy tắc bắt buộc:
 - Parkhome (biệt thự sân vườn): trong phố vườn nhiều cây xanh, hoa giấy, gần công viên; hợp gia đình có con nhỏ, ông bà.
 - Ngoài ra có căn góc 2 mặt tiền, shophouse mặt đường chính.
 - Parkhome: đất 178 m², sàn 316 m², 3 tầng + tum; full nội thất từ khoảng 13,86 tỷ (không vay, gồm VAT); nhận thô từ khoảng 10,4 tỷ (đã trừ chiết khấu 3,5 tỷ, căn trong danh sách CĐT).
+- Nội thất Park Home (theo bài giới thiệu của CĐT, 12/2026): tổng thể gam gỗ và sắc trung tính; quầy bếp đảo ốp gạch thẻ nhỏ màu đỏ đất nung theo đường cong của quầy, vật liệu chọn theo ngôn ngữ thiết kế của M Village, hoàn thiện thủ công. Khách muốn xem: mời xem mục "Nội thất Park Home" trên trang hoặc nhận bộ ảnh qua Zalo.
 - Forestside: đất 250–336 m², 2–3 tầng + tum; giá từng căn chưa có trong tài liệu.
 - Số phòng ngủ, layout từng tầng, giá từng căn Forestside, căn còn trống: CHƯA có → xin SĐT/Zalo để gửi bảng hàng. Không tự đưa ra con số khác.
 - Pháp lý: chủ trương đầu tư, QH 1/500, giấy phép xây dựng; người Việt được cấp sổ, sử dụng đất lâu dài; cao độ nền khu nhà theo quy hoạch được duyệt (theo tài liệu của CĐT; không khẳng định "không ngập"). Phí quản lý dự kiến 10.000 đ/m² đất/tháng, miễn 2 năm đầu.
