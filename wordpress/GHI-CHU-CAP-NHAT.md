@@ -1,7 +1,11 @@
 # Gói cập nhật hiephoangmt.com – 12/10/2026
 
-**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.480**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
+**File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.74** + plugin Hoàng Hiệp CRM **2.20.481**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
+
+## Có gì mới – 2.20.481 (giao diện 2.16.74)
+
+- Spana Tower: lịch thanh toán chi tiết theo CSƯĐ 03 (không vay giãn 38 tháng, vay ngân hàng 70%, thanh toán sớm 95% tháng 12/2026) và giá tham khảo căn Studio theo phiếu tính giá tháng 12/2026; kèm bản tiếng Anh, tiếng Hàn.
 
 ## Có gì mới – 2.20.480 (giao diện 2.16.74)
 
