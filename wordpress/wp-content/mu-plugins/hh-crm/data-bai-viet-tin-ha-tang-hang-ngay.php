@@ -2578,6 +2578,7 @@ HTML
 	/* ---------------- 14/12 10:30 – Aeon Mall Hòa Xuân: quy mô theo thiết kế ---------------- */
 	$posts[] = array(
 		'slug'           => 'aeon-mall-hoa-xuan',
+		'rev'            => 2, // 14/12: đăng lại để chèn 2 ảnh phối cảnh (ảnh lên web sau bài).
 		'title'          => 'Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân',
 		'excerpt'        => 'Aeon Mall Hòa Xuân theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m², khu đất 101.800 m², vốn hơn 4.300 tỷ đồng; lớn gấp khoảng 3,5 lần Aeon Mall Thanh Khê. Phối cảnh mới và tác động tới bất động sản Hòa Xuân, Cẩm Lệ.',
 		'keyword'        => 'Aeon Mall Hòa Xuân',
