@@ -50,6 +50,7 @@ get_header();
 			<h1 class="lx-hero__title"><?php echo esc_html( $t['h1'] ); ?></h1>
 			<p class="lx-hero__lead"><?php echo esc_html( $t['lead'] ); ?></p>
 			<div class="lx-hero__cta">
+				<a class="btn btn--wa" href="<?php echo esc_url( hoanghiep_whatsapp_url() ); ?>" target="_blank" rel="noopener"><?php echo hoanghiep_whatsapp_icon(); // phpcs:ignore ?> WhatsApp</a>
 				<a class="btn btn--zalo" href="<?php echo esc_url( $zalo ); ?>" target="_blank" rel="noopener"><?php echo esc_html( $t['btn_zalo'] ); ?></a>
 				<a class="btn btn--cta" href="tel:<?php echo esc_attr( $tel ); ?>"><?php echo hh_icon( 'phone' ); // phpcs:ignore ?> <?php echo esc_html( $t['btn_call'] . ' ' . $intl ); ?></a>
 				<a class="btn btn--ghost" href="#contact"><?php echo esc_html( $t['btn_form'] ); ?></a>

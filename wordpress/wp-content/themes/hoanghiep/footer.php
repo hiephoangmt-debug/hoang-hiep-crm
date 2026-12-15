@@ -23,6 +23,7 @@ $hh_t = function_exists( 'hh_lang' ) && 'vi' !== hh_lang() ? hh_lang_strings( hh
 				endforeach;
 				?>
 				<li><a href="https://zalo.me/<?php echo esc_attr( hoanghiep_tel( hoanghiep_opt( 'hh_zalo' ) ) ); ?>" target="_blank" rel="noopener">Zalo</a></li>
+				<li><a href="<?php echo esc_url( hoanghiep_whatsapp_url() ); ?>" target="_blank" rel="noopener">WhatsApp</a></li>
 			</ul>
 		</div>
 		<div>
@@ -74,6 +75,9 @@ $hh_t = function_exists( 'hh_lang' ) && 'vi' !== hh_lang() ? hh_lang_strings( hh
 <div class="contact-dock" aria-label="Liên hệ nhanh">
 	<a class="contact-dock__btn contact-dock__btn--call" href="tel:<?php echo esc_attr( hoanghiep_tel() ); ?>"><?php echo hh_icon( 'phone' ); // phpcs:ignore ?><span><?php echo esc_html( $hh_t ? $hh_t['dock_call'] : 'Gọi ngay' ); ?></span></a>
 	<a class="contact-dock__btn contact-dock__btn--zalo" href="https://zalo.me/<?php echo esc_attr( hoanghiep_tel( hoanghiep_opt( 'hh_zalo' ) ) ); ?>" target="_blank" rel="noopener"><b>Zalo</b><span><?php echo esc_html( $hh_t ? $hh_t['dock_zalo'] : 'Chat Zalo' ); ?></span></a>
+	<?php if ( $hh_t ) : ?>
+	<a class="contact-dock__btn contact-dock__btn--wa" href="<?php echo esc_url( hoanghiep_whatsapp_url() ); ?>" target="_blank" rel="noopener"><?php echo hoanghiep_whatsapp_icon(); // phpcs:ignore ?><span>WhatsApp</span></a>
+	<?php endif; ?>
 </div>
 
 <div class="lightbox" hidden>
