@@ -571,20 +571,20 @@ HTML
 	/* ---------------- Capital Square – Tiến độ ---------------- */
 	$posts[] = array(
 		'slug'     => 'tien-do-capital-square-da-nang',
-		'title'    => 'Tiến độ Capital Square Đà Nẵng: Capital Square 3 thi công phần thân, bàn giao dự kiến 2027',
+		'title'    => 'Tiến độ Capital Square Đà Nẵng 12/2026: các tòa tháp trọng điểm lên tầng 14, bàn giao dự kiến 2027',
 		'excerpt'  => 'Tiến độ xây dựng Capital Square Đà Nẵng qua ảnh flycam: khởi công Capital Square 3 tháng 3/2025, thi công tầng hầm 9/2025, khối đế và phần thân 5/2026, tòa S3, S4 thi công phần thân 9/2026; bàn giao dự kiến 2027.',
 		'keyword'  => 'tiến độ Capital Square',
 		'keywords_extra' => array( 'tiến độ Capital Square Đà Nẵng', 'Capital Square xây đến đâu', 'Capital Square bàn giao' ),
 		'project'  => 'capital-square-da-nang',
 		'schedule' => '2026-11-22 09:00',
-		'rev'      => 2,
+		'rev'      => 3, // 15/12/2026: thêm mốc 12/2026 (lên tầng 14) và 5 ảnh flycam.
 		'category' => 'Dự án',
 		'tags'     => array( 'Capital Square Đà Nẵng', 'Tiến độ dự án' ),
-		'image'    => 'plugin:img/capital-square/capital-square-tien-do-5-2026-flycam-01.jpg',
-		'image_alt' => 'Tiến độ thi công Capital Square tháng 5/2026 – ảnh flycam công trường bên sông Hàn',
+		'image'    => 'plugin:img/capital-square/capital-square-tien-do-12-2026-toan-canh-huong-cau-rong.jpg',
+		'image_alt' => 'Tiến độ Capital Square tháng 12/2026 – các tòa tháp bên bờ Đông sông Hàn lên tầng 14, phía xa cầu Rồng',
 		'content'  => <<<HTML
 <div class="hh-answer">
-<p><strong>Tiến độ Capital Square Đà Nẵng:</strong> Capital Square 3 khởi công tháng 3/2025. Tháng 9/2025 công trường thi công tầng hầm; tháng 5/2026 các khối đã lên phần đế, cẩu tháp hoạt động; tháng 9/2026 tòa S4 Hudson Place và S3 Broadway Place đang thi công phần thân. Bàn giao dự kiến quý I/2027 (toàn tổ hợp, có thể đến 2028 tùy tòa), riêng Hudson Place dự kiến quý III/2027.</p>
+<p><strong>Tiến độ Capital Square Đà Nẵng:</strong> Capital Square 3 khởi công tháng 3/2025. Tháng 9/2025 công trường thi công tầng hầm; tháng 5/2026 các khối đã lên phần đế, cẩu tháp hoạt động; tháng 9/2026 tòa S4 Hudson Place và S3 Broadway Place đang thi công phần thân; <strong>tháng 12/2026 các tòa tháp trọng điểm đã lên tới tầng 14</strong>. Bàn giao dự kiến quý I/2027 (toàn tổ hợp, có thể đến 2028 tùy tòa), riêng Hudson Place dự kiến quý III/2027.</p>
 {$sign}
 </div>
 <p>Bài này tổng hợp tiến độ Capital Square qua ảnh flycam công trường của chủ đầu tư và các mốc đã công bố (thông tin dự án: {$cs}). Nhà thầu kết cấu, xây thô một số tòa (2.4, 2.6, MAT 5, MAT 6) là Delta Group.</p>
@@ -597,6 +597,7 @@ HTML
 <tr><td>9/2025</td><td>Thi công tầng hầm (ảnh flycam)</td></tr>
 <tr><td>5/2026</td><td>Các khối lên phần đế, nhiều cẩu tháp hoạt động (ảnh flycam)</td></tr>
 <tr><td>9/2026</td><td>Tòa S4 Hudson Place và S3 Broadway Place thi công phần thân</td></tr>
+<tr><td>12/2026</td><td>Các tòa tháp trọng điểm lên tới tầng 14 (ảnh flycam)</td></tr>
 <tr><td>Quý I/2027</td><td>Bàn giao dự kiến (toàn tổ hợp, có thể đến 2028 tùy tòa)</td></tr>
 <tr><td>Quý III/2027</td><td>Hudson Place bàn giao dự kiến, bán hoàn thiện</td></tr>
 </tbody>
@@ -608,6 +609,13 @@ HTML
 <!--hh-img:img/capital-square/capital-square-tien-do-5-2026-flycam-05.jpg|Tiến độ Capital Square tháng 5/2026 – các khối lên phần đế (ảnh flycam)-->
 <h2>Tiến độ Capital Square tháng 9/2026: S3, S4 thi công phần thân</h2>
 <!--hh-img:img/hudson-place/hudson-place-vi-tri-toa-s4-tien-do-thi-cong.jpg|Vị trí tòa S4 Hudson Place, S3 Broadway Place và tiến độ thi công (tài liệu chủ đầu tư)-->
+<h2>Tiến độ Capital Square tháng 12/2026: các tòa trọng điểm lên tầng 14</h2>
+<p>Theo thông tin cập nhật tiến độ tháng 12/2026, các tòa tháp trọng điểm của Capital Square đã vươn lên tới tầng 14. Ảnh flycam cho thấy nhiều khối đang thi công phần thân đồng thời, lưới an toàn màu xanh bao quanh khối đế, cẩu tháp hoạt động liên tục; các khu còn lại đang thi công sàn, cột thép chờ.</p>
+<!--hh-img:img/capital-square/capital-square-tien-do-12-2026-toan-canh-huong-cau-rong.jpg|Tiến độ Capital Square tháng 12/2026: các tòa tháp bờ Đông sông Hàn đang lên thân, phía xa là cầu Rồng (ảnh thực tế)-->
+<!--hh-img:img/capital-square/capital-square-tien-do-12-2026-canh-cau-thap-ben-song.jpg|Công trường Capital Square tháng 12/2026 với nhiều cẩu tháp, sông Hàn phía sau (ảnh thực tế)-->
+<!--hh-img:img/capital-square/capital-square-tien-do-12-2026-ben-song-han.jpg|Tiến độ Capital Square nhìn từ sông Hàn, tháng 12/2026 (ảnh thực tế)-->
+<!--hh-img:img/capital-square/capital-square-tien-do-12-2026-truc-tran-hung-dao-ngo-quyen.jpg|Capital Square bên trục Trần Hưng Đạo – Ngô Quyền, tháng 12/2026 (ảnh thực tế)-->
+<!--hh-img:img/capital-square/capital-square-tien-do-12-2026-nhin-tu-tren-cao-cac-toa.jpg|Tiến độ Capital Square nhìn từ trên cao: các tòa đang xây phần thân, tháng 12/2026 (ảnh thực tế)-->
 <h2>Tình trạng pháp lý bán hàng song song tiến độ Capital Square</h2>
 <ul>
 <li>Capital Square 2: tòa 2.1 – 2.7 đã có văn bản đủ điều kiện bán.</li>

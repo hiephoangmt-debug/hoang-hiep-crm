@@ -17,6 +17,8 @@ function hh_cs_td_1226_lines() {
 		$f( 'toan-canh-huong-cau-rong', 'Tiến độ Capital Square tháng 12/2026: các tòa tháp bờ Đông sông Hàn đang lên thân, phía xa là cầu Rồng' ),
 		$f( 'ben-song-han', 'Công trường Capital Square nhìn từ sông Hàn, nhiều cẩu tháp, các tòa đang xây phần thân' ),
 		$f( 'truc-tran-hung-dao-ngo-quyen', 'Capital Square bên trục Trần Hưng Đạo – Ngô Quyền, phía xa sông Hàn và bán đảo Sơn Trà' ),
+		$f( 'canh-cau-thap-ben-song', 'Công trường Capital Square với nhiều cẩu tháp, sông Hàn phía sau' ),
+		$f( 'nhin-tu-tren-cao-cac-toa', 'Capital Square nhìn từ trên cao: các tòa đang xây phần thân' ),
 	);
 }
 
@@ -66,7 +68,7 @@ add_filter(
 );
 
 function hh_cs_td_1226_apply() {
-	if ( get_option( 'hh_cs_td_1226' ) ) {
+	if ( get_option( 'hh_cs_td_1226b' ) ) {
 		return;
 	}
 	$ids = array();
@@ -90,7 +92,7 @@ function hh_cs_td_1226_apply() {
 		}
 		$ids[] = $p->ID;
 	}
-	update_option( 'hh_cs_td_1226', 1, false );
+	update_option( 'hh_cs_td_1226b', 1, false );
 	if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 		hh_cache_purge_ids( $ids, 'tiến độ Capital Square 12/2026' );
 	}
