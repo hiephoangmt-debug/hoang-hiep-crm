@@ -481,13 +481,14 @@ HTML
 		'keywords_extra' => array( 'Aeon Mall Hòa Xuân', 'hội nghị xúc tiến đầu tư Đà Nẵng 2026', 'khu đô thị quốc tế Đa Phước', 'bất động sản Hòa Xuân' ),
 		'project'        => 'cora-tower',
 		'schedule'       => '2026-11-10 08:00',
-		'rev'            => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'            => 3, // 15/12: thêm link tới bài hội nghị công bố 15/12.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Quy hoạch', 'Hòa Xuân', 'Xúc tiến đầu tư' ),
 		'image'          => 'plugin:img/tin-tuc/cong-bo-quy-hoach-chung-da-nang-aeon-mall-hoa-xuan-11-2026.jpg',
 		'image_alt'      => 'Lịch dự kiến cuối tháng 11/2026 tại Đà Nẵng: tái khởi động Đa Phước, khởi công Aeon Mall Hòa Xuân, khánh thành Quốc lộ 14E, hội nghị công bố quy hoạch chung 2050',
 		'content'        => <<<HTML
 <p>Lịch <strong>công bố quy hoạch chung 2050</strong> của Đà Nẵng đã được xác định: Chủ tịch UBND TP Đà Nẵng <strong>Nguyễn Mạnh Hùng</strong> đã ký ban hành <strong>kế hoạch tổ chức Hội nghị công bố Quy hoạch chung thành phố đến năm 2050, tầm nhìn đến năm 2075 và Xúc tiến đầu tư năm 2026</strong>. Theo <a href="https://baodautu.vn/da-nang-chuan-bi-to-chuc-hoi-nghi-cong-bo-quy-hoach-chung-va-xuc-tien-dau-tu-d740118.html">Báo Đầu tư</a> (09/11/2026), hội nghị dự kiến diễn ra <strong>ngày 28/11</strong> tại Trung tâm Hành chính thành phố; một số nguồn khác nêu phương án sáng 21 hoặc 28/11, khoảng 500 đại biểu. Đi kèm là chuỗi sự kiện khởi công, khánh thành – đáng chú ý với bất động sản là <strong>Aeon Mall Hòa Xuân</strong>.</p>
+<p><b>Cập nhật 15/12/2026:</b> hội nghị đã diễn ra sáng 15/12, xem bài <a href="/hoi-nghi-cong-bo-quy-hoach-chung-da-nang/">Hội nghị công bố Quy hoạch chung Đà Nẵng 2050</a>.</p>
 <!--hh-featured-->
 <h2>Lịch công bố quy hoạch chung 2050 và các sự kiện cuối tháng 11/2026</h2>
 <table>

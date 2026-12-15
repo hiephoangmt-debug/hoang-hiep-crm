@@ -26,6 +26,7 @@ function hh_posts_quy_hoach_chung_2050( $posts ) {
 <p><strong>Quy hoạch chung Đà Nẵng 2050</strong> đã được phê duyệt: ngày 21/10/2026, Phó Thủ tướng Thường trực Phạm Gia Túc ký <strong>Quyết định số 2016/QĐ-TTg</strong> phê duyệt <strong>Quy hoạch chung thành phố Đà Nẵng đến năm 2050, tầm nhìn đến năm 2075</strong>. Đây là bản quy hoạch chung đầu tiên cho Đà Nẵng sau khi hợp nhất với Quảng Nam (từ 1/7/2025), và là khung để các quy hoạch phân khu, quy hoạch chi tiết, dự án nhà ở về sau phải bám theo.</p>
 <p>Bài này tóm tắt các con số chính của quy hoạch chung Đà Nẵng 2050 theo nội dung <a href="https://danang.gov.vn/en/w/phe-duyet-quy-hoach-chung-thanh-pho-da-nang-den-nam-2050-tam-nhin-den-nam-2075">Cổng thông tin điện tử TP Đà Nẵng</a> công bố, sau đó là nhận định của Hoàng Hiệp về tác động tới thị trường nhà đất. Phần nhận định là ý kiến cá nhân, không phải nội dung quyết định.</p>
 <!--hh-featured-->
+<p>Ngày 15/12/2026, Đà Nẵng đã tổ chức <a href="/hoi-nghi-cong-bo-quy-hoach-chung-da-nang/">hội nghị công bố quy hoạch chung Đà Nẵng</a>, Thủ tướng trao Quyết định 2016/QĐ-TTg cho thành phố.</p>
 <!--hh-img:img/tin-tuc/infographic-quy-hoach-chung-da-nang-2050.jpg|Infographic quy hoạch chung Đà Nẵng 2050: quy mô, cấu trúc 3 – 3 – 2 – 4, 30 đô thị, khu chức năng, hạ tầng, không gian xanh và lộ trình (Hoàng Hiệp tổng hợp theo QĐ 2016/QĐ-TTg)-->
 
 <h2>Quy hoạch chung Đà Nẵng 2050: phạm vi và thời hạn</h2>
