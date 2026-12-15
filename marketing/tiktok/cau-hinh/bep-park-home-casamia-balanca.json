@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Bếp Park Home",
+  "GẠCH THẺ ĐỎ",
+  "đất nung, bo cong"
+ ],
+ "question": "Vì sao bếp là chỗ đáng xem nhất?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d15/park-home-quay-bep-gach-the-do.jpg",
+ "data_title": [
+  "Park Home",
+  "CASAMIA BALANCA"
+ ],
+ "rows": [
+  [
+   "97 căn",
+   "Dòng Park Home",
+   "Song lập, nhiều căn nhất dự án"
+  ],
+  [
+   "178 m²",
+   "Diện tích đất",
+   "Bếp – ăn tầng trệt mở ra vườn"
+  ],
+  [
+   "363",
+   "Sản phẩm thấp tầng",
+   "Toàn dự án 31,1 ha"
+  ],
+  [
+   "2 gói",
+   "Nhận thô hoặc full nội thất",
+   "Hỏi rõ quầy bếp có trong gói"
+  ]
+ ],
+ "note": "Theo hình ảnh chủ đầu tư 14/12/2026 và CSBH.",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d15/noi-that-bep-an.jpg",
+ "photo_caption": "Phối cảnh bếp – phòng ăn Casamia Balanca",
+ "cta": "Tư vấn: Zalo 0904 567 009"
+}

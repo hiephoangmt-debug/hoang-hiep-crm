@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Penthouse Spana Tower",
+  "CHÊNH 1,36 TỶ",
+  "cùng 53,3 m²?"
+ ],
+ "question": "Cùng diện tích, vì sao giá khác nhau?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d15/spana-tower-phoi-canh-tren-cao-ven-song.jpg",
+ "data_title": [
+  "Penthouse Spana",
+  "TẦNG 22 TÒA S1"
+ ],
+ "rows": [
+  [
+   "~4,21 tỷ",
+   "1PN Đông Bắc 53,3 m²",
+   "Giá vay ngân hàng"
+  ],
+  [
+   "~5,57 tỷ",
+   "1PN Tây Nam 53,3 m²",
+   "Giá vay, cao hơn khoảng 32%"
+  ],
+  [
+   "~8,81 tỷ",
+   "2PN góc 96,5 m²",
+   "Giá vay, cao nhất tầng"
+  ],
+  [
+   "25/12",
+   "Hạn thanh toán sớm",
+   "Thấp hơn giá vay khoảng 11–12%"
+  ]
+ ],
+ "note": "Theo bảng giá chủ đầu tư 12/2026, giá tham khảo.",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d15/spana-tower-tien-do-11-2026-nhin-tu-cau-hoa-xuan.jpg",
+ "photo_caption": "Tiến độ Spana Tower tháng 11/2026",
+ "cta": "Tư vấn: Zalo 0904 567 009"
+}
