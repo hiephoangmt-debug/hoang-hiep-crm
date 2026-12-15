@@ -2814,5 +2814,89 @@ HTML
 		),
 	);
 
+
+	/* ---------------- 15/12 17:00 – Hội nghị công bố Quy hoạch chung Đà Nẵng 2050 (Báo Xây dựng 15/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'hoi-nghi-cong-bo-quy-hoach-chung-da-nang',
+		'title'          => 'Hội nghị công bố Quy hoạch chung Đà Nẵng 2050: Thủ tướng trao quyết định, 5 nhóm lĩnh vực kêu gọi đầu tư',
+		'excerpt'        => 'Sáng 15/12/2026, Đà Nẵng tổ chức hội nghị công bố Quy hoạch chung đến 2050, tầm nhìn 2075 và xúc tiến đầu tư 2026 với hơn 500 đại biểu. Thủ tướng trao quyết định 2016/QĐ-TTg, nêu 3 chuyển đổi chiến lược, 5 nhiệm vụ trọng tâm; thành phố kêu gọi đầu tư 5 nhóm lĩnh vực.',
+		'keyword'        => 'hội nghị công bố quy hoạch chung Đà Nẵng',
+		'keywords_extra' => array( 'quy hoạch chung Đà Nẵng 2050', 'xúc tiến đầu tư Đà Nẵng 2026', 'Quyết định 2016/QĐ-TTg' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-15 17:00',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Quy hoạch chung', 'Xúc tiến đầu tư', 'Đà Nẵng 2050' ),
+		'image'          => 'plugin:img/da-nang/trung-tam-hanh-chinh-song-han-toan-canh-tren-cao.jpg',
+		'image_alt'      => 'Hội nghị công bố quy hoạch chung Đà Nẵng 2050 – trung tâm hành chính và sông Hàn nhìn từ trên cao (ảnh minh hoạ)',
+		'content'        => <<<HTML
+<p><strong>Hội nghị công bố quy hoạch chung Đà Nẵng</strong> đến năm 2050, tầm nhìn 2075 và xúc tiến đầu tư năm 2026 đã diễn ra sáng 15/12/2026 với sự tham dự của Thủ tướng Chính phủ cùng hơn 500 đại biểu, khách mời, theo <a href="https://baoxaydung.vn/thu-tuong-le-minh-hung-da-nang-quy-hoach-moi-mo-co-hoi-hut-nguon-von-chat-luong-cao-192261215112345819.htm" target="_blank" rel="noopener">Báo Xây dựng</a>. Tại hội nghị, Thủ tướng trao quyết định phê duyệt quy hoạch (Quyết định 2016/QĐ-TTg ngày 21/10/2026) cho lãnh đạo thành phố.</p>
+<p>Nội dung chi tiết của quy hoạch (3 vùng – 3 cực – 2 trục – 4 hành lang, 30 đô thị, hạ tầng) Hiệp đã tổng hợp trong bài <a href="/quy-hoach-chung-da-nang-2050/">Quy hoạch chung Đà Nẵng 2050</a>. Bài này tóm tắt những điểm mới từ hội nghị công bố quy hoạch chung Đà Nẵng.</p>
+<!--hh-featured-->
+<h2>Hội nghị công bố quy hoạch chung Đà Nẵng: các con số chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Theo phát biểu tại hội nghị</th></tr></thead>
+<tbody>
+<tr><td>Quyết định</td><td>2016/QĐ-TTg ngày 21/10/2026, Thủ tướng trao tại hội nghị</td></tr>
+<tr><td>Quy mô không gian</td><td>Hơn 11.800 km² (gồm đặc khu Hoàng Sa)</td></tr>
+<tr><td>Cấu trúc</td><td>Đa cực, đa trung tâm: 3 vùng – 3 cực – 2 trục – 4 hành lang</td></tr>
+<tr><td>Tăng trưởng 2026</td><td>GRDP ước tăng 11,29% (thứ 8 cả nước)</td></tr>
+<tr><td>Vốn đầu tư trong nước 11 tháng</td><td>210.600 tỷ đồng</td></tr>
+<tr><td>FDI 11 tháng</td><td>Gần 1,1 tỷ USD (gấp hơn 3,1 lần cùng kỳ); lũy kế 1.201 dự án, 11,6 tỷ USD</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/tin-tuc/so-do-cau-truc-3-3-2-4-quy-hoach-chung-da-nang-2050-osm2.jpg|Hội nghị công bố quy hoạch chung Đà Nẵng: cấu trúc 3 vùng – 3 cực – 2 trục – 4 hành lang (sơ đồ minh hoạ Hoàng Hiệp trên nền OpenStreetMap)-->
+<h2>3 chuyển đổi chiến lược nêu tại hội nghị công bố quy hoạch chung Đà Nẵng</h2>
+<ul>
+<li>Từ mở rộng không gian sang <strong>nâng cao hiệu quả tổ chức không gian</strong>.</li>
+<li>Từ tăng trưởng dựa vào lợi thế sẵn có sang dựa trên <strong>năng suất, công nghệ, đổi mới sáng tạo, nhân lực chất lượng cao</strong>.</li>
+<li>Từ trung tâm phát triển vùng thành <strong>cực tăng trưởng</strong> kết nối chuỗi cung ứng trong nước và quốc tế.</li>
+</ul>
+<p>Thủ tướng cũng nêu 5 nhiệm vụ trọng tâm: cụ thể hóa quy hoạch thành chương trình, dự án "rõ người, rõ việc"; đột phá hạ tầng chiến lược và liên kết vùng; giữ tăng trưởng hai con số; cải cách môi trường đầu tư, tháo gỡ đất đai, giải phóng mặt bằng; tăng phối hợp Trung ương – địa phương. Riêng các ý tưởng lấn biển, Thủ tướng lưu ý phải đánh giá kỹ trước khi quyết định, <strong>không coi đề xuất nghiên cứu là dự án đã được chấp thuận</strong>.</p>
+<h2>5 nhóm lĩnh vực kêu gọi đầu tư tại hội nghị công bố quy hoạch chung Đà Nẵng</h2>
+<ol>
+<li>Hạ tầng chiến lược, logistics và Khu thương mại tự do.</li>
+<li>Trung tâm tài chính quốc tế và dịch vụ chất lượng cao.</li>
+<li>Công nghiệp công nghệ cao, bán dẫn, trí tuệ nhân tạo, trung tâm dữ liệu.</li>
+<li>Du lịch di sản (Hội An, Mỹ Sơn), nghỉ dưỡng và kinh tế đêm.</li>
+<li>Y tế, giáo dục chất lượng cao, năng lượng sạch, chuỗi giá trị sâm Ngọc Linh, dược liệu.</li>
+</ol>
+<p>Trước mắt, thành phố ưu tiên cảng Liên Chiểu, nâng cấp quốc lộ 14D và tuyến đường tốc độ cao đi Chu Lai. Ngay sau hội nghị công bố quy hoạch chung Đà Nẵng, thành phố sẽ hoàn thiện kế hoạch thực hiện quy hoạch, chuẩn bị quỹ đất và hạ tầng.</p>
+<!--hh-img:img/tin-tuc/infographic-quy-hoach-chung-da-nang-2050.jpg|Infographic quy hoạch chung Đà Nẵng 2050 công bố tại hội nghị 15/12/2026 (Hoàng Hiệp tổng hợp theo QĐ 2016/QĐ-TTg)-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p><b>Quy hoạch đã "chính thức hóa" về mặt sự kiện:</b> sau hội nghị công bố quy hoạch chung Đà Nẵng, các quy hoạch cấp dưới (phân khu, chi tiết, không gian ngầm) sẽ được đẩy nhanh. Người mua nên theo dõi các quy hoạch phân khu ở khu vực mình quan tâm vì đó mới là căn cứ trực tiếp cho từng lô đất, từng dự án.</p>
+<p>Hội nghị công bố quy hoạch chung Đà Nẵng cũng là dịp trao chứng nhận đầu tư cho một số doanh nghiệp, cho thấy thành phố muốn biến quy hoạch thành dự án cụ thể ngay.</p>
+<p><b>Cực phía Bắc giữ vai trò dịch vụ – tài chính – du lịch:</b> vùng Đà Nẵng hiện hữu, Điện Bàn, Hội An tiếp tục là nơi tập trung nhu cầu ở và cho thuê. Căn hộ ven biển, ven sông Hàn có lợi thế khi Trung tâm tài chính quốc tế, Khu thương mại tự do đi vào vận hành.</p>
+<p><b>Cẩn trọng với tin đồn lấn biển:</b> Thủ tướng nói rõ đề xuất nghiên cứu chưa phải dự án được chấp thuận. Những lời rao "sát khu lấn biển" cần đối chiếu văn bản chính thức.</p>
+<h2>Dự án chịu ảnh hưởng sau hội nghị công bố quy hoạch chung Đà Nẵng</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ ven biển Võ Nguyên Giáp thuộc cực phía Bắc, hưởng lợi từ định hướng du lịch, dịch vụ chất lượng cao.</li>
+<li><a href="/du-an/capital-square-da-nang/">Capital Square Đà Nẵng</a> – bờ Đông sông Hàn, lõi trung tâm gần khu vực Trung tâm tài chính quốc tế.</li>
+<li><a href="/du-an/spana-tower/">Spana Tower</a> – khu Hòa Xuân, đô thị phía Nam trong cực phía Bắc, gần trục kết nối đi Hội An.</li>
+<li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – Cẩm Thanh, Hội An, gắn với định hướng du lịch di sản.</li>
+</ul>
+<p class="src">Nguồn: Báo Xây dựng 15/12/2026; Quyết định 2016/QĐ-TTg ngày 21/10/2026. Ảnh: tư liệu Đà Nẵng (ảnh minh hoạ), sơ đồ và infographic Hoàng Hiệp.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Hội nghị công bố quy hoạch chung Đà Nẵng 15/12/2026',
+			'desc'      => 'Hội nghị công bố quy hoạch chung Đà Nẵng 2050 sáng 15/12/2026: Thủ tướng trao QĐ 2016/QĐ-TTg, 3 chuyển đổi chiến lược, 5 nhóm lĩnh vực kêu gọi đầu tư.',
+			'points'    => array(
+				'Hội nghị công bố quy hoạch chung Đà Nẵng diễn ra sáng 15/12/2026, hơn 500 đại biểu',
+				'Thủ tướng trao Quyết định 2016/QĐ-TTg ngày 21/10/2026',
+				'3 chuyển đổi chiến lược, 5 nhiệm vụ trọng tâm; lấn biển phải đánh giá kỹ',
+				'5 nhóm lĩnh vực kêu gọi đầu tư; ưu tiên cảng Liên Chiểu, QL14D, đường đi Chu Lai',
+			),
+			'faq'       => array(
+				array( 'Hội nghị công bố quy hoạch chung Đà Nẵng diễn ra khi nào?', 'Sáng 15/12/2026, kết hợp xúc tiến đầu tư năm 2026, với sự tham dự của Thủ tướng và hơn 500 đại biểu.' ),
+				array( 'Quy hoạch chung Đà Nẵng 2050 được phê duyệt bằng văn bản nào?', 'Quyết định 2016/QĐ-TTg ngày 21/10/2026 của Thủ tướng Chính phủ.' ),
+				array( 'Đà Nẵng kêu gọi đầu tư lĩnh vực nào?', 'Hạ tầng chiến lược, logistics, Khu thương mại tự do; Trung tâm tài chính quốc tế; công nghệ cao, bán dẫn, AI; du lịch di sản; y tế, giáo dục, năng lượng sạch, sâm Ngọc Linh.' ),
+				array( 'Dự án lấn biển Đà Nẵng đã được duyệt chưa?', 'Chưa. Thủ tướng lưu ý các ý tưởng lấn biển phải được đánh giá kỹ, không coi đề xuất nghiên cứu là dự án đã được chấp thuận.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baoxaydung.vn/thu-tuong-le-minh-hung-da-nang-quy-hoach-moi-mo-co-hoi-hut-nguon-von-chat-luong-cao-192261215112345819.htm',
+		),
+	);
+
 	return $posts;
 }
