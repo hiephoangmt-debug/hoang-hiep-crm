@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.498 – 15/12/2026
+- Capital Square: 3 ảnh flycam tiến độ 12/2026 (đã làm mờ biển quảng cáo đơn vị khác), mốc tiến độ 12/2026 các tòa trọng điểm lên tầng 14.
+
 ## 2.20.497 – 15/12/2026 (giao diện 2.16.78)
 - Thêm WhatsApp (+84 904 567 009) cho khách nước ngoài: nút nổi trên trang /en/, /ko/ và landing dự án bản dịch, nút WhatsApp ở trang giới thiệu tiếng Anh/Hàn, link WhatsApp ở chân trang. Tùy biến → Liên hệ có ô Số WhatsApp.
 
