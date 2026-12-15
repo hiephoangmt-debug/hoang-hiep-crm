@@ -470,3 +470,7 @@
 | CHỜ | Sun | 16/12 | Đi ga Đà Nẵng (13/12), Đường bay Bangkok (14/12), Núi Thần Tài, San hô, Skyscanner (15/12) | sun-saphia-residence-di-ga-da-nang, duong-bay-bangkok-va-sun-saphia-residence, sun-saphia-residence-di-nui-than-tai, lan-ngam-san-ho-gan-sun-saphia-residence, skyscanner-2027-va-sun-saphia-residence |
 | 15/12/2026 | Hoàng Hiệp | 11:00 | Giá trị (format mới): Aeon Mall Hòa Xuân – hook "Có trung tâm thương mại lớn gần nhà – giá nhà tăng ngay, hay phải chờ vài năm?"; chi tiết + câu hỏi 1/2/3 ở bình luận đầu (468830412) | /aeon-mall-hoa-xuan/ |
 | 15/12/2026 | Hoàng Hiệp | 17:00 | Tin mới (thay dòng lịch Góc nhìn): Mở rộng đường ven biển Đà Nẵng – Hội An – hook "Đi Đà Nẵng – Hội An bằng đường biển, đoạn nào hay kẹt nhất?"; tin phụ không gian ngầm (QĐ 5572) ở bình luận, không link (469135488) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ /quy-hoach-khong-gian-ngam-da-nang/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 17:30 | VIDEO anh gửi Drive: Đường ven biển 6 làn – bản dọc, ảnh bìa 9:16 (469185219) | – |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 17:35 | VIDEO Đường ven biển 6 làn – bản dọc (469185413) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 15/12/2026 | YouTube (brand Sun) | 17:45 | VIDEO Đường ven biển 6 làn – bản NGANG, video thường, ảnh bìa 16:9 (469185922) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 16/12/2026 | Hoàng Hiệp | 11:00 | VIDEO Đường ven biển 6 làn (bản dọc, bìa 9:16) – thay khung 11:00 lịch 30 ngày (HH 15/12 đã đủ 2 bài) (469186449) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
