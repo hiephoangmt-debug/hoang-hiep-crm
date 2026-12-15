@@ -457,3 +457,7 @@
 | 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Video Cẩm Thanh – Casamia (467999034) | /du-an/casamia-balanca-hoi-an/ |
 | 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Video Cẩm Thanh – Casamia, ảnh bìa riêng (467999401) | – |
 | 15/12/2026 | YouTube Shorts (brand Sun) | 09:50 | Video Cẩm Thanh – Casamia, ảnh bìa riêng (468623493) | /du-an/casamia-balanca-hoi-an/ |
+| 15/12/2026 | Sun | 09:00 | (bài web 14/12 21:45) Giá penthouse Spana Tower tầng 22 – thẻ -fb của web (468711310) | /gia-penthouse-spana-tower-tang-22/ |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Giá penthouse Spana Tower (468711459) | /gia-penthouse-spana-tower-tang-22/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Giá penthouse Spana Tower – bộ 3 ảnh (468711595) | – |
+| BỎ QUA (quá 3 ngày) | Sun | 15/12 | Xe buýt, Đi Tam Kỳ, Hồ bơi (web 12/12) | xe-buyt-gan-sun-saphia-residence, sun-saphia-residence-di-tam-ky, ho-boi-sun-saphia-residence |
