@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('DS_VER', '1.14.2');
+define('DS_VER', '1.14.4');
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/visuals.php';
@@ -119,3 +119,17 @@ function ds_card($post, $lead = false)
 }
 
 add_action('after_switch_theme', 'flush_rewrite_rules');
+/* Page cache (LiteSpeed Cache): keep public pages 4 hours so "upcoming events" and new posts roll over the same day */
+add_action('template_redirect', function () {
+    if (!is_user_logged_in()) {
+        do_action('litespeed_control_set_ttl', is_front_page() || is_home() || is_archive() || is_page() ? 3600 : 14400);
+    }
+});
+
+/* After a theme update, empty the page cache once so visitors get the new CSS/JS */
+add_action('init', function () {
+    if (get_option('ds_cache_ver') !== DS_VER) {
+        update_option('ds_cache_ver', DS_VER);
+        do_action('litespeed_purge_all');
+    }
+});

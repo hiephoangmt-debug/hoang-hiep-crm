@@ -298,3 +298,19 @@
     }
   });
 })();
+
+/* Faster page changes: prefetch an internal link when the visitor hovers or touches it */
+(function () {
+  if (!('IntersectionObserver' in window) || navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''))) return;
+  var done = {}, host = location.host;
+  function pf(a) {
+    if (!a || !a.href || a.host !== host || a.target === '_blank' || a.hasAttribute('download')) return;
+    var u = a.href.split('#')[0];
+    if (done[u] || u === location.href.split('#')[0] || /wp-admin|wp-login|\.(jpg|png|pdf|zip)$/i.test(u)) return;
+    done[u] = 1;
+    var l = document.createElement('link'); l.rel = 'prefetch'; l.href = u; document.head.appendChild(l);
+  }
+  var t;
+  document.addEventListener('mouseover', function (e) { var a = e.target.closest && e.target.closest('a'); clearTimeout(t); if (a) t = setTimeout(function () { pf(a); }, 65); }, { passive: true });
+  document.addEventListener('touchstart', function (e) { pf(e.target.closest && e.target.closest('a')); }, { passive: true });
+})();
