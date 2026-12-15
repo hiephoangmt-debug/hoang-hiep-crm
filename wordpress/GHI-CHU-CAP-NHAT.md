@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.502 – 15/12/2026
+- Nén 4 ảnh phối cảnh Sun Saphia (tối đa 1920 px, dưới 300 KB) theo quy tắc ảnh mới.
+
 ## 2.20.501 – 15/12/2026
 - Nén infographic và sơ đồ quy hoạch chung 2050 xuống dưới 300 KB; bài Quy hoạch chung 2050 thêm link tới bài hội nghị công bố 15/12.
 
