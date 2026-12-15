@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-15T01:22:10+00:00",
+    "updated": "2026-12-15T01:31:01+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -2143,7 +2143,8 @@
             "slug": "mo-rong-duong-ven-bien-da-nang-hoi-an",
             "title": "Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui",
             "publish": "2026-12-15 08:15",
-            "file": "bai/mo-rong-duong-ven-bien-da-nang-hoi-an.txt"
+            "file": "bai/mo-rong-duong-ven-bien-da-nang-hoi-an.txt",
+            "rev": 2
         }
     ]
 }
