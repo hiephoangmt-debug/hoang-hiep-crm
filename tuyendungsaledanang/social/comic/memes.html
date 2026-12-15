@@ -1,0 +1,154 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800;900&family=Pangolin&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{background:#777;font-family:'Be Vietnam Pro',sans-serif}
+.mm{width:1080px;height:1350px;background:#fff7ee;margin-bottom:20px;position:relative;padding:28px;display:flex;flex-direction:column;gap:20px}
+.hd{background:#1B2D6B;border:6px solid #111;border-radius:22px;color:#fff;padding:22px 30px;font-size:50px;font-weight:900;line-height:1.18;text-wrap:balance}
+.hd span{color:#FF9A4D}
+.bd{flex:1;display:grid;gap:20px}
+.pn{border:6px solid #111;border-radius:18px;overflow:hidden;position:relative}
+.pn svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;top:14px;left:14px;background:#ffe14d;border:4px solid #111;font-weight:900;font-size:34px;padding:4px 16px;z-index:2;transform:rotate(-2deg);max-width:92%}
+.bb{position:absolute;background:#fff;border:5px solid #111;border-radius:30px;padding:14px 22px;font-family:'Pangolin',cursive;font-size:38px;line-height:1.2;z-index:3;text-align:center}
+.bb small{display:block;font-family:'Be Vietnam Pro';font-weight:800;font-size:22px;color:#e8740c;text-align:left}
+.bb.ph{background:#d4ebff;border-radius:18px;text-align:left}
+.bb s{opacity:.55}
+.ls{position:absolute;left:40px;top:40px;right:40px;z-index:3;display:flex;flex-direction:column;gap:18px}
+.ls div{background:#fff;border:5px solid #111;border-radius:18px;padding:14px 22px;font-size:40px;font-weight:800;color:#1B2D6B}
+.ls div b{color:#f47c20;margin-right:10px}
+.ft{height:64px;display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:28px;color:#1B2D6B}
+.ft img{height:64px}
+</style></head><body><div id="out"></div><script>
+const K='#111',SK='#f6c9a2';
+// nhân vật Sale Dạ Anh Ơi. o: {ex:'smile|tired|shock|joy|awk|proud', phone:true, mom:false, sweat:false}
+function hero(x,y,s,o){
+  o=Object.assign({ex:'smile',phone:true,mom:false,sweat:false,arms:'phone'},o);
+  let g=`<g transform="translate(${x},${y}) scale(${s})" stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">`;
+  // thân
+  if(o.mom){
+    g+=`<path d="M-120 330 Q-115 205 0 195 Q115 205 120 330 Z" fill="#f59ab5"/>`;
+    g+=`<path d="M-40 200 Q0 240 40 200" fill="none"/>`;
+  } else {
+    g+=`<path d="M-125 330 Q-120 205 0 192 Q120 205 125 330 Z" fill="#fff"/>`;
+    g+=`<path d="M-32 196 L0 232 L32 196" fill="#fff"/>`;
+    g+=`<path d="M0 232 L-16 252 L0 320 L16 252 Z" fill="#1B2D6B"/>`;
+    g+=`<path d="M-55 200 Q-70 260 -60 290" fill="none" stroke="#f47c20" stroke-width="7"/>`;
+    g+=`<rect x="-88" y="285" width="56" height="40" rx="6" fill="#ffe14d"/>`;
+  }
+  // cổ + đầu
+  g+=`<rect x="-26" y="160" width="52" height="40" fill="${SK}"/>`;
+  g+=`<ellipse cx="0" cy="90" rx="100" ry="108" fill="${SK}"/>`;
+  g+=`<ellipse cx="-100" cy="100" rx="16" ry="24" fill="${SK}"/><ellipse cx="100" cy="100" rx="16" ry="24" fill="${SK}"/>`;
+  // tóc
+  if(o.mom){
+    g+=`<path d="M-104 90 Q-110 -30 0 -28 Q110 -30 104 90 Q90 20 40 14 Q-10 40 -70 20 Q-95 40 -104 90 Z" fill="#3a2a22"/>`;
+    g+=`<circle cx="0" cy="-48" r="34" fill="#3a2a22"/>`;
+  } else {
+    g+=`<path d="M-106 92 Q-118 -10 -60 -28 L-40 -58 L-12 -30 L14 -64 L34 -30 L66 -52 L70 -20 Q118 0 106 92 Q96 30 60 22 Q20 44 -20 26 Q-60 44 -88 30 Q-100 50 -106 92 Z" fill="#1d1d1d"/>`;
+  }
+  // mắt
+  const E={
+    smile:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    proud:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    joy:`<path d="M-58 96 l16 -18 l16 18 M26 96 l16 -18 l16 18" fill="none"/>`,
+    tired:`<path d="M-58 90 h32 M26 90 h32" /><path d="M-56 104 q14 8 28 0 M28 104 q14 8 28 0" stroke="#8a6db0" stroke-width="5" fill="none"/><circle cx="-42" cy="95" r="5" fill="${K}"/><circle cx="42" cy="95" r="5" fill="${K}"/>`,
+    shock:`<circle cx="-40" cy="88" r="24" fill="#fff"/><circle cx="40" cy="88" r="24" fill="#fff"/><circle cx="-40" cy="90" r="6" fill="${K}"/><circle cx="40" cy="90" r="6" fill="${K}"/>`,
+    dizzy:`<path d="M-40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0 M40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0" fill="none" stroke-width="4"/>`,
+    awk:`<circle cx="-40" cy="88" r="9" fill="${K}"/><circle cx="40" cy="88" r="9" fill="${K}"/><path d="M-64 70 l32 -14 M64 70 l-32 -14" fill="none"/>`,
+  };
+  g+=E[o.ex];
+  // má hồng
+  g+=`<ellipse cx="-66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/><ellipse cx="66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/>`;
+  // miệng
+  const M={
+    smile:`<path d="M-30 136 Q0 162 30 136" fill="#fff"/>`,
+    proud:`<path d="M-36 132 Q0 176 36 132 Z" fill="#c43c3c"/>`,
+    joy:`<path d="M-42 128 Q0 196 42 128 Z" fill="#c43c3c"/>`,
+    tired:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
+    shock:`<ellipse cx="0" cy="148" rx="18" ry="24" fill="#c43c3c"/>`,
+    dizzy:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
+    awk:`<path d="M-36 140 h72" /><path d="M-36 140 q-6 -6 -4 -12 M36 140 q6 -6 4 -12" fill="none"/>`,
+  };
+  g+=M[o.ex];
+  if(o.sweat) g+=`<path d="M96 20 q16 24 0 34 q-16 -10 0 -34 Z" fill="#8fd3ff"/>`;
+  // tay + điện thoại
+  if(o.arms==='phone'){
+    g+=`<path d="M100 250 Q170 240 150 150" fill="none" stroke="${K}" stroke-width="30"/><path d="M100 250 Q170 240 150 150" fill="none" stroke="${o.mom?'#f59ab5':'#fff'}" stroke-width="18"/>`;
+    g+=`<rect x="122" y="70" width="56" height="96" rx="10" fill="#1B2D6B"/><rect x="130" y="80" width="40" height="70" rx="4" fill="#8fd3ff" stroke-width="3"/>`;
+    g+=`<circle cx="150" cy="168" r="18" fill="${SK}"/>`;
+  } else if(o.arms==='up'){
+    g+=`<path d="M-110 240 L-170 90" stroke="${K}" stroke-width="30"/><path d="M-110 240 L-170 90" stroke="#fff" stroke-width="18"/><circle cx="-172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<path d="M110 240 L170 90" stroke="${K}" stroke-width="30"/><path d="M110 240 L170 90" stroke="#fff" stroke-width="18"/><circle cx="172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<rect x="150" y="2" width="44" height="74" rx="8" fill="#1B2D6B" transform="rotate(14 172 40)"/>`;
+  } else if(o.arms==='head'){
+    g+=`<path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="${K}" stroke-width="30"/><path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="#fff" stroke-width="18"/><circle cx="-92" cy="34" r="22" fill="${SK}"/>`;
+  }
+  return g+'</g>';
+}
+function sun(x,y){return `<g stroke="${K}" stroke-width="5"><circle cx="${x}" cy="${y}" r="60" fill="#ffd23f"/>${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return `<line x1="${x+Math.cos(a)*78}" y1="${y+Math.sin(a)*78}" x2="${x+Math.cos(a)*104}" y2="${y+Math.sin(a)*104}"/>`}).join('')}</g>`}
+function moon(x,y){return `<path d="M${x} ${y-50} a50 50 0 1 0 40 80 a40 40 0 1 1 -40 -80 Z" fill="#ffe9a8" stroke="${K}" stroke-width="5"/>`+[[x-160,y+10],[x+90,y-30],[x-60,y+90]].map(p=>`<text x="${p[0]}" y="${p[1]}" font-size="30" fill="#fff">✦</text>`).join('')}
+function building(){return `<g stroke="${K}" stroke-width="5"><rect x="330" y="60" width="140" height="330" fill="#c9d6ee"/>${[...Array(8)].map((_,i)=>`<rect x="${352+(i%2)*56}" y="${84+Math.floor(i/2)*70}" width="36" height="40" fill="#fff"/>`).join('')}</g>`}
+function lines(){return [...Array(16)].map((_,i)=>{const a=i*Math.PI/8;return `<line x1="${255+Math.cos(a)*200}" y1="${300+Math.sin(a)*200}" x2="${255+Math.cos(a)*420}" y2="${300+Math.sin(a)*420}" stroke="#111" stroke-width="4" opacity=".25"/>`}).join('')}
+function panel(bg,svg,cap,bubbles){
+  let h=`<div class="pn" style="background:${bg}"><svg viewBox="0 0 510 560" preserveAspectRatio="xMidYMax slice">${svg}</svg>`;
+  if(cap) h+=`<div class="cap">${cap}</div>`;
+  for(const b of bubbles) h+=`<div class="bb ${b.ph?'ph':''}" style="${b.st}">${b.who?`<small>${b.who}</small>`:''}${b.t}</div>`;
+  return h+'</div>';
+}
+function page(id,ep,title,ps){
+  return `<div class="pg" id="${id}"><div class="tt"><span class="ep">${ep}</span><b>${title}</b></div><div class="gr">${ps.join('')}</div><div class="ft"><span>Tuyển Sale BĐS Đà Nẵng · #ĐiLàmVui</span><img src="../logo/logo-B-t.png"></div></div>`;
+}
+function flyer(x,y,r){return `<g transform="translate(${x},${y}) rotate(${r})" stroke="#111" stroke-width="4"><rect x="-30" y="-40" width="60" height="80" fill="#fff"/><rect x="-22" y="-30" width="44" height="26" fill="#f47c20"/><line x1="-20" y1="8" x2="20" y2="8"/><line x1="-20" y1="20" x2="12" y2="20"/></g>`}
+function clock(x,y,h,m){const ha=(h%12+m/60)*30-90,ma=m*6-90,r=Math.PI/180;return `<g stroke="#111" stroke-width="5"><circle cx="${x}" cy="${y}" r="58" fill="#fff"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ha*r)*30}" y2="${y+Math.sin(ha*r)*30}" stroke-width="7"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ma*r)*44}" y2="${y+Math.sin(ma*r)*44}"/><circle cx="${x}" cy="${y}" r="5" fill="#111"/></g>`}
+function book(x,y,n){let g='';for(let i=0;i<n;i++)g+=`<rect x="${x-70}" y="${y-i*26}" width="140" height="24" rx="4" fill="${['#f47c20','#1B2D6B','#ffe14d','#8fd3ff'][i%4]}" stroke="#111" stroke-width="4"/>`;return g+`<text x="${x}" y="${y-n*26-10}" font-size="26" font-weight="900" text-anchor="middle" font-family="Be Vietnam Pro">BẢNG GIÁ</text>`}
+function cake(x,y,lit){return `<g stroke="#111" stroke-width="5"><rect x="${x-80}" y="${y}" width="160" height="70" rx="10" fill="#f59ab5"/><path d="M${x-80} ${y+22} q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0" fill="none" stroke="#fff" stroke-width="6"/>${[-40,0,40].map(d=>`<rect x="${x+d-5}" y="${y-36}" width="10" height="36" fill="#8fd3ff" stroke-width="3"/>`+(lit?`<path d="M${x+d} ${y-58} q10 12 0 20 q-10 -8 0 -20 Z" fill="#ffd23f" stroke-width="3"/>`:'')).join('')}</g>`}
+function cal(x,y,d){return `<g stroke="#111" stroke-width="5"><rect x="${x-55}" y="${y-50}" width="110" height="110" rx="10" fill="#fff"/><rect x="${x-55}" y="${y-50}" width="110" height="32" rx="10" fill="#e8463c"/><text x="${x}" y="${y+40}" font-size="56" font-weight="900" text-anchor="middle" stroke="none" font-family="Be Vietnam Pro">${d}</text></g>`}
+
+function P(bg,svg,cap,bubbles,extra,vb){
+  let h=`<div class="pn" style="background:${bg}"><svg viewBox="${vb||'0 0 1012 520'}" preserveAspectRatio="xMidYMax slice">${svg}</svg>`;
+  if(cap) h+=`<div class="cap">${cap}</div>`;
+  for(const b of (bubbles||[])) h+=`<div class="bb ${b.ph?'ph':''}" style="${b.st}">${b.who?`<small>${b.who}</small>`:''}${b.t}</div>`;
+  return h+(extra||'')+'</div>';
+}
+function M(id,head,rows,panels){
+  return `<div class="mm" id="${id}"><div class="hd">${head}</div><div class="bd" style="grid-template-rows:${rows}">${panels.join('')}</div><div class="ft"><span>Tuyển Sale BĐS Đà Nẵng · #ĐiLàmVui</span><img src="../logo/logo-B-t.png"></div></div>`;
+}
+const one='0 0 1012 1050';
+let H='';
+// m01 Không ai / Tôi
+H+=M('m01','Không ai:<br><span>Sale BĐS lúc 6h sáng:</span>','1fr',[
+  P('#dff1ff',hero(330,500,1.8,{ex:'awk',sweat:true}),'',[
+    {ph:1,who:'Đang soạn tin cho khách…',t:'<s>Chào anh, em là…</s><br><s>Dạ anh ơi cho em hỏi…</s><br><s>Anh ơi em gửi…</s><br>Dạ anh ơi~ 🙂',st:'top:60px;right:40px;width:520px'},
+    {t:'(soạn lần thứ 5)',st:'top:400px;right:60px;font-size:32px'}],'',one)]);
+// m02 Bạn bè nghĩ / Thực tế
+H+=M('m02','Làm Sale BĐS:<br><span>bạn bè nghĩ vs thực tế</span>','1fr 1fr',[
+  P('#dff1ff',building().replace('<g ','<g transform="translate(330,0)" ')+hero(330,265,0.82,{ex:'proud'}),'Bạn bè nghĩ',[{t:'Hôm nay em chốt 3 căn 😎',st:'top:90px;left:470px;width:380px'}]),
+  P('#ffe9c9',sun(880,110)+flyer(560,430,-12)+flyer(600,455,8)+flyer(640,440,20)+hero(330,265,0.82,{ex:'tired',sweat:true,arms:'head'}),'Thực tế',[{t:'Còn 197 tờ nữa thôi… 🥵',st:'top:90px;left:470px;width:340px'}])]);
+// m03 Văn phòng vs Sale
+H+=M('m03','Hồi hộp nhất trong tháng:','1fr 1fr',[
+  P('#e9f7e1',cal(760,300,25)+hero(330,265,0.82,{ex:'smile',arms:'phone'}),'Đi làm văn phòng',[{t:'Chờ ngày 25 🙂',st:'top:110px;left:560px;width:330px'}]),
+  P('#ffd9d9',lines().replace(/255/g,'330')+hero(330,265,0.82,{ex:'shock'}),'Đi làm sale',[{ph:1,who:'Khách',t:'ok em, mai anh cọc',st:'top:100px;left:560px;width:380px'},{t:'(tim ngừng 3 giây)',st:'bottom:40px;right:40px;font-size:30px'}])]);
+// m04 POV để anh hỏi vợ
+H+=M('m04','POV: dẫn khách xem nhà 3 lần,<br><span>khách nói "để anh hỏi vợ đã"</span>','1fr',[
+  P('#f1e6ff',hero(330,540,1.8,{ex:'awk',sweat:true}),'',[
+    {ph:1,who:'Anh khách',t:'Nhà đẹp đó em, để anh hỏi vợ đã nha 😊',st:'top:60px;left:40px;width:560px'},
+    {t:'Dạ… chị nhà mình<br>đi cùng anh nãy giờ mà 🙂',st:'top:300px;right:40px;width:470px'}],'',one)]);
+// m05 3 câu sale nói nhiều nhất
+H+=M('m05','3 câu sale BĐS nói nhiều nhất trong ngày:','1fr',[
+  P('#fff0dc',hero(740,620,1.4,{ex:'smile',arms:'phone'}),'',[],
+   `<div class="ls" style="right:420px"><div><b>1.</b>Dạ anh ơi~</div><div><b>2.</b>Dạ em gửi anh bảng giá ạ</div><div><b>3.</b>Dạ không sao đâu anh 🙂</div><div style="background:#ffe14d"><b>Bonus:</b>Dạ em tới rồi, anh tới đâu rồi ạ?</div></div>`,one)]);
+// m06 Crush soạn tin vs khách soạn tin
+H+=M('m06','Mức độ hồi hộp khi thấy "đang soạn tin…"','1fr 1fr',[
+  P('#ffe3ef',hero(330,265,0.82,{ex:'smile',arms:'phone'}),'Crush đang soạn tin…',[{t:'Hồi hộp nhẹ 😳',st:'top:120px;left:560px;width:340px'}]),
+  P('#ffd9d9',lines().replace(/255/g,'330')+hero(330,265,0.82,{ex:'shock'}),'Khách đang soạn tin…',[{t:'Hồi hộp CẤP ĐỘ 10 😱',st:'top:110px;left:540px;width:400px'}])]);
+// m07 Tháng này chưa chốt là nghỉ
+H+=M('m07','"Tháng này chưa chốt là em nghỉ"<br><span>(nói lần thứ 14)</span>','1fr 1fr',[
+  P('#e8ecf7',moon(820,120)+hero(330,265,0.82,{ex:'tired',arms:'head'}),'22h tối',[{t:'Mai em nghỉ thật đó 😤',st:'top:120px;left:540px;width:380px'}]),
+  P('#fff4c2',clock(820,130,7,0)+hero(330,265,0.82,{ex:'proud'}),'7h sáng hôm sau',[{t:'Hôm nay em gọi 50 khách ✨',st:'top:240px;left:540px;width:400px'}])]);
+// m08 Ngày đầu vs tháng thứ 3
+H+=M('m08','Sale mới:<br><span>ngày đầu tiên vs tháng thứ 3</span>','1fr 1fr',[
+  P('#e9f0ff',book(800,500,5)+hero(330,265,0.82,{ex:'awk',sweat:true}),'Ngày đầu tiên',[{t:'Dạ… anh ơi… dạ… 🫠',st:'top:100px;left:540px;width:360px'}]),
+  P('#e9f7e1',hero(330,265,0.82,{ex:'joy',arms:'up'}),'Tháng thứ 3',[{t:'Có người kèm từ ngày đầu,<br>tháng thứ 3 xét lương 😎',st:'top:100px;left:540px;width:430px'}])]);
+document.getElementById('out').innerHTML=H;
+
+</script></body></html>
