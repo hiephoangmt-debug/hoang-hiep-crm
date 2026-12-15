@@ -58,11 +58,91 @@ H+=page('j08','ĐI LÀM VUI','Khách xem 9 căn',[
  panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{who:'Anh khách',t:'Căn số 1 em!',st:T}]),
  panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{who:'Anh khách',t:'Mà mai anh dẫn vợ đi xem lại từ đầu nhé 🙂',st:T}]),
 ]);
+
+const W='ĐI LÀM VUI';
+H+=page('j09',W,'"Căn này view biển không em?"',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{who:'Anh khách',t:'Căn này view biển không em?',st:R}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ có ạ! Đứng lên ghế, nhón chân là thấy 🌊',st:T}]),
+ panel('#ffd9d9',lines()+E('🧍‍♂️',380,500,220)+h(120,{ex:'shock'},0.6),'',[{who:'Anh khách',t:'Anh cao 1m85.',st:T}]),
+ panel('#fff4c2',E('🧍‍♂️',380,500,220)+h(120,{ex:'joy',arms:'up'},0.6),'',[{who:'Anh khách',t:'Khỏi cần ghế. Chốt! 😎',st:T}]),
+]);
+H+=page('j10',W,'"Gần trường học không em?"',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{ph:1,who:'Chị khách',t:'Căn này gần trường học không em?',st:R}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ gần lắm chị, 5 phút đi bộ! ✨',st:T}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{ph:1,who:'Chị khách',t:'Thôi, chị sợ ồn 😕',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{t:'Dạ em nói nhầm… 5 phút đi máy bay ạ 🙂',st:T}]),
+]);
+H+=page('j12',W,'Đặt 5 cái báo thức',[
+ panel('#e8ecf7',clock(400,140,5,0)+h(150,{ex:'tired'},0.7),'5h00',[{t:'⏰ Dậy gọi khách',st:'bottom:24px;right:12px;width:250px'}]),
+ panel('#e8ecf7',clock(400,140,7,30)+h(150,{ex:'tired'},0.7),'7h30',[{t:'⏰ Dậy gọi khách (lần 5)',st:'bottom:24px;right:12px;width:270px'}]),
+ panel('#dff1ff',clock(400,140,9,0)+h(150,{ex:'tired',arms:'phone'},0.7),'9h00',[{ph:1,who:'Anh khách gọi tới',t:'Em ơi anh muốn xem nhà hôm nay',st:'bottom:24px;right:12px;width:280px'}]),
+ panel('#fff4c2',h(255,{ex:'tired'}),'',[{t:'(nói mớ) Dạ… để em hỏi vợ đã 😴',st:T}]),
+]);
+H+=page('j13',W,'Báo cáo cuối tuần',[
+ panel('#e8ecf7',E('🧑‍💼',255,480,240),'',[{who:'Sếp',t:'Tuần này em gọi bao nhiêu cuộc?',st:T}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ 100 cuộc ạ! 💪',st:T}]),
+ panel('#e8ecf7',E('🧑‍💼',255,480,240),'',[{who:'Sếp',t:'Bao nhiêu người nghe máy?',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{t:'Dạ… 1 người. Là mẹ em 🙂',st:T}]),
+]);
+H+=page('j14',W,'"Nhà hướng gì em?"',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{who:'Anh khách',t:'Nhà hướng gì em?',st:R}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ hướng Đông Nam, đón gió mát ạ 🌬️',st:T}]),
+ panel('#f1e6ff',E('🧭',400,470,150)+E('📖',420,330,90)+h(150,{ex:'tired',sweat:true,arms:'head'},0.7),'30 phút sau',[{who:'Sale (mở 3 app phong thủy)',t:'Dạ tuổi anh hợp hướng này lắm ạ!',st:'top:56px;right:12px;width:280px'}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{who:'Anh khách',t:'Ok cảm ơn em. Anh hỏi để xếp giường phòng trọ thôi 🙂',st:T}]),
+]);
+H+=page('j15',W,'Livestream dự án',[
+ panel('#dff1ff',building()+h(150,{ex:'proud'},0.7),'🔴 LIVE · 2 tiếng',[{t:'Cả nhà ơi căn góc đẹp lắm ạ! ✨',st:'top:56px;right:12px;width:260px'}]),
+ panel('#ffe9c9',sun(430,100)+h(200,{ex:'tired',sweat:true}),'👁 1 người xem',[{t:'Dạ… còn ai xem không ạ 🥵',st:'top:200px;right:12px;width:260px'}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'💬 Có bình luận!',[{ph:1,who:'Người xem duy nhất',t:'Em ơi',st:T}]),
+ panel('#ffe3ef',h(255,{mom:true,ex:'smile',phone:false}),'',[{ph:1,who:'Người xem duy nhất',t:'Mẹ đây. Về ăn cơm 🍚',st:T}]),
+]);
+H+=page('j16',W,'Đi xem nhà mẫu',[
+ panel('#fff0dc',E('🛋️',380,470,170)+E('💡',430,250,90)+h(130,{ex:'proud'},0.65),'',[{who:'Anh khách',t:'Đẹp quá em ơi! 😍',st:R}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{who:'Anh khách',t:'Chốt! Có kèm hết nội thất này đúng không em?',st:T}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{t:'Dạ… nội thất này là của nhà mẫu ạ',st:T}]),
+ panel('#fff4c2',E('🛋️',400,480,160)+h(140,{ex:'awk',sweat:true},0.65),'',[{who:'Anh khách',t:'Vậy anh mua căn nhà mẫu 🙂',st:T}]),
+]);
+H+=page('j17',W,'Buổi học đầu tiên',[
+ panel('#e8ecf7',E('🧑‍🏫',255,480,240),'Lớp đào tạo',[{who:'Trưởng nhóm',t:'Khách nói "để anh suy nghĩ thêm", em trả lời sao?',st:T}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ… em cũng suy nghĩ cùng anh ạ 🤔',st:T}]),
+ panel('#ffd9d9',lines()+E('🧑‍🏫',255,480,240),'',[{who:'Trưởng nhóm',t:'…',st:T}]),
+ panel('#fff4c2',h(130,{ex:'awk',sweat:true},0.65)+E('🧑‍🏫',390,480,190),'',[{who:'Trưởng nhóm',t:'Ok. Mai em đi kèm anh 1 buổi nhé 🙂',st:T}]),
+]);
+H+=page('j18',W,'Cuối tuần đi Bà Nà',[
+ panel('#e9f7e1',h(120,{ex:'joy',arms:'up'}),'Thứ 6',[{ph:1,who:'Bạn thân',t:'Mai đi Bà Nà không? Cấm nói chuyện công việc!',st:R}]),
+ panel('#dff1ff',E('🚡',400,200,130)+h(150,{ex:'smile'},0.7),'Thứ 7, cáp treo',[{t:'Đi chơi thôi, hôm nay em nghỉ ✌️',st:'bottom:24px;right:12px;width:260px'}]),
+ panel('#dff1ff',E('🚡',400,200,130)+E('🧔',400,480,170)+h(130,{ex:'shock'},0.6),'',[{who:'Người ngồi cạnh',t:'Em biết dự án nào ở Đà Nẵng không?',st:'top:56px;left:12px;width:300px'}]),
+ panel('#fff4c2',book(400,470,4)+h(150,{ex:'proud'},0.7),'',[{t:'Dạ em có mang bảng giá theo đây ạ 🙂',st:R}]),
+]);
+H+=page('j19',W,'Khách lưu tên mình là gì?',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{t:'Anh gọi thử xem có số em chưa ạ!',st:R}]),
+ panel('#e8ecf7',E('📱',255,420,230),'',[{ph:1,who:'Đang gọi…',t:'🚫 Sale nhà đất – ĐỪNG NGHE',st:T}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{t:'Dạ… 🙂',st:T}]),
+ panel('#fff4c2',E('📱',380,430,180)+h(130,{ex:'awk',sweat:true},0.6),'',[{ph:1,who:'Anh khách đổi tên rồi nè',t:'Sale nhà đất – nghe nếu rảnh 🙂',st:T}]),
+]);
+H+=page('j20',W,'"Anh chuyển cọc rồi nha em"',[
+ panel('#dff1ff',h(120,{ex:'shock'}),'',[{ph:1,who:'Anh khách',t:'Anh chuyển cọc rồi nha em 👍',st:R}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{t:'Cả nhà ơi trà sữa em bao!!! 🧋🎉',st:T}]),
+ panel('#ffd9d9',lines()+E('📱',400,430,150)+h(130,{ex:'shock'},0.6),'',[{ph:1,who:'Tài khoản',t:'Số dư: +0đ',st:'top:56px;right:12px;width:250px'}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{ph:1,who:'Anh khách',t:'À anh mới chuyển trong đầu thôi, mai anh chuyển thật 🙂',st:T}]),
+]);
+H+=page('j21',W,'Chỉ đường cho khách',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{ph:1,who:'Anh khách',t:'Từ cầu Rồng tới dự án đi sao em?',st:R}]),
+ panel('#e9f7e1',E('🗺️',400,470,150)+h(150,{ex:'proud'},0.7),'15 phút sau',[{t:'Qua cầu Rồng, rẽ phải, thẳng 2km… em vẽ bản đồ luôn nè ✍️',st:'top:56px;right:12px;width:290px'}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{ph:1,who:'Anh khách',t:'Hiểu rồi, cảm ơn em nhiều 😊',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{ph:1,who:'Anh khách',t:'Mà anh đang ở Hà Nội, Tết anh vô xem nha 🙂',st:T}]),
+]);
+H+=page('j22',W,'Bữa trưa của sale',[
+ panel('#fff0dc',E('🍱',400,470,150)+h(150,{ex:'joy',arms:'up'},0.7),'12h00',[{t:'Ăn thôi!! 😋',st:R}]),
+ panel('#dff1ff',E('🍱',420,480,120)+h(150,{ex:'smile'},0.7),'12h01',[{ph:1,who:'Khách gọi',t:'Em tư vấn anh căn 2 phòng ngủ…',st:'top:56px;right:12px;width:260px'}]),
+ panel('#e8ecf7',E('🍱',420,480,120)+E('🧊',470,400,60)+h(150,{ex:'tired'},0.7),'12h45',[{t:'Cơm nguội rồi 🥲',st:'top:56px;right:12px;width:220px'}]),
+ panel('#fff4c2',E('🍱',420,480,120)+h(150,{ex:'awk',sweat:true},0.7),'12h46',[{ph:1,who:'Khách khác gọi',t:'Em ơi rảnh không, anh hỏi chút…',st:'top:56px;right:12px;width:260px'}]),
+]);
 document.getElementById('out').innerHTML=H;
 """
 open(os.path.join(HERE,'jokes.html'),'w',encoding='utf-8').write(head+'<div id="out"></div><script>\n'+helpers+'\n'+J+'</script></body></html>')
 js="""const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1400}});
 p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://%s/jokes.html',{waitUntil:'networkidle'});await p.waitForTimeout(800);
-for(let i=1;i<=8;i++){await p.locator('#j0'+i).screenshot({path:'cuoi-j0'+i+'.jpg',type:'jpeg',quality:88});}await b.close()})()"""%HERE
+const ids=await p.$$eval('.pg',e=>e.map(x=>x.id));for(const id of ids){await p.locator('#'+id).screenshot({path:'cuoi-'+id+'.jpg',type:'jpeg',quality:88});}await b.close()})()"""%HERE
 subprocess.run(['node','-e',js],cwd=HERE,check=True)
 print('ok')
