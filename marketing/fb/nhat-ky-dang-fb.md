@@ -461,3 +461,10 @@
 | 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Giá penthouse Spana Tower (468711459) | /gia-penthouse-spana-tower-tang-22/ |
 | 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Giá penthouse Spana Tower – bộ 3 ảnh (468711595) | – |
 | BỎ QUA (quá 3 ngày) | Sun | 15/12 | Xe buýt, Đi Tam Kỳ, Hồ bơi (web 12/12) | xe-buyt-gan-sun-saphia-residence, sun-saphia-residence-di-tam-ky, ho-boi-sun-saphia-residence |
+| 15/12/2026 | Sun | 19:00 | (bài web 14/12 11:30) Giáng sinh gần Sun Saphia – thẻ ngang của web, có lưu ý pháp lý TMDV; bình luận kèm Khách Nga (468720684) | /giang-sinh-gan-sun-saphia-residence/ /khach-nga-va-sun-saphia-residence/ |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Giáng sinh gần Sun Saphia (468720920) | /giang-sinh-gan-sun-saphia-residence/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Giáng sinh gần Sun Saphia – bộ 3 ảnh (468721022) | – |
+| 15/12/2026 | Casamia | 19:30 | (bài web 15/12 09:30) Bếp Park Home – thẻ -fb của web + 3 ảnh (quầy gạch thẻ, phòng ăn view vườn, bếp ăn) (468721889) – link trang dự án vì bài bếp web 404 lúc 07:15 | /du-an/casamia-balanca-hoi-an/ bep-park-home-casamia-balanca |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Bếp Park Home Casamia (468722557) | /du-an/casamia-balanca-hoi-an/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Bếp Park Home Casamia – bộ 3 ảnh (468722817) | – |
+| CHỜ | Sun | 16/12 | Đi ga Đà Nẵng (13/12), Đường bay Bangkok (14/12), Núi Thần Tài, San hô, Skyscanner (15/12) | sun-saphia-residence-di-ga-da-nang, duong-bay-bangkok-va-sun-saphia-residence, sun-saphia-residence-di-nui-than-tai, lan-ngam-san-ho-gan-sun-saphia-residence, skyscanner-2027-va-sun-saphia-residence |
