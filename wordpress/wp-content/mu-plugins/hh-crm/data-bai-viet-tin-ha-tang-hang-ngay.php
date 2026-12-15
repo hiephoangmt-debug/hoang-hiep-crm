@@ -2732,5 +2732,85 @@ HTML
 		),
 	);
 
+
+	/* ---------------- 15/12 08:15 – Mở rộng đường ven biển Đà Nẵng – Hội An lên tối thiểu 6 làn (NN&MT 14/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'mo-rong-duong-ven-bien-da-nang-hoi-an',
+		'title'          => 'Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui',
+		'excerpt'        => 'Tuyến ven biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An dự kiến mở rộng lên tối thiểu 6 làn xe, dài hơn 28 km, tổng mức đầu tư dự kiến 2.885 tỷ đồng, thực hiện giai đoạn 2027 – 2030, có hầm chui tại nút giao. Hiệp tóm tắt phương án từng đoạn và tác động tới căn hộ ven biển.',
+		'keyword'        => 'mở rộng đường ven biển Đà Nẵng Hội An',
+		'keywords_extra' => array( 'đường Võ Nguyên Giáp 6 làn', 'hầm chui Võ Nguyên Giáp Hồ Xuân Hương', 'đường ven biển Trường Sa Hội An', 'căn hộ ven biển Đà Nẵng' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2026-12-15 08:15',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Đường ven biển', 'Võ Nguyên Giáp', 'Hội An', 'Hạ tầng giao thông' ),
+		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',
+		'image_alt'      => 'Mở rộng đường ven biển Đà Nẵng Hội An – trục Võ Nguyên Giáp dọc biển Mỹ Khê nhìn từ trên cao',
+		'content'        => <<<HTML
+<p><strong>Mở rộng đường ven biển Đà Nẵng Hội An</strong> lên tối thiểu 6 làn xe là phương án được báo <a href="https://nongnghiepmoitruong.vn/mo-rong-duong-ven-bien-da-nang--hoi-an-len-toi-thieu-6-lan-xe-d845396.html" target="_blank" rel="noopener">Nông nghiệp &amp; Môi trường</a> đưa tin ngày 14/12/2026. Tuyến ven biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An dài hơn 28 km, tổng mức đầu tư dự kiến khoảng <strong>2.885 tỷ đồng</strong>, dự kiến thực hiện giai đoạn <strong>2027 – 2030</strong>, có hầm chui tại nút giao.</p>
+<p>Thông tin mở rộng đường ven biển Đà Nẵng Hội An hiện là phương án dự kiến, chưa phải quyết định phê duyệt dự án. Trước đó, ngày 13/3/2026, <a href="https://tuoitre.vn/da-nang-nghien-cuu-mo-rong-tuyen-duong-bien-nguyen-tat-thanh-vo-nguyen-giap-20260313110801128.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> cho biết Chủ tịch UBND TP Đà Nẵng đã cơ bản thống nhất phương án hướng tuyến mở rộng trục ven biển này.</p>
+<!--hh-featured-->
+<h2>Mở rộng đường ven biển Đà Nẵng Hội An: các thông số chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Theo phương án được báo chí đưa tin</th></tr></thead>
+<tbody>
+<tr><td>Tuyến</td><td>Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An, từ Lê Văn Lương (Sơn Trà) đến Trương Minh Hùng (Hội An)</td></tr>
+<tr><td>Chiều dài</td><td>Hơn 28 km (sơ đồ tuyến ghi khoảng 28,34 km)</td></tr>
+<tr><td>Quy mô</td><td>Tối thiểu 6 làn xe</td></tr>
+<tr><td>Tổng mức đầu tư dự kiến</td><td>Khoảng 2.885 tỷ đồng</td></tr>
+<tr><td>Thời gian thực hiện dự kiến</td><td>2027 – 2030</td></tr>
+<tr><td>Địa bàn đi qua</td><td>Các phường Sơn Trà, An Hải, Ngũ Hành Sơn, Điện Bàn Đông, Hội An Tây</td></tr>
+<tr><td>Công trình kèm theo</td><td>Hầm chui tại nút giao; hầm chui hoặc cầu vượt cho người đi bộ ra biển</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/da-nang/so-do-can-ho-ven-bien-vo-nguyen-giap.jpg|Mở rộng đường ven biển Đà Nẵng Hội An đi qua dải căn hộ ven biển Võ Nguyên Giáp – Trường Sa (sơ đồ minh hoạ Hoàng Hiệp)-->
+<h2>Phương án mở rộng đường ven biển Đà Nẵng Hội An theo từng đoạn</h2>
+<p>Phương án mở rộng đường ven biển Đà Nẵng Hội An chia tuyến thành nhiều đoạn, mỗi đoạn có cách làm khác nhau tùy hiện trạng:</p>
+<ul>
+<li><strong>Đoạn Lê Văn Lương – Đông Kinh Nghĩa Thục (khoảng 3,97 km):</strong> giữ bề rộng 33 m, tổ chức lại mặt cắt: vỉa hè phía biển 9 m, mặt đường 2 bên mỗi bên 3 làn rộng 3,25 m, dải phân cách giữa 0,5 m, vỉa hè phía phố 4 m – tức từ 4 lên 6 làn mà không giải tỏa thêm.</li>
+<li><strong>Đoạn Võ Văn Kiệt – Hồ Xuân Hương:</strong> có 10 điểm giao cắt với đường ngang; đề xuất dùng dải phân cách mềm bằng cao su tại các nút để hạn chế rẽ trái.</li>
+<li><strong>Đoạn Hồ Xuân Hương – Dũng Sỹ Điện Ngọc:</strong> chủ yếu xén vỉa hè để thêm làn xe.</li>
+<li><strong>Đoạn Dũng Sỹ Điện Ngọc – Trương Minh Hùng:</strong> mở rộng lề mỗi bên thêm 3 m để làm làn xe thô sơ, xe máy.</li>
+</ul>
+<h2>Hầm chui nút giao Võ Nguyên Giáp – Hồ Xuân Hương</h2>
+<p>Điểm nhấn của dự án mở rộng đường ven biển Đà Nẵng Hội An là hầm chui. Theo phối cảnh 3D được báo chí đăng tải, nút Võ Nguyên Giáp – Hồ Xuân Hương (gần Pullman Danang Beach Resort) dự kiến có hầm chui thẳng hướng Bắc – Nam, cửa hầm dạng vòm không trụ giữa, ram dốc hở hai đầu; phía trên đỉnh hầm là nút giao bằng, hai bên có đường gom 2 làn xe. Đây là phối cảnh minh họa, thiết kế chính thức sẽ được xác định khi lập dự án.</p>
+<!--hh-img:img/da-nang/bai-bien-my-khe-thap-can-ho-ven-bien-thuc-te.jpg|Bãi biển Mỹ Khê và dãy căn hộ ven biển – khu vực hưởng lợi khi mở rộng đường ven biển Đà Nẵng Hội An (ảnh thực tế)-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p><b>Giảm áp lực cho trục du lịch đông nhất thành phố:</b> Võ Nguyên Giáp – Trường Sa là tuyến chính nối Đà Nẵng với Hội An, mật độ xe tăng mạnh vào mùa du lịch. Mở rộng đường ven biển Đà Nẵng Hội An lên 6 làn và làm hầm chui ở nút đông xe giúp lưu thông thông suốt hơn, rút ngắn thời gian đi Hội An.</p>
+<p><b>Thuận lợi hơn cho căn hộ cho thuê ven biển:</b> khi mở rộng đường ven biển Đà Nẵng Hội An hoàn thành, khách du lịch đi lại dễ hơn, có thêm lối đi bộ an toàn ra biển (hầm chui hoặc cầu vượt) – điểm cộng cho căn hộ dịch vụ, condotel dọc tuyến.</p>
+<p><b>Lưu ý thời gian thi công:</b> mở rộng đường ven biển Đà Nẵng Hội An dự kiến làm trong 2027 – 2030, đoạn đang thi công sẽ ảnh hưởng tạm thời đến đi lại, kinh doanh mặt tiền. Tổng mức đầu tư và phương án vẫn là dự kiến; người mua nên theo dõi quyết định phê duyệt chính thức. Xem thêm <a href="/can-ho-ven-bien-vo-nguyen-giap/">so sánh 7 dự án căn hộ ven biển Võ Nguyên Giáp</a> và <a href="/quy-hoach-chung-da-nang-2050/">Quy hoạch chung Đà Nẵng 2050</a>.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<p>Các dự án căn hộ nằm dọc tuyến hưởng lợi trực tiếp khi mở rộng đường ven biển Đà Nẵng Hội An:</p>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – nằm trên trục biển Võ Nguyên Giáp – Trường Sa, hưởng lợi trực tiếp khi tuyến lên 6 làn và có lối qua đường ra biển.</li>
+<li><a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a> – mặt tiền Võ Nguyên Giáp, biển Mỹ Khê.</li>
+<li><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> – căn hộ khách sạn trên trục ven biển Võ Nguyên Giáp.</li>
+<li><a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a> và <a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a> – dự án ven biển Ngũ Hành Sơn trên cùng trục.</li>
+</ul>
+<p class="src">Nguồn: Báo Nông nghiệp &amp; Môi trường 14/12/2026; Tuổi Trẻ 13/3/2026. Số liệu là dự kiến, chưa phải quyết định phê duyệt. Ảnh: tư liệu Hoàng Hiệp.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Mở rộng đường ven biển Đà Nẵng Hội An: 6 làn, 2.885 tỷ',
+			'desc'      => 'Mở rộng đường ven biển Đà Nẵng Hội An lên tối thiểu 6 làn, hơn 28 km, vốn dự kiến 2.885 tỷ, thực hiện 2027 – 2030, có hầm chui nút Võ Nguyên Giáp.',
+			'points'    => array(
+				'Tuyến Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An mở rộng lên tối thiểu 6 làn xe',
+				'Dài hơn 28 km, từ Lê Văn Lương đến Trương Minh Hùng',
+				'Tổng mức đầu tư dự kiến khoảng 2.885 tỷ đồng, thực hiện 2027 – 2030',
+				'Hầm chui nút Võ Nguyên Giáp – Hồ Xuân Hương; lối qua đường ra biển cho người đi bộ',
+			),
+			'faq'       => array(
+				array( 'Mở rộng đường ven biển Đà Nẵng Hội An lên bao nhiêu làn?', 'Theo phương án được báo chí đưa tin ngày 14/12/2026, tuyến mở rộng lên tối thiểu 6 làn xe, dài hơn 28 km.' ),
+				array( 'Vốn mở rộng đường ven biển Đà Nẵng Hội An là bao nhiêu?', 'Tổng mức đầu tư dự kiến khoảng 2.885 tỷ đồng; đây là số dự kiến, chưa phải quyết định phê duyệt.' ),
+				array( 'Khi nào mở rộng đường ven biển?', 'Dự kiến thực hiện trong giai đoạn 2027 – 2030.' ),
+				array( 'Có hầm chui trên đường Võ Nguyên Giáp không?', 'Phương án có hầm chui tại nút giao; phối cảnh được công bố là hầm chui nút Võ Nguyên Giáp – Hồ Xuân Hương, kèm hầm chui hoặc cầu vượt cho người đi bộ ra biển.' ),
+			),
+		),
+		'sources'        => array(
+			'https://nongnghiepmoitruong.vn/mo-rong-duong-ven-bien-da-nang--hoi-an-len-toi-thieu-6-lan-xe-d845396.html',
+			'https://tuoitre.vn/da-nang-nghien-cuu-mo-rong-tuyen-duong-bien-nguyen-tat-thanh-vo-nguyen-giap-20260313110801128.htm',
+		),
+	);
+
 	return $posts;
 }
