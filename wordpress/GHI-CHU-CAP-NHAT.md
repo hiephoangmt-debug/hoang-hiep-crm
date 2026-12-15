@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.495 – 15/12/2026
+- Sơ đồ đường ven biển Đà Nẵng – Hội An: đoạn Quảng Nam cũ ghi ĐT603B (Điện Bàn Đông – Hội An) thay cho tên Võ Nguyên Giáp.
+
 ## 2.20.494 – 15/12/2026
 - Ảnh sơ đồ tuyến mở rộng đường ven biển Đà Nẵng – Hội An (nền OpenStreetMap) và hình mặt cắt / hầm chui Hồ Xuân Hương do Hoàng Hiệp vẽ lại.
 
