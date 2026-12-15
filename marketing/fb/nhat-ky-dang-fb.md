@@ -473,4 +473,7 @@
 | 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 17:30 | VIDEO anh gửi Drive: Đường ven biển 6 làn – bản dọc, ảnh bìa 9:16 (469185219) | – |
 | 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 17:35 | VIDEO Đường ven biển 6 làn – bản dọc (469185413) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
 | 15/12/2026 | YouTube (brand Sun) | 17:45 | VIDEO Đường ven biển 6 làn – bản NGANG, video thường, ảnh bìa 16:9 (469185922) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
-| 16/12/2026 | Hoàng Hiệp | 11:00 | VIDEO Đường ven biển 6 làn (bản dọc, bìa 9:16) – thay khung 11:00 lịch 30 ngày (HH 15/12 đã đủ 2 bài) (469186449) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 15/12/2026 | Hoàng Hiệp | 21:45 | VIDEO Đường ven biển 6 làn – BẢN SỬA "đọc liền mạch" (anh: "lên luôn giờ", bài thứ 3 trong ngày theo yêu cầu anh) (469567311) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 21:45 | VIDEO Đường ven biển 6 làn – BẢN SỬA "đọc liền mạch" dọc (469549699); bản cũ 17:30 bị sai | – |
+| 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 21:50 | VIDEO Đường ven biển 6 làn – bản sửa (469564755) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 15/12/2026 | YouTube Shorts (brand Sun) | 21:55 | VIDEO Đường ven biển 6 làn – bản sửa dọc, Shorts (469564509) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
