@@ -96,7 +96,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'cong-suat-phong-da-nang-mua-du-lich-sun-saphia',
 		'old_slug' => array( 'mua-du-lich-da-nang-cong-suat-phong-cho-thue-sun-saphia' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 15/12: thêm link về bài mới.
 		'title'    => 'Mùa du lịch Đà Nẵng: tháng nào kín phòng, tháng nào vắng – tính lấp đầy cho studio Sun Saphia Residence',
 		'excerpt'  => 'Hè và mùa pháo hoa DIFF công suất phòng ven biển Đà Nẵng 75 – 98%, nhưng cả năm bình quân khoảng 66%. Cách tính lấp đầy theo mùa khi cho thuê studio Sun Saphia Residence.',
 		'keyword'  => 'công suất phòng Đà Nẵng',
@@ -142,6 +142,7 @@ HTML
 <p>Xem thêm <a href="/khach-du-lich-da-nang-2026-thue-can-ho-ven-bien/">lượng khách du lịch Đà Nẵng 2026</a>, <a href="/gia-phong-khach-san-ven-bien-da-nang-2026/">giá phòng khách sạn ven biển</a> và bài {$review}.</p>
 {$cta}
 <p class="src">Nguồn: Báo Văn hóa (hè 2025); SGGP, Tạp chí Công Thương (DIFF 2026, Sở VH-TT-DL Đà Nẵng, Hội Khách sạn Đà Nẵng); CoStar qua báo chí (12 tháng đến 6/2026); TheLEADER (nguồn cung phòng mới). Ví dụ tính lấp đầy theo mùa do Hoàng Hiệp minh hoạ.</p>
+<p>Xem thêm: <a href="/skyscanner-2027-va-sun-saphia-residence/">Skyscanner 2027 và Sun Saphia Residence</a> – lượt tìm chuyến bay tới Đà Nẵng tăng 68%.</p>
 HTML
 		,
 		'seo'      => array(

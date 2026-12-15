@@ -216,6 +216,7 @@ HTML
 	/* ---------------- 01/12 11:30 – Lonely Planet 2027 ---------------- */
 	$posts[] = array(
 		'slug'     => 'sun-saphia-residence-lonely-planet-2027',
+		'rev'      => 2, // 15/12: thêm link về bài mới.
 		'title'    => 'Đà Nẵng vào Best in Travel 2027 của Lonely Planet: Sun Saphia Residence và căn hộ ven biển hưởng lợi gì?',
 		'excerpt'  => 'Lonely Planet chọn Đà Nẵng vào danh sách 50 điểm đến Best in Travel 2027 – điểm đến duy nhất của Việt Nam. Ý nghĩa với khách quốc tế, thị trường cho thuê và căn hộ ven biển như Sun Saphia Residence.',
 		'keyword'  => 'Sun Saphia Residence Lonely Planet 2027',
@@ -257,6 +258,7 @@ HTML
 <p>Sun Saphia Residence Lonely Planet 2027 là tin tốt nhưng nên đọc đúng: nó củng cố vị thế điểm đến của Đà Nẵng, không phải lời hứa về lợi nhuận. Hiệp để ý nhóm khách đọc Lonely Planet thường chọn chỗ ở gần biển nhưng yên tĩnh, đi bộ được ra bãi tắm – đúng kiểu vị trí Sơn Thủy. Người mua để cho thuê nên chuẩn bị mô tả căn bằng tiếng Anh, ảnh thật và sổ tay điểm đến ngay từ đầu.</p>
 <p>Cần tư vấn chọn căn cho thuê khách quốc tế tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: Báo Văn hóa, VOV, Vietnam News về danh sách Best in Travel 2027 của Lonely Planet (9/2026); thông tin dự án theo tài liệu chủ đầu tư.</p>
+<p>Xem thêm: <a href="/skyscanner-2027-va-sun-saphia-residence/">Skyscanner 2027 và Sun Saphia Residence</a> – Đà Nẵng hạng 7 trong 10 điểm đến xu hướng 2027.</p>
 HTML
 		,
 		'seo'      => array(

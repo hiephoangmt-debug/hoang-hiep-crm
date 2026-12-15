@@ -385,7 +385,7 @@ HTML
 		'keyword'  => 'Skyscanner 2027 và Sun Saphia Residence',
 		'keywords_extra' => array( 'Skyscanner Travel Trends 2027', 'Đà Nẵng điểm đến xu hướng 2027', 'du lịch Đà Nẵng 2027' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule' => '2026-12-15 18:45', // anh Hiệp duyệt "đăng" 15/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Sun Saphia Residence', 'Du lịch Đà Nẵng', 'Khách quốc tế' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-hoang-hon-bien-tren-cao.jpg',
@@ -456,7 +456,7 @@ HTML
 		'keyword'  => 'đèn lồng Hội An gần Sun Saphia Residence',
 		'keywords_extra' => array( 'lễ hội đèn lồng quốc tế Hội An', 'đèn lồng Hội An 2026', 'Hội An Nguyên tiêu 2027' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule' => '2026-12-16 11:30', // anh Hiệp duyệt "đăng" 15/12/2026.
 		'category' => 'Vị trí – tiện ích',
 		'tags'     => array( 'Sun Saphia Residence', 'Hội An', 'Lễ hội' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-dem-tren-cao-bien.jpg',
@@ -530,7 +530,7 @@ HTML
 		'keyword'  => 'quy hoạch chung 2050 và Sun Saphia Residence',
 		'keywords_extra' => array( 'quy hoạch chung Đà Nẵng 2050', 'Quyết định 2016/QĐ-TTg', 'Đà Nẵng tầm nhìn 2075' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule' => '2026-12-16 16:30', // anh Hiệp duyệt "đăng" 15/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Sun Saphia Residence', 'Quy hoạch Đà Nẵng', 'Hạ tầng Đà Nẵng' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-khoi-de-pho-bien.jpg',
@@ -601,7 +601,7 @@ HTML
 		'keyword'  => 'kỳ nghỉ cuối năm và Sun Saphia Residence',
 		'keywords_extra' => array( 'Đà Nẵng Lonely Planet Giáng sinh năm mới', 'Twixmas Đà Nẵng', 'đặt phòng Tết Dương lịch Đà Nẵng' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule' => '2026-12-16 18:30', // anh Hiệp duyệt "đăng" 15/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Sun Saphia Residence', 'Du lịch Đà Nẵng', 'Cho thuê căn hộ' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-toa-thap-dem.jpg',

@@ -507,7 +507,7 @@
             "title": "Mùa du lịch Đà Nẵng: tháng nào kín phòng, tháng nào vắng – tính lấp đầy cho studio Sun Saphia Residence",
             "publish": "2026-11-10 08:00",
             "file": "bai/cong-suat-phong-da-nang-mua-du-lich-sun-saphia.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "mua-du-lich-da-nang-cong-suat-phong-cho-thue-sun-saphia"
             ]
@@ -1593,7 +1593,8 @@
             "slug": "sun-saphia-residence-lonely-planet-2027",
             "title": "Đà Nẵng vào Best in Travel 2027 của Lonely Planet: Sun Saphia Residence và căn hộ ven biển hưởng lợi gì?",
             "publish": "2026-12-01 11:30",
-            "file": "bai/sun-saphia-residence-lonely-planet-2027.txt"
+            "file": "bai/sun-saphia-residence-lonely-planet-2027.txt",
+            "rev": 2
         },
         {
             "slug": "bao-duong-can-ho-ven-bien-sun-saphia-residence",
@@ -2093,25 +2094,25 @@
         {
             "slug": "skyscanner-2027-va-sun-saphia-residence",
             "title": "Skyscanner 2027 và Sun Saphia Residence: Đà Nẵng hạng 7 điểm đến xu hướng, lượt tìm chuyến bay tăng 68%",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-15 18:45",
             "file": "bai/skyscanner-2027-va-sun-saphia-residence.txt"
         },
         {
             "slug": "den-long-hoi-an-gan-sun-saphia-residence",
             "title": "Đèn lồng Hội An gần Sun Saphia Residence: hơn 30 cụm đèn quốc tế trưng bày đến hết Nguyên tiêu 2027",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-16 11:30",
             "file": "bai/den-long-hoi-an-gan-sun-saphia-residence.txt"
         },
         {
             "slug": "quy-hoach-chung-2050-va-sun-saphia-residence",
             "title": "Quy hoạch chung 2050 và Sun Saphia Residence: “3 vùng – 3 cực – 2 trục – 4 hành lang”, khu biển Ngũ Hành Sơn ở đâu?",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-16 16:30",
             "file": "bai/quy-hoach-chung-2050-va-sun-saphia-residence.txt"
         },
         {
             "slug": "ky-nghi-cuoi-nam-va-sun-saphia-residence",
             "title": "Kỳ nghỉ cuối năm và Sun Saphia Residence: Đà Nẵng hạng 4 Lonely Planet dịp Giáng sinh – năm mới, resort kín phòng",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-16 18:30",
             "file": "bai/ky-nghi-cuoi-nam-va-sun-saphia-residence.txt"
         },
         {
