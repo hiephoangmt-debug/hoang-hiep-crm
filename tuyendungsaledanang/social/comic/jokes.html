@@ -1,0 +1,164 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;800;900&family=Pangolin&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}body{background:#777;font-family:'Be Vietnam Pro',sans-serif}
+.pg{width:1080px;height:1350px;background:#fff7ee;margin-bottom:20px;position:relative;padding:28px;display:flex;flex-direction:column;gap:22px}
+.tt{height:120px;background:#1B2D6B;border:6px solid #111;border-radius:22px;display:flex;align-items:center;gap:22px;padding:0 26px;color:#fff}
+.tt .ep{background:#f47c20;color:#fff;font-weight:900;font-size:30px;padding:8px 18px;border-radius:12px;border:4px solid #111;white-space:nowrap}
+.tt b{font-size:44px;font-weight:900;line-height:1.1}
+.gr{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:22px}
+.pn{border:6px solid #111;border-radius:18px;overflow:hidden;position:relative}
+.pn svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;top:14px;left:14px;background:#ffe14d;border:4px solid #111;font-weight:900;font-size:30px;padding:4px 14px;z-index:2;transform:rotate(-3deg)}
+.bb{position:absolute;background:#fff;border:5px solid #111;border-radius:30px;padding:14px 20px;font-family:'Pangolin',cursive;font-size:34px;line-height:1.2;z-index:3;text-align:center}
+.bb small{display:block;font-family:'Be Vietnam Pro';font-weight:800;font-size:20px;color:#e8740c;text-align:left}
+.bb.ph{background:#d4ebff;border-radius:18px}
+.ft{height:64px;display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:28px;color:#1B2D6B}
+.ft img{height:64px}
+/* character sheet */
+.sh{width:1080px;height:1080px;background:#fff7ee;margin-bottom:20px;position:relative;padding:40px}
+.sh h1{font-size:54px;font-weight:900;color:#1B2D6B;text-align:center}.sh h1 span{color:#f47c20}
+.sh p{text-align:center;font-size:30px;color:#333;margin:10px 0 0}
+.sh .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:60px}
+.sh .row div{height:560px;position:relative}.sh .row svg{width:100%;height:470px}.sh .row b{display:block;text-align:center;font-size:30px;font-weight:800;color:#1B2D6B}
+</style></head><body>
+<div id="out"></div><script>
+const K='#111',SK='#f6c9a2';
+// nhân vật Sale Dạ Anh Ơi. o: {ex:'smile|tired|shock|joy|awk|proud', phone:true, mom:false, sweat:false}
+function hero(x,y,s,o){
+  o=Object.assign({ex:'smile',phone:true,mom:false,sweat:false,arms:'phone'},o);
+  let g=`<g transform="translate(${x},${y}) scale(${s})" stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">`;
+  // thân
+  if(o.mom){
+    g+=`<path d="M-120 330 Q-115 205 0 195 Q115 205 120 330 Z" fill="#f59ab5"/>`;
+    g+=`<path d="M-40 200 Q0 240 40 200" fill="none"/>`;
+  } else {
+    g+=`<path d="M-125 330 Q-120 205 0 192 Q120 205 125 330 Z" fill="#fff"/>`;
+    g+=`<path d="M-32 196 L0 232 L32 196" fill="#fff"/>`;
+    g+=`<path d="M0 232 L-16 252 L0 320 L16 252 Z" fill="#1B2D6B"/>`;
+    g+=`<path d="M-55 200 Q-70 260 -60 290" fill="none" stroke="#f47c20" stroke-width="7"/>`;
+    g+=`<rect x="-88" y="285" width="56" height="40" rx="6" fill="#ffe14d"/>`;
+  }
+  // cổ + đầu
+  g+=`<rect x="-26" y="160" width="52" height="40" fill="${SK}"/>`;
+  g+=`<ellipse cx="0" cy="90" rx="100" ry="108" fill="${SK}"/>`;
+  g+=`<ellipse cx="-100" cy="100" rx="16" ry="24" fill="${SK}"/><ellipse cx="100" cy="100" rx="16" ry="24" fill="${SK}"/>`;
+  // tóc
+  if(o.mom){
+    g+=`<path d="M-104 90 Q-110 -30 0 -28 Q110 -30 104 90 Q90 20 40 14 Q-10 40 -70 20 Q-95 40 -104 90 Z" fill="#3a2a22"/>`;
+    g+=`<circle cx="0" cy="-48" r="34" fill="#3a2a22"/>`;
+  } else {
+    g+=`<path d="M-106 92 Q-118 -10 -60 -28 L-40 -58 L-12 -30 L14 -64 L34 -30 L66 -52 L70 -20 Q118 0 106 92 Q96 30 60 22 Q20 44 -20 26 Q-60 44 -88 30 Q-100 50 -106 92 Z" fill="#1d1d1d"/>`;
+  }
+  // mắt
+  const E={
+    smile:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    proud:`<path d="M-56 92 q16 -16 32 0 M24 92 q16 -16 32 0" fill="none"/>`,
+    joy:`<path d="M-58 96 l16 -18 l16 18 M26 96 l16 -18 l16 18" fill="none"/>`,
+    tired:`<path d="M-58 90 h32 M26 90 h32" /><path d="M-56 104 q14 8 28 0 M28 104 q14 8 28 0" stroke="#8a6db0" stroke-width="5" fill="none"/><circle cx="-42" cy="95" r="5" fill="${K}"/><circle cx="42" cy="95" r="5" fill="${K}"/>`,
+    shock:`<circle cx="-40" cy="88" r="24" fill="#fff"/><circle cx="40" cy="88" r="24" fill="#fff"/><circle cx="-40" cy="90" r="6" fill="${K}"/><circle cx="40" cy="90" r="6" fill="${K}"/>`,
+    dizzy:`<path d="M-40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0 M40 88 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a12 12 0 1 1 24 0 a16 16 0 1 1 -32 0" fill="none" stroke-width="4"/>`,
+    awk:`<circle cx="-40" cy="88" r="9" fill="${K}"/><circle cx="40" cy="88" r="9" fill="${K}"/><path d="M-64 70 l32 -14 M64 70 l-32 -14" fill="none"/>`,
+  };
+  g+=E[o.ex];
+  // má hồng
+  g+=`<ellipse cx="-66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/><ellipse cx="66" cy="122" rx="16" ry="9" fill="#f4a08a" stroke="none"/>`;
+  // miệng
+  const M={
+    smile:`<path d="M-30 136 Q0 162 30 136" fill="#fff"/>`,
+    proud:`<path d="M-36 132 Q0 176 36 132 Z" fill="#c43c3c"/>`,
+    joy:`<path d="M-42 128 Q0 196 42 128 Z" fill="#c43c3c"/>`,
+    tired:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
+    shock:`<ellipse cx="0" cy="148" rx="18" ry="24" fill="#c43c3c"/>`,
+    dizzy:`<path d="M-24 146 q12 -10 24 0 q12 10 24 0" fill="none"/>`,
+    awk:`<path d="M-36 140 h72" /><path d="M-36 140 q-6 -6 -4 -12 M36 140 q6 -6 4 -12" fill="none"/>`,
+  };
+  g+=M[o.ex];
+  if(o.sweat) g+=`<path d="M96 20 q16 24 0 34 q-16 -10 0 -34 Z" fill="#8fd3ff"/>`;
+  // tay + điện thoại
+  if(o.arms==='phone'){
+    g+=`<path d="M100 250 Q170 240 150 150" fill="none" stroke="${K}" stroke-width="30"/><path d="M100 250 Q170 240 150 150" fill="none" stroke="${o.mom?'#f59ab5':'#fff'}" stroke-width="18"/>`;
+    g+=`<rect x="122" y="70" width="56" height="96" rx="10" fill="#1B2D6B"/><rect x="130" y="80" width="40" height="70" rx="4" fill="#8fd3ff" stroke-width="3"/>`;
+    g+=`<circle cx="150" cy="168" r="18" fill="${SK}"/>`;
+  } else if(o.arms==='up'){
+    g+=`<path d="M-110 240 L-170 90" stroke="${K}" stroke-width="30"/><path d="M-110 240 L-170 90" stroke="#fff" stroke-width="18"/><circle cx="-172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<path d="M110 240 L170 90" stroke="${K}" stroke-width="30"/><path d="M110 240 L170 90" stroke="#fff" stroke-width="18"/><circle cx="172" cy="80" r="20" fill="${SK}"/>`;
+    g+=`<rect x="150" y="2" width="44" height="74" rx="8" fill="#1B2D6B" transform="rotate(14 172 40)"/>`;
+  } else if(o.arms==='head'){
+    g+=`<path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="${K}" stroke-width="30"/><path d="M-110 250 Q-190 170 -96 40" fill="none" stroke="#fff" stroke-width="18"/><circle cx="-92" cy="34" r="22" fill="${SK}"/>`;
+  }
+  return g+'</g>';
+}
+function sun(x,y){return `<g stroke="${K}" stroke-width="5"><circle cx="${x}" cy="${y}" r="60" fill="#ffd23f"/>${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return `<line x1="${x+Math.cos(a)*78}" y1="${y+Math.sin(a)*78}" x2="${x+Math.cos(a)*104}" y2="${y+Math.sin(a)*104}"/>`}).join('')}</g>`}
+function moon(x,y){return `<path d="M${x} ${y-50} a50 50 0 1 0 40 80 a40 40 0 1 1 -40 -80 Z" fill="#ffe9a8" stroke="${K}" stroke-width="5"/>`+[[x-160,y+10],[x+90,y-30],[x-60,y+90]].map(p=>`<text x="${p[0]}" y="${p[1]}" font-size="30" fill="#fff">✦</text>`).join('')}
+function building(){return `<g stroke="${K}" stroke-width="5"><rect x="330" y="60" width="140" height="330" fill="#c9d6ee"/>${[...Array(8)].map((_,i)=>`<rect x="${352+(i%2)*56}" y="${84+Math.floor(i/2)*70}" width="36" height="40" fill="#fff"/>`).join('')}</g>`}
+function lines(){return [...Array(16)].map((_,i)=>{const a=i*Math.PI/8;return `<line x1="${255+Math.cos(a)*200}" y1="${300+Math.sin(a)*200}" x2="${255+Math.cos(a)*420}" y2="${300+Math.sin(a)*420}" stroke="#111" stroke-width="4" opacity=".25"/>`}).join('')}
+function panel(bg,svg,cap,bubbles){
+  let h=`<div class="pn" style="background:${bg}"><svg viewBox="0 0 510 560" preserveAspectRatio="xMidYMax slice">${svg}</svg>`;
+  if(cap) h+=`<div class="cap">${cap}</div>`;
+  for(const b of bubbles) h+=`<div class="bb ${b.ph?'ph':''}" style="${b.st}">${b.who?`<small>${b.who}</small>`:''}${b.t}</div>`;
+  return h+'</div>';
+}
+function page(id,ep,title,ps){
+  return `<div class="pg" id="${id}"><div class="tt"><span class="ep">${ep}</span><b>${title}</b></div><div class="gr">${ps.join('')}</div><div class="ft"><span>Tuyển Sale BĐS Đà Nẵng · #ĐiLàmVui</span><img src="../logo/logo-B-t.png"></div></div>`;
+}
+function flyer(x,y,r){return `<g transform="translate(${x},${y}) rotate(${r})" stroke="#111" stroke-width="4"><rect x="-30" y="-40" width="60" height="80" fill="#fff"/><rect x="-22" y="-30" width="44" height="26" fill="#f47c20"/><line x1="-20" y1="8" x2="20" y2="8"/><line x1="-20" y1="20" x2="12" y2="20"/></g>`}
+function clock(x,y,h,m){const ha=(h%12+m/60)*30-90,ma=m*6-90,r=Math.PI/180;return `<g stroke="#111" stroke-width="5"><circle cx="${x}" cy="${y}" r="58" fill="#fff"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ha*r)*30}" y2="${y+Math.sin(ha*r)*30}" stroke-width="7"/><line x1="${x}" y1="${y}" x2="${x+Math.cos(ma*r)*44}" y2="${y+Math.sin(ma*r)*44}"/><circle cx="${x}" cy="${y}" r="5" fill="#111"/></g>`}
+function book(x,y,n){let g='';for(let i=0;i<n;i++)g+=`<rect x="${x-70}" y="${y-i*26}" width="140" height="24" rx="4" fill="${['#f47c20','#1B2D6B','#ffe14d','#8fd3ff'][i%4]}" stroke="#111" stroke-width="4"/>`;return g+`<text x="${x}" y="${y-n*26-10}" font-size="26" font-weight="900" text-anchor="middle" font-family="Be Vietnam Pro">BẢNG GIÁ</text>`}
+function cake(x,y,lit){return `<g stroke="#111" stroke-width="5"><rect x="${x-80}" y="${y}" width="160" height="70" rx="10" fill="#f59ab5"/><path d="M${x-80} ${y+22} q20 16 40 0 q20 16 40 0 q20 16 40 0 q20 16 40 0" fill="none" stroke="#fff" stroke-width="6"/>${[-40,0,40].map(d=>`<rect x="${x+d-5}" y="${y-36}" width="10" height="36" fill="#8fd3ff" stroke-width="3"/>`+(lit?`<path d="M${x+d} ${y-58} q10 12 0 20 q-10 -8 0 -20 Z" fill="#ffd23f" stroke-width="3"/>`:'')).join('')}</g>`}
+function cal(x,y,d){return `<g stroke="#111" stroke-width="5"><rect x="${x-55}" y="${y-50}" width="110" height="110" rx="10" fill="#fff"/><rect x="${x-55}" y="${y-50}" width="110" height="32" rx="10" fill="#e8463c"/><text x="${x}" y="${y+40}" font-size="56" font-weight="900" text-anchor="middle" stroke="none" font-family="Be Vietnam Pro">${d}</text></g>`}
+
+const E=(e,x,y,s)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle">${e}</text>`;
+const h=(x,o,s)=>hero(x,300,s||0.75,o||{});
+const R='top:56px;right:12px;width:290px',L='top:56px;left:12px;width:290px',T='top:56px;left:50%;transform:translateX(-50%);width:450px',B='bottom:24px;left:50%;transform:translateX(-50%);width:460px';
+let H='';
+H+=page('j01','ĐI LÀM VUI','Gọi khách buổi sáng',[
+ panel('#dff1ff',h(120,{ex:'awk',sweat:true}),'6h00',[{ph:1,who:'Soạn lần thứ 5…',t:'Dạ anh ơi, em là sale dự án ạ…',st:R}]),
+ panel('#e9f7e1',h(120,{ex:'smile'}),'6h01',[{ph:1,who:'Anh khách',t:'Ai vậy em?',st:R},{t:'Dạ em bên bất động sản ạ ✨',st:'top:230px;right:12px;width:270px'}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{ph:1,who:'Anh khách',t:'Ủa trùng hợp vậy, anh cũng bên bất động sản nè em 🙂',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{ph:1,who:'Anh khách',t:'Em quan tâm căn nào để anh gửi bảng giá? 😊',st:T}]),
+]);
+H+=page('j02','ĐI LÀM VUI','"Để anh hỏi vợ đã"',[
+ panel('#dff1ff',h(130,{ex:'smile'},0.7)+E('👨',380,470,190),'',[{who:'Anh khách',t:'Nhà đẹp đó, để anh hỏi vợ đã',st:R}]),
+ panel('#ffe3ef',E('👩',255,480,240),'',[{who:'Chị vợ (đứng ngay bên cạnh)',t:'Để em hỏi mẹ đã',st:T}]),
+ panel('#fff0dc',E('👵',255,480,240),'',[{who:'Mẹ',t:'Để mẹ hỏi thầy đã',st:T}]),
+ panel('#f1e6ff',E('🧙',360,470,200)+E('🔮',470,520,80)+h(110,{ex:'shock'},0.6),'',[{who:'Thầy',t:'Để thầy hỏi giá đã… thầy cũng đang tính mua 🔮',st:T}]),
+]);
+H+=page('j03','ĐI LÀM VUI','Phỏng vấn sale mới',[
+ panel('#e8ecf7',E('🧑‍💼',255,480,240),'Phòng phỏng vấn',[{who:'Sếp',t:'Em có chịu được áp lực không?',st:'top:70px;left:50%;transform:translateX(-50%);width:450px'}]),
+ panel('#e9f7e1',h(255,{ex:'proud'}),'',[{t:'Dạ em đang làm admin nhóm Zalo đại gia đình 47 người 😌',st:T}]),
+ panel('#ffd9d9',lines()+E('🧑‍💼',255,480,240),'',[{who:'Sếp',t:'…47 người?!',st:T}]),
+ panel('#fff4c2',h(255,{ex:'joy',arms:'up'}),'',[{who:'Sếp',t:'Mai đi làm luôn em 🤝',st:T}]),
+]);
+H+=page('j04','ĐI LÀM VUI','Gửi định vị cho khách',[
+ panel('#dff1ff',h(120,{ex:'smile'}),'',[{t:'Em gửi anh định vị dự án ạ 📍',st:R}]),
+ panel('#e9f7e1',building()+h(150,{ex:'proud'},0.7),'2 tiếng sau',[{ph:1,who:'Anh khách',t:'Anh tới rồi nè, em đâu?',st:'top:56px;right:12px;width:250px'},{t:'Em đứng ở cổng nè anh!',st:'bottom:24px;right:12px;width:250px'}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{ph:1,who:'Anh khách gửi ảnh 📷',t:'…dự án bên kia đường, của công ty khác',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{ph:1,who:'Anh khách',t:'Mà em bên đó tư vấn hay quá, anh cọc luôn rồi 🙂',st:T}]),
+]);
+H+=page('j05','ĐI LÀM VUI','Mẹ muốn mua nhà',[
+ panel('#ffe3ef',h(255,{mom:true,ex:'smile',phone:false}),'',[{who:'Mẹ',t:'Con làm sale thì bán cho mẹ 1 căn đi',st:T}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{t:'Dạ mẹ muốn căn mấy phòng ạ?! ✨',st:T}]),
+ panel('#ffe3ef',h(255,{mom:true,ex:'smile',phone:false}),'',[{who:'Mẹ',t:'Mẹ không mua.',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{who:'Mẹ',t:'Mẹ hỏi giá để kể cho bà hàng xóm nghe 🙂',st:T}]),
+]);
+H+=page('j06','ĐI LÀM VUI','Khách nhắn lúc 23h',[
+ panel('#e8ecf7',moon(420,110)+h(150,{ex:'tired'}),'23h00',[{ph:1,who:'Anh khách',t:'Em ngủ chưa?',st:'top:200px;right:12px;width:230px'}]),
+ panel('#ffd9d9',lines()+h(255,{ex:'shock'}),'',[{t:'Dạ chưa anh!! 💻',st:T}]),
+ panel('#e9f7e1',book(400,470,5)+h(150,{ex:'proud'},0.7),'',[{t:'Anh cần căn nào em gửi bảng giá liền ạ!',st:R}]),
+ panel('#e8ecf7',moon(420,110)+h(255,{ex:'awk',sweat:true}),'',[{ph:1,who:'Anh khách',t:'Ngủ sớm đi em, anh nhắn nhầm người 🙂',st:'top:190px;left:50%;transform:translateX(-50%);width:450px'}]),
+]);
+H+=page('j07','ĐI LÀM VUI','Năm nay gặp quý nhân',[
+ panel('#f1e6ff',E('🧙',360,470,200)+E('🔮',470,520,80)+h(110,{ex:'joy',arms:'up'},0.6),'',[{who:'Thầy bói',t:'Năm nay con gặp quý nhân ✨',st:T}]),
+ panel('#e9f7e1',building()+h(150,{ex:'proud'},0.7),'Hôm sau',[{t:'Quý nhân của em tới rồi!',st:'top:56px;right:12px;width:250px'}]),
+ panel('#ffd9d9',lines()+E('🧙',380,480,200)+h(120,{ex:'shock'},0.65),'',[{t:'Ơ… thầy?!',st:L}]),
+ panel('#f1e6ff',E('🧙',380,480,200)+h(120,{ex:'awk',sweat:true},0.65),'',[{who:'Thầy',t:'Thầy xem cho con rồi, giờ con bớt cho thầy 10% nhé 🙂',st:T}]),
+]);
+H+=page('j08','ĐI LÀM VUI','Khách xem 9 căn',[
+ panel('#dff1ff',building()+h(150,{ex:'proud'},0.7),'Căn số 1',[{who:'Anh khách',t:'Xem tiếp căn khác em',st:'top:56px;right:12px;width:250px'}]),
+ panel('#ffe9c9',sun(430,100)+h(130,{ex:'tired',sweat:true,arms:'head'},0.7),'Căn số 9',[{t:'15.000 bước rồi ạ 🥵 Anh chốt căn nào ạ?',st:'top:200px;right:12px;width:260px'}]),
+ panel('#e9f7e1',h(255,{ex:'joy',arms:'up'}),'',[{who:'Anh khách',t:'Căn số 1 em!',st:T}]),
+ panel('#fff4c2',h(255,{ex:'awk',sweat:true}),'',[{who:'Anh khách',t:'Mà mai anh dẫn vợ đi xem lại từ đầu nhé 🙂',st:T}]),
+]);
+document.getElementById('out').innerHTML=H;
+</script></body></html>
