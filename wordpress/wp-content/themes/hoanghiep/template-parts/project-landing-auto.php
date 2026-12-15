@@ -83,7 +83,7 @@ $floors    = array_values( array_diff( $floors, $amen_plan ) );
 $amen_img  = hh_ids( 'hh_p_amenities_img' );
 $master    = hh_ids( 'hh_p_masterplan_img' );
 $layouts   = hh_ids( 'hh_p_unit_layouts' );
-$progress  = hh_ids( 'hh_p_progress_gallery' );
+$progress  = array_reverse( hh_ids( 'hh_p_progress_gallery' ) ); // Ảnh tiến độ mới nhất (thêm sau) lên đầu.
 // Lưới ảnh luôn đủ hàng (không để 1 ảnh lẻ một hàng): cắt về bội số của số cột khi nhiều hơn 1 hàng.
 $full_rows = static fn( $ids, $cols, $max ) => array_slice( $ids, 0, count( $ids ) <= $cols ? count( $ids ) : min( $max, count( $ids ) - count( $ids ) % $cols ) );
 $loc_img   = hh_ids( 'hh_p_location_img' );
