@@ -2736,7 +2736,7 @@ HTML
 	/* ---------------- 15/12 08:15 – Mở rộng đường ven biển Đà Nẵng – Hội An lên tối thiểu 6 làn (NN&MT 14/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'mo-rong-duong-ven-bien-da-nang-hoi-an',
-		'rev'            => 2, // 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
+		'rev'            => 3, // 15/12: hình navy, nét mảnh, đoạn Quảng Nam cũ ghi ĐT603B. Trước: 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
 		'title'          => 'Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui',
 		'excerpt'        => 'Tuyến ven biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An dự kiến mở rộng lên tối thiểu 6 làn xe, dài hơn 28 km, tổng mức đầu tư dự kiến 2.885 tỷ đồng, thực hiện giai đoạn 2027 – 2030, có hầm chui tại nút giao. Hiệp tóm tắt phương án từng đoạn và tác động tới căn hộ ven biển.',
 		'keyword'        => 'mở rộng đường ven biển Đà Nẵng Hội An',
@@ -2764,7 +2764,7 @@ HTML
 <tr><td>Công trình kèm theo</td><td>Hầm chui tại nút giao; hầm chui hoặc cầu vượt cho người đi bộ ra biển</td></tr>
 </tbody>
 </table>
-<!--hh-img:img/da-nang/so-do-mo-rong-duong-ven-bien-da-nang-hoi-an.jpg|Sơ đồ tuyến mở rộng đường ven biển Đà Nẵng Hội An từ Lê Văn Lương đến Trương Minh Hùng, vị trí hầm chui Hồ Xuân Hương (Hoàng Hiệp vẽ trên nền OpenStreetMap)-->
+<!--hh-img:img/da-nang/so-do-mo-rong-duong-ven-bien-da-nang-hoi-an-navy.jpg|Sơ đồ tuyến mở rộng đường ven biển Đà Nẵng Hội An từ Lê Văn Lương đến Trương Minh Hùng, vị trí hầm chui Hồ Xuân Hương (Hoàng Hiệp vẽ trên nền OpenStreetMap)-->
 <h2>Phương án mở rộng đường ven biển Đà Nẵng Hội An theo từng đoạn</h2>
 <p>Phương án mở rộng đường ven biển Đà Nẵng Hội An chia tuyến thành nhiều đoạn, mỗi đoạn có cách làm khác nhau tùy hiện trạng:</p>
 <ul>
@@ -2773,7 +2773,7 @@ HTML
 <li><strong>Đoạn Hồ Xuân Hương – Dũng Sỹ Điện Ngọc:</strong> chủ yếu xén vỉa hè để thêm làn xe.</li>
 <li><strong>Đoạn Dũng Sỹ Điện Ngọc – Trương Minh Hùng:</strong> mở rộng lề mỗi bên thêm 3 m để làm làn xe thô sơ, xe máy.</li>
 </ul>
-<!--hh-img:img/da-nang/mat-cat-ham-chui-duong-ven-bien-da-nang-hoi-an.jpg|Mặt cắt hiện trạng và cải tạo đoạn Lê Văn Lương – Đông Kinh Nghĩa Thục, sơ đồ hầm chui Hồ Xuân Hương khi mở rộng đường ven biển Đà Nẵng Hội An (Hoàng Hiệp vẽ lại)-->
+<!--hh-img:img/da-nang/mat-cat-ham-chui-duong-ven-bien-da-nang-hoi-an-navy.jpg|Mặt cắt hiện trạng và cải tạo đoạn Lê Văn Lương – Đông Kinh Nghĩa Thục, sơ đồ hầm chui Hồ Xuân Hương khi mở rộng đường ven biển Đà Nẵng Hội An (Hoàng Hiệp vẽ lại)-->
 <h2>Hầm chui nút giao Võ Nguyên Giáp – Hồ Xuân Hương</h2>
 <p>Điểm nhấn của dự án mở rộng đường ven biển Đà Nẵng Hội An là hầm chui. Theo phối cảnh 3D được báo chí đăng tải, nút Võ Nguyên Giáp – Hồ Xuân Hương (gần Pullman Danang Beach Resort) dự kiến có hầm chui thẳng hướng Bắc – Nam, cửa hầm dạng vòm không trụ giữa, ram dốc hở hai đầu; phía trên đỉnh hầm là nút giao bằng, hai bên có đường gom 2 làn xe. Đây là phối cảnh minh họa, thiết kế chính thức sẽ được xác định khi lập dự án.</p>
 <!--hh-img:img/da-nang/bai-bien-my-khe-thap-can-ho-ven-bien-thuc-te.jpg|Bãi biển Mỹ Khê và dãy căn hộ ven biển – khu vực hưởng lợi khi mở rộng đường ven biển Đà Nẵng Hội An (ảnh thực tế)-->
