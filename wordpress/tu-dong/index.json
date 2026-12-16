@@ -2212,6 +2212,12 @@
             "title": "Khách Singapore thuê Sun Saphia Residence: Vietnam Airlines bay thẳng Đà Nẵng – Singapore mỗi ngày từ 17/11/2026",
             "publish": "2099-01-01 16:00",
             "file": "bai/khach-singapore-thue-sun-saphia-residence.txt"
+        },
+        {
+            "slug": "cat-noc-nha-do-xe-times-square",
+            "title": "Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square: 10.748 m² sàn, 348 chỗ ô tô tự động bên biển Mỹ Khê",
+            "publish": "2099-01-01 02:00",
+            "file": "bai/cat-noc-nha-do-xe-times-square.txt"
         }
     ]
 }

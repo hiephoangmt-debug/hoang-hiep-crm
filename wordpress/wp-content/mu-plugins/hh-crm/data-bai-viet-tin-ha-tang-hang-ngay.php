@@ -2979,5 +2979,77 @@ HTML
 		),
 	);
 
+
+	/* ---------------- NHÁP 16/12 – Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square (FUTA Land 16/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'cat-noc-nha-do-xe-times-square',
+		'title'          => 'Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square: 10.748 m² sàn, 348 chỗ ô tô tự động bên biển Mỹ Khê',
+		'excerpt'        => 'Sáng 16/12/2026, nhà đỗ xe thông minh (tháp CT6) thuộc Đà Nẵng Times Square – FUTA Residence cất nóc: hơn 10.748 m² sàn, 2 hầm, 7 tầng nổi, 348 chỗ ô tô cơ khí tự động và 667 chỗ xe máy, xe đạp.',
+		'keyword'        => 'cất nóc nhà đỗ xe Times Square',
+		'keywords_extra' => array( 'nhà đỗ xe thông minh Đà Nẵng', 'Đà Nẵng Times Square', 'FUTA Residence', 'giao thông tĩnh ven biển Mỹ Khê' ),
+		'project'        => 'times-square-da-nang',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Sơn Trà', 'Căn hộ ven biển', 'Tiến độ dự án' ),
+		'image'          => 'plugin:img/times-square/times-square-san-mai-nha-do-xe-cau-thap-12-2026.jpg',
+		'image_alt'      => 'Cất nóc nhà đỗ xe Times Square: sàn mái tháp CT6, cẩu tháp và các tòa căn hộ phía sau',
+		'content'        => <<<HTML
+<p><strong>Cất nóc nhà đỗ xe Times Square</strong> diễn ra sáng 16/12/2026: nhà đỗ xe thông minh cao tầng tháp CT6 thuộc quần thể Đà Nẵng Times Square – FUTA Residence trên đường Võ Nguyên Giáp, mặt biển Mỹ Khê, chính thức đổ bê tông sàn mái. Công trình có hơn 10.748 m² sàn xây dựng, 348 chỗ đỗ ô tô cơ khí tự động và 667 chỗ xe máy, xe đạp.</p>
+<p>Việc cất nóc nhà đỗ xe Times Square hoàn thiện thêm một hạng mục tiện ích quan trọng của tổ hợp, nơi hai tòa căn hộ CT3 và CT7 đã nghiệm thu và bàn giao từ tháng 5/2026 (theo <a href="https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>). Thông tin dự án xem tại trang <a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a>.</p>
+<!--hh-featured-->
+<h2>Quy mô nhà đỗ xe thông minh Đà Nẵng Times Square</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Theo thông tin chủ đầu tư công bố 16/12/2026</th></tr></thead>
+<tbody>
+<tr><td>Công trình</td><td>Nhà để xe cao tầng tháp CT6 – quần thể Đà Nẵng Times Square</td></tr>
+<tr><td>Tổng diện tích sàn xây dựng</td><td>Hơn 10.748 m²</td></tr>
+<tr><td>Số tầng</td><td>2 tầng hầm, 7 tầng nổi, tầng lửng và tầng tum</td></tr>
+<tr><td>Chỗ đỗ ô tô</td><td>348 chỗ, hệ thống cơ khí tự động (pallet)</td></tr>
+<tr><td>Chỗ đỗ xe máy, xe đạp</td><td>667 chỗ</td></tr>
+<tr><td>Đơn vị phát triển</td><td>FUTA Land (chủ đầu tư Kim Long Nam, Tập đoàn Phương Trang)</td></tr>
+<tr><td>Thi công / tư vấn giám sát</td><td>VietNguyenCons (VNC) / Atelier Management &amp; Design</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/times-square/times-square-le-cat-noc-nha-do-xe-ct6-12-2026.jpg|Lễ cất nóc nhà đỗ xe Times Square (tháp CT6) sáng 16/12/2026, phía sau là các tòa căn hộ FUTA Residence (ảnh thực tế)-->
+<h2>Lễ cất nóc nhà đỗ xe Times Square sáng 16/12</h2>
+<p>Lễ cất nóc nhà đỗ xe Times Square được tổ chức ngay trên sàn mái tháp CT6, với sự tham gia của chủ đầu tư, đơn vị phát triển, nhà thầu thi công và tư vấn giám sát. Trên ảnh thực tế, sàn mái đã đổ bê tông, hệ giàn giáo và cẩu tháp vẫn đang hoạt động để hoàn thiện các tầng trên cùng.</p>
+<!--hh-img:img/times-square/times-square-do-be-tong-cat-noc-12-2026.jpg|Đại diện các đơn vị đổ mẻ bê tông cất nóc nhà đỗ xe Times Square (ảnh thực tế 16/12/2026)-->
+<p>Theo chủ đầu tư, công trình (lễ cất nóc nhà đỗ xe Times Square vừa diễn ra) dùng công nghệ đỗ xe pallet tự động: xe được đưa lên các tầng bằng hệ thống cơ khí, giúp tiết kiệm diện tích so với bãi đỗ thông thường. Sau lễ cất nóc nhà đỗ xe Times Square, chủ đầu tư chưa công bố mốc hoàn thành và đưa vào vận hành, nên Hiệp chưa ghi mốc thời gian trong bài.</p>
+<h2>Cất nóc nhà đỗ xe Times Square có ý nghĩa gì với trục Võ Nguyên Giáp</h2>
+<p>Trục Võ Nguyên Giáp là tuyến du lịch đông nhất Đà Nẵng, mùa cao điểm rất khó tìm chỗ đỗ ô tô. Sau khi cất nóc nhà đỗ xe Times Square và đưa vào vận hành, một bãi đỗ hàng trăm chỗ ngay trong quần thể sẽ giúp cư dân và khách lưu trú không phải đỗ xe dưới lòng đường, đồng thời giảm áp lực giao thông tĩnh cho khu vực. Bức tranh chung về các dự án trên trục này Hiệp đã tổng hợp trong bài <a href="/can-ho-ven-bien-vo-nguyen-giap/">căn hộ ven biển Võ Nguyên Giáp</a>.</p>
+<p>Đây cũng là khu vực sắp có thêm hạ tầng lớn: thành phố đang chuẩn bị <a href="/mo-rong-duong-ven-bien-da-nang-hoi-an/">mở rộng đường ven biển Đà Nẵng – Hội An</a> lên tối thiểu 6 làn xe.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p><b>Chỗ đỗ ô tô là điểm cộng thực tế.</b> Với căn hộ mặt biển, người mua thường hỏi ngay "có chỗ đỗ ô tô không". Việc cất nóc nhà đỗ xe Times Square cho thấy hạng mục tiện ích đang được triển khai tiếp sau khi hai tòa căn hộ đã bàn giao.</p>
+<p><b>Nên hỏi rõ cơ chế sử dụng.</b> Người mua hoặc thuê căn hộ nên hỏi chủ đầu tư về cách phân bổ chỗ đỗ, phí gửi xe và thời điểm vận hành trước khi tính vào giá trị căn hộ.</p>
+<p><b>Lợi thế cho khai thác cho thuê.</b> Khách gia đình tự lái và khách công tác thường chọn nơi có chỗ đỗ xe thuận tiện; đây là điểm Times Square có thể dùng khi cạnh tranh với các dự án lân cận trên trục biển.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a> – dự án trực tiếp có nhà đỗ xe vừa cất nóc.</li>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ cùng trục biển Võ Nguyên Giáp, chịu chung bài toán giao thông tĩnh mùa du lịch.</li>
+</ul>
+<p class="src">Nguồn: thông tin chủ đầu tư công bố tại lễ cất nóc ngày 16/12/2026 (ảnh thực tế lễ cất nóc); Tuổi Trẻ 14/5/2026 về việc FUTA Residence nghiệm thu, bàn giao căn hộ.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Cất nóc nhà đỗ xe Times Square: 348 chỗ ô tô tự động',
+			'desc'      => 'Cất nóc nhà đỗ xe Times Square (Đà Nẵng) sáng 16/12/2026: hơn 10.748 m² sàn, 348 chỗ ô tô tự động bên biển Mỹ Khê. Xem quy mô và tác động tới căn hộ.',
+			'points'    => array(
+				'Cất nóc nhà đỗ xe Times Square (tháp CT6) sáng 16/12/2026',
+				'Hơn 10.748 m² sàn; 2 hầm, 7 tầng nổi, tầng lửng, tầng tum',
+				'348 chỗ ô tô cơ khí tự động, 667 chỗ xe máy và xe đạp',
+				'Chủ đầu tư chưa công bố mốc vận hành',
+			),
+			'faq'       => array(
+				array( 'Nhà đỗ xe Times Square cất nóc khi nào?', 'Sáng 16/12/2026, theo thông tin chủ đầu tư công bố tại lễ cất nóc tháp CT6.' ),
+				array( 'Nhà đỗ xe có bao nhiêu chỗ?', '348 chỗ đỗ ô tô cơ khí tự động và 667 chỗ đỗ xe máy, xe đạp.' ),
+				array( 'Quy mô công trình ra sao?', 'Hơn 10.748 m² sàn xây dựng, gồm 2 tầng hầm, 7 tầng nổi, tầng lửng và tầng tum.' ),
+				array( 'Khi nào nhà đỗ xe đi vào vận hành?', 'Chủ đầu tư chưa công bố mốc vận hành. Hiệp sẽ cập nhật khi có thông tin chính thức.' ),
+			),
+		),
+		'sources'        => array(
+			'https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm',
+		),
+	);
+
 	return $posts;
 }
