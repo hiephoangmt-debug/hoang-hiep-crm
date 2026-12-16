@@ -24,12 +24,19 @@ def main():
     lienhe = "Zalo · WhatsApp 0909 669 325"
     if "--lienhe" in a:  # e.g. bài bất động sản: "Zalo Hoàng Hiệp · 0904 567 009"
         i = a.index("--lienhe"); lienhe = a[i + 1]; del a[i:i + 2]
+    anh = credit_rieng = None
+    if "--anh" in a:  # ảnh nền khác (ảnh trong bài) khi ảnh bìa tối/khó đọc
+        i = a.index("--anh"); anh = a[i + 1]; del a[i:i + 2]
+    if "--credit" in a:
+        i = a.index("--credit"); credit_rieng = a[i + 1]; del a[i:i + 2]
     pid, tieude, cau, dong = a[0], a[1], a[2], a[3]
     p = get(f"{WP}/wp/v2/posts/{pid}?_fields=id,slug,featured_media")
     if not p.get("featured_media"):
         sys.exit("Bài chưa có ảnh bìa")
     m = get(f"{WP}/wp/v2/media/{p['featured_media']}?_fields=source_url,caption")
     credit = re.sub("<[^>]+>", "", html.unescape(m["caption"]["rendered"])).strip() or "Unsplash"
+    if anh:
+        m["source_url"] = anh; credit = credit_rieng or credit
     d = tempfile.mkdtemp()
     bg = os.path.join(d, "bg.jpg")
     urllib.request.urlretrieve(m["source_url"], bg)
