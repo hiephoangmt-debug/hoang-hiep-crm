@@ -2899,5 +2899,84 @@ HTML
 		),
 	);
 
+
+	/* ---------------- NHÁP 16/12 – Chủ trương đầu tư trường THPT Hòa Xuân (QĐ UBND TP 14/12/2026) ---------------- */
+	$posts[] = array(
+		'slug'           => 'truong-thpt-hoa-xuan',
+		'title'          => 'Trường THPT Hòa Xuân: Đà Nẵng duyệt chủ trương đầu tư 190,74 tỷ, quy mô 50 lớp, 2.250 học sinh',
+		'excerpt'        => 'Ngày 14/12/2026, UBND TP Đà Nẵng ban hành quyết định chủ trương đầu tư trường THPT tại phường Hòa Xuân: 30 phòng học, 50 lớp, 2.250 học sinh, khu đất 34.000 m², tổng mức đầu tư khoảng 190,74 tỷ đồng.',
+		'keyword'        => 'trường THPT Hòa Xuân',
+		'keywords_extra' => array( 'trường cấp 3 Hòa Xuân', 'chủ trương đầu tư trường THPT Đà Nẵng', 'trường học Cẩm Lệ', 'bất động sản Hòa Xuân' ),
+		'project'        => 'sun-neo-city',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
+		'image'          => 'plugin:img/da-nang/mat-bang-truong-thpt-hoa-xuan.jpg',
+		'image_alt'      => 'Mặt bằng trường THPT Hòa Xuân: khối học 4 tầng, thư viện – hội trường, sân bóng, đường chạy, hồ bơi',
+		'content'        => <<<HTML
+<p><strong>Trường THPT Hòa Xuân</strong> đã có quyết định chủ trương đầu tư: ngày 14/12/2026, UBND TP Đà Nẵng ban hành quyết định chủ trương đầu tư xây mới một trường trung học phổ thông tại phường Hòa Xuân. Trường có 30 phòng học chung, đáp ứng 50 lớp với khoảng 2.250 học sinh, trên khu đất 34.000 m², tổng mức đầu tư khoảng 190,74 tỷ đồng.</p>
+<p>Đây là tin đáng chú ý với các gia đình đang ở hoặc định mua nhà ở Hòa Xuân, khu đô thị phía Nam đã đông dân nhưng chưa có trường cấp 3 tương xứng. Trước đó, Hiệp đã tổng hợp tình hình <a href="/truong-tieu-hoc-cong-lap-hoa-xuan/">trường tiểu học công lập Hòa Xuân</a>; bài này nói về bậc THPT.</p>
+<!--hh-featured-->
+<h2>Quy mô trường THPT Hòa Xuân theo quyết định chủ trương đầu tư</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Theo quyết định ngày 14/12/2026</th></tr></thead>
+<tbody>
+<tr><td>Loại công trình</td><td>Trường THPT xây mới tại phường Hòa Xuân</td></tr>
+<tr><td>Phòng học</td><td>30 phòng học chung</td></tr>
+<tr><td>Quy mô khai thác</td><td>50 lớp, khoảng 2.250 học sinh</td></tr>
+<tr><td>Diện tích khu đất</td><td>34.000 m²</td></tr>
+<tr><td>Tổng mức đầu tư</td><td>Khoảng 190,74 tỷ đồng</td></tr>
+</tbody>
+</table>
+<p>Lưu ý: đây mới là bước <strong>chủ trương đầu tư</strong>. Các bước tiếp theo thường là lập, phê duyệt dự án và thiết kế, chọn nhà thầu rồi mới khởi công. Quyết định chưa nêu mốc khởi công và hoàn thành, nên Hiệp chưa đưa mốc thời gian vào bài.</p>
+<h2>Các hạng mục chính của trường THPT Hòa Xuân</h2>
+<ul>
+<li>Khối phòng học lý thuyết, khối hiệu bộ và khối học bộ môn, cao 4 tầng.</li>
+<li>Khối thư viện và hội trường, cao 2 tầng.</li>
+<li>Nhà đa năng.</li>
+<li>Sân bóng đá và đường chạy.</li>
+<li>Nhà xe cho giáo viên, học sinh, cùng các hạng mục phụ trợ và hạ tầng kỹ thuật.</li>
+</ul>
+<!--hh-img:img/da-nang/mat-bang-truong-thpt-hoa-xuan.jpg|Mặt bằng trường THPT Hòa Xuân: khu học bên phải, sân bóng – đường chạy, nhà đa năng và hồ bơi bên trái (bản vẽ phương án)-->
+<p>Trên bản vẽ mặt bằng phương án, khu học chính gồm các khối nhà xếp quanh sân trường, cổng chính quay ra trục đường Mai Chí Thọ; phần thể thao gồm sân bóng có đường chạy bao quanh, nhà đa năng và hồ bơi bố trí ở lô đất bên kia đường. Bản vẽ là phương án tham khảo, có thể còn điều chỉnh ở bước lập dự án.</p>
+<h2>Vì sao cần trường THPT Hòa Xuân</h2>
+<p>Hòa Xuân là một trong những khu đô thị mới phát triển nhanh nhất phía Nam Đà Nẵng: các khu dân cư, khu đô thị sinh thái và các tòa căn hộ ven sông Cẩm Lệ đã và đang đón cư dân. Tình trạng học sinh phải học trái tuyến vì thiếu trường lớp ở khu vực mới đã được báo chí phản ánh, ví dụ bài của <a href="https://tuoitre.vn/thieu-truong-lop-da-nang-tinh-xay-them-truong-cai-tao-tru-so-doi-du-20260514230604856.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> về kế hoạch xây thêm trường của thành phố.</p>
+<p>Trường THPT Hòa Xuân với 50 lớp đặt ngay trong phường giúp học sinh khu vực không phải đi xa sang các phường khác, giảm áp lực cho các trường hiện hữu và hoàn thiện chuỗi trường học từ tiểu học đến THPT cho khu đô thị phía Nam.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p><b>Hạ tầng xã hội là thứ người mua ở thật hỏi đầu tiên.</b> Với gia đình có con, câu hỏi "con học trường nào, cách nhà bao xa" thường quan trọng không kém giá. Việc trường THPT Hòa Xuân có chủ trương đầu tư giúp khu vực này trọn vẹn hơn cho nhu cầu an cư lâu dài, bên cạnh trung tâm thương mại <a href="/aeon-mall-hoa-xuan/">Aeon Mall Hòa Xuân</a> đang được chuẩn bị.</p>
+<p><b>Chưa nên định giá theo "sát trường" quá sớm.</b> Từ chủ trương đến khi trường THPT Hòa Xuân đón học sinh thường mất vài năm. Người mua nên theo dõi tiến độ thực tế của trường THPT Hòa Xuân, không nên trả giá cao chỉ vì lời rao "gần trường cấp 3".</p>
+<p><b>Căn hộ cho thuê dài hạn có thêm lợi thế.</b> Gia đình trẻ, giáo viên, người làm việc quanh khu vực là nhóm thuê dài hạn ổn định; trường học mới làm khu vực hấp dẫn hơn với nhóm này.</p>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/sun-neo-city/">Sun NeO City</a> – tổ hợp căn hộ của Sun Group ở Hòa Xuân, hưởng lợi trực tiếp khi khu vực có thêm trường THPT công lập.</li>
+<li><a href="/du-an/spana-tower/">Spana Tower</a> – tòa căn hộ trong Sun NeO City, phù hợp gia đình có con đang tìm nơi ở gần trường.</li>
+<li><a href="/du-an/cora-tower/">Cora Tower</a> và <a href="/du-an/s-light-tower/">S-Light Tower</a> – các tòa cùng khu, chung tiện ích và hạ tầng xã hội Hòa Xuân.</li>
+<li><a href="/du-an/euro-village-2/">Euro Village 2</a> – khu biệt thự ven sông ở Hòa Xuân, nhóm khách gia đình quan tâm trường học gần nhà.</li>
+</ul>
+<p>Xem thêm các thay đổi hạ tầng quanh khu vực trong bài <a href="/cong-bo-quy-hoach-chung-2050-aeon-mall-hoa-xuan/">công bố Quy hoạch chung 2050 và Aeon Mall Hòa Xuân</a>.</p>
+<p class="src">Nguồn: Quyết định chủ trương đầu tư của UBND TP Đà Nẵng ngày 14/12/2026 (nội dung chính và bản vẽ mặt bằng phương án); Tuổi Trẻ 14/5/2026.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Trường THPT Hòa Xuân: 190,74 tỷ, 50 lớp, 2.250 học sinh',
+			'desc'      => 'Trường THPT Hòa Xuân (Đà Nẵng) được duyệt chủ trương đầu tư 14/12/2026: 50 lớp, 2.250 học sinh, 190,74 tỷ. Xem quy mô, hạng mục và tác động tới nhà ở.',
+			'points'    => array(
+				'Trường THPT Hòa Xuân có quyết định chủ trương đầu tư ngày 14/12/2026',
+				'30 phòng học chung, 50 lớp, khoảng 2.250 học sinh',
+				'Khu đất 34.000 m², tổng mức đầu tư khoảng 190,74 tỷ đồng',
+				'Mới là bước chủ trương, chưa có mốc khởi công',
+			),
+			'faq'       => array(
+				array( 'Trường THPT Hòa Xuân có quy mô bao nhiêu?', '30 phòng học chung, đáp ứng 50 lớp với khoảng 2.250 học sinh, trên khu đất 34.000 m².' ),
+				array( 'Tổng mức đầu tư trường THPT Hòa Xuân là bao nhiêu?', 'Khoảng 190,74 tỷ đồng theo quyết định chủ trương đầu tư ngày 14/12/2026.' ),
+				array( 'Khi nào trường THPT Hòa Xuân khởi công?', 'Quyết định mới là chủ trương đầu tư, chưa nêu mốc khởi công. Hiệp sẽ cập nhật khi có thông tin chính thức.' ),
+				array( 'Trường gồm những hạng mục nào?', 'Khối học lý thuyết, hiệu bộ, bộ môn 4 tầng; thư viện – hội trường 2 tầng; nhà đa năng; sân bóng, đường chạy; nhà xe, hạ tầng kỹ thuật.' ),
+			),
+		),
+		'sources'        => array(
+			'https://tuoitre.vn/thieu-truong-lop-da-nang-tinh-xay-them-truong-cai-tao-tru-so-doi-du-20260514230604856.htm',
+		),
+	);
+
 	return $posts;
 }
