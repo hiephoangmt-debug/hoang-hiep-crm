@@ -39,7 +39,11 @@ function hh_rm_project_overrides() {
 			'kw_old' => array( 'The Legend Đà Nẵng,The Legend City Đà Nẵng,bảng giá The Legend Đà Nẵng', 'The Legend Đà Nẵng,The Legend City Đà Nẵng,giá The Legend Đà Nẵng', 'The Legend Đà Nẵng,The Legend Sun Group,giá The Legend Đà Nẵng' ),
 			'title' => 'The Legend Đà Nẵng (Legend City): Giá bán, CSBH %s',
 		),
-		// 16/12/2026 (chờ anh Hiệp duyệt cùng data-times-square-12-2026.php): trang không có bảng giá – tiêu đề theo thực tế đã bàn giao.
+		'futa-kim-phat-c5b-lien-chieu' => array(
+			'kw'    => 'FUTA Kim Phát,C5B Liên Chiểu,FUTA Kim Phát C5B Liên Chiểu,nhà phố Hòa Khánh',
+			'title' => 'FUTA Kim Phát C5B Liên Chiểu: 171 nhà phố, shophouse',
+		),
+		// 16/12/2026 (anh Hiệp duyệt "đăng" cùng data-times-square-12-2026.php): trang không có bảng giá – tiêu đề theo thực tế đã bàn giao.
 		'times-square-da-nang' => array(
 			'kw'    => 'Times Square Đà Nẵng,FUTA Residence,căn hộ Times Square Đà Nẵng',
 			'title' => 'Times Square Đà Nẵng: 575 căn hộ biển Mỹ Khê đã bàn giao',
