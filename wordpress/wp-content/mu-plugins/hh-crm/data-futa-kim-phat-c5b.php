@@ -80,21 +80,29 @@ function hh_dataset_futa_kim_phat_c5b( $projects ) {
 	return $projects;
 }
 
-/** Link về trang FUTA Kim Phát từ 2 trang cùng chủ đầu tư (anh Hiệp duyệt "đăng" 16/12/2026). */
+/** Link về trang FUTA Kim Phát từ 2 trang cùng đơn vị phát triển FUTA Land (anh Hiệp duyệt "đăng" 16/12/2026). */
 function hh_kim_phat_backlinks_1226() {
-	if ( get_option( 'hh_kim_phat_bl_1226' ) || ! get_page_by_path( 'futa-kim-phat-c5b-lien-chieu', OBJECT, 'du-an' ) ) {
+	if ( get_option( 'hh_kim_phat_bl_1226b' ) || ! get_page_by_path( 'futa-kim-phat-c5b-lien-chieu', OBJECT, 'du-an' ) ) {
 		return;
 	}
-	$ids = array();
+	$old  = '<p>Cùng chủ đầu tư Phương Trang – FUTA Land: ';
+	$para = '<p>Cùng đơn vị phát triển FUTA Land: <a href="/du-an/futa-kim-phat-c5b-lien-chieu/">FUTA Kim Phát (C5B Liên Chiểu)</a> – 171 nhà phố, shophouse 4 tầng tại Hòa Khánh, Đà Nẵng.</p>';
+	$ids  = array();
 	foreach ( array( 'futa-kim-an-da-nang', 'times-square-da-nang' ) as $slug ) {
 		$p = get_page_by_path( $slug, OBJECT, 'du-an' );
-		if ( ! $p || false !== strpos( $p->post_content, '/du-an/futa-kim-phat-c5b-lien-chieu/' ) ) {
+		if ( ! $p ) {
 			continue;
 		}
-		wp_update_post( array( 'ID' => $p->ID, 'post_content' => $p->post_content . "\n<p>Cùng chủ đầu tư Phương Trang – FUTA Land: <a href=\"/du-an/futa-kim-phat-c5b-lien-chieu/\">FUTA Kim Phát (C5B Liên Chiểu)</a> – 171 nhà phố, shophouse 4 tầng tại Hòa Khánh, Đà Nẵng.</p>" ) );
-		$ids[] = $p->ID;
+		$c = preg_replace( '#\n?<p>Cùng chủ đầu tư Phương Trang – FUTA Land: .*?</p>#u', '', (string) $p->post_content );
+		if ( false === strpos( $c, '/du-an/futa-kim-phat-c5b-lien-chieu/' ) ) {
+			$c .= "\n" . $para;
+		}
+		if ( $c !== $p->post_content ) {
+			wp_update_post( array( 'ID' => $p->ID, 'post_content' => $c ) );
+			$ids[] = $p->ID;
+		}
 	}
-	update_option( 'hh_kim_phat_bl_1226', 1, false );
+	update_option( 'hh_kim_phat_bl_1226b', 1, false );
 	if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 		hh_cache_purge_ids( $ids, 'link về FUTA Kim Phát' );
 	}

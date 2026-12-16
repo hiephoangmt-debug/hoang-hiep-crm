@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.508 – 16/12/2026
+- Sửa câu link về FUTA Kim Phát: "Cùng đơn vị phát triển FUTA Land" (FUTA Kim An do H&A làm chủ đầu tư).
+
 ## 2.20.507 – 16/12/2026
 - Trang mới FUTA Kim Phát (C5B Liên Chiểu): 171 nhà phố, shophouse; 9 ảnh; link về từ FUTA Kim An, Times Square.
 - Times Square Đà Nẵng: cập nhật theo tài liệu chủ đầu tư (575 căn, đã bàn giao, pháp lý, bàn giao, tiện ích, hỏi đáp, 8 ảnh); bỏ giá tin rao và nguồn môi giới; tiêu đề SEO mới.
