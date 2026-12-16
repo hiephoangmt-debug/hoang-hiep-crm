@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.504 – 16/12/2026
+- Nén ảnh phối cảnh Sun Saphia (tòa tháp ban ngày) xuống dưới 300 KB, rộng tối đa 1920 px.
+- 9 bài Sun Saphia đợt 18 ở dạng nháp, chờ anh Hiệp duyệt.
+
 ## 2.20.503 – 16/12/2026
 - Thêm ảnh mặt bằng trường THPT Hòa Xuân (bài nháp chờ duyệt).
 
