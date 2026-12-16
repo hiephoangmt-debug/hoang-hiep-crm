@@ -477,3 +477,9 @@
 | 15/12/2026 | TikTok (@hiephoangmt, brand Sun) | 21:45 | VIDEO Đường ven biển 6 làn – BẢN SỬA "đọc liền mạch" dọc (469549699); bản cũ 17:30 bị sai | – |
 | 15/12/2026 | Threads (@hiephoangmt, brand Sun) | 21:50 | VIDEO Đường ven biển 6 làn – bản sửa (469564755) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
 | 15/12/2026 | YouTube Shorts (brand Sun) | 21:55 | VIDEO Đường ven biển 6 làn – bản sửa dọc, Shorts (469564509) | /mo-rong-duong-ven-bien-da-nang-hoi-an/ |
+| 16/12/2026 | Sun | 09:00 | (bài web 13/12 16:30, hết CHỜ) Sun Saphia đi ga Đà Nẵng – thẻ nền xanh, lưu ý pháp lý TMDV; bình luận kèm Núi Thần Tài, San hô (470449939) | /sun-saphia-residence-di-ga-da-nang/ /sun-saphia-residence-di-nui-than-tai/ /lan-ngam-san-ho-gan-sun-saphia-residence/ |
+| 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Sun Saphia đi ga Đà Nẵng (470450166) | /sun-saphia-residence-di-ga-da-nang/ |
+| 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Sun Saphia đi ga Đà Nẵng – bộ 3 ảnh (470450310) | – |
+| 16/12/2026 | Casamia | 09:30 | Pháp lý sổ hồng Casamia (QĐ 553/2019, sổ các lô 8/2026, đất ở lâu dài) – thẻ nền xanh + 3 ảnh (phòng khách view vườn, hồ bơi vườn dừa, đón khách biệt thự) (470450705) | /du-an/casamia-balanca-hoi-an/ |
+| 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Pháp lý sổ hồng Casamia (470450769) | /du-an/casamia-balanca-hoi-an/ |
+| 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Pháp lý sổ hồng Casamia – bộ 3 ảnh (470450963) | – |
