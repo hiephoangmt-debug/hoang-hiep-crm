@@ -483,3 +483,10 @@
 | 16/12/2026 | Casamia | 09:30 | Pháp lý sổ hồng Casamia (QĐ 553/2019, sổ các lô 8/2026, đất ở lâu dài) – thẻ nền xanh + 3 ảnh (phòng khách view vườn, hồ bơi vườn dừa, đón khách biệt thự) (470450705) | /du-an/casamia-balanca-hoi-an/ |
 | 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Pháp lý sổ hồng Casamia (470450769) | /du-an/casamia-balanca-hoi-an/ |
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Pháp lý sổ hồng Casamia – bộ 3 ảnh (470450963) | – |
+| 16/12/2026 | Sun | 19:00 | Skyscanner 2027 – Đà Nẵng điểm đến nổi bật, kèm đường bay Bangkok ở bình luận (470453021) | link web ở bình luận |
+| 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Skyscanner 2027 (470453100) | có |
+| 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Skyscanner 2027 – bộ 3 ảnh (470453250) | – |
+| 16/12/2026 | Casamia | 19:30 | Sống chậm ven sông Cổ Cò (3,72 ha dừa nước, 5 công viên) (470457891) | /du-an/casamia-balanca-hoi-an/ |
+| 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Sống chậm ven sông Cổ Cò (470457989) | /du-an/casamia-balanca-hoi-an/ |
+| 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm ven sông Cổ Cò – bộ 3 ảnh (470458071) | – |
+| CHỜ | Sun | 17/12 | den-long-hoi-an (web 16/12 11:30), quy-hoach-chung-2050-va-sun-saphia-residence (16:30), ky-nghi-cuoi-nam (18:30) | |
