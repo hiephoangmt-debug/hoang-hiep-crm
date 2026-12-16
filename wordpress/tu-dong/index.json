@@ -710,7 +710,7 @@
             "title": "Từ Sun Saphia Residence đi Hội An bao xa? Đường ven biển, xe buýt và lịch trình cho khách thuê",
             "publish": "2026-11-14 11:30",
             "file": "bai/sun-saphia-residence-di-hoi-an-bao-xa.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "tu-sun-saphia-residence-di-hoi-an-bao-xa-lich-trinh"
             ]
@@ -1618,7 +1618,8 @@
             "slug": "cho-thue-sun-saphia-residence-dip-tet",
             "title": "Cho thuê Sun Saphia Residence dịp Tết và năm mới: Tết 2026 Đà Nẵng đón 1,1 triệu khách, chủ căn cần chuẩn bị gì",
             "publish": "2026-12-02 16:30",
-            "file": "bai/cho-thue-sun-saphia-residence-dip-tet.txt"
+            "file": "bai/cho-thue-sun-saphia-residence-dip-tet.txt",
+            "rev": 2
         },
         {
             "slug": "khai-bao-luu-tru-sun-saphia-residence",
@@ -1654,7 +1655,8 @@
             "slug": "sun-saphia-residence-thang-12",
             "title": "Sun Saphia Residence tháng 12: thời tiết, Giáng sinh, lễ hội chào năm mới 2027 và gợi ý cho chủ căn cho thuê",
             "publish": "2026-12-04 16:30",
-            "file": "bai/sun-saphia-residence-thang-12.txt"
+            "file": "bai/sun-saphia-residence-thang-12.txt",
+            "rev": 2
         },
         {
             "slug": "chuyen-gia-nuoc-ngoai-thue-sun-saphia-residence",
@@ -1823,7 +1825,8 @@
             "slug": "don-giao-thua-gan-sun-saphia-residence",
             "title": "Đón giao thừa gần Sun Saphia Residence: lịch Lễ hội Chào năm mới Đà Nẵng 2027 và điểm countdown cho cư dân khu Sơn Thủy",
             "publish": "2026-12-09 18:30",
-            "file": "bai/don-giao-thua-gan-sun-saphia-residence.txt"
+            "file": "bai/don-giao-thua-gan-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "penthouse-the-filmore-da-nang",
@@ -2151,7 +2154,8 @@
             "slug": "hoi-nghi-cong-bo-quy-hoach-chung-da-nang",
             "title": "Hội nghị công bố Quy hoạch chung Đà Nẵng 2050: Thủ tướng trao quyết định, 5 nhóm lĩnh vực kêu gọi đầu tư",
             "publish": "2026-12-15 17:00",
-            "file": "bai/hoi-nghi-cong-bo-quy-hoach-chung-da-nang.txt"
+            "file": "bai/hoi-nghi-cong-bo-quy-hoach-chung-da-nang.txt",
+            "rev": 2
         },
         {
             "slug": "truong-thpt-hoa-xuan",

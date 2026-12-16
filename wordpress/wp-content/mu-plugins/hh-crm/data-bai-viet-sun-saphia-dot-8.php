@@ -353,7 +353,7 @@ function hh_posts_sun_saphia_dot_8b( $posts, $saphia, $review, $cta ) {
 	$posts[] = array(
 		'slug'     => 'sun-saphia-residence-di-hoi-an-bao-xa',
 		'old_slug' => array( 'tu-sun-saphia-residence-di-hoi-an-bao-xa-lich-trinh' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
 		'title'    => 'Từ Sun Saphia Residence đi Hội An bao xa? Đường ven biển, xe buýt và lịch trình cho khách thuê',
 		'excerpt'  => 'Sun Saphia Residence nằm trên trục ven biển Võ Nguyên Giáp – Trường Sa nối thẳng tới Hội An. Quãng đường, thời gian, xe buýt, các điểm di sản trên đường và vì sao kết nối Hội An quan trọng với căn hộ cho thuê.',
 		'keyword'  => 'Sun Saphia Residence đi Hội An',
@@ -421,6 +421,7 @@ function hh_posts_sun_saphia_dot_8b( $posts, $saphia, $review, $cta ) {
 <p>Nằm giữa sân bay, Ngũ Hành Sơn và Hội An là điểm mạnh vị trí của Sun Saphia Residence so với các dự án sâu trong trung tâm. Khi làm tin đăng cho thuê, nên đưa lịch trình gợi ý Sun Saphia Residence đi Hội An để tăng tỷ lệ khách đặt nhiều đêm. Xem thêm <a href="/sun-saphia-residence-o-dau-vi-tri/">vị trí Sun Saphia Residence</a> và bài {$review}.</p>
 {$cta}
 <p class="src">Nguồn: quãng đường Đà Nẵng – Hội An, sân bay – Sơn Thủy theo các trang hướng dẫn du lịch, hãng bay (tra cứu 11/11/2026); di sản theo UNESCO; hạ tầng theo báo chí và tài liệu chủ đầu tư. Quãng Sơn Thủy – Hội An do Hoàng Hiệp ước tính.</p>
+<p>Đi Hội An vào buổi tối, nên dành thời gian ngắm đèn lồng phố cổ: xem thêm <a href="/den-long-hoi-an-gan-sun-saphia-residence/">đèn lồng Hội An gần Sun Saphia Residence</a>.</p>
 HTML
 		,
 		'seo'      => array(

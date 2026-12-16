@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.509 (16/12/2026)
+- Thêm link về 3 bài Sun Saphia đợt 17 (đèn lồng Hội An, quy hoạch chung 2050, kỳ nghỉ cuối năm) từ 6 bài cũ cùng chủ đề.
+
 ## 2.20.508 – 16/12/2026
 - Sửa câu link về FUTA Kim Phát: "Cùng đơn vị phát triển FUTA Land" (FUTA Kim An do H&A làm chủ đầu tư).
 

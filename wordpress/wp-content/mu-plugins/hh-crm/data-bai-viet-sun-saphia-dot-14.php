@@ -298,6 +298,7 @@ HTML
 	/* ---------------- 04/12 16:30 – Tháng 12 ---------------- */
 	$posts[] = array(
 		'slug'     => 'sun-saphia-residence-thang-12',
+		'rev'      => 2, // 16/12: thêm link về bài Sun Saphia đợt 17.
 		'title'    => 'Sun Saphia Residence tháng 12: thời tiết, Giáng sinh, lễ hội chào năm mới 2027 và gợi ý cho chủ căn cho thuê',
 		'excerpt'  => 'Sun Saphia Residence tháng 12 có gì? Thời tiết Đà Nẵng khoảng 20 – 25°C, lễ hội chào năm mới 2027 từ 30/12/2026 đến 3/1/2027 với thuyền hoa sông Hàn, trình diễn lửa cầu Rồng, cùng gợi ý cho người ở và khách thuê.',
 		'keyword'  => 'Sun Saphia Residence tháng 12',
@@ -341,6 +342,7 @@ HTML
 <p>Sun Saphia Residence tháng 12 không phải mùa tắm biển, nhưng là mùa lễ hội và mùa lướt sóng. Hiệp thấy người mua nên tới xem dự án đúng mùa này: thấy được mặt "khó" nhất của căn hộ ven biển – gió, mưa, biển động – thì quyết định sẽ chắc chắn hơn so với chỉ xem vào mùa hè.</p>
 <p>Đặt lịch xem khu vực và nhận thông tin {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: Vietnam+ (lễ hội chào năm mới 2027); cẩm nang tháng 12 của DanangStay (tham khảo); lịch sự kiện bán hàng theo chủ đầu tư, có thể thay đổi.</p>
+<p>Tháng 12 cũng là mùa phố cổ treo đèn lồng đẹp nhất: xem <a href="/den-long-hoi-an-gan-sun-saphia-residence/">đèn lồng Hội An gần Sun Saphia Residence</a>.</p>
 HTML
 		,
 		'seo'      => array(

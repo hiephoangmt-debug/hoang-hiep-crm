@@ -2820,6 +2820,7 @@ HTML
 	/* ---------------- 15/12 17:00 – Hội nghị công bố Quy hoạch chung Đà Nẵng 2050 (Báo Xây dựng 15/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'hoi-nghi-cong-bo-quy-hoach-chung-da-nang',
+		'rev'      => 2, // 16/12: thêm link về bài Sun Saphia đợt 17.
 		'title'          => 'Hội nghị công bố Quy hoạch chung Đà Nẵng 2050: Thủ tướng trao quyết định, 5 nhóm lĩnh vực kêu gọi đầu tư',
 		'excerpt'        => 'Sáng 15/12/2026, Đà Nẵng tổ chức hội nghị công bố Quy hoạch chung đến 2050, tầm nhìn 2075 và xúc tiến đầu tư 2026 với hơn 500 đại biểu. Thủ tướng trao quyết định 2016/QĐ-TTg, nêu 3 chuyển đổi chiến lược, 5 nhiệm vụ trọng tâm; thành phố kêu gọi đầu tư 5 nhóm lĩnh vực.',
 		'keyword'        => 'hội nghị công bố quy hoạch chung Đà Nẵng',
@@ -2877,6 +2878,7 @@ HTML
 <li><a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a> – Cẩm Thanh, Hội An, gắn với định hướng du lịch di sản.</li>
 </ul>
 <p class="src">Nguồn: Báo Xây dựng 15/12/2026; Quyết định 2016/QĐ-TTg ngày 21/10/2026. Ảnh: tư liệu Đà Nẵng (ảnh minh hoạ), sơ đồ và infographic Hoàng Hiệp.</p>
+<p>Quy hoạch chung 2050 nói gì về khu ven biển phía Bắc: xem <a href="/quy-hoach-chung-2050-va-sun-saphia-residence/">quy hoạch chung 2050 và Sun Saphia Residence</a>.</p>
 HTML
 		,
 		'seo'            => array(

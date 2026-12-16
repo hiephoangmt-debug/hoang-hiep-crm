@@ -130,6 +130,7 @@ function hh_posts_quy_hoach_chung_2050( $posts ) {
 <li>Với dự án, kiểm tra quyết định chủ trương đầu tư, giấy phép xây dựng và điều kiện bán nhà ở hình thành trong tương lai.</li>
 </ol>
 <p>Trước khi xuống tiền ở bất kỳ khu nào, ngoài quy hoạch chung, anh/chị nên kiểm tra quy hoạch phân khu, quy hoạch chi tiết 1/500 và tình trạng pháp lý của chính dự án (sổ, thế chấp, điều kiện bán nhà ở hình thành trong tương lai), cùng hồ sơ <a href="/chu-dau-tu/">chủ đầu tư</a>. Cần đối chiếu một dự án cụ thể với quy hoạch mới, nhắn Zalo Hoàng Hiệp 0904 567 009.</p>
+<p>Với một dự án cụ thể trên trục biển phía Bắc, xem phân tích <a href="/quy-hoach-chung-2050-va-sun-saphia-residence/">quy hoạch chung 2050 và Sun Saphia Residence</a>.</p>
 <p class="src">Nguồn: Cổng thông tin điện tử TP Đà Nẵng – "Phê duyệt Quy hoạch chung thành phố Đà Nẵng đến năm 2050, tầm nhìn đến năm 2075"; văn bản gốc Quyết định 2016/QĐ-TTg đăng trên Cổng TTĐT Chính phủ.</p>
 HTML,
 		'seo'       => array(

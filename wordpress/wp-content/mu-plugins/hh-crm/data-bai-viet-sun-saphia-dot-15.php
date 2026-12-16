@@ -559,6 +559,7 @@ HTML
 	/* ---------------- 09/12 18:30 – Đón giao thừa 2027 ---------------- */
 	$posts[] = array(
 		'slug'     => 'don-giao-thua-gan-sun-saphia-residence',
+		'rev'      => 2, // 16/12: thêm link về bài Sun Saphia đợt 17.
 		'title'    => 'Đón giao thừa gần Sun Saphia Residence: lịch Lễ hội Chào năm mới Đà Nẵng 2027 và điểm countdown cho cư dân khu Sơn Thủy',
 		'excerpt'  => 'Lễ hội Chào năm mới Đà Nẵng 2027 diễn ra 30/12/2026 – 3/1/2027, đêm 31/12 có thuyền hoa, pháo hoa không nổ và cầu Rồng phun lửa. Đón giao thừa gần Sun Saphia Residence nên đi đâu, mất bao lâu.',
 		'keyword'  => 'đón giao thừa gần Sun Saphia Residence',
@@ -599,6 +600,7 @@ HTML
 <p>Đà Nẵng ngày càng đầu tư cho các dịp lễ cuối năm, từ đường hoa biển đến lễ hội chào năm mới. Hiệp thấy với căn hộ khu Sơn Thủy, lợi thế là ở yên tĩnh bên biển nhưng chỉ khoảng 20 phút là tới trung tâm lễ hội – đúng kiểu sống mà nhiều khách thuê dài ngày, Việt kiều về ăn Tết tìm kiếm.</p>
 <p>Cần tư vấn căn hộ tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: VietnamPlus, Báo Văn hóa (Lễ hội Chào năm mới Đà Nẵng 2027); cẩm nang DanangStay (tham khảo); thông tin dự án theo tài liệu chủ đầu tư. Lịch lễ hội là kế hoạch dự kiến, có thể thay đổi theo thông báo của thành phố.</p>
+<p>Nếu ở lại Đà Nẵng dịp cuối năm, xem thêm gợi ý <a href="/ky-nghi-cuoi-nam-va-sun-saphia-residence/">kỳ nghỉ cuối năm và Sun Saphia Residence</a>.</p>
 HTML
 		,
 		'seo'      => array(

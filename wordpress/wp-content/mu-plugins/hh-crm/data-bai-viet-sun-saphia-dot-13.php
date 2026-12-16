@@ -487,6 +487,7 @@ HTML
 	/* ---------------- 02/12 16:30 – Cho thuê dịp Tết ---------------- */
 	$posts[] = array(
 		'slug'     => 'cho-thue-sun-saphia-residence-dip-tet',
+		'rev'      => 2, // 16/12: thêm link về bài Sun Saphia đợt 17.
 		'title'    => 'Cho thuê Sun Saphia Residence dịp Tết và năm mới: Tết 2026 Đà Nẵng đón 1,1 triệu khách, chủ căn cần chuẩn bị gì',
 		'excerpt'  => 'Cho thuê Sun Saphia Residence dịp Tết: Tết Bính Ngọ 2026 Đà Nẵng đón khoảng 1,1 triệu lượt khách, công suất phòng 65 – 70%. Lịch lễ hội chào năm mới 2027, cách đặt giá, đặt lịch và dọn phòng mùa cao điểm.',
 		'keyword'  => 'cho thuê Sun Saphia Residence dịp Tết',
@@ -527,6 +528,7 @@ HTML
 <p>Tết 2026 cho thấy Đà Nẵng hút khách mạnh, nhưng công suất 65 – 70% nghĩa là vẫn còn phòng trống – không phải căn nào cũng kín. Cho thuê Sun Saphia Residence dịp Tết hiệu quả hay không nằm ở chuẩn bị sớm: lịch mở trước, giá hợp lý và đội dọn phòng sẵn sàng. Hiệp thường khuyên chủ căn mới bàn giao chọn một đợt làm thật tốt (năm mới hoặc Tết) để lấy đánh giá tốt, hơn là ôm cả hai mà vận hành không kịp.</p>
 <p>Cần tư vấn chọn căn cho thuê và kế hoạch mùa lễ tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: số liệu Tết Bính Ngọ 2026 theo Tuổi Trẻ (22/2/2026); lịch Lễ hội Chào năm mới 2027 tham khảo cẩm nang DanangStay (25/11/2026) – lịch có thể thay đổi theo thông báo của thành phố. Gợi ý giá mang tính tham khảo.</p>
+<p>Khách thuê dịp Tết thường hỏi về lịch nghỉ cuối năm: xem <a href="/ky-nghi-cuoi-nam-va-sun-saphia-residence/">kỳ nghỉ cuối năm và Sun Saphia Residence</a>.</p>
 HTML
 		,
 		'seo'      => array(
