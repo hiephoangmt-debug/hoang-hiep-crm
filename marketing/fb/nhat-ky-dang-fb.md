@@ -491,4 +491,8 @@
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm ven sông Cổ Cò – bộ 3 ảnh (470458071) | – |
 | CHỜ | Sun | 17/12 | den-long-hoi-an (web 16/12 11:30), quy-hoach-chung-2050-va-sun-saphia-residence (16:30), ky-nghi-cuoi-nam (18:30) | |
 | 16/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "4 giấy tờ trước khi cọc"): Hội nghị công bố quy hoạch chung Đà Nẵng 2050 – hook: "Quy hoạch chung Đà Nẵng đến 2050 đã chính thức công bố. Nhưng mua đất, mua căn thì đừng chỉ đọc quy hoạch chung." – thẻ poster xanh nền sông Hàn; tin phụ THPT Hòa Xuân 1 câu (470541450) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
-| CHỜ | Hoàng Hiệp | 16/12 17:00 | (bài web 16/12 08:45) Trường THPT Hòa Xuân – mới nhắc 1 câu ở bình luận 11:00, có thể làm bài chính 17:00 | /truong-thpt-hoa-xuan/ (200) |
+| CHỜ | Hoàng Hiệp | 17/12 11:00 | (bài web 16/12 08:45) Trường THPT Hòa Xuân – khung 17:00 ngày 16/12 đã dành cho video anh gửi | /truong-thpt-hoa-xuan/ (200) |
+| 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:00 | VIDEO Tin hạ tầng 15/12: công bố quy hoạch chung 2050, 13 dự án >136.000 tỷ – bản dọc, bìa 9:16 (470620075) | – |
+| 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:05 | VIDEO Tin hạ tầng 15/12 (470620318) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
+| 16/12/2026 | YouTube Shorts (brand Sun) | 13:10 | VIDEO Tin hạ tầng 15/12 – bản dọc, bìa 9:16 (470620231) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
+| 16/12/2026 | Hoàng Hiệp | 17:00 | VIDEO anh gửi (thay khung 17:00): Tin hạ tầng 15/12 – hook: "13 dự án được trao quyết định, thêm 7 dự án ký ghi nhớ, tất cả trong một buổi sáng 15/12." – không link (470620442) | – |
