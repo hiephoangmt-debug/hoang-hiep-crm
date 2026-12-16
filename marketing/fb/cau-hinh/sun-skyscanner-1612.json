@@ -1,0 +1,85 @@
+{
+ "tag": "DU LỊCH · SUN SAPHIA RESIDENCE",
+ "title": "ĐÀ NẴNG HẠNG 7",
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "7/10",
+   "điểm đến xu hướng"
+  ],
+  [
+   "+68%",
+   "lượt tìm chuyến bay"
+  ],
+  [
+   "2 chuyến",
+   "Bangkok mỗi ngày"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo Tuổi Trẻ 2/11, Báo Đà Nẵng 1/12/2026 · Phối cảnh dự án",
+ "headline": [
+  [
+   "Skyscanner 2027",
+   "big",
+   0
+  ],
+  [
+   "ĐÀ NẴNG HẠNG 7",
+   "script",
+   300
+  ],
+  [
+   "điểm đến xu hướng",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Skyscanner 2027",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐÀ NẴNG HẠNG 7",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "điểm đến xu hướng",
+     "script"
+    ]
+   ],
+   "dx": 60
+  }
+ ]
+}

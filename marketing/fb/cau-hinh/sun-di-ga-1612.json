@@ -1,0 +1,85 @@
+{
+ "tag": "DI CHUYỂN · SUN SAPHIA RESIDENCE",
+ "title": "GA ĐÀ NẴNG",
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "stats": [
+  [
+   "1902",
+   "năm khánh thành ga"
+  ],
+  [
+   "440.000+",
+   "lượt khách tàu di sản"
+  ],
+  [
+   "~4,2 km",
+   "đề xuất dời ga"
+  ]
+ ],
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "note": "Theo VnExpress, Báo Chính phủ 26/3/2026, Thanh Niên · Phối cảnh dự án",
+ "headline": [
+  [
+   "Sun Saphia đi",
+   "big",
+   0
+  ],
+  [
+   "GA ĐÀ NẴNG",
+   "script",
+   300
+  ],
+  [
+   "lên tàu di sản đi Huế",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Sun Saphia đi",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "GA ĐÀ NẴNG",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "lên tàu di sản đi Huế",
+     "script"
+    ]
+   ],
+   "dx": 60
+  }
+ ]
+}
