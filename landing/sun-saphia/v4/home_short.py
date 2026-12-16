@@ -179,6 +179,16 @@ def body(ctx='Trang chủ'):
     # 3. Vị trí – bản đồ vẽ sẵn (data/vi-tri-ban-do.html)
     s += ('<section class="sec" id="vi-tri"><div class="wrap">' + _h('VỊ TRÍ', 'Mặt tiền <b>Võ Nguyên Giáp</b> – giữa dải resort nổi tiếng', 'Trước mặt là biển, cạnh công viên ven biển 2,45 ha, xung quanh là bệnh viện, trường học, siêu thị và các resort 5 sao')
           + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'vi-tri-ban-do.html'), encoding='utf8').read().strip()
+          + ('<div class="hgm"><style>.hgm{margin:18px 0 0;border:1px solid #D3EAF2;border-radius:16px;overflow:hidden;background:#EAF5F9;position:relative;aspect-ratio:16/7}'
+             '.hgm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}'
+             '.hgm button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;background:linear-gradient(135deg,#0B4F6C,#1B7A9A);color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center}'
+             '.hgm button b{font-size:18px}.hgm button span{font-size:14px;opacity:.85}.hgm svg{width:38px;height:38px}'
+             '@media(max-width:760px){.hgm{aspect-ratio:4/3}}</style>'
+             '<button type="button" id="hgmB" aria-label="Mở bản đồ Google vị trí dự án"><svg viewBox="0 0 24 24" fill="#F6D58B" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>'
+             '<b>Xem vị trí trên Google Maps</b><span>Ngã ba Võ Nguyên Giáp – Trường Sa – Nguyễn Đức Thuận · phóng to, xem đường đi</span></button>'
+             '<script>(function(){var b=document.getElementById("hgmB");if(!b)return;b.addEventListener("click",function(){var f=document.createElement("iframe");'
+             'f.src="https://maps.google.com/maps?q=16.021068,108.257769&z=16&hl=vi&output=embed";f.title="Vị trí Sun Saphia Residence trên Google Maps";f.loading="lazy";f.referrerPolicy="no-referrer-when-downgrade";'
+             'b.parentNode.appendChild(f);b.remove();try{if(window.gtag)gtag("event","xem_ban_do",{event_label:"vi-tri"})}catch(x){}})})();</script></div>')
           + '<div class="hcc">' + _pop(ctx, 'vị trí', 'Hỏi căn view pháo hoa →') + '<a class="nx" href="' + MAIN + '/quy-hoach">Xem bản đồ quy hoạch</a></div></div></section>')
     # 4. Tiện ích
     noi = [('ti-ho-boi-tran', 'Hồ bơi tràn bờ', 'Nhìn thẳng ra biển'), ('ti-be-suc-bien', 'Bể sục view biển', 'Thư giãn lúc hoàng hôn'), ('ti-khu-tam-nang', 'Khu tắm nắng', 'Ghế nằm cạnh hồ bơi'), ('khoi-de-shop-900', 'Shop tầng 1', 'Ăn uống, mua sắm dưới chân nhà'), ('ti-gym', 'Phòng gym', 'View cây xanh, thành phố'), ('ti-lounge-yoga', 'Lounge gym và yoga', 'Không gian thư giãn'), ('ti-sanh-don', 'Sảnh đón', 'Thiết kế cảm hứng Chăm Pa'), ('ti-sanh-tang', 'Sảnh chờ tầng', 'Sang trọng, ấm cúng')]
