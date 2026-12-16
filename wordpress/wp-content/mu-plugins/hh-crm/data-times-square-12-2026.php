@@ -77,6 +77,8 @@ add_filter(
 			$projects[ $i ]['excerpt'] = 'Times Square Đà Nẵng (FUTA Residence): tháp CT3 & CT7 mặt tiền Võ Nguyên Giáp, trực diện biển Mỹ Khê, 575 căn hộ đã nghiệm thu, bàn giao từ 5/2026.';
 			$projects[ $i ]['meta']    = array_merge( (array) ( $p['meta'] ?? array() ), hh_ts_1226_meta() );
 			$projects[ $i ]['meta']['hh_p_image_links'] = hh_ts_1226_merge_links( (string) ( $p['meta']['hh_p_image_links'] ?? '' ) );
+			unset( $projects[ $i ]['meta']['hh_p_resale_price'], $projects[ $i ]['meta']['hh_p_rent_price'], $projects[ $i ]['meta']['hh_p_resale_note'] ); // Anh Hiệp 16/12: bỏ giá từ tin rao.
+			$projects[ $i ]['sources'] = array( 'https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm', 'https://tapchicongthuong.vn/futa-residence-hoan-tat-nghiem-thu-cong-trinh--gia-tang-nguon-cung-luu-tru-cao-cap-tai-da-nang-517448.htm' ); // Gỡ nguồn trang môi giới khác.
 		}
 		return $projects;
 	},
@@ -94,6 +96,10 @@ function hh_ts_1226_apply() {
 	foreach ( hh_ts_1226_meta() as $k => $v ) {
 		update_post_meta( $p->ID, $k, $v );
 	}
+	foreach ( array( 'hh_p_resale_price', 'hh_p_rent_price', 'hh_p_resale_note' ) as $k ) {
+		delete_post_meta( $p->ID, $k );
+	}
+	update_post_meta( $p->ID, 'hh_p_sources', implode( "\n", array( 'https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm', 'https://tapchicongthuong.vn/futa-residence-hoan-tat-nghiem-thu-cong-trinh--gia-tang-nguon-cung-luu-tru-cao-cap-tai-da-nang-517448.htm' ) ) );
 	$links = (string) get_post_meta( $p->ID, 'hh_p_image_links', true );
 	$new   = hh_ts_1226_merge_links( $links );
 	if ( $new !== $links ) {

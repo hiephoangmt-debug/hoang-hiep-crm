@@ -51,7 +51,7 @@ function hh_dataset_futa_kim_phat_c5b( $projects ) {
 				. $img . 'futa-kim-phat-c5b-nha-pho-lo-cay-xanh.jpg | Dãy nhà phố cạnh khu cây xanh FUTA Kim Phát | thu-vien' . "\n"
 				. $img . 'futa-kim-phat-c5b-cong-vien-noi-khu.jpg | Khu cây xanh nội khu FUTA Kim Phát C5B | thu-vien' . "\n"
 				. $img . 'futa-kim-phat-c5b-loi-di-cay-xanh.jpg | Lối đi cây xanh giữa các dãy nhà FUTA Kim Phát | thu-vien' . "\n"
-				. $img . 'futa-kim-phat-c5b-mat-bang-tong-the-171-can.jpg | Mặt bằng tổng thể phân màu 171 căn FUTA Kim Phát Khu C5B | mat-bang',
+				. $img . 'futa-kim-phat-c5b-mat-bang-tong-the-171-can.jpg | Mặt bằng tổng thể phân màu 171 căn FUTA Kim Phát Khu C5B (đã ẩn số lô) | mat-bang',
 			'rank_math_title'       => 'FUTA Kim Phát C5B Liên Chiểu: 171 nhà phố, shophouse',
 			'rank_math_description' => 'FUTA Kim Phát (C5B Liên Chiểu): 171 nhà phố, shophouse 4 tầng mặt tiền Hoàng Thị Loan, Hòa Khánh, Đà Nẵng. Sở hữu lâu dài, xem mặt bằng, mẫu nhà.',
 		),
