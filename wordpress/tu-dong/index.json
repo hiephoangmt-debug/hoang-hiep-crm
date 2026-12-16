@@ -67,7 +67,7 @@
             "title": "Trường tiểu học công lập trong Khu đô thị sinh thái Hòa Xuân: khu đất 13.655 m², 3 mặt tiền Lê Sỹ – Cồn Dầu 18 – Đỗ Quỳ",
             "publish": "2026-10-22 17:00",
             "file": "bai/truong-tieu-hoc-cong-lap-hoa-xuan.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "truong-tieu-hoc-cong-lap-khu-do-thi-sinh-thai-hoa-xuan"
             ]
@@ -2120,7 +2120,7 @@
             "title": "Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân",
             "publish": "2026-12-14 10:30",
             "file": "bai/aeon-mall-hoa-xuan.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "bep-park-home-casamia-balanca",
@@ -2156,7 +2156,7 @@
         {
             "slug": "truong-thpt-hoa-xuan",
             "title": "Trường THPT Hòa Xuân: Đà Nẵng duyệt chủ trương đầu tư 190,74 tỷ, quy mô 50 lớp, 2.250 học sinh",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-16 08:45",
             "file": "bai/truong-thpt-hoa-xuan.txt"
         }
     ]

@@ -2579,7 +2579,7 @@ HTML
 	/* ---------------- 14/12 10:30 – Aeon Mall Hòa Xuân: quy mô theo thiết kế ---------------- */
 	$posts[] = array(
 		'slug'           => 'aeon-mall-hoa-xuan',
-		'rev'            => 3, // 14/12 tối: thêm ảnh thực tế cổng công trường (Kajima Việt Nam).
+		'rev'            => 4, // 16/12: thêm link về bài trường THPT Hòa Xuân.
 		'title'          => 'Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân',
 		'excerpt'        => 'Aeon Mall Hòa Xuân theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m², khu đất 101.800 m², vốn hơn 4.300 tỷ đồng; lớn gấp khoảng 3,5 lần Aeon Mall Thanh Khê. Phối cảnh mới và tác động tới bất động sản Hòa Xuân, Cẩm Lệ.',
 		'keyword'        => 'Aeon Mall Hòa Xuân',
@@ -2630,6 +2630,7 @@ HTML
 </ul>
 <p>Cần bảng giá căn hộ Sun Group tại Hòa Xuân hoặc so khoảng cách một căn cụ thể tới khu đất Aeon Mall Hòa Xuân, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn về Aeon Mall Hòa Xuân: thông số thiết kế (1 hầm, 5 tầng, gần 127.000 m² sàn, khoảng 59.000 m² cho thuê) theo tài liệu giới thiệu dự án anh Hiệp nhận ngày 14/12/2026; The Leader (diện tích đất, sàn, vốn, hợp tác BIM Group); CafeLand (kế hoạch khởi công tháng 11/2026, hạ tầng quanh khu đất, AEON MALL Thanh Khê); Báo Đại biểu Nhân dân (quy mô gấp 3,5 lần Thanh Khê). Ảnh: phối cảnh Aeon Mall Hòa Xuân; ảnh thật tiến độ Spana Tower 11/2026.</p>
+<p>Cũng tại Hòa Xuân: <a href="/truong-thpt-hoa-xuan/">trường THPT Hòa Xuân</a> vừa được duyệt chủ trương đầu tư ngày 14/12/2026.</p>
 HTML
 		,
 		'seo'            => array(
@@ -2908,7 +2909,7 @@ HTML
 		'keyword'        => 'trường THPT Hòa Xuân',
 		'keywords_extra' => array( 'trường cấp 3 Hòa Xuân', 'chủ trương đầu tư trường THPT Đà Nẵng', 'trường học Cẩm Lệ', 'bất động sản Hòa Xuân' ),
 		'project'        => 'sun-neo-city',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule'       => '2026-12-16 08:45', // anh Hiệp duyệt "đăng" 16/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'          => 'plugin:img/da-nang/mat-bang-truong-thpt-hoa-xuan.jpg',
