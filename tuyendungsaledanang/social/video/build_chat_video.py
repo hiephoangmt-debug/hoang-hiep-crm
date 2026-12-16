@@ -63,6 +63,41 @@ VIDEOS = [
    ('R', 'Alo em chào anh, em là… em là…'),
    ('L', 'Em là ai?'),
    ('P', 'Dạ em run quá quên mất em là ai rồi 😭')], 'Ai cũng có cuộc gọi đầu tiên :))'),
+ ('w10', 'Khách nhắn lúc 23h 🌙', 'Anh Khách VIP 💎', '💎', [
+   ('L', 'Em ngủ chưa'),
+   ('R', 'Dạ chưa ạ, anh cần em gửi bảng giá không ạ'),
+   ('R', 'Em gửi luôn chính sách tháng này nha anh'),
+   ('L', 'Ủa xin lỗi, anh nhắn nhầm người'),
+   ('P', 'Dạ không sao, anh lưu số em luôn nha 🙂')], 'Sale không bỏ lỡ cơ hội nào :))'),
+ ('w11', 'Hỏi bạn thân có mua nhà không 🤝', 'Bạn thân 🍻', '🍻', [
+   ('R', 'Ê mày có định mua nhà không'),
+   ('L', 'Tao đang nợ mày 200k nè'),
+   ('R', 'Thôi khỏi trả'),
+   ('L', 'Vậy là xong nợ hả'),
+   ('P', 'Xong. Giờ mày nghe tao tư vấn 15 phút 🙂')], 'Tình bạn có giá… 200k :))'),
+ ('w12', 'Ngày đầu đi làm sale 📚', 'Trưởng nhóm', '🧑‍🏫', [
+   ('L', 'Hôm nay em học thuộc bảng giá nha'),
+   ('R', 'Dạ em thuộc rồi ạ'),
+   ('L', 'Giỏi! Căn B12 giá bao nhiêu?'),
+   ('R', 'Dạ em mới thuộc… trang 1 ạ'),
+   ('PL', 'Không sao, mai anh kèm em tiếp 😌')], 'Ở đây người mới có người kèm từ đầu :))'),
+ ('w13', 'Sinh nhật của sale 🎂', 'Gia đình ❤️', '👨‍👩‍👧', [
+   ('L', 'Thổi nến đi con, ước gì đi'),
+   ('R', 'Con ước…'),
+   ('L', 'Ước có người yêu hả'),
+   ('P', 'Dạ ước khách cọc trước 30/12 ạ 🙏')], 'Điều ước của sale cuối năm :))'),
+ ('w14', 'Cuối tháng của sale 📅', 'Team Sale 🔥', '👥', [
+   ('L', 'Sếp|Tháng này bùng nổ nha cả nhà 🚀'),
+   ('L', 'Lan|Dạ ngày 25 rồi sếp ơi'),
+   ('L', 'Sếp|Còn 5 ngày, bùng nổ được'),
+   ('L', 'Minh|Em vừa có khách cọc!!'),
+   ('P', 'Thấy chưa, sếp nói là bùng nổ mà 😎')], 'Sếp nói bùng nổ là bùng nổ :))'),
+ ('w15', 'Tổng kết năm của sale 🎉', 'Bản thân năm ngoái', '🙂', [
+   ('L', 'Năm nay mày làm được gì'),
+   ('R', 'Gọi 3.000 cuộc'),
+   ('R', 'Đi 1 triệu bước xem nhà'),
+   ('R', 'Uống 400 ly cà phê muối'),
+   ('P', 'Và có nghề trong tay rồi 😌')], 'Năm sau, mình vào team cùng nhau nha :))'),
 ]
 
 CSS = '''*{margin:0;box-sizing:border-box}
