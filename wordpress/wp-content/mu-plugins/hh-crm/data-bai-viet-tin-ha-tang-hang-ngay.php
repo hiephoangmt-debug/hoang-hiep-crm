@@ -2988,7 +2988,7 @@ HTML
 		'keyword'        => 'cất nóc nhà đỗ xe Times Square',
 		'keywords_extra' => array( 'nhà đỗ xe thông minh Đà Nẵng', 'Đà Nẵng Times Square', 'FUTA Residence', 'giao thông tĩnh ven biển Mỹ Khê' ),
 		'project'        => 'times-square-da-nang',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		'schedule'       => '2026-12-16 14:45', // anh Hiệp duyệt "đăng" 16/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Sơn Trà', 'Căn hộ ven biển', 'Tiến độ dự án' ),
 		'image'          => 'plugin:img/times-square/times-square-san-mai-nha-do-xe-cau-thap-12-2026.jpg',

@@ -575,7 +575,7 @@ HTML
 		'keyword'  => 'mặt bằng giá căn hộ Đà Nẵng',
 		'keywords_extra' => array( 'giá căn hộ Đà Nẵng 2026', 'giá căn hộ Đà Nẵng theo m2', 'bảng giá chung cư Đà Nẵng', 'căn hộ ven sông Hàn giá bao nhiêu' ),
 		'schedule' => '2026-11-09 14:00',
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 3, // 16/12: thêm link về bài cất nóc nhà đỗ xe Times Square.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Giá căn hộ', 'Thị trường Đà Nẵng' ),
 		'image'    => 'plugin:img/tin-tuc/mat-bang-gia-can-ho-da-nang-11-2026.jpg',
@@ -643,6 +643,7 @@ HTML
 </ul>
 <p>Hoàng Hiệp cập nhật mặt bằng giá căn hộ Đà Nẵng định kỳ khi có bảng hàng mới. Anh chị cần bảng hàng chi tiết đúng tầm giá, hoặc so sánh 2 – 3 dự án cụ thể, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: bảng hàng chủ đầu tư The Legend, Capital Square, Newtown Diamond (cập nhật 09/2026), bảng hàng / bảng giá các dự án Sun Group, The Poet, Times Square, Peninsula, MIA Center Point mà Hoàng Hiệp đang theo dõi; giá rao thứ cấp trên Batdongsan, Guland, Muaban, Cafeland, Thư viện Pháp luật (7 – 10/2026); bản đồ mặt bằng giá căn hộ Đà Nẵng của Biggee.vn (nhận 09/11/2026). Biểu đồ do Hoàng Hiệp vẽ.</p>
+<p>Tin liên quan: <a href="/cat-noc-nha-do-xe-times-square/">cất nóc nhà đỗ xe Times Square</a> ngày 16/12/2026.</p>
 HTML
 		,
 		'seo'      => array(
@@ -4798,7 +4799,7 @@ HTML
 	/* ---------------- 10/12 14:30 – So sánh căn hộ ven biển Võ Nguyên Giáp ---------------- */
 	$posts[] = array(
 		'slug'     => 'can-ho-ven-bien-vo-nguyen-giap',
-		'rev'      => 2, // 10/12: thêm sơ đồ vị trí.
+		'rev'      => 3, // 16/12: thêm link về bài cất nóc nhà đỗ xe Times Square.
 		'title'    => 'Căn hộ ven biển Võ Nguyên Giáp 2026: so sánh 7 dự án mặt biển Mỹ Khê – pháp lý, giá từ, giá thuê',
 		'excerpt'  => 'Căn hộ ven biển Võ Nguyên Giáp cuối 2026: so sánh 7 dự án dọc biển Mỹ Khê – Newtown Diamond, Sun Saphia Residence, Nobu, À La Carte, Times Square, Soleil Ánh Dương, Altara Suites – theo pháp lý, loại hình, giá từ và giá thuê tham khảo.',
 		'keyword'  => 'căn hộ ven biển Võ Nguyên Giáp',
@@ -4852,6 +4853,7 @@ HTML
 <p>Trục căn hộ ven biển Võ Nguyên Giáp đã gần kín quỹ đất mặt biển, nên mỗi dự án mới ra hàng đều được so trực tiếp với hàng xóm. Hiệp khuyên khách đừng chỉ so giá trên mét vuông: hãy đặt cạnh nhau thời hạn sở hữu, tổng tiền một căn, chi phí vận hành và cách cho thuê. Một căn 2 tỷ có thời hạn 50 năm và một căn 5 tỷ sở hữu lâu dài phục vụ hai mục đích rất khác nhau.</p>
 <p>Cần bảng giá, giỏ hàng và chính sách đang áp dụng của từng dự án, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: tổng hợp thông tin thị trường tháng 12/2026 và dữ liệu dự án trên hiephoangmt.com; thời hạn sở hữu Nobu theo <a href="https://noburesidencesdanang.vn/">trang chính thức dự án</a>. Giá và giá thuê mang tính tham khảo, có thể thay đổi theo giỏ hàng, tầng, hướng và chính sách từng thời điểm.</p>
+<p>Cập nhật 16/12/2026: <a href="/cat-noc-nha-do-xe-times-square/">nhà đỗ xe thông minh Times Square</a> (348 chỗ ô tô tự động) đã cất nóc.</p>
 HTML
 		,
 		'seo'      => array(
