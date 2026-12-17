@@ -5,7 +5,7 @@
 .emo{font-size:110px;filter:drop-shadow(0 6px 0 rgba(0,0,0,.25))}
 .lines{position:absolute;inset:0;opacity:0;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,0) 0deg 6deg,rgba(255,255,255,.7) 6deg 8deg);-webkit-mask-image:radial-gradient(ellipse at center,transparent 38%,#000 75%)}
 </style><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@900&display=swap" rel="stylesheet"></head><body>
-<div id="spd" class="lines"></div><div id="fxs"></div><script src="three.min.js"></script><script src="tl.js"></script>
+<div id="spd" class="lines"></div><div id="flash" style="position:absolute;inset:0;background:#fff;opacity:0"></div><div id="fxs"></div><script src="three.min.js"></script><script src="tl.js"></script>
 <script>
 const W=1080,H=608,FPS=TL.fps,ITEMS=TL.items,END=TL.end;window.DUR=TL.len;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);
@@ -212,7 +212,7 @@ window.render=function(t){
 
 // ===== HIỆU ỨNG HÀI (chữ dập, biểu tượng, vạch tốc độ, giật máy) =====
 const FX=[ // [dòng, loại, nội dung, x, y, xoay]
- [1,'emo','❓',720,120,0],[3,'emo','😑',760,110,0],[3,'stamp','Cảm ơn… vô dụng',330,470,-6],
+ [1,'emo','❓',720,120,0],[3,'emo','🦗',120,430,0],[16,'emo','🦗',860,420,0],[3,'emo','😑',760,110,0],[3,'stamp','Cảm ơn… vô dụng',330,470,-6],
  [5,'emo','✨',740,120,0],[8,'stamp','DẠ CÓ!',40,40,-8],[9,'emo','😨',200,140,0],
  [10,'stamp','DẠ CÓ!?',40,40,6],[10,'emo','💦',720,140,0],[11,'emo','🤨',200,140,0],
  [12,'stamp','DẠ CÓ!!',40,40,-5],[13,'emo','💸',220,140,0],[14,'stamp','DẠ CÓ!!!',40,40,8],
@@ -227,6 +227,7 @@ const _r=window.render;window.render=function(t){
  cam.fov=32-zoom*7;cam.updateProjectionMatrix();
  _r(t);
  if(shake){cam.position.x+=Math.sin(t*90)*.06*shake;cam.position.y+=Math.cos(t*70)*.05*shake;R.render(scene,cam);}
+ {let fl=0;for(const i of [9,20,21]){const d=t-ITEMS[i].start+.05;if(d>=0&&d<.25)fl=1-d/.25;}document.getElementById('flash').style.opacity=fl*.85;}
  spd.style.opacity=(L&&[9,16,20,21].includes(L.i))?.8:0;
  FX.forEach(f=>{const it=ITEMS[f[0]],d=t-it.start-.1,dur=it.end-it.start+.5;
   if(d<0||d>dur){f.el.style.opacity=0;return;}
