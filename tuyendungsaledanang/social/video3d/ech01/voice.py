@@ -3,15 +3,14 @@ import os, asyncio, edge_tts, subprocess, json
 E=dict(voice='vi-VN-NamMinhNeural',pitch='+28Hz',rate='+12%')   # ếch con: giọng cao, nói nhanh, run
 C=dict(voice='vi-VN-NamMinhNeural',pitch='-22Hz',rate='-18%')   # cóc: trầm, chậm, lười
 N=dict(voice='vi-VN-HoaiMyNeural',pitch='+0Hz',rate='+5%')      # người dẫn
-L=[('l1',2.0,E,'Dạ em chào anh, em gọi từ…'),
-   ('l2',6.1,E,'Ủa… em gọi từ đâu ta?'),
-   ('l3',10.4,C,'Để anh… hỏi vợ đã.'),
-   ('l4',14.6,E,'Anh có vợ hồi nào vậy anh?!'),
-   ('l5',20.6,E,'Gần lắm anh, đi bộ năm phút thôi!'),
-   ('l6',25.2,C,'Còn xa không em… anh hết dưa rồi.'),
-   ('l7',33.2,C,'Anh hỏi vợ rồi. Mới cưới hôm qua.'),
-   ('l8',37.0,E,'Dạ chúc mừng anh! Em chốt nha!'),
-   ('l9',40.3,N,'Đi sale, chưa chắc giàu nhanh, nhưng chuyện kể thì nhiều!')]
+L=[('l1',0.8,dict(E,rate='+28%'),'Dạ alo anh ơi! Căn hộ view biển, sổ hồng sẵn, giá tốt, tặng nội thất, em gửi anh xem liền nha!'),
+   ('l2',10.3,C,'Ừ… để anh hỏi vợ đã.'),
+   ('l3',15.5,E,'Dạ… vậy chừng nào chị nhà rảnh ạ…'),
+   ('l4',20.7,E,'Nhà đây anh! Gần biển, gần chợ, gần trường!'),
+   ('l5',25.5,C,'Ừ, đẹp. Để anh… hỏi vợ đã.'),
+   ('l6',30.5,E,'Anh hỏi vợ xong rồi hả anh?!'),
+   ('l7',33.1,C,'Chưa. Vợ anh hỏi: sao giờ này chưa cọc?!'),
+   ('l8',41.0,N,'Đi sale: kiên nhẫn chút thôi, vợ khách sẽ hỏi giùm mình!')]
 async def main():
     for i,t,v,txt in L:
         await edge_tts.Communicate(txt,proxy=os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy'),**v).save(f'voice/{i}.mp3')

@@ -2,9 +2,9 @@
 # Ghép video ếch tập 1: video Gemini + chữ + giọng thoại + nhạc cảnh kết
 # Dùng: bash build.sh <video-goc-40s.mp4>
 set -e; cd "$(dirname "$0")"
-G=$1; M=${2:-/tmp/claude-0/s/434608189735/scratchpad/music.wav}; END=41.6; LEN=46.3
-T=("c1 0 2" "c1b 2 6" "c1c 6 9.95" "c2 9.95 12.2" "c2b 12.2 14" "c3 14 20" "c4 20 24.5" "c4b 24.5 30" "c5 30 32.8" "c5b 32.8 $END" "end $END 99")
-V=("l1 2.0" "l2 6.1" "l3 10.4" "l4 14.6" "l5 20.6" "l6 25.2" "l7 32.9" "l8 38.2" "l9 41.75")
+G=$1; M=${2:-/tmp/claude-0/s/434608189735/scratchpad/music.wav}; END=40; LEN=45
+T=("c1 0 9.95" "c2 9.95 14" "c3 14 15.4" "c3b 15.4 20" "c4 20 25.3" "c4b 25.3 30" "c5 30 33" "c5b 33 $END" "end $END 99")
+V=("l1 0.8" "l2 10.3" "l3 15.5" "l4 20.7" "l5 25.5" "l6 30.5" "l7 33.1" "l8 40.5")
 IN="";FC="[0:v]tpad=stop_mode=clone:stop_duration=$(python3 -c "print($LEN-40)")[v0]";i=1;prev=v0
 for x in "${T[@]}";do set -- $x;IN="$IN -i ov-$1.png";FC="$FC;[$prev][$i:v]overlay=0:0:enable='between(t,$2,$3)'[v$i]";prev=v$i;i=$((i+1));done
 FC="$FC;[$prev]format=yuv420p[vo];[0:a]volume=0.4,apad[a0]";MIX="[a0]";n=1
