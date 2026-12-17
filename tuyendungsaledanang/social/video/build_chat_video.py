@@ -98,6 +98,97 @@ VIDEOS = [
    ('R', 'Đi 1 triệu bước xem nhà'),
    ('R', 'Uống 400 ly cà phê muối'),
    ('P', 'Và có nghề trong tay rồi 😌')], 'Năm sau, mình vào team cùng nhau nha :))'),
+ ('w16', 'Mục tiêu năm mới của sale 🎯', 'Bản thân ngày 1/1', '🙂', [
+   ('L', 'Năm nay mục tiêu là gì'),
+   ('R', 'Dậy sớm'),
+   ('R', 'Tập gym'),
+   ('R', 'Bớt uống trà sữa'),
+   ('L', 'Còn công việc?'),
+   ('P', 'Khách hẹn là… phải đến 🙏')], 'Mục tiêu khiêm tốn nhất năm :))'),
+ ('w17', 'Khách hẹn "sau Tết" 🧧', 'Anh Khách Sau Tết', '🏠', [
+   ('R', 'Dạ anh ơi, căn hôm trước anh tính sao ạ'),
+   ('L', 'Sau Tết nha em'),
+   ('R', 'Dạ năm ngoái anh cũng nói vậy ạ'),
+   ('L', 'Thì năm ngoái cũng có Tết mà'),
+   ('P', 'Dạ… em đợi Tết này ạ 🙂')], 'Tết nào cũng là "sau Tết" :))'),
+ ('w18', 'Ngày đi làm đầu năm 📅', 'Team Sale 🔥', '👥', [
+   ('L', 'Sếp|Chúc mừng năm mới cả nhà 🎉'),
+   ('L', 'Lan|Năm mới nhẹ nhàng nha sếp'),
+   ('L', 'Sếp|Nhẹ nhàng: 30 lịch hẹn tháng 1 thôi'),
+   ('L', 'Minh|Thôi ạ?'),
+   ('P', 'Dạ nhẹ nhàng kiểu sale ạ 🙂')], 'Nhẹ nhàng bản sale BĐS :))'),
+ ('w19', 'Hỏi bạn đi gym 🏋️', 'Thằng bạn gym', '💪', [
+   ('L', 'Tối nay đi gym ko'),
+   ('R', 'Thôi, hôm nay t đi đủ rồi'),
+   ('L', 'Đi đâu'),
+   ('R', '18.000 bước dẫn khách xem 3 dự án'),
+   ('P', 'Gym của sale không cần thẻ thành viên 😎')], 'Sale BĐS: khỏi đóng tiền gym :))'),
+ ('w20', 'Mưa Đà Nẵng và sale 🌧️', 'Anh Khách Mùa Mưa', '🏠', [
+   ('L', 'Mưa quá em, hủy hẹn nha'),
+   ('R', 'Dạ em mang áo mưa cho anh rồi ạ'),
+   ('L', 'Thôi mai đi'),
+   ('L', 'Mai nắng đẹp anh đi biển luôn'),
+   ('P', 'Dạ… biển gần dự án lắm anh ơi 🙂')], 'Sale Đà Nẵng: mưa nắng gì cũng có cớ :))'),
+ ('w21', 'Họ hàng hỏi lương 🧧', 'Đại gia đình 🏡', '👥', [
+   ('L', 'Bác Hai|Năm nay lương con nhiêu'),
+   ('R', 'Dạ lương cứng + hoa hồng ạ'),
+   ('L', 'Bác Hai|Hoa hồng là sao'),
+   ('R', 'Dạ bác mua nhà là con có hoa hồng ạ'),
+   ('PL', 'Bác Hai|Thôi bác ko hỏi nữa 🙂')], 'Cách né câu hỏi lương ngày Tết :))'),
+ ('w22', 'Crush hỏi kế hoạch năm mới 🥺', 'Crush 😳', '👧', [
+   ('L', 'Năm mới anh có kế hoạch gì'),
+   ('R', '30 lịch hẹn mỗi tháng'),
+   ('L', 'Có lịch nào với em ko'),
+   ('R', 'Có chứ'),
+   ('P', 'Em muốn xem nhà mẫu thứ mấy? 🙂')], 'Sale hẹn hò cũng phải có lịch :))'),
+ ('w23', 'Khách xem nhà lần thứ 5 🔁', 'Anh Khách Kỹ Tính', '🏠', [
+   ('L', 'Mai anh qua xem lại nha em'),
+   ('R', 'Dạ lần thứ 5 rồi anh ơi'),
+   ('L', 'Lần này anh dẫn mẹ vợ'),
+   ('R', 'Dạ em chuẩn bị ghế cho bác'),
+   ('P', 'Lần 6 anh dẫn cả họ luôn ạ? 🙂')], 'Sale BĐS: hướng dẫn viên du lịch bất đắc dĩ :))'),
+ ('w24', 'Bạn hỏi có nên làm sale không 🤔', 'Bạn cũ cùng cty', '🧑', [
+   ('L', 'Chán việc quá m ơi'),
+   ('L', 'T chưa làm sale bao giờ, vào được ko'),
+   ('R', 'Bên t đào tạo từ 0'),
+   ('R', 'Có người kèm từ cuộc gọi đầu tiên'),
+   ('P', 'Nói nhiều như m là có lợi thế rồi 😌')], 'Ai cũng từng là người mới :))'),
+ ('w25', 'Sale và ba 👨', 'Ba 👨', '👨', [
+   ('L', 'Con ăn cơm chưa'),
+   ('R', 'Dạ anh ơi em ăn rồi ạ'),
+   ('L', '???'),
+   ('R', 'Dạ con nhầm, ba ơi 🥲'),
+   ('PL', 'Ba tưởng con bán luôn ba rồi 🙂')], 'Dạ anh ơi ngấm vào máu :))'),
+ ('w26', 'Khách xin số tài khoản 💸', 'Anh Khách Quen', '🏠', [
+   ('L', 'Em ơi cho anh xin số tài khoản'),
+   ('R', 'Dạ!!! 🎉'),
+   ('R', 'VCB 0123… ạ'),
+   ('L', 'Anh chuyển rồi nha'),
+   ('PL', 'Tiền cà phê hôm trước đó em 🙂')], 'Tim sale lên xuống như giá vàng :))'),
+ ('w27', 'Tất niên của team 🍲', 'Team Sale 🔥', '👥', [
+   ('L', 'Sếp|Tối nay tất niên nha cả nhà'),
+   ('L', 'Lan|Ăn gì sếp'),
+   ('L', 'Sếp|Lẩu'),
+   ('L', 'Minh|Em có khách hẹn 7h'),
+   ('P', 'Khách đi cùng ăn lẩu luôn ạ? 🙂')], 'Tất niên của sale: có khách là có tiệc :))'),
+ ('w28', 'Ngày bị từ chối 12 lần 💔', 'Trưởng nhóm', '🧑‍💼', [
+   ('R', 'Anh ơi hôm nay em bị 12 khách từ chối'),
+   ('L', 'Khách thứ 13 sao'),
+   ('R', 'Hẹn em thứ 7 đi xem nhà 😳'),
+   ('L', '12 cái "không" đổi 1 cái "có"'),
+   ('PL', 'Mai mình gọi tiếp nha 💪')], 'Bị từ chối là chuyện thường của nghề :))'),
+ ('w29', 'Shipper gọi sale 📦', 'Anh Shipper 📦', '📦', [
+   ('L', 'Em ơi ra lấy hàng'),
+   ('R', 'Dạ anh chờ em 2 phút ạ'),
+   ('R', 'À anh ơi nhà anh ở đâu ạ'),
+   ('L', 'Hỏi chi vậy'),
+   ('P', 'Dạ em hỏi xem anh có muốn đổi nhà ko ạ 🙂')], 'Sale BĐS: ai cũng là khách tiềm năng :))'),
+ ('w30', 'Còn bao nhiêu ngày nữa Tết 🧧', 'Bản thân', '🙂', [
+   ('L', 'Còn mấy ngày nữa Tết'),
+   ('R', 'Hơn 20 ngày'),
+   ('L', 'Kịp chốt deal ko'),
+   ('R', 'Kịp nếu khách ko "sau Tết"'),
+   ('P', 'Năm nay mình chốt trước Tết nha 💪')], 'Cuộc đua trước Tết của sale :))'),
 ]
 
 CSS = '''*{margin:0;box-sizing:border-box}
@@ -131,8 +222,8 @@ def page(v):
     vid, hook, name, ava, msgs, punch = v
     o = ['<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;900&display=swap" rel="stylesheet"><style>', CSS, '</style></head><body>']
     o.append(f'<div class="top"><div>{e(hook)}</div></div>')
-    o.append(f'<div class="ph"><div class="hd"><span class="bk">‹</span><div class="av">{ava}</div><div class="nm"><b>{e(name)}</b><span>Vừa truy cập</span></div><img src="../logo/logo-A-t.png"></div><div class="bd" id="bd"><div class="wm"><img src="../../img/fb-page-anh-dai-dien.jpg"></div></div><div class="inp">😊<div class="tx" id="tx"></div><span class="sd">➤</span></div></div>')
-    o.append('<div class="ft"><img src="../../img/fb-page-anh-dai-dien.jpg">Tuyển Sale BĐS Đà Nẵng</div>')
+    o.append(f'<div class="ph"><div class="hd"><span class="bk">‹</span><div class="av">{ava}</div><div class="nm"><b>{e(name)}</b><span>Vừa truy cập</span></div><img src="../logo/logo-A-t.png"></div><div class="bd" id="bd"></div><div class="inp">😊<div class="tx" id="tx"></div><span class="sd">➤</span></div></div>')
+    o.append('<div class="ft"><img src="../logo/logo-A-t.png">Đi Làm Vui 😌</div>')
     o.append(f'<div class="end" id="end"><div class="p">{e(punch)}</div><img src="../logo/logo-B-t.png"><div class="s">Link ứng tuyển ở bình luận 👇</div></div>')
     o.append('<script>const AVA=' + json.dumps(ava) + ';const bd=document.getElementById("bd");')
     o.append('''function add(k,t){let d;if(k=="R"){d=document.createElement("div");d.className="m R";d.textContent=t;bd.appendChild(d)}
