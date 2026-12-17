@@ -489,10 +489,19 @@
 | 16/12/2026 | Casamia | 19:30 | Sống chậm ven sông Cổ Cò (3,72 ha dừa nước, 5 công viên) (470457891) | /du-an/casamia-balanca-hoi-an/ |
 | 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Sống chậm ven sông Cổ Cò (470457989) | /du-an/casamia-balanca-hoi-an/ |
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm ven sông Cổ Cò – bộ 3 ảnh (470458071) | – |
-| CHỜ | Sun | 17/12 | den-long-hoi-an (web 16/12 11:30), quy-hoach-chung-2050-va-sun-saphia-residence (16:30), ky-nghi-cuoi-nam (18:30) | |
+| 17/12 (hết CHỜ) | Sun | 17/12 | quy-hoach-chung-2050 → 09:00; ky-nghi-cuoi-nam → 19:00; den-long-hoi-an → link phụ bình luận 19:00 | |
 | 16/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "4 giấy tờ trước khi cọc"): Hội nghị công bố quy hoạch chung Đà Nẵng 2050 – hook: "Quy hoạch chung Đà Nẵng đến 2050 đã chính thức công bố. Nhưng mua đất, mua căn thì đừng chỉ đọc quy hoạch chung." – thẻ poster xanh nền sông Hàn; tin phụ THPT Hòa Xuân 1 câu (470541450) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
 | CHỜ | Hoàng Hiệp | 17/12 11:00 | (bài web 16/12 08:45) Trường THPT Hòa Xuân – khung 17:00 ngày 16/12 đã dành cho video anh gửi | /truong-thpt-hoa-xuan/ (200) |
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:00 | VIDEO Tin hạ tầng 15/12: công bố quy hoạch chung 2050, 13 dự án >136.000 tỷ – bản dọc, bìa 9:16 (470620075) | – |
 | 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:05 | VIDEO Tin hạ tầng 15/12 (470620318) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
 | 16/12/2026 | YouTube Shorts (brand Sun) | 13:10 | VIDEO Tin hạ tầng 15/12 – bản dọc, bìa 9:16 (470620231) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
 | 16/12/2026 | Hoàng Hiệp | 17:00 | VIDEO anh gửi (thay khung 17:00): Tin hạ tầng 15/12 – hook: "13 dự án được trao quyết định, thêm 7 dự án ký ghi nhớ, tất cả trong một buổi sáng 15/12." – không link (470620442) | – |
+| 17/12/2026 | Sun | 09:00 | (bài web 16/12 16:30) Quy hoạch chung 2050 và Sun Saphia – thẻ nền xanh (nền ven biển Sơn Thủy), lưu ý pháp lý TMDV (472107317) | /quy-hoach-chung-2050-va-sun-saphia-residence/ |
+| 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Quy hoạch chung 2050 và Sun Saphia – bộ 3 ảnh (472127351) | – |
+| 17/12/2026 | Casamia | 09:30 | Dòng tiền 5–10 năm (bài web dau-tu-biet-thu…; giả định, "theo chính sách chủ đầu tư, không phải lợi nhuận đảm bảo") – thẻ (nền nội thất phòng khách) + 3 ảnh (ban công dãy nhà, phòng khách cây rủ, phòng ngủ ban công) (472127562) | /dau-tu-biet-thu-casamia-balanca-bai-toan-dong-tien/ |
+| 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Dòng tiền Casamia – bộ 3 ảnh (472127845) | – |
+| 17/12/2026 | Sun | 19:00 | (bài web 16/12 18:30) Kỳ nghỉ cuối năm – Lonely Planet hạng 4; bình luận kèm đèn lồng Hội An (472128042) | /ky-nghi-cuoi-nam-va-sun-saphia-residence/ /den-long-hoi-an-gan-sun-saphia-residence/ |
+| 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Kỳ nghỉ cuối năm – bộ 3 ảnh (472128821) | – |
+| 17/12/2026 | Casamia | 19:30 | 5 dòng sản phẩm (Forestside 106, Park Home 97, Waterside 67, Park Villa 47, Boutique 46) – thẻ (nền biệt thự hồ bơi ven sông) + 3 ảnh (phòng khách gia đình, BBQ sân vườn, đạp xe nội khu) (472129142) | /du-an/casamia-balanca-hoi-an/ |
+| 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 5 dòng sản phẩm Casamia – bộ 3 ảnh (472129305) | – |
+| CHƯA ĐĂNG | Threads | 17/12 | Threads 09:05 bị từ chối quyền khi tạo → chưa tạo 4 bài Threads hôm nay, chờ anh Hiệp | |
