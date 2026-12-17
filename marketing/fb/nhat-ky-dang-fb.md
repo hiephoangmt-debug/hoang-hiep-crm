@@ -506,4 +506,8 @@
 | 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 5 dòng sản phẩm Casamia – bộ 3 ảnh (472129305) | – |
 | CHƯA ĐĂNG | Threads | 17/12 | Threads 09:05 bị từ chối quyền khi tạo → chưa tạo 4 bài Threads hôm nay, chờ anh Hiệp | |
 | 17/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "Sắp mở đường"): Trường THPT Hòa Xuân – hook: "Con học cấp 3 ở đâu là câu hỏi nhiều gia đình ở Hòa Xuân phải tính khi chọn nhà." – thẻ poster xanh nền flycam Hòa Xuân (472217444) | /truong-thpt-hoa-xuan/ |
-| CHỜ | Hoàng Hiệp | 17/12 17:00 | (bài web 16/12 14:45) Cất nóc nhà để xe Times Square | /cat-noc-nha-do-xe-times-square/ |
+| CHỜ | Hoàng Hiệp | 18/12 | (bài web 16/12 14:45, dời vì video FTZ lấy khung 17:00 17/12) Cất nóc nhà để xe Times Square | /cat-noc-nha-do-xe-times-square/ |
+| 17/12/2026 | TikTok | 13:30 | VIDEO Đường nối FTZ số 4 – FTZ số 6 (472302056) | — |
+| 17/12/2026 | Threads | 13:35 | VIDEO Đường nối FTZ 4 – FTZ 6 (472304121) | /khu-thuong-mai-tu-do-da-nang/ |
+| 17/12/2026 | YouTube Shorts | 13:40 | VIDEO Đường nối FTZ 4 – FTZ 6, bìa IMG_1515 (472302331) | /khu-thuong-mai-tu-do-da-nang/ |
+| 17/12/2026 | Hoàng Hiệp | 17:00 | VIDEO Đường nối FTZ 4 – FTZ 6 – hook "Một con đường 7,63 km, vốn dự kiến 1.164,7 tỷ…" (472303983) | — |
