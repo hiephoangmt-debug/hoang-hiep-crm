@@ -5403,6 +5403,99 @@ HTML
 		),
 	);
 
+
+	/* ---------------- NHÁP 17/12 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'penthouse-spana-tower',
+		'title'    => 'Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá',
+		'excerpt'  => 'Penthouse Spana Tower gồm 52 căn trên tầng 22 – tầng trên cùng của hai tòa S1 (27 căn) và S2 (25 căn) ở chân cầu Hòa Xuân. Hiệp tổng hợp loại căn, diện tích, gợi ý duplex tầng lửng, giá tham khảo và cách thanh toán.',
+		'keyword'  => 'penthouse Spana Tower',
+		'keywords_extra' => array( 'Spana Tower tầng 22', 'penthouse Hòa Xuân', 'penthouse Sun NeO City' ),
+		'project'  => 'spana-tower',
+		'schedule' => '2099-01-01 00:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Spana Tower', 'Penthouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/spana-tower/spana-tower-phoi-canh-tren-cao-ven-song.jpg',
+		'image_alt' => 'Penthouse Spana Tower – tầng 22 hai tòa S1, S2 ven sông Cẩm Lệ, chân cầu Hòa Xuân (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Penthouse Spana Tower</strong> là 52 căn nằm trên tầng 22 – tầng trên cùng của hai tòa S1 và S2, dự án căn hộ Sun Group ngay chân cầu Hòa Xuân, ven sông Cẩm Lệ (Đà Nẵng). Số căn ít so với tổng 1.237 căn của dự án, tầm nhìn thoáng nhất tòa và có thể làm thêm tầng lửng thành duplex.</p>
+<p>Bài này gom mọi thông tin về penthouse Spana Tower vào một chỗ: số căn từng tòa, loại căn và diện tích, gợi ý duplex, giá tham khảo và cách thanh toán. Thông tin dự án chung xem tại <a href="/du-an/spana-tower/">trang dự án Spana Tower</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse Spana Tower có bao nhiêu căn?</h2>
+<p>Theo tài liệu đào tạo shop khối đế – penthouse Nam Đà Nẵng của chủ đầu tư (28/7/2026), penthouse Spana Tower có <strong>52 căn</strong>, nhiều nhất trong ba dự án căn hộ Sun Group ở Hòa Xuân. Đếm trên mặt bằng tầng 22: tòa S1 có 27 căn, tòa S2 có 25 căn.</p>
+<table>
+<thead><tr><th>Dự án (Sun NeO City)</th><th>Tầng penthouse</th><th>Số căn penthouse</th></tr></thead>
+<tbody>
+<tr><td>Spana Tower</td><td>Tầng 22, tòa S1 và S2</td><td>52</td></tr>
+<tr><td>Cora Tower</td><td>Tầng 25, tòa A1 và A2</td><td>48</td></tr>
+<tr><td>S-Light Tower</td><td>Tầng 22, tòa SL1 và SL2</td><td>32</td></tr>
+</tbody>
+</table>
+<p>Chủ đầu tư chia 52 căn penthouse Spana Tower thành 4 nhóm: nhóm 1 có 1 căn, nhóm 2 có 39 căn, nhóm 3 có 7 căn, nhóm 4 có 5 căn. So sánh chung ba dự án xem bài <a href="/penthouse-spana-cora-s-light-sun-neo-city/">penthouse Spana, Cora, S-Light</a>.</p>
+<h2>Loại căn và diện tích penthouse Spana Tower từng tòa</h2>
+<p>Hai tòa có cơ cấu căn khác nhau. Diện tích dưới đây là diện tích thông thủy ghi trên mặt bằng tầng 22, làm tròn theo nhóm, không ghi mã căn.</p>
+<table>
+<thead><tr><th>Tòa</th><th>Số căn</th><th>Loại căn</th><th>Diện tích thông thủy</th></tr></thead>
+<tbody>
+<tr><td>S1</td><td>27</td><td>1PN</td><td>52,3 – 65,3 m²</td></tr>
+<tr><td>S1</td><td>(trong 27)</td><td>2PN, gồm 2 căn góc lớn</td><td>61,5 – 96,5 m²</td></tr>
+<tr><td>S2</td><td>25</td><td>Studio, 1PN, 1PN+</td><td>33,7 – 74,7 m²</td></tr>
+<tr><td>S2</td><td>(trong 25)</td><td>2PN</td><td>74,4 – 90,1 m²</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/spana-tower/spana-tower-penthouse-tang-22-toa-s1.jpg|Mặt bằng tầng 22 tòa S1 – tầng penthouse Spana Tower (đã ẩn mã căn; số liệu tham khảo theo chủ đầu tư)-->
+<p>Tòa S1 nhiều căn 1PN cùng cỡ khoảng 53 m² chạy dọc hai dãy, căn 2PN nằm ở các đầu hồi. Tòa S2 đa dạng hơn: có cả studio khoảng 33,7 m² và căn 2PN góc khoảng 90 m².</p>
+<!--hh-img:img/spana-tower/spana-tower-penthouse-tang-22-toa-s2.jpg|Mặt bằng tầng 22 tòa S2 – penthouse Spana Tower có studio, 1PN, 1PN+ và 2PN (đã ẩn mã căn)-->
+<h2>Duplex penthouse Spana Tower: thêm tầng lửng trong căn</h2>
+<p>Theo hỏi đáp của chủ đầu tư cho penthouse khu Hòa Xuân, trần penthouse cao tới khoảng 7 m nên khách có thể làm thêm tầng lửng thành căn duplex. Chủ đầu tư có bản gợi ý duplex cho từng căn: căn 1PN bố trí thành 1PN+, căn 2PN góc thành 3PN.</p>
+<ul>
+<li><strong>Giá tính theo căn</strong>, không tính thêm tiền cho diện tích tầng lửng.</li>
+<li>Tầng lửng do khách <strong>tự hoàn thiện</strong>, không được ảnh hưởng kết cấu, cơ điện, kiến trúc tòa nhà.</li>
+<li>Khách nộp hồ sơ phương án thi công để ban quản lý duyệt như căn hộ thông thường.</li>
+</ul>
+<!--hh-img:img/spana-tower/spana-tower-penthouse-duplex-goi-y-toa-s1.jpg|Gợi ý duplex penthouse Spana Tower tầng 22 tòa S1 – 1PN thành 1PN+, 2PN góc thành 3PN (đã ẩn mã căn)-->
+<p>Diện tích tầng lửng và cách bố trí từng loại căn xem bài <a href="/can-duplex-spana-tower/">căn duplex Spana Tower</a>.</p>
+<h2>Giá penthouse Spana Tower tham khảo</h2>
+<p>Theo bảng giá tầng 22 tòa S1 tháng 12/2026, căn 1PN khoảng 53 m² thông thủy <strong>chỉ từ khoảng 3,72 tỷ</strong> (thanh toán sớm); căn 2PN góc khoảng 93 – 96,5 m² khoảng 7,43 – 8,81 tỷ tùy cách thanh toán. Mỗi căn có 3 mức giá: vay, theo tiến độ và thanh toán sớm. Bảng chi tiết theo loại căn xem bài <a href="/gia-penthouse-spana-tower-tang-22/">giá penthouse Spana Tower tầng 22</a>.</p>
+<p>Giá penthouse Spana Tower tòa S2 chưa có trong bảng Hiệp nhận; anh chị cần giá căn cụ thể, nhắn Zalo để Hiệp gửi phiếu tính giá từng căn.</p>
+<h2>Thanh toán khi mua penthouse Spana Tower</h2>
+<p>Theo chính sách bán hàng Spana Tower tháng 12/2026:</p>
+<ul>
+<li><strong>Không vay:</strong> giãn thanh toán 38 tháng, đóng đủ 70% là nhận nhà sử dụng sớm (Sun Early Key).</li>
+<li><strong>Vay ngân hàng 70%:</strong> hỗ trợ lãi suất 24 tháng, ân hạn gốc cùng thời gian.</li>
+<li><strong>Thanh toán sớm 95%:</strong> hạn 25/12/2026, chiết khấu thêm 5,5% cộng chiết khấu không vay 5%.</li>
+</ul>
+<p>Bàn giao dự kiến 30/6/2027, sở hữu lâu dài. Chi tiết từng mốc xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</p>
+<h2>Penthouse Spana Tower hợp với ai?</h2>
+<ul>
+<li><strong>Gia đình muốn ở rộng:</strong> căn 2PN góc làm thêm tầng lửng thành 3PN để có thêm phòng ngủ; nên so tổng giá và chi phí làm tầng lửng với căn 3PN tầng thấp.</li>
+<li><strong>Người mua cho thuê:</strong> căn 1PN tầng cao, view sông Cẩm Lệ, có thể tách khu ngủ trên tầng lửng.</li>
+<li><strong>Người mua giữ tài sản:</strong> penthouse Spana Tower là dòng căn số lượng giới hạn, chỉ 52 căn trên toàn dự án.</li>
+</ul>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Penthouse Spana Tower có giá chênh lệch giữa các dãy rất lớn: cùng diện tích, dãy view đẹp có thể cao hơn trên 1 tỷ. Hiệp khuyên xem thực tế hướng nắng, view sông của từng căn và tính cả chi phí làm tầng lửng trước khi chọn.</p>
+<p>Thông tin dòng penthouse Sun Group Hòa Xuân cũng được báo <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm">Dân trí</a> đưa tin. Nhận mặt bằng từng căn penthouse Spana Tower, giá và chính sách mới nhất: Zalo Hoàng Hiệp 0904 567 009.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse Spana Tower: 52 căn tầng 22, duplex trần 7 m',
+			'desc'      => 'Penthouse Spana Tower Hòa Xuân, Đà Nẵng: 52 căn tầng 22 tòa S1, S2, studio đến 2PN 96,5 m², làm duplex trần 7 m, giá chỉ từ ~3,72 tỷ. Xem mặt bằng.',
+			'points'    => array(
+				'Penthouse Spana Tower có 52 căn trên tầng 22: tòa S1 27 căn, tòa S2 25 căn',
+				'Loại căn: studio, 1PN, 1PN+ và 2PN, thông thủy 33,7 – 96,5 m²',
+				'Trần khoảng 7 m, có gợi ý duplex tầng lửng; giá tính theo căn',
+				'Giá tầng 22 tòa S1 (12/2026): 1PN chỉ từ khoảng 3,72 tỷ (thanh toán sớm)',
+			),
+			'faq'       => array(
+				array( 'Penthouse Spana Tower có bao nhiêu căn?', 'Penthouse Spana Tower có 52 căn trên tầng 22 – tòa S1 27 căn, tòa S2 25 căn (theo tài liệu chủ đầu tư 28/7/2026 và mặt bằng tầng 22).' ),
+				array( 'Penthouse Spana Tower có những loại căn nào?', 'Tòa S1 có căn 1PN (52,3 – 65,3 m²) và 2PN (61,5 – 96,5 m²); tòa S2 có studio, 1PN, 1PN+ và 2PN (33,7 – 90,1 m² thông thủy).' ),
+				array( 'Có làm duplex penthouse Spana Tower được không?', 'Được. Trần penthouse cao khoảng 7 m, chủ đầu tư có gợi ý duplex; khách tự hoàn thiện tầng lửng và nộp phương án để ban quản lý duyệt.' ),
+				array( 'Giá penthouse Spana Tower bao nhiêu?', 'Theo bảng giá tầng 22 tòa S1 tháng 12/2026, căn 1PN chỉ từ khoảng 3,72 tỷ (thanh toán sớm), căn 2PN góc khoảng 7,43 – 8,81 tỷ tùy cách thanh toán.' ),
+			),
+		),
+		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
+	);
+
 	return $posts;
 }
 
