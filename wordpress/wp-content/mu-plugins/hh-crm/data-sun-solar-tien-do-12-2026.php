@@ -1,7 +1,7 @@
 <?php
 /**
  * Sun Solar Residence – lễ cất nóc 17/12/2026: 2 ảnh thực tế buổi lễ trên mái anh Hiệp gửi 17/12/2026.
- * Mốc tiến độ theo tin anh gửi; bàn giao dự kiến giữ theo dữ liệu dự án.
+ * Mốc tiến độ theo tin anh gửi (anh trả lời "đăng" 17/12/2026); bàn giao dự kiến giữ theo dữ liệu dự án.
  */
 
 defined( 'ABSPATH' ) || exit;

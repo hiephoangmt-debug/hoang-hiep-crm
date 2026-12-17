@@ -1139,9 +1139,9 @@
         {
             "slug": "tien-do-the-legend-da-nang-cat-noc-ban-giao",
             "title": "Tiến độ The Legend Đà Nẵng 12/2026: thân tháp vượt tầng 11, cất nóc và bàn giao 2028",
-            "publish": "2026-11-22 18:15",
+            "publish": "2026-11-22 15:30",
             "file": "bai/tien-do-the-legend-da-nang-cat-noc-ban-giao.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "sun-saphia-residence-di-son-tra",
@@ -2223,7 +2223,8 @@
             "slug": "cat-noc-nha-do-xe-times-square",
             "title": "Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square: 10.748 m² sàn, 348 chỗ ô tô tự động bên biển Mỹ Khê",
             "publish": "2026-12-16 14:45",
-            "file": "bai/cat-noc-nha-do-xe-times-square.txt"
+            "file": "bai/cat-noc-nha-do-xe-times-square.txt",
+            "rev": 2
         },
         {
             "slug": "penthouse-spana-tower",
@@ -2234,7 +2235,7 @@
         {
             "slug": "cat-noc-sun-solar-residence",
             "title": "Cất nóc Sun Solar Residence 9 Lê Duẩn: tòa 20 tầng, 256 căn hộ bên sông Hàn, dự kiến bàn giao 4/2027",
-            "publish": "2099-01-01 02:00",
+            "publish": "2026-12-17 20:00",
             "file": "bai/cat-noc-sun-solar-residence.txt"
         }
     ]

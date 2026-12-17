@@ -2985,6 +2985,7 @@ HTML
 	/* ---------------- NHÁP 16/12 – Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square (FUTA Land 16/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'cat-noc-nha-do-xe-times-square',
+		'rev'            => 2, // 17/12: thêm link về bài cất nóc Sun Solar Residence.
 		'title'          => 'Cất nóc nhà đỗ xe thông minh Đà Nẵng Times Square: 10.748 m² sàn, 348 chỗ ô tô tự động bên biển Mỹ Khê',
 		'excerpt'        => 'Sáng 16/12/2026, nhà đỗ xe thông minh (tháp CT6) thuộc Đà Nẵng Times Square – FUTA Residence cất nóc: hơn 10.748 m² sàn, 2 hầm, 7 tầng nổi, 348 chỗ ô tô cơ khí tự động và 667 chỗ xe máy, xe đạp.',
 		'keyword'        => 'cất nóc nhà đỗ xe Times Square',
@@ -3030,6 +3031,7 @@ HTML
 <li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ cùng trục biển Võ Nguyên Giáp, chịu chung bài toán giao thông tĩnh mùa du lịch.</li>
 </ul>
 <p class="src">Nguồn: thông tin chủ đầu tư công bố tại lễ cất nóc ngày 16/12/2026 (ảnh thực tế lễ cất nóc); Tuổi Trẻ 14/5/2026 về việc FUTA Residence nghiệm thu, bàn giao căn hộ.</p>
+<p>Cùng tuần, tòa căn hộ 20 tầng ở lõi Hải Châu cũng làm lễ cất nóc: xem <a href="/cat-noc-sun-solar-residence/">cất nóc Sun Solar Residence</a> (17/12/2026).</p>
 HTML
 		,
 		'seo'            => array(
@@ -3054,7 +3056,7 @@ HTML
 	);
 
 
-	/* ---------------- NHÁP 17/12 – Lễ cất nóc Sun Solar Residence (tin + 4 ảnh anh Hiệp gửi 17/12/2026). Chờ anh Hiệp trả lời "đăng". ---------------- */
+	/* ---------------- 17/12 20:00 – Lễ cất nóc Sun Solar Residence (tin + 4 ảnh anh Hiệp gửi 17/12/2026). Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'           => 'cat-noc-sun-solar-residence',
 		'title'          => 'Cất nóc Sun Solar Residence 9 Lê Duẩn: tòa 20 tầng, 256 căn hộ bên sông Hàn, dự kiến bàn giao 4/2027',
@@ -3062,7 +3064,7 @@ HTML
 		'keyword'        => 'cất nóc Sun Solar Residence',
 		'keywords_extra' => array( 'Sun Solar Residence', 'căn hộ 9 Lê Duẩn', 'căn hộ trung tâm Hải Châu', 'Sun Group Đà Nẵng' ),
 		'project'        => 'sun-solar-residence',
-		'schedule'       => '2099-01-01 00:00',
+		'schedule'       => '2026-12-17 20:00', // anh Hiệp duyệt "đăng" 17/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Sun Solar Residence', 'Tiến độ dự án', 'Sun Group' ),
 		'image'          => 'plugin:img/sun-solar/sun-solar-le-cat-noc-17-12-2026-san-le-tren-mai.jpg',

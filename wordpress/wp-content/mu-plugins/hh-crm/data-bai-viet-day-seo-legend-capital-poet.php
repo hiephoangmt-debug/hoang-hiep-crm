@@ -13,7 +13,7 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 		'keywords_extra' => array( 'tiến độ The Legend City', 'The Legend bao giờ bàn giao', 'The Legend cất nóc' ),
 		'project'  => 'the-legend-da-nang',
 		'schedule' => '2026-11-22 15:30',
-		'rev'      => 2, // 1/12/2026: ảnh flycam mới, kết cấu thân trên tầng 11.
+		'rev'      => 3, // 1/12/2026: ảnh flycam mới, kết cấu thân trên tầng 11.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'The Legend Đà Nẵng', 'Tiến độ', 'Sơn Trà' ),
 		'image'    => 'plugin:img/the-legend/the-legend-da-nang-tien-do-12-2026-flycam-cau-rong-song-han.jpg',
@@ -75,6 +75,7 @@ function hh_posts_day_seo_legend_capital_poet( $posts ) {
 <p>Với người mua để ở, chọn thanh toán bám theo tiến độ The Legend Đà Nẵng giúp "trả theo công trình", không ôm vốn quá sớm. Với người muốn tối ưu giá, phương án thanh toán sớm 95% có chiết khấu đến 12% (chính sách 17/7/2025, áp dụng đến khi có chính sách thay thế) – xem bài <a href="/gia-the-legend-da-nang-bao-nhieu/">giá The Legend bao nhiêu</a>.</p>
 <p>Cần ảnh công trường mới, lịch thanh toán và phiếu tính giá từng căn <a href="/du-an/the-legend-da-nang/">The Legend Đà Nẵng</a>, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: chính sách bán hàng chủ đầu tư ban hành 17/7/2025; Công văn 674/SXD-QLN của Sở Xây dựng Đà Nẵng; <a href="https://dantri.com.vn/bat-dong-san/tien-do-du-an-the-legend-danang-20251114105051807.htm">Dân trí</a>; <a href="https://baodautu.vn/batdongsan/chu-dau-tu-the-legend-danang-day-nhanh-tien-do-thi-cong-du-an-d433621.html">Báo Đầu tư</a>. Ảnh công trường thực tế 6/2025 và flycam 1/12/2026; mốc tương lai là dự kiến, cập nhật 12/2026.</p>
+<p>Tiến độ dự án khác ở trung tâm: xem <a href="/cat-noc-sun-solar-residence/">cất nóc Sun Solar Residence</a> 9 Lê Duẩn ngày 17/12/2026.</p>
 HTML
 		,
 		'seo'      => array(
