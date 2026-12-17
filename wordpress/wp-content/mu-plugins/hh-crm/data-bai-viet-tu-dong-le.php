@@ -260,7 +260,7 @@ HTML
 		'keywords_extra' => array( 'khu đô thị sinh thái Hòa Xuân', 'đất nền Hòa Xuân', 'trường học Cẩm Lệ', 'Cồn Dầu Hòa Xuân' ),
 		'project'  => 'sun-neo-city',
 		'schedule' => '2026-10-22 17:00',
-		'rev'      => 6, // 17/12: 4 khối nhà, trường mầm non phía sau, 3 ảnh phối cảnh – mặt bằng (anh Hiệp gửi); rev 6 nạp lại do lần trước lấy bản cũ.
+		'rev'      => 7, // 17/12: thêm bản đồ vị trí khu đất trên nền OpenStreetMap.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'    => 'plugin:img/tin-tuc/truong-tieu-hoc-hoa-xuan.jpg',
@@ -291,6 +291,7 @@ HTML
 <!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-phoi-canh-goc-cao.jpg|Trường tiểu học Hòa Xuân nhìn từ trên cao: nhà thi đấu mái vòm có bể bơi, khối lớp học mái pin năng lượng mặt trời (phối cảnh tham khảo)-->
 <!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-mat-bang-tong-the.jpg|Mặt bằng tổng thể trường tiểu học Hòa Xuân, khu đất 13.655 m²: khối 1, 2 lớp học; 3 phục vụ học tập; 4 hành chính; 5 bể bơi; khu đất trống phía sau dự kiến trường mầm non-->
 <h2>Vị trí trên bản đồ</h2>
+<!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-vi-tri-ban-do.jpg|Vị trí khu đất trường tiểu học Hòa Xuân giữa đường Lê Sỹ, Đỗ Quỳ, Cồn Dầu 18 và khu đất dự kiến trường mầm non phía sau (minh hoạ gần đúng, nền bản đồ © OpenStreetMap contributors)-->
 <p>Khu đất hiện là bãi đất trống trong lõi khu dân cư Cồn Dầu, được bao bởi các tuyến Lê Sỹ, Đỗ Quỳ và Cồn Dầu 18; xung quanh là các đường Cồn Dầu 12, 16, 17, 19 và Lê Quang Chi, phía Bắc có công viên cây xanh với lối dạo vòng tròn. Từ đây ra đường Hoàng Thế Thiện và sông Cẩm Lệ chỉ vài phút. Khu đất phía sau trường (phía Tây Nam) dự kiến xây trường mầm non (theo thông tin đang chia sẻ) – khi hoàn thành, khu này có cả mầm non lẫn tiểu học công lập liền kề.</p>
 <h2>Nằm trong đề án trường lớp 2026 – 2030</h2>
 <p>HĐND thành phố đã thông qua đề án đầu tư trường lớp mầm non và phổ thông công lập giai đoạn 2026 – 2030 với tổng kinh phí gần <strong>28.500 tỷ đồng</strong> (<a href="https://vov.vn/xa-hoi/da-nang-dau-tu-gan-28500-ty-dong-xay-dung-nang-cap-truong-hoc-thiet-bi-day-hoc-post1320232.vov">VOV</a>), ưu tiên các khu đô thị mới đông dân. Cùng khu vực, thành phố đã phê duyệt chủ trương đầu tư <strong>hạ tầng Khu liên hợp thể dục thể thao Hòa Xuân</strong>, tổng mức hơn 233,7 tỷ đồng, thực hiện 2025 – 2029.</p>
