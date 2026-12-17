@@ -3053,5 +3053,75 @@ HTML
 		),
 	);
 
+
+	/* ---------------- NHÁP 17/12 – Lễ cất nóc Sun Solar Residence (tin + 4 ảnh anh Hiệp gửi 17/12/2026). Chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'           => 'cat-noc-sun-solar-residence',
+		'title'          => 'Cất nóc Sun Solar Residence 9 Lê Duẩn: tòa 20 tầng, 256 căn hộ bên sông Hàn, dự kiến bàn giao 4/2027',
+		'excerpt'        => 'Ngày 17/12/2026, Sun Solar Residence tại 9 Lê Duẩn (Hải Châu, Đà Nẵng) tổ chức lễ cất nóc. Tòa căn hộ 20 tầng với 256 căn, sở hữu lâu dài, bàn giao nội thất liền tường, dự kiến bàn giao tháng 4/2027.',
+		'keyword'        => 'cất nóc Sun Solar Residence',
+		'keywords_extra' => array( 'Sun Solar Residence', 'căn hộ 9 Lê Duẩn', 'căn hộ trung tâm Hải Châu', 'Sun Group Đà Nẵng' ),
+		'project'        => 'sun-solar-residence',
+		'schedule'       => '2099-01-01 00:00',
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Sun Solar Residence', 'Tiến độ dự án', 'Sun Group' ),
+		'image'          => 'plugin:img/sun-solar/sun-solar-le-cat-noc-17-12-2026-san-le-tren-mai.jpg',
+		'image_alt'      => 'Cất nóc Sun Solar Residence: sân lễ trên mái tòa tháp 9 Lê Duẩn ngày 17/12/2026 (ảnh thực tế)',
+		'content'        => <<<HTML
+<p><strong>Cất nóc Sun Solar Residence</strong> diễn ra ngày 17/12/2026 trên mái tòa tháp tại số 9 Lê Duẩn, phường Hải Châu, Đà Nẵng. Đây là mốc kết thúc phần kết cấu thân của tòa căn hộ 20 tầng với 256 căn hộ, nằm ở lõi trung tâm thành phố, cách cầu sông Hàn khoảng 300 m.</p>
+<p>Sau lễ cất nóc, dự án chuyển sang giai đoạn hoàn thiện mặt ngoài, cơ điện và nội thất. Theo thông tin cập nhật cùng ngày, Sun Solar Residence dự kiến bàn giao tháng 4/2027.</p>
+<!--hh-featured-->
+<h2>Cất nóc Sun Solar Residence: thông tin chính</h2>
+<table>
+<tbody>
+<tr><th>Ngày cất nóc</th><td>17/12/2026</td></tr>
+<tr><th>Vị trí</th><td>9 Lê Duẩn, phường Hải Châu, Đà Nẵng</td></tr>
+<tr><th>Quy mô</th><td>1 tòa 20 tầng nổi, 256 căn hộ</td></tr>
+<tr><th>Hình thức sở hữu</th><td>Sở hữu lâu dài</td></tr>
+<tr><th>Bàn giao</th><td>Nội thất liền tường; dự kiến tháng 4/2027</td></tr>
+</tbody>
+</table>
+<!--hh-img:img/sun-solar/sun-solar-le-cat-noc-17-12-2026-phat-bieu.jpg|Phát biểu tại lễ cất nóc Sun Solar Residence ngày 17/12/2026 trên mái tòa tháp (ảnh thực tế)-->
+<h2>Sun Solar Residence nằm ở đâu?</h2>
+<p>Dự án nằm trên trục Lê Duẩn, khu trung tâm hành chính – thương mại của Đà Nẵng. Từ đây đi bộ ra bờ sông Hàn, phố đi bộ Bạch Đằng và chợ Hàn chỉ vài phút; ra sân bay quốc tế Đà Nẵng hoặc biển Mỹ Khê khoảng 10 phút.</p>
+<p>Quỹ đất xây căn hộ mới ở lõi Hải Châu rất ít, nên các dự án như Sun Solar Residence thường được chú ý vì vị trí khó tìm thêm. Thông tin chi tiết về mặt bằng, loại căn và chính sách xem tại <a href="/du-an/sun-solar-residence/">trang dự án Sun Solar Residence</a>.</p>
+<h2>Tiến độ trước lễ cất nóc Sun Solar Residence</h2>
+<p>Đầu tháng 11/2026, flycam công trường cho thấy tòa tháp đang thi công phần thân, có lưới bao che và cần trục tháp hoạt động. Chỉ khoảng một tháng rưỡi sau, phần kết cấu đã lên tới mái và tổ chức lễ cất nóc Sun Solar Residence ngày 17/12/2026. Lễ được tổ chức ngay trên sàn mái, với phông nền phối cảnh tòa tháp bên sông Hàn và đại diện chủ đầu tư, ban quản lý dự án, nhà thầu thi công tham dự.</p>
+<h2>Sau cất nóc Sun Solar Residence còn những việc gì?</h2>
+<ul>
+<li><strong>Hoàn thiện mặt ngoài:</strong> lắp kính, lan can, sơn và tháo dỡ giàn giáo bao che.</li>
+<li><strong>Cơ điện và thang máy:</strong> điện, nước, phòng cháy chữa cháy, điều hòa trung tâm cho khu tiện ích.</li>
+<li><strong>Hoàn thiện căn hộ:</strong> bàn giao nội thất liền tường theo tiêu chuẩn của chủ đầu tư.</li>
+<li><strong>Tiện ích:</strong> hồ bơi bốn mùa, gym – yoga, spa, khu vui chơi trẻ em theo thiết kế đã công bố.</li>
+<li><strong>Nghiệm thu và bàn giao:</strong> mốc dự kiến tháng 4/2027.</li>
+</ul>
+<h2>Cất nóc Sun Solar Residence có ý nghĩa gì với người mua?</h2>
+<p>Với dự án căn hộ hình thành trong tương lai, cất nóc là mốc cho thấy phần thô đã hoàn tất, rủi ro chậm tiến độ phần kết cấu không còn. Người đã mua có thể theo dõi lịch hoàn thiện để chuẩn bị nhận nhà; người đang cân nhắc có thêm cơ sở để đánh giá khả năng bàn giao đúng hẹn.</p>
+<p>Từ nay đến khi bàn giao, người mua nên theo dõi lịch thanh toán còn lại, kiểm tra tiêu chuẩn bàn giao nội thất liền tường trong hợp đồng và hỏi rõ phí quản lý vận hành dự kiến.</p>
+<h2>Cùng đợt: các dự án cất nóc gần đây ở Đà Nẵng</h2>
+<p>Gần đây Đà Nẵng có thêm nhiều công trình cất nóc. Xem thêm <a href="/cat-noc-nha-do-xe-times-square/">cất nóc nhà đỗ xe thông minh Times Square</a> bên biển Mỹ Khê và <a href="/tien-do-the-legend-da-nang-cat-noc-ban-giao/">tiến độ cất nóc, bàn giao The Legend Đà Nẵng</a>. Dự án cùng chủ đầu tư bên sông Hàn: <a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a>.</p>
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Cất nóc Sun Solar Residence đúng thời điểm cuối năm giúp mốc bàn giao 4/2027 trở nên rõ hơn. Với chỉ 256 căn ở vị trí trung tâm Hải Châu, nguồn hàng chuyển nhượng sau bàn giao sẽ ít; người mua để ở nên chọn căn theo hướng nhìn sông Hàn và tầng, còn người mua cho thuê nên tính kỹ tiền thuê so với tổng giá. Chính sách tháng 12 các dự án Sun Group xem tại <a href="/chinh-sach-bang-tinh/">trang chính sách bán hàng</a>.</p>
+<p>Thông tin dự án khi ra mắt được <a href="https://vnexpress.net/sun-group-ra-mat-thap-can-ho-cao-cap-giua-trung-tam-da-nang-4894133.html">VnExpress</a> đưa tin. Cần mặt bằng, bảng giá và chính sách mới nhất Sun Solar Residence, nhắn Zalo Hoàng Hiệp 0904 567 009.</p>
+<p class="src">Nguồn: thông tin và ảnh lễ cất nóc ngày 17/12/2026; thông số dự án theo chủ đầu tư công bố.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Cất nóc Sun Solar Residence 17/12/2026: 256 căn Lê Duẩn',
+			'desc'      => 'Cất nóc Sun Solar Residence 9 Lê Duẩn, Hải Châu, Đà Nẵng ngày 17/12/2026: tòa 20 tầng, 256 căn sở hữu lâu dài, dự kiến bàn giao 4/2027. Xem ảnh lễ.',
+			'points'    => array(
+				'Cất nóc Sun Solar Residence ngày 17/12/2026 tại 9 Lê Duẩn, Hải Châu',
+				'Tòa 20 tầng, 256 căn hộ, sở hữu lâu dài',
+				'Bàn giao nội thất liền tường, dự kiến tháng 4/2027',
+			),
+			'faq'       => array(
+				array( 'Sun Solar Residence cất nóc khi nào?', 'Lễ cất nóc Sun Solar Residence diễn ra ngày 17/12/2026 tại 9 Lê Duẩn, Hải Châu, Đà Nẵng.' ),
+				array( 'Sun Solar Residence bao giờ bàn giao?', 'Theo thông tin cập nhật ngày cất nóc, dự án dự kiến bàn giao tháng 4/2027, bàn giao nội thất liền tường.' ),
+				array( 'Sun Solar Residence có bao nhiêu căn?', 'Dự án có 256 căn hộ trong 1 tòa 20 tầng, hình thức sở hữu lâu dài.' ),
+			),
+		),
+		'sources'        => array( 'https://vnexpress.net/sun-group-ra-mat-thap-can-ho-cao-cap-giua-trung-tam-da-nang-4894133.html' ),
+	);
+
 	return $posts;
 }

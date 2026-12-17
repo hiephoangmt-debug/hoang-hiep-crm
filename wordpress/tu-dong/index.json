@@ -2230,6 +2230,12 @@
             "title": "Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá",
             "publish": "2026-12-17 10:15",
             "file": "bai/penthouse-spana-tower.txt"
+        },
+        {
+            "slug": "cat-noc-sun-solar-residence",
+            "title": "Cất nóc Sun Solar Residence 9 Lê Duẩn: tòa 20 tầng, 256 căn hộ bên sông Hàn, dự kiến bàn giao 4/2027",
+            "publish": "2099-01-01 02:00",
+            "file": "bai/cat-noc-sun-solar-residence.txt"
         }
     ]
 }
