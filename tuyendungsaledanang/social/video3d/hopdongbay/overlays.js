@@ -12,4 +12,6 @@ const ST={bay:['BAY RỒI! 🌀',90,330,-7],ui:['ÚI!',620,760,8],bonk:['BONK! �
  await shot(`<div style="position:absolute;inset:0;background:rgba(27,45,107,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
   <div style="font-size:64px;font-weight:900;color:#fff;line-height:1.35;padding:0 70px">Ở team mình, khách tin<br>vì mình nhiệt tình.<br><span style="color:#ffd60a">Ướt chút không sao 😌</span></div>
   <div style="margin-top:60px;font-size:52px;font-weight:900;color:#fff;background:#f47c20;border-radius:60px;padding:22px 60px">Link ứng tuyển ở bio 👆</div></div>`,'end.png');
+ const K=JSON.parse(fs.readFileSync('ke.json','utf8'));fs.mkdirSync('sub',{recursive:true});
+ for(let i=0;i<K.length;i++) await shot(`<div style="position:absolute;top:1640px;left:50px;right:50px;text-align:center"><span style="display:inline-block;background:#ffd60a;color:#111;font-weight:800;font-size:50px;line-height:1.3;padding:12px 28px;border-radius:16px;border:5px solid #1B2D6B">${K[i][1]}</span></div>`,`sub/${String(i).padStart(2,'0')}.png`);
  await b.close();})();

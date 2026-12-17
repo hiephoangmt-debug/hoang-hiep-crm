@@ -16,9 +16,16 @@ fc.append(f'[cv]scale=1080:1920:flags=lanczos,fps=30,tpad=stop_mode=clone:stop_d
 n=4;cur='v0'
 def ov(png,a,b):
     global n,cur;inp.extend(['-i',png]);fc.append(f"[{cur}][{n}:v]overlay=0:0:enable='between(t,{a},{b})'[v{n}]");cur=f'v{n}';n+=1
-ov('brand.png',0,END);ov('hook.png',0,3.4)
+ov('brand.png',0,END)
 for k,a,b in ST:ov(f'st-{k}.png',a,b)
+KE=[0.3,4.0,6.9,11.0,15.4,20.2,23.3,27.9,30.8,33.8]
+dur=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
+for i,a in enumerate(KE):ov(f'sub/{i:02d}.png',a,a+dur(f'voice/{i:02d}.wav')+0.3)
 ov('end.png',END,LEN)
 fc.append(f'[{cur}]format=yuv420p[vo]')
-inp+=['-i','sfx.wav'];fc.append(f'[ca]aresample=48000,apad[na];[{n}:a]volume=0.8[fx];[na][fx]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-3,alimiter=limit=0.6:level=false,afade=t=out:st={LEN-1.5}:d=1.5[ao]')
+vn=[];vi=n
+for i,a in enumerate(KE):
+    inp.extend(['-i',f'voice/{i:02d}.wav']);ms=int(a*1000);fc.append(f'[{vi}:a]aresample=48000,adelay={ms}|{ms},apad[k{i}]');vn.append(f'[k{i}]');vi+=1
+fc.append(''.join(vn)+f'amix=inputs={len(KE)}:duration=longest:normalize=0,volume=1.6,asplit=2[voi][sc]');n=vi
+inp+=['-i','sfx.wav'];fc.append(f'[ca]aresample=48000,apad,volume=0.7[na0];[na0][sc]sidechaincompress=threshold=0.03:ratio=6:release=300[na];[{n}:a]volume=0.7[fx];[na][fx][voi]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-15:TP=-3,alimiter=limit=0.6:level=false,afade=t=out:st={LEN-1.5}:d=1.5[ao]')
 subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',';'.join(fc),'-map','[vo]','-map','[ao]','-c:v','libx264','-preset','medium','-crf','20','-c:a','aac','-b:a','160k','-t',str(LEN),'-movflags','+faststart','gacon-hop-dong-bay.mp4'],check=True);print('ok')
