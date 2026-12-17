@@ -260,7 +260,7 @@ HTML
 		'keywords_extra' => array( 'khu đô thị sinh thái Hòa Xuân', 'đất nền Hòa Xuân', 'trường học Cẩm Lệ', 'Cồn Dầu Hòa Xuân' ),
 		'project'  => 'sun-neo-city',
 		'schedule' => '2026-10-22 17:00',
-		'rev'      => 5, // 17/12: 4 khối nhà, trường mầm non phía sau, 3 ảnh phối cảnh – mặt bằng (anh Hiệp gửi).
+		'rev'      => 6, // 17/12: 4 khối nhà, trường mầm non phía sau, 3 ảnh phối cảnh – mặt bằng (anh Hiệp gửi); rev 6 nạp lại do lần trước lấy bản cũ.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'    => 'plugin:img/tin-tuc/truong-tieu-hoc-hoa-xuan.jpg',
