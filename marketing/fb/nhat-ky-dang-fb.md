@@ -509,5 +509,5 @@
 | CHỜ | Hoàng Hiệp | 18/12 | (bài web 16/12 14:45, dời vì video FTZ lấy khung 17:00 17/12) Cất nóc nhà để xe Times Square | /cat-noc-nha-do-xe-times-square/ |
 | 17/12/2026 | TikTok | 12:50 (dời lên theo anh Hiệp) | VIDEO Đường nối FTZ số 4 – FTZ số 6 (472304747) | — |
 | 17/12/2026 | Threads | 12:50 | VIDEO Đường nối FTZ 4 – FTZ 6 (472304793) | /khu-thuong-mai-tu-do-da-nang/ |
-| 17/12/2026 | YouTube Shorts | 12:52 | VIDEO Đường nối FTZ 4 – FTZ 6, bìa IMG_1515 (472304835) | /khu-thuong-mai-tu-do-da-nang/ |
+| 17/12/2026 | YouTube Shorts | 15:36 (lần 12:52 lỗi hết hạn mức tải video/ngày của YouTube, đăng lại sau khi hạn mức đặt lại lúc 15:00) | VIDEO Đường nối FTZ 4 – FTZ 6, bìa IMG_1515 (472447196) https://www.youtube.com/shorts/Sa2NGAZXbm4 | /khu-thuong-mai-tu-do-da-nang/ |
 | 17/12/2026 | Hoàng Hiệp | 12:50 (bài thứ 2 trong ngày, bỏ lượt 17:00) | VIDEO Đường nối FTZ 4 – FTZ 6 – hook "Một con đường 7,63 km, vốn dự kiến 1.164,7 tỷ…" (472304885) | — |
