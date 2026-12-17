@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "363 căn Casamia Balanca",
+  "5 DÒNG",
+  "anh chị hợp dòng nào?"
+ ],
+ "question": "Dòng nào nhiều căn nhất?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d17/cm-dap-xe-noi-khu.jpg",
+ "data_title": [
+  "Cơ cấu sản phẩm",
+  "CASAMIA"
+ ],
+ "rows": [
+  [
+   "106",
+   "Forestside Villa",
+   "Nhiều căn nhất"
+  ],
+  [
+   "97",
+   "Park Home",
+   "Song lập, đất 178 m²"
+  ],
+  [
+   "67",
+   "Waterside Villa",
+   "Dòng ven sông"
+  ],
+  [
+   "47 · 46",
+   "Park Villa · The Boutique",
+   "Tổng 363 sản phẩm"
+  ]
+ ],
+ "note": "Nguồn: chủ đầu tư",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d17/cm-phong-khach-gia-dinh.jpg",
+ "photo_caption": "Casamia Balanca (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

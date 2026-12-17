@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Biệt thự Hội An cho thuê",
+  "1,5–3%",
+  "một năm – vì sao?"
+ ],
+ "question": "Có nên vay 70%?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d17/cm-phong-khach-cay-ru.jpg",
+ "data_title": [
+  "Bài toán dòng tiền",
+  "CASAMIA"
+ ],
+ "rows": [
+  [
+   "1,5–3%",
+   "Lợi suất ròng/năm",
+   "Trả tiền mặt, giả định"
+  ],
+  [
+   "3,5 tr",
+   "Giá thuê/đêm giả định",
+   "Mức thấp villa Cẩm Thanh"
+  ],
+  [
+   "24 tháng",
+   "Ân hạn gốc, lãi 0%",
+   "Theo CSBH 09/09/2026"
+  ],
+  [
+   "7,3 tr",
+   "Giá/đêm để đủ trả lãi",
+   "Khi vay 70%, lãi 10%"
+  ]
+ ],
+ "note": "Bảng tính giả định, không phải lợi nhuận đảm bảo",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d17/cm-ban-cong-day-nha.jpg",
+ "photo_caption": "Casamia Balanca (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Sun Saphia nằm ở",
+  "CỰC PHÍA BẮC",
+  "năm 2050"
+ ],
+ "question": "Cực này làm gì?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d16/sun-saphia-cdt-toa-thap-ngay.jpg",
+ "data_title": [
+  "Quy hoạch chung 2050",
+  "ĐÀ NẴNG"
+ ],
+ "rows": [
+  [
+   "11.870",
+   "km² quy hoạch",
+   "Gồm đặc khu Hoàng Sa"
+  ],
+  [
+   "3 vùng",
+   "3 cực · 2 trục · 4 hành lang",
+   "QĐ 2016/QĐ-TTg"
+  ],
+  [
+   "~30",
+   "Đô thị đến 2050",
+   "Ngắn hạn 2040, tầm nhìn 2075"
+  ],
+  [
+   "Cực Bắc",
+   "Dịch vụ · du lịch · tài chính",
+   "Có khu biển Sơn Thủy"
+  ]
+ ],
+ "note": "Nguồn: Báo Đà Nẵng 22/10/2026",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d16/sun-saphia-tien-ich-ho-boi-2.jpg",
+ "photo_caption": "Sun Saphia Residence (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}

@@ -1,0 +1,85 @@
+{
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "tag": "QUY HOẠCH · SUN SAPHIA RESIDENCE",
+ "title": "CỰC PHÍA BẮC",
+ "stats": [
+  [
+   "3 vùng",
+   "3 cực · 2 trục"
+  ],
+  [
+   "11.870",
+   "km² quy hoạch"
+  ],
+  [
+   "~30",
+   "đô thị đến 2050"
+  ]
+ ],
+ "note": "Theo Báo Đà Nẵng 22/10/2026 · QĐ 2016/QĐ-TTg · Phối cảnh dự án",
+ "headline": [
+  [
+   "Quy hoạch chung 2050",
+   "big",
+   0
+  ],
+  [
+   "CỰC PHÍA BẮC",
+   "script",
+   300
+  ],
+  [
+   "khu biển Sơn Thủy",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Quy hoạch chung 2050",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "CỰC PHÍA BẮC",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "khu biển Sơn Thủy",
+     "script"
+    ]
+   ],
+   "dx": 60
+  }
+ ]
+}

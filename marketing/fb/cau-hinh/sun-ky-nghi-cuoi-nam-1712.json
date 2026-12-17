@@ -1,0 +1,85 @@
+{
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "tag": "DU LỊCH · SUN SAPHIA RESIDENCE",
+ "title": "HẠNG 4",
+ "stats": [
+  [
+   "Hạng 4",
+   "Lonely Planet"
+  ],
+  [
+   "~90%",
+   "Hội An kín phòng"
+  ],
+  [
+   "Duy nhất",
+   "đại diện châu Á"
+  ]
+ ],
+ "note": "Theo VnExpress 13/11, Tuổi Trẻ 7/12/2026 · Phối cảnh dự án",
+ "headline": [
+  [
+   "Lonely Planet",
+   "big",
+   0
+  ],
+  [
+   "ĐÀ NẴNG HẠNG 4",
+   "script",
+   300
+  ],
+  [
+   "kỳ nghỉ cuối năm",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Lonely Planet",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "ĐÀ NẴNG HẠNG 4",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "kỳ nghỉ cuối năm",
+     "script"
+    ]
+   ],
+   "dx": 60
+  }
+ ]
+}

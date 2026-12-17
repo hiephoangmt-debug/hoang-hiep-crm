@@ -1,0 +1,39 @@
+{
+ "hook": [
+  "Lonely Planet xếp",
+  "HẠNG 4",
+  "dịp năm mới"
+ ],
+ "question": "Khách ở đâu khi kín phòng?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/sun-saphia-cdt-dem-tren-cao-bien.jpg",
+ "data_title": [
+  "Kỳ nghỉ cuối năm",
+  "ĐÀ NẴNG"
+ ],
+ "rows": [
+  [
+   "Hạng 4",
+   "Lonely Planet",
+   "Giáng sinh – năm mới"
+  ],
+  [
+   "Duy nhất",
+   "Đại diện châu Á",
+   "Trong top 10"
+  ],
+  [
+   "~90%",
+   "Hội An kín phòng",
+   "24/12 – 1/1"
+  ],
+  [
+   "Kín",
+   "Phòng đêm giao thừa",
+   "Một resort ven biển ĐN"
+  ]
+ ],
+ "note": "Nguồn: VnExpress 13/11, Tuổi Trẻ 7/12/2026",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/ss-hoanghon.jpg",
+ "photo_caption": "Sun Saphia Residence (phối cảnh)",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
