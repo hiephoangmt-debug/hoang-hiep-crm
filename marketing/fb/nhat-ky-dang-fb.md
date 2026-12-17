@@ -491,7 +491,7 @@
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Sống chậm ven sông Cổ Cò – bộ 3 ảnh (470458071) | – |
 | 17/12 (hết CHỜ) | Sun | 17/12 | quy-hoach-chung-2050 → 09:00; ky-nghi-cuoi-nam → 19:00; den-long-hoi-an → link phụ bình luận 19:00 | |
 | 16/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "4 giấy tờ trước khi cọc"): Hội nghị công bố quy hoạch chung Đà Nẵng 2050 – hook: "Quy hoạch chung Đà Nẵng đến 2050 đã chính thức công bố. Nhưng mua đất, mua căn thì đừng chỉ đọc quy hoạch chung." – thẻ poster xanh nền sông Hàn; tin phụ THPT Hòa Xuân 1 câu (470541450) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
-| CHỜ | Hoàng Hiệp | 17/12 11:00 | (bài web 16/12 08:45) Trường THPT Hòa Xuân – khung 17:00 ngày 16/12 đã dành cho video anh gửi | /truong-thpt-hoa-xuan/ (200) |
+| (hết CHỜ) | Hoàng Hiệp | 17/12 11:00 | Trường THPT Hòa Xuân – đã đăng 11:00 17/12 | /truong-thpt-hoa-xuan/ |
 | 16/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:00 | VIDEO Tin hạ tầng 15/12: công bố quy hoạch chung 2050, 13 dự án >136.000 tỷ – bản dọc, bìa 9:16 (470620075) | – |
 | 16/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:05 | VIDEO Tin hạ tầng 15/12 (470620318) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
 | 16/12/2026 | YouTube Shorts (brand Sun) | 13:10 | VIDEO Tin hạ tầng 15/12 – bản dọc, bìa 9:16 (470620231) | /hoi-nghi-cong-bo-quy-hoach-chung-da-nang/ |
@@ -505,3 +505,5 @@
 | 17/12/2026 | Casamia | 19:30 | 5 dòng sản phẩm (Forestside 106, Park Home 97, Waterside 67, Park Villa 47, Boutique 46) – thẻ (nền biệt thự hồ bơi ven sông) + 3 ảnh (phòng khách gia đình, BBQ sân vườn, đạp xe nội khu) (472129142) | /du-an/casamia-balanca-hoi-an/ |
 | 17/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | 5 dòng sản phẩm Casamia – bộ 3 ảnh (472129305) | – |
 | CHƯA ĐĂNG | Threads | 17/12 | Threads 09:05 bị từ chối quyền khi tạo → chưa tạo 4 bài Threads hôm nay, chờ anh Hiệp | |
+| 17/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "Sắp mở đường"): Trường THPT Hòa Xuân – hook: "Con học cấp 3 ở đâu là câu hỏi nhiều gia đình ở Hòa Xuân phải tính khi chọn nhà." – thẻ poster xanh nền flycam Hòa Xuân (472217444) | /truong-thpt-hoa-xuan/ |
+| CHỜ | Hoàng Hiệp | 17/12 17:00 | (bài web 16/12 14:45) Cất nóc nhà để xe Times Square | /cat-noc-nha-do-xe-times-square/ |
