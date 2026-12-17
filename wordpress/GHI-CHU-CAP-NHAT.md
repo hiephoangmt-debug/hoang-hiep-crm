@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.512 (17/12/2026)
+- Tin tòa căn hộ – khách sạn 37 phòng Dương Đình Nghệ chuyển sang Đã giao dịch (anh Hiệp báo đã bán).
+
 ## 2.20.511 (17/12/2026)
 - Đăng tin bán tòa căn hộ dịch vụ 7 tầng lô góc Phước Mỹ 1 (Sơn Trà), 62 tỷ.
 

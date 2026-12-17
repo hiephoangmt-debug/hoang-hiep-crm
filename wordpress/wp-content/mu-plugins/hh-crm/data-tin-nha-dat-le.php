@@ -556,7 +556,7 @@ function hh_single_listing_dataset() {
 		'alt'     => 'Tòa căn hộ – khách sạn 37 phòng đường Dương Đình Nghệ, Sơn Trà, gần biển Mỹ Khê Đà Nẵng',
 		'meta'    => array(
 			'hh_deal'        => 'ban',
-			'hh_status'      => 'con-hang',
+			'hh_status'      => 'da-giao-dich', // 17/12/2026: anh Hiệp báo đã bán.
 			'hh_price'       => 80000,
 			'hh_price_max'   => 89000,
 			'hh_negotiable'  => '1',
