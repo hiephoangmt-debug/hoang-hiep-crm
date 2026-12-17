@@ -1,0 +1,85 @@
+{
+ "tag": "HẠ TẦNG XÃ HỘI · HÒA XUÂN",
+ "title": "THPT HÒA XUÂN",
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "stats": [
+  [
+   "190,74",
+   "tỷ đồng"
+  ],
+  [
+   "50 lớp",
+   "~2.250 học sinh"
+  ],
+  [
+   "34.000",
+   "m² khu đất"
+  ]
+ ],
+ "note": "Theo QĐ chủ trương đầu tư 14/12/2026 · Ảnh flycam Hòa Xuân 8/2025",
+ "headline": [
+  [
+   "Hòa Xuân sắp có",
+   "big",
+   0
+  ],
+  [
+   "TRƯỜNG CẤP 3",
+   "script",
+   300
+  ],
+  [
+   "công lập mới",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Hòa Xuân sắp có",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "TRƯỜNG CẤP 3",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "công lập mới",
+     "script"
+    ]
+   ],
+   "dx": 60
+  }
+ ]
+}
