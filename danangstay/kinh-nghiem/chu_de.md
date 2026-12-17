@@ -4,6 +4,8 @@ Mỗi sáng, lịch tự động lấy dòng `[ ]` đầu tiên, viết bản VI
 
 Ưu tiên bài **theo mùa** khi sắp tới dịp: Tết, pháo hoa DIFF, hè. Lịch tự động được phép đưa một bài theo mùa lên trước.
 
+**Dòng có [PQ]** (người dùng yêu cầu 17/12/2026: "lâu lâu có bài link với trang Phú Quốc"): bài có 1 đoạn tự nhiên + 1 link sang phuquoc-today.com (bản VI dùng /vi/…, bản KO /ko/…, bản EN trang tiếng Anh không tiền tố). Tìm bài liên quan bằng curl -s "https://phuquoc-today.com/wp-json/wp/v2/posts?search=<từ khóa>&_fields=link,title", chỉ dùng link trả HTTP 200. Dòng không có [PQ] thì không link Phú Quốc.
+
 Cột chuyên mục dùng: plan, places, food, culture.
 
 **Ưu tiên bài "Top 5 … nhất"** (người dùng yêu cầu 1/12/2026): các dòng "Top 5" ở đầu bảng được viết trước, khách sạn – resort cao cấp đi đầu. Bài khách sạn: chỉ nêu khách sạn thật, đang hoạt động; không ghi giá phòng cụ thể nếu không có nguồn tin cậy – ghi "liên hệ để nhận giá tốt"; mỗi mục kèm nút đặt phòng qua Vân Trần 0909 669 325. Mỗi bài đúng 5 mục, tiêu đề có chữ "Top 5" và "nhất/đẹp nhất/ngon nhất", có bảng so sánh 5 mục ở đầu bài, mỗi mục một ảnh thật.
@@ -22,6 +24,7 @@ Cột chuyên mục dùng: plan, places, food, culture.
 | [ ] | khách sạn 5 sao trung tâm Đà Nẵng | Top 5 khách sạn 5 sao tốt nhất trung tâm Đà Nẵng, gần sông Hàn | plan | 다낭 5성급 호텔 |
 | [ ] | khách sạn view biển Mỹ Khê | Top 5 khách sạn view biển Mỹ Khê đẹp nhất, giá hợp lý | plan | 미케비치 오션뷰 호텔 |
 | [ ] | khách sạn 4 sao Đà Nẵng | Top 5 khách sạn 4 sao đáng tiền nhất Đà Nẵng | plan | 다낭 4성급 호텔 |
+| [ ] | đi Phú Quốc từ Đà Nẵng | Từ Đà Nẵng đi Phú Quốc: bay thẳng mấy tiếng, hãng nào, mẹo săn vé 2027 | plan [PQ] | 다낭에서 푸꾸옥 가는 법 |
 | [ ] | villa hồ bơi riêng Đà Nẵng | Top 5 villa hồ bơi riêng đẹp nhất Đà Nẵng – Hội An | plan | 다낭 풀빌라 |
 | [x] | resort 5 sao Hội An | Top 5 khách sạn, resort cao cấp nhất Hội An: biển Hà My, ven sông, phố cổ | plan | 호이안 5성급 리조트 | https://danangstay.com.vn/vi/top-5-khach-san-resort-hoi-an/
 | [x] | khách sạn cao cấp Huế | Top 5 khách sạn, resort cao cấp nhất Huế: bên sông Hương, Lăng Cô | plan | 후에 고급 호텔 | https://danangstay.com.vn/vi/top-5-khach-san-hue/
@@ -30,12 +33,14 @@ Cột chuyên mục dùng: plan, places, food, culture.
 | [ ] | món ăn phải thử ở Đà Nẵng | Top 5 món ăn nhất định phải thử ở Đà Nẵng (và quán người địa phương ăn) | food | 다낭 꼭 먹어야 할 음식 |
 | [ ] | khách sạn view biển đẹp nhất Đà Nẵng | Top 5 khu nghỉ dưỡng, khách sạn view biển đẹp nhất Đà Nẵng | plan | 다낭 오션뷰 호텔 |
 | [ ] | điểm ngắm hoàng hôn Đà Nẵng | Top 5 điểm ngắm hoàng hôn đẹp nhất Đà Nẵng – Hội An | places | 다낭 일몰 명소 |
+| [ ] | Đà Nẵng hay Phú Quốc mùa đông | Mùa đông nên đi Đà Nẵng hay Phú Quốc? So sánh thời tiết, biển, chi phí | plan [PQ] | 겨울 다낭 푸꾸옥 비교 |
 | [ ] | chùa đẹp nhất Đà Nẵng | Top 5 ngôi chùa đẹp nhất Đà Nẵng – Hội An nên ghé | culture | 다낭 사원 |
 | [ ] | trải nghiệm miễn phí Đà Nẵng | Top 5 trải nghiệm miễn phí hay nhất ở Đà Nẵng | plan | 다낭 무료 여행지 |
 | [ ] | đặc sản mua về Đà Nẵng | Top 5 đặc sản Đà Nẵng nên mua làm quà (và mua ở đâu) | food | 다낭 기념품 |
 | [ ] | quán cà phê đẹp nhất Hội An | Top 5 quán cà phê đẹp nhất Hội An: view phố cổ, sông Hoài, đồng lúa | food | 호이안 카페 추천 |
 | [ ] | điểm vui chơi trẻ em Đà Nẵng | Top 5 nơi vui chơi cho trẻ em ở Đà Nẵng – Hội An | plan | 다낭 아이와 여행 |
 | [ ] | chợ đêm Đà Nẵng | Top 5 chợ đêm, phố ăn đêm vui nhất Đà Nẵng – Hội An | food | 다낭 야시장 |
+| [ ] | lịch trình Đà Nẵng Hội An Phú Quốc | Lịch trình 7 ngày Đà Nẵng – Hội An – Phú Quốc: đi gì trước, bay chặng nào | plan [PQ] | 다낭 호이안 푸꾸옥 일정 |
 | [ ] | lăng tẩm đẹp nhất Huế | Top 5 lăng tẩm, di tích đẹp nhất Huế nên đi | culture | 후에 황릉 추천 |
 | [ ] | cung đường đẹp nhất Đà Nẵng | Top 5 cung đường đẹp nhất quanh Đà Nẵng: Hải Vân, Sơn Trà, ven biển | places | 다낭 드라이브 코스 |
 | [ ] | khu nghỉ dưỡng sang nhất Đà Nẵng | Top 5 resort sang nhất Đà Nẵng – Hội An cho kỳ nghỉ đặc biệt | plan | 다낭 럭셔리 리조트 |
@@ -51,6 +56,7 @@ Cột chuyên mục dùng: plan, places, food, culture.
 | [x] | bán đảo Sơn Trà | Bán đảo Sơn Trà: chùa Linh Ứng, đỉnh Bàn Cờ, cung đường, voọc | places | 선짜반도 | https://danangstay.com.vn/vi/son-tra-ban-dao-hoang-so-cach-pho-muoi-phut-vi/ (viết lại bài cũ)
 | [x] | điểm check in Đà Nẵng | Top 20 điểm check-in đẹp nhất Đà Nẵng 2026 (kèm giờ chụp đẹp) | places | 다낭 사진 명소 | https://danangstay.com.vn/vi/diem-check-in-da-nang/
 | [ ] | quán ăn ngon Đà Nẵng | Top 25 quán ăn ngon ở Đà Nẵng người địa phương hay ăn | food | 다낭 현지 맛집 |
+| [ ] | biển Đà Nẵng và biển Phú Quốc | Biển Đà Nẵng và biển Phú Quốc khác nhau thế nào: tắm, lặn, ngắm hoàng hôn | places [PQ] | 다낭 푸꾸옥 해변 비교 |
 | [x] | giao thừa Đà Nẵng 2027 | Đón giao thừa 2027 ở Đà Nẵng: countdown, pháo hoa, nơi xem đẹp | plan | 다낭 새해 카운트다운 | https://danangstay.com.vn/vi/giao-thua-da-nang-2027/
 | [ ] | điểm check in Hội An | Top 15 điểm check-in đẹp ở Hội An: phố cổ, làng quê, biển | places | 호이안 사진 명소 |
 | [ ] | quán hải sản ngon Đà Nẵng | Top 12 quán hải sản ngon, giá rõ ràng ở Đà Nẵng | food | 다낭 해산물 맛집 |
