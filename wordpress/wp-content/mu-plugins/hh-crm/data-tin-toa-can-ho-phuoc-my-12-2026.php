@@ -2,7 +2,7 @@
 /**
  * Tin bán tòa căn hộ dịch vụ 7 tầng lô góc Phước Mỹ 1 (Sơn Trà) – anh Hiệp gửi 17/12/2026.
  * Chỉ ghi thông số anh gửi; giá thuê lại là số người bán công bố – ghi rõ "theo thông tin người bán".
- * Ảnh: ảnh thực tế anh gửi, đã làm mờ người qua đường. NHÁP: chưa require trong plugin – chỉ nạp khi anh trả lời "đăng".
+ * Ảnh: ảnh thực tế anh gửi, đã làm mờ người qua đường. Anh trả lời "đăng" 17/12/2026.
  * Nhập cùng nút Nhập dữ liệu (hh_import_single_listings); chạy lại không tạo trùng.
  */
 
