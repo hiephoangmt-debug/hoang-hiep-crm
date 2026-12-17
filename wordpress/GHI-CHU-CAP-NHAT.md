@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.510 (17/12/2026)
+- Đăng trang Penthouse Spana Tower (52 căn tầng 22); thêm 3 ảnh mặt bằng tầng 22 S1, S2 và duplex gợi ý (đã ẩn mã căn); link về từ bài penthouse Spana – Cora – S-Light.
+
 ## 2.20.509 (16/12/2026)
 - Thêm link về 3 bài Sun Saphia đợt 17 (đèn lồng Hội An, quy hoạch chung 2050, kỳ nghỉ cuối năm) từ 6 bài cũ cùng chủ đề.
 

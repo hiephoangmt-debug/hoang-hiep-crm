@@ -4092,6 +4092,7 @@ HTML
 	$sp = '/du-an/spana-tower/';
 	$posts[] = array(
 		'slug'     => 'can-duplex-spana-tower',
+		'rev'      => 2, // 17/12: thêm link về trang Penthouse Spana Tower.
 		'title'    => 'Căn duplex Spana Tower tầng 22: thêm tầng lửng, 1PN+ thành khoảng 90 m², 3PN đến 173 m²',
 		'excerpt'  => 'Căn duplex Spana Tower là gợi ý thiết kế của chủ đầu tư cho tầng 22 – tầng trên cùng tòa S1: làm thêm tầng lửng 36 – 69 m² trong căn. Diện tích từng loại, cách bố trí và những điều cần hỏi trước khi chọn.',
 		'keyword'  => 'căn duplex Spana Tower',
@@ -4137,6 +4138,7 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Căn duplex Spana Tower hợp người muốn diện tích lớn ở Sun NeO City mà vẫn mua theo tổng giá của căn hộ thường cộng phần chênh tầng đỉnh. So sánh với Cora và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a> và bài <a href="{$chon}">nên chọn tòa nào ở Sun NeO City</a>. Nhận mặt bằng tầng chính và tầng lửng từng căn: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: bộ layout penthouse và gợi ý duplex tòa S1 Spana Tower của chủ đầu tư (11/2026); dữ liệu dự án Spana Tower. Thông số chính thức theo hợp đồng mua bán.</p>
+<p>Số căn, loại căn và giá từng tòa xem trang tổng hợp <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>.</p>
 HTML
 		,
 		'seo'      => array(
@@ -4878,6 +4880,7 @@ HTML
 	/* ---------------- 14/12 21:45 – Giá penthouse Spana Tower tầng 22 tòa S1 (bảng giá CĐT 12/2026; không ghi mã căn) ---------------- */
 	$posts[] = array(
 		'slug'     => 'gia-penthouse-spana-tower-tang-22',
+		'rev'      => 2, // 17/12: thêm link về trang Penthouse Spana Tower.
 		'title'    => 'Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ',
 		'excerpt'  => 'Bảng giá tầng 22 (tầng penthouse) tòa S1 Spana Tower tháng 12/2026 có 3 mức theo cách thanh toán: vay, thanh toán theo tiến độ và thanh toán sớm. Căn 1PN 53,3 m² thông thủy chỉ từ khoảng 3,72 tỷ (thanh toán sớm); căn 2PN lớn nhất 96,5 m² khoảng 7,43 – 8,40 tỷ. Hiệp tổng hợp theo loại căn, không ghi mã căn.',
 		'keyword'  => 'giá penthouse Spana Tower',
@@ -4932,6 +4935,7 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Giá penthouse Spana Tower tầng 22 cho thấy chênh lệch theo dãy rất lớn: cùng diện tích, dãy rẻ hơn có thể tiết kiệm hơn 1 tỷ. Người mua ở thật nên ưu tiên căn hợp hướng nắng, gió; người mua cho thuê nên so tiền chênh với mức giá thuê có thể tăng thêm nhờ view.</p>
 <p>Nếu có sẵn tiền, thanh toán sớm trước 25/12/2026 giúp giảm khoảng 11 – 12% so với giá vay. Khi so giá penthouse Spana Tower với các tầng thấp hơn, nên so cùng cách thanh toán. Hợp đồng mua bán căn hộ hình thành trong tương lai thực hiện theo <a href="https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx" target="_blank" rel="noopener">Luật Kinh doanh bất động sản</a>; nên đối chiếu phiếu tính giá và tiến độ thanh toán từng căn trước khi ký.</p>
+<p>Tổng quan 52 căn, loại căn từng tòa và mặt bằng tầng 22 xem trang <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>.</p>
 HTML
 		,
 		'seo'      => array(
@@ -5404,7 +5408,7 @@ HTML
 	);
 
 
-	/* ---------------- NHÁP 17/12 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
+	/* ---------------- 17/12 10:15 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'penthouse-spana-tower',
 		'title'    => 'Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá',
@@ -5412,7 +5416,7 @@ HTML
 		'keyword'  => 'penthouse Spana Tower',
 		'keywords_extra' => array( 'Spana Tower tầng 22', 'penthouse Hòa Xuân', 'penthouse Sun NeO City' ),
 		'project'  => 'spana-tower',
-		'schedule' => '2099-01-01 00:00',
+		'schedule' => '2026-12-17 10:15',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Spana Tower', 'Penthouse', 'Sun NeO City' ),
 		'image'    => 'plugin:img/spana-tower/spana-tower-phoi-canh-tren-cao-ven-song.jpg',

@@ -1875,7 +1875,8 @@
             "slug": "can-duplex-spana-tower",
             "title": "Căn duplex Spana Tower tầng 22: thêm tầng lửng, 1PN+ thành khoảng 90 m², 3PN đến 173 m²",
             "publish": "2026-12-08 20:30",
-            "file": "bai/can-duplex-spana-tower.txt"
+            "file": "bai/can-duplex-spana-tower.txt",
+            "rev": 2
         },
         {
             "slug": "nguoi-nuoc-ngoai-mua-can-ho-the-filmore",
@@ -2135,7 +2136,8 @@
             "slug": "gia-penthouse-spana-tower-tang-22",
             "title": "Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ",
             "publish": "2026-12-14 21:45",
-            "file": "bai/gia-penthouse-spana-tower-tang-22.txt"
+            "file": "bai/gia-penthouse-spana-tower-tang-22.txt",
+            "rev": 2
         },
         {
             "slug": "quy-hoach-khong-gian-ngam-da-nang",
@@ -2226,7 +2228,7 @@
         {
             "slug": "penthouse-spana-tower",
             "title": "Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá",
-            "publish": "2099-01-01 02:00",
+            "publish": "2026-12-17 10:15",
             "file": "bai/penthouse-spana-tower.txt"
         }
     ]
