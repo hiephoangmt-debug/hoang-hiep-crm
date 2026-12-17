@@ -260,7 +260,7 @@ HTML
 		'keywords_extra' => array( 'khu đô thị sinh thái Hòa Xuân', 'đất nền Hòa Xuân', 'trường học Cẩm Lệ', 'Cồn Dầu Hòa Xuân' ),
 		'project'  => 'sun-neo-city',
 		'schedule' => '2026-10-22 17:00',
-		'rev'      => 3, // 16/12: thêm link về bài trường THPT Hòa Xuân.
+		'rev'      => 4, // 17/12: 4 khối nhà, trường mầm non phía sau (anh Hiệp gửi).
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'    => 'plugin:img/tin-tuc/truong-tieu-hoc-hoa-xuan.jpg',
@@ -282,14 +282,13 @@ HTML
 <h2>Thiết kế: khối lớp 4 tầng, bể bơi, sân chào cờ trung tâm</h2>
 <p>Theo bản vẽ quy hoạch tổng mặt bằng và phối cảnh đang được chia sẻ, trường bố trí:</p>
 <ul>
-<li><strong>Khối lớp học</strong> 4 tầng hình chữ L, mái lắp pin năng lượng mặt trời, sân thượng trồng cây.</li>
-<li><strong>Khối phục vụ học tập</strong> và <strong>khối hành chính quản trị</strong> riêng.</li>
+<li><strong>4 khối nhà</strong>: 2 khối lớp học, khối phục vụ học tập và khối hành chính quản trị; mái lắp pin năng lượng mặt trời, sân thượng trồng cây.</li>
 <li><strong>Bể bơi</strong> trong nhà thi đấu mái vòm – tiện ích hiếm ở trường tiểu học công lập.</li>
 <li><strong>Sân chào cờ</strong> bậc cấp nhiều màu ở trung tâm, sân khấu, vườn dạo cây xanh và <strong>vườn thực nghiệm</strong> cho học sinh.</li>
 <li>Cổng chính và <strong>vịnh dừng đón/trả học sinh</strong> phía đường Lê Sỹ, tách lối vào cho giáo viên, học sinh và lối xe kỹ thuật, nhà để xe, nhà bảo vệ, trạm biến áp.</li>
 </ul>
 <h2>Vị trí trên bản đồ</h2>
-<p>Khu đất hiện là bãi đất trống trong lõi khu dân cư Cồn Dầu, được bao bởi các tuyến Lê Sỹ, Đỗ Quỳ và Cồn Dầu 18; xung quanh là các đường Cồn Dầu 12, 16, 17, 19 và Lê Quang Chi, phía Bắc có công viên cây xanh với lối dạo vòng tròn. Từ đây ra đường Hoàng Thế Thiện và sông Cẩm Lệ chỉ vài phút. Phía Tây Nam khu đất còn một phần đất trống chưa xây dựng.</p>
+<p>Khu đất hiện là bãi đất trống trong lõi khu dân cư Cồn Dầu, được bao bởi các tuyến Lê Sỹ, Đỗ Quỳ và Cồn Dầu 18; xung quanh là các đường Cồn Dầu 12, 16, 17, 19 và Lê Quang Chi, phía Bắc có công viên cây xanh với lối dạo vòng tròn. Từ đây ra đường Hoàng Thế Thiện và sông Cẩm Lệ chỉ vài phút. Khu đất phía sau trường (phía Tây Nam) dự kiến xây trường mầm non (theo thông tin đang chia sẻ) – khi hoàn thành, khu này có cả mầm non lẫn tiểu học công lập liền kề.</p>
 <h2>Nằm trong đề án trường lớp 2026 – 2030</h2>
 <p>HĐND thành phố đã thông qua đề án đầu tư trường lớp mầm non và phổ thông công lập giai đoạn 2026 – 2030 với tổng kinh phí gần <strong>28.500 tỷ đồng</strong> (<a href="https://vov.vn/xa-hoi/da-nang-dau-tu-gan-28500-ty-dong-xay-dung-nang-cap-truong-hoc-thiet-bi-day-hoc-post1320232.vov">VOV</a>), ưu tiên các khu đô thị mới đông dân. Cùng khu vực, thành phố đã phê duyệt chủ trương đầu tư <strong>hạ tầng Khu liên hợp thể dục thể thao Hòa Xuân</strong>, tổng mức hơn 233,7 tỷ đồng, thực hiện 2025 – 2029.</p>
 <h2>Phụ huynh nên theo dõi gì về trường tiểu học Hòa Xuân?</h2>
@@ -318,6 +317,7 @@ HTML
 				array( 'Trường Tiểu học Hòa Xuân mới xây ở đâu?', 'Trong Khu đô thị sinh thái Hòa Xuân, trên khu đất 13.655 m² giáp ba đường Lê Sỹ, Cồn Dầu 18 và Đỗ Quỳ.' ),
 				array( 'Khi nào xây Trường Tiểu học Hòa Xuân?', 'Chủ trương đầu tư được phê duyệt tháng 9/2026 theo thông tin đang chia sẻ; thời gian thi công chờ quyết định đầu tư chính thức.' ),
 				array( 'Trường tiểu học Hòa Xuân mới có bể bơi không?', 'Theo phương án kiến trúc đang được chia sẻ, trường có bể bơi trong nhà thi đấu mái vòm, khối lớp học 4 tầng, sân chào cờ trung tâm và vườn thực nghiệm; thiết kế có thể điều chỉnh khi duyệt dự án.' ),
+				array( 'Cạnh trường tiểu học Hòa Xuân có trường mầm non không?', 'Theo thông tin đang chia sẻ, khu đất phía sau Trường Tiểu học Hòa Xuân dự kiến xây trường mầm non; chưa có quyết định đầu tư chính thức.' ),
 			),
 		),
 		'sources'  => array(
