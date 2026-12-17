@@ -260,7 +260,7 @@ HTML
 		'keywords_extra' => array( 'khu đô thị sinh thái Hòa Xuân', 'đất nền Hòa Xuân', 'trường học Cẩm Lệ', 'Cồn Dầu Hòa Xuân' ),
 		'project'  => 'sun-neo-city',
 		'schedule' => '2026-10-22 17:00',
-		'rev'      => 4, // 17/12: 4 khối nhà, trường mầm non phía sau (anh Hiệp gửi).
+		'rev'      => 5, // 17/12: 4 khối nhà, trường mầm non phía sau, 3 ảnh phối cảnh – mặt bằng (anh Hiệp gửi).
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'    => 'plugin:img/tin-tuc/truong-tieu-hoc-hoa-xuan.jpg',
@@ -280,6 +280,7 @@ HTML
 </table>
 <p>Đến ngày đăng bài, Hoàng Hiệp chưa thấy báo chí đăng số quyết định, tổng mức đầu tư và thời gian thi công – bài sẽ cập nhật khi có văn bản chính thức.</p>
 <h2>Thiết kế: khối lớp 4 tầng, bể bơi, sân chào cờ trung tâm</h2>
+<!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-phoi-canh-cong-chinh.jpg|Phối cảnh trường tiểu học Hòa Xuân nhìn từ cổng chính: sân chào cờ bậc cấp nhiều màu giữa các khối lớp học (phối cảnh tham khảo)-->
 <p>Theo bản vẽ quy hoạch tổng mặt bằng và phối cảnh đang được chia sẻ, trường bố trí:</p>
 <ul>
 <li><strong>4 khối nhà</strong>: 2 khối lớp học, khối phục vụ học tập và khối hành chính quản trị; mái lắp pin năng lượng mặt trời, sân thượng trồng cây.</li>
@@ -287,6 +288,8 @@ HTML
 <li><strong>Sân chào cờ</strong> bậc cấp nhiều màu ở trung tâm, sân khấu, vườn dạo cây xanh và <strong>vườn thực nghiệm</strong> cho học sinh.</li>
 <li>Cổng chính và <strong>vịnh dừng đón/trả học sinh</strong> phía đường Lê Sỹ, tách lối vào cho giáo viên, học sinh và lối xe kỹ thuật, nhà để xe, nhà bảo vệ, trạm biến áp.</li>
 </ul>
+<!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-phoi-canh-goc-cao.jpg|Trường tiểu học Hòa Xuân nhìn từ trên cao: nhà thi đấu mái vòm có bể bơi, khối lớp học mái pin năng lượng mặt trời (phối cảnh tham khảo)-->
+<!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-mat-bang-tong-the.jpg|Mặt bằng tổng thể trường tiểu học Hòa Xuân, khu đất 13.655 m²: khối 1, 2 lớp học; 3 phục vụ học tập; 4 hành chính; 5 bể bơi; khu đất trống phía sau dự kiến trường mầm non-->
 <h2>Vị trí trên bản đồ</h2>
 <p>Khu đất hiện là bãi đất trống trong lõi khu dân cư Cồn Dầu, được bao bởi các tuyến Lê Sỹ, Đỗ Quỳ và Cồn Dầu 18; xung quanh là các đường Cồn Dầu 12, 16, 17, 19 và Lê Quang Chi, phía Bắc có công viên cây xanh với lối dạo vòng tròn. Từ đây ra đường Hoàng Thế Thiện và sông Cẩm Lệ chỉ vài phút. Khu đất phía sau trường (phía Tây Nam) dự kiến xây trường mầm non (theo thông tin đang chia sẻ) – khi hoàn thành, khu này có cả mầm non lẫn tiểu học công lập liền kề.</p>
 <h2>Nằm trong đề án trường lớp 2026 – 2030</h2>

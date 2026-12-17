@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.513 (17/12/2026)
+- Bài trường tiểu học Hòa Xuân: 4 khối nhà, trường mầm non phía sau, thêm 3 ảnh phối cảnh – mặt bằng (đã xoá logo, chữ chìm).
+
 ## 2.20.512 (17/12/2026)
 - Tin tòa căn hộ – khách sạn 37 phòng Dương Đình Nghệ chuyển sang Đã giao dịch (anh Hiệp báo đã bán).
 
