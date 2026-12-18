@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.520 – 18/12/2026
+
+- Landing Sun Saphia Residence: thêm 10 ảnh phối cảnh mới vào Thư viện ảnh (nội thất căn studio, 1PN, 2PN, sảnh đón, sảnh thang máy, phòng gym), kèm bản dịch EN/KO cho mô tả ảnh.
+
 ## 2.20.519 – 18/12/2026
 
 - Landing FourS Tower: thêm 3 ảnh phối cảnh mới vào Thư viện hình ảnh (hai tòa bên đại lộ, phố thương mại khối đế, phối cảnh trên cao khu nhà phố), kèm bản dịch EN/KO cho mô tả ảnh.
