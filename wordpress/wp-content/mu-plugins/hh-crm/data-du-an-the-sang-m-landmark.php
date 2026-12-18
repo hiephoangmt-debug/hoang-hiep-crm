@@ -53,6 +53,24 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 			'rank_math_description' => 'The Sang Residence 57 Phạm Kiệt, Ngũ Hành Sơn, Đà Nẵng: 298 căn hộ sở hữu lâu dài gần biển Mỹ Khê, đã bàn giao. Xem giá chuyển nhượng, loại căn, pháp lý.',
 		),
 		'content' => '<p><strong>The Sang Residence Đà Nẵng</strong> là tòa căn hộ sở hữu lâu dài tại số 57 Phạm Kiệt, phường Ngũ Hành Sơn (Khuê Mỹ cũ), cách bãi biển Mỹ Khê vài phút đi bộ. Chủ đầu tư là Công ty Cổ phần Đầu tư và Xây dựng The Sang. Tòa nhà cao 28 tầng nổi trên khu đất 2.854 m², có 298 căn hộ 1 – 3 phòng ngủ, diện tích khoảng 62 – 105,5 m². Kết cấu hoàn thành từ tháng 5/2025, căn hộ được bàn giao từ đầu năm 2026 theo tin rao thị trường.</p>
+<p>Đang so sánh căn hộ gần biển cùng khu? Xem <a href="/du-an/the-poet-residence-da-nang/">The Poet Residence</a>, <a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a> hoặc các căn đang bán tại <a href="/mua-ban/ngu-hanh-son/">khu vực Ngũ Hành Sơn</a>.</p>
+<h2>Vị trí The Sang Residence</h2>
+<p>Đường Phạm Kiệt nằm trong khu dân cư đã ổn định giữa đường ven biển Võ Nguyên Giáp và đường Ngũ Hành Sơn. Chủ đầu tư cho biết khoảng 80% số căn nhìn ra biển Mỹ Khê, phần còn lại nhìn về sông Hàn, trung tâm thành phố và núi Ngũ Hành Sơn. Xung quanh dày khách sạn, nhà hàng hải sản, quán cà phê nên nhu cầu thuê của khách du lịch và chuyên gia khá ổn định.</p>
+<h2>Quy mô và loại căn</h2>
+<ul>
+<li>1 tòa 28 tầng nổi, 1 tầng kỹ thuật, 2 tầng hầm, tổng sàn khoảng 40.936 m².</li>
+<li>Căn 1 phòng ngủ khoảng 62 m² (thông thủy khoảng 58 m²).</li>
+<li>Căn 2 phòng ngủ khoảng 72 – 82,5 m².</li>
+<li>Căn 3 phòng ngủ đến khoảng 105,5 m².</li>
+</ul>
+<p>Căn mẫu ra mắt năm 2022 có 2 ban công, cửa kính lớn, bàn giao kèm nội thất liền tường. Mức hoàn thiện cụ thể của từng căn đối chiếu theo hợp đồng và biên bản bàn giao.</p>
+<h2>Giá mua bán và cho thuê</h2>
+<p>Dự án đã qua giai đoạn chủ đầu tư mở bán, giao dịch hiện chủ yếu là chuyển nhượng. Theo tin chào bán năm 2026, giá tham khảo khoảng 50 – 75 triệu/m²: căn 1PN khoảng 3,25 – 3,7 tỷ, căn 2PN khoảng 3,3 – 4,9 tỷ tùy tầng và hướng nhìn biển. Năm 2022 chủ đầu tư công bố giá từ 58 triệu/m². Trước khi mua lại, nên kiểm tra hợp đồng gốc, biên bản bàn giao, tình trạng sổ hồng và số tiền còn phải đóng cho chủ đầu tư.</p>
+<h2>Pháp lý và tiến độ</h2>
+<p>Dự án có quy hoạch 1/500 (11/2019), giấy phép xây dựng số 128/GPXD (5/2020), khởi công 20/6/2020. Ngày 7/4/2022, Sở Xây dựng Đà Nẵng có Công văn 2152/SXD-QLN xác nhận căn hộ đủ điều kiện bán đợt đầu, các đợt sau tiếp tục được xác nhận trong 2022 – 2023. Tiến độ bàn giao từng chậm so với kế hoạch ban đầu (năm 2022 dự kiến bàn giao 2023).</p>
+<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận danh sách căn đang chuyển nhượng và giá đúng căn The Sang Residence.</p>',
+		'sources' => array(),
+		'fix_content' => array( '<p><strong>The Sang Residence Đà Nẵng</strong> là tòa căn hộ sở hữu lâu dài tại số 57 Phạm Kiệt, phường Ngũ Hành Sơn (Khuê Mỹ cũ), cách bãi biển Mỹ Khê vài phút đi bộ. Chủ đầu tư là Công ty Cổ phần Đầu tư và Xây dựng The Sang. Tòa nhà cao 28 tầng nổi trên khu đất 2.854 m², có 298 căn hộ 1 – 3 phòng ngủ, diện tích khoảng 62 – 105,5 m². Kết cấu hoàn thành từ tháng 5/2025, căn hộ được bàn giao từ đầu năm 2026 theo tin rao thị trường.</p>
 <h2>Vị trí The Sang Residence</h2>
 <p>Đường Phạm Kiệt nằm trong khu dân cư đã ổn định giữa đường ven biển Võ Nguyên Giáp và đường Ngũ Hành Sơn. Chủ đầu tư cho biết khoảng 80% số căn nhìn ra biển Mỹ Khê, phần còn lại nhìn về sông Hàn, trung tâm thành phố và núi Ngũ Hành Sơn. Xung quanh dày khách sạn, nhà hàng hải sản, quán cà phê nên nhu cầu thuê của khách du lịch và chuyên gia khá ổn định. Xem thêm các căn đang bán tại <a href="/mua-ban/ngu-hanh-son/">khu vực Ngũ Hành Sơn</a>.</p>
 <h2>Quy mô và loại căn</h2>
@@ -68,8 +86,7 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 <h2>Pháp lý và tiến độ</h2>
 <p>Dự án có quy hoạch 1/500 (11/2019), giấy phép xây dựng số 128/GPXD (5/2020), khởi công 20/6/2020. Ngày 7/4/2022, Sở Xây dựng Đà Nẵng có Công văn 2152/SXD-QLN xác nhận căn hộ đủ điều kiện bán đợt đầu, các đợt sau tiếp tục được xác nhận trong 2022 – 2023. Tiến độ bàn giao từng chậm so với kế hoạch ban đầu (năm 2022 dự kiến bàn giao 2023).</p>
 <p>Đang so sánh căn hộ gần biển cùng khu? Xem <a href="/du-an/the-poet-residence-da-nang/">The Poet Residence</a> hoặc <a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a>.</p>
-<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận danh sách căn đang chuyển nhượng và giá đúng căn The Sang Residence.</p>',
-		'sources' => array(),
+<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận danh sách căn đang chuyển nhượng và giá đúng căn The Sang Residence.</p>' ),
 	);
 
 	$projects[] = array(
@@ -109,6 +126,23 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 			'rank_math_description' => 'M Landmark Residences 58 Bạch Đằng, Hải Châu, Đà Nẵng: 224 căn hộ chung tòa Courtyard by Marriott, mặt sông Hàn. Xem loại căn, giá tham khảo, pháp lý.',
 		),
 		'content' => '<p><strong>M Landmark Residences Đà Nẵng</strong> là khối căn hộ cao cấp trong tòa tháp M Landmark tại 58 Bạch Đằng, phường Hải Châu – ngay mặt sông Hàn, cách cầu Rồng vài trăm mét. Chủ đầu tư là Công ty Cổ phần Địa ốc Foodinco (Tập đoàn Alphanam). Tòa nhà 45 tầng, 5 tầng hầm đã hoàn thiện và đưa khách sạn Courtyard by Marriott vào vận hành; phần căn hộ gồm 224 căn từ tầng 30 đến tầng 43.</p>
+<p>Đang so sánh căn hộ ven sông Hàn? Xem <a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a>, <a href="/du-an/the-filmore-da-nang/">The Filmore</a>, <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a> ở bờ đông cầu Rồng hoặc các căn đang bán tại <a href="/mua-ban/hai-chau/">khu vực Hải Châu</a>.</p>
+<h2>Tên dự án và mô hình</h2>
+<p>Trên hồ sơ, công trình là tổ hợp khách sạn, căn hộ dịch vụ Marriott và nhà ở để bán, thường gọi là Danang Diamond Tower. M Landmark là tên thương mại của tòa tháp, còn M Landmark Residences là khối căn hộ để bán ở các tầng cao. Điểm khác biệt là căn hộ chung tòa với khách sạn mang thương hiệu Marriott, cư dân dùng chung hệ dịch vụ và tiện ích chuẩn khách sạn.</p>
+<h2>Vị trí M Landmark Residences</h2>
+<p>Tòa nhà nằm trên đường Bạch Đằng, gần ngã tư Bạch Đằng – Nguyễn Văn Linh, đoạn đẹp nhất của bờ tây sông Hàn. Từ các tầng căn hộ nhìn ra sông Hàn, cầu Rồng và hướng biển Mỹ Khê.</p>
+<h2>Loại căn và giá tham khảo</h2>
+<ul>
+<li>Studio khoảng 43,1 – 44,2 m², từ khoảng 6,4 tỷ.</li>
+<li>Căn 1 phòng ngủ khoảng 55,1 m².</li>
+<li>Căn 2 phòng ngủ khoảng 75,6 – 88,8 m², từ khoảng 14 tỷ.</li>
+</ul>
+<p>Chủ đầu tư chưa công bố bảng giá công khai. Theo tin chào bán năm 2026, giá khoảng 148 – 258 triệu/m², chênh lệch lớn giữa tầng 30 và tầng 43, giữa căn nhìn thẳng sông và căn hướng phố. Căn hộ được giới thiệu bàn giao hoàn thiện kèm nội thất.</p>
+<h2>Pháp lý và tiến độ</h2>
+<p>Ngày 20/7/2018, Sở Xây dựng Đà Nẵng phê duyệt quy hoạch hạ tầng kỹ thuật 1/500 (Quyết định 192/QĐ-SXD); ngày 12/11/2018 cấp giấy phép xây dựng số 1926/GPXD. Khách sạn trong tòa nhà đi vào vận hành từ 28/5/2025. Theo chính sách bán hàng từ 1/10/2026, căn hộ dự kiến bàn giao quý III/2027. Trang giới thiệu dự án ghi sở hữu lâu dài – nên đối chiếu điều khoản này, quyền dùng tiện ích và phí dịch vụ trong hợp đồng mua bán.</p>
+<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận giá đúng căn và chính sách đang áp dụng của M Landmark Residences.</p>',
+		'sources' => array(),
+		'fix_content' => array( '<p><strong>M Landmark Residences Đà Nẵng</strong> là khối căn hộ cao cấp trong tòa tháp M Landmark tại 58 Bạch Đằng, phường Hải Châu – ngay mặt sông Hàn, cách cầu Rồng vài trăm mét. Chủ đầu tư là Công ty Cổ phần Địa ốc Foodinco (Tập đoàn Alphanam). Tòa nhà 45 tầng, 5 tầng hầm đã hoàn thiện và đưa khách sạn Courtyard by Marriott vào vận hành; phần căn hộ gồm 224 căn từ tầng 30 đến tầng 43.</p>
 <h2>Tên dự án và mô hình</h2>
 <p>Trên hồ sơ, công trình là tổ hợp khách sạn, căn hộ dịch vụ Marriott và nhà ở để bán, thường gọi là Danang Diamond Tower. M Landmark là tên thương mại của tòa tháp, còn M Landmark Residences là khối căn hộ để bán ở các tầng cao. Điểm khác biệt là căn hộ chung tòa với khách sạn mang thương hiệu Marriott, cư dân dùng chung hệ dịch vụ và tiện ích chuẩn khách sạn.</p>
 <h2>Vị trí M Landmark Residences</h2>
@@ -123,8 +157,7 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 <h2>Pháp lý và tiến độ</h2>
 <p>Ngày 20/7/2018, Sở Xây dựng Đà Nẵng phê duyệt quy hoạch hạ tầng kỹ thuật 1/500 (Quyết định 192/QĐ-SXD); ngày 12/11/2018 cấp giấy phép xây dựng số 1926/GPXD. Khách sạn trong tòa nhà đi vào vận hành từ 28/5/2025. Theo chính sách bán hàng từ 1/10/2026, căn hộ dự kiến bàn giao quý III/2027. Trang giới thiệu dự án ghi sở hữu lâu dài – nên đối chiếu điều khoản này, quyền dùng tiện ích và phí dịch vụ trong hợp đồng mua bán.</p>
 <p>Đang so sánh căn hộ ven sông Hàn? Xem <a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a>, <a href="/du-an/the-filmore-da-nang/">The Filmore</a> hoặc <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a> ở bờ đông cầu Rồng.</p>
-<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận giá đúng căn và chính sách đang áp dụng của M Landmark Residences.</p>',
-		'sources' => array(),
+<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận giá đúng căn và chính sách đang áp dụng của M Landmark Residences.</p>' ),
 	);
 	return $projects;
 }

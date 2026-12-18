@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.522 – 18/12/2026
+
+- The Sang Residence, M Landmark Residences: chuyển link nội bộ lên đoạn mở đầu (phần Vị trí/Pháp lý trong bài giới thiệu bị trang dự án gom vào khối riêng nên mất link).
+
 ## 2.20.521 – 18/12/2026
 
 - Dự án mới: The Sang Residence Đà Nẵng (57 Phạm Kiệt, Ngũ Hành Sơn) và M Landmark Residences Đà Nẵng (58 Bạch Đằng, Hải Châu), mỗi trang có ảnh, SEO, hỏi đáp.
