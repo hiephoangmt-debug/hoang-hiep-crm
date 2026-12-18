@@ -3128,6 +3128,7 @@ HTML
 	/* ---------------- 18/12 – Tổng kết du lịch Đà Nẵng 2026, mục tiêu 2027 (tin Báo Đà Nẵng 18/12/2026 anh Hiệp gửi). Ảnh anh gửi có logo DNRT → không dùng, dùng ảnh thật trong kho. Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'           => 'du-lich-da-nang-2026-19-8-trieu-luot-khach',
+		'rev'            => 2, // 18/12: nạp lại sau khi ảnh du thuyền lên plugin 2.20.539.
 		'title'          => 'Du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách, doanh thu hơn 74.000 tỷ; năm 2027 đặt mục tiêu 21,5 triệu lượt',
 		'excerpt'        => 'Chiều 18/12/2026, Sở Văn hóa, Thể thao và Du lịch Đà Nẵng tổng kết năm: cơ sở lưu trú phục vụ ước 19,8 triệu lượt khách (tăng 24%), khoảng 9,7 triệu lượt quốc tế, doanh thu hơn 74.000 tỷ đồng. Năm 2027 thành phố đặt mục tiêu 21,5 triệu lượt khách và 83.000 tỷ đồng.',
 		'keyword'        => 'du lịch Đà Nẵng 2026',
