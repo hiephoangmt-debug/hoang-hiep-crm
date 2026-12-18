@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.534 (18/12/2026)
+- Danang Landmark: vẽ lại nét mặt bằng 8 tầng – tường nắn thẳng góc, viền từng căn rõ, bỏ chữ và vệt thừa từ ảnh gốc; gỡ bản 2.20.533.
+
 ## 2.20.533 (18/12/2026)
 - Danang Landmark: vẽ lại 8 mặt bằng tầng (5, 6–29, 10 & 16, 14, 20, 30, 31, 32–37) đúng hình từng căn theo catalogue chủ đầu tư, thay các sơ đồ giản lược; gỡ ảnh sơ đồ cũ.
 
