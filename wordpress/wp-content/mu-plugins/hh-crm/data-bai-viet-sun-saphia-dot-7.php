@@ -96,7 +96,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'cong-suat-phong-da-nang-mua-du-lich-sun-saphia',
 		'old_slug' => array( 'mua-du-lich-da-nang-cong-suat-phong-cho-thue-sun-saphia' ),
-		'rev'      => 3, // 15/12: thêm link về bài mới.
+		'rev'      => 4, // 18/12: thêm link về bài du lịch Đà Nẵng 2026.
 		'title'    => 'Mùa du lịch Đà Nẵng: tháng nào kín phòng, tháng nào vắng – tính lấp đầy cho studio Sun Saphia Residence',
 		'excerpt'  => 'Hè và mùa pháo hoa DIFF công suất phòng ven biển Đà Nẵng 75 – 98%, nhưng cả năm bình quân khoảng 66%. Cách tính lấp đầy theo mùa khi cho thuê studio Sun Saphia Residence.',
 		'keyword'  => 'công suất phòng Đà Nẵng',
@@ -109,6 +109,7 @@ HTML
 		'content'  => <<<HTML
 <p><strong>Công suất phòng Đà Nẵng</strong> lên xuống rất mạnh theo mùa: có tháng kín phòng phải từ chối khách, có tháng gần như trống. Muốn tính dòng tiền cho một căn studio như {$saphia} cho thực tế, cần nhìn công suất phòng Đà Nẵng theo <strong>mùa</strong> chứ không chỉ một con số lấp đầy chung.</p>
 <!--hh-featured-->
+<p>Cập nhật 18/12/2026: <a href="/du-lich-da-nang-2026-19-8-trieu-luot-khach/">du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách</a>, tăng 24% so với 2025; thành phố hiện có hơn 2.470 cơ sở lưu trú với 68.112 phòng.</p>
 <h2>Công suất phòng Đà Nẵng: các mốc đáng tin cậy</h2>
 <table>
 <thead><tr><th>Thời điểm</th><th>Công suất phòng</th><th>Nguồn</th></tr></thead>
@@ -172,7 +173,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'khach-quoc-te-thue-can-ho-da-nang-2026',
 		'old_slug' => array( 'khach-quoc-te-da-nang-2026-han-quoc-trung-quoc-thue-can-ho-sun-saphia' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 18/12: thêm link về bài du lịch Đà Nẵng 2026.
 		'title'    => 'Khách Hàn Quốc chiếm hơn 20% khách quốc tế đến Đà Nẵng: ai sẽ thuê studio Sun Saphia Residence?',
 		'excerpt'  => 'Nửa đầu 2026, khách Hàn Quốc chiếm 20,55% khách quốc tế đến Đà Nẵng, Trung Quốc 8,6%; 10 tháng khách quốc tế tăng 20,2%. Ý nghĩa với căn hộ cho thuê ven biển như Sun Saphia Residence.',
 		'keyword'  => 'khách quốc tế thuê căn hộ',
@@ -185,6 +186,7 @@ HTML
 		'content'  => <<<HTML
 <p><strong>Khách quốc tế thuê căn hộ</strong> ven biển Đà Nẵng ngày càng nhiều, bên cạnh khách trong nước. Biết khách quốc tế thuê căn hộ là ai, ở bao lâu, đặt phòng qua kênh nào giúp chủ căn hộ như {$saphia} chọn cách bày trí, định giá và kênh bán phòng phù hợp.</p>
 <!--hh-featured-->
+<p>Cập nhật 18/12/2026: theo tổng kết của Sở Văn hóa, Thể thao và Du lịch, <a href="/du-lich-da-nang-2026-19-8-trieu-luot-khach/">du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách</a>, trong đó khoảng 9,7 triệu lượt khách quốc tế; mục tiêu năm 2027 là 10,4 triệu lượt khách quốc tế.</p>
 <h2>Khách quốc tế thuê căn hộ ở Đà Nẵng: số liệu gần nhất</h2>
 <table>
 <thead><tr><th>Chỉ tiêu</th><th>Số liệu</th><th>Nguồn</th></tr></thead>

@@ -3133,7 +3133,7 @@ HTML
 		'keyword'        => 'du lịch Đà Nẵng 2026',
 		'keywords_extra' => array( 'lượt khách Đà Nẵng 2026', 'khách quốc tế Đà Nẵng', 'mục tiêu du lịch Đà Nẵng 2027', 'căn hộ cho thuê du lịch Đà Nẵng' ),
 		'project'        => 'sun-saphia-residence',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2026-12-18 21:30', // anh Hiệp duyệt "đăng" 18/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Du lịch Đà Nẵng', 'Thị trường' ),
 		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',
