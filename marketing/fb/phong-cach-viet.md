@@ -157,3 +157,5 @@ VÍ DỤ:
 Xem `marketing/fb/hien-phap-kenh-hoang-hiep.md`: 3 trụ cột, 10 nỗi đau, lịch 30 ngày 15/12/2026–13/01/2027 (2 bài/ngày, tỷ lệ 4-3-2-1), hook, phễu inbox. Luật cũ trong file này vẫn ưu tiên khi vênh. ÁP DỤNG từ 15/12/2026 11:00 (anh Hiệp: "Làm theo cách nào khách chú ý hơn" → Hiệp chọn cách mới): bài HH ngắn 3–5 dòng mở bằng hook, chi tiết xuống bình luận đầu, câu hỏi 1/2/3 cuối; dòng 1 không mở bằng tên dự án + giá. So số mỗi thứ Hai với 2 tuần cũ (30/11–13/12: trung bình ~6 người xem/bài, top 25).
 
 - (anh Hiệp 17/12/2026: "Nhớ có ảnh bìa cho các trang có ảnh bìa") VIDEO: luôn gắn videoThumbnailUrl (ảnh bìa anh gửi, đúng khổ) cho Facebook, TikTok, YouTube (video và Shorts). Threads không hỗ trợ ảnh bìa nên bỏ qua. Anh không gửi bìa thì lấy 1 khung tiêu đề trong video bằng videoCoverMilliseconds.
+
+- (anh Hiệp 18/12/2026: "cất nóc có hình cất nóc chứ") Bài sự kiện công trường (cất nóc, khởi công, bàn giao, tiến độ): BẮT BUỘC dùng ảnh thật của sự kiện (hh-crm/img/<du-an>/*-le-*, *-tien-do-*, flycam) trên mọi kênh – FB thêm 1–2 ảnh thật sau thẻ, TikTok ảnh 1 và 3 là ảnh thật, Threads ảnh thật. Không dùng phối cảnh thay cho ảnh sự kiện.
