@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.521 – 18/12/2026
+
+- Dự án mới: The Sang Residence Đà Nẵng (57 Phạm Kiệt, Ngũ Hành Sơn) và M Landmark Residences Đà Nẵng (58 Bạch Đằng, Hải Châu), mỗi trang có ảnh, SEO, hỏi đáp.
+- Times Square Đà Nẵng: thêm 6 ảnh (phối cảnh hai tháp CT3/CT7, nội thất căn mẫu, hồ bơi, gym, sảnh thực tế).
+
 ## 2.20.520 – 18/12/2026
 
 - Landing Sun Saphia Residence: thêm 10 ảnh phối cảnh mới vào Thư viện ảnh (nội thất căn studio, 1PN, 2PN, sảnh đón, sảnh thang máy, phòng gym), kèm bản dịch EN/KO cho mô tả ảnh.
