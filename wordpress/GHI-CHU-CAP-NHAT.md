@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.541 (19/12/2026)
+- Regal Complex Đà Nẵng: thêm 37 ảnh (phối cảnh, tiện ích, nội thất 1PN/2PN/3PN, căn hộ mẫu) và tham quan 360° (vr.regalcomplex.vn); bản dịch EN/KO.
+
 ## 2.20.540 (18/12/2026)
 - 2 biểu đồ lượt khách và doanh thu du lịch Đà Nẵng 2023 – 2027 cho bài du lịch Đà Nẵng 2026.
 
