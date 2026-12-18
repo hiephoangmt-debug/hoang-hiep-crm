@@ -517,3 +517,6 @@
 | BỎ QUA | Sun | 18/12 | (bài web 17/12 10:15) Penthouse Spana Tower – trùng chủ đề bài giá penthouse Spana 15/12 (trong 10 ngày) | penthouse-spana-tower |
 | (hết CHỜ) | Hoàng Hiệp | 18/12 11:00 | Cất nóc nhà để xe Times Square – đã đăng 11:00 18/12 | /cat-noc-nha-do-xe-times-square/ |
 | 18/12/2026 | Hoàng Hiệp | 11:00 | Tin (CHỜ từ 16/12): Cất nóc nhà đỗ xe Times Square – hook: "Mùa cao điểm, tìm một chỗ đỗ ô tô trên đường Võ Nguyên Giáp có khi mất cả buổi." – thẻ -fb web + 2 ảnh thật lễ cất nóc (473886250) | /cat-noc-nha-do-xe-times-square/ |
+| 18/12/2026 | Casamia | 11:30 (trễ, lượt sáng chạy dở) | Giá và chính sách Casamia (CSBH 9/9/2026) – thẻ gia-chinh-sach-x + 3 ảnh (gia đình trước nhà, thiền bãi cỏ, nhà vườn ven sông) (473887103) | /du-an/casamia-balanca-hoi-an/ |
+| 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 11:35 | Giá và chính sách Casamia (473887190) | /du-an/casamia-balanca-hoi-an/ |
+| 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 11:45 | Giá và chính sách Casamia – bộ 3 ảnh 10/12 dùng lại (473887221) | – |
