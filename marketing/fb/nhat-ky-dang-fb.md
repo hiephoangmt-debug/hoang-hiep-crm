@@ -520,9 +520,10 @@
 | 18/12/2026 | Casamia | 11:30 (trễ, lượt sáng chạy dở) | Giá và chính sách Casamia (CSBH 9/9/2026) – thẻ gia-chinh-sach-x + 3 ảnh (gia đình trước nhà, thiền bãi cỏ, nhà vườn ven sông) (473887103) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 11:35 | Giá và chính sách Casamia (473887190) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 11:45 | Giá và chính sách Casamia – bộ 3 ảnh 10/12 dùng lại (473887221) | – |
-| 18/12/2026 | Sun | 19:00 | (bài web 15/12 11:30, CHỜ trước chỉ làm link phụ) Sun Saphia đi Núi Thần Tài – thẻ ngang của web, lưu ý pháp lý TMDV (473887955) | /sun-saphia-residence-di-nui-than-tai/ |
-| 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Núi Thần Tài (473887984) | /sun-saphia-residence-di-nui-than-tai/ |
-| 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Núi Thần Tài – BỘ 3 ẢNH (473888014) | – |
+| 18/12/2026 | Sun | 19:00 | ĐỔI (anh Hiệp: Saphia tạm dừng đến sau Tết): Penthouse tháp Aurora Đà Nẵng Downtown – thẻ web + phối cảnh chú thích, link ở bình luận (473890856) | /penthouse-thap-aurora-da-nang-downtown/ |
+| 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Tháp Aurora (473890932) | /penthouse-thap-aurora-da-nang-downtown/ |
+| 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Tháp Aurora – BỘ 3 ẢNH (473891040) | – |
+| TẠM DỪNG | Sun | đến sau Tết | Mọi bài Sun Saphia (gồm Núi Thần Tài, kinh phí bảo trì, thường trú...) – anh Hiệp 18/12 | – |
 | 18/12/2026 | Casamia | 19:30 | Tiến độ – mốc bàn giao theo CSBH (thẻ casamia-tien-do-1012-x + 3 ảnh: xe điện cổng bảo vệ, đường chạy bộ, dạo bộ thú cưng) (473888349) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tiến độ Casamia (473888389) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiến độ Casamia – bộ 3 ảnh 10/12 dùng lại (473888447) | – |
