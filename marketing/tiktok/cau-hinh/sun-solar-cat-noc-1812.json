@@ -1,7 +1,7 @@
 {
  "hook": ["Sun Solar 20 tầng", "ĐÃ CẤT NÓC", "17/12/2026"],
  "question": "Bao giờ nhận nhà?",
- "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d18/solar-toan-canh-crop.jpg",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d18/cn-san-le-tren-mai.jpg",
  "data_title": ["Cất nóc Sun Solar", "9 LÊ DUẨN"],
  "rows": [
   ["256", "căn hộ", "Sở hữu lâu dài"],
@@ -10,7 +10,7 @@
   ["~1,5 tháng", "Từ thi công thân đến cất nóc", "Đầu 11/2026 → 17/12/2026"]
  ],
  "note": "Nguồn: lễ cất nóc 17/12/2026, chủ đầu tư công bố",
- "photo": "/tmp/claude-0/s/804835094797/scratchpad/d18/solar-phoi-canh-le-duan-song-han.jpg",
- "photo_caption": "Phối cảnh Sun Solar",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d18/cn-phat-bieu.jpg",
+ "photo_caption": "Ảnh thật lễ cất nóc 17/12",
  "cta": "Hỏi thêm: Zalo 0904 567 009"
 }
