@@ -1,0 +1,16 @@
+{
+ "hook": ["Tòa tháp 408 m", "CHỈ 2 CĂN", "penthouse"],
+ "question": "Nằm ở tầng nào?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d18/da-nang-downtown-phoi-canh-tong-the-chu-thich.jpg",
+ "data_title": ["Tháp Aurora", "ĐÀ NẴNG DOWNTOWN"],
+ "rows": [
+  ["408 m", "Chiều cao, 69 tầng", "Bờ Tây sông Hàn"],
+  ["68 – 69", "Tầng penthouse", "1 căn mỗi tầng (tham khảo)"],
+  ["504", "Căn hộ cao cấp", "Kèm 396 phòng lưu trú"],
+  ["76,92 ha", "Đà Nẵng Downtown", "Khởi công 19/8/2025"]
+ ],
+ "note": "Theo tài liệu giới thiệu (tham khảo), CafeF. Chưa mở bán, chưa có giá.",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d18/dt-thap.jpg",
+ "photo_caption": "Phối cảnh tòa tháp 69 tầng",
+ "cta": "Đăng ký nhận tin: Zalo 0904 567 009"
+}
