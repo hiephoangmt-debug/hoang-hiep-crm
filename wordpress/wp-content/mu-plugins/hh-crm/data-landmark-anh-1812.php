@@ -61,6 +61,17 @@ function hh_landmark_anh_1812_lines() {
 		'plugin:img/danang-landmark/danang-landmark-can-mau-ban-an-view-cau-rong.jpg | Bàn ăn căn hộ mẫu Danang Landmark nhìn ra cầu Rồng (ảnh căn hộ mẫu) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-ngu-master.jpg | Phòng ngủ master căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-tam.jpg | Phòng tắm căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-song-han.jpg | Tháp đôi Dragon – Phoenix Danang Landmark bên sông Hàn (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ban-ngay.jpg | Tháp đôi Danang Landmark 39 và 31 tầng nhìn từ trên cao (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ban-ngay.jpg | Danang Landmark nhìn từ cầu Rồng ban ngày (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-hoang-hon.jpg | Danang Landmark và cầu Rồng lúc hoàng hôn (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-dau-rong.jpg | Danang Landmark sau đầu rồng cầu Rồng (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ve-dem-ben-song.jpg | Tháp đôi Danang Landmark về đêm bên sông Hàn (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-sanh-loi-vao-khoi-de.jpg | Sảnh lối vào khối đế Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-loi-vao-ve-dem.jpg | Lối vào Danang Landmark về đêm (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-tang-lanh-nan-dai-quan-sat.jpg | Tầng lánh nạn – đài quan sát Danang Landmark nhìn ra sông Hàn (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-phong-gym-2.jpg | Phòng gym Danang Landmark nhìn ra thành phố (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-xong-hoi-sauna-2.jpg | Phòng xông hơi sauna Danang Landmark (phối cảnh minh họa) | tiện ích',
 	);
 }
 
@@ -84,7 +95,7 @@ add_filter(
 );
 
 function hh_landmark_anh_1812_apply() {
-	if ( get_option( 'hh_landmark_anh_1812' ) ) {
+	if ( get_option( 'hh_landmark_anh_1812b' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
@@ -101,6 +112,6 @@ function hh_landmark_anh_1812_apply() {
 			}
 		}
 	}
-	update_option( 'hh_landmark_anh_1812', 1, false );
+	update_option( 'hh_landmark_anh_1812b', 1, false );
 }
 add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );

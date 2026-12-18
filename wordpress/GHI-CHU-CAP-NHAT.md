@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.527 – 18/12/2026
+
+- Danang Landmark: thêm 11 phối cảnh từ trang chủ đầu tư (tháp đôi ngày/đêm bên sông Hàn và cầu Rồng, sảnh lối vào, tầng lánh nạn – đài quan sát, gym, sauna); bản dịch EN/KO.
+
 ## 2.20.526 – 18/12/2026
 
 - The Filmore Da Nang: penthouse cuối cùng 218,8 m² thông tầng 23 – 24 (3 ban công, 4 lớp view, sẵn sàng bàn giao) – ưu đãi chiết khấu 6% khi thanh toán nhanh, miễn phí quản lý 1 năm; bản dịch EN/KO.
