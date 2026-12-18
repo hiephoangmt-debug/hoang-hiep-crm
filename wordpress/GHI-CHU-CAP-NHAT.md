@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.519 – 18/12/2026
+
+- Landing FourS Tower: thêm 3 ảnh phối cảnh mới vào Thư viện hình ảnh (hai tòa bên đại lộ, phố thương mại khối đế, phối cảnh trên cao khu nhà phố), kèm bản dịch EN/KO cho mô tả ảnh.
+
 ## 2.20.518 – 18/12/2026
 
 - Nobu Residences Đà Nẵng: chính sách bán hàng 11/10/2026 – 31/03/2027 (thanh toán Chuẩn 10%, Nhanh 50% 12,5%, Nhanh 70% 14%, Giãn 01 8,5%, Giãn 02 7,5%; vay ân hạn gốc 24 tháng), bảng tiến độ phương thức Chuẩn, bản dịch EN/KO.
