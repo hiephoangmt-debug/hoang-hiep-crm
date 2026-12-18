@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.526 – 18/12/2026
+
+- The Filmore Da Nang: penthouse cuối cùng 218,8 m² thông tầng 23 – 24 (3 ban công, 4 lớp view, sẵn sàng bàn giao) – ưu đãi chiết khấu 6% khi thanh toán nhanh, miễn phí quản lý 1 năm; bản dịch EN/KO.
+
 ## 2.20.525 – 18/12/2026
 
 - M Landmark Residences: thêm 15 ảnh (phối cảnh 4 loại căn, tòa tháp, sông Hàn – pháo hoa, bể bơi trong nhà, gym, sảnh, lối vào); tách loại 2PN góc 88,6 – 89,6 m²; đơn vị thiết kế/thi công/vận hành Marriott; tiện ích và khoảng cách theo trang dự án.
