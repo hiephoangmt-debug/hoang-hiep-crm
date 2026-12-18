@@ -3,7 +3,7 @@
  * Nobu Residences Đà Nẵng – chính sách bán hàng áp dụng 11/10/2026 – 31/03/2027 (4 ảnh anh Hiệp gửi 18/12/2026:
  * vay hỗ trợ lãi suất, thanh toán Chuẩn / Nhanh 50% / Nhanh 70% / Giãn 01 / Giãn 02). Chỉ lấy thông tin, không dùng ảnh
  * (ảnh có logo đơn vị phân phối). Chiết khấu chọn căn / 24 giờ / mua nhiều căn giữ theo tin 20/11/2026.
- * NHÁP: chưa require, chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 18/12/2026.
  */
 defined( 'ABSPATH' ) || exit;
 function hh_nobu_csbh_1812_meta() {
