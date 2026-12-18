@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.525 – 18/12/2026
+
+- M Landmark Residences: thêm 15 ảnh (phối cảnh 4 loại căn, tòa tháp, sông Hàn – pháo hoa, bể bơi trong nhà, gym, sảnh, lối vào); tách loại 2PN góc 88,6 – 89,6 m²; đơn vị thiết kế/thi công/vận hành Marriott; tiện ích và khoảng cách theo trang dự án.
+
 ## 2.20.524 – 18/12/2026
 
 - Danang Landmark: 52 ảnh từ trang chủ đầu tư – layout 25 loại căn (Phoenix A – V, PE; Dragon I, J, K, duplex DPU 1 – 3), 4 hướng view ban công, 10 tiện ích, 10 ảnh căn hộ mẫu, 3 phối cảnh tháp đôi; bản dịch EN/KO cho mô tả ảnh.

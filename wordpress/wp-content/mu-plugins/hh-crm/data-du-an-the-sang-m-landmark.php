@@ -98,13 +98,15 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 		'meta'    => array(
 			'hh_p_status'        => 'dang-mo-ban',
 			'hh_p_developer'     => 'Công ty Cổ phần Địa ốc Foodinco (Tập đoàn Alphanam)',
-			'hh_p_type'          => 'Căn hộ cao cấp chung tòa khách sạn Courtyard by Marriott (studio, 1PN, 2PN)',
+			'hh_p_type'          => 'Căn hộ cao cấp chung tòa khách sạn Courtyard by Marriott (studio, 1PN, 2PN, 2PN góc)',
+			'hh_p_builder'       => 'Delta (tổng thầu thi công)',
+			'hh_p_manager'       => 'Marriott International vận hành Courtyard by Marriott và Marriott Executive Apartments trong tòa nhà; thiết kế DP Architects (Singapore), nội thất Pro-Fit (Hong Kong)',
 			'hh_p_address'       => '58 Bạch Đằng, phường Hải Châu, Đà Nẵng – mặt sông Hàn, gần ngã tư Bạch Đằng – Nguyễn Văn Linh',
 			'hh_p_scale'         => 'Đất khoảng 2.473 m², diện tích xây dựng khoảng 1.608 m²',
 			'hh_p_blocks'        => '1 tòa',
 			'hh_p_floors'        => '45 tầng nổi, 5 tầng hầm',
 			'hh_p_units'         => '224 căn (tầng 30 – 43)',
-			'hh_p_unit_area'     => 'Khoảng 43,1 – 88,8 m²',
+			'hh_p_unit_area'     => 'Khoảng 43,1 – 89,6 m²',
 			'hh_p_price_m2'      => 'Khoảng 148 – 258 triệu/m² (tin chào bán 2026, tham khảo)',
 			'hh_p_price_from'    => 6400,
 			'hh_p_ownership'     => 'Sở hữu lâu dài (theo trang giới thiệu dự án – đối chiếu hợp đồng mua bán)',
@@ -112,16 +114,31 @@ function hh_dataset_the_sang_m_landmark( $projects ) {
 			'hh_p_handover'      => 'Tòa nhà đã hoàn thiện; căn hộ dự kiến bàn giao quý III/2027 (theo chính sách bán hàng từ 1/10/2026)',
 			'hh_p_highlights'    => "Mặt sông Hàn, cách cầu Rồng vài trăm mét – đoạn đẹp nhất bờ tây sông Hàn\nChung tòa khách sạn Courtyard by Marriott, dịch vụ chuẩn khách sạn\nCăn hộ ở tầng cao 30 – 43, nhìn sông Hàn, cầu Rồng, hướng biển Mỹ Khê\nQuỹ đất ven sông trung tâm Hải Châu gần như không còn",
 			'hh_p_location_desc' => 'M Landmark nằm trên đường Bạch Đằng, gần ngã tư Bạch Đằng – Nguyễn Văn Linh. Phía trước là sông Hàn và cầu Rồng, phía sau là khu phố trung tâm với ngân hàng, văn phòng, nhà hàng. Các tối có pháo hoa hoặc lễ hội, đường Bạch Đằng thường được phân luồng.',
-			'hh_p_connections'   => "2 – 3 phút | Cầu Rồng, công viên ven sông Hàn\n3 – 5 phút | Chợ Hàn, cầu sông Hàn\n5 phút | Vincom Plaza Ngô Quyền\n7 – 10 phút | Biển Mỹ Khê\n10 phút | Sân bay quốc tế Đà Nẵng\n20 phút | Bán đảo Sơn Trà",
-			'hh_p_amenities_in'  => "Sảnh lễ tân tiêu chuẩn quốc tế\nHồ bơi vô cực tầng cao nhìn sông Hàn\nGym, yoga, spa\nSky bar, lounge, nhà hàng\nKhối thương mại\nPhòng hội nghị, phòng họp",
+			'hh_p_connections'   => "2 phút | Cầu quay sông Hàn, chợ Hàn, Trung tâm Hành chính (khoảng 600 m)\n5 phút | Cầu Rồng (khoảng 1,3 km), công viên APEC, Bảo tàng Điêu khắc Chăm\n10 phút | Sân bay quốc tế Đà Nẵng (khoảng 4,4 km), bãi biển Mỹ Khê\n15 phút | Ga Đà Nẵng, Đại học Kinh tế Đà Nẵng\n25 phút | Sân golf BRG, sân golf Montgomerie Links",
+			'hh_p_amenities_in'  => "Bể bơi trong nhà, kính lớn nhìn ra trung tâm thành phố\nPhòng gym\nSảnh đón tiếp và sảnh lounge phong cách khách sạn\nNhà hàng The Landmark, quầy cà phê The Chill Bean\nPhòng hội nghị, phòng họp\nSảnh thang máy riêng cho khối căn hộ tầng 30 – 43\nHầm để xe\nChính sách bán hàng hiện hành tặng gói bơi và gym cho 2 người trong 24 tháng kể từ bàn giao",
 			'hh_p_amenities_out' => "Sông Hàn, cầu Rồng\nChợ Hàn\nVincom Plaza Ngô Quyền\nBiển Mỹ Khê",
-			'hh_p_unit_types'    => "Studio | Khoảng 43,1 – 44,2 m² | – | Từ khoảng 6,4 tỷ (tin chào bán 2026)\nCăn 1PN | Khoảng 55,1 m² | 1 | Liên hệ\nCăn 2PN | Khoảng 75,6 – 88,8 m² | 2 | Từ khoảng 14 tỷ (tin chào bán 2026)",
+			'hh_p_unit_types'    => "Studio | Khoảng 43,1 – 44,2 m² | – | Từ khoảng 6,4 tỷ (tin chào bán 2026)\nCăn 1PN | Khoảng 54,9 – 55,1 m² | 1 | Liên hệ\nCăn 2PN | Khoảng 75,6 – 77,7 m² | 2 | Từ khoảng 14 tỷ (tin chào bán 2026)\nCăn 2PN góc (hai mặt kính) | Khoảng 88,6 – 89,6 m² | 2 | Liên hệ",
 			'hh_p_progress'      => "20/7/2018 | Phê duyệt quy hoạch hạ tầng kỹ thuật 1/500 (Quyết định 192/QĐ-SXD)\n12/11/2018 | Giấy phép xây dựng số 1926/GPXD\n28/5/2025 | Khách sạn Courtyard by Marriott trong tòa nhà đi vào vận hành\nQuý III/2027 | Căn hộ dự kiến bàn giao (chính sách bán hàng từ 1/10/2026)",
-			'hh_p_faq'           => "M Landmark Residences của chủ đầu tư nào? | Công ty Cổ phần Địa ốc Foodinco, thành viên Tập đoàn Alphanam; khối khách sạn mang thương hiệu Courtyard by Marriott.\nM Landmark và Danang Diamond Tower có phải một công trình? | Đúng. Danang Diamond Tower là tên trên hồ sơ, M Landmark là tên thương mại của tòa tháp, M Landmark Residences là khối căn hộ để bán ở tầng 30 – 43.\nM Landmark Residences ở đâu? | 58 Bạch Đằng, phường Hải Châu, Đà Nẵng, mặt sông Hàn, gần ngã tư Bạch Đằng – Nguyễn Văn Linh và cầu Rồng.\nDự án có bao nhiêu căn hộ? | 224 căn: studio khoảng 43 – 44 m², 1PN khoảng 55 m², 2PN khoảng 75,6 – 88,8 m².\nKhi nào nhận nhà? | Tòa nhà đã hoàn thiện; theo chính sách bán hàng từ 1/10/2026, căn hộ dự kiến bàn giao quý III/2027, thời hạn cụ thể ghi trong hợp đồng.\nGiá M Landmark Residences bao nhiêu? | Theo tin chào bán năm 2026 khoảng 148 – 258 triệu/m², studio từ khoảng 6,4 tỷ.",
+			'hh_p_faq'           => "M Landmark Residences của chủ đầu tư nào? | Công ty Cổ phần Địa ốc Foodinco, thành viên Tập đoàn Alphanam; khối khách sạn mang thương hiệu Courtyard by Marriott.\nM Landmark và Danang Diamond Tower có phải một công trình? | Đúng. Danang Diamond Tower là tên trên hồ sơ, M Landmark là tên thương mại của tòa tháp, M Landmark Residences là khối căn hộ để bán ở tầng 30 – 43.\nM Landmark Residences ở đâu? | 58 Bạch Đằng, phường Hải Châu, Đà Nẵng, mặt sông Hàn, gần ngã tư Bạch Đằng – Nguyễn Văn Linh và cầu Rồng.\nDự án có bao nhiêu căn hộ? | 224 căn: studio 43,1 – 44,2 m², 1PN 54,9 – 55,1 m², 2PN 75,6 – 77,7 m² và 2PN góc 88,6 – 89,6 m².\nKhi nào nhận nhà? | Tòa nhà đã hoàn thiện; theo chính sách bán hàng từ 1/10/2026, căn hộ dự kiến bàn giao quý III/2027, thời hạn cụ thể ghi trong hợp đồng.\nGiá M Landmark Residences bao nhiêu? | Theo tin chào bán năm 2026 khoảng 148 – 258 triệu/m², studio từ khoảng 6,4 tỷ.",
 			'hh_p_image_links'   => $ml . 'm-landmark-toa-thap-ben-song-han.jpg | Tòa tháp M Landmark bên sông Hàn nhìn từ trên cao | đại diện' . "\n"
 				. $ml . 'm-landmark-toa-thap-duong-bach-dang.jpg | Tòa tháp M Landmark 45 tầng trên đường Bạch Đằng | thư viện' . "\n"
 				. $ml . 'm-landmark-ho-boi-vo-cuc.jpg | Hồ bơi vô cực tầng cao M Landmark nhìn ra sông Hàn lúc hoàng hôn | tiện ích' . "\n"
-				. $ml . 'm-landmark-phong-gym.jpg | Phòng gym M Landmark nhìn ra thành phố | tiện ích',
+				. $ml . 'm-landmark-phong-gym.jpg | Phòng gym M Landmark nhìn ra thành phố | tiện ích' . "\n"
+				. $ml . 'm-landmark-toa-thap-ve-dem.jpg | Tòa tháp M Landmark 45 tầng về đêm bên sông Hàn (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-song-han-dem-phao-hoa.jpg | M Landmark bên sông Hàn và cầu quay trong đêm pháo hoa | thư viện' . "\n"
+				. $ml . 'm-landmark-hoang-hon-song-han.jpg | M Landmark và bờ tây sông Hàn lúc hoàng hôn | thư viện' . "\n"
+				. $ml . 'm-landmark-ngam-phao-hoa-diff.jpg | Ngắm pháo hoa DIFF từ tầng cao M Landmark (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-phoi-canh-can-2pn.jpg | Căn 2 phòng ngủ M Landmark Residences (75,6 – 77,7 m²) (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-phoi-canh-can-2pn-goc.jpg | Căn 2 phòng ngủ góc M Landmark Residences (88,6 – 89,6 m²) (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-phoi-canh-can-1pn.jpg | Căn 1 phòng ngủ M Landmark Residences nhìn ra sông Hàn (54,9 – 55,1 m²) (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-phoi-canh-can-studio.jpg | Căn studio M Landmark Residences (43,1 – 44,2 m²) (phối cảnh minh họa) | thư viện' . "\n"
+				. $ml . 'm-landmark-can-ho-mau-bep-ban-an.jpg | Bếp và bàn ăn căn hộ mẫu M Landmark Residences | thư viện' . "\n"
+				. $ml . 'm-landmark-be-boi-trong-nha.jpg | Bể bơi trong nhà tòa M Landmark (phối cảnh minh họa) | tiện ích' . "\n"
+				. $ml . 'm-landmark-phong-gym-2.jpg | Phòng gym tòa M Landmark (phối cảnh minh họa) | tiện ích' . "\n"
+				. $ml . 'm-landmark-sanh-don-tiep.jpg | Sảnh đón tiếp phong cách khách sạn M Landmark (phối cảnh minh họa) | tiện ích' . "\n"
+				. $ml . 'm-landmark-sanh-lounge.jpg | Sảnh lounge M Landmark (phối cảnh minh họa) | tiện ích' . "\n"
+				. $ml . 'm-landmark-sanh-thang-may.jpg | Sảnh thang máy khối căn hộ tầng 30 – 43 M Landmark (phối cảnh minh họa) | tiện ích' . "\n"
+				. $ml . 'm-landmark-loi-vao-duong-bach-dang.jpg | Lối vào M Landmark Residences từ đường Bạch Đằng (phối cảnh minh họa) | tiện ích',
 			'rank_math_title'       => 'M Landmark Residences Đà Nẵng: căn hộ bên sông Hàn',
 			'rank_math_description' => 'M Landmark Residences 58 Bạch Đằng, Hải Châu, Đà Nẵng: 224 căn hộ chung tòa Courtyard by Marriott, mặt sông Hàn. Xem loại căn, giá tham khảo, pháp lý.',
 		),
@@ -215,3 +232,33 @@ function hh_ts_anh_1812_apply() {
 	update_option( 'hh_ts_anh_1812', 1, false );
 }
 add_action( 'init', 'hh_ts_anh_1812_apply', 99 );
+
+/* 18/12/2026: 15 ảnh bổ sung M Landmark Residences – chắc chắn thêm vào bài đã nhập (nếu bộ nhập giữ meta cũ). */
+function hh_mlm_anh_1812_apply() {
+	if ( get_option( 'hh_mlm_anh_1812' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'm-landmark-residences-da-nang', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$want = '';
+	foreach ( hh_dataset_the_sang_m_landmark( array() ) as $x ) {
+		if ( 'm-landmark-residences-da-nang' === $x['slug'] ) {
+			$want = (string) $x['meta']['hh_p_image_links'];
+		}
+	}
+	$cur = (string) get_post_meta( $p->ID, 'hh_p_image_links', true );
+	$add = array_filter( preg_split( '/\r\n|\n/', $want ), static fn( $l ) => '' !== trim( $l ) && false === strpos( $cur, explode( ' | ', $l )[0] ) );
+	if ( $add ) {
+		update_post_meta( $p->ID, 'hh_p_image_links', trim( $cur . "\n" . implode( "\n", $add ) ) );
+		if ( function_exists( 'hh_img_links_queue' ) ) {
+			hh_img_links_queue( $p->ID );
+		}
+		if ( function_exists( 'hh_cache_purge_ids' ) ) {
+			hh_cache_purge_ids( array( $p->ID ), 'ảnh M Landmark 18/12/2026' );
+		}
+	}
+	update_option( 'hh_mlm_anh_1812', 1, false );
+}
+add_action( 'init', 'hh_mlm_anh_1812_apply', 130 );
