@@ -134,8 +134,8 @@ function hh_img_links_import( $post_id, $limit = 2 ) {
 			// Cột 4 (tuỳ chọn): tiêu đề ảnh – VD tên tầng cho tab mặt bằng ("Tầng 8 – 19"), tên tiện ích.
 			wp_update_post( array_filter( array( 'ID' => $id, 'post_excerpt' => $alt, 'post_title' => sanitize_text_field( $parts[3] ?? '' ) ) ) );
 		}
-		if ( 'dai-dien' === $where || ! has_post_thumbnail( $post_id ) ) {
-			set_post_thumbnail( $post_id, $id );
+		if ( 'dai-dien' === $where || ! has_post_thumbnail( $post_id ) || ( in_array( $where, array( 'thu-vien', 'tong-the' ), true ) && function_exists( 'hh_thumb_is_bia' ) && hh_thumb_is_bia( $post_id ) ) ) {
+			set_post_thumbnail( $post_id, $id ); // Ảnh bìa chữ tự vẽ (img/du-an-bia) chỉ là tạm – có ảnh dự án thật thì thay (18/12/2026).
 		}
 		{
 			$key = $targets[ 'dai-dien' === $where ? 'thu-vien' : $where ]; // Ảnh đại diện cũng vào Thư viện ảnh.
