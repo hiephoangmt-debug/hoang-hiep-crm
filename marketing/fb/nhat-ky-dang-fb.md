@@ -511,3 +511,7 @@
 | 17/12/2026 | Threads | 12:50 | VIDEO Đường nối FTZ 4 – FTZ 6 (472304793) | /khu-thuong-mai-tu-do-da-nang/ |
 | 17/12/2026 | YouTube Shorts | 15:36 (lần 12:52 lỗi hết hạn mức tải video/ngày của YouTube, đăng lại sau khi hạn mức đặt lại lúc 15:00) | VIDEO Đường nối FTZ 4 – FTZ 6, bìa IMG_1515 (472447196) https://www.youtube.com/shorts/Sa2NGAZXbm4 | /khu-thuong-mai-tu-do-da-nang/ |
 | 17/12/2026 | Hoàng Hiệp | 12:50 (bài thứ 2 trong ngày, bỏ lượt 17:00) | VIDEO Đường nối FTZ 4 – FTZ 6 – hook "Một con đường 7,63 km, vốn dự kiến 1.164,7 tỷ…" (472304885) | — |
+| 18/12/2026 | Sun | 09:00 | (bài web 17/12 20:00) Cất nóc Sun Solar Residence – thẻ -fb của web (ảnh thật lễ cất nóc) (473777177) | /cat-noc-sun-solar-residence/ |
+| 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Cất nóc Sun Solar (473778292) | /cat-noc-sun-solar-residence/ |
+| 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Cất nóc Sun Solar – BỘ 3 ẢNH (473778336) | – |
+| BỎ QUA | Sun | 18/12 | (bài web 17/12 10:15) Penthouse Spana Tower – trùng chủ đề bài giá penthouse Spana 15/12 (trong 10 ngày) | penthouse-spana-tower |
