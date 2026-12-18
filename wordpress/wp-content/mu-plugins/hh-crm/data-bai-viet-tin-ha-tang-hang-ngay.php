@@ -3128,7 +3128,7 @@ HTML
 	/* ---------------- 18/12 – Tổng kết du lịch Đà Nẵng 2026, mục tiêu 2027 (tin Báo Đà Nẵng 18/12/2026 anh Hiệp gửi). Ảnh anh gửi có logo DNRT → không dùng, dùng ảnh thật trong kho. Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'           => 'du-lich-da-nang-2026-19-8-trieu-luot-khach',
-		'rev'            => 2, // 18/12: nạp lại sau khi ảnh du thuyền lên plugin 2.20.539.
+		'rev'            => 3, // 18/12: thêm biểu đồ lượt khách, doanh thu 2023 – 2027 (anh Hiệp yêu cầu).
 		'title'          => 'Du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách, doanh thu hơn 74.000 tỷ; năm 2027 đặt mục tiêu 21,5 triệu lượt',
 		'excerpt'        => 'Chiều 18/12/2026, Sở Văn hóa, Thể thao và Du lịch Đà Nẵng tổng kết năm: cơ sở lưu trú phục vụ ước 19,8 triệu lượt khách (tăng 24%), khoảng 9,7 triệu lượt quốc tế, doanh thu hơn 74.000 tỷ đồng. Năm 2027 thành phố đặt mục tiêu 21,5 triệu lượt khách và 83.000 tỷ đồng.',
 		'keyword'        => 'du lịch Đà Nẵng 2026',
@@ -3155,6 +3155,10 @@ HTML
 <tr><th>Khu, điểm du lịch</th><td>56</td></tr>
 </tbody>
 </table>
+<h2>Du lịch Đà Nẵng 2026 so với các năm trước</h2>
+<!--hh-img:img/tin-tuc/bieu-do-luot-khach-du-lich-da-nang-2023-2027.jpg|Biểu đồ lượt khách lưu trú Đà Nẵng 2023 – 2027: khách quốc tế và nội địa, năm 2027 là mục tiêu-->
+<p>Theo số liệu tổng kết từng năm của Sở Du lịch (nay là Sở Văn hóa, Thể thao và Du lịch), khách do cơ sở lưu trú phục vụ (cơ sở so sánh của du lịch Đà Nẵng 2026) tăng từ 7,39 triệu lượt năm 2023 lên 10,9 triệu năm 2024, 17,3 triệu năm 2025 và 19,8 triệu năm 2026. Khách quốc tế tăng nhanh nhất: từ 1,98 triệu lượt năm 2023 lên khoảng 9,7 triệu lượt năm 2026.</p>
+<p>Lưu ý: từ 1/7/2025, Đà Nẵng hợp nhất với Quảng Nam, nên số liệu 2025 – 2026 tính trên địa bàn rộng hơn (gồm cả Hội An, Tam Kỳ…). Khoảng cách giữa 2024 và 2025 vì vậy không phải hoàn toàn do tăng trưởng; mức tăng 24% năm 2026 là so sánh cùng địa bàn mới.</p>
 <p>Điểm đáng chú ý của du lịch Đà Nẵng 2026 là khách quốc tế chiếm gần một nửa tổng lượt khách lưu trú. Đây là nhóm thường ở dài ngày hơn và chi tiêu cao hơn, nên cũng là nhóm khách chính của căn hộ khách sạn và căn hộ cho thuê ngắn hạn ven biển.</p>
 <h2>Sự kiện và giải thưởng của du lịch Đà Nẵng 2026</h2>
 <p>Trong năm du lịch Đà Nẵng 2026, thành phố tổ chức hơn 20 sự kiện, lễ hội văn hóa, du lịch, thể thao quốc tế. Tiêu biểu là Lễ hội Pháo hoa quốc tế Đà Nẵng, Liên hoan Phim châu Á Đà Nẵng lần thứ IV, Danang Food Tour, Lễ hội Tận hưởng Đà Nẵng và Lễ hội Đèn lồng quốc tế Hội An.</p>
@@ -3170,6 +3174,8 @@ HTML
 <tr><td>Doanh thu lưu trú, ăn uống, lữ hành</td><td>Hơn 74.000 tỷ đồng</td><td>83.000 tỷ đồng</td></tr>
 </tbody>
 </table>
+<!--hh-img:img/tin-tuc/bieu-do-doanh-thu-du-lich-da-nang-2023-2027.jpg|Biểu đồ doanh thu lưu trú, ăn uống, lữ hành Đà Nẵng 2023 – 2027 (tỷ đồng), năm 2027 là mục tiêu-->
+<p>Doanh thu lưu trú, ăn uống, lữ hành đi từ gần 28.000 tỷ đồng năm 2023, hơn 31.000 tỷ năm 2024 lên khoảng 60.000 tỷ năm 2025 (địa bàn mới), hơn 74.000 tỷ năm 2026; mục tiêu 2027 là 83.000 tỷ đồng.</p>
 <p>So với kết quả du lịch Đà Nẵng 2026, mục tiêu 2027 tương đương tổng lượt khách tăng khoảng 8,6%, khách quốc tế tăng khoảng 7%, doanh thu tăng khoảng 12%. Doanh thu bình quân trên mỗi lượt khách cũng tăng: từ khoảng 3,7 triệu đồng năm 2026 lên khoảng 3,9 triệu đồng theo mục tiêu 2027. Nghĩa là thành phố không chỉ muốn thêm khách, mà muốn khách chi tiêu nhiều hơn.</p>
 <p>Để đạt mục tiêu, ngành du lịch đẩy mạnh xúc tiến, mở rộng thị trường quốc tế và kết nối thêm đường bay mới; phát triển sản phẩm đặc sắc gắn với bản sắc địa phương; nâng chất lượng nhân lực; thúc đẩy du lịch xanh qua Bộ tiêu chí văn hóa du lịch Đà Nẵng SMILE và ứng dụng công nghệ thông tin trong quản lý.</p>
 <h2>Cơ sở lưu trú từ 20 phòng trở xuống do phường, xã quản lý</h2>
@@ -3206,7 +3212,7 @@ HTML
 				array( 'Cơ sở lưu trú nhỏ ở Đà Nẵng do ai quản lý?', 'Sở ủy quyền UBND cấp xã thực hiện 6 nhóm nhiệm vụ quản lý với cơ sở lưu trú từ 20 phòng trở xuống, gồm rà soát, tập huấn, hướng dẫn và kiểm tra điều kiện kinh doanh.' ),
 			),
 		),
-		'sources'        => array( 'https://baodanang.vn/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027-3362042.html' ),
+		'sources'        => array( 'https://baodanang.vn/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027-3362042.html', 'https://cafef.vn/da-nang-boi-thu-du-lich-voi-173-trieu-luot-khach-doanh-thu-cham-moc-60000-ti-dong-188251226102611479.chn', 'https://daidoanket.vn/da-nang-tong-luong-khach-luu-tru-dat-gan-11-trieu-luot-trong-nam-2024-10297316.html', 'https://tapchicongthuong.vn/da-nang--doanh-thu-luu-tru--an-uong--lu-hanh-nam-2024-uoc-dat-hon-31-000-ty-dong-131690.htm', 'https://vanhoanghethuat.vn/nam-2023-da-nang-don-739-trieu-luot-khach-du-lich-doanh-thu-dat-gan-28-ngan-t-dong-77755667.html' ),
 	);
 
 	return $posts;
