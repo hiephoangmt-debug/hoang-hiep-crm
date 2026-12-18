@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.523 – 18/12/2026
+
+- Danang Landmark: giá theo bảng giá đợt 4 (15/12/2026) – chỉ từ khoảng 6,17 tỷ, khoảng 100 – 168 triệu/m² (chưa VAT, 2% bảo trì); diện tích từng loại căn A – H tầng 6 – 29, căn lớn, penthouse, duplex; tiện ích; bản dịch EN/KO.
+
 ## 2.20.522 – 18/12/2026
 
 - The Sang Residence, M Landmark Residences: chuyển link nội bộ lên đoạn mở đầu (phần Vị trí/Pháp lý trong bài giới thiệu bị trang dự án gom vào khối riêng nên mất link).
