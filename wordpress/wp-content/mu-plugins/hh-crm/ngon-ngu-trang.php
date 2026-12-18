@@ -144,6 +144,10 @@ function hh_tl_pattern( $k, $i ) {
 		'#^Khi nào (.+) bàn giao\?$#u'                          => array( 'When will {1} be handed over?', '{1} 인도 시기는 언제인가요?' ),
 		'#^(.+) · bấm để phóng to\.$#u'                         => array( '{1} · tap to zoom.', '{1} · 눌러서 확대.' ),
 		'#^Tòa ([A-Z0-9.]+) · Tầng ([0-9 –-]+)$#u'                => array( 'Tower {1} · Floors {2}', '{1}동 · {2}층' ),
+		'#^Tháp ([A-Z][A-Za-z0-9]{1,20})$#u'                    => array( '{1} Tower', '{1} 타워' ),
+		'#^(\d+) loại căn$#u'                                    => array( '{1} unit types', '{1}개 타입' ),
+		'#^Căn ([A-Z0-9]{1,4}) · ([\d,.]+ m²)$#u'                => array( 'Unit {1} · {2}', '{1} 타입 · {2}' ),
+		'#^Duplex ([A-Z0-9 ]{2,10}) · tầng (\d+)$#u'             => array( 'Duplex {1} · floor {2}', '듀플렉스 {1} · {2}층' ),
 		'#^([^·]{2,40}) · (\d{1,2}/\d{1,2}/\d{4})$#u'           => array( '{1} · {2}', '{1} · {2}' ),
 	);
 	foreach ( $pats as $re => $tr ) {
