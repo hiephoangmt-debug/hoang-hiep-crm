@@ -39,9 +39,9 @@ function hh_landmark_anh_1812_lines() {
 		'plugin:img/danang-landmark/danang-landmark-view-huong-thanh-pho-va-nui.jpg | Tầm nhìn từ ban công Danang Landmark hướng thành phố và núi (minh họa) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-view-huong-song-han.jpg | Tầm nhìn từ ban công Danang Landmark hướng sông Hàn (minh họa) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-view-huong-cau-tran-thi-ly.jpg | Tầm nhìn từ ban công Danang Landmark hướng cầu Trần Thị Lý (minh họa) | thư viện',
-		'plugin:img/danang-landmark/danang-landmark-toa-thap-doi-ve-dem.jpg | Tháp đôi Dragon – Phoenix Danang Landmark về đêm (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-cau-rong.jpg | Tháp đôi Danang Landmark bên cầu Rồng (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ve-dem.jpg | Tháp đôi Danang Landmark và cầu Rồng về đêm (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-toa-thap-doi-ve-dem.jpg | Tháp đôi Dragon – Phoenix Danang Landmark về đêm (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-cau-rong.jpg | Tháp đôi Danang Landmark bên cầu Rồng (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ve-dem.jpg | Tháp đôi Danang Landmark và cầu Rồng về đêm (phối cảnh minh họa) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-phong-tap-golf.jpg | Phòng tập golf mô phỏng Danang Landmark (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-phong-gym.jpg | Phòng gym Danang Landmark (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-khu-vui-choi-tre-em.jpg | Khu vui chơi trẻ em ngoài trời Danang Landmark (phối cảnh minh họa) | tiện ích',
@@ -62,12 +62,12 @@ function hh_landmark_anh_1812_lines() {
 		'plugin:img/danang-landmark/danang-landmark-can-mau-ban-an-view-cau-rong.jpg | Bàn ăn căn hộ mẫu Danang Landmark nhìn ra cầu Rồng (ảnh căn hộ mẫu) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-ngu-master.jpg | Phòng ngủ master căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-tam.jpg | Phòng tắm căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-song-han.jpg | Tháp đôi Dragon – Phoenix Danang Landmark bên sông Hàn (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-ban-ngay.jpg | Tháp đôi Danang Landmark 39 và 31 tầng nhìn từ trên cao (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ban-ngay.jpg | Danang Landmark nhìn từ cầu Rồng ban ngày (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-hoang-hon.jpg | Danang Landmark và cầu Rồng lúc hoàng hôn (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-dau-rong.jpg | Danang Landmark sau đầu rồng cầu Rồng (phối cảnh minh họa) | tổng thể',
-		'plugin:img/danang-landmark/danang-landmark-thap-doi-ve-dem-ben-song.jpg | Tháp đôi Danang Landmark về đêm bên sông Hàn (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-song-han.jpg | Tháp đôi Dragon – Phoenix Danang Landmark bên sông Hàn (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ban-ngay.jpg | Tháp đôi Danang Landmark 39 và 31 tầng nhìn từ trên cao (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ban-ngay.jpg | Danang Landmark nhìn từ cầu Rồng ban ngày (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-hoang-hon.jpg | Danang Landmark và cầu Rồng lúc hoàng hôn (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-dau-rong.jpg | Danang Landmark sau đầu rồng cầu Rồng (phối cảnh minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ve-dem-ben-song.jpg | Tháp đôi Danang Landmark về đêm bên sông Hàn (phối cảnh minh họa) | thư viện',
 		'plugin:img/danang-landmark/danang-landmark-sanh-loi-vao-khoi-de.jpg | Sảnh lối vào khối đế Danang Landmark (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-loi-vao-ve-dem.jpg | Lối vào Danang Landmark về đêm (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-tang-lanh-nan-dai-quan-sat.jpg | Tầng lánh nạn – đài quan sát Danang Landmark nhìn ra sông Hàn (phối cảnh minh họa) | tiện ích',
@@ -126,3 +126,33 @@ function hh_landmark_anh_1812_apply() {
 	update_option( 'hh_landmark_anh_1812d', 1, false );
 }
 add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );
+
+/* 18/12/2026: phối cảnh tháp đôi trước gắn nhầm mục "tổng thể" (hiện trong Mặt bằng) – chuyển sang Thư viện ảnh. */
+function hh_landmark_tongthe_fix_1812() {
+	if ( get_option( 'hh_landmark_tongthe_1812' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$done = (array) get_post_meta( $p->ID, '_hh_img_links', true );
+	$mv   = array();
+	foreach ( $done as $key => $id ) {
+		if ( is_int( $id ) && preg_match( '#img/danang-landmark/danang-landmark-(?:toa-)?thap-doi|img/danang-landmark/danang-landmark-anh-dai-dien#', (string) $key ) ) {
+			$mv[] = $id;
+		}
+	}
+	if ( ! $mv ) {
+		return; // Ảnh chưa gắn xong – lượt sau làm.
+	}
+	$mp  = array_filter( array_map( 'absint', explode( ',', (string) get_post_meta( $p->ID, 'hh_p_masterplan_img', true ) ) ) );
+	$gal = array_filter( array_map( 'absint', explode( ',', (string) get_post_meta( $p->ID, 'hh_p_gallery', true ) ) ) );
+	update_post_meta( $p->ID, 'hh_p_masterplan_img', implode( ',', array_diff( $mp, $mv ) ) );
+	update_post_meta( $p->ID, 'hh_p_gallery', implode( ',', array_unique( array_merge( $mv, $gal ) ) ) );
+	update_option( 'hh_landmark_tongthe_1812', 1, false );
+	if ( function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( array( $p->ID ), 'Danang Landmark: phối cảnh sang Thư viện' );
+	}
+}
+add_action( 'init', 'hh_landmark_tongthe_fix_1812', 150 );

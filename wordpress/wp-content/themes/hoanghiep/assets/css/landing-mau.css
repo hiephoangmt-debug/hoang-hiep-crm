@@ -488,3 +488,12 @@ body.admin-bar header.top{top:32px}
 .gd2-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
 .gd2-need{margin:0;font-size:13px;color:rgba(255,255,255,.65);text-align:left!important}
 @media (max-width:860px){.gd2{grid-template-columns:1fr}}
+
+/* Nút chọn tầng / loại căn gọn: máy tính không xuống dòng giữa chữ; điện thoại một hàng vuốt ngang (18/12/2026) */
+.tab,.tab-toa{white-space:nowrap}
+.ly-h{font-family:'Playfair Display',serif;font-size:22px;margin:30px 0 0}
+@media (max-width:700px){
+.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:2px 16px 6px;scroll-snap-type:x proximity}
+.tabs::-webkit-scrollbar{display:none}
+.tab,.tab-toa{flex:0 0 auto;scroll-snap-align:start}
+}

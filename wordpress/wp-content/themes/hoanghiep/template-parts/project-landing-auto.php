@@ -194,12 +194,36 @@ if ( ! $coords && '' === $mq && $parent ) {
 $mq = $coords ? $coords[0] . ',' . $coords[1] : ( '' !== $mq ? $mq : $map_name( $title ) );
 
 // Loại căn: thẻ căn từ bảng loại căn + ảnh layout.
-$units = array();
+$units  = array();
+$ly_sel = count( $layouts ) > 8; // Nhiều layout (VD Danang Landmark 25 loại căn): gom thành bộ chọn tháp → loại căn → 1 ảnh lớn, thẻ loại căn không gắn ảnh (18/12/2026).
 foreach ( $unit_rows as $i => $r ) {
-	$units[] = array( 'img' => $layouts[ $i ] ?? 0, 'name' => $r[0], 'area' => $r[1], 'bed' => $r[2], 'price' => $r[3] );
+	$units[] = array( 'img' => $ly_sel ? 0 : ( $layouts[ $i ] ?? 0 ), 'name' => $r[0], 'area' => $r[1], 'bed' => $r[2], 'price' => $r[3] );
 }
-foreach ( array_slice( $layouts, count( $unit_rows ) ) as $img ) {
-	$units[] = array( 'img' => $img, 'name' => $cap( $img ), 'area' => '', 'bed' => '', 'price' => '' );
+if ( ! $ly_sel ) {
+	foreach ( array_slice( $layouts, count( $unit_rows ) ) as $img ) {
+		$units[] = array( 'img' => $img, 'name' => $cap( $img ), 'area' => '', 'bed' => '', 'price' => '' );
+	}
+}
+$ly = array();
+if ( $ly_sel ) {
+	foreach ( $layouts as $i => $img ) {
+		$c   = (string) $cap( $img );
+		$toa = preg_match( '/\b(?:tòa|toà|tháp|block)\s+([A-Za-z]{1,10}\d{0,2})\b/iu', $c, $x ) ? mb_convert_case( $x[1], MB_CASE_TITLE ) : '';
+		$dup = (bool) preg_match( '/duplex|thông tầng/iu', $c );
+		$typ = preg_match( '/căn\s+(?:duplex\s+)?([A-Z]{1,3}\s?\d?)\b/u', $c, $x ) ? trim( $x[1] ) : '';
+		$ar  = preg_match( '/thông thủy\s+([\d.,]+)\s*m/u', $c, $x ) ? $x[1] . ' m²' : '';
+		$fl  = preg_match( '/tầng\s+(\d+)/u', $c, $x ) ? 'tầng ' . $x[1] : '';
+		$lb  = $typ ? ( $dup ? 'Duplex ' : 'Căn ' ) . $typ . ( $ar ? ' · ' . $ar : '' ) . ( $dup && $fl ? ' · ' . $fl : '' ) : $short( $c, 28 );
+		$ly[] = array( 'img' => $img, 'toa' => $toa, 'lb' => $lb, 'rk' => ( $dup ? 100 : 0 ) + $i, 'i' => $i );
+	}
+	usort( $ly, static fn( $a, $b ) => array( $a['toa'], $a['rk'] ) <=> array( $b['toa'], $b['rk'] ) );
+	$ly_toas = array_values( array_unique( array_filter( wp_list_pluck( $ly, 'toa' ) ) ) );
+	if ( count( $ly_toas ) < 2 ) {
+		$ly_toas = array();
+	} else {
+		sort( $ly_toas );
+		usort( $ly, static fn( $a, $b ) => array( array_search( $a['toa'], $ly_toas, true ), $a['rk'] ) <=> array( array_search( $b['toa'], $ly_toas, true ), $b['rk'] ) );
+	}
 }
 $other_products = array_filter( $products, static fn( $p, $k ) => 'can-ho' !== $k && $p['rows'], ARRAY_FILTER_USE_BOTH );
 
@@ -212,7 +236,7 @@ $nav = array_filter(
 		'tien-ich'   => ( $amen_in || $amen_img || $amen_plan ) ? 'Tiện ích' : '',
 		'xem-4d'     => ( $m( 'hh_p_tour_4d' ) || $m( 'hh_p_tour_360' ) ) ? 'Xem 4D' : '',
 		'mat-bang'   => ( $master || $floors || apply_filters( 'hh_project_has_map_plan', false, get_the_ID() ) ) ? 'Mặt bằng' : '',
-		'loai-can'   => ( $units || $other_products ) ? 'Loại căn' : '',
+		'loai-can'   => ( $units || $other_products || $ly ) ? 'Loại căn' : '',
 		'noi-that'   => $interior ? ( $int_bg ? 'Bàn giao' : 'Nội thất' ) : '',
 		'bang-gia'   => ( $price_tbl || $m( 'hh_p_price_from' ) || $m( 'hh_p_resale_price' ) ) ? 'Giá' : '',
 		'giao-dich'  => $handed ? 'Thuê · Mua bán' : '',
@@ -517,6 +541,10 @@ if ( ! $parent ) {
           $lb  = preg_replace( '/\s+,/u', ',', $lb );
           $lb  = trim( preg_replace( '/\s{2,}/u', ' ', $lb ), " \t·–—-,.:" );
           $lb  = '' === $lb ? 'Mặt bằng ' . ( $i + 1 ) : mb_strtoupper( mb_substr( $lb, 0, 1 ) ) . mb_substr( $lb, 1 );
+          $tt  = trim( (string) get_the_title( $img ) );
+          if ( mb_strlen( $tt ) <= 30 && preg_match( '/^(?:Tầng|Tòa|Toà|Tháp|Hầm|Mái|Sơ đồ)\b/u', $tt ) ) {
+              $lb = $tt; // Cột 4 trong link ảnh (tiêu đề ảnh) là nhãn ngắn – ưu tiên dùng (18/12/2026).
+          }
           $n   = mb_strtolower( $lb );
           $rk  = false !== mb_strpos( $n, 'sơ đồ' ) || false !== mb_strpos( $n, 'tổng' ) ? -5 : ( false !== mb_strpos( $n, 'hầm' ) ? -1 : ( preg_match( '/(\d+)/', $n, $d ) ? (int) $d[1] : 900 ) );
           $rk += false !== mb_strpos( $n, 'penthouse' ) ? 500 : ( false !== mb_strpos( $n, 'mái' ) ? 800 : 0 );
@@ -582,6 +610,24 @@ if ( ! $parent ) {
       </article>
       <?php endforeach; ?>
     </div>
+    <?php endif; ?>
+    <?php if ( $ly ) : ?>
+      <h3 class="ly-h">Layout từng loại căn</h3>
+      <?php $ly_first = $ly[0]; ?>
+      <?php if ( $ly_toas ) : ?>
+      <div class="tabs tabs-toa" role="tablist" aria-label="Chọn tòa">
+        <?php foreach ( $ly_toas as $t ) : ?><button class="tab-toa<?php echo $t === $ly_first['toa'] ? ' on' : ''; ?>" type="button" data-toa="<?php echo esc_attr( $t ); ?>">Tháp <?php echo $e( $t ); ?> <small><?php echo (int) count( array_filter( $ly, static fn( $f ) => $f['toa'] === $t ) ); ?> loại căn</small></button><?php endforeach; ?>
+      </div>
+      <?php endif; ?>
+      <div class="tabs" role="tablist">
+        <?php foreach ( $ly as $f ) : ?><button class="tab<?php echo $f === $ly_first ? ' on' : ''; ?>" type="button" data-floor="lc-<?php echo (int) $f['i']; ?>"<?php echo $ly_toas ? ' data-toa="' . esc_attr( $f['toa'] ) . '"' . ( $f['toa'] !== $ly_first['toa'] ? ' hidden' : '' ) : ''; ?>><?php echo $e( $f['lb'] ); ?></button><?php endforeach; ?>
+      </div>
+      <?php foreach ( $ly as $f ) : ?>
+      <div class="floor<?php echo $f === $ly_first ? ' on' : ''; ?>" id="lc-<?php echo (int) $f['i']; ?>">
+        <a class="plan" href="<?php echo esc_url( $url( $f['img'], 'full' ) ); ?>"><img src="<?php echo esc_url( $url( $f['img'], 'large' ) ); ?>" alt="<?php echo esc_attr( $alt( $f['img'] ) ); ?>" loading="lazy" decoding="async"></a>
+        <p class="plan-cap"><?php echo $e( ( $f['toa'] ? 'Tháp ' . $f['toa'] . ' · ' : '' ) . $f['lb'] ); ?> · bấm để phóng to.</p>
+      </div>
+      <?php endforeach; ?>
     <?php endif; ?>
     <?php foreach ( $other_products as $p ) : ?>
       <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin:28px 0 0"><?php echo $e( $p['label'] ); ?></h3>
