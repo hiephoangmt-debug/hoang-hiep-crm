@@ -515,3 +515,5 @@
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Cất nóc Sun Solar – 2 ảnh thật lễ cất nóc (473780704) | /cat-noc-sun-solar-residence/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Cất nóc Sun Solar – BỘ 3 ẢNH, ảnh 1 và 3 là ảnh thật lễ cất nóc (473780515) | – |
 | BỎ QUA | Sun | 18/12 | (bài web 17/12 10:15) Penthouse Spana Tower – trùng chủ đề bài giá penthouse Spana 15/12 (trong 10 ngày) | penthouse-spana-tower |
+| (hết CHỜ) | Hoàng Hiệp | 18/12 11:00 | Cất nóc nhà để xe Times Square – đã đăng 11:00 18/12 | /cat-noc-nha-do-xe-times-square/ |
+| 18/12/2026 | Hoàng Hiệp | 11:00 | Tin (CHỜ từ 16/12): Cất nóc nhà đỗ xe Times Square – hook: "Mùa cao điểm, tìm một chỗ đỗ ô tô trên đường Võ Nguyên Giáp có khi mất cả buổi." – thẻ -fb web + 2 ảnh thật lễ cất nóc (473886250) | /cat-noc-nha-do-xe-times-square/ |
