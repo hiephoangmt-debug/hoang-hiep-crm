@@ -527,3 +527,7 @@
 | 18/12/2026 | Casamia | 19:30 | Tiến độ – mốc bàn giao theo CSBH (thẻ casamia-tien-do-1012-x + 3 ảnh: xe điện cổng bảo vệ, đường chạy bộ, dạo bộ thú cưng) (473888349) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tiến độ Casamia (473888389) | /du-an/casamia-balanca-hoi-an/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tiến độ Casamia – bộ 3 ảnh 10/12 dùng lại (473888447) | – |
+| 18/12/2026 | Sun | 13:20 | VIDEO (anh gửi Drive) Trường học Hòa Xuân: 2 trường mới (tiểu học 13.655 m², THPT ~34.000 m²) + THCS Nguyễn Hồng Ánh, CS2 Nguyễn Thiện Thuật – bìa IMG_1543 (473975743) | /truong-thpt-hoa-xuan/ /truong-tieu-hoc-cong-lap-hoa-xuan/ |
+| 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:22 | Video trường học Hòa Xuân (473975843) | /truong-thpt-hoa-xuan/ |
+| 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:25 | Video trường học Hòa Xuân, bìa IMG_1543 (473975886) | – |
+| 18/12/2026 | YouTube Shorts | 13:30 | Trường học Hòa Xuân Đà Nẵng: 2 trường mới nằm ở đâu, rộng bao nhiêu? – bìa IMG_1543 (473975933) | /truong-thpt-hoa-xuan/ |
