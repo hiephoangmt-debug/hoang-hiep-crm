@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.517 – 18/12/2026
+
+- Ảnh bổ sung cho 7 dự án (52 ảnh, đã lọc trùng, bỏ mặt bằng có mã căn): Newtown Diamond, Sun NeO City, Sun Saphia Residence, Sun Costa Residence, FourS Tower, M Riverside, FPT Plaza 5.
+
 ## 2.20.516 – 18/12/2026
 
 - Sun Costa Residence: thêm 15 ảnh thực tế căn hộ hoàn thiện vào thư viện ảnh, điền tiêu chuẩn bàn giao (khi đang trống).

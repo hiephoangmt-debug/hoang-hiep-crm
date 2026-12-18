@@ -2,7 +2,7 @@
 /**
  * Ảnh bổ sung 12/2026 cho 7 dự án còn ít ảnh (anh Hiệp yêu cầu 18/12/2026: lấy ảnh từ trang dự án bên hoanggiaminh.com).
  * Đã lọc: bỏ ảnh trùng với ảnh sẵn có, bỏ mặt bằng có mã căn, bỏ ảnh có logo/số điện thoại bên khác và infographic tự vẽ.
- * NHÁP: chưa require, chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 18/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
