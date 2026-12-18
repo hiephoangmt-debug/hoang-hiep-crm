@@ -1,0 +1,16 @@
+{
+ "hook": ["Ở biển Sơn Thủy", "TẮM KHOÁNG NÓNG", "nửa ngày"],
+ "question": "Đi đâu được?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d16/sun-saphia-cdt-hoang-hon-bien-tren-cao.jpg",
+ "data_title": ["Núi Thần Tài", "SUỐI KHOÁNG NÓNG"],
+ "rows": [
+  ["52 ha", "Diện tích quy hoạch", "Xã Hòa Phú, Hòa Vang cũ"],
+  ["16,5 ha", "Giai đoạn 1 khai thác", "Gần đường lên Bà Nà"],
+  ["2016", "Khai trương", "Ngày 3/6/2016"],
+  ["Onsen", "Tháp tắm kiểu Nhật", "Tắm bùn, hồ khoáng nóng"]
+ ],
+ "note": "Nguồn: Cổng TTĐT TP Đà Nẵng",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d16/sun-saphia-cdt-toa-thap-ngay.jpg",
+ "photo_caption": "Phối cảnh Sun Saphia",
+ "cta": "Hỏi thêm: Zalo 0904 567 009"
+}
