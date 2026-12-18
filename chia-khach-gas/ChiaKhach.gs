@@ -440,7 +440,7 @@ function layKhachCRM_() {
   var id = cfg('CRM_SHEET_ID'); if (!id) return [];
   var sh = SpreadsheetApp.openById(id).getSheetByName(cfg('CRM_TAB')); if (!sh) return [];
   var n = sh.getLastRow(); if (n < 2) return [];
-  var w = Math.min(47, sh.getLastColumn()), loc = dsCfg_('LOC_TRANG'), da = dsCfg_('DU_AN_CHIA');
+  var w = Math.min(47, sh.getLastColumn()), loc = locTrang_(), da = dsCfg_('DU_AN_CHIA');
   return sh.getRange(2, 1, n - 1, w).getValues().map(function (r) {
     var gc = String(r[21] || ''), j = gc.lastIndexOf('| Gửi lại');   // khách gửi lại: lấy nội dung lần gửi mới nhất
     return {sdt: normPhone(r[3]), ten: String(r[2] || ''), luc: r[1], web: String(r[5] || ''), utm: [r[6], r[7]].filter(String).join(' / '),
@@ -455,12 +455,15 @@ function layKhachCRM_() {
     return !!k.gui_lai && da.some(function (x) { return duAn.indexOf(x) > -1; });
   });
 }
+/* Trang được lấy khách: LOC_TRANG + LOC_TRANG_THEM (vd sun-fours-tower.com) */
+function locTrang_() { return dsCfg_('LOC_TRANG').concat(dsCfg_('LOC_TRANG_THEM')); }
 function nhanKhachMoi_() {
   var seen = JSON.parse(P().getProperty('DA_XEM') || '{}'), moi = [], lai = [], doi = false, ds = layKhachCRM_();
-  /* Lần đầu chạy luật mới (thêm khách cũ gửi lại): ghi nhận các dòng đang có, không chia */
-  if (P().getProperty('CRM_LUAT') !== '2') {
+  /* Lần đầu chạy luật mới hoặc vừa đổi danh sách trang: ghi nhận các dòng đang có, không chia (tránh dồn khách cũ) */
+  var locNay = locTrang_().join(',');
+  if (P().getProperty('CRM_LUAT') !== '2' || P().getProperty('LOC_DA') !== locNay) {
     ds.forEach(function (k) { seen[k.sdt] = Math.max(Number(seen[k.sdt] || 0), k.so_lan); });
-    P().setProperty('DA_XEM', JSON.stringify(seen)); P().setProperty('CRM_LUAT', '2'); ds = [];
+    P().setProperty('DA_XEM', JSON.stringify(seen)); P().setProperty('CRM_LUAT', '2'); P().setProperty('LOC_DA', locNay); ds = [];
   }
   ds.forEach(function (k) {
     var cu = Number(seen[k.sdt] || 0);
