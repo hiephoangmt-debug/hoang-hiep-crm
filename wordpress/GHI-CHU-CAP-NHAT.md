@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.530 – 18/12/2026
+
+- Danang Landmark: thêm 10 mặt bằng tầng (tầng 4 tiện ích, tầng 5, tầng điển hình 6 – 29, tầng 10 & 16, 14, 20, 30, 31, 32/mái, 33 – 37) từ catalogue chủ đầu tư; bản dịch EN/KO.
+
 ## 2.20.529 – 18/12/2026
 
 - Ảnh đại diện dự án: dự án đang dùng ảnh bìa chữ tự vẽ (img/du-an-bia) mà đã có ảnh thật trong Tổng thể / Thư viện / Tiện ích thì đổi sang ảnh ngang đầu tiên (chạy 1 lần). Từ nay ảnh mới gắn vào Thư viện/Tổng thể cũng tự thay ảnh bìa chữ.

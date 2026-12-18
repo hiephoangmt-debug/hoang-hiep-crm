@@ -73,6 +73,16 @@ function hh_landmark_anh_1812_lines() {
 		'plugin:img/danang-landmark/danang-landmark-tang-lanh-nan-dai-quan-sat.jpg | Tầng lánh nạn – đài quan sát Danang Landmark nhìn ra sông Hàn (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-phong-gym-2.jpg | Phòng gym Danang Landmark nhìn ra thành phố (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-xong-hoi-sauna-2.jpg | Phòng xông hơi sauna Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-4-tien-ich.jpg | Mặt bằng tầng 4 Danang Landmark: hồ bơi, hồ bơi trẻ em, phòng gym, sauna, phòng tập golf, sinh hoạt cộng đồng, nhà trẻ | mặt bằng | Tầng 4 – tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-5.jpg | Mặt bằng tầng 5 tháp Phoenix và tháp Dragon – Danang Landmark | mặt bằng | Tầng 5',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-6-29.jpg | Mặt bằng tầng điển hình 6 – 29 (trừ tầng 10, 14, 16, 20) tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 6 – 29',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-10-16.jpg | Mặt bằng tầng 10 và 16 tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 10 & 16',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-14.jpg | Mặt bằng tầng 14 (tầng lánh nạn tháp Phoenix) – Danang Landmark | mặt bằng | Tầng 14',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-20.jpg | Mặt bằng tầng 20 (tầng lánh nạn tháp Dragon) – Danang Landmark | mặt bằng | Tầng 20',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-30.jpg | Mặt bằng tầng 30 tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 30',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-31.jpg | Mặt bằng tầng 31 tháp Phoenix (penthouse) và Dragon – Danang Landmark | mặt bằng | Tầng 31',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-32-mai.jpg | Mặt bằng tầng mái tháp Phoenix và tầng 32 tháp Dragon – Danang Landmark | mặt bằng | Tầng 32 / mái Phoenix',
+		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-33-37.jpg | Mặt bằng tầng 33 – 37 tháp Dragon và tầng kỹ thuật tháp Phoenix – Danang Landmark | mặt bằng | Tầng 33 – 37',
 	);
 }
 
@@ -96,7 +106,7 @@ add_filter(
 );
 
 function hh_landmark_anh_1812_apply() {
-	if ( get_option( 'hh_landmark_anh_1812c' ) ) {
+	if ( get_option( 'hh_landmark_anh_1812d' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
@@ -113,6 +123,6 @@ function hh_landmark_anh_1812_apply() {
 			}
 		}
 	}
-	update_option( 'hh_landmark_anh_1812c', 1, false );
+	update_option( 'hh_landmark_anh_1812d', 1, false );
 }
 add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );
