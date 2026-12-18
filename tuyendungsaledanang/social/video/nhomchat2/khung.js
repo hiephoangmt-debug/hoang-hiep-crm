@@ -6,7 +6,8 @@ const P={SEP:['SẾPPPPPPP','🧔','#ffd6a5'],TUNG:['Tùng Mới Vô','🐣','#f
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const pat=encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><text x='20' y='80' font-size='64' opacity='.22'>🏠</text><text x='150' y='200' font-size='64' opacity='.22'>🐣</text></svg>`);
 const css=`body{margin:0;width:1080px;height:1920px;background:#000;font-family:'Be Vietnam Pro',sans-serif;overflow:hidden;display:flex;align-items:center;justify-content:center}
-#card{width:1080px;background:#ffe9b8 url("data:image/svg+xml,${pat}");padding-bottom:26px;margin-top:-160px}
+#card{position:relative;width:1080px;background:#ffe9b8 url("data:image/svg+xml,${pat}");padding-bottom:26px;margin-top:-160px}
+.wmc{position:absolute;left:50%;top:50%;width:520px;height:520px;transform:translate(-50%,-50%);border-radius:50%;opacity:.13;pointer-events:none}.wmb{position:absolute;right:18px;bottom:18px;width:120px;height:120px;border-radius:50%;border:4px solid #f47c20;opacity:.92}
 .hd{display:flex;align-items:center;gap:20px;background:#fff4dc;padding:24px 30px;border-bottom:2px solid #f2d79c}
 .hd .av{width:84px;height:84px;border-radius:50%;background:#f47c20;display:flex;align-items:center;justify-content:center;font-size:50px}
 .hd b{font-size:44px;font-weight:800;color:#3a2a00;flex:1}.hd span{font-size:44px}
@@ -26,7 +27,7 @@ const item=it=>{const [who,txt]=it;let w=who,body;
  for(let i=0;i<L.length;i++){
   if(['LAUGH','UA'].includes(L[i][0]))continue;shown.push(L[i]);
   const head=shown.length<=4?`<div class="hd"><span>‹</span><div class="av">🏠</div><b>Phòng Sale Sợ Ế 🏠🏠</b><span>📞</span><span>📹</span></div>`:'';
-  await pg.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet"><style>${css}</style></head><body><div id="card">${head}<div id="ls">${shown.map(item).join('')}</div></div><div class="wm"><img src="${LOGO}"><div>Đi Làm Vui<small>@dilamvui.danang</small></div></div></body></html>`,{waitUntil:'networkidle'});
+  await pg.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet"><style>${css}</style></head><body><div id="card">${head}<div id="ls">${shown.map(item).join('')}</div><img class="wmc" src="${LOGO}"><img class="wmb" src="${LOGO}"></div><div class="wm"><img src="${LOGO}"><div>Đi Làm Vui<small>@dilamvui.danang</small></div></div></body></html>`,{waitUntil:'networkidle'});
   await pg.evaluate(()=>document.fonts.ready);
   await pg.evaluate(()=>{const ls=document.getElementById('ls');while(document.getElementById('card').offsetHeight>1150&&ls.children.length>1)ls.removeChild(ls.firstChild);});
   await pg.screenshot({path:`st/${String(i).padStart(2,'0')}.png`});}
