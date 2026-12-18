@@ -5504,7 +5504,7 @@ HTML
 		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
 	);
 
-	/* ---------------- Ảnh thực tế căn hộ hoàn thiện Sun Costa Residence (15 ảnh anh Hiệp gửi 17–18/12/2026). NHÁP – chờ anh Hiệp trả lời "đăng". ---------------- */
+	/* ---------------- Ảnh thực tế căn hộ hoàn thiện Sun Costa Residence (15 ảnh anh Hiệp gửi 17–18/12/2026). anh Hiệp duyệt "đăng" 18/12/2026. ---------------- */
 	$posts[] = array(
 		'slug'     => 'ban-giao-sun-costa-residence',
 		'title'    => 'Bàn giao Sun Costa Residence: ảnh thực tế căn hộ hoàn thiện, hai màu nhấn xanh lá và vàng',
@@ -5512,7 +5512,7 @@ HTML
 		'keyword'  => 'bàn giao Sun Costa',
 		'keywords_extra' => array( 'Sun Costa Residence', 'căn hộ Sun Costa', 'căn hộ Mỹ Khê Sun Group', 'tiêu chuẩn bàn giao căn hộ Sun Group' ),
 		'project'  => 'sun-costa-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-18 13:40', // anh Hiệp duyệt "đăng" 18/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sun Group', 'Căn hộ ven biển', 'Sơn Trà', 'Tiến độ dự án' ),
 		'image'    => 'plugin:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-khach-tuong-xanh.jpg',

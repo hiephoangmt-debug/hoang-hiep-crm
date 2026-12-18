@@ -15,7 +15,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 	/* ---------------- 20/10 – Studio ven biển ---------------- */
 	$posts[] = array(
 		'slug'     => 'studio-ven-bien-da-nang-gia-mua-gia-thue-2026',
-		'rev'     => 5, // 13/12: sửa link hỏng sang /can-ho-khach-san-condotel-da-nang/. 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
+		'rev'     => 6, // 18/12: link về bài bàn giao Sun Costa. // 13/12: sửa link hỏng sang /can-ho-khach-san-condotel-da-nang/. 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
 		'title'    => 'Studio ven biển Đà Nẵng 2026: giá mua, giá thuê, dòng tiền và 513 studio Sun Saphia Residence',
 		'excerpt'  => 'Studio ven biển Đà Nẵng 2026: căn 30 – 38 m² gần biển Mỹ Khê, Sơn Thủy giá khoảng 2,3 – 3,7 tỷ; cách tính lợi suất cho thuê và những dự án đang có studio như Sun Saphia, Sun Costa, Wyndham Soleil.',
 		'keyword'  => 'studio ven biển Đà Nẵng',
@@ -68,6 +68,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 <p>Nhận định của Hoàng Hiệp: studio ven biển Đà Nẵng hợp với người muốn sở hữu căn biển đầu tiên với tổng tiền vừa phải và chấp nhận lợi suất cho thuê ở mức mặt bằng chung. Nếu cần dòng tiền ngay, căn đã bàn giao ở Mỹ Khê có lợi thế; nếu chờ được, dự án mới ở Sơn Thủy cho thời gian thanh toán dài hơn.</p>
 <p>Xem thêm: <a href="/can-ho-khach-san-condotel-da-nang/">tổng hợp condotel, căn hộ dịch vụ Đà Nẵng 2026</a>, <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">giá thuê căn hộ biển Mỹ Khê theo dự án</a>.</p>
 {$cta}
+<p>Muốn xem studio ven biển hoàn thiện trông thế nào khi nhận nhà, anh chị xem <a href="/ban-giao-sun-costa-residence/">ảnh thực tế bàn giao Sun Costa Residence</a> gần biển Mỹ Khê.</p>
 HTML
 		,
 		'seo'      => array(
@@ -243,7 +244,7 @@ HTML
 		'keywords_extra' => array( 'Sun Saphia Residence', 'căn hộ Sun Group Đà Nẵng', 'Sun Property Đà Nẵng' ),
 		'project'  => 'sun-saphia-residence',
 		'schedule' => '2026-10-23',
-		'rev'      => 4, // 15/11: chuẩn SEO 100 – chọn dự án theo mục đích, lưu ý pháp lý, hỏi đáp. 23/10: số căn 2PN 133, thời hạn 50 năm theo tài liệu chủ đầu tư.
+		'rev'      => 5, // 18/12: link về bài bàn giao Sun Costa. // 15/11: chuẩn SEO 100 – chọn dự án theo mục đích, lưu ý pháp lý, hỏi đáp. 23/10: số căn 2PN 133, thời hạn 50 năm theo tài liệu chủ đầu tư.
 		'category' => 'Dự án',
 		'tags'     => array( 'Sun Group', 'Căn hộ Đà Nẵng', 'Sun Saphia Residence' ),
 		'image'    => 'plugin:img/tin-tuc/du-an-can-ho-sun-group-da-nang-2026.jpg',
@@ -292,6 +293,7 @@ HTML
 <p>Không phải dự án nào cùng thương hiệu cũng cùng loại pháp lý. Ví dụ, Sun Saphia Residence có thời hạn dự án 50 năm kể từ 17/09/2026 (công trình cấp I, niên hạn 100 năm) và là căn hộ thương mại dịch vụ, trong khi các tòa ở Sun NeO City, Sun Riverpolis được ghi sở hữu lâu dài. Hai loại này không nên so giá/m² trực tiếp với nhau. Chi tiết: <a href="/phap-ly-sun-saphia-residence-so-huu-bao-lau/">pháp lý Sun Saphia Residence</a>, <a href="/can-ho-sun-group-da-nang/">tổng hợp căn hộ Sun Group Đà Nẵng</a>.</p>
 <p>Nhận định của Hoàng Hiệp: với người mua lần đầu, nên bắt đầu từ mục đích và tầm tiền, sau đó mới chọn trong danh sách dự án Sun Group Đà Nẵng – thay vì chọn theo dự án đang được quảng cáo nhiều nhất.</p>
 {$cta}
+<p>Xem thêm: <a href="/ban-giao-sun-costa-residence/">ảnh thực tế căn hộ bàn giao Sun Costa Residence</a> – tường nhấn xanh lá, bếp mặt đá, phòng tắm vách kính (12/2026).</p>
 HTML
 		,
 		'seo'      => array(

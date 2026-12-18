@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.516 – 18/12/2026
+
+- Sun Costa Residence: thêm 15 ảnh thực tế căn hộ hoàn thiện vào thư viện ảnh, điền tiêu chuẩn bàn giao (khi đang trống).
+- Bài mới /ban-giao-sun-costa-residence/ (ảnh thực tế bàn giao, thẻ bìa). Link về từ 2 bài: các dự án căn hộ Sun Group 2026, studio ven biển Đà Nẵng.
+
 ## 2.20.515 (17/12/2026)
 - Đăng bài cất nóc Sun Solar Residence (17/12/2026); trang dự án thêm mốc tiến độ và 2 ảnh lễ cất nóc; link về từ bài Times Square, The Legend.
 

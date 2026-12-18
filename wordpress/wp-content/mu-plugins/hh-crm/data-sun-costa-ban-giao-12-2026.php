@@ -2,7 +2,7 @@
 /**
  * Sun Costa Residence – 15 ảnh thực tế căn hộ hoàn thiện bàn giao anh Hiệp gửi 17–18/12/2026
  * ("2 màu chủ đạo sẽ là màu xanh lá và màu vàng"). Thêm vào thư viện ảnh + điền tiêu chuẩn bàn giao nếu đang trống.
- * NHÁP: chưa require, chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 18/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
