@@ -27,7 +27,7 @@ const item=it=>{const [who,txt]=it;let w=who,body;
  for(let i=0;i<L.length;i++){
   if(['LAUGH','UA'].includes(L[i][0]))continue;shown.push(L[i]);
   const head=shown.length<=4?`<div class="hd"><span>‹</span><div class="av">🏠</div><b>Phòng Sale Sợ Ế 🏠🏠</b><span>📞</span><span>📹</span></div>`:'';
-  await pg.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet"><style>${css}</style></head><body><div id="card">${head}<div id="ls">${shown.map(item).join('')}</div><img class="wmc" src="${LOGO}"><img class="wmb" src="${LOGO}"></div><div class="wm"><img src="${LOGO}"><div>Đi Làm Vui<small>@dilamvui.danang</small></div></div></body></html>`,{waitUntil:'networkidle'});
+  await pg.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet"><style>${css}</style></head><body><div id="card">${head}<div id="ls">${shown.map(item).join('')}</div><img class="wmb" src="${LOGO}"></div><div class="wm"><img src="${LOGO}"><div>Đi Làm Vui<small>@dilamvui.danang</small></div></div></body></html>`,{waitUntil:'networkidle'});
   await pg.evaluate(()=>document.fonts.ready);
   await pg.evaluate(()=>{const ls=document.getElementById('ls');while(document.getElementById('card').offsetHeight>1150&&ls.children.length>1)ls.removeChild(ls.firstChild);});
   await pg.screenshot({path:`st/${String(i).padStart(2,'0')}.png`});}
