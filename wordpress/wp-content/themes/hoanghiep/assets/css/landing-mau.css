@@ -497,3 +497,12 @@ body.admin-bar header.top{top:32px}
 .tabs::-webkit-scrollbar{display:none}
 .tab,.tab-toa{flex:0 0 auto;scroll-snap-align:start}
 }
+
+/* Vùng bấm từng căn trên mặt bằng tầng (18/12/2026) */
+.hs-box{position:relative;display:inline-block;line-height:0;max-width:100%}
+.hs-box img{display:block}
+.hs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hs-u{pointer-events:all;cursor:pointer;outline:none}
+.hs-u polygon{fill:#c99a3b;fill-opacity:0;stroke:#c99a3b;stroke-opacity:0;stroke-width:3;vector-effect:non-scaling-stroke;transition:fill-opacity .15s,stroke-opacity .15s}
+.hs-u:hover polygon,.hs-u:focus polygon{fill-opacity:.28;stroke-opacity:1}
+@media (hover:none){.hs-u polygon{stroke-opacity:.55;fill-opacity:.06}}

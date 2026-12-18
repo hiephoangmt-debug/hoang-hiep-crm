@@ -214,7 +214,7 @@ if ( $ly_sel ) {
 		$ar  = preg_match( '/thông thủy\s+([\d.,]+)\s*m/u', $c, $x ) ? $x[1] . ' m²' : '';
 		$fl  = preg_match( '/tầng\s+(\d+)/u', $c, $x ) ? 'tầng ' . $x[1] : '';
 		$lb  = $typ ? ( $dup ? 'Duplex ' : 'Căn ' ) . $typ . ( $ar ? ' · ' . $ar : '' ) . ( $dup && $fl ? ' · ' . $fl : '' ) : $short( $c, 28 );
-		$ly[] = array( 'img' => $img, 'toa' => $toa, 'lb' => $lb, 'rk' => ( $dup ? 100 : 0 ) + $i, 'i' => $i );
+		$ly[] = array( 'img' => $img, 'toa' => $toa, 'lb' => $lb, 'rk' => ( $dup ? 100 : 0 ) + $i, 'i' => $i, 'typ' => $dup ? '' : $typ );
 	}
 	usort( $ly, static fn( $a, $b ) => array( $a['toa'], $a['rk'] ) <=> array( $b['toa'], $b['rk'] ) );
 	$ly_toas = array_values( array_unique( array_filter( wp_list_pluck( $ly, 'toa' ) ) ) );
@@ -223,6 +223,13 @@ if ( $ly_sel ) {
 	} else {
 		sort( $ly_toas );
 		usort( $ly, static fn( $a, $b ) => array( array_search( $a['toa'], $ly_toas, true ), $a['rk'] ) <=> array( array_search( $b['toa'], $ly_toas, true ), $b['rk'] ) );
+	}
+}
+// Mặt bằng tầng có vùng bấm từng căn (filter hh_floor_hotspots): tháp|căn → khung layout lc-i (18/12/2026).
+$ly_map = array();
+foreach ( $ly as $f ) {
+	if ( $f['typ'] ) {
+		$ly_map[ $f['toa'] . '|' . $f['typ'] ] = 'lc-' . $f['i'];
 	}
 }
 $other_products = array_filter( $products, static fn( $p, $k ) => 'can-ho' !== $k && $p['rows'], ARRAY_FILTER_USE_BOTH );
@@ -580,8 +587,9 @@ if ( ! $parent ) {
       <?php endif; ?>
       <?php foreach ( $fl as $f ) : ?>
       <div class="floor<?php echo $f === $first ? ' on' : ''; ?>" id="mb-<?php echo (int) $f['i']; ?>">
-        <a class="plan" href="<?php echo esc_url( $url( $f['img'], 'full' ) ); ?>"><img src="<?php echo esc_url( $url( $f['img'], 'large' ) ); ?>" alt="<?php echo esc_attr( $alt( $f['img'] ) ); ?>" loading="lazy" decoding="async"></a>
-        <p class="plan-cap"><?php echo $e( ( $f['toa'] ? 'Tòa ' . $f['toa'] . ' · ' : '' ) . $f['lb'] ); ?> · bấm để phóng to.</p>
+        <?php $hs = apply_filters( 'hh_floor_hotspots', array(), $f['img'], get_the_ID() ); ?>
+        <a class="plan" href="<?php echo esc_url( $url( $f['img'], 'full' ) ); ?>"><?php if ( $hs ) : ?><span class="hs-box"><?php endif; ?><img src="<?php echo esc_url( $url( $f['img'], 'large' ) ); ?>" alt="<?php echo esc_attr( $alt( $f['img'] ) ); ?>" loading="lazy" decoding="async"><?php if ( $hs ) : ?><svg class="hs" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="false"><?php foreach ( $hs as $h ) : $to = $ly_map[ $h[0] . '|' . $h[1] ] ?? ''; $nm = 'Căn ' . $h[1] . ' tháp ' . $h[0]; ?><g class="hs-u" tabindex="0" role="button"<?php echo $to ? ' data-ly="' . esc_attr( $to ) . '" data-ly-toa="' . esc_attr( $h[0] ) . '"' : ' data-hs-form="' . esc_attr( $nm ) . '"'; ?>><title><?php echo $e( $nm . ( $to ? ' – xem layout' : ' – nhận layout căn này' ) ); ?></title><polygon points="<?php echo esc_attr( $h[2] ); ?>"/></g><?php endforeach; ?></svg></span><?php endif; ?></a>
+        <p class="plan-cap"><?php echo $e( ( $f['toa'] ? 'Tòa ' . $f['toa'] . ' · ' : '' ) . $f['lb'] ); ?> · <?php echo $hs ? $e( 'bấm vào từng căn để xem layout' ) : 'bấm để phóng to.'; ?></p>
       </div>
       <?php endforeach; ?>
     <?php endif; ?>
@@ -1140,6 +1148,13 @@ addEventListener('keydown',function(e){if('Escape'===e.key)close(true);});})();
     sec.querySelectorAll('.tab[data-toa]').forEach(function(t){var on=t.dataset.toa===b.dataset.toa;t.hidden=!on;if(on&&!first)first=t;});
     if(first)first.click();
   });});
+  // Vùng bấm căn trên mặt bằng tầng: mở layout căn (đổi tháp, chọn tab, cuộn tới); căn chưa có layout → form nhận layout.
+  document.querySelectorAll('.hs-u').forEach(function(g){function go(e){e.preventDefault();e.stopPropagation();var id=g.getAttribute('data-ly');
+    if(id){var box=document.getElementById(id);if(!box)return;var sec=box.closest('section'),t=g.getAttribute('data-ly-toa');
+      var bt=t?sec.querySelector('.tab-toa[data-toa="'+t+'"]'):null;if(bt&&!bt.classList.contains('on'))bt.click();
+      var tb=sec.querySelector('.tab[data-floor="'+id+'"]');if(tb)tb.click();box.scrollIntoView({behavior:'smooth',block:'center'});return;}
+    var f=document.getElementById('dang-ky');if(f){var s=document.getElementById('f-type');if(s){for(var i=0;i<s.options.length;i++){if(s.options[i].text===g.getAttribute('data-hs-form'))s.selectedIndex=i;}}f.scrollIntoView({behavior:'smooth'});}}
+    g.addEventListener('click',go);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')go(e);});});
   // Lightbox: ảnh trong album (data-lightbox) có nút trước/sau, số thứ tự, phím ← → và vuốt trên điện thoại.
   var lb=document.getElementById('lb'),li=lb.querySelector('img'),set=[],at=0,tx=null;
   var nav=document.createElement('div');nav.className='lb-nav';nav.innerHTML='<button type="button" class="lb-prev" aria-label="Ảnh trước">‹</button><span class="lb-count"></span><button type="button" class="lb-next" aria-label="Ảnh sau">›</button>';lb.appendChild(nav);
