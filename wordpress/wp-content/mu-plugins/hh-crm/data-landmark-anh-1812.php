@@ -73,16 +73,15 @@ function hh_landmark_anh_1812_lines() {
 		'plugin:img/danang-landmark/danang-landmark-tang-lanh-nan-dai-quan-sat.jpg | Tầng lánh nạn – đài quan sát Danang Landmark nhìn ra sông Hàn (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-phong-gym-2.jpg | Phòng gym Danang Landmark nhìn ra thành phố (phối cảnh minh họa) | tiện ích',
 		'plugin:img/danang-landmark/danang-landmark-xong-hoi-sauna-2.jpg | Phòng xông hơi sauna Danang Landmark (phối cảnh minh họa) | tiện ích',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-4-tien-ich.jpg | Mặt bằng tầng 4 Danang Landmark: hồ bơi, hồ bơi trẻ em, phòng gym, sauna, phòng tập golf, sinh hoạt cộng đồng, nhà trẻ | mặt bằng | Tầng 4 – tiện ích',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-5.jpg | Mặt bằng tầng 5 tháp Phoenix và tháp Dragon – Danang Landmark | mặt bằng | Tầng 5',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-6-29.jpg | Mặt bằng tầng điển hình 6 – 29 (trừ tầng 10, 14, 16, 20) tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 6 – 29',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-10-16.jpg | Mặt bằng tầng 10 và 16 tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 10 & 16',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-14.jpg | Mặt bằng tầng 14 (tầng lánh nạn tháp Phoenix) – Danang Landmark | mặt bằng | Tầng 14',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-20.jpg | Mặt bằng tầng 20 (tầng lánh nạn tháp Dragon) – Danang Landmark | mặt bằng | Tầng 20',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-30.jpg | Mặt bằng tầng 30 tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 30',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-31.jpg | Mặt bằng tầng 31 tháp Phoenix (penthouse) và Dragon – Danang Landmark | mặt bằng | Tầng 31',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-32-mai.jpg | Mặt bằng tầng mái tháp Phoenix và tầng 32 tháp Dragon – Danang Landmark | mặt bằng | Tầng 32 / mái Phoenix',
-		'plugin:img/danang-landmark/danang-landmark-mat-bang-tang-33-37.jpg | Mặt bằng tầng 33 – 37 tháp Dragon và tầng kỹ thuật tháp Phoenix – Danang Landmark | mặt bằng | Tầng 33 – 37',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-4-tien-ich.jpg | Sơ đồ tầng 4 Danang Landmark: hồ bơi, hồ bơi trẻ em, phòng gym, sauna, phòng tập golf, sinh hoạt cộng đồng, nhà trẻ, công viên trẻ em | mặt bằng | Tầng 4 – tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-5.jpg | Sơ đồ mặt bằng tầng 5 tháp Phoenix và Dragon – Danang Landmark | mặt bằng | Tầng 5',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-6-29.jpg | Sơ đồ mặt bằng tầng điển hình 6 – 29 tháp Phoenix và Dragon – Danang Landmark: 8 căn 2PN mỗi tháp, diện tích và hướng view | mặt bằng | Tầng 6 – 29',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-10-16.jpg | Sơ đồ mặt bằng tầng 10 và 16 – Danang Landmark: tháp Dragon có căn I, J, K diện tích lớn | mặt bằng | Tầng 10 & 16',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-14.jpg | Sơ đồ mặt bằng tầng 14 – Danang Landmark: tầng lánh nạn tháp Phoenix | mặt bằng | Tầng 14',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-20.jpg | Sơ đồ mặt bằng tầng 20 – Danang Landmark: tầng lánh nạn tháp Dragon | mặt bằng | Tầng 20',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-30.jpg | Sơ đồ mặt bằng tầng 30 – Danang Landmark: tháp Phoenix căn L, M, N, O | mặt bằng | Tầng 30',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-31.jpg | Sơ đồ mặt bằng tầng 31 – Danang Landmark: penthouse V và PE tháp Phoenix | mặt bằng | Tầng 31',
+		'plugin:img/danang-landmark/danang-landmark-so-do-tang-32-37.jpg | Sơ đồ mặt bằng tầng 32 – 37 tháp Dragon – Danang Landmark | mặt bằng | Tầng 32 – 37',
 	);
 }
 
@@ -106,7 +105,7 @@ add_filter(
 );
 
 function hh_landmark_anh_1812_apply() {
-	if ( get_option( 'hh_landmark_anh_1812d' ) ) {
+	if ( get_option( 'hh_landmark_anh_1812e' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
@@ -123,7 +122,7 @@ function hh_landmark_anh_1812_apply() {
 			}
 		}
 	}
-	update_option( 'hh_landmark_anh_1812d', 1, false );
+	update_option( 'hh_landmark_anh_1812e', 1, false );
 }
 add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );
 
@@ -156,3 +155,40 @@ function hh_landmark_tongthe_fix_1812() {
 	}
 }
 add_action( 'init', 'hh_landmark_tongthe_fix_1812', 150 );
+
+/* 18/12/2026: thay 10 ảnh mặt bằng cắt từ catalogue (khó nhìn) bằng sơ đồ vẽ lại – gỡ ảnh cũ khỏi Mặt bằng và danh sách link. */
+function hh_landmark_mb_cu_1812() {
+	if ( get_option( 'hh_landmark_mb_cu_1812' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$done = (array) get_post_meta( $p->ID, '_hh_img_links', true );
+	$old  = array();
+	foreach ( $done as $key => $id ) {
+		if ( false !== strpos( (string) $key, 'danang-landmark-mat-bang-' ) ) {
+			if ( is_int( $id ) ) {
+				$old[] = $id;
+			}
+			unset( $done[ $key ] );
+		}
+	}
+	update_post_meta( $p->ID, '_hh_img_links', $done );
+	$links = preg_split( '/\r\n|\n/', (string) get_post_meta( $p->ID, 'hh_p_image_links', true ) );
+	$links = array_filter( $links, static fn( $l ) => false === strpos( $l, 'danang-landmark-mat-bang-' ) );
+	update_post_meta( $p->ID, 'hh_p_image_links', implode( "\n", $links ) );
+	foreach ( array( 'hh_p_floorplans', 'hh_p_masterplan_img', 'hh_p_gallery' ) as $k ) {
+		$ids = array_filter( array_map( 'absint', explode( ',', (string) get_post_meta( $p->ID, $k, true ) ) ) );
+		update_post_meta( $p->ID, $k, implode( ',', array_diff( $ids, $old ) ) );
+	}
+	foreach ( $old as $id ) {
+		wp_delete_attachment( $id, true );
+	}
+	update_option( 'hh_landmark_mb_cu_1812', 1, false );
+	if ( function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( array( $p->ID ), 'Danang Landmark: sơ đồ mặt bằng vẽ lại' );
+	}
+}
+add_action( 'init', 'hh_landmark_mb_cu_1812', 95 );

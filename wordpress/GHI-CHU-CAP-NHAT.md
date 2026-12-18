@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.532 – 18/12/2026
+
+- Danang Landmark: thay 10 ảnh mặt bằng cắt từ catalogue bằng 9 sơ đồ vẽ lại (tầng 4 tiện ích, 5, 6 – 29, 10 & 16, 14, 20, 30, 31, 32 – 37): khối tháp Phoenix/Dragon, màu theo diện tích, ghi loại căn, diện tích thông thủy, hướng view.
+
 ## 2.20.531 – 18/12/2026 (giao diện 2.16.80)
 
 - Trang dự án: nút chọn tầng / tòa trên điện thoại xếp một hàng vuốt ngang, không xuống dòng giữa chữ; nhãn tầng dùng tiêu đề ngắn của ảnh ("Tầng 6 – 29").
