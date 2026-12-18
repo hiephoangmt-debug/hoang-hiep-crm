@@ -24,63 +24,58 @@ Cuối mỗi tập: "Team mình đang tuyển sale, nhận cả người mới. 
 - [STICKER SẾP 🤝 "ĐƯỢC ĐẤY"]
 - Vy: bị chê phiền mà cũng ra khách, đúng là người mới may mắn 😌
 
-## Tập 3 – "Họp nhanh 15 phút" (cú lật: khách cũng đang họp)
+## Tập 3 – "Họp nhanh 15 phút" (cú lật: khách đứng ngoài cửa nghe hết, ký luôn)
 - SẾP: cả nhà họp nhanh 15 phút nha
 - Vy: sếp nói 15 phút là 2 tiếng đó em
 - Tùng: em mang theo bánh mì rồi chị
-- HR: phòng họp đặt từ 9h, giờ 11h30 rồi ạ
-- SẾP: sắp xong rồi, còn ý cuối thôi
-- Vy: ý cuối của sếp có 7 ý nhỏ 🙂
-- Tùng: em ăn hết bánh mì rồi
-- SẾP: ý cuối: họp ít thôi, dành thời gian đi gặp khách
-- [STICKER 😶 "…"]
+- HR: phòng họp đặt từ 9h, giờ 11h rồi ạ
+- SẾP: sắp xong, còn ý cuối: vì sao tháng này ít khách?
+- Vy: vì cả phòng ngồi họp 2 tiếng đó sếp 🙂
 - (cười)
-- Vy: ý đó sếp nói mất 40 phút
-- SẾP: ok tan họp, ai có hẹn khách thì đi luôn
-- Tùng: dạ em hẹn khách lúc 10h ạ
-- SẾP: giờ 11h45 rồi em ơi
-- Tùng: dạ không sao, khách cũng đang họp, khách nhắn dời qua chiều 😌
-- [STICKER Vy 🤝 "KHÁCH CŨNG LÀ NGƯỜI"]
+- SẾP: ok, ai còn câu hỏi gì không?
+- Tùng: dạ… khách em đứng ngoài cửa phòng họp 1 tiếng rồi ạ
+- [STICKER SẾP 😳 "HẢ???"]
+- Vy: chết rồi, khách giận chưa em?
+- Tùng: khách nói nghe hết rồi
+- Tùng: khách bảo team họp kỹ vậy chắc làm ăn đàng hoàng, anh ký luôn
+- [STICKER SẾP 🤝 "HỌP TIẾP"]
+- Vy: thôi xong, mai họp 4 tiếng 🥲
 
-## Tập 4 – "Đi phát tờ rơi" (cú lật: tờ rơi gói bánh tráng ra khách)
+## Tập 4 – "Đi phát tờ rơi" (cú lật: mẹ gọi, rồi lên mạng nổi tiếng)
 - SẾP: hôm nay ai đi phát tờ rơi ngã tư?
 - Tùng: dạ em đi sếp
-- Tùng: em phát hết 500 tờ rồi sếp ơi
-- SẾP: giỏi, có ai gọi chưa?
-- Tùng: có 1 cuộc rồi ạ
-- Vy: khách hỏi gì em?
-- Tùng: hỏi em còn tờ không, xin thêm 20 tờ
-- SẾP: chắc chia cho bạn bè mua chung
-- Tùng: dạ không, anh bán bánh tráng kế bên xin để gói bánh 🥲
+- Tùng: em phát hết 500 tờ rồi
+- SẾP: có ai gọi chưa?
+- Tùng: có 1 cuộc ạ
+- Vy: khách hỏi căn mấy phòng ngủ?
+- Tùng: dạ… mẹ em gọi
+- [STICKER Vy 😶 "…"]
+- Tùng: mẹ hỏi sao con đứng ngã tư nắng vậy, mẹ thấy ảnh con trên Facebook
+- SẾP: ai chụp em vậy?
+- Tùng: có người đăng "thanh niên phát tờ rơi chăm nhất Đà Nẵng", 5 nghìn lượt thích
 - (cười)
-- Vy: hồi chị mới vô cũng vậy, người ta xin lót yên xe
-- SẾP: rồi có khách nào không?
-- Tùng: có ạ, một chị mua bánh tráng xong đọc tờ gói bánh, gọi hỏi căn 2 phòng ngủ
-- [STICKER SẾP 😳 "GÓI BÁNH RA KHÁCH"]
-- Vy: marketing đa kênh là đây chứ đâu 😌
+- Tùng: giờ 30 người nhắn hỏi căn hộ, em trả lời không kịp ạ
+- [STICKER SẾP 😳 "NỔI TIẾNG RỒI"]
+- Vy: mai chị cũng ra ngã tư đứng 🙂
 
-## Tập 5 – "View biển" (cú lật: biển quảng cáo)
+## Tập 5 – "Có view biển không?" (cú lật: nói thật lại chốt được)
 - SẾP: khách sáng nay xem căn hộ sao rồi Tùng?
-- Tùng: khách hỏi có view biển không, em nói dạ có
-- Vy: căn tầng 3 đó mà view biển hả em 👀
-- Tùng: dạ có thiệt mà chị
-- SẾP: lên tới nơi khách nói gì?
-- Tùng: khách mở rèm ra… thấy cái biển
-- [STICKER Vy 😳 "BIỂN NÀO?"]
-- Tùng: biển quảng cáo to đùng ngay trước mặt ạ 🥲
+- Tùng: khách hỏi có view biển không, em nói thật là không có ạ
+- [STICKER Vy 😳 "SAO NÓI VẬY"]
+- Vy: em phải nói khéo chứ, kiểu "nhìn nghiêng thấy biển"
+- SẾP: rồi khách bỏ về luôn hả?
+- Tùng: dạ không, khách thở phào
+- Tùng: khách nói anh say sóng, nhìn biển là chóng mặt
+- Tùng: anh tìm 3 tháng nay mà sale nào cũng khoe view biển 🥲
 - (cười)
-- SẾP: trời ơi Tùng, lần sau nói rõ ràng nha em
-- Vy: rồi khách bỏ về luôn hả?
-- Tùng: dạ không, khách nhìn tấm biển quảng cáo dự án bên kia, thích quá
-- Tùng: khách nhờ em dẫn qua xem dự án trên tấm biển luôn
-- [STICKER SẾP 🤝 "BIỂN NÀO CŨNG LÀ BIỂN"]
-- Vy: lần sau ghi rõ "view biển quảng cáo" nha em 😌
+- Tùng: khách đặt cọc luôn, còn cảm ơn em nói thật
+- [STICKER SẾP 🤝 "NÓI THẬT CŨNG CHỐT"]
+- Vy: 5 năm chị khoe view biển, hôm nay mới biết có người sợ biển 😌
 
-## Tập 6 – "Ngày nhận hoa hồng" (cú lật: team 100 người)
+## Tập 6 – "Ngày nhận hoa hồng" (cú lật kép: 100 ly, rồi mẹ Tùng khao)
 - Tùng: hôm nay có hoa hồng phải không chị?
 - Vy: ừ, giao dịch đầu tiên của em mà
 - Tùng: em khao cả phòng trà sữa nha
-- SẾP: được đó
 - Vy: chị trân châu đường đen
 - HR: chị size L nha em
 - SẾP: anh 2 ly
@@ -88,38 +83,41 @@ Cuối mỗi tập: "Team mình đang tuyển sale, nhận cả người mới. 
 - HR: hơn 100 người em ơi 🙂
 - [STICKER Tùng 😳 "100 LY???"]
 - (cười)
-- Tùng: em xin khao… mỗi tháng một tổ được không ạ
-- SẾP: vậy tháng nào em cũng phải chốt đó nha
-- Tùng: dạ, giờ em có động lực rồi 😌
-- Vy: trà sữa nuôi sale là có thật
+- Tùng: dạ khoan… hoa hồng em chuyển hết cho mẹ rồi
+- Vy: thôi xong, khỏi trà sữa
+- HR: ủa có ai đặt 100 ly trà sữa giao tới công ty nè
+- Tùng: dạ mẹ em ạ, mẹ nhắn cảm ơn mọi người kèm con mẹ 🥹
+- [STICKER SẾP 🤝 "MẸ TÙNG SỐ 1"]
 
-## Tập 7 – "Khách là cô giáo cũ" (cú lật: cả ban giám hiệu)
-- Tùng: em có khách hẹn xem nhà, nghe giọng quen quen
-- Vy: khách quen là dễ chốt đó em
-- Tùng: chị ơi… khách là cô chủ nhiệm cấp 3 của em
-- Vy: ui vậy tốt quá
-- Tùng: cô hỏi em: "Tùng, hồi đó môn toán em mấy điểm?"
-- SẾP: rồi sao?
-- Tùng: cô nói giờ tính giá nhà mà sai một số là cô ghi sổ đầu bài 🥲
+## Tập 7 – "Khách khó tính nhất" (cú lật: khách là sale bên khác xin vào team)
+- Tùng: hôm nay em gặp khách khó nhất đời
+- Vy: hỏi vặn đủ thứ hả em?
+- Tùng: dạ, pháp lý, tiến độ, hướng nhà, phí quản lý, hỏi 2 tiếng liền
+- SẾP: em trả lời được không?
+- Tùng: được hết ạ, đàn anh kèm em học kỹ rồi
+- Vy: rồi khách mua chưa?
+- Tùng: cuối buổi khách nói: thật ra anh là trưởng phòng sale bên công ty khác
+- [STICKER Vy 😳 "GIÁN ĐIỆP"]
+- Tùng: anh test thử thôi, rồi mời em về team anh
+- SẾP: rồi em trả lời sao?
+- Tùng: em nói dạ thôi, team em có người kèm, em ở lại
 - (cười)
-- Vy: áp lực thiệt sự
-- Tùng: em tính lại 3 lần, cô gật đầu
-- Tùng: cô hẹn ký luôn, còn giới thiệu thêm thầy hiệu phó
-- [STICKER SẾP 😳 "CẢ BAN GIÁM HIỆU"]
-- Vy: học trò cũ bán nhà, cô yên tâm nhất rồi 😌
+- Tùng: khách nói: vậy cho anh xin link ứng tuyển team em 🙂
+- [STICKER SẾP 🤝 "ĐỒNG NGHIỆP MỚI"]
+- Vy: đi bán nhà mà tuyển được luôn sếp bên kia 😌
 
-## Tập 8 – "Sếp nhắn 11 giờ đêm" (cú lật: hỏi quán ăn khuya)
-- SẾP: Tùng ơi, ngủ chưa?
-- Tùng: dạ chưa sếp 😨
-- Vy: sếp nhắn giờ này là có biến rồi
-- Tùng: sếp ơi em làm sai gì ạ?
-- SẾP: không, anh hỏi cái này
-- Tùng: dạ sếp hỏi đi ạ
-- Vy: sếp gõ nãy giờ 3 phút rồi đó
-- Tùng: em run quá chị ơi
-- SẾP: em biết chỗ nào bán bún chả cá còn mở giờ này không?
-- [STICKER 😶 "…"]
+## Tập 8 – "Nhắn lúc 11 giờ đêm" (cú lật: người mới làm sếp run)
+- Tùng: sếp ơi, sếp ngủ chưa ạ?
+- [STICKER SẾP 😳 "11 GIỜ ĐÊM???"]
+- SẾP: em nghỉ việc hả em?
+- Vy: người mới nhắn sếp giờ này là có biến lớn
+- SẾP: em nói đi, có gì từ từ anh em mình nói chuyện
+- Tùng: dạ không phải ạ
+- SẾP: lương thấp hả? bị khách mắng hả?
 - (cười)
-- Tùng: dạ có, gần dự án bên Sơn Trà
-- SẾP: ok, mai em dẫn khách anh qua đó, khách muốn ở gần quán ăn khuya
-- Vy: sếp hỏi quán ăn cũng là đang hỏi cho khách 😌
+- Tùng: dạ khách em muốn đi xem nhà lúc 6 giờ sáng mai
+- Tùng: em hỏi sếp đi cùng em được không ạ
+- SẾP: … 6 giờ sáng?
+- Vy: chúc mừng sếp, giờ tới lượt sếp run 🙂
+- SẾP: được, 5 giờ 45 anh có mặt
+- [STICKER Tùng 🤝 "SẾP KÈM TỪ SỐ 0"]
