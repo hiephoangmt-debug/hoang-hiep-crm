@@ -5504,6 +5504,93 @@ HTML
 		'sources'  => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
 	);
 
+	/* ---------------- Ảnh thực tế căn hộ hoàn thiện Sun Costa Residence (15 ảnh anh Hiệp gửi 17–18/12/2026). NHÁP – chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'ban-giao-sun-costa-residence',
+		'title'    => 'Bàn giao Sun Costa Residence: ảnh thực tế căn hộ hoàn thiện, hai màu nhấn xanh lá và vàng',
+		'excerpt'  => 'Ảnh thực tế căn hộ hoàn thiện bàn giao Sun Costa Residence (Sơn Trà, Đà Nẵng) tháng 12/2026: sàn vân gỗ, tường nhấn xanh lá, bếp mặt đá, phòng tắm vách kính. Hiệp ghi lại từng khu để anh chị hình dung căn hộ khi nhận nhà.',
+		'keyword'  => 'bàn giao Sun Costa',
+		'keywords_extra' => array( 'Sun Costa Residence', 'căn hộ Sun Costa', 'căn hộ Mỹ Khê Sun Group', 'tiêu chuẩn bàn giao căn hộ Sun Group' ),
+		'project'  => 'sun-costa-residence',
+		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Group', 'Căn hộ ven biển', 'Sơn Trà', 'Tiến độ dự án' ),
+		'image'    => 'plugin:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-khach-tuong-xanh.jpg',
+		'image_alt' => 'Bàn giao Sun Costa Residence: phòng khách hoàn thiện, tường nhấn xanh lá, sàn vân gỗ (ảnh thực tế 12/2026)',
+		'content'  => <<<HTML
+<p><strong>Bàn giao Sun Costa</strong> Residence giờ đã có hình ảnh thực tế. Tháng 12/2026, Hiệp nhận được bộ ảnh căn hộ đã hoàn thiện tại tòa tháp Sun Costa Residence ở nút giao Hồ Nghinh – Vương Thừa Vũ, Sơn Trà, cách biển Mỹ Khê vài trăm mét. Căn hộ được làm theo hai màu nhấn chủ đạo là xanh lá và vàng, nền trắng, sàn vân gỗ sáng màu.</p>
+<p>Bài này đi lần lượt từng khu trong căn hộ: phòng khách, phòng ngủ, bếp, phòng tắm. Hiệp chỉ ghi những gì nhìn thấy trong ảnh. Danh mục vật tư chính thức (thương hiệu, mã sản phẩm) anh chị xem theo phụ lục hợp đồng mua bán của chủ đầu tư.</p>
+<!--hh-featured-->
+<h2>Bàn giao Sun Costa: tổng quan căn hộ hoàn thiện</h2>
+<p>Ảnh chụp trong lúc mặt ngoài tòa nhà vẫn còn giàn giáo và kính cửa còn dán màng bảo vệ, nên đây là căn hộ đã hoàn thiện phần bên trong, chưa phải ngày nhận nhà. Dù vậy, bộ ảnh cho thấy khá rõ tiêu chuẩn bàn giao Sun Costa:</p>
+<table>
+<tr><th>Khu</th><th>Thấy trong ảnh thực tế</th></tr>
+<tr><td>Sàn</td><td>Sàn vân gỗ sáng màu, len chân tường gỗ</td></tr>
+<tr><td>Trần</td><td>Trần thạch cao phẳng, đèn âm trần, đầu báo khói, đầu phun chữa cháy</td></tr>
+<tr><td>Điều hòa</td><td>Điều hòa âm trần thổi qua miệng gió dài</td></tr>
+<tr><td>Tường</td><td>Sơn trắng, mảng tường nhấn xanh lá ở phòng khách và phòng ngủ</td></tr>
+<tr><td>Bếp</td><td>Tủ bếp trên dưới màu xanh lá – trắng, mặt đá, bếp từ, chậu rửa inox hai hộc</td></tr>
+<tr><td>Phòng tắm</td><td>Vách kính tắm đứng, sen cây, lavabo đặt trên tủ gỗ, gương viền xanh lá, bồn cầu liền khối</td></tr>
+<tr><td>Cửa sổ</td><td>Cửa kính lớn khung nhôm màu đồng</td></tr>
+</table>
+<p>Thông tin dự án: Sun Costa Residence gồm 2 tòa tháp 25 tầng, căn hộ bàn giao hoàn thiện nội thất liền tường (theo <a href="https://congly.com.vn/sun-costa-residence-can-ho-can-bien-my-khe-tam-diem-du-lich-da-nang/" target="_blank" rel="noopener">báo Công lý</a>). Dự án có khoảng 640 căn, phần lớn là studio, diện tích khoảng 33,8 – 72 m², sở hữu có thời hạn (căn hộ thương mại dịch vụ). Thời điểm bàn giao Sun Costa dự kiến năm 2027; các nguồn ghi khác nhau, anh chị nên đối chiếu với chủ đầu tư khi ký hợp đồng. Xem đủ thông tin tại trang <a href="/du-an/sun-costa-residence/">dự án Sun Costa Residence</a>.</p>
+
+<h2>Phòng khách bàn giao Sun Costa: tường nhấn xanh lá, sàn vân gỗ</h2>
+<p>Phòng khách là nơi thấy rõ nhất hai màu chủ đạo. Một mảng tường sơn xanh lá làm điểm nhấn, các mảng còn lại trắng, sàn vân gỗ sáng. Trần thạch cao phẳng có đèn âm trần và điều hòa âm trần, nên khi bày đồ không phải lo dàn lạnh treo tường.</p>
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-khach-tuong-xanh.jpg|Phòng khách căn hộ bàn giao Sun Costa Residence: tường nhấn xanh lá, sàn vân gỗ (ảnh thực tế 12/2026)-->
+<p>Ảnh phòng khách chưa đặt nội thất cho thấy ổ cắm, công tắc và dây chờ đã đi sẵn trên tường. Chủ nhà chỉ cần thêm sofa, tivi, rèm là ở được hoặc đưa vào cho thuê.</p>
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-khach-tran-dieu-hoa.jpg|Phòng khách Sun Costa: trần thạch cao, đèn âm trần, điều hòa âm trần (ảnh thực tế 12/2026)-->
+
+<h2>Phòng ngủ bàn giao Sun Costa: cửa kính lớn, mảng tường màu</h2>
+<p>Các phòng ngủ trong ảnh đều có cửa kính lớn khung nhôm, đón nhiều sáng. Một phòng ngủ có mảng tường xanh lá phía sau khung cửa, tạo cảm giác tươi, hợp phong cách nghỉ dưỡng biển. Sàn vân gỗ và len chân tường giống phòng khách, nên toàn căn liền một mạch màu.</p>
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-ngu-tuong-xanh-cua-kinh.jpg|Phòng ngủ Sun Costa Residence với mảng tường xanh lá và cửa kính lớn (ảnh thực tế 12/2026)-->
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-ngu-cua-ban-cong.jpg|Phòng ngủ căn hộ Sun Costa, cửa kính ra ban công (ảnh thực tế 12/2026)-->
+
+<h2>Bếp bàn giao Sun Costa: tủ xanh lá – trắng, mặt đá, bếp từ</h2>
+<p>Khu bếp lặp lại màu xanh lá ở cánh tủ, kết hợp tủ trắng. Mặt bếp bằng đá, có bếp từ và chậu rửa inox hai hộc. Với căn studio hay 1 phòng ngủ cho khách thuê ngắn ngày, bếp như vậy đủ để nấu ăn nhẹ mà không phải sắm thêm.</p>
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-tu-bep-xanh-trang.jpg|Tủ bếp xanh lá – trắng trong căn hộ bàn giao Sun Costa (ảnh thực tế 12/2026)-->
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-bep-chau-doi-bep-tu.jpg|Bếp căn hộ Sun Costa: mặt đá, chậu rửa đôi và bếp từ (ảnh thực tế 12/2026)-->
+
+<h2>Phòng tắm bàn giao Sun Costa: vách kính tắm đứng, gương viền xanh</h2>
+<p>Phòng tắm ốp gạch thẻ trắng phía trên, mảng đá hạt phía dưới. Khu tắm đứng có vách kính và sen cây gồm bát sen trên cao và tay sen. Lavabo đặt trên tủ gỗ, gương viền xanh lá – lại là màu chủ đạo của căn hộ. Phòng vệ sinh có quạt hút trên trần và bồn cầu liền khối.</p>
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-lavabo-guong-vien-xanh.jpg|Phòng tắm Sun Costa Residence: lavabo, gương viền xanh lá, vách kính tắm đứng (ảnh thực tế 12/2026)-->
+<!--hh-img:img/sun-costa-residence/sun-costa-ban-giao-12-2026-phong-ve-sinh.jpg|Phòng vệ sinh căn hộ Sun Costa: gạch thẻ trắng, bồn cầu liền khối (ảnh thực tế 12/2026)-->
+
+<h2>Căn hộ bàn giao Sun Costa hợp với ai?</h2>
+<p>Từ ảnh thực tế bàn giao Sun Costa, Hiệp thấy căn hộ được làm sẵn phần cứng: sàn, trần, điều hòa, bếp, phòng tắm. Người mua chỉ cần thêm đồ rời. Điều này hợp với hai nhóm:</p>
+<ul>
+<li><strong>Mua để cho thuê:</strong> khu Hồ Nghinh – Vương Thừa Vũ gần biển Mỹ Khê, đông khách du lịch. Căn đã hoàn thiện giúp rút ngắn thời gian từ lúc nhận nhà đến lúc đón khách. Anh chị có thể tham khảo thêm bài <a href="/studio-ven-bien-da-nang-gia-mua-gia-thue-2026/">studio ven biển Đà Nẵng: giá mua, giá thuê</a> và <a href="/cho-thue-ngan-ngay-can-ho-da-nang-phap-ly-thue/">cho thuê ngắn ngày căn hộ: pháp lý và thuế</a>.</li>
+<li><strong>Mua để ở hoặc nghỉ dưỡng:</strong> màu xanh lá – vàng trên nền trắng tạo không khí biển, nhẹ nhàng. Người thích phong cách khác vẫn có thể đổi bằng rèm, sofa, tranh.</li>
+</ul>
+<p>Muốn so sánh với các dự án khác cùng chủ đầu tư, anh chị xem bài <a href="/du-an-can-ho-sun-group-da-nang-2026/">các dự án căn hộ Sun Group Đà Nẵng 2026</a>.</p>
+
+<h2>Lưu ý khi xem ảnh bàn giao Sun Costa</h2>
+<ul>
+<li>Ảnh chụp căn hộ đã hoàn thiện bên trong, không phải ảnh phối cảnh. Mỗi loại căn có bố trí khác nhau.</li>
+<li>Thương hiệu thiết bị và vật liệu theo phụ lục hợp đồng mua bán, Hiệp không ghi trong bài.</li>
+<li>Thời điểm bàn giao Sun Costa dự kiến năm 2027; mốc chính thức theo thông báo của chủ đầu tư.</li>
+</ul>
+<p>Anh chị muốn xem thêm ảnh từng loại căn hoặc hỏi giá, chính sách tháng này, nhắn Zalo 0904 567 009 để Hiệp gửi thông tin.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Bàn giao Sun Costa: ảnh thực tế căn hộ hoàn thiện 12/2026',
+			'desc'      => 'Bàn giao Sun Costa Residence Sơn Trà, Đà Nẵng: ảnh thực tế căn hộ hoàn thiện 12/2026, tường xanh lá, bếp mặt đá, phòng tắm vách kính. Xem từng khu.',
+			'points'    => array(
+				'Ảnh thực tế căn hộ hoàn thiện Sun Costa Residence tháng 12/2026',
+				'Hai màu nhấn chủ đạo xanh lá và vàng trên nền trắng, sàn vân gỗ',
+				'Bếp mặt đá, bếp từ, chậu inox đôi; phòng tắm vách kính, sen cây',
+				'Bàn giao dự kiến năm 2027, đối chiếu mốc chính thức với chủ đầu tư',
+			),
+			'faq'       => array(
+				array( 'Sun Costa Residence bàn giao hoàn thiện những gì?', 'Theo ảnh thực tế 12/2026, căn hộ hoàn thiện sàn vân gỗ, trần thạch cao đèn âm trần, điều hòa âm trần, tủ bếp mặt đá có bếp từ và chậu inox đôi, phòng tắm vách kính tắm đứng, sen cây, lavabo và bồn cầu. Danh mục chính thức theo phụ lục hợp đồng.' ),
+				array( 'Màu chủ đạo căn hộ Sun Costa là gì?', 'Căn hộ dùng hai màu nhấn chủ đạo xanh lá và vàng trên nền tường trắng, sàn vân gỗ sáng màu.' ),
+				array( 'Khi nào bàn giao Sun Costa Residence?', 'Dự kiến năm 2027. Các nguồn ghi khác nhau, anh chị nên đối chiếu mốc chính thức với chủ đầu tư khi ký hợp đồng.' ),
+			),
+		),
+		'sources'  => array( 'https://congly.com.vn/sun-costa-residence-can-ho-can-bien-my-khe-tam-diem-du-lich-da-nang/' ),
+	);
+
 	return $posts;
 }
 
