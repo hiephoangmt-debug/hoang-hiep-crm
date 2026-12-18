@@ -1,0 +1,85 @@
+{
+ "tag": "KINH NGHIỆM CHO THUÊ · ĐÀ NẴNG",
+ "title": "LỢI SUẤT CHO THUÊ",
+ "sub": "",
+ "xc": 0.5,
+ "yc": 0.5,
+ "items": [
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ],
+  [
+   "a",
+   "b"
+  ]
+ ],
+ "box": "",
+ "stats": [
+  [
+   "15 – 18%",
+   "phí Booking"
+  ],
+  [
+   "12 – 20%",
+   "phí Agoda"
+  ],
+  [
+   "25 – 30%",
+   "cộng khuyến mãi"
+  ]
+ ],
+ "note": "Mức phí phổ biến 2026, tổng hợp từ các trang quản lý khách sạn · Ảnh: ven sông Hàn 12/2026",
+ "headline": [
+  [
+   "Lợi suất cho thuê",
+   "big",
+   0
+  ],
+  [
+   "trước hay sau phí?",
+   "script",
+   300
+  ],
+  [
+   "",
+   "cap",
+   120
+  ]
+ ],
+ "headline_poster": [
+  {
+   "segs": [
+    [
+     "Lợi suất cho thuê",
+     "plain"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "TRƯỚC PHÍ",
+     "big"
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "hay sau phí Booking?",
+     "script"
+    ]
+   ],
+   "dx": 80
+  }
+ ]
+}
