@@ -3125,5 +3125,88 @@ HTML
 		'sources'        => array( 'https://vnexpress.net/sun-group-ra-mat-thap-can-ho-cao-cap-giua-trung-tam-da-nang-4894133.html' ),
 	);
 
+	/* ---------------- 18/12 – Tổng kết du lịch Đà Nẵng 2026, mục tiêu 2027 (tin Báo Đà Nẵng 18/12/2026 anh Hiệp gửi). Ảnh anh gửi có logo DNRT → không dùng, dùng ảnh thật trong kho. Chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'           => 'du-lich-da-nang-2026-19-8-trieu-luot-khach',
+		'title'          => 'Du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách, doanh thu hơn 74.000 tỷ; năm 2027 đặt mục tiêu 21,5 triệu lượt',
+		'excerpt'        => 'Chiều 18/12/2026, Sở Văn hóa, Thể thao và Du lịch Đà Nẵng tổng kết năm: cơ sở lưu trú phục vụ ước 19,8 triệu lượt khách (tăng 24%), khoảng 9,7 triệu lượt quốc tế, doanh thu hơn 74.000 tỷ đồng. Năm 2027 thành phố đặt mục tiêu 21,5 triệu lượt khách và 83.000 tỷ đồng.',
+		'keyword'        => 'du lịch Đà Nẵng 2026',
+		'keywords_extra' => array( 'lượt khách Đà Nẵng 2026', 'khách quốc tế Đà Nẵng', 'mục tiêu du lịch Đà Nẵng 2027', 'căn hộ cho thuê du lịch Đà Nẵng' ),
+		'project'        => 'sun-saphia-residence',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Du lịch Đà Nẵng', 'Thị trường' ),
+		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',
+		'image_alt'      => 'Du lịch Đà Nẵng 2026: biển Mỹ Khê và dãy khách sạn, căn hộ ven đường Võ Nguyên Giáp nhìn từ trên cao (ảnh thực tế)',
+		'content'        => <<<HTML
+<p><strong>Du lịch Đà Nẵng 2026</strong> khép lại với khoảng 19,8 triệu lượt khách do các cơ sở lưu trú phục vụ, tăng 24% so với năm 2025 và đạt 101% kế hoạch. Số liệu được Sở Văn hóa, Thể thao và Du lịch Đà Nẵng công bố tại cuộc họp tổng kết công tác quản lý nhà nước về du lịch chiều 18/12/2026.</p>
+<p>Trong 19,8 triệu lượt khách du lịch Đà Nẵng 2026, khách quốc tế khoảng 9,7 triệu lượt, khách nội địa hơn 10 triệu lượt. Doanh thu lưu trú, ăn uống và lữ hành ước hơn 74.000 tỷ đồng, tăng 25% và đạt 108% kế hoạch. Năm 2027, thành phố đặt mục tiêu đón 21,5 triệu lượt khách.</p>
+<!--hh-featured-->
+<h2>Du lịch Đà Nẵng 2026: các con số chính</h2>
+<table>
+<tbody>
+<tr><th>Lượt khách cơ sở lưu trú phục vụ</th><td>Ước 19,8 triệu lượt, tăng 24%, đạt 101% kế hoạch</td></tr>
+<tr><th>Khách quốc tế</th><td>Khoảng 9,7 triệu lượt</td></tr>
+<tr><th>Khách nội địa</th><td>Hơn 10 triệu lượt</td></tr>
+<tr><th>Doanh thu lưu trú, ăn uống, lữ hành</th><td>Ước hơn 74.000 tỷ đồng, tăng 25%, đạt 108% kế hoạch</td></tr>
+<tr><th>Cơ sở lưu trú</th><td>Hơn 2.470 cơ sở với 68.112 phòng</td></tr>
+<tr><th>Lữ hành, hướng dẫn viên</th><td>727 đơn vị lữ hành, 7.480 hướng dẫn viên</td></tr>
+<tr><th>Khu, điểm du lịch</th><td>56</td></tr>
+</tbody>
+</table>
+<p>Điểm đáng chú ý của du lịch Đà Nẵng 2026 là khách quốc tế chiếm gần một nửa tổng lượt khách lưu trú. Đây là nhóm thường ở dài ngày hơn và chi tiêu cao hơn, nên cũng là nhóm khách chính của căn hộ khách sạn và căn hộ cho thuê ngắn hạn ven biển.</p>
+<h2>Sự kiện và giải thưởng của du lịch Đà Nẵng 2026</h2>
+<p>Trong năm du lịch Đà Nẵng 2026, thành phố tổ chức hơn 20 sự kiện, lễ hội văn hóa, du lịch, thể thao quốc tế. Tiêu biểu là Lễ hội Pháo hoa quốc tế Đà Nẵng, Liên hoan Phim châu Á Đà Nẵng lần thứ IV, Danang Food Tour, Lễ hội Tận hưởng Đà Nẵng và Lễ hội Đèn lồng quốc tế Hội An.</p>
+<p>Tạp chí Travel + Leisure (Mỹ) đưa Đà Nẵng vào danh sách 50 điểm đến đáng khám phá nhất năm 2027. Các sự kiện lớn kéo khách đến theo mùa, giúp công suất phòng khu ven biển và trung tâm tăng mạnh vào dịp lễ hội.</p>
+<!--hh-img:img/tin-tuc/du-lich-da-nang-2026-du-thuyen-song-han-cau-rong.jpg|Du thuyền trên sông Hàn và cầu Rồng về đêm – sản phẩm du lịch đêm của Đà Nẵng (ảnh thực tế)-->
+<h2>Mục tiêu du lịch Đà Nẵng năm 2027</h2>
+<table>
+<thead><tr><th>Chỉ tiêu</th><th>Năm 2026 (ước)</th><th>Mục tiêu 2027</th></tr></thead>
+<tbody>
+<tr><td>Tổng lượt khách</td><td>19,8 triệu</td><td>21,5 triệu</td></tr>
+<tr><td>Khách quốc tế</td><td>Khoảng 9,7 triệu</td><td>10,4 triệu</td></tr>
+<tr><td>Khách nội địa</td><td>Hơn 10 triệu</td><td>11,1 triệu</td></tr>
+<tr><td>Doanh thu lưu trú, ăn uống, lữ hành</td><td>Hơn 74.000 tỷ đồng</td><td>83.000 tỷ đồng</td></tr>
+</tbody>
+</table>
+<p>So với kết quả du lịch Đà Nẵng 2026, mục tiêu 2027 tương đương tổng lượt khách tăng khoảng 8,6%, khách quốc tế tăng khoảng 7%, doanh thu tăng khoảng 12%. Doanh thu bình quân trên mỗi lượt khách cũng tăng: từ khoảng 3,7 triệu đồng năm 2026 lên khoảng 3,9 triệu đồng theo mục tiêu 2027. Nghĩa là thành phố không chỉ muốn thêm khách, mà muốn khách chi tiêu nhiều hơn.</p>
+<p>Để đạt mục tiêu, ngành du lịch đẩy mạnh xúc tiến, mở rộng thị trường quốc tế và kết nối thêm đường bay mới; phát triển sản phẩm đặc sắc gắn với bản sắc địa phương; nâng chất lượng nhân lực; thúc đẩy du lịch xanh qua Bộ tiêu chí văn hóa du lịch Đà Nẵng SMILE và ứng dụng công nghệ thông tin trong quản lý.</p>
+<h2>Cơ sở lưu trú từ 20 phòng trở xuống do phường, xã quản lý</h2>
+<p>Một thay đổi quản lý quan trọng của du lịch Đà Nẵng 2026: Sở ủy quyền cho UBND cấp xã thực hiện 6 nhóm nhiệm vụ quản lý với cơ sở lưu trú từ 20 phòng trở xuống. Các phường, xã đã rà soát, thống kê, tập huấn và kiểm tra điều kiện kinh doanh. Tổ phản ứng nhanh du lịch kiểm tra thực tế 9 đợt, tiếp nhận hơn 480 cuộc gọi, phản ánh qua đường dây nóng, email và kênh hỗ trợ.</p>
+<p>Phó Giám đốc Sở Nguyễn Thị Hoài An đề nghị các phường, xã thực hiện đầy đủ nhiệm vụ được phân cấp, tăng cường hướng dẫn, kiểm tra và xử lý vi phạm. Với chủ nhà cho thuê homestay, căn hộ du lịch quy mô nhỏ, việc kiểm tra sẽ sát hơn ở cấp phường.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<ul>
+<li><strong>Nguồn khách cho căn hộ cho thuê vẫn tăng.</strong> 19,8 triệu lượt của du lịch Đà Nẵng 2026 và mục tiêu 21,5 triệu lượt năm 2027 là nền cho nhu cầu thuê căn hộ ven biển Mỹ Khê, Sơn Trà, Ngũ Hành Sơn. Xem thêm <a href="/khach-quoc-te-thue-can-ho-da-nang-2026/">khách quốc tế thuê căn hộ Đà Nẵng 2026</a> và <a href="/cong-suat-phong-da-nang-mua-du-lich-sun-saphia/">công suất phòng Đà Nẵng mùa du lịch</a>.</li>
+<li><strong>Khách quốc tế chiếm gần một nửa du lịch Đà Nẵng 2026.</strong> Căn hộ có thương hiệu vận hành, đủ giấy phép, gần biển sẽ dễ khai thác hơn căn hộ tự cho thuê, nhất là khi cấp phường kiểm tra điều kiện kinh doanh chặt hơn.</li>
+<li><strong>Nguồn cung phòng cũng lớn.</strong> Cuối năm du lịch Đà Nẵng 2026, thành phố đã có hơn 2.470 cơ sở với 68.112 phòng, nên giá thuê và công suất phụ thuộc nhiều vào vị trí, chất lượng căn và đơn vị vận hành. Tham khảo <a href="/gia-phong-khach-san-ven-bien-da-nang-2026/">giá phòng khách sạn ven biển Đà Nẵng 2026</a>.</li>
+<li><strong>Mua để cho thuê cần tính kỹ.</strong> Nên so sánh chính sách cho thuê, phí quản lý và thời hạn sở hữu của từng dự án trước khi xuống tiền, thay vì chỉ nhìn tốc độ tăng lượt khách.</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng từ đà tăng du lịch Đà Nẵng 2026</h2>
+<ul>
+<li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ Sun Group gần biển, phù hợp nhóm khách lưu trú dài ngày.</li>
+<li><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng (The Soleil)</a> – căn hộ khách sạn mặt biển Phạm Văn Đồng, có chương trình ủy thác cho thuê.</li>
+<li><a href="/du-an/nobu-da-nang/">Nobu Residences Đà Nẵng</a> – căn hộ hàng hiệu ven biển do thương hiệu quốc tế vận hành.</li>
+<li><a href="/du-an/danang-landmark/">Danang Landmark</a> – tháp đôi bên sông Hàn, gần cầu Rồng và khu du lịch đêm.</li>
+</ul>
+<p>Cần chọn căn hộ ven biển hoặc căn hộ khách sạn để ở và cho thuê, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận bảng so sánh giá, chính sách cho thuê và lịch xem nhà.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Du lịch Đà Nẵng 2026: 19,8 triệu khách, mục tiêu 21,5 triệu',
+			'desc'      => 'Du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách, doanh thu hơn 74.000 tỷ; mục tiêu 2027 là 21,5 triệu lượt. Xem tác động tới căn hộ cho thuê ven biển.',
+			'points'    => array(
+				'Du lịch Đà Nẵng 2026 ước đón 19,8 triệu lượt khách lưu trú, tăng 24%',
+				'Khoảng 9,7 triệu lượt khách quốc tế; doanh thu hơn 74.000 tỷ đồng',
+				'Mục tiêu 2027: 21,5 triệu lượt khách, 83.000 tỷ đồng doanh thu',
+			),
+			'faq'       => array(
+				array( 'Du lịch Đà Nẵng năm 2026 đón bao nhiêu lượt khách?', 'Theo Sở Văn hóa, Thể thao và Du lịch Đà Nẵng, cơ sở lưu trú phục vụ ước 19,8 triệu lượt khách năm 2026, tăng 24%, trong đó khoảng 9,7 triệu lượt quốc tế và hơn 10 triệu lượt nội địa.' ),
+				array( 'Mục tiêu du lịch Đà Nẵng năm 2027 là gì?', 'Năm 2027 Đà Nẵng phấn đấu đón 21,5 triệu lượt khách (10,4 triệu lượt quốc tế, 11,1 triệu lượt nội địa), doanh thu lưu trú, ăn uống và lữ hành đạt 83.000 tỷ đồng.' ),
+				array( 'Cơ sở lưu trú nhỏ ở Đà Nẵng do ai quản lý?', 'Sở ủy quyền UBND cấp xã thực hiện 6 nhóm nhiệm vụ quản lý với cơ sở lưu trú từ 20 phòng trở xuống, gồm rà soát, tập huấn, hướng dẫn và kiểm tra điều kiện kinh doanh.' ),
+			),
+		),
+		'sources'        => array( 'https://baodanang.vn/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027-3362042.html' ),
+	);
+
 	return $posts;
 }
