@@ -531,3 +531,5 @@
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:22 | Video trường học Hòa Xuân (473975843) | /truong-thpt-hoa-xuan/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:25 | Video trường học Hòa Xuân, bìa IMG_1543 (473975886) | – |
 | 18/12/2026 | YouTube Shorts | 15:36 (13:30 lỗi quota YouTube, hẹn lại) | Trường học Hòa Xuân Đà Nẵng: 2 trường mới nằm ở đâu, rộng bao nhiêu? – bìa IMG_1543 (474001682) https://www.youtube.com/shorts/aLu3paguG0k | /truong-thpt-hoa-xuan/ |
+| 18/12/2026 | Hoàng Hiệp | 17:00 | Góc nhìn (lịch 30 ngày, hook sửa bỏ "6%" tự đặt): Lợi suất cho thuê trước hay sau phí Booking – hook: "Lợi suất cho thuê trên bảng tính: con số đó tính trước hay sau phí Booking?" – thẻ poster xanh nền sông Hàn, không link (474168170) | (nguồn /phi-booking-agoda-airbnb-cho-thue-can-ho/) |
+| CHỜ | Sun | 19/12 | (bài web 18/12 13:40) Bàn giao Sun Costa Residence – ảnh thực tế căn hoàn thiện | /ban-giao-sun-costa-residence/ |
