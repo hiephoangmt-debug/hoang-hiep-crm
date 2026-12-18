@@ -9,6 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 function hh_landmark_anh_1812_lines() {
 	return array(
+		'plugin:img/danang-landmark/danang-landmark-anh-dai-dien.jpg | Tháp đôi Danang Landmark bên cầu Rồng và sông Hàn (phối cảnh minh họa) | đại diện',
 		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu1-tang-38.jpg | Layout căn duplex DPU 1 tòa Dragon – tầng 38 (Danang Landmark, phối cảnh minh họa) | layout',
 		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu1-tang-39.jpg | Layout căn duplex DPU 1 tòa Dragon – tầng 39 (Danang Landmark, phối cảnh minh họa) | layout',
 		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu2-tang-38.jpg | Layout căn duplex DPU 2 tòa Dragon – tầng 38 (Danang Landmark, phối cảnh minh họa) | layout',
@@ -95,7 +96,7 @@ add_filter(
 );
 
 function hh_landmark_anh_1812_apply() {
-	if ( get_option( 'hh_landmark_anh_1812b' ) ) {
+	if ( get_option( 'hh_landmark_anh_1812c' ) ) {
 		return;
 	}
 	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
@@ -112,6 +113,6 @@ function hh_landmark_anh_1812_apply() {
 			}
 		}
 	}
-	update_option( 'hh_landmark_anh_1812b', 1, false );
+	update_option( 'hh_landmark_anh_1812c', 1, false );
 }
 add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );

@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.528 – 18/12/2026
+
+- Danang Landmark: ảnh đại diện (hình chính đầu trang) là phối cảnh tháp đôi bên cầu Rồng thay cho thẻ chữ tự sinh.
+
 ## 2.20.527 – 18/12/2026
 
 - Danang Landmark: thêm 11 phối cảnh từ trang chủ đầu tư (tháp đôi ngày/đêm bên sông Hàn và cầu Rồng, sảnh lối vào, tầng lánh nạn – đài quan sát, gym, sauna); bản dịch EN/KO.
