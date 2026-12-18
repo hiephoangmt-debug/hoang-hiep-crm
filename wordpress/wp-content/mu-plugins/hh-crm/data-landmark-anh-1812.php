@@ -1,0 +1,106 @@
+<?php
+/**
+ * Danang Landmark – ảnh từ trang chủ đầu tư dananglandmarktower.com (anh Hiệp yêu cầu 18/12/2026):
+ * layout từng loại căn (Phoenix A – V, PE; Dragon I, J, K, duplex DPU 1 – 3), 4 hướng view, tiện ích, căn hộ mẫu, phối cảnh tháp đôi.
+ * Không dùng ảnh bảng giá / mặt bằng chụp giấy anh gửi.
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+function hh_landmark_anh_1812_lines() {
+	return array(
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu1-tang-38.jpg | Layout căn duplex DPU 1 tòa Dragon – tầng 38 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu1-tang-39.jpg | Layout căn duplex DPU 1 tòa Dragon – tầng 39 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu2-tang-38.jpg | Layout căn duplex DPU 2 tòa Dragon – tầng 38 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu2-tang-39.jpg | Layout căn duplex DPU 2 tòa Dragon – tầng 39 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu3-tang-38.jpg | Layout căn duplex DPU 3 tòa Dragon – tầng 38 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-duplex-dpu3-tang-39.jpg | Layout căn duplex DPU 3 tòa Dragon – tầng 39 (Danang Landmark, phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-dragon-can-i.jpg | Layout căn I tòa Dragon Danang Landmark, thông thủy 248,46 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-dragon-can-j.jpg | Layout căn J tòa Dragon Danang Landmark – 2 phòng ngủ, thông thủy 129,69 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-dragon-can-k.jpg | Layout căn K tòa Dragon Danang Landmark – 2 phòng ngủ, thông thủy 134,08 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-a.jpg | Layout căn A tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 64,63 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-a2.jpg | Layout căn A2 tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 72,05 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-b.jpg | Layout căn B tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 61,56 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-c.jpg | Layout căn C tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 56,25 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-c2.jpg | Layout căn C2 tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 59,81 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-d.jpg | Layout căn D tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 56,80 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-e.jpg | Layout căn E tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 55,94 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-f.jpg | Layout căn F tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 64,34 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-g.jpg | Layout căn G tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 68,64 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-h.jpg | Layout căn H tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 67,75 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-l.jpg | Layout căn L tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 60,50 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-m.jpg | Layout căn M tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 66,33 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-n.jpg | Layout căn N tòa Phoenix Danang Landmark, thông thủy 85,30 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-o.jpg | Layout căn O tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 72,93 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-pe.jpg | Layout căn PE tòa Phoenix Danang Landmark – 2 phòng ngủ, thông thủy 145,72 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-layout-phoenix-can-v.jpg | Layout căn V tòa Phoenix Danang Landmark – 3 phòng ngủ, thông thủy 167,40 m² (phối cảnh minh họa) | layout',
+		'plugin:img/danang-landmark/danang-landmark-view-huong-cau-rong.jpg | Tầm nhìn từ ban công Danang Landmark hướng cầu Rồng và công viên APEC (minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-view-huong-thanh-pho-va-nui.jpg | Tầm nhìn từ ban công Danang Landmark hướng thành phố và núi (minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-view-huong-song-han.jpg | Tầm nhìn từ ban công Danang Landmark hướng sông Hàn (minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-view-huong-cau-tran-thi-ly.jpg | Tầm nhìn từ ban công Danang Landmark hướng cầu Trần Thị Lý (minh họa) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-toa-thap-doi-ve-dem.jpg | Tháp đôi Dragon – Phoenix Danang Landmark về đêm (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-cau-rong.jpg | Tháp đôi Danang Landmark bên cầu Rồng (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-thap-doi-cau-rong-ve-dem.jpg | Tháp đôi Danang Landmark và cầu Rồng về đêm (phối cảnh minh họa) | tổng thể',
+		'plugin:img/danang-landmark/danang-landmark-phong-tap-golf.jpg | Phòng tập golf mô phỏng Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-phong-gym.jpg | Phòng gym Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-khu-vui-choi-tre-em.jpg | Khu vui chơi trẻ em ngoài trời Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-ho-boi.jpg | Hồ bơi Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-phong-sinh-hoat-cong-dong.jpg | Phòng sinh hoạt cộng đồng Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-xong-hoi-sauna.jpg | Khu xông hơi sauna Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-dai-ngam-canh.jpg | Đài ngắm cảnh Danang Landmark nhìn pháo hoa sông Hàn (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-cong-vien-tren-cao.jpg | Công viên trên cao Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-duong-chay-bo.jpg | Đường chạy bộ quanh hồ bơi Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-kid-club.jpg | Phòng Kid Club Danang Landmark (phối cảnh minh họa) | tiện ích',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-ngu.jpg | Phòng ngủ căn hộ mẫu Danang Landmark nhìn ra thành phố (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-khach-bep.jpg | Phòng khách và bếp căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-khach.jpg | Phòng khách căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-ban-an.jpg | Bàn ăn căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-bep.jpg | Bếp căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-ngu-view-song.jpg | Phòng ngủ căn hộ mẫu Danang Landmark nhìn ra sông Hàn (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-khach-view-song.jpg | Phòng khách căn hộ mẫu Danang Landmark nhìn ra sông Hàn (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-ban-an-view-cau-rong.jpg | Bàn ăn căn hộ mẫu Danang Landmark nhìn ra cầu Rồng (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-ngu-master.jpg | Phòng ngủ master căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+		'plugin:img/danang-landmark/danang-landmark-can-mau-phong-tam.jpg | Phòng tắm căn hộ mẫu Danang Landmark (ảnh căn hộ mẫu) | thư viện',
+	);
+}
+
+function hh_landmark_anh_1812_merge( $cur ) {
+	$cur = (string) $cur;
+	$add = array_filter( hh_landmark_anh_1812_lines(), static fn( $l ) => false === strpos( $cur, explode( ' | ', $l )[0] ) );
+	return $add ? trim( $cur . "\n" . implode( "\n", $add ) ) : $cur;
+}
+
+add_filter(
+	'hh_project_dataset',
+	static function ( $projects ) {
+		foreach ( $projects as $i => $p ) {
+			if ( 'danang-landmark' === ( $p['slug'] ?? '' ) ) {
+				$projects[ $i ]['meta']['hh_p_image_links'] = hh_landmark_anh_1812_merge( $p['meta']['hh_p_image_links'] ?? '' );
+			}
+		}
+		return $projects;
+	},
+	99
+);
+
+function hh_landmark_anh_1812_apply() {
+	if ( get_option( 'hh_landmark_anh_1812' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'danang-landmark', OBJECT, 'du-an' );
+	if ( $p ) {
+		$links = (string) get_post_meta( $p->ID, 'hh_p_image_links', true );
+		$new   = hh_landmark_anh_1812_merge( $links );
+		if ( $new !== $links ) {
+			update_post_meta( $p->ID, 'hh_p_image_links', $new );
+			if ( function_exists( 'hh_img_links_queue' ) ) {
+				hh_img_links_queue( $p->ID );
+			}
+			if ( function_exists( 'hh_cache_purge_ids' ) ) {
+				hh_cache_purge_ids( array( $p->ID ), 'ảnh Danang Landmark 18/12/2026' );
+			}
+		}
+	}
+	update_option( 'hh_landmark_anh_1812', 1, false );
+}
+add_action( 'init', 'hh_landmark_anh_1812_apply', 99 );

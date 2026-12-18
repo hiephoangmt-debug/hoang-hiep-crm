@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.524 – 18/12/2026
+
+- Danang Landmark: 52 ảnh từ trang chủ đầu tư – layout 25 loại căn (Phoenix A – V, PE; Dragon I, J, K, duplex DPU 1 – 3), 4 hướng view ban công, 10 tiện ích, 10 ảnh căn hộ mẫu, 3 phối cảnh tháp đôi; bản dịch EN/KO cho mô tả ảnh.
+
 ## 2.20.523 – 18/12/2026
 
 - Danang Landmark: giá theo bảng giá đợt 4 (15/12/2026) – chỉ từ khoảng 6,17 tỷ, khoảng 100 – 168 triệu/m² (chưa VAT, 2% bảo trì); diện tích từng loại căn A – H tầng 6 – 29, căn lớn, penthouse, duplex; tiện ích; bản dịch EN/KO.
