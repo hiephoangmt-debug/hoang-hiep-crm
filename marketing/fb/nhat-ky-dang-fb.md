@@ -530,4 +530,4 @@
 | 18/12/2026 | Sun | 13:20 | VIDEO (anh gửi Drive) Trường học Hòa Xuân: 2 trường mới (tiểu học 13.655 m², THPT ~34.000 m²) + THCS Nguyễn Hồng Ánh, CS2 Nguyễn Thiện Thuật – bìa IMG_1543 (473975743) | /truong-thpt-hoa-xuan/ /truong-tieu-hoc-cong-lap-hoa-xuan/ |
 | 18/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:22 | Video trường học Hòa Xuân (473975843) | /truong-thpt-hoa-xuan/ |
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:25 | Video trường học Hòa Xuân, bìa IMG_1543 (473975886) | – |
-| 18/12/2026 | YouTube Shorts | 15:36 (13:30 lỗi quota YouTube, hẹn lại) | Trường học Hòa Xuân Đà Nẵng: 2 trường mới nằm ở đâu, rộng bao nhiêu? – bìa IMG_1543 (474001682) | /truong-thpt-hoa-xuan/ |
+| 18/12/2026 | YouTube Shorts | 15:36 (13:30 lỗi quota YouTube, hẹn lại) | Trường học Hòa Xuân Đà Nẵng: 2 trường mới nằm ở đâu, rộng bao nhiêu? – bìa IMG_1543 (474001682) https://www.youtube.com/shorts/aLu3paguG0k | /truong-thpt-hoa-xuan/ |
