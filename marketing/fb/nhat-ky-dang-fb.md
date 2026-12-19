@@ -532,4 +532,16 @@
 | 18/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:25 | Video trường học Hòa Xuân, bìa IMG_1543 (473975886) | – |
 | 18/12/2026 | YouTube Shorts | 15:36 (13:30 lỗi quota YouTube, hẹn lại) | Trường học Hòa Xuân Đà Nẵng: 2 trường mới nằm ở đâu, rộng bao nhiêu? – bìa IMG_1543 (474001682) https://www.youtube.com/shorts/aLu3paguG0k | /truong-thpt-hoa-xuan/ |
 | 18/12/2026 | Hoàng Hiệp | 17:00 | Góc nhìn (lịch 30 ngày, hook sửa bỏ "6%" tự đặt): Lợi suất cho thuê trước hay sau phí Booking – hook: "Lợi suất cho thuê trên bảng tính: con số đó tính trước hay sau phí Booking?" – thẻ poster xanh nền sông Hàn, không link (474168170) | (nguồn /phi-booking-agoda-airbnb-cho-thue-can-ho/) |
-| CHỜ | Sun | 19/12 | (bài web 18/12 13:40) Bàn giao Sun Costa Residence – ảnh thực tế căn hoàn thiện | /ban-giao-sun-costa-residence/ |
+| ĐÃ ĐĂNG 19/12 09:00 | Sun | 19/12 | (bài web 18/12 13:40) Bàn giao Sun Costa Residence – ảnh thực tế căn hoàn thiện | /ban-giao-sun-costa-residence/ |
+| 19/12/2026 | Sun | 09:00 | Bàn giao Sun Costa – thẻ -fb của web + 9 ảnh thật 12/2026 (anh Hiệp 19/12: "Costa đăng lên thì thêm mấy hình") (475325987) | /ban-giao-sun-costa-residence/ |
+| 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Bàn giao Sun Costa – 6 ảnh (475326158) | /ban-giao-sun-costa-residence/ |
+| 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Bàn giao Sun Costa – bộ 3 ảnh (475324516) | – |
+| 19/12/2026 | Casamia | 09:30 | Tham quan cuối tuần 19–20/12 – thẻ casamia-tham-quan-1912-x + 3 ảnh (biệt thự ven kênh, xe điện nội khu, BBQ tiệc đêm) (475326812) | /du-an/casamia-balanca-hoi-an/ |
+| 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Tham quan Casamia (475326872) | /du-an/casamia-balanca-hoi-an/ |
+| 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Tham quan Casamia – bộ 3 ảnh (475326935) | – |
+| 19/12/2026 | Sun | 19:00 | FourS Tower – mặt bằng, diện tích 5 loại căn (VB 17239/SXD-QLN, VnExpress) – thẻ sun-fours-mat-bang-1912-x + 3 ảnh (phối cảnh 4 tháp, layout 2PN, ban công view Ngũ Hành Sơn) (475329863) | /mat-bang-can-ho-fours-tower/ |
+| 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | FourS mặt bằng (475329897) | /mat-bang-can-ho-fours-tower/ |
+| 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | FourS mặt bằng – bộ 3 ảnh (475329926) | – |
+| 19/12/2026 | Casamia | 19:30 | Hỏi đáp 5 câu trước khi đặt cọc (CSBH 9/9/2026) – thẻ casamia-hoi-dap-1912-x + 3 ảnh (phòng khách nội thất, bếp đảo gỗ, đạp xe quảng trường) (475327345) | /du-an/casamia-balanca-hoi-an/ |
+| 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Hỏi đáp Casamia (475327380) | /du-an/casamia-balanca-hoi-an/ |
+| 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Hỏi đáp Casamia – bộ 3 ảnh (475327414) | – |

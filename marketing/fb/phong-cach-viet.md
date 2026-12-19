@@ -163,3 +163,5 @@ Xem `marketing/fb/hien-phap-kenh-hoang-hiep.md`: 3 trụ cột, 10 nỗi đau, l
 - (anh Hiệp 18/12/2026: "Saphia tạm thời qua tết bán, nên xem các dự án khác, sun lên đều các dự án không dồn saphia nữa") TRANG SUN: tạm dừng Sun Saphia Residence đến sau Tết (không đăng bài, Threads, TikTok về Saphia, kể cả tiện ích quanh Saphia). Xoay vòng đều các dự án Sun khác: Sun Solar, Symphony, Ponte, Cora, Spana, S-Light, Đà Nẵng Downtown/Aurora, Cosmo, Costa, FourS, Riverpolis... Chọn dự án lâu chưa đăng nhất; cùng 1 dự án không đăng lại trong 3 ngày; 2 bài/ngày phải là 2 dự án khác nhau. Các dòng CHỜ về Saphia: TẠM DỪNG đến sau Tết.
 
 - (18/12/2026) YOUTUBE: 2 ngày liền (17/12, 18/12) đăng trước 15:00 bị lỗi "Video Uploads per day", đăng lại 15:36 thì lên. Từ nay video YouTube hẹn từ 15:36 trở đi (hôm đó) hoặc sau 15:36 hôm sau nếu đã qua; báo anh giờ lên YouTube khi hẹn.
+
+- (anh Hiệp 19/12/2026: "Costa đăng lên thì thêm mấy hình") Bài bàn giao / ảnh thực tế (căn hộ hoàn thiện, cất nóc, sự kiện): Facebook đăng nhiều ảnh thật (8–10 ảnh, thẻ + ảnh từng phòng/khu), Threads 5–6 ảnh; không chỉ 3 ảnh như bài thường.
