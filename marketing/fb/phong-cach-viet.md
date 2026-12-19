@@ -165,3 +165,4 @@ Xem `marketing/fb/hien-phap-kenh-hoang-hiep.md`: 3 trụ cột, 10 nỗi đau, l
 - (18/12/2026) YOUTUBE: 2 ngày liền (17/12, 18/12) đăng trước 15:00 bị lỗi "Video Uploads per day", đăng lại 15:36 thì lên. Từ nay video YouTube hẹn từ 15:36 trở đi (hôm đó) hoặc sau 15:36 hôm sau nếu đã qua; báo anh giờ lên YouTube khi hẹn.
 
 - (anh Hiệp 19/12/2026: "Costa đăng lên thì thêm mấy hình") Bài bàn giao / ảnh thực tế (căn hộ hoàn thiện, cất nóc, sự kiện): Facebook đăng nhiều ảnh thật (8–10 ảnh, thẻ + ảnh từng phòng/khu), Threads 5–6 ảnh; không chỉ 3 ảnh như bài thường.
+- YouTube: tiêu đề tối đa 100 ký tự (tính cả #shorts); dài hơn sẽ lỗi "invalid or empty video title".

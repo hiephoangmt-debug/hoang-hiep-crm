@@ -551,3 +551,4 @@
 | 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 18:15 | Video bãi tắm Sơn Thủy (475726303) | /bai-tam-son-thuy-cong-vien-the-thao-bien/ |
 | 19/12/2026 | YouTube Shorts (brand Sun) | 18:20 | Bãi tắm Sơn Thủy Đà Nẵng quây tôn… #shorts – bìa IMG_1611 (475726637) | /bai-tam-son-thuy-cong-vien-the-thao-bien/ |
 | 20/12/2026 | Hoàng Hiệp | 11:00 | VIDEO Bãi tắm Sơn Thủy (thay khung 11:00 20/12 – trang HH 19/12 đã đủ 2 bài) – hook: "Đà Nẵng vừa quây kín 1 bãi biển ở Ngũ Hành Sơn. Để làm gì?" – bìa IMG_1611 (475726671). Lượt 10:32 ngày 20/12 KHÔNG đăng thêm bài 11:00 | /bai-tam-son-thuy-cong-vien-the-thao-bien/ |
+| 19/12/2026 | YouTube Shorts | 18:40 (đăng lại) | Sơn Thủy – bản 18:20 lỗi tiêu đề >100 ký tự, rút gọn còn 89 ký tự | 475757347 |
