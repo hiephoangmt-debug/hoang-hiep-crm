@@ -1,5 +1,7 @@
 # 8 bài đăng Facebook cho Trang DanangStay
 
+> QUY TẮC (người dùng 19/12/2026: "Không cần nói đặt xe"): lời mời liên hệ chỉ nói vé, phòng, lịch trình, vé máy bay. KHÔNG mời đặt xe, xe đưa đón, thuê xe riêng.
+
 Mỗi ngày đăng 1 bài, giờ đẹp khoảng 19:30–21:00.
 
 Cách đăng từng bài:
@@ -54,7 +56,7 @@ Qua đèo Hải Vân ngắm biển, vào Đại Nội, chọn 1–2 lăng đẹp
 🛕 THÁNH ĐỊA MỸ SƠN – ĐI BUỔI SÁNG HAY CHIỀU?
 Di sản thế giới UNESCO, cách Hội An chưa tới 1 giờ xe. Mẹo người địa phương: đi sớm tránh nắng, canh giờ xem múa Chăm.
 📖 Giá vé, giờ mở cửa, cách đi, lịch trình nửa ngày: https://danangstay.com.vn/vi/thanh-dia-my-son/
-🎟️ Vé + xe đưa đón: 0909 669 325 (Zalo/WhatsApp)
+🎟️ Đặt vé: 0909 669 325 (Zalo/WhatsApp)
 📷 Ảnh: Wikimedia Commons
 #DanangStay #MySon #ThanhDiaMySon #HoiAn
 ```
@@ -101,7 +103,7 @@ Tầng nào bán gì, đặc sản nên mua, món ngon nên thử và so sánh n
 🐒 SƠN TRÀ – "LÁ PHỔI XANH" CÁCH PHỐ 10 PHÚT
 Chùa Linh Ứng, đỉnh Bàn Cờ, cung đường ven biển và chú voọc chà vá chân nâu – đi xe máy hay ô tô, đi giờ nào đẹp?
 👉 https://danangstay.com.vn/vi/son-tra-ban-dao-hoang-so-cach-pho-muoi-phut-vi/
-🚗 Thuê xe riêng tham quan Sơn Trà: 0909 669 325
+🏨 Tư vấn phòng gần biển: 0909 669 325
 📷 Ảnh: Wikimedia Commons
 #DanangStay #SonTra #ChuaLinhUng #DaNang
 ```
