@@ -2,6 +2,8 @@
 
 Mỗi sáng, lịch tự động lấy dòng `[ ]` đầu tiên, viết bản VI rồi bản KO. Xong thì đổi thành `[x]` và ghi link.
 
+**QUY TẮC (người dùng 19/12/2026: "Không cần nói đặt xe"):** lời mời liên hệ Vân Trần chỉ nói vé, phòng, lịch trình, vé máy bay; KHÔNG mời đặt xe, xe đưa đón, thuê xe riêng. Thông tin đi lại khách cần biết (Grab, taxi, xe buýt, thời gian di chuyển) vẫn được viết như hướng dẫn, không kèm lời chào dịch vụ xe.
+
 Ưu tiên bài **theo mùa** khi sắp tới dịp: Tết, pháo hoa DIFF, hè. Lịch tự động được phép đưa một bài theo mùa lên trước.
 
 **Dòng có [PQ]** (người dùng yêu cầu 17/12/2026: "lâu lâu có bài link với trang Phú Quốc"): bài có 1 đoạn tự nhiên + 1 link sang phuquoc-today.com (bản VI dùng /vi/…, bản KO /ko/…, bản EN trang tiếng Anh không tiền tố). Tìm bài liên quan bằng curl -s "https://phuquoc-today.com/wp-json/wp/v2/posts?search=<từ khóa>&_fields=link,title", chỉ dùng link trả HTTP 200. Dòng không có [PQ] thì không link Phú Quốc.
