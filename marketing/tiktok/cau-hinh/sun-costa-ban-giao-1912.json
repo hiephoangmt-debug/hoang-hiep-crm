@@ -1,0 +1,17 @@
+{
+ "hook": ["Căn hộ gần biển Mỹ Khê", "XANH LÁ & VÀNG", "bên trong trông thế nào?"],
+ "question": "Bàn giao có gì?",
+ "hook_bg": "/tmp/claude-0/s/804835094797/scratchpad/d19/c-phong-khach-tuong-xanh.jpg",
+ "data_title": ["Bàn giao Sun Costa", "ẢNH THỰC TẾ 12/2026"],
+ "rows": [
+  ["2 tòa", "25 tầng", "Hồ Nghinh – Vương Thừa Vũ"],
+  ["Liền tường", "Hoàn thiện nội thất", "Theo báo Công lý"],
+  ["Bếp từ", "Mặt đá, tủ xanh – trắng", "Chậu inox hai hộc"],
+  ["Vách kính", "Phòng tắm đứng", "Sen cây, gương viền xanh"],
+  ["2027", "Bàn giao dự kiến", "Đối chiếu với chủ đầu tư"]
+ ],
+ "note": "Căn hộ trên đất thương mại dịch vụ. Ảnh thật 12/2026.",
+ "photo": "/tmp/claude-0/s/804835094797/scratchpad/d19/c-tu-bep-xanh-trang.jpg",
+ "photo_caption": "Ảnh thật: bếp căn hộ hoàn thiện",
+ "cta": "Xem thêm ảnh: Zalo 0904 567 009"
+}
