@@ -31,36 +31,41 @@ Phong cách dựng:
 - Người dẫn: nền tối, đèn bàn vàng, cây xanh, micro; phụ đề trắng góc trái, vạch cam đứng.
 - Nhạc nền điện ảnh nhẹ, tiếng "whoosh" khi chuyển cảnh; 9:16, 4 phút.
 
-## 2. Kịch bản Đà Nẵng: "Khu Nam Đà Nẵng – tâm điểm của chu kỳ mới"
+## 2. Kịch bản Đà Nẵng v2 (anh Hiệp 19/12: không nói dự án; gợi hướng Nam, không khẳng định)
 
-Đối chiếu: Lõi HCM (Q1, Q3...) → **Hải Châu, Thanh Khê**; Khu Tây/Bến Lức → **Khu Nam (Hòa Xuân, Hòa Quý cũ)**; cao tốc/vành đai → **cao tốc nội thị ĐN–Chu Lai, đường nối FTZ 4–6, tuyến ven biển**; KCN → **khu thương mại tự do, KCN Điện Nam – Điện Ngọc**; siêu thị/trường → **Aeon Mall Hòa Xuân, THPT Hòa Xuân**; Solaria Rise → **FourS Tower – Sun Riverpolis**.
+Tên: "Đà Nẵng còn lớn lên về hướng nào?"
+Mạch: lõi Hải Châu – Thanh Khê – Sơn Trà → Bắc vướng biển và núi, Đông là biển, Tây vướng sân bay → chỉ còn phía Nam → Ngũ Hành Sơn, Hòa Xuân, Nam Hòa Xuân, FPT City → các động lực hạ tầng → câu hỏi mở.
+Nguyên tắc lời: dùng "có thể", "liệu", "nhiều người đang đặt câu hỏi"; mọi dự án hạ tầng ghi đúng trạng thái (đang chuẩn bị / phương án / đã có quyết định).
 
 | # | Thời gian | Hình | Chữ trên màn hình | Lời dẫn |
 |---|---|---|---|---|
-| 1 | 0–12s | Bản đồ VN → Đà Nẵng tô đỏ → zoom Hải Châu, Thanh Khê, Sơn Trà (nhãn "quận cũ") | HẢI CHÂU · THANH KHÊ · SƠN TRÀ | Hải Châu, Thanh Khê – lõi trung tâm Đà Nẵng – gần như đã kín đất. Thành phố muốn lớn thêm, chỉ còn một hướng: đi về phía Nam. |
-| 2 | 12–30s | Ranh giới Đà Nẵng mới (sau hợp nhất Quảng Nam) tô vàng; vẽ 2 trục, chấm 3 cực | QUY HOẠCH CHUNG ĐẾN 2050: 3 VÙNG · 3 CỰC · 2 TRỤC · 4 HÀNH LANG | Từ 1/7/2025, Đà Nẵng hợp nhất với Quảng Nam. Quy hoạch chung đến 2050 chia thành phố thành 3 vùng, 3 cực tăng trưởng, 2 trục và 4 hành lang. Vùng nối lõi cũ với Hội An – khu Nam – nằm đúng giữa bản đồ mới. |
-| 3 | 30–40s | Ghim "KHU NAM ĐÀ NẴNG", chữ cam hiện từng dòng | KHU NAM / TRỞ THÀNH TÂM ĐIỂM / CỦA CHU KỲ PHÁT TRIỂN MỚI | (nhạc) |
-| 4 | 40–45s | Cầu Rồng, sông Hàn về đêm | — | — |
-| 5 | 45–75s | Zoom châu Á → Hòa Xuân; vẽ cao tốc nội thị (vàng) theo Lê Văn Hiến, tuyến ven biển (tím), đường nối FTZ 4–6 (xanh) | CAO TỐC NỘI THỊ ĐN – CHU LAI ~90 KM · 80 KM/H; ĐƯỜNG NỐI FTZ 4 – 6: 7,63 KM · 1.164 TỶ | Hạ tầng đang dồn về đây. Cao tốc nội thị Đà Nẵng – Chu Lai dài gần 90 km, tốc độ thiết kế 80 km/h, đi theo đường Lê Văn Hiến – dự án đang trong giai đoạn chuẩn bị. Đường nối khu thương mại tự do số 4 và số 6 dài 7,63 km, vốn 1.164 tỷ đồng. |
-| 6 | 75–85s | Flycam Minh Mạng, Nguyễn Phước Lan, cầu qua sông Cẩm Lệ | — | — |
-| 7 | 85–95s | Người dẫn | Điều kiện đủ để một vùng đất thực sự "sống" | Nhưng đường mới thôi chưa đủ. Điều kiện để một vùng đất thực sự "sống" là có việc làm, có trường học, có chỗ mua sắm. |
-| 8 | 95–110s | Flycam khu công nghiệp Điện Nam – Điện Ngọc, khu thương mại tự do | VIỆC LÀM | Phía Nam là các khu công nghiệp và khu thương mại tự do – nơi tạo ra việc làm, kéo người về ở gần. |
-| 9 | 110–130s | Người dẫn | (phụ đề theo lời) | Trong bối cảnh nội đô chật chội, việc chọn nơi ở có sông, có cây xanh và tiện ích ngay dưới nhà đang trở thành ưu tiên hàng đầu của các gia đình trẻ. |
-| 10 | 130–150s | Phối cảnh Aeon Mall Hòa Xuân; phối cảnh/bản đồ THPT Hòa Xuân | AEON MALL HÒA XUÂN: 1 HẦM · 5 TẦNG · ~127.000 m² SÀN; THPT HÒA XUÂN: 50 LỚP · ~2.250 HỌC SINH | Aeon Mall Hòa Xuân thiết kế 1 hầm, 5 tầng, gần 127.000 m² sàn, lớn khoảng 3,5 lần Aeon Thanh Khê. Ngay cạnh đó, trường THPT Hòa Xuân vừa có quyết định đầu tư: 50 lớp, khoảng 2.250 học sinh. |
-| 11 | 150–165s | Bản đồ tối → ghim logo FourS Tower ở Nguyễn Phước Lan – Minh Mạng, sông Cẩm Lệ vẽ sáng | FOURS TOWER · SUN RIVERPOLIS | Và giữa khu Nam, bên sông, là FourS Tower thuộc Sun Riverpolis. |
-| 12 | 165–195s | Phối cảnh 4 tháp, sảnh, toàn cảnh | 4 THÁP · 20 TẦNG NỔI · 2 HẦM; 2.394 CĂN HỘ (đếm chạy); STUDIO → 3 PHÒNG NGỦ | 4 tháp, mỗi tháp 20 tầng nổi, 2 tầng hầm, tổng 2.394 căn, từ studio đến 3 phòng ngủ. |
-| 13 | 195–215s | Ảnh tiện ích: hồ bơi bốn mùa, gym, yoga, spa, khu trẻ em, phòng khám; căn sân vườn | HỒ BƠI BỐN MÙA · GYM · YOGA · SPA · KHU TRẺ EM · PHÒNG KHÁM; SÂN VƯỜN RIÊNG ĐẾN 69 m² | Tầng 2 dành cho tiện ích: hồ bơi bốn mùa, gym, yoga, spa, khu trẻ em, phòng khám. Một số căn tầng 2, tầng 3 có sân vườn riêng đến 69 m². |
-| 14 | 215–240s | Người dẫn kết | (phụ đề theo lời) | Dòng người dịch chuyển về khu Nam không chỉ vì đường mới mở, mà vì cách người Đà Nẵng chọn nơi an cư đã thay đổi. Những dự án như FourS Tower, dựa trên kết nối giao thông và tiện ích đang hình thành, là một lời giải cho bài toán cân bằng giữa chi phí, thời gian đi lại và chất lượng sống. |
-| 15 | 240–245s | End card | Hoàng Hiệp · Zalo 0904 567 009 · hiephoangmt.com | Muốn xem bản đồ khu Nam chi tiết, nhắn Hiệp. |
+| 1 | 0–10s | Bản đồ VN tối → zoom Đà Nẵng, tô 3 quận lõi | HẢI CHÂU · THANH KHÊ · SƠN TRÀ | Hải Châu, Thanh Khê, Sơn Trà – trái tim của Đà Nẵng. Nhưng trái tim ấy đang ngày càng chật. |
+| 2 | 10–18s | Mũi tên lên phía Bắc: vịnh Đà Nẵng, núi Hải Vân sáng lên | PHÍA BẮC: BIỂN & NÚI | Phía Bắc là vịnh biển và dãy Hải Vân. |
+| 3 | 18–24s | Mũi tên sang Đông: biển, bán đảo Sơn Trà | PHÍA ĐÔNG: BIỂN | Phía Đông là biển. |
+| 4 | 24–32s | Mũi tên sang Tây: sân bay Đà Nẵng tô đỏ ngay sát lõi | PHÍA TÂY: SÂN BAY | Phía Tây, sân bay nằm ngay sát trung tâm, chặn đường mở rộng. |
+| 5 | 32–42s | 3 mũi tên mờ đi, mũi tên Nam sáng lên, chữ cam hiện từng dòng | CHỈ CÒN / MỘT HƯỚNG / PHÍA NAM | Vậy nếu thành phố còn lớn lên… thì chỉ còn một hướng. |
+| 6 | 42–48s | Cầu Rồng, sông Hàn đêm | — | (nhạc) |
+| 7 | 48–70s | Bản đồ phía Nam: lần lượt tô Ngũ Hành Sơn, Hòa Xuân, Nam Hòa Xuân, FPT City | NGŨ HÀNH SƠN · HÒA XUÂN · NAM HÒA XUÂN · FPT CITY | Ngũ Hành Sơn, Hòa Xuân, Nam Hòa Xuân, FPT City… Những cái tên này đang xuất hiện ngày càng nhiều trong các quy hoạch và dự án hạ tầng. |
+| 8 | 70–85s | Ranh giới Đà Nẵng mới sau hợp nhất, vùng Nam nằm giữa lõi cũ và Hội An | ĐÀ NẴNG MỚI (từ 1/7/2025); QUY HOẠCH 2050: 3 VÙNG · 3 CỰC · 2 TRỤC · 4 HÀNH LANG | Từ khi Đà Nẵng hợp nhất với Quảng Nam, vùng phía Nam không còn là "rìa thành phố" nữa, mà nằm giữa lõi cũ và Hội An. |
+| 9 | 85–110s | Vẽ tuyến phát sáng: ven biển (tím) Sơn Trà → Hội An; cao tốc nội thị (vàng) theo Lê Văn Hiến | VEN BIỂN ĐN – HỘI AN: >28 KM · ≥6 LÀN (phương án); CAO TỐC NỘI THỊ ĐN – CHU LAI: ~90 KM · 80 KM/H (đang chuẩn bị) | Tuyến ven biển Đà Nẵng – Hội An dài hơn 28 km đang có phương án mở rộng lên ít nhất 6 làn xe. Cao tốc nội thị Đà Nẵng – Chu Lai gần 90 km, đi theo đường Lê Văn Hiến, đang trong giai đoạn chuẩn bị. |
+| 10 | 110–125s | Tô các vị trí khu thương mại tự do; vẽ đường nối FTZ 4 – 6 | KHU THƯƠNG MẠI TỰ DO ~1.881 HA; ĐƯỜNG NỐI FTZ 4 – 6: 7,63 KM · 1.164 TỶ | Khu thương mại tự do khoảng 1.881 ha đang được nghiên cứu mở rộng về phía Nam. Đường nối khu số 4 và số 6 dài 7,63 km, vốn 1.164 tỷ đồng. |
+| 11 | 125–140s | Người dẫn | Điều kiện để một vùng đất thực sự "sống" | Nhưng đường thôi chưa đủ. Một vùng đất chỉ thực sự "sống" khi có việc làm, trường học và chỗ mua sắm. |
+| 12 | 140–165s | Ghim Aeon Mall Hòa Xuân, THPT Hòa Xuân, bãi tắm Sơn Thủy | AEON MALL HÒA XUÂN: 1 HẦM · 5 TẦNG · ~127.000 m²; THPT HÒA XUÂN: 50 LỚP · ~2.250 HỌC SINH; CÔNG VIÊN BÃI TẮM SƠN THỦY: KHỞI CÔNG 12/12/2026 | Aeon Mall Hòa Xuân thiết kế gần 127.000 m² sàn. Trường THPT Hòa Xuân vừa có quyết định đầu tư, 50 lớp. Bãi tắm Sơn Thủy ở Ngũ Hành Sơn vừa khởi công cải tạo thành công viên thể thao biển. |
+| 13 | 165–185s | Flycam Hòa Xuân, sông Cẩm Lệ, Ngũ Hành Sơn | — | Trường, chợ, công viên, đường lớn… từng mảnh ghép đang lần lượt xuất hiện ở phía Nam. |
+| 14 | 185–215s | Người dẫn | (phụ đề theo lời) | Lịch sử của nhiều thành phố cho thấy: khi lõi trung tâm đã chật, dòng người sẽ tìm về nơi còn đất, có hạ tầng và có chất lượng sống. Ở Đà Nẵng, nơi đó có thể là phía Nam. |
+| 15 | 215–235s | Bản đồ toàn cảnh, mũi tên Nam phát sáng, chữ cam | PHÍA NAM / CÓ PHẢI LÀ / CHƯƠNG TIẾP THEO CỦA ĐÀ NẴNG? | Liệu phía Nam có phải chương tiếp theo của Đà Nẵng? Anh chị nghĩ sao, để lại bình luận cho Hiệp biết. |
+| 16 | 235–240s | End card | Hoàng Hiệp · Zalo 0904 567 009 · hiephoangmt.com | — |
 
-Dòng chú thích nhỏ cuối video: "Thông tin tham khảo từ quy hoạch, báo chí và tài liệu chủ đầu tư; cao tốc nội thị đang chuẩn bị đầu tư."
+Chú thích nhỏ cuối video: "Thông tin tổng hợp từ quy hoạch và báo chí; một số dự án đang ở giai đoạn phương án/chuẩn bị đầu tư."
 
-## 3. Nguồn số liệu (đã có bài trên hiephoangmt.com)
-- Quy hoạch chung 2050, QĐ 2016/QĐ-TTg: 3 vùng, 3 cực, 2 trục, 4 hành lang.
-- Cao tốc nội thị ĐN – Chu Lai: Thanh Niên, Tiền Phong, PLO, Tuổi Trẻ (3–5/2026).
-- Đường nối FTZ 4–6: video tin hạ tầng 17/12/2026.
-- Aeon Mall Hòa Xuân: The Leader, CafeLand, Đại biểu Nhân dân.
-- THPT Hòa Xuân: quyết định ngày 14/12/2026 (190,74 tỷ, 50 lớp, ~2.250 học sinh).
-- FourS Tower: VnExpress, Tuổi Trẻ; 2.394 căn theo VB 17239/SXD-QLN; sân vườn theo mặt bằng tầng 2–3 Tòa F2.
+## 3. Cách dựng giống mẫu
 
-Không dùng: "đại lý chính thức", hứa lợi nhuận, giá chưa công bố, mã căn, chữ "Tati", hotline chủ đầu tư.
+1. Bản đồ zoom vệ tinh: Google Earth Studio (miễn phí, earth.google.com/studio). Tạo camera từ độ cao lớn xuống Đà Nẵng, xuất chuỗi ảnh 1080×1920. Trong phần mềm dựng chỉnh tối 30–40%, giảm bão hòa.
+2. Tô vùng: vẽ ranh giới bằng Pen tool (After Effects) hoặc Mask (CapCut PC), tô màu 40% trong suốt, viền sáng 3–4 px. Màu: lõi đỏ, vùng phía Nam vàng cam.
+3. Tuyến đường phát sáng: AE dùng Shape + Trim Paths (vẽ dần 1–2 giây) + Glow; CapCut dùng ảnh tuyến PNG + Mask tuyến tính chạy keyframe. Màu: ven biển tím, cao tốc vàng, FTZ xanh ngọc.
+4. Mũi tên 4 hướng (cảnh 2–5): mũi tên đỏ có dấu X cho Bắc, Đông, Tây; mũi tên Nam xanh/cam phát sáng.
+5. Nhãn địa danh: khung trắng, chữ đen in hoa, mũi nhọn chỉ vào vị trí (như mẫu).
+6. Chữ to: font Montserrat ExtraBold hoặc SVN-Gilroy Black, in hoa, màu cam #F7941D, dòng phụ trắng; hiệu ứng hiện từng dòng + whoosh. Số liệu đếm chạy (Counter).
+7. Người dẫn: nền tối, 1 đèn bàn vàng phía sau, chậu cây; quay ngang ngực, máy dọc 9:16; phụ đề trắng góc trái, vạch cam đứng bên trái.
+8. Nhạc: nhạc nền điện ảnh nhẹ, âm lượng thấp dưới giọng; whoosh ở mỗi lần chuyển cảnh.
+9. Thời lượng 3,5–4 phút; bản ngắn 60–90 giây cho TikTok/Shorts: cảnh 1–5, 9, 12, 15.
