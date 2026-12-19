@@ -69,3 +69,130 @@ Chú thích nhỏ cuối video: "Thông tin tổng hợp từ quy hoạch và b�
 7. Người dẫn: nền tối, 1 đèn bàn vàng phía sau, chậu cây; quay ngang ngực, máy dọc 9:16; phụ đề trắng góc trái, vạch cam đứng bên trái.
 8. Nhạc: nhạc nền điện ảnh nhẹ, âm lượng thấp dưới giọng; whoosh ở mỗi lần chuyển cảnh.
 9. Thời lượng 3,5–4 phút; bản ngắn 60–90 giây cho TikTok/Shorts: cảnh 1–5, 9, 12, 15.
+
+## 4. Kịch bản voice (giọng đọc liền mạch theo mẫu @nqs.kinhte)
+
+Mỗi dòng = 1 dòng phụ đề. [ ] = hình.
+
+[Mở – bản đồ VN zoom vào Đà Nẵng]
+Đà Nẵng
+Thành phố đáng sống bậc nhất Việt Nam
+Đang đứng trước một bài toán không hề dễ:
+Lớn lên bằng cách nào?
+
+[Tô Hải Châu, Thanh Khê, Sơn Trà]
+Hải Châu, Thanh Khê, Sơn Trà
+Ba quận lõi đã gánh gần như toàn bộ
+Hành chính, thương mại và dịch vụ của thành phố suốt hơn hai thập kỷ
+Quỹ đất trung tâm gần như đã cạn
+
+[Mũi tên Bắc ✗]
+Nhìn lên phía Bắc
+Là vịnh Đà Nẵng và dãy Hải Vân
+[Mũi tên Đông ✗]
+Phía Đông
+Là biển
+[Mũi tên Tây ✗ – sân bay]
+Phía Tây
+Sân bay quốc tế nằm ngay sát lõi đô thị
+Chặn lại đường mở rộng
+
+[Mũi tên Nam sáng – chữ cam]
+Khi ba hướng đã khép lại
+Câu trả lời
+Có lẽ chỉ còn một
+
+[Cầu Rồng đêm – nhạc]
+
+[Tô Ngũ Hành Sơn → Hòa Xuân → Nam Hòa Xuân → FPT City]
+Ngũ Hành Sơn
+Hòa Xuân
+Nam Hòa Xuân
+FPT City
+Những vùng đất từng bị xem là "ven đô"
+Đang dần xuất hiện dày đặc hơn
+Trên các bản quy hoạch và danh mục dự án hạ tầng
+
+[Ranh giới Đà Nẵng mới]
+Từ ngày 1/7/2025
+Đà Nẵng hợp nhất với Quảng Nam
+Và bản đồ thành phố thay đổi hoàn toàn
+Phía Nam không còn là điểm cuối của đô thị
+Mà trở thành vùng bản lề
+Nối lõi trung tâm cũ với Hội An
+
+[Quy hoạch 2050]
+Quy hoạch chung đến năm 2050
+Định hình 3 vùng, 3 cực tăng trưởng
+2 trục và 4 hành lang phát triển
+Một không gian đô thị
+Lớn hơn rất nhiều so với trước đây
+
+[Vẽ tuyến ven biển – tím]
+Trên trục ven biển
+Tuyến Đà Nẵng – Hội An dài hơn 28 km
+Đang có phương án mở rộng lên tối thiểu 6 làn xe
+[Vẽ cao tốc nội thị – vàng]
+Song song phía trong
+Cao tốc nội thị Đà Nẵng – Chu Lai gần 90 km
+Đi theo đường Lê Văn Hiến
+Đang trong giai đoạn chuẩn bị đầu tư
+
+[Tô khu thương mại tự do – đường nối FTZ 4–6]
+Cùng lúc đó
+Khu thương mại tự do Đà Nẵng
+Với quy mô khoảng 1.881 ha
+Đang được nghiên cứu mở rộng về phía Nam
+Tuyến đường nối khu số 4 và khu số 6
+Dài 7,63 km, vốn 1.164 tỷ đồng
+Mở ra hành lang mới cho sản xuất, logistics và dịch vụ
+
+[Người dẫn]
+Nhưng hạ tầng giao thông mới chỉ là điều kiện cần
+Điều kiện đủ để một vùng đất thực sự "sống"
+Là việc làm, trường học
+Và những tiện ích phục vụ đời sống hằng ngày
+
+[Ghim Aeon Mall Hòa Xuân]
+Tại Hòa Xuân
+Aeon Mall được thiết kế 1 tầng hầm, 5 tầng nổi
+Tổng diện tích sàn gần 127.000 m²
+[Ghim THPT Hòa Xuân]
+Trường THPT Hòa Xuân vừa có quyết định đầu tư
+Quy mô 50 lớp học
+[Ghim bãi tắm Sơn Thủy]
+Ở Ngũ Hành Sơn
+Bãi tắm Sơn Thủy vừa khởi công
+Cải tạo thành công viên thể thao biển
+
+[Flycam Hòa Xuân – sông Cẩm Lệ]
+Tất cả những mảnh ghép này
+Đang lặng lẽ đánh thức phía Nam Đà Nẵng
+Từ một vùng đất thưa dân
+Thành một không gian sống có đủ đường, có trường, có chợ
+Và có cả biển, sông, núi
+
+[Người dẫn]
+Theo quy luật phát triển của các đô thị lớn
+Khi lõi trung tâm đã chật
+Dòng người sẽ tìm về nơi còn quỹ đất
+Có hạ tầng kết nối
+Và có chất lượng sống tốt hơn
+Bất động sản thường bước vào nhịp tăng mạnh nhất
+Từ lúc hạ tầng bắt đầu hình thành
+Cho đến khi khu vực có mặt bằng giá mới
+
+[Người dẫn – kết]
+Sự dịch chuyển của Đà Nẵng
+Không chỉ đến từ những con đường mới
+Mà còn từ cách người dân lựa chọn nơi an cư
+Giữa bài toán chi phí, thời gian đi lại
+Và giá trị sống thực sự
+
+[Bản đồ toàn cảnh – mũi tên Nam – chữ cam]
+Liệu phía Nam
+Có phải là chương tiếp theo của Đà Nẵng?
+Anh chị nghĩ sao
+Để lại bình luận cho Hiệp biết nhé
+
+[End card – Hoàng Hiệp · Zalo 0904 567 009]
