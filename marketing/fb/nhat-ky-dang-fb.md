@@ -545,3 +545,4 @@
 | 19/12/2026 | Casamia | 19:30 | Hỏi đáp 5 câu trước khi đặt cọc (CSBH 9/9/2026) – thẻ casamia-hoi-dap-1912-x + 3 ảnh (phòng khách nội thất, bếp đảo gỗ, đạp xe quảng trường) (475327345) | /du-an/casamia-balanca-hoi-an/ |
 | 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Hỏi đáp Casamia (475327380) | /du-an/casamia-balanca-hoi-an/ |
 | 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Hỏi đáp Casamia – bộ 3 ảnh (475327414) | – |
+| 19/12/2026 | Hoàng Hiệp | 08:50 (thay khung 11:00 – anh Hiệp 19/12: "Bài trường lên page hoang hiep luôn") | VIDEO Trường học Hòa Xuân (dùng lại video + bìa đã đăng Sun 18/12) – hook: "Hòa Xuân sắp có thêm 2 trường hoàn toàn mới, trường thứ hai rộng gần 2,5 lần trường thứ nhất." (475382664). Lượt 10:32 hôm nay KHÔNG đăng bài 11:00; hôm nay HH chỉ còn bài 17:00 | /truong-thpt-hoa-xuan/ |
