@@ -8,7 +8,7 @@ const path = require('path');
 const REPO = 'hiephoangmt-debug/hoang-hiep-crm';
 const ROOT = path.join(__dirname, '..', '..');
 const IMGW = path.join(ROOT, 'livechat/public/img-w');
-const CDN_REF = process.env.CDN_REF || '3cb8ab36d29cdde3b3fa0bfe2ed3dd4125a7a2b2'; // commit chứa public/img-w (kể cả bản -480/-720)
+const CDN_REF = process.env.CDN_REF || '51f214914c493af80d969664dfa2cdceccb5cdfb'; // commit chứa public/img-w (kể cả bản -480/-720)
 const CDN = `https://cdn.jsdelivr.net/gh/${REPO}@${CDN_REF}/livechat/public/img-w/`;
 const esc = s => s.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&');
 
