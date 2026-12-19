@@ -29,6 +29,7 @@ for i,(who,_,txt) in enumerate(L):
         try: r=json.load(urllib.request.urlopen(req,timeout=120))
         except urllib.error.HTTPError as e:
             if e.code not in (429,500,503): raise
+            if e.code==429 and 'PerDay' in e.read().decode(errors='ignore'): print('HẾT LƯỢT NGÀY',MODEL,flush=True);sys.exit(3)
             print('  bận, đợi 35s',flush=True);time.sleep(35);continue
         try: pcm=base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data']);break
         except (KeyError,IndexError): print('  không có tiếng, thử lại',flush=True);time.sleep(5)
