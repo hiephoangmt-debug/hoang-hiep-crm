@@ -546,3 +546,4 @@
 | 19/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Hỏi đáp Casamia (475327380) | /du-an/casamia-balanca-hoi-an/ |
 | 19/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Hỏi đáp Casamia – bộ 3 ảnh (475327414) | – |
 | 19/12/2026 | Hoàng Hiệp | 08:50 (thay khung 11:00 – anh Hiệp 19/12: "Bài trường lên page hoang hiep luôn") | VIDEO Trường học Hòa Xuân (dùng lại video + bìa đã đăng Sun 18/12) – hook: "Hòa Xuân sắp có thêm 2 trường hoàn toàn mới, trường thứ hai rộng gần 2,5 lần trường thứ nhất." (475382664). Lượt 10:32 hôm nay KHÔNG đăng bài 11:00; hôm nay HH chỉ còn bài 17:00 | /truong-thpt-hoa-xuan/ |
+| 19/12/2026 | Hoàng Hiệp | 17:00 | Tin mới: Du lịch Đà Nẵng 2026 – 19,8 triệu lượt khách, mục tiêu 2027 21,5 triệu (Báo Đà Nẵng 18/12, đã đối chiếu) – hook: "Năm 2026, Đà Nẵng đón khoảng 19,8 triệu lượt khách lưu trú, tăng 24% so với năm 2025." – thẻ bia-bai -fb, không link (475663819) | /du-lich-da-nang-2026-19-8-trieu-luot-khach/ |
