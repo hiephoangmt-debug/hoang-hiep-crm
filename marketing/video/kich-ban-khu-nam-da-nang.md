@@ -74,11 +74,42 @@ Chú thích nhỏ cuối video: "Thông tin tổng hợp từ quy hoạch và b�
 
 Mỗi dòng = 1 dòng phụ đề. [ ] = hình.
 
-[Mở – bản đồ VN zoom vào Đà Nẵng]
-Đà Nẵng
-Thành phố đáng sống bậc nhất Việt Nam
-Đang đứng trước một bài toán không hề dễ:
-Lớn lên bằng cách nào?
+[Mở – bản đồ VN tối, Hà Nội và TP.HCM sáng lên]
+Mọi đô thị lớn
+Rồi sẽ đến lúc phải trả lời một câu hỏi:
+Khi trung tâm đã chật
+Thành phố sẽ lớn lên về hướng nào?
+
+[Zoom Hà Nội – tô Hoàn Kiếm, Ba Đình đỏ]
+Ở Hà Nội
+Khi Hoàn Kiếm, Ba Đình không còn chỗ để mở rộng
+[Vẽ Đại lộ Thăng Long, Vành đai 3 – tô Cầu Giấy, Mỹ Đình vàng]
+Thành phố đã chọn hướng Tây
+Đại lộ Thăng Long, Vành đai 3 lần lượt được mở
+Và Mỹ Đình, Cầu Giấy
+Từ những cánh đồng ven đô
+Trở thành trung tâm mới của thủ đô
+
+[Zoom TP.HCM – tô Quận 1 đỏ]
+Ở TP.HCM
+Quận 1 bị bao quanh bởi sông Sài Gòn
+[Vẽ hầm Thủ Thiêm, Nguyễn Văn Linh – tô Thủ Thiêm, Phú Mỹ Hưng vàng]
+Thành phố đã vượt sông sang phía Đông
+Và đi về phía Nam
+Thủ Thiêm, Phú Mỹ Hưng
+Từ vùng đất trũng, đầm lầy
+Trở thành những khu đô thị đáng sống bậc nhất
+
+[Chữ cam]
+Hai thành phố, hai hướng đi
+Nhưng chung một quy luật:
+Hạ tầng đi trước
+Dòng người theo sau
+
+[Zoom vào Đà Nẵng]
+Và bây giờ
+Đến lượt Đà Nẵng
+Đứng trước câu hỏi ấy
 
 [Tô Hải Châu, Thanh Khê, Sơn Trà]
 Hải Châu, Thanh Khê, Sơn Trà
