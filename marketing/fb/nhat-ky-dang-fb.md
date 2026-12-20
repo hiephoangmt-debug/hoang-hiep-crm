@@ -562,3 +562,4 @@
 | 20/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:40 | Video Đà Nẵng lớn lên về hướng nào (476671462) | – |
 | 20/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:45 | Video Đà Nẵng lớn lên về hướng nào (476670815) | – |
 | 20/12/2026 | YouTube Shorts | 13:50 | Hà Nội đi Tây, TP.HCM đi Đông – Nam: Đà Nẵng sẽ lớn lên về hướng nào? (476671481) | – |
+| 20/12/2026 | Sun | 16:45 video Spana – "Đầu cầu Hòa Xuân 730 ngày nữa sẽ ra sao? 1.378 tỷ đổ vào nút giao" (anh Hiệp: bỏ chữ "chân cầu", dùng "đầu cầu"); bìa marketing/video-bia/spana-cau-hoa-xuan-2012-v2.jpg | FB 476791040 · TikTok 16:50 476791062 · Threads 16:55 476791091 · YouTube 17:05 476791129 |
