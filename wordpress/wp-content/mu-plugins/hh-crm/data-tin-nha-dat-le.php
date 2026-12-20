@@ -626,6 +626,9 @@ function hh_single_listing_dataset() {
 			'hh_address'     => 'Premier Village Đà Nẵng, đường Võ Nguyên Giáp, Mỹ An, Ngũ Hành Sơn, Đà Nẵng',
 			'hh_map_address' => 'Premier Village Danang Resort, Võ Nguyên Giáp, Ngũ Hành Sơn, Đà Nẵng',
 			'hh_bedrooms'    => 7,
+			'rank_math_title'       => 'Cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng',
+			'rank_math_description' => 'Cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng sát biển Mỹ Khê: hồ bơi 30 m, bãi cỏ 120 m, cho đoàn 14 – 20 khách. Nhắn Zalo để giữ lịch.',
+			'rank_math_focus_keyword' => 'villa 7 phòng ngủ Premier Village',
 			'hh_legal'       => '',
 			'hh_featured'    => '1',
 			'hh_features'    => "7 phòng ngủ: 5 phòng giường đôi, 2 phòng 2 giường đơn\nHồ bơi 30 m, tầm nhìn trực diện biển\nBãi cỏ rộng 120 m tổ chức tiệc cưới, đính hôn, gala, sinh nhật\nPhù hợp đoàn 14 – 20 khách\nMiễn phí xe điện (buggy), nước uống và cà phê hằng ngày\nDọn dẹp vệ sinh hằng ngày",
@@ -644,6 +647,7 @@ function hh_single_listing_dataset() {
 <li>Miễn phí nước uống và cà phê hằng ngày.</li>
 <li>Dọn dẹp vệ sinh hằng ngày.</li>
 </ul>
+<p>Muốn tìm hiểu khu biệt thự này để mua, xem bài <a href="/mua-biet-thu-premier-village-my-khe/">mua biệt thự Premier Village Đà Nẵng</a>. Đi nhóm nhỏ hơn có thể xem <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">thuê căn hộ biển Mỹ Khê theo dự án</a> hoặc các <a href="/cho-thue/biet-thu/">biệt thự cho thuê</a> khác.</p>
 <h2>Đặt lịch</h2>
 <p>Giá thuê theo đêm, thay đổi theo mùa, ngày lễ và số đêm ở. Anh chị gửi ngày đến, số đêm và số khách để Hiệp báo giá và giữ lịch.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) hoặc WhatsApp <strong>+84 904 567 009</strong>.</p>',
