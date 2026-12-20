@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-15T04:15:10+00:00",
+    "updated": "2026-12-20T05:49:25+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -859,7 +859,7 @@
             "title": "Sun Saphia Residence mùa pháo hoa DIFF: 2,7 triệu lượt khách năm 2026 nói gì về cho thuê căn hộ ven biển",
             "publish": "2026-11-17 18:30",
             "file": "bai/cho-thue-mua-phao-hoa-diff-sun-saphia.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "sun-saphia-residence-mua-phao-hoa-diff-cho-thue"
             ]
@@ -1485,7 +1485,8 @@
             "slug": "khach-an-do-thue-sun-saphia-residence",
             "title": "Khách Ấn Độ thuê Sun Saphia Residence: thị trường tăng 45,6%, ở 5 – 7 ngày, cần bếp và căn rộng",
             "publish": "2026-11-28 18:00",
-            "file": "bai/khach-an-do-thue-sun-saphia-residence.txt"
+            "file": "bai/khach-an-do-thue-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "sun-saphia-residence-phuong-ngu-hanh-son",
@@ -1587,7 +1588,8 @@
             "slug": "vui-choi-buoi-toi-gan-sun-saphia-residence",
             "title": "Vui chơi buổi tối gần Sun Saphia Residence: cầu Rồng phun lửa 21h cuối tuần, chợ đêm, phố An Thượng và hải sản ven biển",
             "publish": "2026-11-30 18:30",
-            "file": "bai/vui-choi-buoi-toi-gan-sun-saphia-residence.txt"
+            "file": "bai/vui-choi-buoi-toi-gan-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "sun-saphia-residence-lonely-planet-2027",
@@ -1631,7 +1633,8 @@
             "slug": "khach-han-quoc-thue-sun-saphia-residence",
             "title": "Khách Hàn Quốc thuê Sun Saphia Residence: thị trường khách quốc tế số 1 của Đà Nẵng và cách chủ căn đón đúng nhu cầu",
             "publish": "2026-12-03 11:30",
-            "file": "bai/khach-han-quoc-thue-sun-saphia-residence.txt"
+            "file": "bai/khach-han-quoc-thue-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "luot-song-gan-sun-saphia-residence",
@@ -2075,13 +2078,15 @@
             "slug": "khach-nga-va-sun-saphia-residence",
             "title": "Khách Nga và Sun Saphia Residence: 1,37 triệu lượt đến Việt Nam, tăng 131% và cơ hội cho căn hộ ven biển Đà Nẵng",
             "publish": "2026-12-14 16:30",
-            "file": "bai/khach-nga-va-sun-saphia-residence.txt"
+            "file": "bai/khach-nga-va-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "duong-bay-bangkok-va-sun-saphia-residence",
             "title": "Đường bay Bangkok và Sun Saphia Residence: Thai Airways bay thẳng 2 chuyến/ngày, thêm Singapore, Osaka, Jakarta",
             "publish": "2026-12-14 18:30",
-            "file": "bai/duong-bay-bangkok-va-sun-saphia-residence.txt"
+            "file": "bai/duong-bay-bangkok-va-sun-saphia-residence.txt",
+            "rev": 2
         },
         {
             "slug": "sun-saphia-residence-di-nui-than-tai",
@@ -2168,19 +2173,19 @@
         {
             "slug": "cau-rong-phun-lua-gan-sun-saphia-residence",
             "title": "Cầu Rồng phun lửa gần Sun Saphia Residence: lịch 21h cuối tuần, 15 phút lửa và nước, đêm giao thừa 0h 1/1/2027",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-20 12:30",
             "file": "bai/cau-rong-phun-lua-gan-sun-saphia-residence.txt"
         },
         {
             "slug": "khach-trung-quoc-va-sun-saphia-residence",
             "title": "Khách Trung Quốc và Sun Saphia Residence: gần 1 triệu lượt đến Đà Nẵng 11 tháng 2026, tăng 86%",
-            "publish": "2099-01-01 02:00",
+            "publish": "2026-12-20 12:45",
             "file": "bai/khach-trung-quoc-va-sun-saphia-residence.txt"
         },
         {
             "slug": "khach-nhat-thue-sun-saphia-residence",
             "title": "Khách Nhật thuê Sun Saphia Residence: Vietjet mở đường bay Đà Nẵng – Osaka từ 20/12, 4 chuyến khứ hồi mỗi tuần",
-            "publish": "2099-01-01 06:00",
+            "publish": "2026-12-20 12:15",
             "file": "bai/khach-nhat-thue-sun-saphia-residence.txt"
         },
         {

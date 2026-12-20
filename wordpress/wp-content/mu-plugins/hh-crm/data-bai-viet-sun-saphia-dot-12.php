@@ -339,6 +339,7 @@ HTML
 	/* ---------------- 28/11 18:00 – Khách Ấn Độ ---------------- */
 	$posts[] = array(
 		'slug'     => 'khach-an-do-thue-sun-saphia-residence',
+		'rev'      => 2, // 20/12: thêm link về bài mới.
 		'title'    => 'Khách Ấn Độ thuê Sun Saphia Residence: thị trường tăng 45,6%, ở 5 – 7 ngày, cần bếp và căn rộng',
 		'excerpt'  => 'Khách Ấn Độ đến Việt Nam tăng 45,6% trong 6 tháng đầu 2026, thường ở 5 – 7 ngày, đi theo gia đình, đám cưới, hội nghị và cần bữa chay. Bài phân tích khách Ấn Độ thuê Sun Saphia Residence: loại căn phù hợp, cách chuẩn bị căn và điều cần thận trọng.',
 		'keyword'  => 'khách Ấn Độ thuê Sun Saphia Residence',
@@ -392,6 +393,7 @@ HTML
 </ol>
 <h2>Khách Ấn Độ thuê Sun Saphia Residence và văn hóa Chăm</h2>
 <p>Một điểm ít người để ý: Chính phủ Ấn Độ tài trợ trùng tu nhiều nhóm tháp ở Thánh địa Mỹ Sơn. <a href="https://thanhnien.vn/cap-cuu-vung-thap-cua-nhung-bao-vat-quoc-gia-o-thanh-dia-my-son-185260615215527437.htm">Thanh Niên</a> (6/2026) cho biết dự án ở nhóm E-F do Ấn Độ tài trợ khoảng 115 tỷ đồng. Với khách Ấn Độ thuê Sun Saphia Residence, một ngày đi Mỹ Sơn hoặc Bảo tàng Điêu khắc Chăm là gợi ý có ý nghĩa, ăn khớp với cảm hứng Chăm Pa trong kiến trúc tòa tháp.</p>
+<p>Với thị trường Nhật Bản, xem thêm bài <a href="/khach-nhat-thue-sun-saphia-residence/">khách Nhật thuê Sun Saphia Residence</a> về đường bay Đà Nẵng – Osaka.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Khách Ấn Độ thuê Sun Saphia Residence là nhóm tiềm năng nhưng chưa thể thay khách Hàn Quốc làm trụ cột. Hiệp thấy căn 2PN góc và 1PN+ hưởng lợi nhiều nhất từ nhóm này vì khách đi đông, ở 5 – 7 ngày và cần bếp – ngược với studio vốn dựa vào khách cặp đôi ở ngắn. Dự án bàn giao dự kiến 11/2028, nên số liệu thị trường cần cập nhật lại trước khi lập kế hoạch cho thuê. Xem thêm {$review}.</p>
 <p>Cần phân tích loại căn theo nhóm khách quốc tế tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>

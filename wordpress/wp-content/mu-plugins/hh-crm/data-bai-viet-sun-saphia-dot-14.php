@@ -18,6 +18,7 @@ function hh_posts_sun_saphia_dot_14( $posts ) {
 	/* ---------------- 03/12 11:30 – Khách Hàn Quốc thuê ---------------- */
 	$posts[] = array(
 		'slug'     => 'khach-han-quoc-thue-sun-saphia-residence',
+		'rev'      => 2, // 20/12: thêm link về bài mới.
 		'title'    => 'Khách Hàn Quốc thuê Sun Saphia Residence: thị trường khách quốc tế số 1 của Đà Nẵng và cách chủ căn đón đúng nhu cầu',
 		'excerpt'  => 'Hàn Quốc vẫn là thị trường khách quốc tế lớn nhất của Đà Nẵng với hơn 950.000 lượt trong 5 tháng đầu 2026. Khách Hàn Quốc thuê Sun Saphia Residence cần gì, chủ căn nên chuẩn bị ra sao và rủi ro nào cần tính.',
 		'keyword'  => 'khách Hàn Quốc thuê Sun Saphia Residence',
@@ -59,6 +60,7 @@ function hh_posts_sun_saphia_dot_14( $posts ) {
 <h2>Chuẩn bị căn từ khi chọn mua</h2>
 <p>Nếu xác định đón khách Hàn Quốc thuê Sun Saphia Residence, nên chọn căn có góc nhìn biển, tầng trung trở lên và gần thang máy vừa phải. Nội thất nên tối giản, tông sáng, có máy giặt sấy và bếp từ. Chi phí vận hành, phí quản lý và công suất phòng nên được tính thận trọng – bài <a href="/dau-tu-sun-saphia-residence-cho-thue-dong-tien/">đầu tư Sun Saphia Residence cho thuê</a> có bảng tính dòng tiền để tham khảo.</p>
 <p>Một điểm nhỏ nhưng hiệu quả: đặt sẵn bộ ổ cắm đa năng, nồi cơm điện và vài gia vị cơ bản. Khách Hàn đi theo gia đình thường tự nấu bữa sáng, nên căn có bếp dùng được thật sẽ được đánh giá cao hơn căn chỉ có bếp trang trí.</p>
+<p>Nhóm khách lớn thứ hai sau Hàn Quốc là khách Trung Quốc, xem thêm bài <a href="/khach-trung-quoc-va-sun-saphia-residence/">khách Trung Quốc và Sun Saphia Residence</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Khách Hàn Quốc thuê Sun Saphia Residence là nguồn khách đáng tính, nhưng Hiệp khuyên không xây kế hoạch tài chính dựa trên một thị trường duy nhất. Căn tốt là căn cho thuê được cho nhiều nhóm khách: khách Hàn ngắn ngày, gia đình nội địa dịp lễ và người thuê dài hạn mùa thấp điểm. Hãy chọn căn và nội thất theo hướng linh hoạt đó.</p>
 <p>Cần tư vấn chọn căn cho thuê tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>

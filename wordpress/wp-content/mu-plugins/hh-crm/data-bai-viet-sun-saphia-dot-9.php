@@ -258,7 +258,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'cho-thue-mua-phao-hoa-diff-sun-saphia',
 		'old_slug' => array( 'sun-saphia-residence-mua-phao-hoa-diff-cho-thue' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
 		'title'    => 'Sun Saphia Residence mùa pháo hoa DIFF: 2,7 triệu lượt khách năm 2026 nói gì về cho thuê căn hộ ven biển',
 		'excerpt'  => 'Lễ hội pháo hoa quốc tế Đà Nẵng DIFF 2026 (30/5 – 11/7) đón khoảng 2,7 triệu lượt khách lưu trú, khách sạn trung tâm và ven biển gần kín phòng. Mùa pháo hoa có ý nghĩa gì với chủ căn hộ cho thuê ở Sun Saphia Residence.',
 		'keyword'  => 'cho thuê mùa pháo hoa DIFF',
@@ -307,6 +307,7 @@ HTML
 <h2>Đặt mùa DIFF vào bức tranh cả năm</h2>
 <p>Cho thuê mùa pháo hoa DIFF chỉ là một đoạn trong năm. Theo số liệu UBND thành phố công bố, 9 tháng năm 2026 Đà Nẵng đón khoảng 15,86 triệu lượt khách lưu trú, tăng 26,4% so với cùng kỳ (<a href="https://www.vietnamplus.vn/da-nang-don-gan-16-trieu-luot-khach-luu-tru-trong-9-thang-nam-2026-post1140183.vnp">VietnamPlus</a>). Nghĩa là nhu cầu lưu trú không chỉ dồn vào 6 tuần lễ hội. Một căn hộ cho thuê tốt cần kế hoạch cho cả mùa thấp điểm (tháng 9 – 12), không chỉ trông vào cho thuê mùa pháo hoa DIFF: giảm giá hợp lý, nhận khách thuê theo tuần, theo tháng.</p>
 <p>Lưu ý: Sun Saphia Residence dự kiến bàn giao 11/2028, nên mùa DIFF đầu tiên mà căn hộ có thể cho thuê sớm nhất là mùa hè 2029, nếu lễ hội tiếp tục được tổ chức.</p>
+<p>Ngoài mùa pháo hoa, lịch <a href="/cau-rong-phun-lua-gan-sun-saphia-residence/">cầu Rồng phun lửa gần Sun Saphia Residence</a> mỗi tối cuối tuần cũng là điểm hẹn khách thuê hay hỏi.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>DIFF 2026 cho thấy sức chứa lưu trú của Đà Nẵng vẫn căng vào mùa hè, và cho thuê mùa pháo hoa DIFF vẫn là đỉnh doanh thu trong năm, nhất là quanh trung tâm và Võ Nguyên Giáp. Căn hộ ven biển có quản lý chuyên nghiệp là lựa chọn thay thế hợp lý cho khách đặt muộn. Phí nền tảng đặt phòng nên tính trước – xem bài <a href="/phi-booking-agoda-airbnb-cho-thue-can-ho/">phí Booking, Agoda, Airbnb</a> và bài {$review}.</p>
 {$cta}

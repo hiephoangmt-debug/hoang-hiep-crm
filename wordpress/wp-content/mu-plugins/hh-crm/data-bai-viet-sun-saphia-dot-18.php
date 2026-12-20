@@ -24,7 +24,7 @@ function hh_posts_sun_saphia_dot_18( $posts ) {
 		'keyword'  => 'cầu Rồng phun lửa gần Sun Saphia Residence',
 		'keywords_extra' => array( 'cầu Rồng phun lửa', 'lịch cầu Rồng phun lửa', 'giờ cầu Rồng phun lửa' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – dự kiến 2026-12-17 11:30, chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-20 12:30', // anh Hiệp duyệt 20/12.
 		'category' => 'Vị trí – tiện ích',
 		'tags'     => array( 'Sun Saphia Residence', 'Du lịch Đà Nẵng', 'Sự kiện Đà Nẵng' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-dem-tren-cao-bien.jpg',
@@ -96,7 +96,7 @@ HTML
 		'keyword'  => 'khách Trung Quốc và Sun Saphia Residence',
 		'keywords_extra' => array( 'khách Trung Quốc đến Đà Nẵng', 'thị trường khách Trung Quốc 2026', 'cho khách Trung Quốc thuê căn hộ' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – dự kiến 2026-12-17 16:30, chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-20 12:45', // anh Hiệp duyệt 20/12.
 		'category' => 'Đầu tư cho thuê',
 		'tags'     => array( 'Sun Saphia Residence', 'Khách quốc tế', 'Cho thuê căn hộ' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-khoi-de-pho-bien.jpg',
@@ -167,7 +167,7 @@ HTML
 		'keyword'  => 'khách Nhật thuê Sun Saphia Residence',
 		'keywords_extra' => array( 'đường bay Đà Nẵng Osaka', 'khách Nhật đến Đà Nẵng', 'Năm Hợp tác Du lịch Việt Nam Nhật Bản' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – dự kiến 2026-12-18 11:30, chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-20 12:15', // anh Hiệp duyệt 20/12.
 		'category' => 'Đầu tư cho thuê',
 		'tags'     => array( 'Sun Saphia Residence', 'Khách quốc tế', 'Cho thuê căn hộ' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-ven-bien-son-thuy-ho-nuoc.jpg',

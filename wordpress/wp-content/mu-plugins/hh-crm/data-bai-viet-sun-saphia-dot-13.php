@@ -151,6 +151,7 @@ HTML
 	/* ---------------- 30/11 18:30 – Vui chơi buổi tối ---------------- */
 	$posts[] = array(
 		'slug'     => 'vui-choi-buoi-toi-gan-sun-saphia-residence',
+		'rev'      => 2, // 20/12: thêm link về bài mới.
 		'title'    => 'Vui chơi buổi tối gần Sun Saphia Residence: cầu Rồng phun lửa 21h cuối tuần, chợ đêm, phố An Thượng và hải sản ven biển',
 		'excerpt'  => 'Vui chơi buổi tối gần Sun Saphia Residence: hải sản ven biển, phố An Thượng, chợ đêm Sơn Trà và Helio, cầu Rồng phun lửa – phun nước lúc 21h thứ Bảy, Chủ nhật. Lịch trình một tối cho khách ở và khách thuê.',
 		'keyword'  => 'vui chơi buổi tối gần Sun Saphia Residence',
@@ -188,6 +189,7 @@ HTML
 </ul>
 <h2>Vui chơi buổi tối gần Sun Saphia Residence cho gia đình có trẻ nhỏ</h2>
 <p>Gia đình có con nhỏ nên chọn kiểu vui chơi buổi tối gần Sun Saphia Residence nhẹ nhàng hơn: ăn tối sớm ở khu ven biển, dạo công viên biển cạnh tòa, rồi ghé chợ đêm Helio – nơi có không gian cho trẻ em. Ngày thường ít đông hơn cuối tuần. Với nhóm bạn trẻ, vui chơi buổi tối gần Sun Saphia Residence có thể kéo dài tới khuya ở phố An Thượng, rồi đi Grab về.</p>
+<p>Cuối tuần, có thể xem thêm lịch <a href="/cau-rong-phun-lua-gan-sun-saphia-residence/">cầu Rồng phun lửa gần Sun Saphia Residence</a> lúc 21h và màn phun lửa đêm giao thừa.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Khu biển Ngũ Hành Sơn về đêm yên hơn hẳn Hải Châu – Sơn Trà, và đó là điểm khách gia đình thích: tối ra trung tâm chơi, khuya về lại chỗ ngủ ngon. Khi khách hỏi Hiệp căn nào hợp người thích đi chơi đêm, Hiệp thường gợi ý căn tầng cao nhìn về hướng thành phố, vì từ ban công thấy được dải đèn sông Hàn. Vui chơi buổi tối gần Sun Saphia Residence vì thế không chỉ là đi đâu, mà còn là ngắm gì từ căn hộ.</p>
 <p>Cần tư vấn chọn căn, hướng nhìn tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>

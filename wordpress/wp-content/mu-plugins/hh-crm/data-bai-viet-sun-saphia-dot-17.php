@@ -93,6 +93,7 @@ HTML
 	/* ---------------- 14/12 16:30 – Khách Nga ---------------- */
 	$posts[] = array(
 		'slug'     => 'khach-nga-va-sun-saphia-residence',
+		'rev'      => 2, // 20/12: thêm link về bài mới.
 		'title'    => 'Khách Nga và Sun Saphia Residence: 1,37 triệu lượt đến Việt Nam, tăng 131% và cơ hội cho căn hộ ven biển Đà Nẵng',
 		'excerpt'  => 'Khách Nga và Sun Saphia Residence: 11 tháng 2026 Việt Nam đón 1,37 triệu lượt khách Nga, tăng 131,1%. Đà Nẵng có Nga trong top 10 thị trường lưu trú, hãng lữ hành dự kiến nâng khách Nga, CIS năm 2027.',
 		'keyword'  => 'khách Nga và Sun Saphia Residence',
@@ -137,6 +138,7 @@ HTML
 <p><strong>Khách Nga và Sun Saphia Residence: khi nào chủ căn thấy rõ tác động?</strong> Sớm nhất là sau khi dự án bàn giao năm 2028. Đến lúc đó, khách Nga và Sun Saphia Residence mới thật sự gặp nhau qua lịch đặt phòng.</p>
 <p><strong>Có nên chỉ nhắm vào khách Nga?</strong> Không. Khách Nga và Sun Saphia Residence là một mảnh ghép, bên cạnh khách Hàn Quốc, Ấn Độ, Đông Nam Á và khách nội địa. Danh mục khách đa dạng giúp công suất ổn định hơn.</p>
 <p><strong>Cần theo dõi chỉ số nào?</strong> Lượt khách Nga lưu trú ở Đà Nẵng theo tháng, số chuyến bay thẳng và chính sách thị thực. Ba chỉ số này cho biết câu chuyện khách Nga và Sun Saphia Residence đang mạnh lên hay chững lại.</p>
+<p>Cùng chủ đề khách quốc tế, xem thêm bài <a href="/khach-trung-quoc-va-sun-saphia-residence/">khách Trung Quốc và Sun Saphia Residence</a> với số liệu 11 tháng năm 2026.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Hiệp đánh giá khách Nga và Sun Saphia Residence là câu chuyện trung hạn: tăng 131,1% trong 11 tháng là tín hiệu mạnh, nhưng nền khách Nga ở Đà Nẵng vẫn nhỏ hơn Hàn Quốc nhiều lần. Người mua để cho thuê không nên tính doanh thu dựa trên riêng thị trường này, mà xem nó như phần cộng thêm vào mùa đông – xuân. Điều nên làm là chọn đơn vị vận hành có kênh bán quốc tế rộng và theo dõi đường bay thẳng từ Nga trong hai năm tới.</p>
 <p>Cần tư vấn căn hộ ven biển tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
@@ -166,6 +168,7 @@ HTML
 	/* ---------------- 14/12 18:30 – Đường bay Bangkok ---------------- */
 	$posts[] = array(
 		'slug'     => 'duong-bay-bangkok-va-sun-saphia-residence',
+		'rev'      => 2, // 20/12: thêm link về bài mới.
 		'title'    => 'Đường bay Bangkok và Sun Saphia Residence: Thai Airways bay thẳng 2 chuyến/ngày, thêm Singapore, Osaka, Jakarta',
 		'excerpt'  => 'Đường bay Bangkok và Sun Saphia Residence: Thai Airways khai trương Bangkok – Đà Nẵng ngày 1/12/2026, 2 chuyến khứ hồi mỗi ngày, chưa đầy 2 giờ bay. Thêm Singapore, Osaka, Jakarta mở rộng nguồn khách thuê.',
 		'keyword'  => 'đường bay Bangkok và Sun Saphia Residence',
@@ -204,6 +207,7 @@ HTML
 <p><strong>Đường bay Bangkok và Sun Saphia Residence: khách Thái thường ở bao lâu?</strong> Khách Thái hay đi 3 – 5 ngày, dịp lễ hoặc cuối tuần dài. Vì vậy đường bay Bangkok và Sun Saphia Residence liên quan nhiều nhất tới căn studio, 1 phòng ngủ.</p>
 <p><strong>Đường bay có thể ngừng không?</strong> Có thể, nếu tỷ lệ lấp đầy thấp. Chủ căn không nên xem đường bay Bangkok và Sun Saphia Residence như một nguồn khách chắc chắn, mà là một kênh bổ sung.</p>
 <p><strong>Nên theo dõi gì tiếp?</strong> Tần suất chuyến bay, giá vé mùa thấp điểm và lượng khách Thái lưu trú ở Đà Nẵng. Đó là thước đo thật cho đường bay Bangkok và Sun Saphia Residence sau bàn giao.</p>
+<p>Một đường bay mới khác từ tháng 12/2026 là Đà Nẵng – Osaka, xem bài <a href="/khach-nhat-thue-sun-saphia-residence/">khách Nhật thuê Sun Saphia Residence</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Hiệp thấy chuỗi đường bay mới cuối 2026 – Bangkok, Singapore, Osaka, Jakarta – củng cố vai trò điểm đến ngắn ngày của Đà Nẵng với khách châu Á. Với người mua để cho thuê, đường bay Bangkok và Sun Saphia Residence là tín hiệu tốt cho căn diện tích nhỏ hướng khách đi 3 – 5 ngày. Tuy nhiên, Hiệp khuyên tính hiệu quả dựa trên công suất trung bình cả năm, và chọn đơn vị vận hành có kênh bán sang các thị trường này.</p>
 <p>Cần tư vấn căn hộ ven biển tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
