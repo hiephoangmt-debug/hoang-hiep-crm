@@ -5709,6 +5709,85 @@ HTML
 		),
 		'sources'  => array( 'https://danang.gov.vn' ),
 	);
+
+	/* ---------------- Sổ hồng Sun Ponte Residence: thông báo nhận Giấy chứng nhận (ảnh thông báo anh Hiệp gửi 20/12/2026). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'so-hong-sun-ponte-residence',
+		'title'    => 'Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị',
+		'excerpt'  => 'Sổ hồng Sun Ponte Residence: chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng, nhận tại 1 Phan Đăng Lưu, Đà Nẵng. Lịch tiếp nhận, nghĩa vụ tài chính và lưu ý khi mua chuyển nhượng.',
+		'keyword'  => 'sổ hồng Sun Ponte Residence',
+		'keywords_extra' => array( 'nhận sổ hồng Sun Ponte', 'Giấy chứng nhận Sun Ponte Residence', 'pháp lý Sun Ponte Residence', 'mua chuyển nhượng Sun Ponte có sổ' ),
+		'project'  => 'sun-ponte-residence',
+		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý' ),
+		'image'    => 'plugin:img/sun-ponte/sun-ponte-nhin-tu-cau-rong.jpg',
+		'image_alt' => 'Sổ hồng Sun Ponte Residence: tòa tháp căn hộ bên sông Hàn nhìn từ cầu Rồng',
+		'content'  => <<<HTML
+<p><strong>Sổ hồng Sun Ponte Residence</strong> đã bắt đầu đến tay khách hàng. Hiệp vừa nhận được một thông báo của chủ đầu tư gửi khách hàng mua căn hộ Sun Ponte, mời khách hoàn thành nghĩa vụ tài chính và đến nhận Giấy chứng nhận (sổ hồng). Thông báo này dành cho khách ký hợp đồng mua bán ngày 25/09/2024.</p>
+<p>Dự án bắt đầu bàn giao căn hộ tòa tháp từ tháng 3/2026. Sau khoảng 9 tháng, việc trả sổ hồng Sun Ponte Residence là mốc pháp lý quan trọng với cả người đang ở, người cho thuê và người định bán lại. Bài này tóm tắt nội dung thông báo về sổ hồng Sun Ponte Residence và những việc anh chị nên làm.</p>
+<!--hh-featured-->
+<h2>Sổ hồng Sun Ponte Residence: thông báo nói gì?</h2>
+<p>Thông báo nhận sổ hồng Sun Ponte Residence gồm ba phần: nghĩa vụ tài chính, thủ tục nhận Giấy chứng nhận và các lưu ý. Hiệp tóm tắt hai phần đầu như sau:</p>
+<table>
+<tr><th>Mục</th><th>Nội dung trong thông báo</th></tr>
+<tr><td>Nghĩa vụ tài chính</td><td>Hoàn thành nghĩa vụ tài chính theo hợp đồng mua bán, thanh toán các khoản phí liên quan đến việc cấp Giấy chứng nhận theo Phụ lục A kèm thông báo</td></tr>
+<tr><td>Hạn trong thông báo Hiệp xem</td><td>Chậm nhất ngày 07/12/2026 (khách đã thanh toán thì bỏ qua mục này)</td></tr>
+<tr><td>Hồ sơ khi đến nhận</td><td>Chuẩn bị giấy tờ theo hướng dẫn chi tiết tại Phụ lục A</td></tr>
+<tr><td>Giờ tiếp nhận</td><td>Thứ Hai, thứ Ba: 9h00 – 11h30 và 13h30 – 17h00; sáng thứ Bảy: 9h00 – 12h00</td></tr>
+<tr><td>Nơi nhận tại Đà Nẵng</td><td>Số 1 Phan Đăng Lưu, phường Hòa Cường, TP Đà Nẵng</td></tr>
+<tr><td>Nơi nhận tại Hà Nội</td><td>Tầng 1, tòa T1 Sun Grand City Ancora Residence, số 3 Lương Yên, phường Hai Bà Trưng</td></tr>
+</table>
+<p>Mỗi khách hàng nhận thông báo sổ hồng Sun Ponte Residence theo hợp đồng của mình, nên hạn chót và danh mục phí có thể khác nhau. Anh chị nên đọc đúng thông báo và Phụ lục A gửi cho căn của mình, không dựa vào thông báo của căn khác.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-thap-va-cau-tran-thi-ly.jpg|Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận cho khách hàng (phối cảnh tòa tháp và cầu Trần Thị Lý)-->
+
+<h2>Nhận sổ hồng Sun Ponte Residence: các bước nên làm</h2>
+<p>Từ nội dung thông báo, Hiệp gợi ý anh chị đi theo thứ tự sau để nhận sổ hồng Sun Ponte Residence cho gọn:</p>
+<ol>
+<li>Kiểm tra thông báo và Phụ lục A: xem khoản phí nào cần nộp, hạn nộp, tài khoản nhận tiền.</li>
+<li>Đối chiếu với hợp đồng mua bán: đợt thanh toán cuối đã đóng đủ chưa, có khoản phí nào còn treo không.</li>
+<li>Nộp các khoản theo thông báo, giữ lại chứng từ chuyển tiền.</li>
+<li>Chuẩn bị bản gốc giấy tờ theo Phụ lục A, đặc biệt giấy tờ tùy thân của người đứng tên hợp đồng.</li>
+<li>Đến văn phòng nhận sổ đúng giờ tiếp nhận; kiểm tra kỹ tên, diện tích, số căn trên sổ trước khi ký nhận.</li>
+</ol>
+<p>Nếu người đứng tên không tự đến được, anh chị nên hỏi trước chủ đầu tư về giấy ủy quyền cần có, tránh phải đi lại nhiều lần.</p>
+
+<h2>Sổ hồng Sun Ponte Residence giúp gì cho chủ căn?</h2>
+<p>Khi đã có sổ hồng Sun Ponte Residence, việc bán lại không còn phải chuyển nhượng hợp đồng qua chủ đầu tư mà làm hợp đồng công chứng và sang tên như nhà đất thông thường. Sổ cũng là giấy tờ ngân hàng cần khi chủ căn muốn thế chấp vay vốn.</p>
+<p>Với khách thuê dài hạn hoặc khách nước ngoài, căn có sổ giúp chủ nhà làm hợp đồng thuê, khai báo lưu trú rõ ràng hơn. Giá thuê hiện tại theo từng loại căn có ở bài <a href="/thue-can-ho-sun-ponte-residence/">thuê căn hộ Sun Ponte Residence</a>.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-chieu-cao-tang.jpg|Căn hộ có sổ hồng Sun Ponte Residence thuận lợi hơn khi bán lại, cho thuê hoặc thế chấp vay (phối cảnh chủ đầu tư)-->
+
+<h2>Mua chuyển nhượng Sun Ponte: hỏi gì về sổ hồng?</h2>
+<p>Người mua lại căn trong giai đoạn này nên hỏi rõ căn đã nhận sổ hồng Sun Ponte Residence chưa. Có hai trường hợp:</p>
+<table>
+<tr><th>Tình trạng căn</th><th>Cách giao dịch</th><th>Cần kiểm tra</th></tr>
+<tr><td>Đã nhận sổ</td><td>Hợp đồng chuyển nhượng công chứng, sang tên tại cơ quan đăng ký đất đai</td><td>Bản gốc sổ, sổ có đang thế chấp ngân hàng không</td></tr>
+<tr><td>Chưa nhận sổ</td><td>Chuyển nhượng hợp đồng mua bán, có xác nhận của chủ đầu tư</td><td>Đợt thanh toán còn lại, thông báo nhận sổ đã có chưa, ai nộp các khoản phí cấp sổ</td></tr>
+</table>
+<p>Với căn chưa nhận sổ nhưng đã có thông báo, hai bên nên thỏa thuận rõ ai nộp các khoản theo Phụ lục A và ai đứng tên nhận sổ. Quy trình giấy tờ chi tiết có trong bài <a href="/mua-can-ho-chuyen-nhuong-da-nang-quy-trinh-giay-to/">mua căn hộ chuyển nhượng Đà Nẵng: quy trình, giấy tờ</a>. Mặt bằng giá bán lại xem thêm bài <a href="/sun-ponte-residence-gia-chuyen-nhuong-cho-thue/">Sun Ponte Residence giá chuyển nhượng, cho thuê</a>.</p>
+
+<h2>Sổ hồng Sun Ponte Residence và các dự án Sun Group khác</h2>
+<p>Sun Ponte Residence là tổ hợp 495 căn hộ, 7 penthouse và 26 shophouse bên sông Hàn, giữa cầu Rồng và cầu Trần Thị Lý, do Sun Group phát triển (theo <a href="https://e.vnexpress.net/photo/vietnamproperty/sun-ponte-residence-after-two-years-of-construction-5086492.html" target="_blank" rel="noopener">VnExpress</a>). Thông tin về 7 căn tầng cao có ở bài <a href="/penthouse-sun-ponte-residence/">penthouse Sun Ponte Residence</a>.</p>
+<p>Với dự án đang bàn giao như Sun Saphia, quy trình cấp sổ có thể tham khảo ở bài <a href="/thu-tuc-cap-so-hong-sun-saphia-residence/">thủ tục cấp sổ hồng Sun Saphia Residence</a>. Toàn bộ thông tin dự án, mặt bằng, giá xem tại trang <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>.</p>
+<p>Anh chị đang có căn cần hỏi về sổ hồng Sun Ponte Residence, hoặc muốn mua lại căn đã có sổ, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ kiểm tra giấy tờ.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Sổ hồng Sun Ponte Residence: lịch nhận sổ, 2 nơi tiếp nhận',
+			'desc'      => 'Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận sổ tại 1 Phan Đăng Lưu, Đà Nẵng. Giờ tiếp nhận, hồ sơ cần chuẩn bị, lưu ý khi mua lại căn.',
+			'points'    => array(
+				'Chủ đầu tư gửi thông báo nhận Giấy chứng nhận cho khách ký hợp đồng 25/09/2024',
+				'Tiếp nhận thứ Hai, thứ Ba và sáng thứ Bảy tại 1 Phan Đăng Lưu, Đà Nẵng',
+				'Mua lại căn đã có sổ: hợp đồng công chứng và sang tên',
+			),
+			'faq'       => array(
+				array( 'Sun Ponte Residence đã có sổ hồng chưa?', 'Chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng; mỗi căn nhận theo thông báo riêng của hợp đồng.' ),
+				array( 'Nhận sổ hồng Sun Ponte ở đâu?', 'Tại Đà Nẵng: số 1 Phan Đăng Lưu, phường Hòa Cường. Tại Hà Nội: tầng 1 tòa T1 Sun Grand City Ancora Residence, số 3 Lương Yên.' ),
+				array( 'Giờ tiếp nhận nhận sổ Sun Ponte?', 'Thứ Hai, thứ Ba 9h00 – 11h30 và 13h30 – 17h00; sáng thứ Bảy 9h00 – 12h00.' ),
+			),
+		),
+		'sources'  => array( 'https://e.vnexpress.net/photo/vietnamproperty/sun-ponte-residence-after-two-years-of-construction-5086492.html' ),
+	);
 	return $posts;
 }
 
