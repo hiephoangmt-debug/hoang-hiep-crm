@@ -2337,7 +2337,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Masteri Đà Nẵng', 'thuê căn hộ Hải Châu view sông', 'giá thuê Masteri Đà Nẵng' ),
 		'project'        => 'masteri-da-nang',
 		'schedule'       => '2026-11-29 10:15',
-		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 3, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Masteri Rivera Danang', 'Hải Châu', 'Sông Cẩm Lệ' ),
 		'image'          => 'plugin:img/masteri-rivera-danang/masteri-rivera-danang-phoi-canh-tren-cao-song-cam-le.jpg',
@@ -2375,6 +2375,7 @@ HTML
 <li><strong>Tạm trú:</strong> chủ nhà cần hỗ trợ đăng ký tạm trú hoặc khai báo lưu trú với khách nước ngoài.</li>
 </ul>
 <p>Muốn so sánh với các khu khác, xem <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a> và <a href="/thue-can-ho-sun-ponte-residence/">giá thuê căn hộ Sun Ponte</a>.</p>
+<p>Giá thuê Masteri Rivera chào trong tháng 12/2026 theo từng loại căn có trong <a href="/bang-gia-nha-dat-da-nang-thang-12-2026/">bảng giá nhà đất Đà Nẵng tháng 12/2026</a>.</p>
 <h2>Muốn thuê căn hộ Masteri Rivera Danang sớm?</h2>
 <p>Hiệp đang ghi danh khách thuê và nhận căn từ chủ nhà Masteri Rivera Danang. Anh chị nhắn loại căn, ngân sách và tháng muốn dọn vào, Hiệp báo ngay khi có căn phù hợp: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/masteri-da-nang/#giao-dich">mục Thuê · Mua bán Masteri</a>. Chủ nhà vừa nhận căn muốn cho thuê, Hiệp hỗ trợ định giá và tìm khách.</p>
 <p class="src">Nguồn: thông tin dự án và lễ bàn giao 29/11/2026 theo chủ đầu tư Masterise Homes; giá thuê ước tính theo mặt bằng khu vực và tin cho thuê công khai, chưa phải giá giao dịch thực tế.</p>
@@ -5600,7 +5601,7 @@ HTML
 		'keyword'  => 'giá nhà đất Đà Nẵng',
 		'keywords_extra' => array( 'bảng giá nhà đất Đà Nẵng tháng 12/2026', 'giá đất Hòa Xuân tháng 12/2026', 'giá thuê căn hộ Masteri Rivera Đà Nẵng', 'giá chuyển nhượng căn hộ Đà Nẵng', 'giá đất Nam Hòa Xuân B2' ),
 		'project'  => '',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-20 18:15', // anh Hiệp duyệt "đăng" 20/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hòa Xuân', 'Giá căn hộ Đà Nẵng', 'Cho thuê căn hộ' ),
 		'image'    => 'plugin:img/spana-tower/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg',
