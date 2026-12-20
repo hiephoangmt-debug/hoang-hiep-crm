@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20T05:49:25+00:00",
+    "updated": "2026-12-20T10:02:05+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -2219,6 +2219,12 @@
             "publish": "2026-12-18 21:30",
             "file": "bai/du-lich-da-nang-2026-19-8-trieu-luot-khach.txt",
             "rev": 3
+        },
+        {
+            "slug": "bang-gia-nha-dat-da-nang-thang-12-2026",
+            "title": "Bảng giá nhà đất Đà Nẵng tháng 12/2026: đất Hòa Xuân, căn hộ thuê và chuyển nhượng từ hơn 100 tin rao",
+            "publish": "2099-01-01 00:00",
+            "file": "bai/bang-gia-nha-dat-da-nang-thang-12-2026.txt"
         }
     ]
 }

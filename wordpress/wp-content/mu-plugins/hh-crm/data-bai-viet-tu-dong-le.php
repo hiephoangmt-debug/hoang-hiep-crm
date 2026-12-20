@@ -5591,6 +5591,123 @@ HTML
 		'sources'  => array( 'https://congly.com.vn/sun-costa-residence-can-ho-can-bien-my-khe-tam-diem-du-lich-da-nang/' ),
 	);
 
+
+	/* ---------------- Bảng thống kê giá từ 102 tin rao Zalo 17–20/12/2026 (bảng "Giá BĐS từ Zalo" anh Hiệp gửi). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'bang-gia-nha-dat-da-nang-thang-12-2026',
+		'title'    => 'Bảng giá nhà đất Đà Nẵng tháng 12/2026: đất Hòa Xuân, căn hộ thuê và chuyển nhượng từ hơn 100 tin rao',
+		'excerpt'  => 'Bảng giá nhà đất Đà Nẵng tháng 12/2026 tổng hợp từ 102 tin rao 17–20/12: đất Hòa Xuân B1, B2, giá thuê căn hộ Masteri, Sun Ponte, giá chuyển nhượng Sun Cosmo, FourS, shophouse Cora.',
+		'keyword'  => 'giá nhà đất Đà Nẵng',
+		'keywords_extra' => array( 'bảng giá nhà đất Đà Nẵng tháng 12/2026', 'giá đất Hòa Xuân tháng 12/2026', 'giá thuê căn hộ Masteri Rivera Đà Nẵng', 'giá chuyển nhượng căn hộ Đà Nẵng', 'giá đất Nam Hòa Xuân B2' ),
+		'project'  => '',
+		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category' => 'Thị trường',
+		'tags'     => array( 'Hòa Xuân', 'Giá căn hộ Đà Nẵng', 'Cho thuê căn hộ' ),
+		'image'    => 'plugin:img/spana-tower/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg',
+		'image_alt' => 'Bảng giá nhà đất Đà Nẵng tháng 12/2026: khu Hòa Xuân ven sông Cẩm Lệ nhìn từ cầu Hòa Xuân',
+		'content'  => <<<HTML
+<p><strong>Bảng giá nhà đất Đà Nẵng tháng 12/2026</strong> dưới đây được Hiệp tổng hợp từ 102 tin rao có ghi giá, đăng trong các nhóm môi giới Đà Nẵng từ ngày 17 đến 20/12/2026. Mỗi tin là giá chào của người bán hoặc người cho thuê, chưa phải giá giao dịch thành công.</p>
+<p>Để giá nhà đất Đà Nẵng dễ so sánh, Hiệp gom các tin theo khu và theo loại sản phẩm, lấy giá thấp nhất – cao nhất trong mỗi nhóm và quy ra giá trên m² khi tin có ghi diện tích. Bảng không ghi tên người đăng, không ghi mã căn, mã lô. Tin chỉ ghi kiểu "8,x tỷ" hay "cắt lỗ 300 triệu" không đưa vào phần tính khoảng giá.</p>
+<!--hh-featured-->
+<h2>Giá nhà đất Đà Nẵng tháng 12/2026: bảng tóm tắt</h2>
+<table>
+<tr><th>Nhóm sản phẩm</th><th>Khoảng giá chào (tham khảo)</th><th>Số tin</th></tr>
+<tr><td>Đất Hòa Xuân B1, lô đơn khoảng 100 m²</td><td>5 – 5,5 tỷ; khu đảo 6 – 7,6 tỷ</td><td>14</td></tr>
+<tr><td>Đất Hòa Xuân B1, cặp lô 200 m²</td><td>10,5 – 13,5 tỷ</td><td>8</td></tr>
+<tr><td>Đất Hòa Xuân B1, lô góc 2 mặt tiền 178 – 185 m²</td><td>13,5 – 14 tỷ</td><td>3</td></tr>
+<tr><td>Đất Nam Hòa Xuân B2, lô đơn</td><td>4,15 – 5,15 tỷ</td><td>12</td></tr>
+<tr><td>Đất khu dân cư Hòa Xuân, 80 – 100 m²</td><td>3,4 – 6,1 tỷ</td><td>6</td></tr>
+<tr><td>Thuê căn hộ Masteri Rivera Đà Nẵng</td><td>15 – 42 triệu/tháng</td><td>12</td></tr>
+<tr><td>Thuê căn hộ Sun Ponte Residence</td><td>16 – 50 triệu/tháng</td><td>9</td></tr>
+<tr><td>Chuyển nhượng Sun Cosmo Residence</td><td>Studio 3,5 – 4,1 tỷ; 1PN+ 5 tỷ</td><td>3</td></tr>
+<tr><td>Chuyển nhượng Sun Ponte Residence</td><td>1PN+ 4,05 – 4,1 tỷ; 3PN 8,8 tỷ</td><td>3</td></tr>
+<tr><td>Sun FourS Tower (giá chủ đầu tư)</td><td>1,835 – 2,514 tỷ</td><td>3</td></tr>
+<tr><td>Shophouse khối đế Cora Tower (giá chủ đầu tư)</td><td>9,73 – 9,84 tỷ</td><td>2</td></tr>
+</table>
+<p>Các con số giá nhà đất Đà Nẵng trong bảng là giá chào ở thời điểm đăng tin. Khi thương lượng, giá chốt thường thấp hơn. Lô cùng đường nhưng khác hướng, khác vị trí trong dãy có thể chênh vài trăm triệu.</p>
+
+<h2>Giá nhà đất Đà Nẵng khu Hòa Xuân B1 và khu đảo</h2>
+<p>Khu B1 có nhiều tin nhất trong đợt khảo sát giá nhà đất Đà Nẵng này. Lô đơn khoảng 100 m² trên các tuyến Thanh Lương, Cồn Dầu, Mạc Đăng Dung chào khoảng 5 – 5,5 tỷ, tương đương khoảng 50 – 55 triệu/m². Một lô 100 m² đường Thanh Lương 19, hướng Tây Bắc, view công viên, chào 5,49 tỷ.</p>
+<p>Khu đảo trong B1 (các tuyến Trung Lương, Huỳnh Văn Gấm) chào cao hơn rõ: lô đơn khoảng 6 – 7,6 tỷ. Một lô 121 m² đường Huỳnh Văn Gấm chào 6,5 tỷ, khoảng 53,7 triệu/m².</p>
+<table>
+<tr><th>Loại lô khu B1</th><th>Diện tích</th><th>Giá chào</th><th>Quy ra triệu/m²</th></tr>
+<tr><td>Lô đơn khu thường</td><td>Khoảng 100 m²</td><td>5 – 5,5 tỷ</td><td>Khoảng 50 – 55</td></tr>
+<tr><td>Lô đơn khu đảo</td><td>100 – 121 m²</td><td>6 – 7,6 tỷ</td><td>Tùy diện tích từng lô</td></tr>
+<tr><td>Cặp lô</td><td>200 m²</td><td>10,5 – 13,5 tỷ</td><td>52,5 – 67,5</td></tr>
+<tr><td>Cặp lô</td><td>250 m²</td><td>12,9 tỷ</td><td>51,6</td></tr>
+<tr><td>Lô góc 2 mặt tiền</td><td>178,6 – 184,6 m²</td><td>13,5 – 14 tỷ</td><td>75 – 78</td></tr>
+</table>
+<p>Theo giá nhà đất Đà Nẵng đợt này, lô góc hai mặt tiền đắt hơn lô thường khoảng 20 – 25 triệu/m². Cặp lô hướng Đông Nam (Trung Lương 12, đường 10 Mai Chí Thọ) chào 13,5 tỷ, cặp lô hướng Tây Bắc trên Cồn Dầu chào 10,5 – 10,6 tỷ. Muốn xem khung giá nhà đất Đà Nẵng theo từng khu, anh chị đọc thêm bài <a href="/dat-nen-hoa-xuan-2026-gia-theo-khu/">đất nền Hòa Xuân 2026 giá theo khu</a>.</p>
+<!--hh-img:img/spana-tower/spana-tower-toan-canh-ven-song-cau-hoa-xuan.jpg|Giá nhà đất Đà Nẵng tháng 12/2026: khu Hòa Xuân ven sông Cẩm Lệ, nơi tập trung nhiều tin rao đất nền-->
+
+<h2>Giá nhà đất Đà Nẵng khu Nam Hòa Xuân B2 và khu dân cư Hòa Xuân</h2>
+<p>Ở khu B2, giá nhà đất Đà Nẵng có 12 tin ghi rõ, lô đơn chào 4,15 – 5,15 tỷ. Các tuyến Đồng Khoa, Hói Kiểng, Đồng Sỹ Nguyên ở mức 4,15 – 4,3 tỷ; tuyến Bờ Quan, đường 10 lên 4,85 – 5,15 tỷ. Một lô 125 m² chào 5,1 tỷ, khoảng 40,8 triệu/m², thấp hơn khu B1 khoảng 10 – 15 triệu/m².</p>
+<p>Ở khu dân cư Hòa Xuân (ngoài B1, B2), lô 100 m² đường 5,5 m chào 3,4 – 3,5 tỷ, lô 80 m² gần chợ Hòa Xuân chào 4,05 tỷ. Lô 100 m² đường 10,5 m (Bùi Trang Chước, Văn Tiến Dũng) chào 5,85 – 6,1 tỷ. Như vậy, xét giá nhà đất Đà Nẵng khu Hòa Xuân, đường 10,5 m cao hơn đường 5,5 m khoảng 2,5 tỷ mỗi lô 100 m².</p>
+
+<h2>Giá thuê căn hộ Masteri Rivera Đà Nẵng và Sun Ponte</h2>
+<p>Với căn hộ cho thuê, giá nhà đất Đà Nẵng tuần này có điểm mới: Masteri Rivera Đà Nẵng mới bàn giao từ cuối tháng 11/2026 nên nguồn căn cho thuê tăng nhanh. Trong 12 tin có giá, căn full nội thất chào 22 – 38 triệu/tháng, căn không nội thất 15 – 16 triệu/tháng, căn dualkey 42 triệu/tháng. Chi tiết từng loại căn có trong bài <a href="/thue-can-ho-masteri-rivera-danang/">thuê căn hộ Masteri Rivera Danang</a>.</p>
+<!--hh-img:img/masteri-rivera-danang/masteri-rivera-danang-ho-boi-phoi-canh.jpg|Giá thuê căn hộ Masteri Rivera Đà Nẵng tháng 12/2026 khoảng 15 – 42 triệu/tháng (phối cảnh hồ bơi, chủ đầu tư)-->
+<table>
+<tr><th>Dự án</th><th>Loại căn</th><th>Giá thuê chào (triệu/tháng)</th></tr>
+<tr><td>Masteri Rivera</td><td>1PN+ full nội thất</td><td>25</td></tr>
+<tr><td>Masteri Rivera</td><td>2PN, 2PN+</td><td>22 – 30</td></tr>
+<tr><td>Masteri Rivera</td><td>3PN</td><td>20 (nội thất bàn giao) – 38</td></tr>
+<tr><td>Masteri Rivera</td><td>Không nội thất</td><td>15 – 16</td></tr>
+<tr><td>Sun Ponte Residence</td><td>Studio 29 m²</td><td>16</td></tr>
+<tr><td>Sun Ponte Residence</td><td>1PN 48 m²</td><td>23 (đã cho thuê)</td></tr>
+<tr><td>Sun Ponte Residence</td><td>2PN 70 – 77 m²</td><td>30 – 35</td></tr>
+<tr><td>Sun Ponte Residence</td><td>3PN 90 – 95 m²</td><td>50</td></tr>
+<tr><td>Sun Symphony Residence</td><td>Studio 35 m²</td><td>15</td></tr>
+<tr><td>Sun Symphony 2</td><td>2PN full nội thất</td><td>25</td></tr>
+</table>
+<p>Tin cho thuê Sun Ponte phần lớn yêu cầu hợp đồng tối thiểu 3 tháng, full nội thất. Ba căn 1PN, 2PN báo đã cho thuê ngay trong tuần, cho thấy căn ven sông Hàn vẫn dễ cho thuê. So sánh thêm các dự án khác trong bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a> và trang <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>.</p>
+
+<h2>Giá chuyển nhượng căn hộ Đà Nẵng: Sun Cosmo, Sun Ponte, Panoma 2</h2>
+<p>Ở mảng căn hộ, giá nhà đất Đà Nẵng tại Sun Cosmo Residence: studio 28,3 m² view biển chào 3,5 tỷ, studio 39,3 m² view sông chào 4,1 tỷ, tức khoảng 104 – 124 triệu/m². Căn 1PN+ 50 m² full nội thất chào 5 tỷ, khoảng 100 triệu/m².</p>
+<p>Ở Sun Ponte Residence, căn 1PN+ chào 4,05 – 4,1 tỷ (có căn đang cho thuê 20 triệu/tháng). Căn 3PN 91 m² view sông chào 8,8 tỷ, khoảng 96,7 triệu/m². Ở Panoma 2, một căn có nội thất chào 5 tỷ. Bảng giá chuyển nhượng theo từng dự án có ở bài <a href="/gia-chuyen-nhuong-can-ho-da-nang-2026-theo-du-an/">giá chuyển nhượng căn hộ Đà Nẵng 2026 theo dự án</a>.</p>
+
+<h2>Sun FourS Tower và shophouse Cora Tower: giá chủ đầu tư trong tin rao</h2>
+<p>Ba tin <a href="/du-an/fours-tower/">Sun FourS Tower</a> ghi giá thanh toán sớm theo chính sách chủ đầu tư: studio 30,5 m² có sân vườn 1,835 tỷ, 1PN 41,8 m² 1,968 tỷ, 1PN+ 53 m² 2,514 tỷ, tức khoảng 47 – 60 triệu/m². Hai tin chuyển nhượng cắt lỗ chỉ ghi "2,2x tỷ" (1PN 45,2 m²) và "2,5x tỷ" (2PN 54 m²), không có số chính xác.</p>
+<!--hh-img:img/fours-tower/fours-f2-can-ho-mau-3d-xem-truoc.jpg|Sun FourS Tower trong bảng giá nhà đất Đà Nẵng tháng 12/2026: giá chủ đầu tư khoảng 47 – 60 triệu/m² (căn hộ mẫu 3D)-->
+<p>Hai căn shophouse khối đế tầng 1 <a href="/du-an/cora-tower/">Cora Tower</a> diện tích 105 – 106,4 m² chào 9,73 – 9,84 tỷ, khoảng 91 – 94 triệu/m², hướng Bắc, nhìn ra vòng xoay Nguyễn Phước Lan.</p>
+
+<h2>Giá nhà đất Đà Nẵng ở các khu khác</h2>
+<p>Ngoài Hòa Xuân, số tin giá nhà đất Đà Nẵng ở các khu khác còn ít nên Hiệp chỉ liệt kê để anh chị tham khảo, chưa đủ để rút ra mặt bằng giá.</p>
+<table>
+<tr><th>Khu vực</th><th>Sản phẩm</th><th>Giá chào</th></tr>
+<tr><td>Liên Chiểu</td><td>Đất 100 m² đường 5,5 m gần bến xe</td><td>3,85 tỷ</td></tr>
+<tr><td>Liên Chiểu</td><td>Đất tái định cư 110 m² đường 7,5 m</td><td>2,799 tỷ</td></tr>
+<tr><td>Liên Chiểu (Hòa Minh)</td><td>Tòa căn hộ dịch vụ 6 tầng, 14 phòng, 107,5 m²</td><td>11 tỷ</td></tr>
+<tr><td>Thanh Khê</td><td>Nhà 2 tầng kiệt ô tô 5 m, 81 m²</td><td>6,19 tỷ</td></tr>
+<tr><td>Sơn Trà (An Hải)</td><td>Nhà 2 mê, 3PN, 100 m²</td><td>11 tỷ</td></tr>
+<tr><td>Ngũ Hành Sơn</td><td>Đất góc 2 mặt tiền khu biển Non Nước, 185 m²</td><td>17 tỷ</td></tr>
+<tr><td>Điện Bàn Đông</td><td>Đất 157 m² đường 10,5 m</td><td>2,35 tỷ</td></tr>
+<tr><td>Hòa Xuân</td><td>Cho thuê nhà 2 mặt tiền 160 m²</td><td>18 triệu/tháng</td></tr>
+<tr><td>Hòa Xuân (khu đảo)</td><td>Cho thuê biệt thự 6PN, sàn 650 m²</td><td>125 triệu/tháng</td></tr>
+</table>
+
+<h2>Cách đọc giá nhà đất Đà Nẵng trong tin rao</h2>
+<p>Giá nhà đất Đà Nẵng trong tin rao là giá người bán mong muốn. Khi đi xem thực tế, anh chị nên hỏi kỹ ba điều: lô đất đã có sổ riêng chưa, hướng và vị trí trong dãy, và giá đã gồm phí sang tên hay chưa. Với căn hộ chuyển nhượng, cần xem hợp đồng mua bán, tiến độ thanh toán còn lại và nội thất bàn giao.</p>
+<p>Khác với giá nhà đất Đà Nẵng trên thị trường, giá nhà nước dùng để tính thuế, phí là bảng giá đất do thành phố ban hành, thấp hơn nhiều so với giá thị trường. Thông tin bảng giá đất chính thức xem tại <a href="https://danang.gov.vn" target="_blank" rel="noopener">cổng thông tin TP Đà Nẵng</a>.</p>
+<p>Hiệp sẽ cập nhật bảng giá nhà đất Đà Nẵng này khi có đợt tin mới. Cần xem tận nơi lô đất hay căn hộ trong bảng, anh chị nhắn Zalo 0904 567 009 để Hiệp kiểm tra còn hàng và pháp lý trước khi đi xem.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Giá nhà đất Đà Nẵng tháng 12/2026: bảng giá 102 tin rao',
+			'desc'      => 'Giá nhà đất Đà Nẵng tháng 12/2026 từ 102 tin rao: đất Hòa Xuân B1, B2, giá thuê Masteri, Sun Ponte, chuyển nhượng Sun Cosmo, FourS. Xem trước khi mua.',
+			'points'    => array(
+				'Đất Hòa Xuân B1 lô đơn 100 m² chào 5 – 5,5 tỷ, khu đảo 6 – 7,6 tỷ',
+				'Đất Nam Hòa Xuân B2 lô đơn chào 4,15 – 5,15 tỷ',
+				'Thuê Masteri Rivera full nội thất 22 – 38 triệu/tháng; Sun Ponte 2PN 30 – 35 triệu/tháng',
+			),
+			'faq'       => array(
+				array( 'Giá đất Hòa Xuân B1 tháng 12/2026 khoảng bao nhiêu?', 'Theo tin rao 17–20/12/2026, lô đơn khoảng 100 m² chào 5 – 5,5 tỷ, khu đảo 6 – 7,6 tỷ, cặp lô 200 m² 10,5 – 13,5 tỷ.' ),
+				array( 'Giá thuê căn hộ Masteri Rivera Đà Nẵng bao nhiêu?', 'Căn full nội thất chào 22 – 38 triệu/tháng, căn không nội thất 15 – 16 triệu/tháng, căn dualkey 42 triệu/tháng.' ),
+				array( 'Giá trong bảng có phải giá giao dịch không?', 'Không. Đây là giá chào trong tin rao, giá chốt thường thấp hơn sau thương lượng.' ),
+			),
+		),
+		'sources'  => array( 'https://danang.gov.vn' ),
+	);
 	return $posts;
 }
 
