@@ -462,6 +462,9 @@ section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:
 .side-go .sg-btn{display:block;width:100%;border:0;border-radius:12px;background:#ff7a00;color:#fff;font:inherit;font-weight:700;padding:12px;cursor:pointer;text-align:center;text-decoration:none}
 .side-go .sg-btn+.sg-btn{margin-top:8px;background:transparent;border:1px solid rgba(255,255,255,.35)}
 }
+/* Nút Zalo nổi (trên nút chat) */
+#ttdz{position:fixed;right:18px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:2147482999;width:56px;height:56px;border-radius:50%;background:#0068ff;color:#fff;display:flex;align-items:center;justify-content:center;font:800 15px/1 "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(0,104,255,.4)}
+#ttdz:hover{filter:brightness(1.08)}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://www.the-tin-dung-da-nang.com/"}, {"@type": "ListItem", "position": 2, "name": "Rút tiền thẻ tín dụng Đà Nẵng", "item": "https://www.the-tin-dung-da-nang.com/rut-tien-the-tin-dung-da-nang"}]}</script>
@@ -586,9 +589,18 @@ section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:
   </div>
 </footer>
 
+<a id="ttdz" href="https://zalo.me/0909669325" target="_blank" rel="noopener" aria-label="Nhắn Zalo tư vấn" title="Nhắn Zalo tư vấn" onclick="if(window.__ttdZalo){window.__ttdZalo('nut-noi');return false;}">Zalo</a>
 <script>
 (function(){
   var CRM = 'https://script.google.com/macros/s/AKfycbzJxDXzFGBt0fZi-18p5ZIYFtMJtRSSidJWFyIL0AHC1RezxptJ2ZbAxfgFb_DColkX/exec';
+  /* Bấm Zalo: mở Zalo + báo CRM/Telegram "Khách bấm Zalo" */
+  window.__ttdZalo = function(where){
+    var url = 'https://zalo.me/0909669325';
+    try { var p = new URLSearchParams(); p.append('loai','zalo'); p.append('dich_vu','Bấm Zalo (' + where + ')'); p.append('nguon', location.hostname + location.pathname); p.append('source', location.hostname); p.append('page', location.pathname);
+      if (!(navigator.sendBeacon && navigator.sendBeacon(CRM, p))) fetch(CRM, {method:'POST', mode:'no-cors', keepalive:true, body:p}).catch(function(){}); } catch (x) {}
+    try { if (window.gtag) gtag('event', 'contact', {method:'zalo'}); if (window.fbq) fbq('track', 'Contact'); } catch (x) {}
+    window.open(url, '_blank');
+  };
   /* Menu ☰ trên điện thoại */
   var nav = document.querySelector('header.nav .nav-in');
   if (nav) {
@@ -637,7 +649,8 @@ section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:
   var CRM = 'https://script.google.com/macros/s/AKfycbzJxDXzFGBt0fZi-18p5ZIYFtMJtRSSidJWFyIL0AHC1RezxptJ2ZbAxfgFb_DColkX/exec';
   var SITE = 'https://www.the-tin-dung-da-nang.com/';
   var FEES = '<b>Rút tiền:</b> Visa 1,8% · JCB/Mastercard 1,9% · thẻ Sacombank, VPBank 1,9%<br><b>Đáo hạn:</b> Visa 1,9% · JCB/Mastercard 2,0% · thẻ Sacombank, VPBank 2,1%';
-  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Hỏi phí / tư vấn'];
+  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Hỏi phí / tư vấn', '💬 Nhắn Zalo'];
+  var ZALO = 'https://zalo.me/0909669325';
 
   /* Câu hỏi thường gặp – trả lời tự động theo từ khoá */
   var FAQ = [
@@ -741,6 +754,13 @@ section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:
       setInput('VD: 20 triệu', 'text', 'decimal');
     }
     function pickService(t) {
+      if (t === '💬 Nhắn Zalo') {
+        if (window.__ttdZalo) window.__ttdZalo('chatbox'); else window.open(ZALO, '_blank');
+        bot('Đang mở Zalo để anh/chị nhắn trực tiếp ạ. Nếu chưa mở được, bấm <a href="' + ZALO + '" target="_blank" rel="noopener">vào đây</a>.');
+        bot('Hoặc để lại <b>số điện thoại</b> ở đây, nhân viên gọi lại báo phí trong 5 phút.');
+        choices(SERVICES.slice(0, 3), pickService);
+        return;
+      }
       if (t === 'Hỏi phí / tư vấn') {
         bot('Phí hiện tại:<br>' + FEES);
         bot('Anh/chị cần làm dịch vụ nào ạ?');

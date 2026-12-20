@@ -78,12 +78,23 @@ section#hoi-dap .faq{max-width:1160px;grid-template-columns:1fr 1fr;align-items:
 .side-go .sg-btn{display:block;width:100%;border:0;border-radius:12px;background:#ff7a00;color:#fff;font:inherit;font-weight:700;padding:12px;cursor:pointer;text-align:center;text-decoration:none}
 .side-go .sg-btn+.sg-btn{margin-top:8px;background:transparent;border:1px solid rgba(255,255,255,.35)}
 }
+/* Nút Zalo nổi (trên nút chat) */
+#ttdz{position:fixed;right:18px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:2147482999;width:56px;height:56px;border-radius:50%;background:#0068ff;color:#fff;display:flex;align-items:center;justify-content:center;font:800 15px/1 "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(0,104,255,.4)}
+#ttdz:hover{filter:brightness(1.08)}
 .lead-form .lf-err{color:#d93036;font-size:.9rem;margin:8px 0 0;text-align:center}
 """
 
 JS = """
 (function(){
   var CRM = '%s';
+  /* Bấm Zalo: mở Zalo + báo CRM/Telegram "Khách bấm Zalo" */
+  window.__ttdZalo = function(where){
+    var url = 'https://zalo.me/0909669325';
+    try { var p = new URLSearchParams(); p.append('loai','zalo'); p.append('dich_vu','Bấm Zalo (' + where + ')'); p.append('nguon', location.hostname + location.pathname); p.append('source', location.hostname); p.append('page', location.pathname);
+      if (!(navigator.sendBeacon && navigator.sendBeacon(CRM, p))) fetch(CRM, {method:'POST', mode:'no-cors', keepalive:true, body:p}).catch(function(){}); } catch (x) {}
+    try { if (window.gtag) gtag('event', 'contact', {method:'zalo'}); if (window.fbq) fbq('track', 'Contact'); } catch (x) {}
+    window.open(url, '_blank');
+  };
   /* Menu ☰ trên điện thoại */
   var nav = document.querySelector('header.nav .nav-in');
   if (nav) {
@@ -186,6 +197,8 @@ def hero_side(name):
     return '<aside class="hero-side" aria-label="Tóm tắt dịch vụ">' + first + steps + stats + safe + '</aside>'
 
 
+ZALO_BTN = '<a id="ttdz" href="https://zalo.me/0909669325" target="_blank" rel="noopener" aria-label="Nhắn Zalo tư vấn" title="Nhắn Zalo tư vấn" onclick="if(window.__ttdZalo){window.__ttdZalo(\'nut-noi\');return false;}">Zalo</a>'
+
 SIDE_GO = '<div class="side-go"><b>Thẻ sắp đến hạn?</b><ul><li>Báo phí trước, đồng ý mới làm</li><li>Tận nơi khắp Đà Nẵng, 20–30 phút</li><li>7h30–21h tất cả các ngày</li></ul><button type="button" class="sg-btn" onclick="var c=document.querySelector(\'#ttdc .c-btn\');if(c)c.click()">💬 Chat báo phí ngay</button><a class="sg-btn" href="#lead1">Để lại số điện thoại</a></div>'
 
 CHAT = open(os.path.join(HERE, "chatbox.js"), encoding="utf-8").read()
@@ -197,7 +210,7 @@ def convert(s):
     s = s.replace('<meta name="ladipage-rules" content="v2">\n', "")
     s = s.replace("</style>", CSS + "</style>", 1)
     links = "".join(f'<a href="{SITE}{u}">{t}</a>' for t, u in LINKS)
-    s = s.replace("</body>", "<script>" + JS % (CRM_URL, repr(links)) + "</script>\n<script>" + CHAT + "</script>\n</body>", 1)
+    s = s.replace("</body>", ZALO_BTN + "\n<script>" + JS % (CRM_URL, repr(links)) + "</script>\n<script>" + CHAT + "</script>\n</body>", 1)
     return s
 
 

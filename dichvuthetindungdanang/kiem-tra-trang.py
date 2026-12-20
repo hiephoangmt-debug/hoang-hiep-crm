@@ -26,7 +26,7 @@ for u,(st,s) in pages.items():
     if 'vt-fixed' not in s: prob.append('no sticky menu')
     if '__ttdChat' not in s: prob.append('no chatbox')
     if forms<3: prob.append(f'forms={forms}')
-    leak=re.findall(r'0909[\s.]?669[\s.]?325|Vân Trần|zalo\.me|[Kk]m\.camvan',re.sub(r'<script.*?</script>','',s,flags=re.S))
+    leak=re.findall(r'0909[\s.]?669[\s.]?325|Vân Trần|zalo\.me|[Kk]m\.camvan',re.sub(r'<a id="ttdz".*?</a>','',re.sub(r'<script.*?</script>','',s,flags=re.S),flags=re.S))
     if leak: prob.append('LEAK '+str(set(leak)))
     print(('OK  ' if not prob else '!!  ')+u.replace('https://www.',''), '| desc',len(de or ''),'| kw',len(kw or ''),'| ld',ld,'| forms',forms, '' if not prob else '| '+'; '.join(prob))
     body=s.split('</head>',1)[-1]

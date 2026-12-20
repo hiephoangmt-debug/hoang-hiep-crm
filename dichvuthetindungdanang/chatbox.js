@@ -5,7 +5,8 @@
   var CRM = 'https://script.google.com/macros/s/AKfycbzJxDXzFGBt0fZi-18p5ZIYFtMJtRSSidJWFyIL0AHC1RezxptJ2ZbAxfgFb_DColkX/exec';
   var SITE = 'https://www.the-tin-dung-da-nang.com/';
   var FEES = '<b>Rút tiền:</b> Visa 1,8% · JCB/Mastercard 1,9% · thẻ Sacombank, VPBank 1,9%<br><b>Đáo hạn:</b> Visa 1,9% · JCB/Mastercard 2,0% · thẻ Sacombank, VPBank 2,1%';
-  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Hỏi phí / tư vấn'];
+  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Hỏi phí / tư vấn', '💬 Nhắn Zalo'];
+  var ZALO = 'https://zalo.me/0909669325';
 
   /* Câu hỏi thường gặp – trả lời tự động theo từ khoá */
   var FAQ = [
@@ -109,6 +110,13 @@
       setInput('VD: 20 triệu', 'text', 'decimal');
     }
     function pickService(t) {
+      if (t === '💬 Nhắn Zalo') {
+        if (window.__ttdZalo) window.__ttdZalo('chatbox'); else window.open(ZALO, '_blank');
+        bot('Đang mở Zalo để anh/chị nhắn trực tiếp ạ. Nếu chưa mở được, bấm <a href="' + ZALO + '" target="_blank" rel="noopener">vào đây</a>.');
+        bot('Hoặc để lại <b>số điện thoại</b> ở đây, nhân viên gọi lại báo phí trong 5 phút.');
+        choices(SERVICES.slice(0, 3), pickService);
+        return;
+      }
       if (t === 'Hỏi phí / tư vấn') {
         bot('Phí hiện tại:<br>' + FEES);
         bot('Anh/chị cần làm dịch vụ nào ạ?');
