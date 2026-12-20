@@ -594,6 +594,61 @@ function hh_single_listing_dataset() {
 <p>Nhận vị trí cụ thể, hồ sơ và đặt lịch xem tòa nhà: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>',
 	);
 
+	// 20/12/2026 – cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng (thông tin + 11 ảnh anh Hiệp gửi). NHÁP chờ anh Hiệp trả lời "đăng".
+	$pv = 'img/nha-dat/villa-7pn-premier-village-';
+	$list[] = array(
+		'nhap'    => true,
+		'rev'     => 1,
+		'slug'    => 'cho-thue-villa-7-phong-ngu-premier-village-da-nang-sat-bien',
+		'title'   => 'Cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng sát biển – hồ bơi 30 m, bãi cỏ 120 m, cho đoàn 14 – 20 khách',
+		'excerpt' => 'Cho thuê villa 7 phòng ngủ (5 giường đôi, 2 phòng 2 giường đơn) tại Premier Village Đà Nẵng, trực diện biển, hồ bơi 30 m, bãi cỏ 120 m tổ chức tiệc; miễn phí xe điện, nước, cà phê và dọn phòng hằng ngày.',
+		'kind'    => 'biet-thu',
+		'area'    => 'ngu-hanh-son',
+		'image'   => $pv . 'san-vuon-bai-co.jpg',
+		'alt'     => 'Villa 7 phòng ngủ Premier Village Đà Nẵng cho thuê: bãi cỏ rộng trước nhà, hàng dừa và hồ bơi',
+		'gallery' => array(
+			array( $pv . 'ho-boi.jpg', 'Hồ bơi riêng villa 7 phòng ngủ Premier Village Đà Nẵng' ),
+			array( $pv . 'vuon-dua-huong-bien.jpg', 'Vườn dừa và lối đi ra biển của villa Premier Village Đà Nẵng' ),
+			array( $pv . 'phong-khach.jpg', 'Phòng khách villa 7 phòng ngủ Premier Village, cửa kính mở ra hồ bơi' ),
+			array( $pv . 'phong-an.jpg', 'Bàn ăn 6 ghế cạnh cửa kính trong villa Premier Village Đà Nẵng' ),
+			array( $pv . 'phong-an-cua-kinh.jpg', 'Phòng ăn villa Premier Village, cửa kính lùa ra sân' ),
+			array( $pv . 'phong-ngu-doi.jpg', 'Phòng ngủ giường đôi villa 7 phòng ngủ Premier Village Đà Nẵng' ),
+			array( $pv . 'phong-ngu-don.jpg', 'Phòng ngủ giường lớn, điều hòa riêng trong villa Premier Village' ),
+			array( $pv . 'phong-tam-vach-kinh.jpg', 'Phòng tắm vách kính, sen cây trong villa Premier Village Đà Nẵng' ),
+			array( $pv . 'phong-tam-cua-so.jpg', 'Phòng tắm có cửa sổ nhìn ra cây xanh, villa Premier Village' ),
+			array( $pv . 'phong-tam-gach-be.jpg', 'Phòng tắm gạch be, vách kính tắm đứng trong villa Premier Village' ),
+		),
+		'meta'    => array(
+			'hh_deal'        => 'thue',
+			'hh_status'      => 'con-hang',
+			'hh_price'       => 0, // Giá theo đêm, theo mùa – báo khi khách liên hệ (chưa có giá bán lẻ anh Hiệp duyệt).
+			'hh_negotiable'  => '1',
+			'hh_address'     => 'Premier Village Đà Nẵng, đường Võ Nguyên Giáp, Mỹ An, Ngũ Hành Sơn, Đà Nẵng',
+			'hh_map_address' => 'Premier Village Danang Resort, Võ Nguyên Giáp, Ngũ Hành Sơn, Đà Nẵng',
+			'hh_bedrooms'    => 7,
+			'hh_legal'       => '',
+			'hh_featured'    => '1',
+			'hh_features'    => "7 phòng ngủ: 5 phòng giường đôi, 2 phòng 2 giường đơn\nHồ bơi 30 m, tầm nhìn trực diện biển\nBãi cỏ rộng 120 m tổ chức tiệc cưới, đính hôn, gala, sinh nhật\nPhù hợp đoàn 14 – 20 khách\nMiễn phí xe điện (buggy), nước uống và cà phê hằng ngày\nDọn dẹp vệ sinh hằng ngày",
+		),
+		'content' => '<p>Cho thuê <strong>villa 7 phòng ngủ tại Premier Village Đà Nẵng</strong> – khu biệt thự nghỉ dưỡng sát biển Mỹ Khê, đường Võ Nguyên Giáp. Villa nằm hàng đầu hướng biển (beach front), phù hợp đoàn <strong>14 – 20 khách</strong> nghỉ dưỡng hoặc tổ chức sự kiện ngay sát bãi cát.</p>
+<h2>Villa có gì?</h2>
+<ul>
+<li><strong>7 phòng ngủ</strong>: 5 phòng giường đôi (DBL) và 2 phòng hai giường đơn (TWIN).</li>
+<li><strong>Hồ bơi 30 m</strong>, tầm nhìn trực diện biển.</li>
+<li><strong>Bãi cỏ rộng 120 m</strong>, đủ chỗ tổ chức tiệc cưới, lễ đính hôn, gala, sinh nhật.</li>
+<li>Phòng khách, phòng ăn liền khối, cửa kính lùa mở ra hồ bơi và sân vườn; phòng tắm vách kính tắm đứng.</li>
+</ul>
+<h2>Dịch vụ đi kèm</h2>
+<ul>
+<li>Miễn phí xe điện (buggy) trong khu nghỉ dưỡng.</li>
+<li>Miễn phí nước uống và cà phê hằng ngày.</li>
+<li>Dọn dẹp vệ sinh hằng ngày.</li>
+</ul>
+<h2>Đặt lịch</h2>
+<p>Giá thuê theo đêm, thay đổi theo mùa, ngày lễ và số đêm ở. Anh chị gửi ngày đến, số đêm và số khách để Hiệp báo giá và giữ lịch.</p>
+<p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) hoặc WhatsApp <strong>+84 904 567 009</strong>.</p>',
+	);
+
 	return apply_filters( 'hh_single_listing_dataset', $list );
 }
 
@@ -624,6 +679,9 @@ function hh_listing_swap_image( $id, $l ) {
 function hh_import_single_listings() {
 	$created = 0;
 	foreach ( hh_single_listing_dataset() as $l ) {
+		if ( ! empty( $l['nhap'] ) ) {
+			continue; // Tin NHÁP: chờ anh Hiệp trả lời "đăng" (quy tắc 15/12/2026).
+		}
 		$old = get_page_by_path( $l['slug'], OBJECT, 'bat-dong-san' );
 		if ( $old ) {
 			$rev = (int) ( $l['rev'] ?? 1 );
@@ -671,6 +729,20 @@ function hh_import_single_listings() {
 		$file = HH_CRM_DIR . $l['image'];
 		if ( ! empty( $l['image'] ) && is_file( $file ) && function_exists( 'hh_quick_post_image' ) ) {
 			hh_quick_post_image( $id, array( 'name' => pathinfo( $file, PATHINFO_FILENAME ), 'alt' => $l['alt'], 'caption' => '', 'data' => base64_encode( file_get_contents( $file ) ) ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		}
+		if ( ! empty( $l['gallery'] ) && function_exists( 'hh_quick_post_image' ) ) { // Ảnh thực tế (hh_gallery), giữ ảnh đại diện.
+			$thumb = (int) get_post_thumbnail_id( $id );
+			$ids   = array();
+			foreach ( $l['gallery'] as $g ) {
+				$gf = HH_CRM_DIR . $g[0];
+				if ( is_file( $gf ) ) {
+					$ids[] = hh_quick_post_image( $id, array( 'name' => pathinfo( $gf, PATHINFO_FILENAME ), 'alt' => $g[1], 'caption' => '', 'data' => base64_encode( file_get_contents( $gf ) ) ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+				}
+			}
+			if ( $thumb ) {
+				set_post_thumbnail( $id, $thumb );
+			}
+			update_post_meta( $id, 'hh_gallery', implode( ',', array_filter( $ids ) ) );
 		}
 		update_post_meta( $id, '_hh_news_hash', md5( get_post_field( 'post_content', $id ) ) );
 		update_post_meta( $id, '_hh_listing_rev', (int) ( $l['rev'] ?? 1 ) );
