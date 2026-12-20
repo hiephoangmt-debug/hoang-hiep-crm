@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.545 (20/12/2026)
+- Đăng tin cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng (11 ảnh thực tế). Tin rao hỗ trợ 'nhap' (giữ nháp) và 'gallery' (bộ ảnh thực tế).
+
 ## 2.20.544 (20/12/2026)
 - Đăng bài bảng giá nhà đất Đà Nẵng tháng 12/2026; thêm link về từ bài đất nền Hòa Xuân 2026 và thuê căn hộ Masteri Rivera.
 

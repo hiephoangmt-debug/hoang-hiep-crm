@@ -594,11 +594,10 @@ function hh_single_listing_dataset() {
 <p>Nhận vị trí cụ thể, hồ sơ và đặt lịch xem tòa nhà: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>',
 	);
 
-	// 20/12/2026 – cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng (thông tin + 11 ảnh anh Hiệp gửi). NHÁP chờ anh Hiệp trả lời "đăng".
+	// 20/12/2026 – cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng (thông tin + 11 ảnh anh Hiệp gửi). Anh Hiệp duyệt "đăng" 20/12/2026.
 	$pv = 'img/nha-dat/villa-7pn-premier-village-';
 	$list[] = array(
-		'nhap'    => true,
-		'rev'     => 1,
+		'rev'     => 1, // anh Hiệp duyệt "đăng" 20/12/2026.
 		'slug'    => 'cho-thue-villa-7-phong-ngu-premier-village-da-nang-sat-bien',
 		'title'   => 'Cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng sát biển – hồ bơi 30 m, bãi cỏ 120 m, cho đoàn 14 – 20 khách',
 		'excerpt' => 'Cho thuê villa 7 phòng ngủ (5 giường đôi, 2 phòng 2 giường đơn) tại Premier Village Đà Nẵng, trực diện biển, hồ bơi 30 m, bãi cỏ 120 m tổ chức tiệc; miễn phí xe điện, nước, cà phê và dọn phòng hằng ngày.',

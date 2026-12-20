@@ -357,7 +357,7 @@ HTML
 		'keyword'  => 'mua biệt thự Premier Village',
 		'keywords_extra' => array( 'biệt thự Premier Village Đà Nẵng', 'villa Premier Village Mỹ Khê', 'thuê biệt thự Premier Village', 'gửi bán biệt thự Premier Village' ),
 		'project'  => 'premier-village-da-nang',
-		'rev'      => 6, // rev 6: khai trương 2014 (không phải 2016); rev 5: mặt bằng tổng thể, sơ đồ vị trí; rev 4: tên loại căn, tiện ích, liên kết vùng theo trang giới thiệu anh Hiệp gửi; 26/11: viết lại – giá "chỉ từ", ai nên mua, các bước mua; rev 3: viết dày hơn, thêm mục thuê / cho thuê / gửi bán (anh Hiệp).
+		'rev'      => 7, // rev 7: link tới tin cho thuê villa 7PN (20/12); rev 6: khai trương 2014 (không phải 2016); rev 5: mặt bằng tổng thể, sơ đồ vị trí; rev 4: tên loại căn, tiện ích, liên kết vùng theo trang giới thiệu anh Hiệp gửi; 26/11: viết lại – giá "chỉ từ", ai nên mua, các bước mua; rev 3: viết dày hơn, thêm mục thuê / cho thuê / gửi bán (anh Hiệp).
 		'schedule' => '2026-11-26 09:30',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Premier Village', 'Biệt thự biển', 'Mỹ Khê' ),
@@ -490,6 +490,7 @@ HTML
 <p>Gần đó có dự án căn hộ <a href="/du-an/the-poet-residence-da-nang/">The Poet Residence</a> trên đường Hồ Xuân Hương. Thông tin giới thiệu khu nghỉ dưỡng có trên <a href="https://danangfantasticity.com/premier-village-danang-resort/" target="_blank" rel="noopener">Danang Fantasticity</a> – cổng du lịch của thành phố.</p>
 <h2>So với villa ven biển khác ở Đà Nẵng</h2>
 <p>Theo mặt bằng giá tham khảo tháng 10/2026, Furama Villas chỉ từ khoảng 21 tỷ, Fusion Resort &amp; Villas từ khoảng 32 tỷ, Hyatt Regency 3 phòng ngủ khoảng 50 tỷ. Mua biệt thự Premier Village đắt hơn Furama nhưng đổi lại vị trí gần trung tâm nhất. Bảng so sánh đầy đủ xem bài <a href="/so-sanh-villa-ven-bien-da-nang-co-so/">so sánh villa ven biển Đà Nẵng có sổ</a>.</p>
+<p>Cần thuê nguyên căn cho đoàn đông người, xem tin <a href="/nha-dat/cho-thue-villa-7-phong-ngu-premier-village-da-nang-sat-bien/">cho thuê villa 7 phòng ngủ Premier Village Đà Nẵng</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Quỹ căn Premier Village rất ít – chỉ 111 căn và không còn hàng mới – nên giao dịch thưa nhưng giá giữ tốt. Hiệp thấy việc mua biệt thự Premier Village hợp với khách cần một tài sản an toàn, gần trung tâm, dùng vừa nghỉ dưỡng gia đình vừa tiếp khách; khách đặt nặng dòng tiền cho thuê nên so thêm với căn hộ ven biển trước khi quyết định.</p>
 <p>Đất ven biển Mỹ Khê gần trung tâm gần như không còn quỹ mới cho biệt thự nghỉ dưỡng, trong khi hạ tầng quanh khu tiếp tục được nâng cấp. Vì vậy, với chủ đang sở hữu, giữ căn và khai thác cho thuê vẫn là lựa chọn hợp lý; chủ cần bán thì nên chuẩn bị hồ sơ sạch, giá sát thị trường để gặp đúng khách. Khi mua biệt thự Premier Village, nên ưu tiên căn có sổ rõ ràng, hợp đồng cho thuê minh bạch hoặc đã thanh lý.</p>
