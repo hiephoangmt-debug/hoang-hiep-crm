@@ -558,3 +558,7 @@
 | 20/12/2026 | Casamia | 13:15 (thay 09:30 – gián đoạn) | Clubhouse ảnh thực tế 18/12, CSBH 09/09/2026 (+Threads 13:20 476649862, TikTok 13:30 476649885) | 476648893 |
 | 20/12/2026 | Sun | 19:00 | Cora Tower mặt bằng (+Threads 19:05 476650070, TikTok 19:15 476650105) | 476650013 |
 | 20/12/2026 | Casamia | 19:30 | HỎI ĐÁP CASAMIA 01 – mật độ xây dựng ~23,1% (thay bài Tổng quan bị lặp – anh Hiệp 20/12) (+Threads 19:35 476655511, TikTok 19:45 476655529) | 476655479 |
+| 20/12/2026 | Hoàng Hiệp | 13:35 (anh Hiệp gửi video, "lên bài các trang") | VIDEO Đà Nẵng sẽ lớn lên về hướng nào? (Hà Nội đi Tây, TP.HCM đi Đông – Nam; không nêu dự án) – bìa có biểu tượng HN/HCM/ĐN | 476671423 |
+| 20/12/2026 | TikTok (@hiephoangmt, brand Sun) | 13:40 | Video Đà Nẵng lớn lên về hướng nào (476671462) | – |
+| 20/12/2026 | Threads (@hiephoangmt, brand Sun) | 13:45 | Video Đà Nẵng lớn lên về hướng nào (476670815) | – |
+| 20/12/2026 | YouTube Shorts | 13:50 | Hà Nội đi Tây, TP.HCM đi Đông – Nam: Đà Nẵng sẽ lớn lên về hướng nào? (476671481) | – |
