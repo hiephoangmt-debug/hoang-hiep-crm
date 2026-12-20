@@ -2257,7 +2257,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 3, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2302,6 +2302,7 @@ HTML
 <li><strong>Hợp đồng và tạm trú:</strong> ghi rõ thời hạn, cọc, điều kiện trả trước hạn; khách nước ngoài cần chủ nhà khai báo lưu trú. Xem thêm <a href="/cho-thue-can-ho-da-nang-hop-dong-thue-tam-tru/">kinh nghiệm hợp đồng thuê và tạm trú</a>.</li>
 </ul>
 <p>So sánh thêm giá thuê các dự án ven sông Hàn khác trong bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a>.</p>
+<p>Chủ căn đang chờ nhận sổ có thể xem lịch tiếp nhận và hồ sơ cần chuẩn bị ở bài <a href="/so-hong-sun-ponte-residence/">sổ hồng Sun Ponte Residence</a>.</p>
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
 <p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
@@ -5718,7 +5719,7 @@ HTML
 		'keyword'  => 'sổ hồng Sun Ponte Residence',
 		'keywords_extra' => array( 'nhận sổ hồng Sun Ponte', 'Giấy chứng nhận Sun Ponte Residence', 'pháp lý Sun Ponte Residence', 'mua chuyển nhượng Sun Ponte có sổ' ),
 		'project'  => 'sun-ponte-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-20 18:45', // anh Hiệp duyệt "đăng" 20/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý' ),
 		'image'    => 'plugin:img/sun-ponte/sun-ponte-nhin-tu-cau-rong.jpg',
