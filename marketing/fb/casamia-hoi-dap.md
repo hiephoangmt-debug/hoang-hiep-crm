@@ -20,7 +20,7 @@ Cách viết mỗi bài:
 
 | # | Câu hỏi | Trả lời (số liệu) | Nguồn | Ảnh gợi ý | Đã đăng |
 |---|---|---|---|---|---|
-| 1 | Mật độ xây dựng Casamia bao nhiêu, có "đông nhà" không? | Mật độ xây dựng gộp khoảng 23,1%; cây xanh + mặt nước 90.613,8 m² (~29,1%). Đối chiếu QĐ 553: cây xanh 47.935,89 m² (15,4%) + mặt nước 42.272,33 m² (13,6%). Nhà 2–3 tầng + tầng kỹ thuật. | QA, 553 | flycam toàn cảnh, công viên | |
+| 1 | Mật độ xây dựng Casamia bao nhiêu, có "đông nhà" không? | Mật độ xây dựng gộp khoảng 23,1%; cây xanh + mặt nước 90.613,8 m² (~29,1%). Đối chiếu QĐ 553: cây xanh 47.935,89 m² (15,4%) + mặt nước 42.272,33 m² (13,6%). Nhà 2–3 tầng + tầng kỹ thuật. | QA, 553 | flycam toàn cảnh, công viên | 20/12 19:30 |
 | 2 | Rừng dừa nước trong dự án có bị san lấp không? | Đất dừa nước 37.193,47 m² (~3,72 ha); quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng. Liền kề rừng dừa Bảy Mẫu gần 100 ha – vùng đệm Khu dự trữ sinh quyển Cù Lao Chàm – Hội An. | 553, QA | Nipa Park, dừa nước | |
 | 3 | Phí quản lý bao nhiêu một tháng? | Dự kiến 10.000 đ/m² đất/tháng (đơn vị quản lý Bpmax). Ví dụ Park Home đất 178 m² ≈ 1,78 triệu/tháng. CSBH 09/09/2026: miễn 2 năm phí quản lý khu đô thị. | QA, CSBH | cổng, đường nội khu, bảo vệ | |
 | 4 | Ai làm chủ đầu tư, ai thiết kế? | Chủ đầu tư Đạt Phương; quy hoạch EnCity; kiến trúc & cảnh quan KTS Võ Trọng Nghĩa; giám sát Coninco – Thăng Long. | QA | kiến trúc nhà, cảnh quan | |
@@ -29,7 +29,7 @@ Cách viết mỗi bài:
 | 7 | Park Home và Park Villa khác nhau chỗ nào? | Đều song lập. Park Home 97 căn, đất 178 m², ven các công viên chủ đề; Park Villa 47 căn, đất 208–218 m². | QA | Park Home mặt tiền, bếp | |
 | 8 | Forestside hay Waterside – chọn rừng dừa hay ven sông? | Cùng đất 250–336 m², song lập/đơn lập. Forestside 106 căn cạnh rừng dừa; Waterside 67 căn ven kênh, sông. | QA | biệt thự ven kênh, rừng dừa | |
 | 9 | The Boutique là loại nhà gì? | Nhà liền kề, 46 căn, đất 169–178 m². | QA | dãy phố, đường nội khu | |
-| 10 | Tiện ích nào đã có, cái nào còn "dự kiến"? | Đã hoàn thành: 5 công viên (Hill, Sport, Grand Central, Floral, Nipa), sân bóng rổ, khu vui chơi, gym ngoài trời, trường mầm non; cụm 7 sân pickleball (5/2026). Clubhouse: ảnh thực tế 18/12/2026 đang hoàn thiện nội thất. Hội nghị + khách sạn 5* dự kiến 2027; TTTM đang đàm phán đối tác. | QA, ảnh 18/12 | công viên, pickleball, clubhouse | |
+| 10 | Tiện ích nào đã có, cái nào còn "dự kiến"? | Đã hoàn thành: 5 công viên (Hill, Sport, Grand Central, Floral, Nipa), sân bóng rổ, khu vui chơi, gym ngoài trời, trường mầm non; cụm 7 sân pickleball (5/2026). Clubhouse: ảnh thực tế 18/12/2026 đang hoàn thiện nội thất. Hội nghị + khách sạn 5* dự kiến 2027; TTTM đang đàm phán đối tác. | QA, ảnh 18/12 | công viên, pickleball, clubhouse | 20/12 13:15 (bài Clubhouse, một phần) |
 | 11 | Trong khu có trường học cho con nhỏ không? | Trường mầm non (đã hoàn thành theo CĐT); quy hoạch 553 có đất nhà trẻ 3.352,55 m². | QA, 553 | khu vui chơi trẻ em | |
 | 12 | Đặt cọc bao nhiêu để giữ căn? | Đặt cọc 300 triệu (CSBH 09/09/2026, áp dụng đến khi có chính sách thay thế). | CSBH | gia đình trước nhà | |
 | 13 | Vay ngân hàng được bao nhiêu, ân hạn thế nào? | Hỗ trợ vay 70%, hỗ trợ lãi suất 0% 24 tháng, ân hạn nợ gốc 24 tháng (phương án vay). | CSBH | phòng khách, bếp | |

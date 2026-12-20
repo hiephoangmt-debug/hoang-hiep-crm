@@ -557,4 +557,4 @@
 | 20/12/2026 | Sun | 12:45 (thay 09:00 – gián đoạn) | Symphony 5 vị trí (+Threads 12:50 476648648, TikTok 13:00 476648706) | 476648573 |
 | 20/12/2026 | Casamia | 13:15 (thay 09:30 – gián đoạn) | Clubhouse ảnh thực tế 18/12, CSBH 09/09/2026 (+Threads 13:20 476649862, TikTok 13:30 476649885) | 476648893 |
 | 20/12/2026 | Sun | 19:00 | Cora Tower mặt bằng (+Threads 19:05 476650070, TikTok 19:15 476650105) | 476650013 |
-| 20/12/2026 | Casamia | 19:30 | Tổng quan 31,1 ha, 5 dòng SP, ảnh thực tế 18/12 (+Threads 19:35 476650400, TikTok 19:45 476650439) | 476650186 |
+| 20/12/2026 | Casamia | 19:30 | HỎI ĐÁP CASAMIA 01 – mật độ xây dựng ~23,1% (thay bài Tổng quan bị lặp – anh Hiệp 20/12) (+Threads 19:35 476655511, TikTok 19:45 476655529) | 476655479 |
