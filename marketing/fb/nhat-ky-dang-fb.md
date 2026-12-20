@@ -553,3 +553,8 @@
 | 20/12/2026 | Hoàng Hiệp | 11:00 | VIDEO Bãi tắm Sơn Thủy (thay khung 11:00 20/12 – trang HH 19/12 đã đủ 2 bài) – hook: "Đà Nẵng vừa quây kín 1 bãi biển ở Ngũ Hành Sơn. Để làm gì?" – bìa IMG_1611 (475726671). Lượt 10:32 ngày 20/12 KHÔNG đăng thêm bài 11:00 | /bai-tam-son-thuy-cong-vien-the-thao-bien/ |
 | 19/12/2026 | YouTube Shorts | 18:40 (đăng lại) | Sơn Thủy – bản 18:20 lỗi tiêu đề >100 ký tự, rút gọn còn 89 ký tự | 475757347 |
 | 19/12/2026 | Hoàng Hiệp | 19:08 (anh Hiệp: "Lên hoàng hiệp luôn đi") | Video Sơn Thủy dời từ 20/12 11:00 lên tối 19/12 (bài thứ 3 trong ngày theo yêu cầu). Khung 11:00 ngày 20/12 TRỐNG lại – lượt 10:32 làm bài bình thường | 475786384 |
+| 20/12/2026 | Hoàng Hiệp | 12:30 (thay 11:00 – lịch sáng bị gián đoạn) | Hai bờ sông Hàn: bờ Đông hay bờ Tây (QĐ 2451, cảnh quan 29,22 ha) | 476648449 |
+| 20/12/2026 | Sun | 12:45 (thay 09:00 – gián đoạn) | Symphony 5 vị trí (+Threads 12:50 476648648, TikTok 13:00 476648706) | 476648573 |
+| 20/12/2026 | Casamia | 13:15 (thay 09:30 – gián đoạn) | Clubhouse ảnh thực tế 18/12, CSBH 09/09/2026 (+Threads 13:20 476649862, TikTok 13:30 476649885) | 476648893 |
+| 20/12/2026 | Sun | 19:00 | Cora Tower mặt bằng (+Threads 19:05 476650070, TikTok 19:15 476650105) | 476650013 |
+| 20/12/2026 | Casamia | 19:30 | Tổng quan 31,1 ha, 5 dòng SP, ảnh thực tế 18/12 (+Threads 19:35 476650400, TikTok 19:45 476650439) | 476650186 |
