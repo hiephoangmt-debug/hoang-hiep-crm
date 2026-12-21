@@ -568,3 +568,4 @@
 | 21/12/2026 | Casamia | 09:30 Hỏi đáp 02 – Rừng dừa nước có bị san lấp? (477705577) + Threads 09:35 (477751980), TikTok 09:45 (477752017) | |
 | 21/12/2026 | Sun | 19:00 Mặt bằng S-Light Tower – 4 hướng nhìn (477705743) + Threads 19:05 (477752054), TikTok 19:15 (477752096) | |
 | 21/12/2026 | Casamia | 19:30 Hỏi đáp 03 – Phí quản lý (477706574) + Threads 19:35 (477752131), TikTok 19:45 (477752163) | |
+| 21/12/2026 | Sun | 10:00 video Cora Tower "Hơn 6.100 tỷ đang đổ về Hòa Xuân" (477770168) + TikTok 10:05 (477770493), Threads 10:10 (477770536), YouTube Shorts 10:15 (477770578); bìa marketing/video-bia/cora-6100-ty-hoa-xuan-2112.jpg ghép 1,1 giây đầu video | số liệu theo video: Aeon ~4.400 tỷ, nút giao ~1.571 tỷ, 2 THCS 84 + ~90 tỷ |
