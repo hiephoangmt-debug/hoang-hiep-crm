@@ -2100,6 +2100,7 @@ HTML
 	/* ---------------- 03/12 06:30 – Đường Nguyễn Sinh Sắc nối dài (Ban Đô thị HĐND thẩm tra 2/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'duong-nguyen-sinh-sac-noi-dai',
+		'rev'            => 2, // 21/12: tiêu đề, mô tả SEO theo GSC (anh Hiệp duyệt).
 		'title'          => 'Đường Nguyễn Sinh Sắc nối dài hơn 9.400 tỷ đồng: HĐND thẩm tra, trục 60 m nối Đông – Tây Liên Chiểu',
 		'excerpt'        => 'Sáng 2/12/2026, Ban Đô thị HĐND TP Đà Nẵng thẩm tra dự án đường Nguyễn Sinh Sắc nối dài (phường Hòa Khánh): dài khoảng 2,5 km, nền đường 60 m, tổng mức đầu tư sơ bộ hơn 9.400 tỷ đồng, thực hiện 2026 – 2032, trình kỳ họp HĐND cuối năm.',
 		'keyword'        => 'đường Nguyễn Sinh Sắc nối dài',
@@ -2151,8 +2152,8 @@ HTML
 HTML
 		,
 		'seo'            => array(
-			'seo_title' => 'Đường Nguyễn Sinh Sắc nối dài 9.400 tỷ: HĐND thẩm tra',
-			'desc'      => 'Đường Nguyễn Sinh Sắc nối dài (Hòa Khánh, Đà Nẵng): dài khoảng 2,5 km, nền 60 m, sơ bộ hơn 9.400 tỷ đồng, thực hiện 2026 – 2032, HĐND thẩm tra 2/12.',
+			'seo_title' => 'Đường Nguyễn Sinh Sắc nối dài: 9.400 tỷ, làm 2026 – 2032',
+			'desc'      => 'Đường Nguyễn Sinh Sắc nối dài, Liên Chiểu: dài 2,5 km, nền 60 m, hơn 9.400 tỷ, làm 2026 – 2032. Xem hướng tuyến và dự án hưởng lợi.',
 			'points'    => array(
 				'Sáng 2/12/2026, Ban Đô thị HĐND TP Đà Nẵng thẩm tra dự án đường Nguyễn Sinh Sắc nối dài, trình kỳ họp cuối năm 2026',
 				'Tuyến dài khoảng 2,5 km, từ ngã ba Tôn Đức Thắng – Nguyễn Sinh Sắc tới đường Hoàng Văn Thái, nền đường 60 m',

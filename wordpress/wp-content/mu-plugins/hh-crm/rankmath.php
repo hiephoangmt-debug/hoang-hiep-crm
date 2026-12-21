@@ -22,6 +22,18 @@ function hh_rm_project_overrides() {
 			'title' => 'Sun Saphia Residence Đà Nẵng: Giá, mặt bằng %s',
 			'lead'  => 'Sun Saphia Residence Đà Nẵng – căn hộ mặt biển đầu tiên của Sun Group tại Đà Nẵng: tòa 30 tầng (114 m) giao lộ Võ Nguyên Giáp – Trường Sa, 782 căn Studio, 1BR+, 2BR, trần 3,5 m. Giá tham khảo, mặt bằng, chính sách cập nhật.',
 		),
+		// GSC 21/12/2026: 83 lượt hiển thị/tuần, 0 click, vị trí ~12 ("bán căn hộ the monarchy"). Dự án đã bàn giao – bỏ "bảng giá, chính sách" (anh Hiệp duyệt "đăng" 21/12).
+		'the-monarchy-da-nang' => array(
+			'kw'    => 'The Monarchy Đà Nẵng,The Monarchy,bán căn hộ The Monarchy',
+			'title' => 'The Monarchy Đà Nẵng: căn hộ 781 căn gần cầu Rồng',
+			'lead'  => 'The Monarchy Đà Nẵng: 781 căn hộ hai block trên Trần Hưng Đạo, gần cầu Rồng và sông Hàn. Xem pháp lý, tình trạng cư dân và căn mua bán, cho thuê.',
+		),
+		// GSC 21/12/2026: đứng số 1 với "ariyana đà nẵng" nhưng 0 click; condotel mở bán 2016 – 2017, không còn "bảng giá 12/2026".
+		'ariyana-beach-resort-suites-da-nang' => array(
+			'kw'    => 'Ariyana Beach Resort & Suites Đà Nẵng,Ariyana Đà Nẵng,condotel Ariyana',
+			'title' => 'Ariyana Beach Resort & Suites Đà Nẵng: condotel biển Mỹ Khê',
+			'lead'  => 'Ariyana Beach Resort & Suites Đà Nẵng: condotel Sovico ven biển Mỹ Khê, mở bán 2016 – 2017, cam kết lợi nhuận 10%/năm. Xem quy mô, pháp lý, cách mua lại.',
+		),
 		'nobu-da-nang' => array(
 			'kw'     => 'Nobu Residences Đà Nẵng,Nobu Đà Nẵng,bảng giá Nobu Residences Đà Nẵng',
 			'kw_old' => array( 'Nobu Residences Đà Nẵng,Nobu Đà Nẵng,giá Nobu Residences Đà Nẵng' ),
