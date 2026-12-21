@@ -290,6 +290,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'sun-symphony-da-nang-gia-chuyen-nhuong-cho-thue',
+		'rev'      => '2026-12-21', // 21/12: link về bài sổ hồng Sun Symphony.
 		'title'    => 'Sun Symphony Đà Nẵng: giá chuyển nhượng và giá cho thuê 2026',
 		'excerpt'  => 'Giá chuyển nhượng Sun Symphony Đà Nẵng từ khoảng 3,2 tỷ cho Studio, cho thuê 1PN – 2PN khoảng 12 – 25 triệu/tháng. Bảng giá tham khảo theo loại căn.',
 		'keyword'  => 'giá chuyển nhượng Sun Symphony',
@@ -347,6 +348,7 @@ HTML
 <p>Để ở, Sun Symphony phù hợp gia đình muốn sống sát trung tâm, cạnh sông Hàn, nhiều tiện ích nội khu. Để cho thuê, lợi suất phụ thuộc giá chuyển nhượng Sun Symphony lúc mua vào: mua ở mức cao của khoảng giá thì lợi suất cho thuê dài hạn sẽ không lớn.</p>
 <p>Hiệp thường khuyên khách tính lợi suất trên tổng chi phí thực tế (giá mua, nội thất, phí quản lý) thay vì dùng giá thuê cao nhất trên tin rao. Nếu đang phân vân giữa các dự án ven sông, hãy đọc bài <a href="/so-sanh-can-ho-ven-song-han/">so sánh căn hộ ven sông Hàn: Sun Symphony, Sun Ponte, Peninsula</a>.</p>
 
+<p>Chủ đầu tư đã gửi thông báo nhận sổ cho khách hàng, lịch tiếp nhận xem ở bài <a href="/so-hong-sun-symphony-residence/">sổ hồng Sun Symphony Residence</a>.</p>
 <h2>Câu hỏi thường gặp</h2>
 <h3>Sun Symphony Đà Nẵng đã bàn giao chưa?</h3>
 <p>Ba tòa S1, S2, S3 cất nóc tháng 6/2025 và dự án bàn giao căn hộ trong năm 2026; mốc từng căn theo thông báo của chủ đầu tư.</p>

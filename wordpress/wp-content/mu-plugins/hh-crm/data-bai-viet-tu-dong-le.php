@@ -2257,7 +2257,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 3, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 4, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2302,7 +2302,6 @@ HTML
 <li><strong>Hợp đồng và tạm trú:</strong> ghi rõ thời hạn, cọc, điều kiện trả trước hạn; khách nước ngoài cần chủ nhà khai báo lưu trú. Xem thêm <a href="/cho-thue-can-ho-da-nang-hop-dong-thue-tam-tru/">kinh nghiệm hợp đồng thuê và tạm trú</a>.</li>
 </ul>
 <p>So sánh thêm giá thuê các dự án ven sông Hàn khác trong bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a>.</p>
-<p>Chủ căn đang chờ nhận sổ có thể xem lịch tiếp nhận và hồ sơ cần chuẩn bị ở bài <a href="/so-hong-sun-ponte-residence/">sổ hồng Sun Ponte Residence</a>.</p>
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
 <p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
@@ -3308,6 +3307,7 @@ HTML
 	/* ---------------- 03/12 17:30 – Bàn giao thô Symphony 5 ---------------- */
 	$posts[] = array(
 		'slug'     => 'ban-giao-tho-symphony-5-hoan-thien',
+		'rev'      => 2, // 21/12: link về bài sổ hồng Sun Symphony.
 		'title'    => 'Bàn giao thô Symphony 5: nhận gì, tùy chọn hoàn thiện liền tường khoảng 9,5 – 11 triệu/m²',
 		'excerpt'  => 'Symphony 5 – Sun Symphony Residence bàn giao thô: mặt ngoài, cửa nhôm kính, logia hoàn thiện, bên trong để thô. Người mua có thể đăng ký gói hoàn thiện liền tường khi ký HĐMB với đơn giá khoảng 9,5 – 11 triệu/m².',
 		'keyword'  => 'bàn giao thô Symphony 5',
@@ -3354,6 +3354,7 @@ HTML
 <h2>Tự hoàn thiện sau bàn giao thô Symphony 5: cần lưu ý gì?</h2>
 <p>Nếu giữ bàn giao thô Symphony 5, anh chị nên chuẩn bị bản vẽ nội thất trước ngày nhận căn khoảng 2 – 3 tháng, chọn đơn vị thi công có kinh nghiệm làm căn hộ cao tầng và hỏi ban quản lý quy định giờ thi công, vận chuyển vật liệu. Với bàn giao thô Symphony 5, các đầu chờ điện, nước, internet đã có sẵn nên cần bố trí bếp, vệ sinh đúng vị trí đầu chờ để tránh đục phá. Điều hòa khách tự lắp, nên tính trước vị trí cục nóng ở logia.</p>
 <p>Một mẹo nhỏ: so báo giá của đội thi công ngoài với đơn giá gói hoàn thiện của chủ đầu tư theo cùng diện tích thông thủy. Bàn giao thô Symphony 5 chỉ thật sự tiết kiệm khi chi phí tự làm thấp hơn rõ và anh chị có thời gian giám sát.</p>
+<p>Ở các tòa S1, S2, S3 đã bàn giao, chủ đầu tư đã gửi thông báo nhận sổ, xem bài <a href="/so-hong-sun-symphony-residence/">sổ hồng Sun Symphony Residence</a>.</p>
 <h2>Mốc nhận căn liên quan bàn giao thô Symphony 5</h2>
 <ul>
 <li><strong>Nhận căn sử dụng (Sun Early Key):</strong> dự kiến 30/06/2028, khi đã thanh toán tối thiểu 70%.</li>
@@ -5711,25 +5712,27 @@ HTML
 		'sources'  => array( 'https://danang.gov.vn' ),
 	);
 
-	/* ---------------- Sổ hồng Sun Ponte Residence: thông báo nhận Giấy chứng nhận (ảnh thông báo anh Hiệp gửi 20/12/2026). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	/* ---------------- Sổ hồng Sun Symphony Residence: thông báo nhận Giấy chứng nhận (ảnh thông báo anh Hiệp gửi 20/12/2026). Đăng 20/12 18:45 nhầm là Sun Ponte; 21/12 anh Hiệp báo đúng là Sun Symphony, Sun Ponte sắp có sổ → sửa bài, đổi đường dẫn (301 từ link cũ). ---------------- */
 	$posts[] = array(
-		'slug'     => 'so-hong-sun-ponte-residence',
-		'title'    => 'Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị',
-		'excerpt'  => 'Sổ hồng Sun Ponte Residence: chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng, nhận tại 1 Phan Đăng Lưu, Đà Nẵng. Lịch tiếp nhận, nghĩa vụ tài chính và lưu ý khi mua chuyển nhượng.',
-		'keyword'  => 'sổ hồng Sun Ponte Residence',
-		'keywords_extra' => array( 'nhận sổ hồng Sun Ponte', 'Giấy chứng nhận Sun Ponte Residence', 'pháp lý Sun Ponte Residence', 'mua chuyển nhượng Sun Ponte có sổ' ),
-		'project'  => 'sun-ponte-residence',
-		'schedule' => '2026-12-20 18:45', // anh Hiệp duyệt "đăng" 20/12/2026.
+		'slug'     => 'so-hong-sun-symphony-residence',
+		'old_slug' => array( 'so-hong-sun-ponte-residence' ),
+		'rev'      => 2,
+		'title'    => 'Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị',
+		'excerpt'  => 'Sổ hồng Sun Symphony Residence: chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng, nhận tại 1 Phan Đăng Lưu, Đà Nẵng. Lịch tiếp nhận, nghĩa vụ tài chính và lưu ý khi mua chuyển nhượng.',
+		'keyword'  => 'sổ hồng Sun Symphony Residence',
+		'keywords_extra' => array( 'nhận sổ hồng Sun Symphony', 'Giấy chứng nhận Sun Symphony Residence', 'pháp lý Sun Symphony Residence', 'mua chuyển nhượng Sun Symphony có sổ' ),
+		'project'  => 'sun-symphony-residence',
+		'schedule' => '2026-12-20 18:45', // anh Hiệp duyệt "đăng" 20/12/2026; sửa dự án 21/12.
 		'category' => 'Tin dự án',
-		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý' ),
-		'image'    => 'plugin:img/sun-ponte/sun-ponte-nhin-tu-cau-rong.jpg',
-		'image_alt' => 'Sổ hồng Sun Ponte Residence: tòa tháp căn hộ bên sông Hàn nhìn từ cầu Rồng',
+		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý', 'Sun Symphony Residence' ),
+		'image'    => 'plugin:img/sun-symphony/sun-symphony-rp-1.jpg',
+		'image_alt' => 'Sổ hồng Sun Symphony Residence: lối dạo ven sông Hàn của dự án (phối cảnh chủ đầu tư)',
 		'content'  => <<<HTML
-<p><strong>Sổ hồng Sun Ponte Residence</strong> đã bắt đầu đến tay khách hàng. Hiệp vừa nhận được một thông báo của chủ đầu tư gửi khách hàng mua căn hộ Sun Ponte, mời khách hoàn thành nghĩa vụ tài chính và đến nhận Giấy chứng nhận (sổ hồng). Thông báo này dành cho khách ký hợp đồng mua bán ngày 25/09/2024.</p>
-<p>Dự án bắt đầu bàn giao căn hộ tòa tháp từ tháng 3/2026. Sau khoảng 9 tháng, việc trả sổ hồng Sun Ponte Residence là mốc pháp lý quan trọng với cả người đang ở, người cho thuê và người định bán lại. Bài này tóm tắt nội dung thông báo về sổ hồng Sun Ponte Residence và những việc anh chị nên làm.</p>
+<p><strong>Sổ hồng Sun Symphony Residence</strong> đã bắt đầu đến tay khách hàng. Hiệp vừa nhận được một thông báo của chủ đầu tư gửi khách hàng mua căn hộ Sun Symphony, mời khách hoàn thành nghĩa vụ tài chính và đến nhận Giấy chứng nhận (sổ hồng). Thông báo này dành cho khách ký hợp đồng mua bán ngày 25/09/2024.</p>
+<p>Sun Symphony Residence bắt đầu bàn giao căn hộ các tòa S1, S2, S3 từ tháng 5/2026. Việc trả sổ hồng Sun Symphony Residence là mốc pháp lý quan trọng với cả người đang ở, người cho thuê và người định bán lại. Bài này tóm tắt nội dung thông báo về sổ hồng Sun Symphony Residence và những việc anh chị nên làm.</p>
 <!--hh-featured-->
-<h2>Sổ hồng Sun Ponte Residence: thông báo nói gì?</h2>
-<p>Thông báo nhận sổ hồng Sun Ponte Residence gồm ba phần: nghĩa vụ tài chính, thủ tục nhận Giấy chứng nhận và các lưu ý. Hiệp tóm tắt hai phần đầu như sau:</p>
+<h2>Sổ hồng Sun Symphony Residence: thông báo nói gì?</h2>
+<p>Thông báo nhận sổ hồng Sun Symphony Residence gồm ba phần: nghĩa vụ tài chính, thủ tục nhận Giấy chứng nhận và các lưu ý. Hiệp tóm tắt hai phần đầu như sau:</p>
 <table>
 <tr><th>Mục</th><th>Nội dung trong thông báo</th></tr>
 <tr><td>Nghĩa vụ tài chính</td><td>Hoàn thành nghĩa vụ tài chính theo hợp đồng mua bán, thanh toán các khoản phí liên quan đến việc cấp Giấy chứng nhận theo Phụ lục A kèm thông báo</td></tr>
@@ -5739,11 +5742,11 @@ HTML
 <tr><td>Nơi nhận tại Đà Nẵng</td><td>Số 1 Phan Đăng Lưu, phường Hòa Cường, TP Đà Nẵng</td></tr>
 <tr><td>Nơi nhận tại Hà Nội</td><td>Tầng 1, tòa T1 Sun Grand City Ancora Residence, số 3 Lương Yên, phường Hai Bà Trưng</td></tr>
 </table>
-<p>Mỗi khách hàng nhận thông báo sổ hồng Sun Ponte Residence theo hợp đồng của mình, nên hạn chót và danh mục phí có thể khác nhau. Anh chị nên đọc đúng thông báo và Phụ lục A gửi cho căn của mình, không dựa vào thông báo của căn khác.</p>
-<!--hh-img:img/sun-ponte/sun-ponte-thap-va-cau-tran-thi-ly.jpg|Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận cho khách hàng (phối cảnh tòa tháp và cầu Trần Thị Lý)-->
+<p>Mỗi khách hàng nhận thông báo sổ hồng Sun Symphony Residence theo hợp đồng của mình, nên hạn chót và danh mục phí có thể khác nhau. Anh chị nên đọc đúng thông báo và Phụ lục A gửi cho căn của mình, không dựa vào thông báo của căn khác.</p>
+<!--hh-img:img/sun-symphony/sun-symphony-rp-4.jpg|Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận cho khách hàng (phối cảnh ven sông Hàn)-->
 
-<h2>Nhận sổ hồng Sun Ponte Residence: các bước nên làm</h2>
-<p>Từ nội dung thông báo, Hiệp gợi ý anh chị đi theo thứ tự sau để nhận sổ hồng Sun Ponte Residence cho gọn:</p>
+<h2>Nhận sổ hồng Sun Symphony Residence: các bước nên làm</h2>
+<p>Từ nội dung thông báo, Hiệp gợi ý anh chị đi theo thứ tự sau để nhận sổ hồng Sun Symphony Residence cho gọn:</p>
 <ol>
 <li>Kiểm tra thông báo và Phụ lục A: xem khoản phí nào cần nộp, hạn nộp, tài khoản nhận tiền.</li>
 <li>Đối chiếu với hợp đồng mua bán: đợt thanh toán cuối đã đóng đủ chưa, có khoản phí nào còn treo không.</li>
@@ -5753,41 +5756,40 @@ HTML
 </ol>
 <p>Nếu người đứng tên không tự đến được, anh chị nên hỏi trước chủ đầu tư về giấy ủy quyền cần có, tránh phải đi lại nhiều lần.</p>
 
-<h2>Sổ hồng Sun Ponte Residence giúp gì cho chủ căn?</h2>
-<p>Khi đã có sổ hồng Sun Ponte Residence, việc bán lại không còn phải chuyển nhượng hợp đồng qua chủ đầu tư mà làm hợp đồng công chứng và sang tên như nhà đất thông thường. Sổ cũng là giấy tờ ngân hàng cần khi chủ căn muốn thế chấp vay vốn.</p>
-<p>Với khách thuê dài hạn hoặc khách nước ngoài, căn có sổ giúp chủ nhà làm hợp đồng thuê, khai báo lưu trú rõ ràng hơn. Giá thuê hiện tại theo từng loại căn có ở bài <a href="/thue-can-ho-sun-ponte-residence/">thuê căn hộ Sun Ponte Residence</a>.</p>
-<!--hh-img:img/sun-ponte/sun-ponte-chieu-cao-tang.jpg|Căn hộ có sổ hồng Sun Ponte Residence thuận lợi hơn khi bán lại, cho thuê hoặc thế chấp vay (phối cảnh chủ đầu tư)-->
+<h2>Sổ hồng Sun Symphony Residence giúp gì cho chủ căn?</h2>
+<p>Khi đã có sổ hồng Sun Symphony Residence, việc bán lại không còn phải chuyển nhượng hợp đồng qua chủ đầu tư mà làm hợp đồng công chứng và sang tên như nhà đất thông thường. Sổ cũng là giấy tờ ngân hàng cần khi chủ căn muốn thế chấp vay vốn.</p>
+<p>Với khách thuê dài hạn hoặc khách nước ngoài, căn có sổ giúp chủ nhà làm hợp đồng thuê, khai báo lưu trú rõ ràng hơn. Giá thuê, giá chuyển nhượng theo từng loại căn có ở bài <a href="/sun-symphony-da-nang-gia-chuyen-nhuong-cho-thue/">Sun Symphony Đà Nẵng giá chuyển nhượng, cho thuê</a>.</p>
 
-<h2>Mua chuyển nhượng Sun Ponte: hỏi gì về sổ hồng?</h2>
-<p>Người mua lại căn trong giai đoạn này nên hỏi rõ căn đã nhận sổ hồng Sun Ponte Residence chưa. Có hai trường hợp:</p>
+<h2>Mua chuyển nhượng Sun Symphony: hỏi gì về sổ hồng?</h2>
+<p>Người mua lại căn trong giai đoạn này nên hỏi rõ căn đã nhận sổ hồng Sun Symphony Residence chưa. Có hai trường hợp:</p>
 <table>
 <tr><th>Tình trạng căn</th><th>Cách giao dịch</th><th>Cần kiểm tra</th></tr>
 <tr><td>Đã nhận sổ</td><td>Hợp đồng chuyển nhượng công chứng, sang tên tại cơ quan đăng ký đất đai</td><td>Bản gốc sổ, sổ có đang thế chấp ngân hàng không</td></tr>
 <tr><td>Chưa nhận sổ</td><td>Chuyển nhượng hợp đồng mua bán, có xác nhận của chủ đầu tư</td><td>Đợt thanh toán còn lại, thông báo nhận sổ đã có chưa, ai nộp các khoản phí cấp sổ</td></tr>
 </table>
-<p>Với căn chưa nhận sổ nhưng đã có thông báo, hai bên nên thỏa thuận rõ ai nộp các khoản theo Phụ lục A và ai đứng tên nhận sổ. Quy trình giấy tờ chi tiết có trong bài <a href="/mua-can-ho-chuyen-nhuong-da-nang-quy-trinh-giay-to/">mua căn hộ chuyển nhượng Đà Nẵng: quy trình, giấy tờ</a>. Mặt bằng giá bán lại xem thêm bài <a href="/sun-ponte-residence-gia-chuyen-nhuong-cho-thue/">Sun Ponte Residence giá chuyển nhượng, cho thuê</a>.</p>
+<p>Với căn chưa nhận sổ nhưng đã có thông báo, hai bên nên thỏa thuận rõ ai nộp các khoản theo Phụ lục A và ai đứng tên nhận sổ. Quy trình giấy tờ chi tiết có trong bài <a href="/mua-can-ho-chuyen-nhuong-da-nang-quy-trinh-giay-to/">mua căn hộ chuyển nhượng Đà Nẵng: quy trình, giấy tờ</a>.</p>
 
-<h2>Sổ hồng Sun Ponte Residence và các dự án Sun Group khác</h2>
-<p>Sun Ponte Residence là tổ hợp 495 căn hộ, 7 penthouse và 26 shophouse bên sông Hàn, giữa cầu Rồng và cầu Trần Thị Lý, do Sun Group phát triển (theo <a href="https://e.vnexpress.net/photo/vietnamproperty/sun-ponte-residence-after-two-years-of-construction-5086492.html" target="_blank" rel="noopener">VnExpress</a>). Thông tin về 7 căn tầng cao có ở bài <a href="/penthouse-sun-ponte-residence/">penthouse Sun Ponte Residence</a>.</p>
-<p>Với dự án đang bàn giao như Sun Saphia, quy trình cấp sổ có thể tham khảo ở bài <a href="/thu-tuc-cap-so-hong-sun-saphia-residence/">thủ tục cấp sổ hồng Sun Saphia Residence</a>. Toàn bộ thông tin dự án, mặt bằng, giá xem tại trang <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>.</p>
-<p>Anh chị đang có căn cần hỏi về sổ hồng Sun Ponte Residence, hoặc muốn mua lại căn đã có sổ, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ kiểm tra giấy tờ.</p>
+<h2>Sổ hồng Sun Symphony Residence và các dự án Sun Group khác</h2>
+<p>Sun Symphony Residence rộng khoảng 8 ha bên sông Hàn, gồm 3 tòa căn hộ S1, S2, S3 với 1.313 căn hộ, 77 shop khối đế và 200 sản phẩm thấp tầng (theo <a href="https://cafeland.vn/du-an/du-an-sun-symphony-residence-da-nang-4336.html" target="_blank" rel="noopener">CafeLand</a>). Toàn bộ thông tin dự án, mặt bằng, giá xem tại trang <a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a>.</p>
+<p>Tổ hợp <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a> cạnh cầu Rồng cũng đang bàn giao và sắp đến lượt trả sổ. Quy trình cấp sổ ở dự án đang bàn giao khác có thể tham khảo bài <a href="/thu-tuc-cap-so-hong-sun-saphia-residence/">thủ tục cấp sổ hồng Sun Saphia Residence</a>.</p>
+<p>Anh chị đang có căn cần hỏi về sổ hồng Sun Symphony Residence, hoặc muốn mua lại căn đã có sổ, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ kiểm tra giấy tờ.</p>
 HTML
 		,
 		'seo'      => array(
-			'seo_title' => 'Sổ hồng Sun Ponte Residence: lịch nhận sổ, 2 nơi tiếp nhận',
-			'desc'      => 'Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận sổ tại 1 Phan Đăng Lưu, Đà Nẵng. Giờ tiếp nhận, hồ sơ cần chuẩn bị, lưu ý khi mua lại căn.',
+			'seo_title' => 'Sổ hồng Sun Symphony Residence: lịch nhận sổ, 2 nơi nhận',
+			'desc'      => 'Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận sổ tại 1 Phan Đăng Lưu, Đà Nẵng. Giờ tiếp nhận, hồ sơ cần chuẩn bị, lưu ý khi mua lại căn.',
 			'points'    => array(
 				'Chủ đầu tư gửi thông báo nhận Giấy chứng nhận cho khách ký hợp đồng 25/09/2024',
 				'Tiếp nhận thứ Hai, thứ Ba và sáng thứ Bảy tại 1 Phan Đăng Lưu, Đà Nẵng',
 				'Mua lại căn đã có sổ: hợp đồng công chứng và sang tên',
 			),
 			'faq'       => array(
-				array( 'Sun Ponte Residence đã có sổ hồng chưa?', 'Chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng; mỗi căn nhận theo thông báo riêng của hợp đồng.' ),
-				array( 'Nhận sổ hồng Sun Ponte ở đâu?', 'Tại Đà Nẵng: số 1 Phan Đăng Lưu, phường Hòa Cường. Tại Hà Nội: tầng 1 tòa T1 Sun Grand City Ancora Residence, số 3 Lương Yên.' ),
-				array( 'Giờ tiếp nhận nhận sổ Sun Ponte?', 'Thứ Hai, thứ Ba 9h00 – 11h30 và 13h30 – 17h00; sáng thứ Bảy 9h00 – 12h00.' ),
+				array( 'Sun Symphony Residence đã có sổ hồng chưa?', 'Chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng; mỗi căn nhận theo thông báo riêng của hợp đồng.' ),
+				array( 'Nhận sổ hồng Sun Symphony ở đâu?', 'Tại Đà Nẵng: số 1 Phan Đăng Lưu, phường Hòa Cường. Tại Hà Nội: tầng 1 tòa T1 Sun Grand City Ancora Residence, số 3 Lương Yên.' ),
+				array( 'Giờ tiếp nhận nhận sổ Sun Symphony?', 'Thứ Hai, thứ Ba 9h00 – 11h30 và 13h30 – 17h00; sáng thứ Bảy 9h00 – 12h00.' ),
 			),
 		),
-		'sources'  => array( 'https://e.vnexpress.net/photo/vietnamproperty/sun-ponte-residence-after-two-years-of-construction-5086492.html' ),
+		'sources'  => array( 'https://cafeland.vn/du-an/du-an-sun-symphony-residence-da-nang-4336.html' ),
 	);
 	return $posts;
 }

@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.547 (21/12/2026)
+- Sửa bài sổ hồng: thông báo nhận sổ là của Sun Symphony Residence (không phải Sun Ponte). Đổi đường dẫn sang /so-hong-sun-symphony-residence/ (301 từ link cũ), gỡ link trên 2 bài Sun Ponte, thêm link về từ bài Sun Symphony.
+
 ## 2.20.546 (20/12/2026)
 - Đăng bài sổ hồng Sun Ponte Residence; link về từ bài giá chuyển nhượng, cho thuê Sun Ponte và bài thuê căn hộ Sun Ponte.
 

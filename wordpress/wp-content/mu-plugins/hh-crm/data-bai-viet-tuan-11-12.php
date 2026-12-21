@@ -574,7 +574,7 @@ HTML
 		'slug'     => 'sun-ponte-residence-gia-chuyen-nhuong-cho-thue',
 		'title'    => 'Sun Ponte Residence: giá chuyển nhượng, giá cho thuê và các loại căn 2026',
 		'excerpt'  => 'Sun Ponte Residence cạnh cầu Rồng: 495 căn hộ, 7 penthouse, 26 shophouse; chuyển nhượng khoảng 70 – 112 triệu/m² (10/2026), cho thuê studio 11 – 17 triệu, 2PN 25 – 38 triệu/tháng (bảng giá thuê 11/2026).',
-		'rev'      => '2026-12-20', // Giá thuê theo bảng căn cho thuê 11/2026.
+		'rev'      => '2026-12-21', // Giá thuê theo bảng căn cho thuê 11/2026.
 		'keyword'  => 'Sun Ponte Residence',
 		'project'  => 'sun-ponte-residence',
 		'week'     => 12,
@@ -648,7 +648,6 @@ HTML
 <h3>Căn Sun Ponte đang bàn giao mua chuyển nhượng thế nào?</h3>
 <p>Nếu căn chưa có sổ, giao dịch là chuyển nhượng hợp đồng mua bán: công chứng văn bản chuyển nhượng và nộp chủ đầu tư xác nhận. Xem chi tiết tại bài <a href="/mua-can-ho-chuyen-nhuong-da-nang-quy-trinh-giay-to/">mua căn hộ chuyển nhượng Đà Nẵng</a>.</p>
 
-<p>Căn đã nhận sổ giao dịch nhanh và dễ vay hơn; lịch nhận sổ xem tại bài <a href="/so-hong-sun-ponte-residence/">sổ hồng Sun Ponte Residence</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Sun Ponte phù hợp người cần căn nhỏ ở vị trí trung tâm để ở hoặc cho thuê. Vì giá chuyển nhượng Sun Ponte Residence thuộc nhóm cao, anh chị nên lập bảng dòng tiền với giá thuê ở mức giữa khoảng tham khảo, trừ phí quản lý, nội thất và thời gian trống phòng trước khi quyết định. Nếu đang cân nhắc giữa các dự án ven sông, xem bài <a href="/so-sanh-can-ho-ven-song-han/">so sánh Sun Symphony, Sun Ponte, Peninsula</a>; nếu cho khách nước ngoài thuê, lưu ý quy định khai báo tạm trú tại bài <a href="/cho-thue-can-ho-da-nang-hop-dong-thue-tam-tru/">cho thuê căn hộ Đà Nẵng</a>.</p>
 <p>Xem trang dự án <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận danh sách căn Sun Ponte đang chuyển nhượng và cho thuê thật, kèm giá chuyển nhượng Sun Ponte Residence cập nhật.</p>

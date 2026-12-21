@@ -1549,7 +1549,7 @@
             "title": "Thuê căn hộ Sun Ponte Residence 2026: giá thuê studio đến 3PN full nội thất bên sông Hàn, cạnh cầu Rồng",
             "publish": "2026-11-29 08:15",
             "file": "bai/thue-can-ho-sun-ponte-residence.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "thue-can-ho-masteri-rivera-danang",
@@ -1737,8 +1737,9 @@
         {
             "slug": "ban-giao-tho-symphony-5-hoan-thien",
             "title": "Bàn giao thô Symphony 5: nhận gì, tùy chọn hoàn thiện liền tường khoảng 9,5 – 11 triệu/m²",
-            "publish": "2026-12-03 19:30",
-            "file": "bai/ban-giao-tho-symphony-5-hoan-thien.txt"
+            "publish": "2026-12-03 17:30",
+            "file": "bai/ban-giao-tho-symphony-5-hoan-thien.txt",
+            "rev": 2
         },
         {
             "slug": "can-studio-cora-tower-32-m2",
@@ -2227,10 +2228,14 @@
             "file": "bai/bang-gia-nha-dat-da-nang-thang-12-2026.txt"
         },
         {
-            "slug": "so-hong-sun-ponte-residence",
-            "title": "Sổ hồng Sun Ponte Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị",
+            "slug": "so-hong-sun-symphony-residence",
+            "title": "Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị",
             "publish": "2026-12-20 18:45",
-            "file": "bai/so-hong-sun-ponte-residence.txt"
+            "file": "bai/so-hong-sun-symphony-residence.txt",
+            "rev": 2,
+            "old_slug": [
+                "so-hong-sun-ponte-residence"
+            ]
         }
     ]
 }
