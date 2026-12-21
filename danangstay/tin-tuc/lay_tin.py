@@ -1,11 +1,11 @@
 """Lấy tin du lịch Đà Nẵng – Hội An – Huế mới (48 giờ) từ RSS, bỏ tin đã viết trên danangstay.com.vn.
 In ra JSON danh sách ứng viên. Chạy: python3 lay_tin.py"""
 import json, re, sys, html, urllib.request, urllib.parse, email.utils, datetime as dt
-FEEDS = {"Tuổi Trẻ": "https://tuoitre.vn/rss/du-lich.rss", "VietNamNet": "https://vietnamnet.vn/rss/du-lich.rss", "Báo Văn hóa": "https://baovanhoa.vn/rss/du-lich.rss"}
+FEEDS = {"Tuổi Trẻ": "https://tuoitre.vn/rss/du-lich.rss", "VietNamNet": "https://vietnamnet.vn/rss/du-lich.rss", "Báo Văn hóa": "https://baovanhoa.vn/rss/du-lich.rss", "Báo Đà Nẵng": "https://baodanang.vn/rss/du-lich"}
 KEY = re.compile(r"Đà Nẵng|Hội An|Huế|Sơn Trà|Bà Nà|Mỹ Sơn|Cù Lao Chàm|Quảng Nam|Ngũ Hành Sơn|Hải Vân|Mỹ Khê|Mân Thái|Lăng Cô|Tam Kỳ|miền Trung", re.I)
 SITE = "https://danangstay.com.vn/wp-json/wp/v2/posts"
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 DanangStayBot"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
 def used(link):
     try:
