@@ -181,6 +181,7 @@ HTML
 	/* ---------------- 3. Casamia Balanca – Tiện ích ---------------- */
 	$posts[] = array(
 		'slug'     => 'tien-ich-casamia-balanca-5-cong-vien',
+		'rev'      => 2, // 21/12: link tới bài M Village.
 		'title'    => 'Tiện ích Casamia Balanca: 5 công viên chủ đề, bể bơi Olympic, bến du thuyền trong khu 31,1 ha',
 		'excerpt'  => 'Tiện ích Casamia Balanca Hội An: 5 công viên chủ đề (Wellness, Sport Park, Grand Central Park, Floral Park, Nipa Park), bể bơi tiêu chuẩn Olympic, khách sạn 5*, bến du thuyền, trường mầm non quốc tế – tiện ích theo từng phân khu.',
 		'keyword'  => 'tiện ích Casamia Balanca',
@@ -238,6 +239,7 @@ HTML
 <p>Theo chính sách áp dụng từ 09/09/2026 đến khi chủ đầu tư ban hành chính sách thay thế, khách mua được miễn phí 2 năm phí quản lý khu đô thị và 1 năm Fitness &amp; Pool tại Clubhouse Casamia. Toàn bộ chiết khấu, thuê lại xem bài <a href="/chinh-sach-ban-hang-casamia-balanca/">chính sách bán hàng Casamia Balanca</a>.</p>
 <h2>Điểm cần hỏi rõ khi đánh giá tiện ích</h2>
 <p>Một phần tiện ích Casamia Balanca thể hiện theo quy hoạch và phối cảnh chủ đầu tư; ảnh flycam cho thấy nhiều dãy nhà vườn vẫn đang thi công. Trước khi ký, anh chị nên hỏi tiện ích nào đã vận hành, tiện ích nào hoàn thiện theo giai đoạn, và phí sử dụng sau thời gian miễn phí. Thông tin về chủ đầu tư có thể tham khảo bài trên <a href="https://tapchicongthuong.vn/tap-doan-dat-phuong--dpg--cho-doi--cu-hich--tu-du-an-casamia-balanca-127046.htm" target="_blank" rel="noopener">Tạp chí Công Thương</a>.</p>
+<p>Park Home được thiết kế theo mô hình lưu trú cùng M Village, xem bài <a href="/m-village-park-home-casamia-balanca/">M Village và Park Home Casamia Balanca</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Mỗi lần dẫn khách đi xem, điều Hiệp thấy khách thích nhất ở tiện ích Casamia Balanca là quỹ đất công viên lớn và dòng sông nội khu – thứ khó tìm ở các dự án nhà phố trong phố. Khách mua để ở nên chọn Park Home sát Grand Central Park; khách cho thuê nghỉ dưỡng nên xem La Riva, Forestside vì hồ bơi riêng và cảnh quan sông, rừng dừa là điểm bán phòng tốt.</p>
 <p>Cần bảng hàng từng phân khu, sơ đồ vị trí căn so với tiện ích, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo). Thông tin dự án xem tại trang <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a>.</p>

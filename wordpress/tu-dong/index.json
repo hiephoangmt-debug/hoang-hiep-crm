@@ -1225,7 +1225,8 @@
             "slug": "tien-ich-casamia-balanca-5-cong-vien",
             "title": "Tiện ích Casamia Balanca: 5 công viên chủ đề, bể bơi Olympic, bến du thuyền trong khu 31,1 ha",
             "publish": "2026-11-24 12:15",
-            "file": "bai/tien-ich-casamia-balanca-5-cong-vien.txt"
+            "file": "bai/tien-ich-casamia-balanca-5-cong-vien.txt",
+            "rev": 2
         },
         {
             "slug": "gia-biet-thu-furama-villas-da-nang-2026",
@@ -2137,7 +2138,8 @@
             "slug": "bep-park-home-casamia-balanca",
             "title": "Bếp Park Home Casamia Balanca: quầy đảo cong ốp gạch thẻ đỏ đất nung giữa nền gỗ trung tính",
             "publish": "2026-12-15 09:30",
-            "file": "bai/bep-park-home-casamia-balanca.txt"
+            "file": "bai/bep-park-home-casamia-balanca.txt",
+            "rev": 2
         },
         {
             "slug": "gia-penthouse-spana-tower-tang-22",
@@ -2241,7 +2243,7 @@
         {
             "slug": "m-village-park-home-casamia-balanca",
             "title": "M Village và Park Home Casamia Balanca: mô hình lưu trú mới cho căn nhà ở Hội An",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-21 19:30",
             "file": "bai/m-village-park-home-casamia-balanca.txt"
         }
     ]

@@ -4967,6 +4967,7 @@ HTML
 	/* ---------------- 15/12 09:30 – Bếp Park Home Casamia Balanca: quầy cong ốp gạch thẻ đỏ đất nung (ảnh CĐT 14/12) ---------------- */
 	$posts[] = array(
 		'slug'     => 'bep-park-home-casamia-balanca',
+		'rev'      => 2, // 21/12: link tới bài M Village.
 		'title'    => 'Bếp Park Home Casamia Balanca: quầy đảo cong ốp gạch thẻ đỏ đất nung giữa nền gỗ trung tính',
 		'excerpt'  => 'Chủ đầu tư Casamia Balanca vừa công bố hình ảnh bếp Park Home: tủ và kệ gỗ tông trung tính, điểm nhấn là quầy đảo bo cong ốp gạch thẻ nhỏ màu đỏ đất nung, hoàn thiện thủ công. Hiệp tóm tắt chi tiết thiết kế và những điều nên hỏi khi chọn gói nội thất.',
 		'keyword'  => 'bếp Park Home Casamia Balanca',
@@ -5022,6 +5023,7 @@ HTML
 <li><strong>Mặt quầy:</strong> mặt đá sáng màu dễ thấy vết bẩn từ dầu, cà phê; nên lau ngay sau khi dùng.</li>
 <li><strong>Giữ đồng bộ:</strong> nếu muốn thay đổi bếp sau này, nên giữ quầy gạch thẻ làm điểm nhấn vì đó là chi tiết khó thay thế.</li>
 </ul>
+<p>Phòng ngủ, phòng khách Park Home theo định hướng lưu trú cùng M Village xem ở bài <a href="/m-village-park-home-casamia-balanca/">M Village và Park Home Casamia Balanca</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Bếp Park Home Casamia Balanca theo hướng ấm, mộc, hợp với gia đình ở thật hoặc cho thuê nghỉ dưỡng dài ngày. Hình ảnh trong bài là phối cảnh và ảnh chủ đầu tư công bố. Khi chọn căn, anh chị nên hỏi rõ gói bàn giao: căn <strong>bàn giao thô</strong> hay <strong>có nội thất</strong>, quầy đảo gạch thẻ và thiết bị bếp có nằm trong gói hay không, và thương hiệu thiết bị cụ thể. Chính sách Park Home hiện có cả phương án nhận thô và phương án full nội thất – xem chi tiết trên <a href="/du-an/casamia-balanca-hoi-an/">trang dự án Casamia Balanca</a>.</p>
 HTML
@@ -5800,7 +5802,7 @@ HTML
 		'keyword'  => 'M Village Casamia Balanca',
 		'keywords_extra' => array( 'Park Home Casamia Balanca', 'M Village Hội An', 'nhà nghỉ dưỡng cho thuê Hội An', 'Casamia Balanca khai thác lưu trú' ),
 		'project'  => 'casamia-balanca-hoi-an',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-21 19:30', // anh Hiệp duyệt "đăng" 21/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Casamia Balanca', 'Park Home', 'Nội thất', 'Biệt thự Hội An' ),
 		'image'    => 'plugin:img/casamia-balanca/park-home-m-village-phong-khach.jpg',
