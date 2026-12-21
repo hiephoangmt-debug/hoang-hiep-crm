@@ -564,3 +564,7 @@
 | 20/12/2026 | YouTube Shorts | 13:50 | Hà Nội đi Tây, TP.HCM đi Đông – Nam: Đà Nẵng sẽ lớn lên về hướng nào? (476671481) | – |
 | 20/12/2026 | Sun | 16:45 video Spana – "Đầu cầu Hòa Xuân 730 ngày nữa sẽ ra sao? 1.378 tỷ đổ vào nút giao" (anh Hiệp: bỏ chữ "chân cầu", dùng "đầu cầu"); bìa marketing/video-bia/spana-cau-hoa-xuan-2012-v2.jpg | FB 476791040 · TikTok 16:50 476791062 · Threads 16:55 476791091 · YouTube 17:05 476791129 |
 | 20/12/2026 | Sun | 16:45 bài video Spana CŨ (sai video) đã lên https://facebook.com/122133856682959777/posts/1927118755128372 – anh Hiệp cần xoá tay | thay bằng bản 4 "Cửa ngõ Hòa Xuân 730 ngày nữa sẽ ra sao? Hơn 1.570 tỷ" (số đúng theo báo: tổng mức đầu tư hơn 1.570 tỷ; 1.378 là số cũ trong web, cần sửa) – FB 17:15 476810994 · TikTok 17:20 476811116 · Threads 17:25 476811161 · YouTube 17:30 476811315; bìa marketing/video-bia/spana-cua-ngo-hoa-xuan-2012-v4.jpg |
+| 21/12/2026 | Sun | 09:00 Sổ hồng Sun Symphony Residence – lịch nhận sổ (477751581; ban đầu ghi nhầm Ponte, anh Hiệp sửa: "Nhầm bài ponte qua sym rồi") + Threads 09:05 (477751857), TikTok 09:15 (477751911) | link /du-an/sun-symphony-residence/ |
+| 21/12/2026 | Casamia | 09:30 Hỏi đáp 02 – Rừng dừa nước có bị san lấp? (477705577) + Threads 09:35 (477751980), TikTok 09:45 (477752017) | |
+| 21/12/2026 | Sun | 19:00 Mặt bằng S-Light Tower – 4 hướng nhìn (477705743) + Threads 19:05 (477752054), TikTok 19:15 (477752096) | |
+| 21/12/2026 | Casamia | 19:30 Hỏi đáp 03 – Phí quản lý (477706574) + Threads 19:35 (477752131), TikTok 19:45 (477752163) | |
