@@ -1,7 +1,7 @@
 {
- "version": "2.20.546",
+ "version": "2.20.547",
  "theme": "2.16.81",
- "commit": "4954e1c7431c71bb798e9b68af43743ebb777ca2",
- "manifest_sha": "26f3e563c0b54ac3f09b083889a1395b05b10d2fea6b44761c4f9eacb232499d",
+ "commit": "9e9154de39d5b9dac706116fee0277f7ff13e4ad",
+ "manifest_sha": "55cc1832d412ca7e6ceaaf4df9bdbd5bbfec242128d23c121b486fe6429994ef",
  "files": 3025
 }
