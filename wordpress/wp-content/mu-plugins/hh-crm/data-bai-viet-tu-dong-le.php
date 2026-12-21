@@ -5791,6 +5791,78 @@ HTML
 		),
 		'sources'  => array( 'https://cafeland.vn/du-an/du-an-sun-symphony-residence-da-nang-4336.html' ),
 	);
+
+	/* ---------------- Park Home Casamia Balanca hợp tác M Village (bài + 4 ảnh chủ đầu tư anh Hiệp gửi 21/12/2026). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'm-village-park-home-casamia-balanca',
+		'title'    => 'M Village và Park Home Casamia Balanca: mô hình lưu trú mới cho căn nhà ở Hội An',
+		'excerpt'  => 'Casamia Balanca hợp tác M Village đưa mô hình lưu trú thế hệ mới vào Park Home: thiết kế tối giản, tối ưu công năng, trải nghiệm cá nhân hóa, từ nội thất đến định hướng vận hành.',
+		'keyword'  => 'M Village Casamia Balanca',
+		'keywords_extra' => array( 'Park Home Casamia Balanca', 'M Village Hội An', 'nhà nghỉ dưỡng cho thuê Hội An', 'Casamia Balanca khai thác lưu trú' ),
+		'project'  => 'casamia-balanca-hoi-an',
+		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia Balanca', 'Park Home', 'Nội thất', 'Biệt thự Hội An' ),
+		'image'    => 'plugin:img/casamia-balanca/park-home-m-village-phong-khach.jpg',
+		'image_alt' => 'M Village Casamia Balanca: phòng khách Park Home nhìn ra sân vườn (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>M Village Casamia Balanca</strong> là cái tên mới xuất hiện trong thông tin chủ đầu tư công bố tháng 12/2026: dòng nhà Park Home tại Casamia Balanca Hội An được phát triển cùng M Village, một thương hiệu theo mô hình lưu trú (hospitality) thế hệ mới. Hợp tác này đi từ thiết kế nội thất, lựa chọn vật liệu, cách tổ chức không gian đến định hướng vận hành.</p>
+<p>Bài này tóm tắt những gì chủ đầu tư đã công bố về M Village Casamia Balanca, và những câu hỏi anh chị nên đặt ra nếu mua Park Home để vừa ở vừa cho thuê.</p>
+<!--hh-featured-->
+<h2>M Village Casamia Balanca: hợp tác này là gì?</h2>
+<p>Theo chủ đầu tư, trong hợp tác M Village Casamia Balanca, M Village phát triển mô hình lưu trú kết hợp bốn yếu tố: thiết kế tối giản, chú trọng công năng, trải nghiệm cá nhân hóa và tinh thần kết nối cộng đồng. Mỗi điểm lưu trú được định hình không chỉ bởi tiện nghi cần thiết, mà còn bởi cách tổ chức không gian, dịch vụ và trải nghiệm tạo cảm giác gần gũi cho khách.</p>
+<p>Với M Village Casamia Balanca, định hướng đó được đưa vào Park Home. Chủ đầu tư cho biết Park Home được đầu tư để đáp ứng nhu cầu lưu trú, nghỉ dưỡng và trải nghiệm tại Hội An, nơi khách có xu hướng ở dài ngày hơn và sống linh hoạt hơn.</p>
+<table>
+<tr><th>Hạng mục</th><th>Nội dung chủ đầu tư công bố</th></tr>
+<tr><td>Đơn vị hợp tác</td><td>M Village – mô hình lưu trú thế hệ mới</td></tr>
+<tr><td>Sản phẩm áp dụng</td><td>Park Home tại Casamia Balanca Hội An</td></tr>
+<tr><td>Phạm vi</td><td>Thiết kế nội thất, vật liệu, tổ chức không gian, định hướng vận hành</td></tr>
+<tr><td>Tinh thần thiết kế</td><td>Tối giản, tối ưu công năng, cá nhân hóa trải nghiệm, kết nối cộng đồng</td></tr>
+<tr><td>Thông điệp</td><td>"An nhàn khai thác – an tâm sinh lời"</td></tr>
+</table>
+
+<h2>Nội thất Park Home theo tinh thần M Village Casamia Balanca</h2>
+<p>Bộ phối cảnh M Village Casamia Balanca do chủ đầu tư công bố cho thấy một ngôn ngữ thiết kế khá nhất quán: tường sáng màu, sàn gỗ, đồ gỗ tông trung tính, điểm nhấn bằng tranh màu cam, xanh rêu và vàng. Không gian không chất nhiều đồ, mỗi món đều có công dụng rõ.</p>
+<!--hh-img:img/casamia-balanca/park-home-m-village-phong-ngu.jpg|M Village Casamia Balanca: phòng ngủ Park Home giường gỗ thấp, tranh màu cam, tủ âm tường (phối cảnh chủ đầu tư)-->
+<p>Phòng ngủ dùng giường gỗ chân thấp, đầu giường bọc vải xanh, hai bàn đầu giường có ngăn kéo và đèn đọc sách riêng. Tủ áo âm tường nằm sát lối vào, phù hợp khách ở dài ngày cần chỗ cất đồ. Góc đọc sách đặt ghế lười, kệ gỗ thấp chạy dọc tường và cửa kính lớn mở ra sân vườn.</p>
+<!--hh-img:img/casamia-balanca/park-home-m-village-goc-doc-sach.jpg|Góc đọc sách Park Home Casamia Balanca: ghế lười xanh rêu, kệ gỗ thấp, cửa kính ra sân vườn (phối cảnh chủ đầu tư)-->
+<p>Phòng khách bố trí sofa, ghế bành, bàn trà gỗ và rèm voan hai lớp, nhìn ra khoảng xanh bên ngoài. Điều hòa âm trần giúp trần nhà gọn. Cách bày trí này hợp với khách gia đình, nhóm bạn hay người làm việc từ xa ở dài ngày.</p>
+<p>Trước đó chủ đầu tư cũng công bố hình ảnh khu bếp với quầy đảo cong ốp gạch thẻ đỏ đất nung, anh chị xem thêm trong bài <a href="/bep-park-home-casamia-balanca/">bếp Park Home Casamia Balanca</a>.</p>
+
+<h2>M Village Casamia Balanca có ý nghĩa gì với người mua?</h2>
+<p>Với người mua để ở, căn nhà được thiết kế sẵn theo hướng nghỉ dưỡng giúp tiết kiệm thời gian hoàn thiện. Với người mua để cho thuê, điểm đáng chú ý là chủ đầu tư nói đến "định hướng vận hành" ngay từ đầu, tức căn nhà được nghĩ để khai thác lưu trú chứ không chỉ để ở.</p>
+<p>Tuy vậy, thông tin M Village Casamia Balanca công bố chưa nêu các điều khoản cụ thể. Trước khi xuống tiền, anh chị nên hỏi rõ chủ đầu tư:</p>
+<ul>
+<li>Có hợp đồng quản lý vận hành với M Village không, thời hạn bao lâu, chủ nhà có bắt buộc tham gia hay không.</li>
+<li>Doanh thu chia theo cách nào, chi phí vận hành, phí quản lý tính ra sao.</li>
+<li>Chủ nhà được tự ở bao nhiêu đêm mỗi năm khi đã đưa căn vào khai thác.</li>
+<li>Gói nội thất trong phối cảnh có nằm trong giá bán hay là tùy chọn thêm.</li>
+</ul>
+<p>Thông điệp "an nhàn khai thác – an tâm sinh lời" là của chủ đầu tư. Hiệp chưa có số liệu doanh thu hay cam kết lợi nhuận nào cho Park Home, nên không đưa con số trong bài này.</p>
+<!--hh-img:img/casamia-balanca/park-home-m-village-phong-khach.jpg|Phòng khách Park Home Casamia Balanca theo định hướng lưu trú cùng M Village (phối cảnh chủ đầu tư)-->
+
+<h2>Park Home trong tổng thể Casamia Balanca Hội An</h2>
+<p>Casamia Balanca nằm ven sông, cạnh rừng dừa Bảy Mẫu, trên hành lang du lịch ven biển Đà Nẵng – Hội An. Vị trí này là lý do mô hình M Village Casamia Balanca được đưa vào: khách đến Hội An thường ở nhiều ngày và tìm nơi yên tĩnh, có không gian xanh. Chi tiết vị trí có ở bài <a href="/vi-tri-casamia-balanca-hanh-lang-ven-bien/">vị trí Casamia Balanca trên hành lang ven biển</a>, tiện ích nội khu ở bài <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca</a>.</p>
+<p>Dự án từng nhận giải Bạc Quy hoạch đô thị quốc gia 2022 (theo <a href="https://baodautu.vn/casamia-balanca-hoi-an-nhan-giai-bac-quy-hoach-do-thi-quoc-gia-2022-d198882.html" target="_blank" rel="noopener">Báo Đầu tư</a>). Thông tin dự án, mặt bằng, chính sách bán hàng xem tại trang <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a>.</p>
+<p>Anh chị muốn nhận thông tin về hợp tác M Village Casamia Balanca, điều khoản vận hành và giỏ hàng Park Home, nhắn Zalo 0904 567 009 để Hiệp gửi tài liệu.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'M Village Casamia Balanca: Park Home cho lưu trú 2026',
+			'desc'      => 'M Village Casamia Balanca: Park Home Hội An được thiết kế, vận hành theo mô hình lưu trú mới. Xem nội thất và các câu hỏi cần hỏi trước khi mua cho thuê.',
+			'points'    => array(
+				'Park Home hợp tác M Village từ nội thất, vật liệu đến định hướng vận hành',
+				'Thiết kế tối giản, tối ưu công năng, cá nhân hóa trải nghiệm',
+				'Chưa công bố điều khoản vận hành, chia doanh thu – cần hỏi rõ trước khi mua',
+			),
+			'faq'       => array(
+				array( 'M Village hợp tác gì với Casamia Balanca?', 'Theo chủ đầu tư, M Village tham gia thiết kế nội thất, lựa chọn vật liệu, tổ chức không gian và định hướng vận hành dòng Park Home.' ),
+				array( 'Park Home có cam kết lợi nhuận không?', 'Thông tin công bố chưa nêu cam kết lợi nhuận hay điều khoản chia doanh thu; người mua nên hỏi rõ chủ đầu tư.' ),
+				array( 'Park Home phù hợp với ai?', 'Người mua để ở kết hợp cho thuê lưu trú dài ngày tại Hội An: khách gia đình, nhóm bạn, người làm việc từ xa.' ),
+			),
+		),
+		'sources'  => array( 'https://baodautu.vn/casamia-balanca-hoi-an-nhan-giai-bac-quy-hoach-do-thi-quoc-gia-2022-d198882.html' ),
+	);
 	return $posts;
 }
 
