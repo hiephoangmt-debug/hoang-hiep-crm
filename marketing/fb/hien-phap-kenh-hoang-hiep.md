@@ -290,3 +290,20 @@ Khách trả lời "1" hoặc "2" dưới bài → anh trả lời bình luận:
 2. Bảng so sánh 7 dự án ven biển, cập nhật cuối năm (26/12).
 3. Danh sách căn ở được ngay dưới 3,5 tỷ (09/01) – cần anh duyệt giỏ hàng.
 4. Gói "5 bài được lưu nhiều nhất" (13/01).
+
+### 6b. SỐ TUẦN 14/12 – 20/12/2026 (9 bài ảnh, Metricool lấy sáng 21/12; video không nằm trong số này)
+
+| Hạng | Bài | Người xem |
+|---|---|---|
+| 1 | Quy hoạch chung Đà Nẵng 2050 công bố (16/12 11:00) | 180 |
+| 2 | Đường ven biển Đà Nẵng – Hội An lên 6 làn (15/12 17:00) | 147 |
+| 3 | Trường THPT Hòa Xuân (17/12 11:00) | 72 |
+| 4 | Aeon Mall Hòa Xuân (15/12 11:00) | 42 |
+| 5 | Hai bờ sông Hàn (20/12 12:30) | 31 |
+| 6 | Trường tiểu học Hòa Xuân (14/12, bài dài kiểu cũ) | 29 |
+| thấp | Times Square 24 · Du lịch 2026 22 · Lợi suất cho thuê sau phí Booking 18 | |
+
+- Trung bình khoảng 63 người xem/bài, gấp khoảng 10 lần mốc 30/11 – 13/12 (~6). Bình luận mỗi bài đều là 1 (nhiều khả năng chính là bình luận chi tiết của trang), chia sẻ 0. Mới 1 tuần, chưa kết luận chắc.
+- Top 3 vẫn đúng công thức: hạ tầng/quy hoạch công + con số lớn + câu hỏi đời thường ở dòng 1 ("Con học cấp 3 ở đâu", "đoạn nào hay kẹt nhất").
+- 3 bài thấp: chủ đề hẹp cho nhà đầu tư (lợi suất), số liệu vĩ mô không gắn chỗ ở (du lịch), công trình tư nhân ngoài khu dân cư (Times Square).
+- Nhân bản: (1) quy hoạch phân khu sau quy hoạch chung – khu nào lập trước; (2) các đoạn đường hay kẹt và dự án mở rộng; (3) trường công lập mới theo phường.
