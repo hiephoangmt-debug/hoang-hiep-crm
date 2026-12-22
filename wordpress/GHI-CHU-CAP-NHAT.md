@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.553 – 22/12/2026
+
+- 2.20.552 bị web trả lại (su-ping lỗi 500). data-sunrise-bay-181-ha.php chuyển từ 'init' sang lượt nhập dữ liệu 'hh_su_after' (cron).
+
 ## 2.20.552 – 22/12/2026
 
 - data-sunrise-bay-181-ha.php (chạy 1 lần): đổi "170,7 ha" còn sót trong mô tả ngắn, điểm nổi bật, hỏi đáp, mô tả SEO trang The Sunrise Bay sang 181,5 ha.
