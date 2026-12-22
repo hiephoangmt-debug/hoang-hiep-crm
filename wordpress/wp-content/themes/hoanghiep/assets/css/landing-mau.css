@@ -142,7 +142,7 @@ section{padding:72px 0}
 .timeline li.ok::before{background:var(--gold)}
 .timeline b{display:block}
 .timeline span{color:var(--muted);font-size:14.5px}
-.legal-box{background:#fff;border:1px solid var(--line);border-left:5px solid #2ea043;border-radius:var(--r);padding:18px 20px;margin-top:22px}
+.legal-box{background:#fff;border:1px solid var(--line);border-left:5px solid #2ea043;border-radius:var(--r);padding:18px 20px;margin-top:22px;white-space:pre-line}
 /* Bàn giao */
 .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
 .brandc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
