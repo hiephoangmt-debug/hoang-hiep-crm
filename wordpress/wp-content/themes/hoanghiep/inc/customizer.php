@@ -15,7 +15,7 @@ function hoanghiep_defaults() {
 		'hh_person_photo'  => '',
 		'hh_person_photo2' => '',
 		'hh_person_avatar' => '',
-		'hh_highlights'    => '{theme}/assets/img/hoi-nghi-tatiland-2026.jpg | Phát biểu tại Hội nghị tổng kết TATILAND “Thế & Lực 2026” – Furama Resort Đà Nẵng, 07/02/2026',
+		'hh_highlights'    => '',
 		'hh_person_slogan' => 'Đúng nhu cầu – Đúng giá trị – Đúng pháp lý',
 		'hh_person_bio'    => 'Tôi là Hoàng Hiệp, hơn 15 năm gắn bó với thị trường bất động sản Đà Nẵng và miền Trung. Đi lên từ trưởng nhóm, trưởng phòng, giám đốc sàn, giám đốc kinh doanh đến CEO, tôi hiểu rõ từng dự án, từng khu vực và cách chọn đúng sản phẩm cho nhu cầu ở hay đầu tư.',
 		// Số liệu (để trống sẽ ẩn).
@@ -94,6 +94,10 @@ function hoanghiep_highlights() {
 	foreach ( preg_split( '/\R/u', hoanghiep_opt( 'hh_highlights' ) ) as $line ) {
 		$parts = array_map( 'trim', explode( '|', $line, 2 ) );
 		if ( '' === $parts[0] ) {
+			continue;
+		}
+		// Không dùng tên / ảnh Tati, TATILAND (anh Hiệp yêu cầu) – bỏ qua cả dòng đã lưu trong Tuỳ biến.
+		if ( preg_match( '/tati\s*(land|property)|\btati\b/iu', $line ) ) {
 			continue;
 		}
 		$url    = str_replace( '{theme}', untrailingslashit( get_theme_file_uri() ), $parts[0] );
