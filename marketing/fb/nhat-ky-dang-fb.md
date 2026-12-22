@@ -584,3 +584,4 @@
 | 23/12/2026 | Hoàng Hiệp | 17:00 (VIDEO anh gửi, thay khung 17:00) | VIDEO Metro 103 km Đà Nẵng – Hội An – Chu Lai, 24 ga – hook: "Tuyến metro số 1 TP.HCM dài 19,7 km…" (481307532), không link | — |
 | 23/12/2026 | TikTok / Threads / YouTube Shorts (brand Sun) | 17:05 / 17:10 / 17:15 | Video metro 103 km (481307713 / 481307806 / 481307936) | /duong-sat-do-thi-da-nang-san-bay-my-khe-hoi-an/ (Threads, YT) |
 | CHỜ | Hoàng Hiệp | 24/12 | Lịch 23/12 "Nhà ở xã hội Đà Nẵng" bị 2 video thay – dời sang 24/12 nếu chưa có tin mới | — |
+| 23/12/2026 | WEB (nhánh web, theo yêu cầu anh Hiệp "Thêm bài tin tức trên web để gắn link", "Có map luôn") | 09:30 / 15:30 | 2 bài mới có bản đồ: /duong-138m-da-nang-chu-lai-6-lan-khoi-cong-2027/ (09:30), /duong-sat-do-thi-da-nang-chu-lai-103km-24-ga/ (15:30); bản đồ ở wordpress/tu-dong/ban-do/ | đổi link: FB HH 11:00 (481315761), Threads 11:10 (481315849), YT 11:15 (481315938), Threads 17:10 (481316002), YT 17:15 (481316065) |
