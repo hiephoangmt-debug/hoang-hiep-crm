@@ -3220,5 +3220,81 @@ HTML
 		'sources'        => array( 'https://baodanang.vn/du-lich-da-nang-tang-truong-an-tuong-dat-muc-tieu-21-5-trieu-luot-khach-nam-2027-3362042.html', 'https://cafef.vn/da-nang-boi-thu-du-lich-voi-173-trieu-luot-khach-doanh-thu-cham-moc-60000-ti-dong-188251226102611479.chn', 'https://daidoanket.vn/da-nang-tong-luong-khach-luu-tru-dat-gan-11-trieu-luot-trong-nam-2024-10297316.html', 'https://tapchicongthuong.vn/da-nang--doanh-thu-luu-tru--an-uong--lu-hanh-nam-2024-uoc-dat-hon-31-000-ty-dong-131690.htm', 'https://vanhoanghethuat.vn/nam-2023-da-nang-don-739-trieu-luot-khach-du-lich-doanh-thu-dat-gan-28-ngan-t-dong-77755667.html' ),
 	);
 
+	/* ---------------- 23/12 – Hai nút giao khác mức: phía tây cầu Rồng và Nguyễn Văn Linh – Nguyễn Tri Phương (Tuổi Trẻ 21/12/2026, theo Cổng TTĐT TP Đà Nẵng). NHÁP chờ anh Hiệp "đăng". ---------------- */
+	$posts[] = array(
+		'slug'           => 'nut-giao-phia-tay-cau-rong',
+		'title'          => 'Nút giao phía tây cầu Rồng và cửa ngõ sân bay: Đà Nẵng chuẩn bị 2 nút giao khác mức, khởi công từ cuối 2027',
+		'excerpt'        => 'Đà Nẵng hoàn thiện hồ sơ đề xuất chủ trương đầu tư nút giao khác mức phía tây cầu Rồng (kèm 2 công viên, bãi đỗ xe ngầm) và cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương ở cửa ngõ sân bay, dự kiến khởi công quý 4/2027 – quý 1/2028.',
+		'keyword'        => 'nút giao phía tây cầu Rồng',
+		'keywords_extra' => array( 'nút giao khác mức Đà Nẵng', 'nút giao Nguyễn Văn Linh Nguyễn Tri Phương', 'bãi đỗ xe ngầm Hải Châu' ),
+		'project'        => 'm-landmark-residences-da-nang',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Hạ tầng Đà Nẵng', 'Giao thông', 'Cầu Rồng', 'Hải Châu' ),
+		'image'          => 'plugin:img/da-nang/song-han-du-thuyen-cau-rong-ve-dem.jpg',
+		'image_alt'      => 'Cầu Rồng và sông Hàn về đêm – khu vực Đà Nẵng chuẩn bị làm nút giao phía tây cầu Rồng',
+		'content'        => <<<HTML
+<p><strong>Nút giao phía tây cầu Rồng</strong> là một trong hai dự án nút giao thông khác mức mà Đà Nẵng đang hoàn thiện hồ sơ đề xuất chủ trương đầu tư. Dự án còn lại là cụm nút giao Nguyễn Văn Linh – Nguyễn Tri Phương ở cửa ngõ phía đông sân bay. Theo Cổng thông tin điện tử TP Đà Nẵng (Tuổi Trẻ đưa tin ngày 21/12/2026), hai dự án đều dự kiến làm trong giai đoạn 2026 – 2030.</p>
+<!--hh-featured-->
+<p>Đơn vị chuẩn bị là Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên Đà Nẵng. Cả hai dự án mới ở bước đề xuất chủ trương đầu tư: quy mô, giải pháp kỹ thuật và tổng mức đầu tư chưa được cấp có thẩm quyền phê duyệt. Bài này tổng hợp những gì đã công bố và ảnh hưởng tới các dự án căn hộ quanh khu trung tâm.</p>
+<h2>Nút giao phía tây cầu Rồng gồm những hạng mục gì?</h2>
+<p>Dự án nút giao phía tây cầu Rồng gồm một nút giao thông khác mức và hai công viên kết hợp bãi đỗ xe ngầm. Hai công viên đặt tại khu đất thu hồi và khu trụ sở UBND quận Hải Châu (cũ). Mục tiêu là giải quyết ùn tắc, giảm xung đột giao thông và nâng năng lực thông hành ở đầu tây cầu Rồng – nơi đường Bạch Đằng, Nguyễn Văn Linh và Trần Phú gặp nhau.</p>
+<p>Ngoài chuyện giao thông, dự án nút giao phía tây cầu Rồng hướng tới khai thác hiệu quả quỹ đất, tạo thêm không gian công cộng, bãi đỗ xe ngầm, công viên và chỉnh trang đô thị. Quy mô và phương án cụ thể sẽ được chốt sau khi có kết quả thi tuyển phương án.</p>
+<!--hh-img:img/da-nang/song-han-du-thuyen-cau-rong-ve-dem.jpg|Cầu Rồng và sông Hàn về đêm – đầu tây cầu là vị trí dự kiến làm nút giao phía tây cầu Rồng, Đà Nẵng-->
+<p>Trước đó, Đà Nẵng đã định hướng dùng khu đất VTV8 cũ trên đường Bạch Đằng làm công viên và <a href="/bai-do-xe-ngam-bach-dang-da-nang/">bãi đỗ xe ngầm Bạch Đằng</a>. Hai công viên kết hợp bãi đỗ xe ngầm trong dự án nút giao phía tây cầu Rồng nối tiếp hướng đi này: dành đất trung tâm cho giao thông và không gian công cộng thay vì xây thêm cao tầng.</p>
+<h2>Lộ trình dự kiến của hai nút giao khác mức</h2>
+<table>
+<thead><tr><th>Mốc</th><th>Nút giao phía tây cầu Rồng</th><th>Cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương</th></tr></thead>
+<tbody>
+<tr><td>Cuối năm 2026</td><td>Hoàn thiện nhiệm vụ thi tuyển, trình cấp có thẩm quyền</td><td>Trình thẩm định hồ sơ chủ trương đầu tư</td></tr>
+<tr><td>Thi tuyển phương án</td><td>Quý 1/2027, xong tháng 5/2027</td><td>–</td></tr>
+<tr><td>Phê duyệt chủ trương đầu tư</td><td>Tháng 9/2027</td><td>Quý 2/2027</td></tr>
+<tr><td>Phê duyệt dự án</td><td>Quý 4/2027</td><td>Quý 3/2027</td></tr>
+<tr><td>Khởi công</td><td>Quý 1/2028</td><td>Quý 4/2027</td></tr>
+<tr><td>Hoàn thành</td><td>Giai đoạn 2026 – 2030</td><td>Năm 2030</td></tr>
+</tbody>
+</table>
+<p>Các mốc trên là tiến độ dự kiến theo ban quản lý dự án. Với nút giao phía tây cầu Rồng, việc phải thi tuyển phương án cho thấy thành phố muốn công trình vừa giải quyết giao thông vừa đẹp về cảnh quan, vì đây là cửa ngõ bờ tây sông Hàn.</p>
+<h2>Cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương ở cửa ngõ sân bay</h2>
+<p>Nút giao Nguyễn Văn Linh – Nguyễn Tri Phương nằm tại cửa ngõ phía đông Cảng hàng không quốc tế Đà Nẵng. Trên trục Nguyễn Tri Phương – Nguyễn Hữu Thọ hiện có ba nút giao liền kề: Nguyễn Văn Linh, Nguyễn Phi Khanh – Phạm Văn Nghị và Duy Tân. Cả ba đều tổ chức giao thông cùng mức nên thành các điểm nghẽn.</p>
+<p>Đầu tư nút giao khác mức tại đây nhằm giải quyết ùn tắc, bảo đảm an toàn giao thông và cải thiện khả năng thoát nước trong khu vực. Đây là trục khách đi từ sân bay vào trung tâm, nên khi thông suốt sẽ rút ngắn thời gian tới cầu Rồng và bờ sông Hàn – nối liền với nút giao phía tây cầu Rồng ở đầu kia đường Nguyễn Văn Linh.</p>
+<!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Toàn cảnh hai bờ sông Hàn: Hải Châu phía tây, Sơn Trà phía đông – trục Nguyễn Văn Linh nối sân bay với nút giao phía tây cầu Rồng-->
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<ul>
+<li><strong>Trục sân bay – cầu Rồng thông thoáng hơn:</strong> hai nút giao nằm ở hai đầu đường Nguyễn Văn Linh. Khi xong, khách từ sân bay vào bờ sông Hàn và sang Sơn Trà đi nhanh, ít kẹt giờ cao điểm hơn – điểm cộng cho căn hộ cho thuê ngắn ngày quanh cầu Rồng.</li>
+<li><strong>Thêm công viên, bãi đỗ xe ngầm giữa trung tâm:</strong> chỗ đỗ xe là điểm yếu lâu nay của khu Bạch Đằng – Trần Phú. Hai công viên kết hợp bãi đỗ xe ngầm của dự án nút giao phía tây cầu Rồng giúp khu này dễ sống, dễ kinh doanh hơn.</li>
+<li><strong>Còn xa, nên theo dõi từng mốc:</strong> nút giao phía tây cầu Rồng còn qua thi tuyển (2027) và khởi công sớm nhất quý 1/2028. Khi xây dựng, khu đầu cầu có thể bị rào chắn, phân luồng một thời gian – người mua để ở nên tính trước.</li>
+<li><strong>Không nên mua chỉ vì tin hạ tầng:</strong> tổng mức đầu tư và phương án chưa được duyệt. Hiệp khuyên anh chị chọn dự án theo pháp lý, tiến độ bàn giao và giá; hạ tầng là điểm cộng thêm.</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/m-landmark-residences-da-nang/">M Landmark Residences</a>: số 58 Bạch Đằng, gần ngã tư Bạch Đằng – Nguyễn Văn Linh, sát vị trí nút giao phía tây cầu Rồng và hai công viên, bãi đỗ xe ngầm dự kiến.</li>
+<li><a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>: đường Trần Hưng Đạo ở đầu đông cầu Rồng; khi đầu tây thông thoáng, cư dân qua cầu vào trung tâm Hải Châu và ra sân bay thuận hơn.</li>
+<li><a href="/du-an/sun-solar-residence/">Sun Solar Residence</a>: 9 Lê Duẩn, khu lõi Hải Châu gần bờ tây sông Hàn – hưởng lợi khi khu trung tâm bớt ùn tắc và có thêm chỗ đỗ xe.</li>
+</ul>
+<p>Xem thêm định hướng không gian trung tâm trong bài <a href="/hoi-nghi-cong-bo-quy-hoach-chung-da-nang/">công bố Quy hoạch chung Đà Nẵng</a>. Cần tư vấn căn hộ quanh cầu Rồng và bờ sông Hàn, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: <a href="https://tuoitre.vn/da-nang-tinh-lam-2-nut-giao-thong-khac-muc-o-phia-tay-cau-rong-va-cua-ngo-san-bay-100261221140501776.htm">Tuổi Trẻ (21/12/2026)</a>, theo Cổng thông tin điện tử TP Đà Nẵng. Tiến độ, quy mô là dự kiến, chưa được phê duyệt chính thức.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Nút giao phía tây cầu Rồng: khởi công quý 1/2028',
+			'desc'      => 'Nút giao phía tây cầu Rồng, Đà Nẵng: kèm 2 công viên, bãi đỗ xe ngầm, dự kiến khởi công quý 1/2028. Xem lộ trình và dự án căn hộ hưởng lợi.',
+			'points'    => array(
+				'Đà Nẵng hoàn thiện hồ sơ đề xuất chủ trương đầu tư 2 nút giao khác mức: phía tây cầu Rồng và Nguyễn Văn Linh – Nguyễn Tri Phương',
+				'Nút giao phía tây cầu Rồng kèm 2 công viên kết hợp bãi đỗ xe ngầm; thi tuyển phương án quý 1/2027, khởi công quý 1/2028',
+				'Cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương ở cửa ngõ sân bay: khởi công quý 4/2027, hoàn thành năm 2030',
+			),
+			'faq'       => array(
+				array( 'Nút giao phía tây cầu Rồng khi nào khởi công?', 'Theo tiến độ dự kiến của ban quản lý dự án, thi tuyển phương án trong quý 1/2027, phê duyệt chủ trương đầu tư tháng 9/2027, phê duyệt dự án quý 4/2027 và khởi công quý 1/2028.' ),
+				array( 'Dự án gồm những hạng mục nào?', 'Một nút giao thông khác mức ở đầu tây cầu Rồng và hai công viên kết hợp bãi đỗ xe ngầm tại khu đất thu hồi và trụ sở UBND quận Hải Châu (cũ).' ),
+				array( 'Tổng mức đầu tư bao nhiêu?', 'Chưa công bố. Hai dự án mới ở bước đề xuất chủ trương đầu tư; quy mô, phương án và vốn sẽ chốt sau thi tuyển và phê duyệt.' ),
+				array( 'Nút giao Nguyễn Văn Linh – Nguyễn Tri Phương ở đâu?', 'Tại cửa ngõ phía đông sân bay Đà Nẵng, trên trục Nguyễn Tri Phương – Nguyễn Hữu Thọ, nơi có 3 nút giao cùng mức liền kề gây ùn tắc; dự kiến khởi công quý 4/2027, hoàn thành năm 2030.' ),
+			),
+		),
+		'sources'        => array(
+			'https://tuoitre.vn/da-nang-tinh-lam-2-nut-giao-thong-khac-muc-o-phia-tay-cau-rong-va-cua-ngo-san-bay-100261221140501776.htm',
+		),
+	);
+
 	return $posts;
 }
