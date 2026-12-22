@@ -40,12 +40,6 @@ VIDEOS = [
    ('L', 'Bạn em muốn mua nhà, anh tư vấn giúp nha'),
    ('R', '…'),
    ('P', 'Dạ anh gửi bảng giá ạ 🥲')], 'Tưởng được hẹn, hoá ra được… khách :))'),
- ('w06', 'Nhóm chat lớp đại học hỏi lương 👀', 'Lớp QTKD K15 🎓', '👥', [
-   ('L', 'Hùng|Ê lương tụi mày giờ sao rồi'),
-   ('L', 'Lan|Đủ sống'),
-   ('L', 'Minh|Tạm tạm'),
-   ('L', 'Hùng|Còn mày @Sale'),
-   ('P', 'Tùy khách 🙂')], 'Câu trả lời thật nhất của sale :))'),
  ('w07', 'Khi mẹ hỏi con làm nghề gì 😅', 'Mẹ ❤️', '👩', [
    ('L', 'Con làm gì mà tối nào cũng ôm điện thoại thế'),
    ('R', 'Con làm sale bất động sản mẹ ạ'),
@@ -129,12 +123,6 @@ VIDEOS = [
    ('L', 'Thôi mai đi'),
    ('L', 'Mai nắng đẹp anh đi biển luôn'),
    ('P', 'Dạ… biển gần dự án lắm anh ơi 🙂')], 'Sale Đà Nẵng: mưa nắng gì cũng có cớ :))'),
- ('w21', 'Họ hàng hỏi lương 🧧', 'Đại gia đình 🏡', '👥', [
-   ('L', 'Bác Hai|Năm nay lương con nhiêu'),
-   ('R', 'Dạ lương cứng + hoa hồng ạ'),
-   ('L', 'Bác Hai|Hoa hồng là sao'),
-   ('R', 'Dạ bác mua nhà là con có hoa hồng ạ'),
-   ('PL', 'Bác Hai|Thôi bác ko hỏi nữa 🙂')], 'Cách né câu hỏi lương ngày Tết :))'),
  ('w22', 'Crush hỏi kế hoạch năm mới 🥺', 'Crush 😳', '👧', [
    ('L', 'Năm mới anh có kế hoạch gì'),
    ('R', '30 lịch hẹn mỗi tháng'),
@@ -224,7 +212,7 @@ def page(v):
     o.append(f'<div class="top"><div>{e(hook)}</div></div>')
     o.append(f'<div class="ph"><div class="hd"><span class="bk">‹</span><div class="av">{ava}</div><div class="nm"><b>{e(name)}</b><span>Vừa truy cập</span></div><img src="../logo/logo-A-t.png"></div><div class="bd" id="bd"></div><div class="inp">😊<div class="tx" id="tx"></div><span class="sd">➤</span></div></div>')
     o.append('<div class="ft"><img src="../logo/logo-A-t.png">Đi Làm Vui 😌</div>')
-    o.append(f'<div class="end" id="end"><div class="p">{e(punch)}</div><img src="../logo/logo-B-t.png"><div class="s">Link ứng tuyển ở bình luận 👇</div></div>')
+    o.append(f'<div class="end" id="end"><div class="p">{e(punch)}</div><img src="../logo/logo-B-t.png"><div class="s">Theo dõi Đi Làm Vui để xem tiếp nha 😌</div></div>')
     o.append('<script>const AVA=' + json.dumps(ava) + ';const bd=document.getElementById("bd");')
     o.append('''function add(k,t){let d;if(k=="R"){d=document.createElement("div");d.className="m R";d.textContent=t;bd.appendChild(d)}
 else{d=document.createElement("div");d.className="row";d.innerHTML='<div class="a"></div><div class="m L"></div>';d.querySelector(".a").textContent=AVA;const mm=d.querySelector(".m");if(t.includes("|")){const [n,r]=t.split("|");mm.innerHTML='<span class="gn"></span>';mm.querySelector(".gn").textContent=n;mm.append(r)}else mm.textContent=t;bd.appendChild(d)}return d}
