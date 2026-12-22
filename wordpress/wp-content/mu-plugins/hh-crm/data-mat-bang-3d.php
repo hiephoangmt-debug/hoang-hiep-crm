@@ -15,6 +15,7 @@ function hh_mb3d_map() {
 		'cora-tower'                          => 'cora',
 		'symphony-5-sun-symphony-residence'   => 'symphony-5',
 		'fpt-plaza-4'                         => 'fpt',
+		'danang-landmark'                     => 'landmark', // vẽ mới từ mặt bằng tầng + vị trí căn đã có trên web
 	);
 }
 
@@ -50,7 +51,7 @@ add_filter(
 add_action(
 	'hh_su_after',
 	static function () {
-		if ( get_option( 'hh_mb3d_v1' ) ) {
+		if ( get_option( 'hh_mb3d_v2' ) ) {
 			return;
 		}
 		$ids = array();
@@ -69,7 +70,7 @@ add_action(
 		if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 			hh_cache_purge_ids( $ids );
 		}
-		update_option( 'hh_mb3d_v1', 1, false );
+		update_option( 'hh_mb3d_v2', 1, false );
 	},
 	35
 );
