@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.550 – 22/12/2026
+
+- The Sunrise Bay (Khu đô thị quốc tế Đa Phước): cập nhật quy mô khoảng 181,5 ha theo điều chỉnh chủ trương 21/12/2026 (thêm phần kè), thêm mốc pháp lý/tiến độ.
+- Bài khu-do-thi-quoc-te-da-phuoc-3-giai-doan rev 3: thêm mục điều chỉnh 181,5 ha, SEO mới.
+
 ## 2.20.549 (21/12/2026)
 - Đăng bài M Village và Park Home Casamia Balanca (3 ảnh phối cảnh); link về từ bài bếp Park Home và tiện ích Casamia Balanca.
 
