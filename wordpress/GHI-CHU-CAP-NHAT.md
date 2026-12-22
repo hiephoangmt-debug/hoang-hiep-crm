@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.559 – 22/12/2026
+
+- The Sunrise Bay /en/, /ko/: mục pháp lý ngăn dòng bằng dấu " · " (sau khi tách dòng tiếng Việt).
+
 ## 2.20.558 – 22/12/2026 (giao diện 2.16.83)
 
 - Gỡ ảnh "Hội nghị tổng kết TATILAND" khỏi mục Hoạt động (trang chủ, Giới thiệu): xoá ảnh khỏi giao diện, bỏ mặc định, lọc bỏ mọi dòng có Tati/TATILAND/Tati Property kể cả dòng đã lưu trong Tuỳ biến; xoá bản dịch liên quan.
