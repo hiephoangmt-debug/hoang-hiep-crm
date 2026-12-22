@@ -1057,12 +1057,12 @@ HTML
 	$posts[] = array(
 		'slug'           => 'khu-do-thi-quoc-te-da-phuoc-3-giai-doan',
 		'title'          => 'Khu đô thị quốc tế Đa Phước: phối cảnh mới và tiến độ 3 giai đoạn, hoàn thành quý II/2033',
-		'excerpt'        => 'Cập nhật 21/12/2026: khu đô thị quốc tế Đa Phước được điều chỉnh lên khoảng 181,5 ha (thêm khoảng 10,8 ha phần kè). Dự án (vốn khoảng 54.788 tỷ đồng, vốn khoảng 54.788 tỷ đồng) chia 3 giai đoạn: giai đoạn 1 khoảng 39,8 ha xong quý IV/2028, giai đoạn 2 khoảng 117,9 ha xong quý III/2032, giai đoạn 3 khoảng 13 ha (bệnh viện, khách sạn, hội nghị) xong quý II/2033.',
+		'excerpt'        => 'Cập nhật 21/12/2026: khu đô thị quốc tế Đa Phước được điều chỉnh lên khoảng 181,5 ha (thêm khoảng 10,8 ha phần kè). Dự án (vốn khoảng 54.788 tỷ đồng) chia 3 giai đoạn: giai đoạn 1 khoảng 39,8 ha xong quý IV/2028, giai đoạn 2 khoảng 117,9 ha xong quý III/2032, giai đoạn 3 khoảng 13 ha (bệnh viện, khách sạn, hội nghị) xong quý II/2033.',
 		'keyword'        => 'khu đô thị quốc tế Đa Phước',
 		'keywords_extra' => array( 'Đa Phước tái khởi động', 'dự án lấn biển Đà Nẵng', 'cửa sông Hàn', 'The Sunrise Bay' ),
 		'project'        => 'peninsula-da-nang',
 		'schedule'       => '2026-11-19 06:45', // Sáng sớm nhất sau khi cài gói 2.20.323 (ảnh Đa Phước nằm trong plugin).
-		'rev'            => 3, // 22/12: cập nhật điều chỉnh diện tích 181,5 ha (tin 21/12/2026).
+		'rev'            => 4, // 22/12: cập nhật điều chỉnh diện tích 181,5 ha (tin 21/12/2026); sửa tóm tắt lặp.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Đa Phước', 'Quy hoạch Đà Nẵng', 'Sông Hàn' ),
 		'image'          => 'plugin:img/da-phuoc/da-phuoc-phoi-canh-tong-the-cua-song-han.jpg',

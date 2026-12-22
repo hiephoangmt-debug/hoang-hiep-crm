@@ -3,6 +3,12 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.554 – 22/12/2026
+
+- Bản dịch tiếng Anh / tiếng Hàn cho nội dung Đa Phước 181,5 ha (trang The Sunrise Bay và bài khu-do-thi-quoc-te-da-phuoc-3-giai-doan).
+- The Sunrise Bay: thêm dòng 21/12/2026 vào pháp lý và tiến độ trên web (chạy 1 lần trong lượt nhập dữ liệu).
+- Bài Đa Phước rev 4: sửa tóm tắt bị lặp "vốn khoảng 54.788 tỷ đồng".
+
 ## 2.20.553 – 22/12/2026
 
 - 2.20.552 bị web trả lại (su-ping lỗi 500). data-sunrise-bay-181-ha.php chuyển từ 'init' sang lượt nhập dữ liệu 'hh_su_after' (cron).

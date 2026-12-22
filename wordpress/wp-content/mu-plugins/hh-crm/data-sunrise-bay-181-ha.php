@@ -43,3 +43,36 @@ add_action(
 	},
 	30
 );
+
+add_action(
+	'hh_su_after',
+	static function () {
+		if ( get_option( 'hh_sunrise_bay_181b' ) ) {
+			return;
+		}
+		$p = get_page_by_path( 'the-sunrise-bay-da-phuoc', OBJECT, 'du-an' );
+		if ( ! $p ) {
+			update_option( 'hh_sunrise_bay_181b', 'khong-thay', false );
+			return;
+		}
+		$legal = (string) get_post_meta( $p->ID, 'hh_p_legal', true );
+		if ( '' !== $legal && false === strpos( $legal, 'Tin 21/12/2026' ) ) {
+			$mark = '(thay Quyết định 1443/QĐ-UBND ngày 17/3/2017)';
+			$line = "\nTin 21/12/2026: UBND TP tiếp tục chấp thuận điều chỉnh chủ trương đầu tư, diện tích lên khoảng 181,5 ha (cập nhật kết cấu kè vào phạm vi dự án)";
+			$legal = false !== strpos( $legal, $mark ) ? str_replace( $mark, $mark . $line, $legal ) : $legal . $line;
+			update_post_meta( $p->ID, 'hh_p_legal', $legal );
+		}
+		$prog = (string) get_post_meta( $p->ID, 'hh_p_progress', true );
+		if ( '' !== $prog && false === strpos( $prog, '21/12/2026 |' ) ) {
+			$line = '21/12/2026 | Chấp thuận điều chỉnh chủ trương: diện tích lên khoảng 181,5 ha (thêm phần kè)';
+			$new  = preg_replace( '/^(12\/8\/2026 \|[^\n]*)$/m', '$1' . "\n" . $line, $prog, 1, $cnt );
+			update_post_meta( $p->ID, 'hh_p_progress', $cnt ? $new : $prog . "\n" . $line );
+		}
+		clean_post_cache( $p->ID );
+		if ( function_exists( 'hh_cache_purge_ids' ) ) {
+			hh_cache_purge_ids( array( $p->ID ) );
+		}
+		update_option( 'hh_sunrise_bay_181b', 1, false );
+	},
+	31
+);
