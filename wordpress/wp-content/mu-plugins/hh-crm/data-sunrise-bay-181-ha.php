@@ -76,3 +76,27 @@ add_action(
 	},
 	31
 );
+
+add_action(
+	'hh_su_after',
+	static function () {
+		if ( get_option( 'hh_sunrise_bay_181c' ) ) {
+			return;
+		}
+		$p = get_page_by_path( 'the-sunrise-bay-da-phuoc', OBJECT, 'du-an' );
+		if ( $p ) {
+			foreach ( array( 'hh_p_legal', 'hh_p_progress' ) as $k ) {
+				$v = (string) get_post_meta( $p->ID, $k, true );
+				if ( false !== strpos( $v, '\n' ) ) {
+					update_post_meta( $p->ID, $k, str_replace( '\n', "\n", $v ) );
+				}
+			}
+			clean_post_cache( $p->ID );
+			if ( function_exists( 'hh_cache_purge_ids' ) ) {
+				hh_cache_purge_ids( array( $p->ID ) );
+			}
+		}
+		update_option( 'hh_sunrise_bay_181c', 1, false );
+	},
+	32
+);

@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.555 – 22/12/2026
+
+- The Sunrise Bay: dịch tiếng Anh / tiếng Hàn mục pháp lý có dòng 21/12/2026; đổi ký tự "\\n" bị lưu dạng chữ trong pháp lý/tiến độ thành xuống dòng (chạy 1 lần).
+
 ## 2.20.554 – 22/12/2026
 
 - Bản dịch tiếng Anh / tiếng Hàn cho nội dung Đa Phước 181,5 ha (trang The Sunrise Bay và bài khu-do-thi-quoc-te-da-phuoc-3-giai-doan).
