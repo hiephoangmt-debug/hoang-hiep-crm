@@ -1,0 +1,52 @@
+{
+"tap": 11,
+"ten": "Ngày đầu đi làm",
+"icon": "📒🐣",
+"hook": "Ngày đầu đi làm sale,<br>được giao đúng <span>1 việc</span>…",
+"tiep": "Tập 12: Vy lén nói chuyện với khách của Tùng 👀",
+"lat": [
+6
+],
+"msgs": [
+[
+"MOI",
+"Chào cả nhà, em là người mới ạ 🐥"
+],
+[
+"MOI",
+"Em mang sổ, bút, học thuộc dự án rồi ạ"
+],
+[
+"SEP",
+"Tốt. Hôm nay em làm 1 việc thôi"
+],
+[
+"MOI",
+"Dạ gọi khách ạ? Dẫn khách ạ?"
+],
+[
+"STK",
+"VY|🤫|BÍ MẬT"
+],
+[
+"SEP",
+"Đi ăn trưa với cả team"
+],
+[
+"STK",
+"MOI|😳|HẢ"
+],
+[
+"SEP",
+"Ăn chung mới biết mai bí thì hỏi ai"
+],
+[
+"TUNG",
+"Hồi đó ngày đầu của anh cũng vậy 😌"
+],
+[
+"VY",
+"Chị bao trà sữa. Mai em gọi điện, chị ngồi kèm 💅"
+]
+]
+}

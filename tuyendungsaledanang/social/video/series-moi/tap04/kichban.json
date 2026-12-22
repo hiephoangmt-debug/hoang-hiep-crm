@@ -1,0 +1,56 @@
+{
+"tap": 4,
+"ten": "Cuộc gọi thứ 101",
+"icon": "📞😵",
+"hook": "Gọi 100 cuộc không ai nghe.<br><span>Cuộc thứ 101</span> mới bất ngờ 📞",
+"tiep": "Tập 5: Khách lưu tên em là gì? 😳",
+"lat": [
+7
+],
+"msgs": [
+[
+"TUNG",
+"Hôm nay em gọi đủ 100 cuộc rồi sếp ơi"
+],
+[
+"SEP",
+"Giỏi. Kết quả sao em?"
+],
+[
+"TUNG",
+"40 không nghe, 30 anh bận, 29 gửi qua Zalo đi em"
+],
+[
+"VY",
+"Còn 1 cuộc?"
+],
+[
+"TUNG",
+"Khách hỏi em bán bảo hiểm hả 🥲"
+],
+[
+"STK",
+"VY|📵|100 CUỘC"
+],
+[
+"TUNG",
+"Có người gọi lại em kìa!!!"
+],
+[
+"ME",
+"Con ăn cơm chưa? Cô Tư hàng xóm hỏi con bán căn hộ hả, cô đang tìm mua cho con gái"
+],
+[
+"STK",
+"TUNG|😭|MẸ LÀ SỐ 1"
+],
+[
+"SEP",
+"Cuộc thứ 101 luôn là cuộc quan trọng nhất 😌"
+],
+[
+"VY",
+"Khách VIP đầu tiên của sale luôn là… mẹ 😂"
+]
+]
+}

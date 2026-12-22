@@ -2,7 +2,7 @@
 const {chromium}=require('playwright');const fs=require('fs');
 const K=JSON.parse(fs.readFileSync('kichban.json','utf8'));
 const LOGO='data:image/png;base64,'+fs.readFileSync('../../../tiktok/anh-dai-dien-tiktok.png').toString('base64');
-const P={SEP:['Sếp','🧔','#ffd6a5'],TUNG:['Tùng Mới Vô','🐣','#fff3b0'],VY:['Vy Sale Lâu Năm','💅','#ffc8dd'],KH:['Khách (Tùng chụp màn hình)','🙎‍♂️','#d8f3dc']};
+const P={SEP:['Sếp','🧔','#ffd6a5'],TUNG:['Tùng Mới Vô','🐣','#fff3b0'],VY:['Vy Sale Lâu Năm','💅','#ffc8dd'],KH:['Khách (Tùng chụp màn hình)','🙎‍♂️','#d8f3dc'],ME:['Mẹ Tùng','👩‍🦳','#e0d4ff'],HAI:['Anh Hải','😎','#cde7ff'],MOI:['Bạn Mới','🐥','#fff3b0']};
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const pat=encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><text x='20' y='90' font-size='70' opacity='.16'>🏠</text><text x='170' y='230' font-size='70' opacity='.16'>🔑</text></svg>`);
 const FONT=`<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap" rel="stylesheet">`;
@@ -41,7 +41,7 @@ const page=inner=>`<html><head>${FONT}<style>${css}</style></head><body>${inner}
   <div style="margin-top:10px;font-size:62px;font-weight:900;color:#1B2D6B;background:#ffd60a;border-radius:40px;padding:26px 50px;line-height:1.25">${esc(K.tiep)}</div></div>`,'end.png');
  await shot(`<div style="position:absolute;inset:0;background:#ffe2a8 url('data:image/svg+xml,${pat}');display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 70px">
   <div style="font-size:46px;font-weight:900;color:#fff;background:#1B2D6B;border-radius:40px;padding:14px 44px">PHÒNG SALE SỢ Ế · TẬP ${K.tap}</div>
-  <div style="font-size:150px;margin:40px 0 10px">🙎‍♂️💬</div>
+  <div style="font-size:150px;margin:40px 0 10px">${K.icon||'🙎‍♂️💬'}</div>
   <div style="font-size:100px;font-weight:900;color:#1B2D6B;line-height:1.1;-webkit-text-stroke:2px #1B2D6B">${esc(K.ten)}</div>
   <div style="margin-top:40px;font-size:56px;font-weight:800;color:#f47c20">…và cú lật không ai ngờ 😳</div></div>${wm}`,'cover.png');
  await b.close();})();

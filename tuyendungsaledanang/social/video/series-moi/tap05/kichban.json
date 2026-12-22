@@ -1,0 +1,56 @@
+{
+"tap": 5,
+"ten": "Khách lưu tên em là gì?",
+"icon": "📱😳",
+"hook": "Lỡ thấy khách lưu tên mình<br>trong danh bạ là… 😳",
+"tiep": "Tập 6: Quên chìa khóa căn mẫu 🔑",
+"lat": [
+9
+],
+"msgs": [
+[
+"TUNG",
+"Nãy khách nhờ em gọi thử máy anh ấy"
+],
+[
+"TUNG",
+"Em thấy tên em hiện lên 😳"
+],
+[
+"VY",
+"Lưu gì? Kể nhanh"
+],
+[
+"TUNG",
+"“Tùng nhà đất – ĐỪNG BẮT MÁY” 🥲"
+],
+[
+"STK",
+"VY|💀|ĐỪNG BẮT MÁY"
+],
+[
+"SEP",
+"Bình thường. Tên anh từng là “Ông BĐS phiền”"
+],
+[
+"TUNG",
+"Rồi em dẫn anh đi xem 3 căn, nói thật hết ưu nhược"
+],
+[
+"TUNG",
+"Tối anh gửi em tấm hình này 👇"
+],
+[
+"KH",
+"Anh sửa tên em rồi nha: “Tùng – nói thật nhất”. Tuần sau dẫn anh xem tiếp"
+],
+[
+"STK",
+"TUNG|🥹|ĐƯỢC ĐỔI TÊN"
+],
+[
+"VY",
+"Từ “đừng bắt máy” lên “nói thật nhất” trong 1 buổi 😂"
+]
+]
+}

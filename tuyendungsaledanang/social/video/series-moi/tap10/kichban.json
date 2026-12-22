@@ -1,0 +1,56 @@
+{
+"tap": 10,
+"ten": "Khách hỏi phong thủy",
+"icon": "🔮🏠",
+"hook": "Khách hỏi: <span>“căn này hợp tuổi anh không em?”</span> 🔮",
+"tiep": "Tập 11: Ngày đầu đi làm 📒",
+"lat": [
+7
+],
+"msgs": [
+[
+"TUNG",
+"Khách hỏi căn này hợp tuổi anh không"
+],
+[
+"TUNG",
+"Em không biết phong thủy 😵"
+],
+[
+"VY",
+"Hỏi năm sinh, tối về tra"
+],
+[
+"TUNG",
+"Em tra cả đêm, soạn 2 trang luôn"
+],
+[
+"SEP",
+"Gửi anh xem trước"
+],
+[
+"TUNG",
+"Sáng nay em gửi khách rồi…"
+],
+[
+"STK",
+"VY|🔮|KẾT QUẢ"
+],
+[
+"KH",
+"Cảm ơn em. Anh hỏi cho vui thôi, anh mua cho mẹ vợ ở 😅"
+],
+[
+"STK",
+"TUNG|🤯|MẸ VỢ"
+],
+[
+"SEP",
+"Hỏi năm sinh mẹ vợ đi em 😌"
+],
+[
+"VY",
+"2 trang phong thủy chuyển sang tuổi mẹ vợ 😂"
+]
+]
+}
