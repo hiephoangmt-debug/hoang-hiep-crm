@@ -7934,5 +7934,13 @@
  "Layout từng loại căn": [
   "Layout by unit type",
   "타입별 레이아웃"
+ ],
+ "Mặt bằng 3D": [
+  "3D floor plan",
+  "3D 평면도"
+ ],
+ "Xem 3D": [
+  "3D view",
+  "3D 보기"
  ]
 }

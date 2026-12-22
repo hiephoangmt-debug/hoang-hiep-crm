@@ -241,7 +241,7 @@ $nav = array_filter(
 		'to-hop'     => $family ? 'Tổ hợp' : '',
 		'vi-tri'     => 'Vị trí',
 		'tien-ich'   => ( $amen_in || $amen_img || $amen_plan ) ? 'Tiện ích' : '',
-		'xem-4d'     => ( $m( 'hh_p_tour_4d' ) || $m( 'hh_p_tour_360' ) ) ? 'Xem 4D' : '',
+		'xem-4d'     => ( $m( 'hh_p_tour_4d' ) || $m( 'hh_p_tour_360' ) ) ? 'Xem 4D' : ( '' !== trim( (string) $m( 'hh_p_tour_360_more' ) ) ? 'Xem 3D' : '' ), // Chỉ có mặt bằng 3D / tour thêm cũng hiện mục.
 		'mat-bang'   => ( $master || $floors || apply_filters( 'hh_project_has_map_plan', false, get_the_ID() ) ) ? 'Mặt bằng' : '',
 		'loai-can'   => ( $units || $other_products || $ly ) ? 'Loại căn' : '',
 		'noi-that'   => $interior ? ( $int_bg ? 'Bàn giao' : 'Nội thất' ) : '',

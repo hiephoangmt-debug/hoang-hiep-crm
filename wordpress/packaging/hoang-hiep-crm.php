@@ -200,6 +200,7 @@ require HH_CRM_DIR . 'data-casamia-tien-do-1812.php';
 require HH_CRM_DIR . 'data-tin-gia-zalo-2012.php';
 require HH_CRM_DIR . 'data-sunrise-bay-181-ha.php';
 require HH_CRM_DIR . 'data-landmark-tien-do-2212.php';
+require HH_CRM_DIR . 'data-mat-bang-3d.php';
 require HH_CRM_DIR . 'data-times-square-12-2026.php';
 require HH_CRM_DIR . 'data-futa-kim-phat-c5b.php';
 require HH_CRM_DIR . 'data-fours-tien-do-12-2026.php';
