@@ -1057,21 +1057,23 @@ HTML
 	$posts[] = array(
 		'slug'           => 'khu-do-thi-quoc-te-da-phuoc-3-giai-doan',
 		'title'          => 'Khu đô thị quốc tế Đa Phước: phối cảnh mới và tiến độ 3 giai đoạn, hoàn thành quý II/2033',
-		'excerpt'        => 'Khu đô thị quốc tế Đa Phước (khoảng 170,7 ha, vốn khoảng 54.788 tỷ đồng) chia 3 giai đoạn: giai đoạn 1 khoảng 39,8 ha xong quý IV/2028, giai đoạn 2 khoảng 117,9 ha xong quý III/2032, giai đoạn 3 khoảng 13 ha (bệnh viện, khách sạn, hội nghị) xong quý II/2033.',
+		'excerpt'        => 'Cập nhật 21/12/2026: khu đô thị quốc tế Đa Phước được điều chỉnh lên khoảng 181,5 ha (thêm khoảng 10,8 ha phần kè). Dự án (vốn khoảng 54.788 tỷ đồng, vốn khoảng 54.788 tỷ đồng) chia 3 giai đoạn: giai đoạn 1 khoảng 39,8 ha xong quý IV/2028, giai đoạn 2 khoảng 117,9 ha xong quý III/2032, giai đoạn 3 khoảng 13 ha (bệnh viện, khách sạn, hội nghị) xong quý II/2033.',
 		'keyword'        => 'khu đô thị quốc tế Đa Phước',
 		'keywords_extra' => array( 'Đa Phước tái khởi động', 'dự án lấn biển Đà Nẵng', 'cửa sông Hàn', 'The Sunrise Bay' ),
 		'project'        => 'peninsula-da-nang',
 		'schedule'       => '2026-11-19 06:45', // Sáng sớm nhất sau khi cài gói 2.20.323 (ảnh Đa Phước nằm trong plugin).
-		'rev'            => 2, // 19/11: nạp lại ảnh phối cảnh sau khi cài 2.20.323.
+		'rev'            => 3, // 22/12: cập nhật điều chỉnh diện tích 181,5 ha (tin 21/12/2026).
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Đa Phước', 'Quy hoạch Đà Nẵng', 'Sông Hàn' ),
 		'image'          => 'plugin:img/da-phuoc/da-phuoc-phoi-canh-tong-the-cua-song-han.jpg',
 		'image_alt'      => 'Phối cảnh khu đô thị quốc tế Đa Phước ở cửa sông Hàn, nhìn về bán đảo Sơn Trà',
 		'content'        => <<<HTML
-<p><strong>Khu đô thị quốc tế Đa Phước</strong> vừa có thêm bộ phối cảnh mới cùng tiến độ chi tiết theo từng giai đoạn, sau khi UBND TP Đà Nẵng chấp thuận điều chỉnh chủ trương đầu tư. Theo phương án phân kỳ công bố trên Cổng thông tin điện tử thành phố, dự án lấn biển ở cửa sông Hàn chia làm 3 giai đoạn, hoàn thành toàn bộ vào quý II/2033.</p>
+<p><strong>Khu đô thị quốc tế Đa Phước</strong> vừa có thêm bộ phối cảnh mới cùng tiến độ chi tiết theo từng giai đoạn, sau khi UBND TP Đà Nẵng chấp thuận điều chỉnh chủ trương đầu tư. Theo phương án phân kỳ công bố trên Cổng thông tin điện tử thành phố, dự án lấn biển ở cửa sông Hàn chia làm 3 giai đoạn, hoàn thành toàn bộ vào quý II/2033. Cập nhật 21/12/2026: diện tích dự án được điều chỉnh lên khoảng 181,5 ha.</p>
 <!--hh-featured-->
 <h2>Khu đô thị quốc tế Đa Phước sau điều chỉnh chủ trương</h2>
-<p>Theo báo chí, quyết định ngày 12/8/2026 của UBND thành phố chấp thuận điều chỉnh chủ trương đầu tư dự án (chủ trương gốc theo Quyết định 1443/QĐ-UBND ngày 17/3/2017), chủ đầu tư là Công ty TNHH The Sunrise Bay, tổng vốn khoảng 54.788 tỷ đồng. Tổng diện tích ba giai đoạn của khu đô thị quốc tế Đa Phước khoảng 170,7 ha (39,8 + 117,9 + 13 ha). Chủ đầu tư phải bàn giao khoảng 13,099 ha đất do thành phố quản lý cho Trung tâm Phát triển quỹ đất.</p>
+<p>Theo báo chí, quyết định ngày 12/8/2026 của UBND thành phố chấp thuận điều chỉnh chủ trương đầu tư dự án (chủ trương gốc theo Quyết định 1443/QĐ-UBND ngày 17/3/2017), chủ đầu tư là Công ty TNHH The Sunrise Bay, tổng vốn khoảng 54.788 tỷ đồng. Theo quyết định này, tổng diện tích ba giai đoạn khoảng 170,7 ha (39,8 + 117,9 + 13 ha). Chủ đầu tư phải bàn giao khoảng 13,099 ha đất do thành phố quản lý cho Trung tâm Phát triển quỹ đất.</p>
+<h2>Khu đô thị quốc tế Đa Phước điều chỉnh lên khoảng 181,5 ha</h2>
+<p>Theo tin ngày 21/12/2026, UBND TP Đà Nẵng tiếp tục chấp thuận điều chỉnh chủ trương đầu tư khu đô thị quốc tế Đa Phước: tổng diện tích dự án nâng lên khoảng 181,504 ha, tăng khoảng 10,804 ha so với khoảng 170,7 ha đã chấp thuận ngày 12/8/2026. Phần tăng thêm nhằm cập nhật kết cấu kè vào phạm vi dự án. Việc điều chỉnh dựa trên đề xuất của Công ty TNHH The Sunrise Bay và ý kiến các cơ quan liên quan. Hiệp sẽ cập nhật số quyết định và các nội dung khác khi có toàn văn.</p>
 <!--hh-img:img/da-phuoc/da-phuoc-phoi-canh-tong-the-cua-song-han.jpg|Phối cảnh khu đô thị quốc tế Đa Phước ở cửa sông Hàn, phía sau là bán đảo Sơn Trà (phối cảnh dự án)-->
 <h2>Tiến độ 3 giai đoạn của khu đô thị quốc tế Đa Phước</h2>
 <table>
@@ -1099,26 +1101,28 @@ HTML
 <li><a href="/du-an/peninsula-da-nang/">Peninsula Đà Nẵng</a>: bên bờ Đông sông Hàn gần cầu Thuận Phước, nhìn về phía cửa sông – hưởng lợi trực tiếp khi khu cửa sông Hàn được lấp đầy, có thêm tiện ích.</li>
 <li><a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a> và <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>: căn hộ ven sông Hàn của Sun Group, cùng trục cảnh quan sông Hàn – cửa biển.</li>
 </ul>
-<p>Xem thêm lịch các sự kiện lớn cuối năm tại bài <a href="/cong-bo-quy-hoach-chung-2050-aeon-mall-hoa-xuan/">công bố Quy hoạch chung 2050</a>. Cần tư vấn căn hộ ven sông Hàn hưởng lợi từ khu đô thị quốc tế Đa Phước, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
-<p class="src">Nguồn: <a href="https://danang.gov.vn/vi/w/dieu-chinh-chu-truong-dau-tu-du-an-khu-do-thi-quoc-te-da-phuoc">Cổng thông tin điện tử TP Đà Nẵng</a>; <a href="https://cafeland.vn/tin-tuc/du-an-lan-bien-da-phuoc-gan-55000-ty-dong-tai-da-nang-vua-co-buoc-tien-quan-trong-154117.html">CafeLand</a>; <a href="https://nhadautu.vn/da-nang-hoi-sinh-khu-do-thi-quoc-te-da-phuoc-d106941.html">Nhà Đầu tư</a>. Phối cảnh dự án; tiến độ theo phương án phân kỳ đầu tư, có thể điều chỉnh.</p>
+<p>Xem trang dự án <a href="/du-an/the-sunrise-bay-da-phuoc/">The Sunrise Bay – Khu đô thị quốc tế Đa Phước</a>. Xem thêm lịch các sự kiện lớn cuối năm tại bài <a href="/cong-bo-quy-hoach-chung-2050-aeon-mall-hoa-xuan/">công bố Quy hoạch chung 2050</a>. Cần tư vấn căn hộ ven sông Hàn hưởng lợi từ khu đô thị quốc tế Đa Phước, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: <a href="https://danang.gov.vn/vi/web/dng/w/chap-thuan-dieu-chinh-chu-truong-dau-tu-du-an-khu-do-thi-quoc-te-da-phuoc">Cổng thông tin điện tử TP Đà Nẵng (21/12/2026)</a>; <a href="https://danang.gov.vn/vi/w/dieu-chinh-chu-truong-dau-tu-du-an-khu-do-thi-quoc-te-da-phuoc">Cổng thông tin điện tử TP Đà Nẵng (8/2026)</a>; <a href="https://nguoiquansat.vn/hon-1-thang-sau-khi-tai-khoi-dong-sieu-do-thi-quoc-te-da-phuoc-gan-55-000-ty-co-dieu-chinh-ve-quy-mo-334567.html">Người Quan sát</a>; <a href="https://cafeland.vn/tin-tuc/du-an-lan-bien-da-phuoc-gan-55000-ty-dong-tai-da-nang-vua-co-buoc-tien-quan-trong-154117.html">CafeLand</a>; <a href="https://nhadautu.vn/da-nang-hoi-sinh-khu-do-thi-quoc-te-da-phuoc-d106941.html">Nhà Đầu tư</a>. Phối cảnh dự án; tiến độ theo phương án phân kỳ đầu tư, có thể điều chỉnh.</p>
 HTML
 		,
 		'seo'            => array(
-			'seo_title' => 'Khu đô thị quốc tế Đa Phước: 3 giai đoạn, xong 2033',
-			'desc'      => 'Khu đô thị quốc tế Đa Phước khoảng 170,7 ha, vốn khoảng 54.788 tỷ: giai đoạn 1 xong quý IV/2028, giai đoạn 2 quý III/2032, giai đoạn 3 quý II/2033.',
+			'seo_title' => 'Khu đô thị quốc tế Đa Phước: 181,5 ha, xong năm 2033',
+			'desc'      => 'Khu đô thị quốc tế Đa Phước, Đà Nẵng điều chỉnh lên khoảng 181,5 ha từ 21/12/2026, vốn 54.788 tỷ. Xem tiến độ 3 giai đoạn, xong quý II/2033.',
 			'points'    => array(
 				'Giai đoạn 1 khoảng 39,8 ha: nhà thấp tầng thi công từ 9/2026, hoàn thành quý IV/2028',
 				'Giai đoạn 2 khoảng 117,9 ha: kè biển, hạ tầng, nhà thấp tầng, trường học – hoàn thành quý III/2032',
 				'Giai đoạn 3 khoảng 13 ha: bệnh viện, khách sạn, hội nghị – hoàn thành quý II/2033',
 			),
 			'faq'       => array(
-				array( 'Khu đô thị quốc tế Đa Phước rộng bao nhiêu?', 'Khoảng 170,7 ha theo ba giai đoạn (39,8 ha, 117,9 ha và 13 ha), vốn khoảng 54.788 tỷ đồng, chủ đầu tư Công ty TNHH The Sunrise Bay.' ),
+				array( 'Khu đô thị quốc tế Đa Phước rộng bao nhiêu?', 'Khoảng 181,5 ha sau điều chỉnh 21/12/2026 (thêm khoảng 10,8 ha phần kè; trước đó 170,7 ha gồm ba giai đoạn 39,8 ha, 117,9 ha và 13 ha), vốn khoảng 54.788 tỷ đồng, chủ đầu tư Công ty TNHH The Sunrise Bay.' ),
 				array( 'Khi nào giai đoạn 1 hoàn thành?', 'Quý IV/2028; nhà thấp tầng thi công từ tháng 9/2026 và dự kiến xong quý II/2028.' ),
 				array( 'Giai đoạn 3 gồm những gì?', 'Bệnh viện, thương mại – dịch vụ, khách sạn, trung tâm hội nghị và khu vui chơi giải trí, hoàn thành dự kiến quý II/2033.' ),
 				array( 'Dự án ảnh hưởng gì tới căn hộ ven sông Hàn?', 'Khu cửa sông Hàn sẽ có thêm dân cư và tiện ích lớn (bệnh viện, khách sạn, hội nghị), tăng sức hút cho các dự án căn hộ hai bờ sông Hàn quanh cầu Thuận Phước.' ),
 			),
 		),
 		'sources'        => array(
+			'https://danang.gov.vn/vi/web/dng/w/chap-thuan-dieu-chinh-chu-truong-dau-tu-du-an-khu-do-thi-quoc-te-da-phuoc',
+			'https://nguoiquansat.vn/hon-1-thang-sau-khi-tai-khoi-dong-sieu-do-thi-quoc-te-da-phuoc-gan-55-000-ty-co-dieu-chinh-ve-quy-mo-334567.html',
 			'https://danang.gov.vn/vi/w/dieu-chinh-chu-truong-dau-tu-du-an-khu-do-thi-quoc-te-da-phuoc',
 			'https://cafeland.vn/tin-tuc/du-an-lan-bien-da-phuoc-gan-55000-ty-dong-tai-da-nang-vua-co-buoc-tien-quan-trong-154117.html',
 			'https://nhadautu.vn/da-nang-hoi-sinh-khu-do-thi-quoc-te-da-phuoc-d106941.html',
