@@ -100,3 +100,27 @@ add_action(
 	},
 	32
 );
+
+add_action(
+	'hh_su_after',
+	static function () {
+		if ( get_option( 'hh_sunrise_bay_181d' ) ) {
+			return;
+		}
+		$p = get_page_by_path( 'the-sunrise-bay-da-phuoc', OBJECT, 'du-an' );
+		if ( $p ) {
+			// Mỗi dòng pháp lý xuống hàng riêng (dữ liệu cũ bị dính liền: "…)Đang hoàn thiện…", "…)Chưa có thông báo…").
+			$v = (string) get_post_meta( $p->ID, 'hh_p_legal', true );
+			$n = preg_replace( '/\)\s*(Tin 21\/12\/2026|Đang hoàn thiện|Chưa có thông báo)/u', ")\n$1", $v );
+			if ( is_string( $n ) && $n !== $v ) {
+				update_post_meta( $p->ID, 'hh_p_legal', $n );
+			}
+			clean_post_cache( $p->ID );
+			if ( function_exists( 'hh_cache_purge_ids' ) ) {
+				hh_cache_purge_ids( array( $p->ID ) );
+			}
+		}
+		update_option( 'hh_sunrise_bay_181d', 1, false );
+	},
+	33
+);
