@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.551 – 22/12/2026
+
+- The Sunrise Bay: thêm fix_meta / fix_excerpt / fix_content (bản cũ 170,7 ha) để trang dự án trên web nhận số 181,5 ha.
+
 ## 2.20.550 – 22/12/2026
 
 - The Sunrise Bay (Khu đô thị quốc tế Đa Phước): cập nhật quy mô khoảng 181,5 ha theo điều chỉnh chủ trương 21/12/2026 (thêm phần kè), thêm mốc pháp lý/tiến độ.
