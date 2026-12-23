@@ -20,6 +20,8 @@ add_filter(
 			'fours-tower'            => '16.009639, 108.242556', // 16°00'34.7"N 108°14'33.2"E
 			'the-meridian-da-nang'   => '16.034444, 108.232361', // 16°02'04.0"N 108°13'56.5"E
 			'masteri-da-nang'        => '16.033250, 108.228083', // 16°01'59.7"N 108°13'41.1"E
+			'sun-saphia-residence'   => '16.021158, 108.257356', // theo bản đồ Google My Maps trên trang dự án (23/12/2026)
+			'the-camellia-son-tra'   => '16.104439, 108.256453', // ngã tư Lê Văn Lương – Lê Đức Thọ, Sơn Trà (Google Maps, 23/12/2026)
 		);
 		foreach ( $projects as &$p ) {
 			$slug = $p['slug'] ?? '';
