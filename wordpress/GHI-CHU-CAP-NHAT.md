@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.565 – 23/12/2026
+
+- Bản đồ lô đất trên ảnh vệ tinh (bản công khai từ CRM): Sun Riverpolis (Nam Hòa Xuân), Đất nền Đầm Sen, Casamia Balanca Hội An, Đất nền Võ Chí Công. Bấm lô ra loại, khu, diện tích; nút Zalo/Gọi Hoàng Hiệp. Bỏ tình trạng bán, giá, bảng hàng, ô tìm mã lô. Nút "Bản đồ lô đất" ở mục Xem 3D trên 4 trang dự án.
+
 ## 2.20.564 (giao diện 2.16.87) – 23/12/2026
 
 - Sun FourS Tower: trang 360 chọn căn 3 tòa F1, F2, F5 (bản công khai từ CRM): flycam toàn cảnh, mặt bằng CĐT theo tầng, bấm căn ra loại căn + diện tích + layout + xem 3D căn, nút Zalo/Gọi Hoàng Hiệp. Bỏ mã căn, giá, trạng thái bán, bảng hàng, thẻ sale.

@@ -19,6 +19,10 @@ function hh_mb3d_map() {
 		'danang-landmark'                     => 'landmark', // vẽ mới từ mặt bằng tầng + vị trí căn đã có trên web
 		'fours-tower-f1-thap-tung'            => 'fours/index.html?tw=F1', // trang 360 FourS (bản công khai từ CRM, 23/12/2026)
 		'fours-tower-f5-thap-cuc'             => 'fours/index.html?tw=F5',
+		'sun-riverpolis'                      => 'lo-dat/index.html?p=sun-riverpolis', // bản đồ lô Nam Hòa Xuân (bản công khai từ CRM, 23/12/2026)
+		'dat-nen-dam-sen-sun-riverpolis'      => 'lo-dat/index.html?p=sun-riverpolis',
+		'casamia-balanca-hoi-an'              => 'lo-dat/index.html?p=casamia',
+		'dat-nen-vo-chi-cong'                 => 'lo-dat/index.html?p=vo-chi-cong',
 	);
 }
 
@@ -27,12 +31,16 @@ function hh_mb3d_url( $pk ) {
 }
 
 function hh_mb3d_poster( $pk ) {
-	return false !== strpos( $pk, '/' ) ? 'fours-' . strtolower( substr( $pk, -2 ) ) : $pk;
+	if ( 0 === strpos( $pk, 'lo-dat/' ) ) {
+		return 'ban-do-lo-' . substr( $pk, strpos( $pk, 'p=' ) + 2 );
+	}
+	return 'mat-bang-3d-' . ( false !== strpos( $pk, '/' ) ? 'fours-' . strtolower( substr( $pk, -2 ) ) : $pk );
 }
 
 function hh_mb3d_line( $pk ) {
-	$base = defined( 'HH_CRM_URL' ) ? HH_CRM_URL : '';
-	return $base . hh_mb3d_url( $pk ) . ' | Mặt bằng 3D | plugin:img/mat-bang-3d/mat-bang-3d-' . hh_mb3d_poster( $pk ) . '.jpg';
+	$base  = defined( 'HH_CRM_URL' ) ? HH_CRM_URL : '';
+	$label = 0 === strpos( $pk, 'lo-dat/' ) ? 'Bản đồ lô đất' : 'Mặt bằng 3D';
+	return $base . hh_mb3d_url( $pk ) . ' | ' . $label . ' | plugin:img/mat-bang-3d/' . hh_mb3d_poster( $pk ) . '.jpg';
 }
 
 function hh_mb3d_add( $more, $pk ) {
@@ -62,7 +70,7 @@ add_filter(
 add_action(
 	'hh_su_after',
 	static function () {
-		if ( get_option( 'hh_mb3d_v4' ) ) {
+		if ( get_option( 'hh_mb3d_v5' ) ) {
 			return;
 		}
 		$ids = array();
@@ -81,7 +89,7 @@ add_action(
 		if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 			hh_cache_purge_ids( $ids );
 		}
-		update_option( 'hh_mb3d_v4', 1, false );
+		update_option( 'hh_mb3d_v5', 1, false );
 	},
 	35
 );

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mặt bằng lô đất trên bản đồ</title><meta name="description" content="Mặt bằng phân lô đặt đúng vị trí trên bản đồ vệ tinh">
+<link rel="stylesheet" href="lib/chu.css"><link rel="stylesheet" href="lib/leaflet/leaflet.css">
+<style>
+:root{--nau:#3a2414;--vang:#d4a64e;--kem:#fbf6ec}
+*{box-sizing:border-box}[hidden]{display:none!important}.leaflet-container .leaflet-tile{width:256.7px!important;height:256.7px!important;mix-blend-mode:normal!important}html,body{height:100%;margin:0}
+body{font-family:Inter,"Be Vietnam Pro",system-ui,sans-serif;color:var(--nau);background:#26313a;overflow:hidden}
+#map{position:absolute;inset:0;background:#26313a;font-family:inherit}
+.tren{position:absolute;z-index:900;left:0;right:0;top:0;padding:max(12px,env(safe-area-inset-top)) 16px 34px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start;background:linear-gradient(#0c1319cc,#0c131900);color:#fff;pointer-events:none}
+.tren>*{pointer-events:auto}h1{font-size:19px;line-height:1.25;margin:0;font-weight:700}.nuts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;flex:none}@media(max-width:560px){.nuts{flex-direction:column;align-items:stretch;text-align:center}}.tren p{margin:3px 0 0;font-size:13px;color:#e9e2d4}
+.nut{appearance:none;border:0;border-radius:22px;min-height:42px;padding:0 16px;font:600 14px/1 inherit;font-family:inherit;background:var(--kem);color:var(--nau);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap;box-shadow:0 2px 10px #0004}
+.nut.dam{background:var(--nau);color:#ffe9bd}.nut:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--vang);outline-offset:2px}
+.duoi{position:absolute;z-index:900;left:0;right:0;bottom:0;padding:30px 12px max(10px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:8px;background:linear-gradient(#0c131900,#0c1319cc);pointer-events:none}
+.hang{display:flex;gap:7px;max-width:100%;pointer-events:auto;flex-wrap:wrap;justify-content:center}
+#loai .nut{min-height:36px;padding:0 12px 0 9px;font-size:13px}#loai i{width:13px;height:13px;border-radius:4px;margin-right:7px;border:1px solid #0003}#loai .nut[aria-pressed=false]{opacity:.5}
+select.nut,input.nut{padding:0 14px;color-scheme:light}select.nut{padding-right:32px;background:var(--kem) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233a2414' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 13px center}select option{background:#fff;color:#3a2414}input.nut{width:132px;cursor:text;font-weight:500}
+.ghi{font-size:11.5px;color:#eee6d8;text-align:center;margin:0;line-height:1.45}
+#the{position:absolute;z-index:950;right:16px;top:74px;width:264px;background:#fff;border-radius:14px;border-top:4px solid var(--vang);padding:14px 16px 16px;box-shadow:0 8px 28px #0006}
+#the[hidden]{display:none}#the h2{margin:0 30px 3px 0;font-size:19px}#the p{margin:0 0 6px;font-size:14px;line-height:1.5}#the .m{font-size:22px;font-weight:700;margin:4px 0}#the .n{color:#6d5a48;font-size:12.5px;margin:0}
+#x{position:absolute;right:6px;top:6px;width:38px;height:38px;border:0;background:none;font-size:22px;color:var(--nau);cursor:pointer}
+.leaflet-bottom{bottom:0;z-index:890}.leaflet-left .leaflet-control-zoom{margin:84px 0 0 16px;border:0}
+@media(max-width:640px){h1{font-size:17px}#the{left:12px;right:12px;width:auto;top:auto;bottom:calc(var(--d,170px) + 6px)}.leaflet-control-zoom{display:none}#loai .nut{min-height:34px;padding:0 10px 0 8px;font-size:12px}.hang{gap:6px}#loai{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}#loai::-webkit-scrollbar{display:none}#loai .nut{flex:none}.duoi>.hang:nth-child(2) .nut{min-height:38px;font-size:13px;padding:0 12px}.duoi>.hang:nth-child(2) select{padding-right:32px!important;max-width:215px}.ghi{font-size:10px}}
+/* nhúng trong Bảng hàng */
+.nhung .tren,.nhung #loai,.nhung #da{display:none}.nhung .duoi{padding:22px 8px 6px;gap:5px}.nhung .duoi .nut{min-height:36px;font-size:13px;padding:0 13px}.nhung input.nut{width:124px}.nhung .ghi{font-size:10px}.nhung .leaflet-left .leaflet-control-zoom{margin:10px 0 0 10px}.nhung #the{top:10px;right:10px;width:232px;padding:11px 13px 13px}
+#mau{display:none}.nhung #mau{display:flex;gap:12px;color:#fff;font-size:12.5px;font-weight:600;text-shadow:0 1px 3px #000}#mau i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid #fff}
+.gon #the,.gon .duoi>.hang:not(#mau){display:none!important}
+#ct{margin-top:9px;width:100%;justify-content:center}
+@media(max-width:640px){.nhung .duoi>.hang:nth-child(3){flex-wrap:nowrap}.nhung .duoi>.hang:nth-child(3) .nut{font-size:12px;padding:0 10px;min-height:36px}.nhung input.nut{width:104px}.nhung #the p{margin:0 0 2px}.nhung #the .m{margin:0}.nhung #the h2{font-size:17px}.nhung #the{padding:9px 12px 10px;top:auto;left:8px;right:8px;width:auto;bottom:calc(var(--d,110px) + 2px)}}
+</style></head><body><script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('emb');</script><style>html.emb .tren .nuts{display:none}</style>
+<div id="map" aria-label="Bản đồ mặt bằng lô đất"></div>
+<div class="tren"><div><h1 id="ten"></h1><p id="phu"></p></div><div class="nuts"><a class="nut dam" id="trang">Trang dự án</a></div></div>
+<div id="the" hidden><button id="x" aria-label="Đóng">×</button><h2 id="t1"></h2><p id="t2"></p><div class="m" id="t3"></div><p class="n" id="t4"></p><a class="nut dam" id="ct" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhận giá lô này qua Zalo</a> <a class="nut" href="tel:0904567009">Gọi 0904 567 009</a></div>
+<div class="duoi"><div class="hang" id="loai"></div><div class="hang"><select class="nut" id="da" aria-label="Chọn dự án"></select><input class="nut" id="tim" hidden><button class="nut" id="nen">Xem ảnh vệ tinh</button><button class="nut" id="toan">Toàn khu</button></div><p class="ghi" id="ghi"></p></div>
+<script src="lib/leaflet/leaflet.js"></script>
+<script>
+const DA = {
+  'casamia': {n: 'Casamia Balanca Hội An', g: 'Mặt bằng theo sơ đồ của chủ đầu tư, đặt lên ảnh vệ tinh', m: {'Park Home': '#ab647e', 'The Boutique': '#c83265', 'Park Villa': '#dba0b8', 'Forestside Villa': '#8fc862', 'Waterside Villa': '#347183'}},
+  'sun-riverpolis': {n: 'Sun Riverpolis', g: 'Số lô và diện tích theo sơ đồ chủ đầu tư', m: {'Townhouse': '#ff8200', 'Nhà liền kề': '#fff000', 'Biệt thự ven sông': '#fa96cb', 'Chung cư cao tầng': '#6ccff6'}},
+  'vo-chi-cong': {n: 'Đất nền Võ Chí Công', g: 'Số lô và diện tích theo sơ đồ chủ đầu tư', m: {'Mặt tiền Võ Chí Công': '#ff9600', 'Liền kề nội khu': '#fff000', 'Villa mặt sông': '#ff00ff', 'Nhà ở hình thành trong tương lai': '#0073ff'}}};
+const $ = i => document.getElementById(i), Q = new URLSearchParams(location.search), sale = null, NH = false, GON = NH && Q.has('gon'); if (NH) document.body.classList.add('nhung'); if (GON) document.body.classList.add('gon'); let HG = {};
+let k = DA[Q.get('p')] ? Q.get('p') : 'sun-riverpolis', anh, lop, chon, B, mo = 1; const tat = new Set();
+const map = L.map('map', {preferCanvas: true, zoomControl: true, maxZoom: 21, minZoom: 12, zoomSnap: .25, attributionControl: false});
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxNativeZoom: 18, maxZoom: 21}).addTo(map);
+for (const i in DA) $('da').add(new Option(DA[i].n, i));
+const MH = {sale: '#1fa34a', sold: '#e0342b', hold: '#f0962a', lock: '#f0962a'}, hg = () => null;
+const kieu = z => { const h = hg(z); if (h && MH[h.st]) return {color: '#fff', weight: 2, opacity: 1, fillColor: MH[h.st], fillOpacity: .62}; const c = DA[k].m[z[0]] || '#d4a64e', an = tat.has(z[0]); return {color: mo ? '#fff' : c, weight: mo ? .6 : 1.6, opacity: an ? 0 : mo ? .55 : 1, fillColor: c, fillOpacity: an ? 0 : mo ? 0 : .22}; };
+function le() { const d = document.querySelector('.duoi').offsetHeight; document.documentElement.style.setProperty('--d', d + 'px'); return {paddingTopLeft: NH ? [14, 14] : [16, 76], paddingBottomRight: [16, d + 4]}; }
+const toan = () => { const g = []; if (NH && lop) lop.eachLayer(o => { const h = hg(o.z); if (h && MH[h.st]) g.push(...o.z[3]); }); if (NH && !g.length && lop) lop.eachLayer(o => { if (hg(o.z)) g.push(...o.z[3]); }); map.fitBounds(g.length ? L.latLngBounds(g) : B, {...le(), maxZoom: NH ? 19 : 21}); };
+function bo() { if (chon) { chon.setStyle(kieu(chon.z)); chon = 0; } $('the').hidden = true; }
+function mothe(o, bay) { bo(); chon = o; const z = o.z; o.setStyle({color: '#ff2d2d', weight: 3.5, opacity: 1, fillColor: '#ffe08a', fillOpacity: .35}).bringToFront();
+  const so = /\.|^\d+$/.test(z[1]); $('t1').textContent = z[0]; $('t2').textContent = z[1] ? 'Khu ' + String(z[1]).split('.')[0] : ''; $('t2').hidden = !z[1]; $('t3').textContent = z[2] ? z[2] + ' m²' : ''; $('t3').hidden = !z[2];
+  $('t4').textContent = z[2] ? 'Diện tích đất theo sơ đồ chủ đầu tư. Nhắn Hiệp để nhận giá và tình trạng lô.' : 'Sơ đồ chủ đầu tư không ghi diện tích ô này. Nhắn Hiệp để được tư vấn.'; $('the').hidden = false;
+  
+  if (bay) { const m = innerWidth < 641, p = le(); map.fitBounds(o.getBounds(), {maxZoom: GON ? 19 : 19.5, paddingTopLeft: p.paddingTopLeft, paddingBottomRight: [m || GON ? 16 : 300, p.paddingBottomRight[1] + (m && !GON ? 150 : 0)]}); }
+  else if (innerWidth < 641 && !GON) { const r = $('the').getBoundingClientRect(), q = map.latLngToContainerPoint(o.getBounds().getCenter()); if (q.y > r.top - 30) map.panBy([0, q.y - r.top + 110]); } }
+async function nap(ma) { bo(); tat.clear(); const D = DA[k]; $('da').value = k; document.title = D.n + ' trên bản đồ'; $('ten').textContent = D.n; $('phu').textContent = k === 'neo-city-con-dau' ? 'Phóng to để thấy số lô, chạm vào lô để xem chi tiết' : 'Phóng to để thấy số lô, chạm vào lô để xem diện tích'; $('ghi').textContent = D.g + '. Vị trí khớp theo đường thật, có thể lệch vài mét, không thay bản đồ địa chính. Ảnh vệ tinh © Esri, Maxar, Earthstar Geographics';
+  if (NH) $('ghi').textContent = 'Sơ đồ chủ đầu tư đặt trên ảnh vệ tinh, có thể lệch vài mét. © Esri, Maxar'; $('trang').href = '/du-an/' + ({casamia: 'casamia-balanca-hoi-an', 'neo-city-con-dau': 'sun-neo-city', 'vo-chi-cong': 'dat-nen-vo-chi-cong'}[k] || k) + '/'; if (anh) anh.remove(); if (lop) lop.remove();
+  const cu = k, J = await (await fetch(k + '.json?v=5')).json(); if (cu !== k) return; B = L.latLngBounds(J.z.flatMap(z => z[3]));
+  anh = L.imageOverlay(k + '.webp?v=5', J.b, {opacity: mo, alt: 'Mặt bằng ' + D.n}).addTo(map); anh.on('load', () => { window.__ready = 1; }); lop = L.layerGroup().addTo(map); const dem = {};
+  for (const z of J.z) { const o = L.polygon(z[3], kieu(z)); o.z = z; o.on('click', e => { L.DomEvent.stop(e); if (!tat.has(z[0])) mothe(o); }); lop.addLayer(o); dem[z[0]] = (dem[z[0]] || 0) + 1; }
+  $('loai').innerHTML = ''; for (const t in D.m) { const b = document.createElement('button'); b.className = 'nut'; b.setAttribute('aria-pressed', true); const i = document.createElement('i'); i.style.background = D.m[t]; b.append(i, t + (k === 'casamia' ? ' ' + dem[t] : '')); b.onclick = () => loc(t); b.dataset.t = t; $('loai').append(b); }
+  $('tim').value = ''; $('tim').placeholder = VD[k]; toan(); venhan(); if (ma) tim(ma); if (NH) parent.postMessage({lo: 'san-sang'}, location.origin); }
+// bấm một loại: chỉ sáng loại đó, bấm lại: hiện hết
+let mot = ''; function loc(t) { mot = mot === t ? '' : t; bo(); tat.clear(); if (mot) for (const i in DA[k].m) if (i !== mot) tat.add(i); document.querySelectorAll('#loai .nut').forEach(b => b.setAttribute('aria-pressed', !mot || b.dataset.t === mot));
+  const g = []; lop.eachLayer(o => { const s = kieu(o.z); if (mot && o.z[0] === mot) { Object.assign(s, {color: '#fff', weight: 2, opacity: 1, fillOpacity: .3}); g.push(...o.getLatLngs()[0]); } o.setStyle(s); }); if (anh) anh.setOpacity(mot ? Math.min(mo, .45) : mo); if (g.length) map.fitBounds(L.latLngBounds(g), le()); else toan(); venhan(); }
+// Mã lô viết thẳng lên lô: chữ nằm theo chiều dài lô, đủ chỗ thì hiện cả mã khu, đủ rộng thì thêm diện tích
+const nhan = L.DomUtil.create('canvas', '', map.createPane('nhan')); map.getPane('nhan').style.cssText += 'z-index:450;pointer-events:none'; nhan.style.position = 'absolute';
+function hinh(z) { const c = Math.cos(z[3][0][0] * Math.PI / 180) * 111320, o = z[3][0], P = z[3].map(q => [(q[1] - o[1]) * c, (o[0] - q[0]) * 110574]); let best;
+  P.forEach((a, i) => { const b = P[(i + 1) % P.length], d = Math.hypot(b[0] - a[0], b[1] - a[1]); if (d < 1) return; const u = (b[0] - a[0]) / d, v = (b[1] - a[1]) / d, X = P.map(q => q[0] * u + q[1] * v), Y = P.map(q => q[1] * u - q[0] * v), x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y), S = (x1 - x0) * (y1 - y0); if (!best || S < best.S) best = {S, u, v, x: (x0 + x1) / 2, y: (y0 + y1) / 2, w: x1 - x0, h: y1 - y0}; });
+  if (!best) return null; let g = Math.atan2(best.v, best.u), {w, h} = best; if (h > w) { g += Math.PI / 2; [w, h] = [h, w]; } while (g > Math.PI / 2 - .01) g -= Math.PI; while (g <= -Math.PI / 2 - .01) g += Math.PI;
+  return {g, w, h, p: L.latLng(o[0] - (best.x * best.v + best.y * best.u) / 110574, o[1] + (best.x * best.u - best.y * best.v) / c)}; }
+function venhan() { const cu = nhan.__n = (nhan.__n || 0) + 1, sz = map.getSize(), R = Math.min(devicePixelRatio || 1, 2), x = nhan.getContext('2d'); L.DomUtil.setPosition(nhan, map.containerPointToLayerPoint([0, 0]));
+  nhan.width = sz.x * R; nhan.height = sz.y * R; nhan.style.width = sz.x + 'px'; nhan.style.height = sz.y + 'px'; nhan.style.visibility = ''; let n = 0; const mx = 156543.034 * Math.cos(16 * Math.PI / 180) / 2 ** map.getZoom(); if (!lop || mx > .75) { nhan.dataset.n = 0; return; }
+  const bb = map.getBounds().pad(.03), F = (f, d) => (d ? '700 ' : '600 ') + f + 'px Inter,"Be Vietnam Pro",system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  lop.eachLayer(o => { const z = o.z; if (!z[1] || tat.has(z[0]) || !(/\./.test(z[1]) || /^\d+$/.test(z[1]))) return; const H = o.h === undefined ? o.h = hinh(z) : o.h; if (!H || !bb.contains(H.p) || (NH && mo && mx > .22 && !(hg(z) && MH[hg(z).st]) && o !== chon)) return;
+    const kh = hg(z), gia = kh && MH[kh.st] && kh.gia ? kh.gia + ' tỷ' : '', W = H.w / mx, C = H.h / mx, f = Math.min(13, C * (gia && C >= 17 ? .43 : .66)), so = z[1].split('.').pop(); let t = '', w = 0; if (f < 7.3) return; x.font = F(f, 1);
+    for (const q of [so]) { w = x.measureText(q).width; if (w + 6 <= W) { t = q; break; } } if (!t) return;
+    const d = gia ? (C >= f * 2.2 ? gia : '') : z[2] && C >= f * 2.55 ? z[2] + ' m²' : '', f2 = gia ? f : f * .82; let w2 = 0; if (d) { x.font = F(f2); w2 = x.measureText(d).width; } const hai = d && w2 + 6 <= W, bw = Math.max(w, hai ? w2 : 0) + 7, bh = hai ? f * 2.25 : f * 1.3, q = map.latLngToContainerPoint(H.p);
+    x.setTransform(R * Math.cos(H.g), R * Math.sin(H.g), -R * Math.sin(H.g), R * Math.cos(H.g), q.x * R, q.y * R); const ban = kh && MH[kh.st]; x.fillStyle = ban ? {sale: '#0f7a33', sold: '#c02820'}[kh.st] || '#b4620c' : 'rgba(255,252,244,.93)'; x.beginPath(); x.roundRect ? x.roundRect(-bw / 2, -bh / 2, bw, bh, 3) : x.rect(-bw / 2, -bh / 2, bw, bh); x.fill();
+    x.fillStyle = ban ? '#fff' : '#2b1a0d'; x.font = F(f, 1); x.fillText(t, 0, hai ? -f * .48 : .5); if (hai) { x.font = F(f2, !!gia); x.fillStyle = ban ? '#fff' : '#6b4a22'; x.fillText(d, 0, f * .56); } n++; }); nhan.dataset.n = n; }
+map.on('zoomstart', () => { nhan.style.visibility = 'hidden'; }).on('moveend zoomend resize', venhan);
+const VD = {casamia: 'Tìm lô SL3.08', 'sun-riverpolis': 'Tìm lô B2-108.24', 'neo-city-con-dau': 'Tìm lô B1-137.15', 'vo-chi-cong': 'Tìm lô B2-24.12'};
+const khop = (m, s) => { if (k === 'casamia') return chuan(m) === chuan(s); const g = x => (String(x).match(/\d+/g) || []).map(Number).join('-'), a = g(m), b = g(s); return b.includes('-') && /\./.test(m) && (a === b || a.endsWith('-' + b)); };
+const chuan = s => String(s).toUpperCase().replace(/[^0-9A-Z]/g, '').replace(/^([A-Z]+)0+(?=\d)/, '$1');
+function tim(s) { const c = chuan(s); if (c.length < 3) return false; let r; lop.eachLayer(o => { if (!r && khop(o.z[1], s)) r = o; }); if (!r) return false; if (mot) loc(mot); mothe(r, 1); return true; }
+$('tim').oninput = e => { e.target.setCustomValidity(''); }; $('tim').onkeydown = e => { if (e.key === 'Enter') { if (tim(e.target.value)) e.target.blur(); else { bo(); $('t1').textContent = 'Không thấy lô này'; $('t2').hidden = false; $('t2').textContent = 'Gõ đủ mã khu và số lô, ví dụ ' + VD[k].slice(7) + '.'; $('t3').hidden = true; $('t4').textContent = ''; $('the').hidden = false; } } };
+$('tim').onchange = e => tim(e.target.value);
+$('da').onchange = e => { k = e.target.value; mot = ''; Q.set('p', k); Q.delete('lo'); history.replaceState(null, '', '?' + Q); nap(); };
+$('nen').onclick = () => { mo = mo ? 0 : 1; if (mot) { const t = mot; mot = ''; loc(t); } else { anh.setOpacity(mo); lop.eachLayer(o => o.setStyle(kieu(o.z))); if (chon) mothe(chon); } $('nen').textContent = mo ? 'Xem ảnh vệ tinh' : 'Xem mặt bằng'; };
+$('toan').onclick = () => { if (mot) loc(mot); else { bo(); toan(); } }; $('x').onclick = bo; map.on('click', bo); let hen; addEventListener('resize', () => { clearTimeout(hen); hen = setTimeout(() => { map.invalidateSize(); le(); }, 150); });
+nap('');
+
+</script></body></html>
