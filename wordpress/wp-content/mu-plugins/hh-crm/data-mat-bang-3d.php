@@ -15,6 +15,7 @@ function hh_mb3d_map() {
 		'cora-tower'                          => 'cora',
 		'symphony-5-sun-symphony-residence'   => 'symphony-5',
 		'fpt-plaza-4'                         => 'fpt',
+		'sun-saphia-residence'                => 'saphia', // tách căn theo màu trên mặt bằng tầng CĐT (23/12/2026)
 		'danang-landmark'                     => 'landmark', // vẽ mới từ mặt bằng tầng + vị trí căn đã có trên web
 	);
 }
@@ -51,7 +52,7 @@ add_filter(
 add_action(
 	'hh_su_after',
 	static function () {
-		if ( get_option( 'hh_mb3d_v2' ) ) {
+		if ( get_option( 'hh_mb3d_v3' ) ) {
 			return;
 		}
 		$ids = array();
@@ -70,7 +71,7 @@ add_action(
 		if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 			hh_cache_purge_ids( $ids );
 		}
-		update_option( 'hh_mb3d_v2', 1, false );
+		update_option( 'hh_mb3d_v3', 1, false );
 	},
 	35
 );
