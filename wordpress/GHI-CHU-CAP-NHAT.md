@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.567 – 23/12/2026
+
+- Ảnh chèn trong bài (hh-img): nếu có bản cùng tên đuôi -mobile, điện thoại (≤700px) hiện bản đứng, máy tính hiện bản ngang.
+- Bản đồ vị trí căn hộ 2–3 tỷ Đà Nẵng (3 bản ngang + 3 bản đứng) cho 3 bài nháp phân tích.
+
 ## 2.20.566 – 23/12/2026
 
 - Bản đồ lô đất Neo City Cồn Dầu: gắn vào trang Đất nền Cồn Dầu Hòa Xuân và Sun NeO City.

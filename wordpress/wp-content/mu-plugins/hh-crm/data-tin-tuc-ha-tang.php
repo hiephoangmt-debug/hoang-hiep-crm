@@ -613,7 +613,13 @@ function hh_news_featured_in_content( $html, $id, $n ) {
 			}
 			$url = HH_CRM_URL . $m[1];
 			$cap = trim( $m[2] );
-			return '<figure class="wp-block-image"><a href="' . esc_url( $url ) . '" target="_blank" rel="noopener"><img src="' . esc_url( $url ) . '" alt="' . esc_attr( $cap ) . '" loading="lazy"></a>' . ( $cap ? '<figcaption>' . esc_html( $cap ) . '</figcaption>' : '' ) . '</figure>';
+			$img = '<img src="' . esc_url( $url ) . '" alt="' . esc_attr( $cap ) . '" loading="lazy">';
+			// Có bản "-mobile" cùng tên (VD bản đồ khổ đứng): điện thoại dùng bản đứng, máy tính dùng bản ngang.
+			$mob = preg_replace( '/\.(jpe?g|png|webp)$/i', '-mobile.$1', $m[1] );
+			if ( $mob !== $m[1] && is_readable( HH_CRM_DIR . $mob ) ) {
+				$img = '<picture><source media="(max-width: 700px)" srcset="' . esc_url( HH_CRM_URL . $mob ) . '">' . $img . '</picture>';
+			}
+			return '<figure class="wp-block-image"><a href="' . esc_url( $url ) . '" target="_blank" rel="noopener">' . $img . '</a>' . ( $cap ? '<figcaption>' . esc_html( $cap ) . '</figcaption>' : '' ) . '</figure>';
 		},
 		$html
 	);
