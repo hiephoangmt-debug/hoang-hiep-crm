@@ -33,6 +33,9 @@ function hh_posts_nhap_2_3_ty_nen_mua( $posts ) {
 </div>
 <p>Câu hỏi "2-3 tỷ nên mua căn hộ nào" Hiệp nhận gần như mỗi ngày. Tầm tiền này ở Đà Nẵng hiện mua được studio hoặc căn 1 phòng ngủ ở dự án mới, nên cái cần chọn không chỉ là giá mà là sở hữu bao lâu, khi nào nhận nhà và cần thêm bao nhiêu tiền hoàn thiện. Bài này đặt các lựa chọn cạnh nhau rồi giải thích vì sao Hiệp chọn FourS Tower.</p>
 <!--hh-featured-->
+<!--hh-img:img/ban-do/ban-do-can-ho-2-3-ty-da-nang.jpg|Bản đồ vị trí căn hộ 2-3 tỷ Đà Nẵng: FourS Tower ở Ngũ Hành Sơn, các dự án gần trung tâm, gần biển và dự án trên 3 tỷ (Hoàng Hiệp vẽ trên nền OpenStreetMap)-->
+<p><em>Bản đồ trên giúp anh chị hình dung nhanh: FourS Tower nằm giữa Hòa Xuân và biển Sơn Thủy, nhóm gần trung tâm ở Sơn Trà và Hòa Xuân, nhóm gần biển ở Sơn Thủy và FPT City; các dự án sát cầu Rồng đều trên 3 tỷ.</em></p>
+
 <h2>Có 2-3 tỷ nên mua căn hộ nào: bảng so sánh nhanh</h2>
 <p>Để trả lời 2-3 tỷ nên mua căn hộ nào, Hiệp so 7 dự án đang bán. Giá dưới đây là giá tham khảo 11/2026 theo giỏ hàng và tài liệu chủ đầu tư, chưa trừ chiết khấu riêng từng đợt.</p>
 <table>

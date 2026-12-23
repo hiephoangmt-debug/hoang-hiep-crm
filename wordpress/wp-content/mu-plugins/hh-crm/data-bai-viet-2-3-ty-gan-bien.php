@@ -33,6 +33,9 @@ function hh_posts_nhap_can_ho_2_3_ty_gan_bien( $posts ) {
 </div>
 <p>Khách mua căn hộ 2-3 tỷ gần biển thường có hai mục đích: cho thuê khách du lịch hoặc có chỗ nghỉ ven biển cho gia đình. Với hai mục đích này, điều cần cân nhắc nhất là đánh đổi giữa vị trí sát biển và thời hạn sở hữu. Bài này đặt các lựa chọn cạnh nhau theo giá tham khảo 11/2026 để anh chị chọn nhanh.</p>
 <!--hh-featured-->
+<!--hh-img:img/ban-do/ban-do-can-ho-2-3-ty-gan-bien.jpg|Bản đồ căn hộ 2-3 tỷ gần biển Đà Nẵng: Sun Saphia, The Camellia, FPT Plaza 4 và FourS Tower so với các bãi biển (Hoàng Hiệp vẽ trên nền OpenStreetMap)-->
+<p><em>Bản đồ cho thấy Sun Saphia gần bãi tắm Sơn Thủy, FPT Plaza 4 ở FPT City phía Nam, The Camellia ở Sơn Trà và FourS Tower bên sông Cổ Cò, cách biển vài phút.</em></p>
+
 <h2>Bảng căn hộ 2-3 tỷ gần biển Đà Nẵng</h2>
 <table>
 <thead><tr><th>Dự án</th><th>Gần biển</th><th>Căn trong tầm</th><th>Giá tham khảo 11/2026</th><th>Sở hữu</th><th>Nhận nhà (dự kiến)</th></tr></thead>

@@ -33,6 +33,9 @@ function hh_posts_nhap_can_ho_2_3_ty_gan_trung_tam( $posts ) {
 </div>
 <p>Nhiều khách hỏi Hiệp tìm căn hộ 2-3 tỷ gần trung tâm để ở cho tiện đi làm hoặc cho thuê người đi làm. Thực tế tháng 11/2026, căn hộ mới ở trung tâm Hải Châu đã vượt 3 tỷ, nên lựa chọn hợp lý là sang bờ Đông sông Hàn (Sơn Trà) hoặc xuống phía Nam (Hòa Xuân). Bài này so ba dự án đang bán, kèm giá, sở hữu và mốc nhận nhà.</p>
 <!--hh-featured-->
+<!--hh-img:img/ban-do/ban-do-can-ho-2-3-ty-gan-trung-tam.jpg|Bản đồ căn hộ 2-3 tỷ gần trung tâm Đà Nẵng: Symphony 5, The Camellia, Cora Tower so với cầu Rồng và các dự án trên 3 tỷ (Hoàng Hiệp vẽ trên nền OpenStreetMap)-->
+<p><em>Trên bản đồ, Symphony 5 nằm bờ Đông sông Hàn, The Camellia ở Sơn Trà, Cora Tower ở Hòa Xuân; M Riverside và Danang Landmark sát cầu Rồng nhưng trên 3 tỷ.</em></p>
+
 <h2>Bảng căn hộ 2-3 tỷ gần trung tâm Đà Nẵng</h2>
 <table>
 <thead><tr><th>Dự án</th><th>Vị trí</th><th>Căn trong tầm</th><th>Giá tham khảo 11/2026</th><th>Sở hữu</th><th>Nhận nhà (dự kiến)</th></tr></thead>
