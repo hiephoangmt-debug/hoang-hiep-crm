@@ -5873,7 +5873,7 @@ HTML
 		'keyword'  => 'biệt thự và shophouse Newtown Legend',
 		'keywords_extra' => array( 'biệt thự golf Newtown Legend', 'shophouse Newtown Legend', 'Premier Shop Residence', 'thấp tầng Trường Sa Đà Nẵng' ),
 		'project'  => 'newtown-legend',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-23 11:30
+		'schedule' => '2026-12-23 11:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Shophouse', 'Biệt thự Đà Nẵng', 'Ngũ Hành Sơn', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/newtown/newtown-diamond-toan-canh-bien-san-golf-cu-lao-cham.jpg',
@@ -5955,7 +5955,7 @@ HTML
 		'keyword'  => 'chọn căn hộ M Riverside Đà Nẵng',
 		'keywords_extra' => array( 'căn studio M Riverside', 'căn 1PN M Riverside', 'căn 2PN M Riverside', 'mặt bằng M Riverside Đà Nẵng' ),
 		'project'  => 'm-riverside-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-23 17:30
+		'schedule' => '2026-12-23 17:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sông Hàn', 'Mặt bằng căn hộ', 'Cho thuê căn hộ', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/m-riverside/m-riverside-da-nang-ho-boi.jpg',
@@ -6029,7 +6029,7 @@ HTML
 		'keyword'  => 'tiện ích nội khu FPT Plaza 4',
 		'keywords_extra' => array( 'hồ bơi tầng 20 FPT Plaza 4', 'công viên nội khu FPT Plaza 4', 'phí quản lý FPT Plaza 4', 'căn hộ FPT City Đà Nẵng' ),
 		'project'  => 'fpt-plaza-4',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-24 11:30
+		'schedule' => '2026-12-24 11:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'FPT City', 'FPT Plaza', 'Ngũ Hành Sơn', 'Tiện ích dự án' ),
 		'image'    => 'plugin:img/fpt-plaza-4/fpt-plaza-4-ho-boi-tang-20.jpg',
@@ -6124,7 +6124,7 @@ HTML
 		'keyword'  => 'chọn căn hộ Newtown Diamond',
 		'keywords_extra' => array( 'loại căn Newtown Diamond', 'mặt bằng căn hộ Newtown Diamond', 'căn 2PN Newtown Diamond', 'căn 3PN Newtown Diamond' ),
 		'project'  => 'newtown-diamond-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-24 17:30
+		'schedule' => '2026-12-24 17:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Ngũ Hành Sơn', 'Căn hộ ven biển', 'Mặt bằng căn hộ', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/newtown/newtown-diamond-da-nang-layout-can-2pn.jpg',
@@ -6194,7 +6194,7 @@ HTML
 		'keyword'  => 'nhà phố The Rio Sun Ponte',
 		'keywords_extra' => array( 'biệt thự The Rio Sun Ponte', 'phân khu The Rio', 'nhà phố ven sông Hàn', 'nhà phố cạnh cầu Rồng' ),
 		'project'  => 'the-rio-sun-ponte',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-25 11:30
+		'schedule' => '2026-12-25 11:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sun Ponte Residence', 'Sun Group', 'Sông Hàn', 'Sơn Trà', 'Shophouse' ),
 		'image'    => 'plugin:img/sun-ponte/sun-ponte-nha-pho-the-rio.jpg',
@@ -6285,7 +6285,7 @@ HTML
 		'keyword'  => 'vị trí Hoiana Shores Golf Villas',
 		'keywords_extra' => array( 'biệt thự sân golf Hoiana', 'sân golf Hoiana Shores', 'Hoiana Resort & Golf', 'biệt thự sân golf Nam Hội An' ),
 		'project'  => 'hoiana-shores-golf-villas',
-		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-25 17:30
+		'schedule' => '2026-12-25 17:30', // anh Hiệp duyệt đăng 23/12/2026
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Hoiana', 'Biệt thự Hội An', 'Hội An', 'Vị trí' ),
 		'image'    => 'plugin:img/hoiana/hoiana-shores-golf-villas-thong-tin.jpg',
