@@ -591,3 +591,4 @@
 | 23/12/2026 | Casamia | 19:30 Hỏi đáp 06 – Tầng cao (2–3 tầng + KT, 10,2–13,5 m, đất 169–336 m²), thẻ casamia-hoi-dap-06-2312-x + 3 ảnh (dãy nhà vườn 18/12, phố đêm, ban công) (481575458) + Threads 19:35 (481575599), TikTok 19:45 (481575700) | /du-an/casamia-balanca-hoi-an/ |
 | 23/12/2026 | Sun | 13:30 video (anh gửi) | Nam Hòa Xuân – đảo 508 ha giữa 3 dòng sông (481812325) + TikTok 13:35 (481817339), Threads 13:40 (481817545), YT Shorts 13:45 (481817743); bìa marketing/video-bia/nam-hoa-xuan-dao-508ha-2312.jpg | /du-an/sun-riverpolis/ |
 | 23/12/2026 | Hoàng Hiệp | 14:30 video (anh yêu cầu, bài thứ 3 trong ngày) | Nam Hòa Xuân 508 ha – hook: Ở Mỹ có người đi phà về nhà (481817953), không link | – |
+| 23/12/2026 | Casamia | 15:00 video (anh yêu cầu) | Đạt Phương là ai – chủ đầu tư Casamia (481844109), bìa marketing/video-bia/dat-phuong-chu-dau-tu-casamia-2312.jpg, video Drive DatPhuong_v4_9x16 | /du-an/casamia-balanca-hoi-an/ |
