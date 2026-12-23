@@ -17,17 +17,27 @@ function hh_mb3d_map() {
 		'fpt-plaza-4'                         => 'fpt',
 		'sun-saphia-residence'                => 'saphia', // tách căn theo màu trên mặt bằng tầng CĐT (23/12/2026)
 		'danang-landmark'                     => 'landmark', // vẽ mới từ mặt bằng tầng + vị trí căn đã có trên web
+		'fours-tower-f1-thap-tung'            => 'fours/index.html?tw=F1', // trang 360 FourS (bản công khai từ CRM, 23/12/2026)
+		'fours-tower-f5-thap-cuc'             => 'fours/index.html?tw=F5',
 	);
+}
+
+function hh_mb3d_url( $pk ) {
+	return false !== strpos( $pk, '/' ) ? '360/' . $pk . '&embed=1' : '360/mb3d/index.html?p=' . $pk . '&embed=1';
+}
+
+function hh_mb3d_poster( $pk ) {
+	return false !== strpos( $pk, '/' ) ? 'fours-' . strtolower( substr( $pk, -2 ) ) : $pk;
 }
 
 function hh_mb3d_line( $pk ) {
 	$base = defined( 'HH_CRM_URL' ) ? HH_CRM_URL : '';
-	return $base . '360/mb3d/index.html?p=' . $pk . '&embed=1 | Mặt bằng 3D | plugin:img/mat-bang-3d/mat-bang-3d-' . $pk . '.jpg';
+	return $base . hh_mb3d_url( $pk ) . ' | Mặt bằng 3D | plugin:img/mat-bang-3d/mat-bang-3d-' . hh_mb3d_poster( $pk ) . '.jpg';
 }
 
 function hh_mb3d_add( $more, $pk ) {
 	$more = (string) $more;
-	if ( false !== strpos( $more, '360/mb3d/index.html?p=' . $pk . '&' ) ) {
+	if ( false !== strpos( $more, hh_mb3d_url( $pk ) ) ) {
 		return $more;
 	}
 	return trim( $more . "\n" . hh_mb3d_line( $pk ) );
@@ -52,7 +62,7 @@ add_filter(
 add_action(
 	'hh_su_after',
 	static function () {
-		if ( get_option( 'hh_mb3d_v3' ) ) {
+		if ( get_option( 'hh_mb3d_v4' ) ) {
 			return;
 		}
 		$ids = array();
@@ -71,7 +81,7 @@ add_action(
 		if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 			hh_cache_purge_ids( $ids );
 		}
-		update_option( 'hh_mb3d_v3', 1, false );
+		update_option( 'hh_mb3d_v4', 1, false );
 	},
 	35
 );

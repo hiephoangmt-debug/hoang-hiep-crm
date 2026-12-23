@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.564 (giao diện 2.16.87) – 23/12/2026
+
+- Sun FourS Tower: trang 360 chọn căn 3 tòa F1, F2, F5 (bản công khai từ CRM): flycam toàn cảnh, mặt bằng CĐT theo tầng, bấm căn ra loại căn + diện tích + layout + xem 3D căn, nút Zalo/Gọi Hoàng Hiệp. Bỏ mã căn, giá, trạng thái bán, bảng hàng, thẻ sale.
+- Trang FourS và F2: thay mô hình 3D cũ bằng trang 360 mới. Trang F1, F5: thêm nút Mặt bằng 3D.
+
 ## 2.20.563 (giao diện 2.16.86) – 23/12/2026
 
 - Sun Saphia: thay khung mặt bằng 3D bằng trang 360 (chép bản công khai từ CRM): flycam 150 m, mô hình tòa, chọn tầng, bấm căn ra loại căn + diện tích + layout, nút Zalo/Gọi Hoàng Hiệp. Bỏ mã căn, giá, trạng thái bán, bảng hàng, thẻ sale, ảnh mặt bằng CĐT có nhãn mã căn và ảnh chụp màn hình điện thoại.
