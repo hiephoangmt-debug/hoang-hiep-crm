@@ -292,6 +292,18 @@ add_filter(
 	},
 	1000
 );
+/** File JS Elementor nạp muộn (sau bước gỡ ở trên) mà không có cấu hình đi kèm làm báo lỗi "elementorFrontendConfig is not defined": bỏ luôn thẻ script. */
+add_filter(
+	'script_loader_tag',
+	static function ( $tag, $handle, $src ) {
+		if ( ( ! empty( $GLOBALS['hh_builder_override'] ) || ! empty( $GLOBALS['hh_theme_tpl'] ) ) && ( false !== strpos( (string) $src, '/plugins/elementor' ) || preg_match( '/^(elementor|jquery-numerator)/', $handle ) ) ) {
+			return '';
+		}
+		return $tag;
+	},
+	100,
+	3
+);
 add_action( 'wp_print_styles', 'hoanghiep_drop_builder_assets', 100 );
 add_action( 'wp_print_scripts', 'hoanghiep_drop_builder_assets', 100 );
 add_action( 'wp_print_footer_scripts', 'hoanghiep_drop_builder_assets', 1 );
