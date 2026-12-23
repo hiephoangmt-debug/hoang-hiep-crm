@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.571 (giao diện 2.16.88) – 23/12/2026
+
+- Trang Sun Saphia (giao diện riêng): bản đồ và nút chỉ đường ghim theo tọa độ 16.021158, 108.257356 thay vì địa chỉ bãi tắm Sơn Thủy.
+
 ## 2.20.570 – 23/12/2026
 
 - Tọa độ chính xác Sun Saphia Residence (16.021158, 108.257356 – bản đồ Google My Maps trên trang dự án) và The Camellia Sơn Trà (16.104439, 108.256453 – ngã tư Lê Văn Lương – Lê Đức Thọ): gắn vào trang dự án và vẽ lại 6 bản đồ căn hộ 2–3 tỷ.
