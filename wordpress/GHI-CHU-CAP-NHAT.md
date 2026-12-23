@@ -3,6 +3,12 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.560 – 23/12/2026 (giao diện 2.16.84)
+
+- Mặt bằng 3D công khai (hh-crm/360/mb3d/): Spana, S-Light, Cora, Symphony 5, FPT Plaza 4 (chép từ CRM, bỏ mã căn/giá/đã bán/số sale), Danang Landmark và Sun Saphia (vẽ mới). Nút "Mặt bằng 3D" trên trang dự án (data-mat-bang-3d.php).
+- Giao diện: mục Xem 4D hiện cả khi dự án chỉ có tour thêm / mặt bằng 3D ("Xem 3D").
+- Danang Landmark: mốc 12/2026 hoàn thành đổ bê tông sàn tầng 9 + 3 ảnh tiến độ (data-landmark-tien-do-2212.php).
+
 ## 2.20.559 – 22/12/2026
 
 - The Sunrise Bay /en/, /ko/: mục pháp lý ngăn dòng bằng dấu " · " (sau khi tách dòng tiếng Việt).
