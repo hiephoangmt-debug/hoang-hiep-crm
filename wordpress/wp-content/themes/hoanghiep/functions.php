@@ -285,7 +285,7 @@ add_filter(
 	'template_include',
 	static function ( $template ) {
 		$t = wp_normalize_path( (string) $template );
-		if ( false !== strpos( $t, '/themes/hoanghiep/' ) && ! ( is_page() && empty( $GLOBALS['hh_builder_override'] ) && 'builder' === get_post_meta( get_queried_object_id(), '_elementor_edit_mode', true ) ) ) {
+		if ( false !== strpos( $t, '/themes/hoanghiep/' ) && ! ( is_page() && ! ( is_front_page() && str_ends_with( $t, '/front-page.php' ) ) && empty( $GLOBALS['hh_builder_override'] ) && 'builder' === get_post_meta( get_queried_object_id(), '_elementor_edit_mode', true ) ) ) {
 			$GLOBALS['hh_theme_tpl'] = true;
 		}
 		return $template;

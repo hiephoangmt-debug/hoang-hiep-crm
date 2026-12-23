@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.575 (giao diện 2.16.91)
+- Trang chủ (trang tĩnh từng dựng bằng Elementor) không tải CSS/JS Elementor nữa: hết lỗi elementorFrontendConfig, trang nhẹ hơn.
+
 ## 2.20.574 (giao diện 2.16.90)
 - Đầu trang trên điện thoại: nút ngôn ngữ và nút menu không còn tràn ra ngoài màn hình.
 - Bỏ file JS Elementor còn sót trên trang dùng mẫu giao diện (lỗi elementorFrontendConfig is not defined).
