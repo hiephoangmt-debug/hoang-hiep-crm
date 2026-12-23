@@ -10,7 +10,7 @@ function hh_posts_tuan_09_10( $posts ) {
 	/* ---------------------------------------------------------------- Tuần 9 */
 	$posts[] = array(
 		'slug'     => 'newtown-diamond-3-toa-va-newtown-legend',
-		'rev'      => '2312-go', // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => '2312-lk2', // 23/12/2026: link về bài mới. // 23/12/2026: gỡ link về bài chưa đăng.
 		'title'    => 'Newtown Diamond: 3 tòa căn hộ và phân khu thấp tầng Newtown Legend',
 		'excerpt'  => 'Newtown Diamond gồm 3 tòa The Ruby, The Sapphire, The Diamond (1.733 căn) và phân khu Newtown Legend 24 biệt thự, 36 shophouse trên trục biển Trường Sa.',
 		'keyword'  => '3 tòa Newtown Diamond',
@@ -83,6 +83,7 @@ function hh_posts_tuan_09_10( $posts ) {
 <p>Nếu cần nhận nhà sớm để ở hoặc cho thuê, The Ruby là lựa chọn đáng cân nhắc nhất vì đã cất nóc. Nếu muốn dòng tiền nhẹ hơn theo tiến độ, có thể xem The Sapphire hoặc The Diamond. Khách tài chính lớn, cần tài sản thấp tầng giữ giá dài hạn nên xem Newtown Legend, đặc biệt shophouse mặt trục Trường Sa.</p>
 <p>Anh chị có thể so sánh 3 tòa Newtown Diamond với các dự án khác cùng khu vực trong bài <a href="/bat-dong-san-ngu-hanh-son-2026/">bất động sản Ngũ Hành Sơn 2026</a> hoặc danh sách <a href="/loai-du-an/can-ho-so-huu-lau-dai/">căn hộ sở hữu lâu dài Đà Nẵng</a>.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận bảng giá từng căn trong 3 tòa Newtown Diamond, quỹ căn đang bán và lịch xem biệt thự mẫu Newtown Legend.</p>
+<p>Nếu anh chị cân nhắc nhà thấp tầng thay vì căn hộ, xem thêm bài <a href="/biet-thu-va-shophouse-newtown-legend/">biệt thự và shophouse Newtown Legend</a>: so sánh 24 biệt thự golf và 36 shophouse trên trục Trường Sa.</p>
 HTML
 		,
 		'seo'      => array(
@@ -697,7 +698,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'bat-dong-san-ngu-hanh-son-2026',
-		'rev'      => '2312-go', // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => '2312-lk2', // 23/12/2026: link về bài mới. // 23/12/2026: gỡ link về bài chưa đăng.
 		'rev'      => '2026-11-11a', // Số căn FourS Tower 2.394 theo Văn bản 17239/SXD-QLN.
 		'title'    => 'Bất động sản Ngũ Hành Sơn 2026: căn hộ biển, biệt thự, đất nền',
 		'excerpt'  => 'Bất động sản Ngũ Hành Sơn 2026: Newtown Diamond, Sun Cosmo, FPT City, Sun Riverpolis, đất nền Võ Chí Công, biệt thự Trường Sa – giá tham khảo.',
@@ -757,6 +758,7 @@ HTML
 </ul>
 
 <p>Xem toàn bộ dự án tại trang <a href="/khu-vuc/ngu-hanh-son/">bất động sản Ngũ Hành Sơn</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để được lọc bất động sản Ngũ Hành Sơn đúng ngân sách và nhận bảng giá mới nhất.</p>
+<p>Ở phân khúc thấp tầng ven biển Ngũ Hành Sơn, xem thêm <a href="/biet-thu-va-shophouse-newtown-legend/">biệt thự và shophouse Newtown Legend</a> trên trục Trường Sa.</p>
 HTML
 		,
 		'seo'      => array(

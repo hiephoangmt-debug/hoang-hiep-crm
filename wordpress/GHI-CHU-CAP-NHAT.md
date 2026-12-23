@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.569 – 23/12/2026
+
+- Link về 2 bài đã đăng 23/12 (Biệt thự và shophouse Newtown Legend 11:30, Chọn căn hộ M Riverside 17:30) từ 4 bài cũ: Newtown Diamond 3 tòa và Newtown Legend, BĐS Ngũ Hành Sơn 2026, M Riverside giá và chính sách, Danang Landmark cạnh cầu Rồng.
+
 ## 2.20.568 – 23/12/2026
 
 - Link về 3 bài căn hộ 2–3 tỷ (đã đăng 15:15 23/12) từ 7 bài cũ: có nên mua FourS, căn hộ 2–3 tỷ, view sông Hàn, Symphony 5 ở đâu, studio ven biển, căn hộ ven biển, căn hộ dưới 3 tỷ.
