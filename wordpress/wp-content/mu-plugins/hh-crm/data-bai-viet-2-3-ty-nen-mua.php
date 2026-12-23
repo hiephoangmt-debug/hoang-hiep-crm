@@ -21,7 +21,7 @@ function hh_posts_nhap_2_3_ty_nen_mua( $posts ) {
 		'keyword'  => '2-3 tỷ nên mua căn hộ nào',
 		'keywords_extra' => array( 'có 2-3 tỷ mua căn hộ Đà Nẵng', 'FourS Tower 2-3 tỷ', 'căn hộ sở hữu lâu dài dưới 3 tỷ' ),
 		'project'  => 'fours-tower',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-23 15:15', // anh Hiệp duyệt đăng 23/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Căn hộ Đà Nẵng', 'Giá căn hộ Đà Nẵng', 'FourS Tower', 'Ngũ Hành Sơn' ),
 		'image'    => 'plugin:img/fours-tower/fours-tower-phoi-canh-ban-ngay.jpg',

@@ -21,7 +21,7 @@ function hh_posts_nhap_can_ho_2_3_ty_gan_bien( $posts ) {
 		'keyword'  => 'căn hộ 2-3 tỷ gần biển',
 		'keywords_extra' => array( 'studio gần biển Đà Nẵng 2-3 tỷ', 'căn hộ biển Sơn Thủy giá', 'căn hộ gần biển sở hữu lâu dài' ),
 		'project'  => 'sun-saphia-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-23 15:15', // anh Hiệp duyệt đăng 23/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Căn hộ Đà Nẵng', 'Căn hộ ven biển', 'Giá căn hộ Đà Nẵng', 'Sun Saphia Residence' ),
 		'image'    => 'plugin:img/sun-saphia/sun-saphia-cdt-ven-bien-son-thuy-ho-nuoc.jpg',

@@ -21,7 +21,7 @@ function hh_posts_nhap_can_ho_2_3_ty_gan_trung_tam( $posts ) {
 		'keyword'  => 'căn hộ 2-3 tỷ gần trung tâm',
 		'keywords_extra' => array( 'căn hộ gần trung tâm Đà Nẵng giá rẻ', 'căn hộ Sơn Trà dưới 3 tỷ', 'căn hộ bên sông Hàn 2-3 tỷ' ),
 		'project'  => 'symphony-5-sun-symphony-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-23 15:15', // anh Hiệp duyệt đăng 23/12/2026.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Căn hộ Đà Nẵng', 'Giá căn hộ Đà Nẵng', 'Sơn Trà', 'Sông Hàn' ),
 		'image'    => 'plugin:img/sun-symphony-5/sun-symphony-5-pc-07-tang-19-view-song-cau.jpg',
