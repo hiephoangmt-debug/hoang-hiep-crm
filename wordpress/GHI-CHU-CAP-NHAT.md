@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.563 (giao diện 2.16.86) – 23/12/2026
+
+- Sun Saphia: thay khung mặt bằng 3D bằng trang 360 (chép bản công khai từ CRM): flycam 150 m, mô hình tòa, chọn tầng, bấm căn ra loại căn + diện tích + layout, nút Zalo/Gọi Hoàng Hiệp. Bỏ mã căn, giá, trạng thái bán, bảng hàng, thẻ sale, ảnh mặt bằng CĐT có nhãn mã căn và ảnh chụp màn hình điện thoại.
+
 ## 2.20.562 – 23/12/2026
 
 - Gỡ link về 6 bài nháp (chưa đăng, link 404) khỏi 11 bài cũ; tăng rev để web cập nhật. Link về sẽ gắn lại khi anh Hiệp trả lời "đăng".
