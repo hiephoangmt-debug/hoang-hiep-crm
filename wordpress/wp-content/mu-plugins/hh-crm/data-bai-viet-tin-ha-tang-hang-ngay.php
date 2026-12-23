@@ -2745,7 +2745,7 @@ HTML
 	/* ---------------- 15/12 08:15 – Mở rộng đường ven biển Đà Nẵng – Hội An lên tối thiểu 6 làn (NN&MT 14/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'mo-rong-duong-ven-bien-da-nang-hoi-an',
-		'rev'            => 4, // 23/12/2026: thêm link về bài mới. Trước:  15/12: hình navy, nét mảnh, đoạn Quảng Nam cũ ghi ĐT603B. Trước: 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
+		'rev'            => 5, // 15/12: hình navy, nét mảnh, đoạn Quảng Nam cũ ghi ĐT603B. Trước: 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
 		'title'          => 'Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui',
 		'excerpt'        => 'Tuyến ven biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An dự kiến mở rộng lên tối thiểu 6 làn xe, dài hơn 28 km, tổng mức đầu tư dự kiến 2.885 tỷ đồng, thực hiện giai đoạn 2027 – 2030, có hầm chui tại nút giao. Hiệp tóm tắt phương án từng đoạn và tác động tới căn hộ ven biển.',
 		'keyword'        => 'mở rộng đường ven biển Đà Nẵng Hội An',
@@ -2798,7 +2798,6 @@ HTML
 <li><a href="/du-an/wyndham-soleil-da-nang/">Wyndham Soleil Đà Nẵng</a> – căn hộ khách sạn trên trục ven biển Võ Nguyên Giáp.</li>
 <li><a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond</a> và <a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a> – dự án ven biển Ngũ Hành Sơn trên cùng trục.</li>
 </ul>
-<p>Tuyến ven biển cũng là trục kết nối chính tới Nam Hội An, xem thêm <a href="/vi-tri-hoiana-shores-golf-villas/">vị trí Hoiana Shores Golf Villas</a>.</p>
 <p class="src">Nguồn: Báo Nông nghiệp &amp; Môi trường 14/12/2026; Tuổi Trẻ 13/3/2026. Số liệu là dự kiến, chưa phải quyết định phê duyệt. Ảnh: tư liệu Hoàng Hiệp.</p>
 HTML
 		,

@@ -488,7 +488,7 @@ HTML
 		'keywords_extra' => array( 'Hoiana Beach Villas', 'Hoiana Resort & Golf', 'biệt thự biển Hội An', 'Marina Villa Hoiana', 'Dune Villa Hoiana' ),
 		'project'  => 'hoiana-beach-villas',
 		'schedule' => '2026-11-06 09:30',
-		'rev'      => 3, // 23/12/2026: thêm link về bài mới. Trước:  15/11: chuẩn SEO 100/100.
+		'rev'      => 4, // 15/11: chuẩn SEO 100/100.
 		'category' => 'Dự án',
 		'tags'     => array( 'Hoiana', 'Biệt thự biển', 'Hội An' ),
 		'image_drive' => '1WFS7kd0OZyRm7Tal2kgj2mjQirYoHrr6', // Ảnh bìa: phối cảnh Marina Villa (ảnh dự án đã tải về web).
@@ -550,7 +550,6 @@ HTML
 <p>Biệt thự biển Hoiana phù hợp khách mua để nghỉ dưỡng và cho thuê trong một quần thể đã vận hành thật – khách sạn, golf, nhà hàng, beach club đều đang hoạt động, không phải chờ tiện ích hình thành. Số lượng chỉ 198 căn, mật độ xây dựng thấp, mỗi căn có hồ bơi và vườn riêng. Khi chọn căn, anh chị nên cân nhắc giữa nhóm trực diện biển (Marina) và nhóm giữa vườn (Dune, Azure) theo ngân sách và nhu cầu khai thác; hỏi kỹ phương án vận hành cho thuê, phí quản lý và tiến độ bàn giao trước khi xuống tiền.</p>
 <p>Xem thêm ảnh phối cảnh, bảng loại căn tại <a href="/du-an/hoiana-beach-villas/">trang dự án Hoiana Beach Villas</a>. Nhận bảng giá, chính sách và hồ sơ dự án: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p>Thông tin tổng quan về quần thể có thể tham khảo thêm tại <a href="https://cafeland.vn/du-an/khu-phuc-hop-hoiana-1382.html">CafeLand</a>; số liệu biệt thự biển Hoiana trong bài theo tài liệu chủ đầu tư.</p>
-<p>Nếu thích biệt thự cạnh sân golf hơn mặt biển, xem bài <a href="/vi-tri-hoiana-shores-golf-villas/">vị trí Hoiana Shores Golf Villas</a> ở Nam Hội An.</p>
 <p class="src">Nguồn: tài liệu thông tin dự án Hoiana Beach Villas của chủ đầu tư (05/2026), hoiana.com. Ảnh: phối cảnh của chủ đầu tư, mang tính minh họa.</p>
 HTML
 		,
@@ -2170,7 +2169,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ FPT City Đà Nẵng', 'giá thuê FPT Plaza 3', 'thuê căn hộ Ngũ Hành Sơn' ),
 		'project'        => 'fpt-plaza-3',
 		'schedule'       => '2026-11-28 17:45',
-		'rev'            => 3, // 23/12/2026: thêm link về bài mới. Trước:  1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 4, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'FPT City', 'Ngũ Hành Sơn', 'FPT Plaza' ),
 		'image'          => 'plugin:img/fpt-plaza-3/fpt-plaza-3-flycam-cac-toa-fpt-plaza.jpg',
@@ -2226,7 +2225,6 @@ HTML
 <h2>Cần thuê căn hộ FPT Plaza?</h2>
 <p>Hiệp đang nhận căn cho thuê ở cả ba tòa FPT Plaza từ chủ nhà. Anh chị nhắn ngân sách, số phòng ngủ và ngày dọn vào, Hiệp gửi danh sách căn phù hợp kèm ảnh thật, hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/fpt-plaza-3/#giao-dich">mục Thuê · Mua bán FPT Plaza 3</a>. Chủ nhà muốn gửi cho thuê cũng liên hệ cùng số.</p>
 <p>Khu FPT City vẫn đang mở rộng: báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a> đã đưa tin khởi công tòa chung cư FPT Plaza 4, nghĩa là nguồn căn để thuê căn hộ FPT Plaza sẽ còn tăng trong vài năm tới.</p>
-<p>Với tòa mới FPT Plaza 4, xem chi tiết <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a>: công viên 5.400 m², hồ bơi tầng 1 và tầng 20.</p>
 <p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a>; thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
 HTML
 		,
@@ -2259,7 +2257,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 5, // 23/12/2026: thêm link về bài mới. Trước:  1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 6, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2307,7 +2305,6 @@ HTML
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
 <p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
-<p>Nếu muốn nhà phố để ở kết hợp kinh doanh cạnh cầu Rồng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>.</p>
 <p class="src">Nguồn: bảng căn cho thuê Sun Ponte Residence tháng 11/2026 do Hoàng Hiệp tổng hợp (khoảng 40 căn, full nội thất); <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a>; thông tin dự án theo chủ đầu tư Sun Group. Giá tham khảo, không ghi mã căn.</p>
 HTML
 		,
@@ -4672,7 +4669,7 @@ HTML
 	/* ---------------- 12/12 14:00 – Shophouse khối đế Sun Ponte ---------------- */
 	$posts[] = array(
 		'slug'     => 'shophouse-khoi-de-sun-ponte',
-		'rev'      => 2, // 23/12/2026: thêm link về bài mới.
+		'rev'      => 3, // 23/12/2026: gỡ link về bài chưa đăng.
 		'title'    => 'Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng',
 		'excerpt'  => 'Shophouse khối đế Sun Ponte Residence trên đường Trần Hưng Đạo: 26 shop 2 tầng, tầng 1 cao 7 m, diện tích 40 – 150 m², shop mặt tiền đến khoảng 308 m²; giá chào bán tham khảo, ai nên mua và câu cần hỏi.',
 		'keyword'  => 'shophouse khối đế Sun Ponte',
@@ -4717,7 +4714,6 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Shophouse khối đế Sun Ponte có hai điểm mạnh khó tìm: trần tầng 1 cao 7 m và vị trí Trần Hưng Đạo gần cầu Rồng. Giá shop mặt tiền chênh rất lớn so với shop nhỏ, nên chọn theo ngành kinh doanh dự định thay vì chọn theo giá. So sánh với các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
 {$cta}
-<p>Ngoài shophouse khối đế, Sun Ponte còn phân khu thấp tầng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>: 41 căn 6,5 tầng mặt tiền 7,5 m.</p>
 <p class="src">Nguồn: sơ đồ chiều cao tầng Sun Ponte của chủ đầu tư; mức chào bán shop tham khảo 10/2026; VnExpress. Giá và thông số chính thức theo bảng giá, hợp đồng của chủ đầu tư.</p>
 HTML
 		,
@@ -5870,8 +5866,7 @@ HTML
 		),
 		'sources'  => array( 'https://baodautu.vn/casamia-balanca-hoi-an-nhan-giai-bac-quy-hoach-do-thi-quoc-gia-2022-d198882.html' ),
 	);
-		/* ---------------- Newtown Legend: so sánh biệt thự golf và shophouse. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
-	$posts[] = array(
+		$posts[] = array(
 		'slug'     => 'biet-thu-va-shophouse-newtown-legend',
 		'title'    => 'Biệt thự và shophouse Newtown Legend: 24 biệt thự golf, 36 shophouse trên trục biển Trường Sa – chọn loại nào?',
 		'excerpt'  => 'Newtown Legend có 60 căn thấp tầng sở hữu lâu dài: 24 biệt thự golf và 36 shophouse 4 tầng tại ngã tư Trường Sa – Nam Kỳ Khởi Nghĩa. So sánh quy cách, giá tham khảo và nhu cầu phù hợp từng loại.',

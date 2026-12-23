@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.562 – 23/12/2026
+
+- Gỡ link về 6 bài nháp (chưa đăng, link 404) khỏi 11 bài cũ; tăng rev để web cập nhật. Link về sẽ gắn lại khi anh Hiệp trả lời "đăng".
+
 ## 2.20.561 (giao diện 2.16.85) – 23/12/2026
 
 - Trang Sun Saphia Residence: gắn mặt bằng 3D chọn căn vào mục "Chọn căn 3D" (khung xem + nút mở toàn màn hình, nút nhận mặt bằng qua Zalo). Trang này dùng giao diện riêng nên nút ở mục Xem 4D không hiện.
