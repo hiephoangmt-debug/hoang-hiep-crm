@@ -100,7 +100,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'can-ho-view-song-han-du-an-va-gia',
-		'rev'      => '2026-10-12b', // Thêm bảng giá 21 dự án + bản đồ (bản cũ còn trong Bản sửa đổi).
+		'rev'      => '2312-23ty', // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ. // Thêm bảng giá 21 dự án + bản đồ (bản cũ còn trong Bản sửa đổi).
 		'repub'    => true,
 		'title'    => 'Căn hộ view sông Hàn: bảng giá 21 dự án hai bờ tháng 10/2026',
 		'excerpt'  => 'Căn hộ view sông Hàn tháng 10/2026: bảng giá rao 21 dự án hai bờ Sơn Trà, Hải Châu từ 35 – 40 đến 208 – 228 triệu/m², bản đồ vị trí, giá theo loại căn và tình trạng bàn giao.',
@@ -193,6 +193,7 @@ HTML
 <p>Khi so sánh, anh chị nên lấy giá thuê chia giá mua để có tỷ suất gộp, thay vì chỉ nhìn giá thuê tuyệt đối. Chi tiết xem bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng</a>.</p>
 
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận danh sách căn hộ view sông Hàn trực diện đang có hàng và so sánh giá từng tầng, từng hướng.</p>
+<p>Ngân sách chỉ 2-3 tỷ thì xem bài <a href="/can-ho-2-3-ty-gan-trung-tam-da-nang/">căn hộ 2-3 tỷ gần trung tâm Đà Nẵng</a>.</p>
 HTML
 		,
 		'seo'      => array(
@@ -290,6 +291,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'mua-can-ho-da-nang-2-ty-3-ty',
+		'rev'      => '2312-23ty', // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ.
 		'title'    => 'Mua căn hộ Đà Nẵng 2 tỷ – 3 tỷ: chọn dự án nào hợp túi tiền?',
 		'excerpt'  => 'Mua căn hộ Đà Nẵng 2 tỷ – 3 tỷ vẫn có lựa chọn ở FPT City, Hòa Xuân, Sơn Trà. Bảng dự án, loại căn và giá tham khảo cập nhật 10/2026.',
 		'keyword'  => 'căn hộ Đà Nẵng 2 tỷ',
@@ -358,6 +360,7 @@ HTML
 <p>Với cùng 2 – 3 tỷ, chênh lệch dòng tiền cho thuê giữa các khu vực là đáng kể. Hãy xác định mục tiêu chính trước khi chọn dự án.</p>
 
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận danh sách căn hộ Đà Nẵng 2 tỷ – 3 tỷ đang có hàng thật và phương án tài chính phù hợp.</p>
+<p>Bản phân tích theo giá 11/2026 và lý do Hiệp chọn FourS Tower: <a href="/2-3-ty-nen-mua-can-ho-nao-da-nang/">có 2-3 tỷ nên mua căn hộ nào ở Đà Nẵng</a>; theo vị trí: <a href="/can-ho-2-3-ty-gan-trung-tam-da-nang/">căn hộ 2-3 tỷ gần trung tâm</a> và <a href="/can-ho-2-3-ty-gan-bien-da-nang/">căn hộ 2-3 tỷ gần biển</a>.</p>
 HTML
 		,
 		'seo'      => array(

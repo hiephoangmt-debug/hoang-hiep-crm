@@ -328,6 +328,7 @@ HTML
 	/* ---------------- Sun Symphony 5 ở đâu ---------------- */
 	$posts[] = array(
 		'slug'     => 'sun-symphony-5-o-dau-vi-tri',
+		'rev'      => 2, // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ.
 		'title'    => 'Sun Symphony 5 ở đâu? Vị trí bên sông Hàn, cách cầu Rồng 1,5 km, biển Mỹ Khê 2,5 km',
 		'excerpt'  => 'Sun Symphony 5 (Symphony 5 – Sun Symphony Residence) nằm trên đường Lê Văn Duyệt, phường Sơn Trà (Nại Hiên Đông cũ), bờ Đông sông Hàn: cách cầu Rồng 1,5 km, biển Mỹ Khê 2,5 km, sân bay 6 km. Tiện ích xung quanh, tổng mặt bằng.',
 		'keyword'  => 'Sun Symphony 5 ở đâu',
@@ -414,6 +415,7 @@ HTML
 <h2>Sống ở bờ Đông sông Hàn</h2>
 <p>Bờ Đông sông Hàn (Sơn Trà) là khu vực có nhiều dự án căn hộ mới của Đà Nẵng, nằm giữa trung tâm Hải Châu bên kia sông và bãi biển Mỹ Khê phía Đông. Người ở đây có thể đi bộ dọc sông, ngắm cầu Rồng, cầu Thuận Phước về đêm; mùa lễ hội pháo hoa quốc tế DIFF, khu vực ven sông là điểm xem pháo hoa quen thuộc. Với căn hộ cho thuê, vị trí này phục vụ cả khách du lịch biển lẫn khách công tác ở trung tâm. Đó cũng là câu trả lời đầy đủ nhất cho câu hỏi Sun Symphony 5 ở đâu: giữa trung tâm Hải Châu và biển Mỹ Khê.</p>
 {$cta('Sun Symphony 5')}
+<p>So Symphony 5 với The Camellia, Cora Tower cùng tầm giá: <a href="/can-ho-2-3-ty-gan-trung-tam-da-nang/">căn hộ 2-3 tỷ gần trung tâm</a>.</p>
 HTML
 		,
 		'seo'      => array(

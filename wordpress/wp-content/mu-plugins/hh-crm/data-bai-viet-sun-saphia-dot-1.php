@@ -15,7 +15,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 	/* ---------------- 20/10 – Studio ven biển ---------------- */
 	$posts[] = array(
 		'slug'     => 'studio-ven-bien-da-nang-gia-mua-gia-thue-2026',
-		'rev'     => 6, // 18/12: link về bài bàn giao Sun Costa. // 13/12: sửa link hỏng sang /can-ho-khach-san-condotel-da-nang/. 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
+		'rev'      => 7, // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ. // 18/12: link về bài bàn giao Sun Costa. // 13/12: sửa link hỏng sang /can-ho-khach-san-condotel-da-nang/. 15/11: chuẩn SEO 100 – thêm nhu cầu thuê, checklist chọn căn, hỏi đáp. 05/11: chèn ảnh dự án.
 		'title'    => 'Studio ven biển Đà Nẵng 2026: giá mua, giá thuê, dòng tiền và 513 studio Sun Saphia Residence',
 		'excerpt'  => 'Studio ven biển Đà Nẵng 2026: căn 30 – 38 m² gần biển Mỹ Khê, Sơn Thủy giá khoảng 2,3 – 3,7 tỷ; cách tính lợi suất cho thuê và những dự án đang có studio như Sun Saphia, Sun Costa, Wyndham Soleil.',
 		'keyword'  => 'studio ven biển Đà Nẵng',
@@ -69,6 +69,7 @@ function hh_posts_sun_saphia_dot_1( $posts ) {
 <p>Xem thêm: <a href="/can-ho-khach-san-condotel-da-nang/">tổng hợp condotel, căn hộ dịch vụ Đà Nẵng 2026</a>, <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">giá thuê căn hộ biển Mỹ Khê theo dự án</a>.</p>
 {$cta}
 <p>Muốn xem studio ven biển hoàn thiện trông thế nào khi nhận nhà, anh chị xem <a href="/ban-giao-sun-costa-residence/">ảnh thực tế bàn giao Sun Costa Residence</a> gần biển Mỹ Khê.</p>
+<p>Chỉ có 2-3 tỷ? Xem bài <a href="/can-ho-2-3-ty-gan-bien-da-nang/">căn hộ 2-3 tỷ gần biển Đà Nẵng</a>.</p>
 HTML
 		,
 		'seo'      => array(
@@ -390,7 +391,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'can-ho-ven-bien-da-nang-my-khe-son-thuy-non-nuoc',
 		'old_slug' => array( 'can-ho-ven-bien-my-khe-son-thuy-non-nuoc-so-sanh' ),
-		'rev'     => 3, // 15/11: chuẩn SEO 100 – rút gọn URL, tiêu chí so sánh ngoài giá, hỏi đáp. 05/11: chèn ảnh dự án.
+		'rev'      => 4, // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ. // 15/11: chuẩn SEO 100 – rút gọn URL, tiêu chí so sánh ngoài giá, hỏi đáp. 05/11: chèn ảnh dự án.
 		'title'    => 'Mua căn hộ ven biển Đà Nẵng: Mỹ Khê, Sơn Thủy (Sun Saphia Residence) hay Non Nước?',
 		'excerpt'  => 'So sánh ba khu biển của Đà Nẵng để mua căn hộ: Mỹ Khê (Sơn Trà) sôi động, giá cao; Sơn Thủy (Ngũ Hành Sơn) đang hình thành công viên biển; Non Nước gần resort, yên tĩnh.',
 		'keyword'  => 'căn hộ ven biển Đà Nẵng',
@@ -436,6 +437,7 @@ HTML
 <p>Lời khuyên chung: chốt mục đích trước (ở, nghỉ dưỡng hay cho thuê), sau đó chọn khu biển, cuối cùng mới chọn dự án. Ngược thứ tự này dễ dẫn đến mua căn đẹp nhưng không hợp nhu cầu.</p>
 <p>Xem thêm: <a href="/can-ho-view-bien-da-nang-my-khe/">căn hộ view biển Mỹ Khê</a>, <a href="/bai-tam-son-thuy-cong-vien-the-thao-bien/">công viên, câu lạc bộ thể thao biển và bãi tắm Sơn Thủy</a>.</p>
 {$cta}
+<p>Lựa chọn trong tầm 2-3 tỷ, so sánh 50 năm và lâu dài: <a href="/can-ho-2-3-ty-gan-bien-da-nang/">căn hộ 2-3 tỷ gần biển</a>.</p>
 HTML
 		,
 		'seo'      => array(

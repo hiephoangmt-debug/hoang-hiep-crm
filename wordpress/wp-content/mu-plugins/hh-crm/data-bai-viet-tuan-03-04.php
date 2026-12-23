@@ -12,7 +12,7 @@ function hh_posts_tuan_03_04( $posts ) {
 
 	$posts[] = array(
 		'slug'     => 'co-nen-mua-can-ho-fours-tower',
-		'rev'      => '2026-11-11a', // Số căn FourS Tower 2.394 theo Văn bản 17239/SXD-QLN.
+		'rev'      => '2312-23ty', // 23/12/2026: link về 3 bài căn hộ 2-3 tỷ. // Số căn FourS Tower 2.394 theo Văn bản 17239/SXD-QLN.
 		'title'    => 'Có nên mua FourS Tower? Ưu – nhược điểm căn hộ Sun Group Nam Đà Nẵng',
 		'excerpt'  => 'Có nên mua FourS Tower? Phân tích vị trí, quy mô, giá tham khảo, ưu – nhược điểm và ai phù hợp xuống tiền, cập nhật tháng 10/2026.',
 		'keyword'  => 'có nên mua FourS Tower',
@@ -80,6 +80,7 @@ function hh_posts_tuan_03_04( $posts ) {
 <p>Định hướng an cư – đầu tư của dự án cũng được <a href="https://tuoitre.vn/fours-tower-an-cu-dau-tu-tai-trung-tam-nam-da-nang-20260410181212744.htm">Tuổi Trẻ</a> phân tích. Với khách đầu tư đang cân nhắc có nên mua FourS Tower, nên tính trước kịch bản giữ tối thiểu 3 – 5 năm. Với khách mua ở, nên ưu tiên căn có công năng tốt hơn là chạy theo căn giá thấp nhất.</p>
 
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận bảng giá FourS Tower đợt hiện hành, quỹ căn còn lại và cùng trả lời câu hỏi có nên mua FourS Tower theo nhu cầu ở hay đầu tư của anh chị.</p>
+<p>Nếu đang phân vân FourS với các dự án khác cùng tầm tiền, xem bài <a href="/2-3-ty-nen-mua-can-ho-nao-da-nang/">có 2-3 tỷ nên mua căn hộ nào</a>.</p>
 HTML
 		,
 		'seo'      => array(
