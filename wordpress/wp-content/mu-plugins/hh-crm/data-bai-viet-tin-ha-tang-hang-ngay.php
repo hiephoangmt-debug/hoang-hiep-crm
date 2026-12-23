@@ -815,6 +815,7 @@ HTML
 	/* ---------------- 18/11 – Khu đất VTV8 cũ (258 Bạch Đằng, 270 Trần Phú): hơn 6.200 m² làm công viên, bãi đỗ xe ngầm ---------------- */
 	$posts[] = array(
 		'slug'           => 'bai-do-xe-ngam-bach-dang-da-nang',
+		'rev'            => 2, // 23/12: thêm link về bài nút giao phía tây cầu Rồng.
 		'title'          => 'Bãi đỗ xe ngầm Bạch Đằng: Đà Nẵng dành hơn 6.200 m² đất vàng gần cầu Rồng làm công viên',
 		'excerpt'        => 'Đà Nẵng thống nhất bố trí lại quỹ đất trên đường Bạch Đằng: VTV8 nhận đất 250 – 254 Bạch Đằng xây trụ sở mới, khoảng 6.284,6 m² tại 258 Bạch Đằng và 270 Trần Phú dành cho công viên cây xanh, giao thông và bãi đỗ xe ngầm.',
 		'keyword'        => 'bãi đỗ xe ngầm Bạch Đằng',
@@ -855,6 +856,7 @@ HTML
 <li><strong>Đây mới là định hướng:</strong> chưa có quy mô, nhà đầu tư hay thời gian thi công. Anh chị không nên mua bán theo tin "sắp có công viên, bãi xe" với giá đẩy cao; nên theo dõi các bước tiếp theo của Sở Tài chính và UBND thành phố.</li>
 <li><strong>Quỹ căn hộ ven sông Hàn rất hiếm:</strong> trục Bạch Đằng gần như không còn đất cho dự án mới; mỗi lần trung tâm được chỉnh trang, nhu cầu ở và thuê ven sông lại tăng. Với khách mua để ở lâu dài, nên ưu tiên dự án đã hoàn thiện, có sổ hồng.</li>
 </ul>
+<p>Cập nhật 12/2026: khu đất thu hồi trên đường Bạch Đằng nằm trong dự án <a href="/nut-giao-phia-tay-cau-rong/">nút giao phía tây cầu Rồng</a> kèm hai công viên kết hợp bãi đỗ xe ngầm mà Đà Nẵng đang chuẩn bị hồ sơ, dự kiến khởi công quý 1/2028.</p>
 <h2>Dự án chịu ảnh hưởng</h2>
 <ul>
 <li><a href="/du-an/the-filmore-da-nang/">The Filmore Đà Nẵng</a> – tòa căn hộ hạng sang mặt tiền đường Bạch Đằng, cùng trục ven sông Hàn với khu đất; không gian xanh và bãi đỗ xe ngầm Bạch Đằng (khi hình thành) là lợi thế cho cư dân và khách thuê.</li>
@@ -2825,7 +2827,7 @@ HTML
 	/* ---------------- 15/12 17:00 – Hội nghị công bố Quy hoạch chung Đà Nẵng 2050 (Báo Xây dựng 15/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'hoi-nghi-cong-bo-quy-hoach-chung-da-nang',
-		'rev'      => 2, // 16/12: thêm link về bài Sun Saphia đợt 17.
+		'rev'      => 3, // 23/12: thêm link về bài nút giao phía tây cầu Rồng.
 		'title'          => 'Hội nghị công bố Quy hoạch chung Đà Nẵng 2050: Thủ tướng trao quyết định, 5 nhóm lĩnh vực kêu gọi đầu tư',
 		'excerpt'        => 'Sáng 15/12/2026, Đà Nẵng tổ chức hội nghị công bố Quy hoạch chung đến 2050, tầm nhìn 2075 và xúc tiến đầu tư 2026 với hơn 500 đại biểu. Thủ tướng trao quyết định 2016/QĐ-TTg, nêu 3 chuyển đổi chiến lược, 5 nhiệm vụ trọng tâm; thành phố kêu gọi đầu tư 5 nhóm lĩnh vực.',
 		'keyword'        => 'hội nghị công bố quy hoạch chung Đà Nẵng',
@@ -2875,6 +2877,7 @@ HTML
 <p>Hội nghị công bố quy hoạch chung Đà Nẵng cũng là dịp trao chứng nhận đầu tư cho một số doanh nghiệp, cho thấy thành phố muốn biến quy hoạch thành dự án cụ thể ngay.</p>
 <p><b>Cực phía Bắc giữ vai trò dịch vụ – tài chính – du lịch:</b> vùng Đà Nẵng hiện hữu, Điện Bàn, Hội An tiếp tục là nơi tập trung nhu cầu ở và cho thuê. Căn hộ ven biển, ven sông Hàn có lợi thế khi Trung tâm tài chính quốc tế, Khu thương mại tự do đi vào vận hành.</p>
 <p><b>Cẩn trọng với tin đồn lấn biển:</b> Thủ tướng nói rõ đề xuất nghiên cứu chưa phải dự án được chấp thuận. Những lời rao "sát khu lấn biển" cần đối chiếu văn bản chính thức.</p>
+<p>Sau hội nghị công bố quy hoạch chung Đà Nẵng, thành phố cũng chuẩn bị hai nút giao khác mức ở khu trung tâm: <a href="/nut-giao-phia-tay-cau-rong/">nút giao phía tây cầu Rồng</a> và cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương ở cửa ngõ sân bay.</p>
 <h2>Dự án chịu ảnh hưởng sau hội nghị công bố quy hoạch chung Đà Nẵng</h2>
 <ul>
 <li><a href="/du-an/sun-saphia-residence/">Sun Saphia Residence</a> – căn hộ ven biển Võ Nguyên Giáp thuộc cực phía Bắc, hưởng lợi từ định hướng du lịch, dịch vụ chất lượng cao.</li>
@@ -3228,7 +3231,7 @@ HTML
 		'keyword'        => 'nút giao phía tây cầu Rồng',
 		'keywords_extra' => array( 'nút giao khác mức Đà Nẵng', 'nút giao Nguyễn Văn Linh Nguyễn Tri Phương', 'bãi đỗ xe ngầm Hải Châu' ),
 		'project'        => 'm-landmark-residences-da-nang',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2026-12-23 08:15', // anh Hiệp duyệt "đăng" 23/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Hạ tầng Đà Nẵng', 'Giao thông', 'Cầu Rồng', 'Hải Châu' ),
 		'image'          => 'plugin:img/da-nang/song-han-du-thuyen-cau-rong-ve-dem.jpg',
