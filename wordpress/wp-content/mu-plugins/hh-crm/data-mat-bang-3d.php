@@ -23,6 +23,8 @@ function hh_mb3d_map() {
 		'dat-nen-dam-sen-sun-riverpolis'      => 'lo-dat/index.html?p=sun-riverpolis',
 		'casamia-balanca-hoi-an'              => 'lo-dat/index.html?p=casamia',
 		'dat-nen-vo-chi-cong'                 => 'lo-dat/index.html?p=vo-chi-cong',
+		'dat-nen-con-dau-hoa-xuan'            => 'lo-dat/index.html?p=neo-city-con-dau',
+		'sun-neo-city'                        => 'lo-dat/index.html?p=neo-city-con-dau',
 	);
 }
 
@@ -70,7 +72,7 @@ add_filter(
 add_action(
 	'hh_su_after',
 	static function () {
-		if ( get_option( 'hh_mb3d_v5' ) ) {
+		if ( get_option( 'hh_mb3d_v6' ) ) {
 			return;
 		}
 		$ids = array();
@@ -89,7 +91,7 @@ add_action(
 		if ( $ids && function_exists( 'hh_cache_purge_ids' ) ) {
 			hh_cache_purge_ids( $ids );
 		}
-		update_option( 'hh_mb3d_v5', 1, false );
+		update_option( 'hh_mb3d_v6', 1, false );
 	},
 	35
 );

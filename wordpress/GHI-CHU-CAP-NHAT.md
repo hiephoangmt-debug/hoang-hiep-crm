@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.566 – 23/12/2026
+
+- Bản đồ lô đất Neo City Cồn Dầu: gắn vào trang Đất nền Cồn Dầu Hòa Xuân và Sun NeO City.
+
 ## 2.20.565 – 23/12/2026
 
 - Bản đồ lô đất trên ảnh vệ tinh (bản công khai từ CRM): Sun Riverpolis (Nam Hòa Xuân), Đất nền Đầm Sen, Casamia Balanca Hội An, Đất nền Võ Chí Công. Bấm lô ra loại, khu, diện tích; nút Zalo/Gọi Hoàng Hiệp. Bỏ tình trạng bán, giá, bảng hàng, ô tìm mã lô. Nút "Bản đồ lô đất" ở mục Xem 3D trên 4 trang dự án.
