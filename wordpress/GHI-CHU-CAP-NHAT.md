@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.572 (giao diện 2.16.89)
+- Ghim tọa độ chính xác cho thêm 100 trang dự án (Google Maps, khớp tên + địa chỉ; bảng Tọa độ các dự án).
+- Bản đồ trang FourS và The Poet dùng tọa độ thay vì tên đường.
+
 ## 2.20.571 (giao diện 2.16.88) – 23/12/2026
 
 - Trang Sun Saphia (giao diện riêng): bản đồ và nút chỉ đường ghim theo tọa độ 16.021158, 108.257356 thay vì địa chỉ bãi tắm Sơn Thủy.
