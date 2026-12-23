@@ -67,6 +67,7 @@ add_filter(
 				'hh_p_type'         => 'Căn hộ chung cư 1 – 3 phòng ngủ, khối đế thương mại dịch vụ',
 				'hh_p_address'      => 'Lô 3 và Lô 4 khu A2-1 đường Nguyễn Tất Thành, KDC Hòa Hiệp 2, phường Hải Vân (Hòa Hiệp Nam, Liên Chiểu cũ), Đà Nẵng',
 				'hh_p_map_address'  => 'Nguyễn Tất Thành, Hòa Hiệp Nam, Liên Chiểu, Đà Nẵng',
+				'hh_p_map_coords'   => '16.108963, 108.133051', // Google Maps: Grand Marina, Nguyễn Tất Thành (23/12/2026)
 				'hh_p_scale'        => 'Khu đất 3.440,8 m²',
 				'hh_p_blocks'       => '1 tòa căn hộ',
 				'hh_p_floors'       => '34 tầng nổi, 3 tầng hầm và tầng tum',
