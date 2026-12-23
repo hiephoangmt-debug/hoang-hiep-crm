@@ -24,8 +24,8 @@ Cách viết mỗi bài:
 | 2 | Rừng dừa nước trong dự án có bị san lấp không? | Đất dừa nước 37.193,47 m² (~3,72 ha); quy hoạch yêu cầu bảo tồn toàn bộ dừa nước hiện trạng. Liền kề rừng dừa Bảy Mẫu gần 100 ha – vùng đệm Khu dự trữ sinh quyển Cù Lao Chàm – Hội An. | 553, QA | Nipa Park, dừa nước | 21/12 09:30 |
 | 3 | Phí quản lý bao nhiêu một tháng? | Dự kiến 10.000 đ/m² đất/tháng (đơn vị quản lý Bpmax). Ví dụ Park Home đất 178 m² ≈ 1,78 triệu/tháng. CSBH 09/09/2026: miễn 2 năm phí quản lý khu đô thị. | QA, CSBH | cổng, đường nội khu, bảo vệ | 21/12 19:30 |
 | 4 | Ai làm chủ đầu tư, ai thiết kế? | Chủ đầu tư Đạt Phương; quy hoạch EnCity; kiến trúc & cảnh quan KTS Võ Trọng Nghĩa; giám sát Coninco – Thăng Long. | QA | kiến trúc nhà, cảnh quan | 22/12 19:30 |
-| 5 | Sổ hồng thế nào, đất ở lâu dài không? | Quy hoạch 1/500 điều chỉnh theo QĐ 553/QĐ-UBND ngày 04/3/2019; đã cấp giấy chứng nhận cho các lô đất ở tháng 8/2026 (đất ở). Không đăng ảnh sổ. | 553, Web | nhà hoàn thiện, phòng khách | |
-| 6 | Nhà mấy tầng, cao bao nhiêu? | 2–3 tầng + tầng kỹ thuật, cao khoảng 10,2–13,5 m. Đất 169–336 m²/căn. | 553/QA (data) | mặt tiền nhà vườn | |
+| 5 | Sổ hồng thế nào, đất ở lâu dài không? | Quy hoạch 1/500 điều chỉnh theo QĐ 553/QĐ-UBND ngày 04/3/2019; đã cấp giấy chứng nhận cho các lô đất ở tháng 8/2026 (đất ở). Không đăng ảnh sổ. | 553, Web | nhà hoàn thiện, phòng khách | 23/12 09:30 |
+| 6 | Nhà mấy tầng, cao bao nhiêu? | 2–3 tầng + tầng kỹ thuật, cao khoảng 10,2–13,5 m. Đất 169–336 m²/căn. | 553/QA (data) | mặt tiền nhà vườn | 23/12 19:30 |
 | 7 | Park Home và Park Villa khác nhau chỗ nào? | Đều song lập. Park Home 97 căn, đất 178 m², ven các công viên chủ đề; Park Villa 47 căn, đất 208–218 m². | QA | Park Home mặt tiền, bếp | |
 | 8 | Forestside hay Waterside – chọn rừng dừa hay ven sông? | Cùng đất 250–336 m², song lập/đơn lập. Forestside 106 căn cạnh rừng dừa; Waterside 67 căn ven kênh, sông. | QA | biệt thự ven kênh, rừng dừa | |
 | 9 | The Boutique là loại nhà gì? | Nhà liền kề, 46 căn, đất 169–178 m². | QA | dãy phố, đường nội khu | |
