@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.561 (giao diện 2.16.85) – 23/12/2026
+
+- Trang Sun Saphia Residence: gắn mặt bằng 3D chọn căn vào mục "Chọn căn 3D" (khung xem + nút mở toàn màn hình, nút nhận mặt bằng qua Zalo). Trang này dùng giao diện riêng nên nút ở mục Xem 4D không hiện.
+- Bản dịch EN/KO cho 2 nút mới.
+
 ## 2.20.560 – 23/12/2026 (giao diện 2.16.84)
 
 - Mặt bằng 3D công khai (hh-crm/360/mb3d/): Spana, S-Light, Cora, Symphony 5, FPT Plaza 4 (chép từ CRM, bỏ mã căn/giá/đã bán/số sale), Danang Landmark và Sun Saphia (vẽ mới). Nút "Mặt bằng 3D" trên trang dự án (data-mat-bang-3d.php).
