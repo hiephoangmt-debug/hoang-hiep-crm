@@ -376,7 +376,7 @@
             "title": "Hoiana Beach Villas: 198 biệt thự biển Nam Hội An – 7 dòng biệt thự, diện tích, tiện ích và vị trí từng dòng",
             "publish": "2026-11-06 09:30",
             "file": "bai/hoiana-beach-villas-biet-thu-bien-7-dong.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "hoiana-beach-villas-7-dong-biet-thu-dien-tich-tien-ich"
             ]
@@ -829,7 +829,7 @@
             "title": "Căn hộ dưới 3 tỷ ở Đà Nẵng: 7 dự án đang bán, giá từng loại căn (11/2026)",
             "publish": "2026-11-17 09:00",
             "file": "bai/can-ho-duoi-3-ty-da-nang-du-an-dang-ban.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "san-golf-gan-sun-saphia-residence-da-nang-hoi-an",
@@ -1544,14 +1544,14 @@
             "title": "Thuê căn hộ FPT Plaza Đà Nẵng 2026: giá thuê 1PN – 3PN, so sánh FPT Plaza 1, 2, 3 và ai nên thuê",
             "publish": "2026-11-28 17:45",
             "file": "bai/thue-can-ho-fpt-plaza-da-nang.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "thue-can-ho-sun-ponte-residence",
             "title": "Thuê căn hộ Sun Ponte Residence 2026: giá thuê studio đến 3PN full nội thất bên sông Hàn, cạnh cầu Rồng",
             "publish": "2026-11-29 08:15",
             "file": "bai/thue-can-ho-sun-ponte-residence.txt",
-            "rev": 4
+            "rev": 5
         },
         {
             "slug": "thue-can-ho-masteri-rivera-danang",
@@ -1931,7 +1931,8 @@
             "slug": "shophouse-khoi-de-sun-ponte",
             "title": "Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng",
             "publish": "2026-12-12 14:00",
-            "file": "bai/shophouse-khoi-de-sun-ponte.txt"
+            "file": "bai/shophouse-khoi-de-sun-ponte.txt",
+            "rev": 2
         },
         {
             "slug": "shophouse-khoi-de-peninsula-da-nang",
@@ -2160,7 +2161,7 @@
             "title": "Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui",
             "publish": "2026-12-15 08:15",
             "file": "bai/mo-rong-duong-ven-bien-da-nang-hoi-an.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "hoi-nghi-cong-bo-quy-hoach-chung-da-nang",
@@ -2264,6 +2265,42 @@
             "title": "Nút giao phía tây cầu Rồng và cửa ngõ sân bay: Đà Nẵng chuẩn bị 2 nút giao khác mức, khởi công từ cuối 2027",
             "publish": "2026-12-23 08:15",
             "file": "bai/nut-giao-phia-tay-cau-rong.txt"
+        },
+        {
+            "slug": "chon-can-ho-newtown-diamond-1pn-2pn-3pn",
+            "title": "Chọn căn hộ Newtown Diamond: 1PN, 1PN+1, 2PN hay 3PN cho nhu cầu ở và cho thuê ven biển Trường Sa",
+            "publish": "2099-01-01 06:00",
+            "file": "bai/chon-can-ho-newtown-diamond-1pn-2pn-3pn.txt"
+        },
+        {
+            "slug": "tien-ich-noi-khu-fpt-plaza-4",
+            "title": "Tiện ích nội khu FPT Plaza 4: công viên 5.400 m², hồ bơi tầng 1 và tầng 20, vườn thượng uyển tầng 17",
+            "publish": "2099-01-01 04:00",
+            "file": "bai/tien-ich-noi-khu-fpt-plaza-4.txt"
+        },
+        {
+            "slug": "nha-pho-the-rio-sun-ponte",
+            "title": "Nhà phố The Rio Sun Ponte: 41 căn 6,5 tầng mặt tiền 7,5 m bên sông Hàn, nên ở, kinh doanh hay chọn biệt thự?",
+            "publish": "2099-01-01 08:00",
+            "file": "bai/nha-pho-the-rio-sun-ponte.txt"
+        },
+        {
+            "slug": "biet-thu-va-shophouse-newtown-legend",
+            "title": "Biệt thự và shophouse Newtown Legend: 24 biệt thự golf, 36 shophouse trên trục biển Trường Sa – chọn loại nào?",
+            "publish": "2099-01-01 00:00",
+            "file": "bai/biet-thu-va-shophouse-newtown-legend.txt"
+        },
+        {
+            "slug": "vi-tri-hoiana-shores-golf-villas",
+            "title": "Vị trí Hoiana Shores Golf Villas: bên sân golf 18 hố ven biển Nam Hội An, 15 – 20 phút tới phố cổ",
+            "publish": "2099-01-01 10:00",
+            "file": "bai/vi-tri-hoiana-shores-golf-villas.txt"
+        },
+        {
+            "slug": "chon-can-ho-m-riverside-da-nang",
+            "title": "Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN hợp nhu cầu ở và cho thuê ven sông Hàn",
+            "publish": "2099-01-01 02:00",
+            "file": "bai/chon-can-ho-m-riverside-da-nang.txt"
         }
     ]
 }

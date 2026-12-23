@@ -488,7 +488,7 @@ HTML
 		'keywords_extra' => array( 'Hoiana Beach Villas', 'Hoiana Resort & Golf', 'biệt thự biển Hội An', 'Marina Villa Hoiana', 'Dune Villa Hoiana' ),
 		'project'  => 'hoiana-beach-villas',
 		'schedule' => '2026-11-06 09:30',
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 3, // 23/12/2026: thêm link về bài mới. Trước:  15/11: chuẩn SEO 100/100.
 		'category' => 'Dự án',
 		'tags'     => array( 'Hoiana', 'Biệt thự biển', 'Hội An' ),
 		'image_drive' => '1WFS7kd0OZyRm7Tal2kgj2mjQirYoHrr6', // Ảnh bìa: phối cảnh Marina Villa (ảnh dự án đã tải về web).
@@ -550,6 +550,7 @@ HTML
 <p>Biệt thự biển Hoiana phù hợp khách mua để nghỉ dưỡng và cho thuê trong một quần thể đã vận hành thật – khách sạn, golf, nhà hàng, beach club đều đang hoạt động, không phải chờ tiện ích hình thành. Số lượng chỉ 198 căn, mật độ xây dựng thấp, mỗi căn có hồ bơi và vườn riêng. Khi chọn căn, anh chị nên cân nhắc giữa nhóm trực diện biển (Marina) và nhóm giữa vườn (Dune, Azure) theo ngân sách và nhu cầu khai thác; hỏi kỹ phương án vận hành cho thuê, phí quản lý và tiến độ bàn giao trước khi xuống tiền.</p>
 <p>Xem thêm ảnh phối cảnh, bảng loại căn tại <a href="/du-an/hoiana-beach-villas/">trang dự án Hoiana Beach Villas</a>. Nhận bảng giá, chính sách và hồ sơ dự án: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p>Thông tin tổng quan về quần thể có thể tham khảo thêm tại <a href="https://cafeland.vn/du-an/khu-phuc-hop-hoiana-1382.html">CafeLand</a>; số liệu biệt thự biển Hoiana trong bài theo tài liệu chủ đầu tư.</p>
+<p>Nếu thích biệt thự cạnh sân golf hơn mặt biển, xem bài <a href="/vi-tri-hoiana-shores-golf-villas/">vị trí Hoiana Shores Golf Villas</a> ở Nam Hội An.</p>
 <p class="src">Nguồn: tài liệu thông tin dự án Hoiana Beach Villas của chủ đầu tư (05/2026), hoiana.com. Ảnh: phối cảnh của chủ đầu tư, mang tính minh họa.</p>
 HTML
 		,
@@ -2169,7 +2170,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ FPT City Đà Nẵng', 'giá thuê FPT Plaza 3', 'thuê căn hộ Ngũ Hành Sơn' ),
 		'project'        => 'fpt-plaza-3',
 		'schedule'       => '2026-11-28 17:45',
-		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 3, // 23/12/2026: thêm link về bài mới. Trước:  1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'FPT City', 'Ngũ Hành Sơn', 'FPT Plaza' ),
 		'image'          => 'plugin:img/fpt-plaza-3/fpt-plaza-3-flycam-cac-toa-fpt-plaza.jpg',
@@ -2225,6 +2226,7 @@ HTML
 <h2>Cần thuê căn hộ FPT Plaza?</h2>
 <p>Hiệp đang nhận căn cho thuê ở cả ba tòa FPT Plaza từ chủ nhà. Anh chị nhắn ngân sách, số phòng ngủ và ngày dọn vào, Hiệp gửi danh sách căn phù hợp kèm ảnh thật, hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/fpt-plaza-3/#giao-dich">mục Thuê · Mua bán FPT Plaza 3</a>. Chủ nhà muốn gửi cho thuê cũng liên hệ cùng số.</p>
 <p>Khu FPT City vẫn đang mở rộng: báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a> đã đưa tin khởi công tòa chung cư FPT Plaza 4, nghĩa là nguồn căn để thuê căn hộ FPT Plaza sẽ còn tăng trong vài năm tới.</p>
+<p>Với tòa mới FPT Plaza 4, xem chi tiết <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a>: công viên 5.400 m², hồ bơi tầng 1 và tầng 20.</p>
 <p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a>; thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
 HTML
 		,
@@ -2257,7 +2259,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 4, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 5, // 23/12/2026: thêm link về bài mới. Trước:  1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2305,6 +2307,7 @@ HTML
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
 <p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
+<p>Nếu muốn nhà phố để ở kết hợp kinh doanh cạnh cầu Rồng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>.</p>
 <p class="src">Nguồn: bảng căn cho thuê Sun Ponte Residence tháng 11/2026 do Hoàng Hiệp tổng hợp (khoảng 40 căn, full nội thất); <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a>; thông tin dự án theo chủ đầu tư Sun Group. Giá tham khảo, không ghi mã căn.</p>
 HTML
 		,
@@ -4669,6 +4672,7 @@ HTML
 	/* ---------------- 12/12 14:00 – Shophouse khối đế Sun Ponte ---------------- */
 	$posts[] = array(
 		'slug'     => 'shophouse-khoi-de-sun-ponte',
+		'rev'      => 2, // 23/12/2026: thêm link về bài mới.
 		'title'    => 'Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng',
 		'excerpt'  => 'Shophouse khối đế Sun Ponte Residence trên đường Trần Hưng Đạo: 26 shop 2 tầng, tầng 1 cao 7 m, diện tích 40 – 150 m², shop mặt tiền đến khoảng 308 m²; giá chào bán tham khảo, ai nên mua và câu cần hỏi.',
 		'keyword'  => 'shophouse khối đế Sun Ponte',
@@ -4713,6 +4717,7 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Shophouse khối đế Sun Ponte có hai điểm mạnh khó tìm: trần tầng 1 cao 7 m và vị trí Trần Hưng Đạo gần cầu Rồng. Giá shop mặt tiền chênh rất lớn so với shop nhỏ, nên chọn theo ngành kinh doanh dự định thay vì chọn theo giá. So sánh với các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
 {$cta}
+<p>Ngoài shophouse khối đế, Sun Ponte còn phân khu thấp tầng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>: 41 căn 6,5 tầng mặt tiền 7,5 m.</p>
 <p class="src">Nguồn: sơ đồ chiều cao tầng Sun Ponte của chủ đầu tư; mức chào bán shop tham khảo 10/2026; VnExpress. Giá và thông số chính thức theo bảng giá, hợp đồng của chủ đầu tư.</p>
 HTML
 		,
@@ -5864,6 +5869,509 @@ HTML
 			),
 		),
 		'sources'  => array( 'https://baodautu.vn/casamia-balanca-hoi-an-nhan-giai-bac-quy-hoach-do-thi-quoc-gia-2022-d198882.html' ),
+	);
+		/* ---------------- Newtown Legend: so sánh biệt thự golf và shophouse. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'biet-thu-va-shophouse-newtown-legend',
+		'title'    => 'Biệt thự và shophouse Newtown Legend: 24 biệt thự golf, 36 shophouse trên trục biển Trường Sa – chọn loại nào?',
+		'excerpt'  => 'Newtown Legend có 60 căn thấp tầng sở hữu lâu dài: 24 biệt thự golf và 36 shophouse 4 tầng tại ngã tư Trường Sa – Nam Kỳ Khởi Nghĩa. So sánh quy cách, giá tham khảo và nhu cầu phù hợp từng loại.',
+		'keyword'  => 'biệt thự và shophouse Newtown Legend',
+		'keywords_extra' => array( 'biệt thự golf Newtown Legend', 'shophouse Newtown Legend', 'Premier Shop Residence', 'thấp tầng Trường Sa Đà Nẵng' ),
+		'project'  => 'newtown-legend',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-23 11:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Shophouse', 'Biệt thự Đà Nẵng', 'Ngũ Hành Sơn', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/newtown/newtown-diamond-toan-canh-bien-san-golf-cu-lao-cham.jpg',
+		'image_alt' => 'Biệt thự và shophouse Newtown Legend: toàn cảnh tổ hợp Newtown bên sân golf và biển Trường Sa (ảnh minh họa)',
+		'content'  => <<<HTML
+<p><strong>Biệt thự và shophouse Newtown Legend</strong> là hai dòng sản phẩm của phân khu thấp tầng thuộc tổ hợp Newtown, tại ngã tư Trường Sa – Nam Kỳ Khởi Nghĩa (Ngũ Hành Sơn, Đà Nẵng). Phân khu chỉ có 60 căn: 24 biệt thự hướng sân golf 36 lỗ và 36 shophouse 4 tầng, tất cả sở hữu lâu dài.</p>
+<p>Quỹ căn ít, mỗi loại lại hợp một kiểu nhu cầu khác nhau. Bài này đặt biệt thự và shophouse Newtown Legend cạnh nhau: quy cách, giá chào bán tham khảo, cách sử dụng, để anh chị biết nên hỏi kỹ loại nào trước khi xem nhà mẫu.</p>
+<!--hh-featured-->
+<h2>Biệt thự và shophouse Newtown Legend gồm những loại nào?</h2>
+<p>Theo thông tin dự án, Newtown Legend chia thành hai trục Legacy Street và Newtown Avenue, cả hai đều có biệt thự và shophouse đang mở bán. Chủ đầu tư là Công ty TNHH Phát triển New Town, cũng là đơn vị phát triển 3 tòa căn hộ Newtown Diamond ngay bên cạnh.</p>
+<table>
+<tr><th>Loại sản phẩm</th><th>Số căn</th><th>Quy cách</th><th>Giá tham khảo</th></tr>
+<tr><td>Grand Golf Villa – biệt thự song lập</td><td>22 căn</td><td>3 tầng + 1 hầm, sàn 416 – 485 m²</td><td>Chỉ từ khoảng 50 tỷ</td></tr>
+<tr><td>Biệt thự đơn lập</td><td>2 căn</td><td>3 tầng + 1 hầm, sàn khoảng 485 m²</td><td>Liên hệ</td></tr>
+<tr><td>Golfside Shop Villa</td><td>–</td><td>Biệt thự kết hợp kinh doanh</td><td>Chỉ từ khoảng 42 tỷ</td></tr>
+<tr><td>Premier Shop Residence – shophouse</td><td>36 căn</td><td>4 tầng, đất khoảng 140 m², sàn khoảng 379 m²</td><td>Chỉ từ khoảng 20 tỷ</td></tr>
+</table>
+<p>Giá trong bảng là mức chào bán tham khảo, thay đổi theo đợt mở bán và vị trí căn; anh chị nên hỏi rõ đã gồm VAT hay chưa. Bảng giá từng căn và chính sách hiện hành xem tại trang <a href="/du-an/newtown-legend/">Newtown Legend Đà Nẵng</a>.</p>
+
+<h2>Biệt thự golf Newtown Legend: không gian riêng, hướng sân golf</h2>
+<p>Trong hai dòng biệt thự và shophouse Newtown Legend, dòng biệt thự có 24 căn, gồm 22 căn song lập và 2 căn đơn lập. Mỗi căn cao 3 tầng và có 1 tầng hầm, diện tích sàn khoảng 416 – 485 m², hướng nhìn sân golf 36 lỗ liền kề. Đây là nhóm sản phẩm hiếm trên trục Trường Sa, nơi phần lớn quỹ đất ven biển đã thuộc các resort.</p>
+<p>Với diện tích sàn trên 400 m², biệt thự hợp gia đình nhiều thế hệ cần phòng ngủ riêng cho từng người, hoặc khách mua làm nhà nghỉ dưỡng thứ hai ở Đà Nẵng. Tầng hầm có thể dùng làm gara, phòng giải trí hay kho, tùy thiết kế chủ đầu tư bàn giao.</p>
+<p>Golfside Shop Villa là biến thể kết hợp ở và kinh doanh, giá chào bán tham khảo chỉ từ khoảng 42 tỷ, thấp hơn Grand Golf Villa. Dự án đã có biệt thự mẫu "The Legendary" để khách tham quan thực tế không gian trước khi chọn căn.</p>
+<!--hh-img:img/newtown/newtown-diamond-toa-thap-ven-bien-truong-sa.jpg|Biệt thự và shophouse Newtown Legend dọc trục Trường Sa, nhìn từ sân golf về 3 tòa Newtown Diamond (phối cảnh chủ đầu tư)-->
+
+<h2>Shophouse Newtown Legend: mặt tiền kinh doanh trên trục biển</h2>
+<p>Ở nhóm biệt thự và shophouse Newtown Legend, dòng shophouse mang tên Premier Shop Residence, gồm 36 căn cao 4 tầng, đất khoảng 140 m², sàn xây dựng khoảng 379 m². Tầng trệt dành cho kinh doanh, các tầng trên để ở hoặc cho thuê riêng. Giá chào bán tham khảo chỉ từ khoảng 20 tỷ, là mức vào thấp nhất của phân khu.</p>
+<p>Lợi thế của shophouse đến từ dòng khách đi qua trục Trường Sa, nối trung tâm Đà Nẵng với Hội An, cùng cư dân 3 tòa căn hộ Newtown Diamond (1.733 căn) và khối đế thương mại 6 tầng của tổ hợp. Những ngành hợp với mặt bằng kiểu này thường là cà phê, nhà hàng, cửa hàng tiện lợi, spa, dịch vụ du lịch.</p>
+<p>Báo Tiền Phong có bài phân tích về vị thế phân khu thấp tầng này trên trục biển, anh chị đọc thêm tại <a href="https://tienphong.vn/newtown-legend-da-nang-tai-san-blue-chip-tai-toa-do-di-san-post1880313.tpo" target="_blank" rel="noopener">Tiền Phong</a>.</p>
+
+<h2>Vị trí chung của biệt thự và shophouse Newtown Legend</h2>
+<p>Biệt thự và shophouse Newtown Legend dùng chung một vị trí: cạnh sân golf 36 lỗ, đối diện Sheraton Grand Đà Nẵng Resort, sát các tòa căn hộ Newtown Diamond. Từ dự án, khoảng 1 phút ra bãi biển, 5 phút tới danh thắng Ngũ Hành Sơn, 15 phút về trung tâm thành phố và cầu Rồng, 25 phút tới phố cổ Hội An.</p>
+<p>Chủ nhà biệt thự và shophouse Newtown Legend dùng chung tiện ích của tổ hợp: trung tâm thương mại 6 tầng, hồ bơi, gym, spa tại Newtown Diamond, cùng cảnh quan nội khu và đường dạo bộ. Thông tin từng tòa căn hộ có trong bài <a href="/newtown-diamond-3-toa-va-newtown-legend/">Newtown Diamond: 3 tòa căn hộ và Newtown Legend</a>, tổng quan tổ hợp xem tại trang <a href="/du-an/newtown-diamond-da-nang/">Tổ hợp Newtown Diamond Đà Nẵng</a>.</p>
+
+<h2>Chọn biệt thự hay shophouse Newtown Legend?</h2>
+<p>Hai dòng biệt thự và shophouse Newtown Legend khác nhau ở mục đích sử dụng nhiều hơn ở vị trí. Bảng dưới tóm tắt theo nhu cầu khách hay đặt ra:</p>
+<table>
+<tr><th>Nhu cầu</th><th>Nên xem</th><th>Lý do</th></tr>
+<tr><td>Ở gia đình, nghỉ dưỡng, cần riêng tư</td><td>Grand Golf Villa, biệt thự đơn lập</td><td>Sàn 416 – 485 m², hướng sân golf, có tầng hầm</td></tr>
+<tr><td>Vừa ở vừa mở dịch vụ cao cấp</td><td>Golfside Shop Villa</td><td>Biệt thự kết hợp kinh doanh, giá vào thấp hơn Grand Golf Villa</td></tr>
+<tr><td>Kinh doanh hoặc cho thuê mặt bằng</td><td>Premier Shop Residence</td><td>Tầng trệt kinh doanh trên trục Trường Sa, giá vào thấp nhất phân khu</td></tr>
+</table>
+<p>Ai muốn so sánh thêm với các dự án khác cùng quận, bài <a href="/bat-dong-san-ngu-hanh-son-2026/">bất động sản Ngũ Hành Sơn 2026</a> tổng hợp các lựa chọn theo từng tầm tiền.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khi khách có tầm 20 – 25 tỷ hỏi Hiệp về biệt thự và shophouse Newtown Legend, Hiệp thường gợi ý xem shophouse trước: căn đất khoảng 140 m² với sàn gần 379 m² cho phép tách tầng trệt cho thuê kinh doanh, các tầng trên vẫn để ở. Biệt thự golf hợp người đã có nhà chính và muốn một căn nghỉ dưỡng sở hữu lâu dài sát biển.</p>
+<p>Dù chọn loại nào, trước khi đặt cọc anh chị nên hỏi rõ chủ đầu tư mấy điểm:</p>
+<ul>
+<li>Bản sao văn bản pháp lý của phân khu, thời điểm cấp sổ hồng từng căn.</li>
+<li>Tiến độ xây dựng và thời gian bàn giao dự kiến của trục Legacy Street và Newtown Avenue.</li>
+<li>Giá đã gồm VAT, phí bảo trì chưa; lịch thanh toán và hỗ trợ vay ngân hàng.</li>
+<li>Với shophouse: ngành nghề kinh doanh nào được phép, giờ hoạt động, chỗ đỗ xe cho khách.</li>
+</ul>
+<p>Những mục này dự án chưa công bố đầy đủ trên trang tổng quan, nên Hiệp không ghi con số trong bài; khi có văn bản, Hiệp sẽ gửi anh chị bản sao để đối chiếu.</p>
+<p>Anh chị cần bảng giá từng căn, lịch xem biệt thự mẫu hay so sánh biệt thự và shophouse Newtown Legend theo ngân sách, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Biệt thự và shophouse Newtown Legend: 60 căn, chọn loại nào',
+			'desc'      => 'Biệt thự và shophouse Newtown Legend trên trục Trường Sa, Ngũ Hành Sơn, Đà Nẵng: quy cách 60 căn, giá chỉ từ tham khảo và loại nào hợp ở hay kinh doanh.',
+			'points'    => array(
+				'Biệt thự và shophouse Newtown Legend: 60 căn thấp tầng sở hữu lâu dài, gồm 24 biệt thự và 36 shophouse',
+				'Biệt thự 3 tầng + 1 hầm, sàn 416 – 485 m², hướng sân golf 36 lỗ',
+				'Shophouse 4 tầng, đất khoảng 140 m², tầng trệt kinh doanh, giá tham khảo chỉ từ khoảng 20 tỷ',
+			),
+			'faq'       => array(
+				array( 'Biệt thự và shophouse Newtown Legend có bao nhiêu căn?', 'Phân khu có 60 căn: 24 biệt thự (22 song lập, 2 đơn lập) và 36 shophouse Premier Shop Residence.' ),
+				array( 'Giá biệt thự và shophouse Newtown Legend bao nhiêu?', 'Giá chào bán tham khảo: shophouse chỉ từ khoảng 20 tỷ, Golfside Shop Villa từ khoảng 42 tỷ, Grand Golf Villa từ khoảng 50 tỷ; giá thay đổi theo đợt và vị trí căn.' ),
+				array( 'Newtown Legend sở hữu bao lâu?', 'Biệt thự và shophouse Newtown Legend đều sở hữu lâu dài.' ),
+			),
+		),
+		'sources'  => array( 'https://tienphong.vn/newtown-legend-da-nang-tai-san-blue-chip-tai-toa-do-di-san-post1880313.tpo' ),
+	);
+	/* ---------------- Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN theo nhu cầu ở / cho thuê. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'chon-can-ho-m-riverside-da-nang',
+		'title'    => 'Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN hợp nhu cầu ở và cho thuê ven sông Hàn',
+		'excerpt'  => 'Chọn căn hộ M Riverside Đà Nẵng thế nào: 89 căn studio, 129 căn 1PN, 89 căn 2PN ven sông Hàn tại số 6 đường 2/9. So sánh diện tích, đơn giá tham khảo, view và nhu cầu ở hay cho thuê.',
+		'keyword'  => 'chọn căn hộ M Riverside Đà Nẵng',
+		'keywords_extra' => array( 'căn studio M Riverside', 'căn 1PN M Riverside', 'căn 2PN M Riverside', 'mặt bằng M Riverside Đà Nẵng' ),
+		'project'  => 'm-riverside-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-23 17:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sông Hàn', 'Mặt bằng căn hộ', 'Cho thuê căn hộ', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/m-riverside/m-riverside-da-nang-ho-boi.jpg',
+		'image_alt' => 'Chọn căn hộ M Riverside Đà Nẵng: hồ bơi tầng thượng nhìn sông Hàn (phối cảnh minh họa)',
+		'content'  => <<<HTML
+<p>Chọn căn hộ M Riverside Đà Nẵng là câu hỏi Hiệp nhận nhiều nhất từ khi dự án mở bán tháng 9/2026: tòa 25 tầng ở số 6 đường 2/9 có tới 312 căn, chia thành studio, 1 phòng ngủ, 2 phòng ngủ và 5 căn đặc biệt. Mỗi loại hợp một nhu cầu khác nhau, từ người mua để ở một mình, gia đình nhỏ đến nhà đầu tư cho thuê.</p>
+<p>Bài này đặt các loại căn cạnh nhau theo diện tích, đơn giá tham khảo, tầm nhìn và đối tượng thuê, để anh chị chọn căn hộ M Riverside Đà Nẵng đúng với số vốn và mục đích của mình. Mọi số liệu lấy từ thông tin chủ đầu tư và báo chí đã công bố, giá chỉ mang tính tham khảo.</p>
+<!--hh-featured-->
+<h2>Tổng quan 312 căn trước khi chọn căn hộ M Riverside Đà Nẵng</h2>
+<p>M Riverside là tòa căn hộ dịch vụ thương mại do Kyoritsu Maintenance Việt Nam (Nhật Bản) phát triển cùng CTCP Sao Mai Việt, trên khu đất khoảng 1.853 m², ba mặt tiền 2/9 – Bình Hiên – Đào Tấn, đối diện công viên APEC. Tòa nhà cao 25 tầng nổi, 3 tầng hầm, theo mô hình Work – Live – Resort.</p>
+<table>
+<tr><th>Loại căn</th><th>Số căn</th><th>Diện tích</th><th>Đơn giá tham khảo</th></tr>
+<tr><td>Studio</td><td>89</td><td>31,9 – 45,7 m²</td><td>Khoảng 117 triệu/m²</td></tr>
+<tr><td>1 phòng ngủ</td><td>129</td><td>35,5 – 69,6 m²</td><td>Khoảng 126 triệu/m²</td></tr>
+<tr><td>2 phòng ngủ</td><td>89</td><td>76,8 – 99,3 m²</td><td>Khoảng 128 triệu/m²</td></tr>
+<tr><td>Căn đặc biệt</td><td>5</td><td>–</td><td>Liên hệ</td></tr>
+</table>
+<p>Đơn giá chung dao động khoảng 104 – 136 triệu/m² tùy hướng nhìn thành phố, sông Hàn hay trực diện sông – biển; giá chỉ từ khoảng 3,5 tỷ/căn (tham khảo, trước chiết khấu). Căn 1PN chiếm số lượng lớn nhất, nên đây cũng là loại có nhiều lựa chọn tầng và hướng nhất.</p>
+
+<h2>Căn studio: vốn thấp, dễ cho thuê</h2>
+<p>Studio M Riverside rộng 31,9 – 45,7 m², đơn giá tham khảo khoảng 117 triệu/m², thấp nhất trong ba loại căn. Đây là lựa chọn vốn thấp nhất của dự án, hợp người mua lần đầu muốn có căn hộ ngay trung tâm Hải Châu hoặc nhà đầu tư nhắm khách thuê ngắn hạn.</p>
+<!--hh-img:img/m-riverside/m-riverside-da-nang-layout-can-studio.jpg|Chọn căn hộ M Riverside Đà Nẵng: layout căn studio với giường đôi, sofa và bếp gọn (minh họa bố trí nội thất)-->
+<p>Bản minh họa bố trí cho thấy căn studio gói gọn giường đôi, sofa, bàn trà, khu bếp chữ L và phòng tắm đứng trong một không gian mở. Cách bố trí này hợp khách công tác, khách du lịch ở vài đêm đến vài tuần, hoặc người trẻ làm việc ở trung tâm. Khi chọn căn hộ M Riverside Đà Nẵng loại studio, anh chị nên ưu tiên căn có cửa sổ lớn và hướng nhìn sông, vì khách thuê ngắn ngày trả giá theo view.</p>
+
+<h2>Căn 1PN: cân bằng giữa ở và cho thuê</h2>
+<p>Căn 1 phòng ngủ có 129 căn, rộng 35,5 – 69,6 m², đơn giá tham khảo khoảng 126 triệu/m². Biên độ diện tích khá rộng nên cùng là 1PN nhưng có căn nhỏ gần bằng studio, có căn gần 70 m² đủ chỗ cho phòng khách tách riêng.</p>
+<p>Loại căn này hợp cặp vợ chồng trẻ, chuyên gia nước ngoài ở dài hạn hoặc người mua vừa ở vừa cho thuê theo mùa. Phòng ngủ tách khỏi phòng khách giúp khách thuê dài hạn thoải mái hơn studio, trong khi tổng tiền vẫn thấp hơn nhiều so với 2PN. Khi chọn căn hộ M Riverside Đà Nẵng loại 1PN, Hiệp thường khuyên khách so sánh căn dưới 45 m² với căn studio lớn, vì chênh lệch tổng tiền có khi không nhiều.</p>
+
+<h2>Căn 2PN và căn đặc biệt: cho gia đình, khách ở dài</h2>
+<p>Căn 2 phòng ngủ có 89 căn, rộng 76,8 – 99,3 m², đơn giá tham khảo khoảng 128 triệu/m². Đây là lựa chọn hợp gia đình 3 – 4 người, hoặc nhà đầu tư nhắm khách thuê là gia đình chuyên gia, nhóm bạn đi du lịch cần hai phòng ngủ riêng.</p>
+<p>Khi chọn căn hộ M Riverside Đà Nẵng cho gia đình, anh chị nên xem kỹ mặt bằng để biết hai phòng ngủ có cùng hướng sáng hay không. 5 căn đặc biệt chưa công bố diện tích và giá; anh chị quan tâm cần liên hệ để nhận thông tin riêng. Với ngân sách lớn hơn, chọn căn hộ M Riverside Đà Nẵng loại 2PN ở tầng cao hướng sông Hàn là phương án vừa để ở thoải mái, vừa giữ giá tốt khi bán lại nhờ số lượng ít.</p>
+
+<h2>Chọn căn hộ M Riverside Đà Nẵng theo view và vị trí</h2>
+<p>Đơn giá chênh nhau tới khoảng 32 triệu/m² giữa căn rẻ nhất và đắt nhất (104 – 136 triệu/m²), phần lớn do hướng nhìn. Vì vậy, chọn căn hộ M Riverside Đà Nẵng không chỉ là chọn loại căn mà còn là chọn view: thành phố, sông Hàn hay trực diện sông – biển.</p>
+<p>Dự án nằm đối diện công viên APEC, cách cầu Rồng khoảng 300 m, 5 – 10 phút tới khu trung tâm tài chính quốc tế Đà Nẵng. Vị trí này giúp cả căn view thành phố vẫn có lợi thế đi lại, nhưng căn nhìn sông Hàn và cầu Rồng thường dễ cho thuê ngắn hạn hơn, đặc biệt dịp lễ hội pháo hoa và cuối tuần cầu Rồng phun lửa.</p>
+<!--hh-img:img/da-nang/song-han-du-thuyen-cau-rong-ve-dem.jpg|Sông Hàn và cầu Rồng về đêm – tầm nhìn cần cân nhắc khi chọn căn hộ M Riverside Đà Nẵng-->
+<p>Theo <a href="https://dantri.com.vn/bat-dong-san/m-riverside-danang-tien-phong-ung-dung-mo-hinh-urban-resort-20260622090058293.htm" target="_blank" rel="noopener">Dân trí</a>, M Riverside theo đuổi mô hình urban resort, kết hợp làm việc, sinh sống và nghỉ dưỡng ngay trong lõi đô thị. Tiện ích nội khu gồm hồ bơi vô cực tầng thượng nhìn sông Hàn, rooftop lounge, co-working, lounge thương gia, gym, sauna, yoga và nhà hàng.</p>
+
+<h2>Nhận định của Hoàng Hiệp khi chọn căn</h2>
+<p>Hiệp chia khách thành ba nhóm. Vốn khoảng 3,5 – 5 tỷ, mục tiêu cho thuê ngắn hạn: ưu tiên studio hoặc 1PN nhỏ, hướng sông. Vừa ở vừa cho thuê dài hạn chuyên gia: 1PN diện tích lớn. Mua để gia đình ở: 2PN tầng cao.</p>
+<p>Có ba điểm anh chị cần kiểm tra trước khi chọn căn hộ M Riverside Đà Nẵng. Thứ nhất, đây là căn hộ dịch vụ thương mại; chủ đầu tư công bố đất sử dụng lâu dài và cấp giấy chứng nhận khi đủ điều kiện, nhưng cần đối chiếu kỹ điều khoản sở hữu trong hợp đồng. Thứ hai, dự án có giấy phép xây dựng số 18/GPXD (8/2024) và dự kiến thi công phần thân từ quý IV/2026, nên cần tính thời gian chờ nhận nhà. Thứ ba, giá và chiết khấu áp dụng theo từng thời điểm.</p>
+<p>Chi tiết chiết khấu, phương án thanh toán xem ở bài <a href="/m-riverside-da-nang-gia-chinh-sach/">chính sách M Riverside Đà Nẵng</a>. Nếu muốn so sánh với căn hộ chung cư ven sông cùng khu, anh chị có thể xem <a href="/danang-landmark-can-ho-canh-cau-rong/">Danang Landmark cạnh cầu Rồng</a>. Thông tin đầy đủ về dự án có tại trang <a href="/du-an/m-riverside-da-nang/">M Riverside Đà Nẵng</a>.</p>
+<p class="src">Nguồn: thông tin dự án do chủ đầu tư công bố; <a href="https://dantri.com.vn/bat-dong-san/m-riverside-danang-tien-phong-ung-dung-mo-hinh-urban-resort-20260622090058293.htm" target="_blank" rel="noopener">Dân trí</a>.</p>
+<p>Anh chị cần tư vấn chọn căn hộ M Riverside Đà Nẵng theo đúng ngân sách, view và mục đích, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận mặt bằng, giá tham khảo từng loại căn và chính sách mới nhất.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN',
+			'desc'      => 'Chọn căn hộ M Riverside Đà Nẵng ven sông Hàn, Hải Châu: so sánh 312 căn studio, 1PN, 2PN theo diện tích, view, giá tham khảo để ở hay cho thuê.',
+			'points'    => array(
+				'Chọn căn hộ M Riverside Đà Nẵng trong 312 căn: 89 studio, 129 căn 1PN, 89 căn 2PN và 5 căn đặc biệt',
+				'Đơn giá tham khảo khoảng 104 – 136 triệu/m² tùy view, chỉ từ khoảng 3,5 tỷ/căn',
+				'Chọn căn hộ M Riverside Đà Nẵng để cho thuê: studio, 1PN nhỏ; để ở gia đình: 2PN tầng cao',
+			),
+			'faq'       => array(
+				array( 'Chọn căn hộ M Riverside Đà Nẵng loại nào để cho thuê?', 'Studio (31,9 – 45,7 m²) hoặc 1PN nhỏ hướng sông Hàn hợp cho thuê ngắn hạn; 1PN diện tích lớn hợp khách chuyên gia thuê dài hạn.' ),
+				array( 'M Riverside có bao nhiêu loại căn?', 'Gồm 89 căn studio, 129 căn 1PN, 89 căn 2PN và 5 căn đặc biệt, tổng 312 căn.' ),
+				array( 'Giá căn hộ M Riverside khoảng bao nhiêu?', 'Đơn giá tham khảo khoảng 104 – 136 triệu/m² tùy view, chỉ từ khoảng 3,5 tỷ/căn trước chiết khấu.' ),
+				array( 'Chọn căn hộ M Riverside Đà Nẵng cần lưu ý pháp lý gì?', 'Đây là căn hộ dịch vụ thương mại; cần đối chiếu điều khoản sở hữu và cấp giấy chứng nhận trong hợp đồng với chủ đầu tư.' ),
+			),
+		),
+		'sources'  => array(
+			'https://dantri.com.vn/bat-dong-san/m-riverside-danang-tien-phong-ung-dung-mo-hinh-urban-resort-20260622090058293.htm',
+		),
+	);
+	/* ---------------- Tiện ích nội khu FPT Plaza 4 (số liệu theo data-fpt-plaza-4-11-2026.php – bảng hỏi đáp chủ đầu tư 04/12/2025; Thanh Niên 21/3/2025). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'tien-ich-noi-khu-fpt-plaza-4',
+		'title'    => 'Tiện ích nội khu FPT Plaza 4: công viên 5.400 m², hồ bơi tầng 1 và tầng 20, vườn thượng uyển tầng 17',
+		'excerpt'  => 'Tiện ích nội khu FPT Plaza 4 tại FPT City Đà Nẵng: công viên 5.400 m² với hồ bơi 335 m², hồ bơi tầng thượng 128 m², vườn thượng uyển tầng 17, 808 chỗ ô tô. Tiện ích nào miễn phí, phí quản lý dự kiến bao nhiêu.',
+		'keyword'  => 'tiện ích nội khu FPT Plaza 4',
+		'keywords_extra' => array( 'hồ bơi tầng 20 FPT Plaza 4', 'công viên nội khu FPT Plaza 4', 'phí quản lý FPT Plaza 4', 'căn hộ FPT City Đà Nẵng' ),
+		'project'  => 'fpt-plaza-4',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-24 11:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'FPT City', 'FPT Plaza', 'Ngũ Hành Sơn', 'Tiện ích dự án' ),
+		'image'    => 'plugin:img/fpt-plaza-4/fpt-plaza-4-ho-boi-tang-20.jpg',
+		'image_alt' => 'Tiện ích nội khu FPT Plaza 4: hồ bơi tầng 20 và cầu ngắm cảnh (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Tiện ích nội khu FPT Plaza 4</strong> là phần nhiều khách hỏi nhất khi xem dự án căn hộ mới của khu đô thị FPT City, Ngũ Hành Sơn, Đà Nẵng. Dự án gồm 2 tòa The Nimbus và The Sunrise cao 20 tầng, 1.395 căn hộ, trên khu đất khoảng 18.905 m² với mật độ xây dựng 43%, nên phần đất còn lại dành khá nhiều cho cây xanh và tiện ích.</p>
+<p>Bài này tổng hợp tiện ích nội khu FPT Plaza 4 theo từng tầng, theo tài liệu chủ đầu tư công bố (bảng hỏi đáp 12/2025), kèm chi phí dự kiến và vài lưu ý cho người mua để ở hoặc cho thuê.</p>
+<!--hh-featured-->
+<h2>Tiện ích nội khu FPT Plaza 4 gồm những gì?</h2>
+<p>Có thể chia tiện ích nội khu FPT Plaza 4 thành bốn nhóm: công viên và hồ bơi ở tầng 1, vườn thượng uyển tầng 17, hồ bơi tầng thượng (tầng 20) và nhóm dịch vụ – hạ tầng như sảnh, hầm xe, trường mầm non, shophouse khối đế.</p>
+<table>
+<tr><th>Vị trí</th><th>Tiện ích (theo chủ đầu tư)</th></tr>
+<tr><td>Tầng 1 – công viên nội khu 5.400 m²</td><td>Hồ bơi 335 m², hồ bơi trẻ em, foodcourt, vườn nghỉ mát, hồ tiểu cảnh, vườn nhiệt đới, khu vui chơi trẻ em, khu thể thao ngoài trời</td></tr>
+<tr><td>Tầng 1 – sảnh</td><td>Sảnh đón 2 tòa, sảnh hộp thư, sảnh thang máy</td></tr>
+<tr><td>Tầng 17</td><td>Vườn thượng uyển: khu thiền, khu đọc sách</td></tr>
+<tr><td>Tầng 20</td><td>Hồ bơi tầng thượng 128 m², cầu ngắm cảnh</td></tr>
+<tr><td>Khối đế và dịch vụ</td><td>Shophouse, nhà hàng, trường mầm non, phòng sinh hoạt cộng đồng</td></tr>
+<tr><td>3 tầng hầm</td><td>808 chỗ đỗ ô tô, có vị trí chờ lắp trạm sạc xe điện</td></tr>
+</table>
+<p>Ngoài danh sách trên, tiện ích nội khu FPT Plaza 4 còn được bổ trợ bởi hạ tầng chung của FPT City như quảng trường, công viên trung tâm và hệ thống trường FPT Schools ngay cạnh dự án.</p>
+
+<h2>Công viên 5.400 m² và hồ bơi tầng 1</h2>
+<p>Phần lớn nhất trong tiện ích nội khu FPT Plaza 4 là công viên nội khu 5.400 m² nằm giữa hai tòa. Hồ bơi chính rộng 335 m² đặt trong công viên, đi kèm hồ bơi trẻ em riêng. Xung quanh là foodcourt, vườn nhiệt đới, hồ tiểu cảnh và lối dạo bộ.</p>
+<p>Khu vui chơi trẻ em và khu thể thao ngoài trời cũng nằm ở tầng 1, nên gia đình có con nhỏ không cần ra khỏi dự án để cho bé chơi buổi chiều. Theo chủ đầu tư, hồ bơi tầng 1 được miễn phí trong 2 năm đầu, còn công viên, phòng sinh hoạt cộng đồng và lễ tân là tiện ích miễn phí.</p>
+<!--hh-img:img/fpt-plaza-4/fpt-plaza-4-phoi-canh-quang-truong-ve-dem.jpg|Tiện ích nội khu FPT Plaza 4 nằm giữa hai tòa The Nimbus và The Sunrise, nhìn từ quảng trường FPT City (phối cảnh chủ đầu tư)-->
+
+<h2>Vườn thượng uyển tầng 17 và hồ bơi tầng 20</h2>
+<p>Tiện ích nội khu FPT Plaza 4 không chỉ nằm ở tầng 1 mà còn có hai tầng tiện ích trên cao. Tầng 17 có vườn thượng uyển với khu thiền và khu đọc sách, hợp với người lớn tuổi hoặc người làm việc tại nhà muốn có chỗ yên tĩnh ngoài căn hộ.</p>
+<p>Tầng 20 là hồ bơi tầng thượng rộng 128 m² cùng cầu ngắm cảnh. Hồ bơi tầng thượng nhỏ hơn hồ tầng 1, nên phù hợp để thư giãn, ngắm hoàng hôn hơn là bơi tập.</p>
+<!--hh-img:img/fpt-plaza-4/fpt-plaza-4-ho-boi-tang-20-cau-ngam-canh.jpg|Tiện ích nội khu FPT Plaza 4: hồ bơi tầng thượng 128 m² và cầu ngắm cảnh tầng 20 (phối cảnh chủ đầu tư)-->
+
+<h2>Hầm xe, trường mầm non và shophouse khối đế</h2>
+<p>Nhóm tiện ích nội khu FPT Plaza 4 thứ ba phục vụ sinh hoạt hằng ngày: chỗ để xe, nơi gửi trẻ và dịch vụ ở chân đế.</p>
+<p>Với 1.395 căn hộ, chỗ đỗ xe là điều cần hỏi kỹ. Dự án có 3 tầng hầm với 808 chỗ đỗ ô tô và có vị trí chờ lắp trạm sạc xe điện. Báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm" target="_blank" rel="noopener">Thanh Niên</a> cũng đưa tin dự án gồm 20 tầng nổi, 3 tầng hầm, tổng mức đầu tư 2.790 tỉ đồng khi khởi công ngày 19/3/2025.</p>
+<p>Trường mầm non, nhà hàng và phòng sinh hoạt cộng đồng nằm trong khối tiện ích nội khu FPT Plaza 4. Shophouse khối đế cung cấp dịch vụ hằng ngày; theo chủ đầu tư, dịch vụ ở khối đế là phần trả phí.</p>
+
+<h2>Chi phí sử dụng tiện ích nội khu FPT Plaza 4</h2>
+<p>Theo bảng hỏi đáp của chủ đầu tư, phí quản lý dự kiến khoảng 13.000 đồng/m²/tháng, chưa gồm VAT. Như vậy một căn 2PN khoảng 70 m² sẽ có phí quản lý tham khảo khoảng 910.000 đồng/tháng trước VAT. Mức phí chính thức sẽ theo hợp đồng và quy chế quản lý tòa nhà khi bàn giao.</p>
+<table>
+<tr><th>Nhóm tiện ích</th><th>Chi phí (theo chủ đầu tư)</th></tr>
+<tr><td>Công viên, sinh hoạt cộng đồng, lễ tân</td><td>Miễn phí</td></tr>
+<tr><td>Hồ bơi tầng 1</td><td>Miễn phí 2 năm đầu</td></tr>
+<tr><td>Dịch vụ ở shophouse khối đế</td><td>Trả phí theo đơn vị cung cấp</td></tr>
+<tr><td>Phí quản lý</td><td>Dự kiến 13.000 đồng/m²/tháng, chưa gồm VAT</td></tr>
+</table>
+<p>Nhìn chung, chi phí để dùng tiện ích nội khu FPT Plaza 4 trong giai đoạn đầu khá nhẹ vì phần lớn tiện ích không thu thêm phí.</p>
+<p>Một lưu ý về nội quy: theo quy định của chủ đầu tư, cư dân không được nuôi thú cưng. Gia đình đang nuôi chó, mèo nên cân nhắc điểm này trước khi chọn căn.</p>
+
+<h2>Tiện ích ngoại khu quanh FPT Plaza 4</h2>
+<p>Bên cạnh tiện ích nội khu FPT Plaza 4, vị trí lô B5-3 giữa FPT City cho thời gian di chuyển khá ngắn tới các tiện ích bên ngoài (theo sơ đồ chủ đầu tư):</p>
+<ul>
+<li>Khoảng 1 phút: công viên trung tâm, quảng trường, FPT Schools.</li>
+<li>Khoảng 3 phút: bãi tắm Tân Trà, Đại học FPT, trường quốc tế SIS, APU, Legend Danang Golf Resort.</li>
+<li>Khoảng 5 phút: danh thắng Ngũ Hành Sơn, sân golf Montgomerie Links, chợ Non Nước, bệnh viện.</li>
+<li>Khoảng 10 phút: sân bay quốc tế Đà Nẵng, Lotte Mart.</li>
+</ul>
+<p>Toàn cảnh khu đô thị, các dự án đã bàn giao và quy hoạch xem tại trang <a href="/du-an/fpt-city-da-nang/">FPT City Đà Nẵng</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp về tiện ích nội khu FPT Plaza 4</h2>
+<p>Khách có con nhỏ hỏi Hiệp nhiều nhất là bé chơi ở đâu khi chung cư đông người. Với công viên 5.400 m², khu vui chơi, hồ bơi trẻ em và trường mầm non ngay trong dự án, tiện ích nội khu FPT Plaza 4 trả lời khá trọn câu hỏi này. Hiệp thấy căn ở tầng thấp hướng vào công viên sẽ hợp gia đình trẻ, còn tầng cao gần vườn tầng 17 và hồ bơi tầng 20 hợp người thích yên tĩnh.</p>
+<p>Với người mua cho thuê, hồ bơi, hầm xe và trường mầm non trong dự án là những điểm dễ giới thiệu với khách thuê gia đình. Mức giá thuê các tòa đã vận hành có trong bài <a href="/thue-can-ho-fpt-plaza-da-nang/">thuê căn hộ FPT Plaza Đà Nẵng</a>.</p>
+<p>Lưu ý: hình ảnh tiện ích nội khu FPT Plaza 4 hiện là phối cảnh. Tháng 12/2026 các tòa đang thi công phần thân, đã lên khoảng tầng 16; bàn giao dự kiến quý IV/2027. Người mua nên đối chiếu danh mục tiện ích ghi trong hợp đồng mua bán, không chỉ dựa vào ảnh phối cảnh.</p>
+
+<h2>Giá và thông tin dự án</h2>
+<p>Giá mở bán giai đoạn 1 (12/2025) chỉ từ khoảng 2,1 tỷ đồng cho căn 1PN, đã gồm hoàn thiện nội thất liền tường; giá tham khảo, thay đổi theo tầng, hướng và đợt bán. Mặt bằng, loại căn, tiến độ thanh toán và ngân hàng hỗ trợ xem tại trang <a href="/du-an/fpt-plaza-4/">FPT Plaza 4</a>. Dự án kế tiếp trong khu là <a href="/du-an/fpt-plaza-5/">FPT Plaza 5</a>.</p>
+<p>Anh chị muốn xem kỹ tiện ích nội khu FPT Plaza 4 trên mặt bằng tầng, chọn căn hướng công viên hoặc nhận bảng giá từng căn, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: tài liệu chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng (bảng hỏi đáp 04/12/2025, phối cảnh, sơ đồ vị trí); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm" target="_blank" rel="noopener">Thanh Niên</a> (21/3/2025). Giá, phí là số tham khảo, có thể thay đổi.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Tiện ích nội khu FPT Plaza 4: công viên 5.400 m², hồ bơi',
+			'desc'      => 'Tiện ích nội khu FPT Plaza 4 ở FPT City, Ngũ Hành Sơn, Đà Nẵng: công viên 5.400 m², hồ bơi tầng 20. Xem tiện ích nào miễn phí, phí quản lý dự kiến.',
+			'points'    => array(
+				'Công viên nội khu 5.400 m² với hồ bơi 335 m², hồ bơi trẻ em, foodcourt, khu vui chơi',
+				'Vườn thượng uyển tầng 17 và hồ bơi tầng thượng 128 m² ở tầng 20',
+				'808 chỗ ô tô ở 3 tầng hầm; phí quản lý dự kiến 13.000 đồng/m²/tháng chưa VAT',
+			),
+			'faq'       => array(
+				array( 'Tiện ích nội khu FPT Plaza 4 có mất phí không?', 'Theo chủ đầu tư, công viên, sinh hoạt cộng đồng, lễ tân miễn phí; hồ bơi tầng 1 miễn phí 2 năm đầu; dịch vụ ở shophouse khối đế trả phí.' ),
+				array( 'FPT Plaza 4 có mấy hồ bơi?', 'Có hồ bơi 335 m² và hồ bơi trẻ em trong công viên tầng 1, cùng hồ bơi tầng thượng 128 m² ở tầng 20.' ),
+				array( 'FPT Plaza 4 có bao nhiêu chỗ đỗ ô tô?', 'Trong tiện ích nội khu FPT Plaza 4 có 808 chỗ đỗ ô tô ở 3 tầng hầm, có vị trí chờ lắp trạm sạc xe điện.' ),
+				array( 'Phí quản lý FPT Plaza 4 bao nhiêu?', 'Dự kiến 13.000 đồng/m²/tháng, chưa gồm VAT (theo chủ đầu tư).' ),
+			),
+		),
+		'sources'  => array( 'https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm' ),
+	);
+	/* ---------------- Chọn loại căn Newtown Diamond (1PN, 1PN+1, 2PN, 3PN) theo nhu cầu ở / cho thuê. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'chon-can-ho-newtown-diamond-1pn-2pn-3pn',
+		'title'    => 'Chọn căn hộ Newtown Diamond: 1PN, 1PN+1, 2PN hay 3PN cho nhu cầu ở và cho thuê ven biển Trường Sa',
+		'excerpt'  => 'Chọn căn hộ Newtown Diamond theo nhu cầu: so sánh 4 loại căn 1PN, 1PN+1, 2PN, 3PN về diện tích thông thủy, giá chỉ từ, kiểu bàn giao và nhóm khách phù hợp tại tổ hợp ven biển Trường Sa, Ngũ Hành Sơn.',
+		'keyword'  => 'chọn căn hộ Newtown Diamond',
+		'keywords_extra' => array( 'loại căn Newtown Diamond', 'mặt bằng căn hộ Newtown Diamond', 'căn 2PN Newtown Diamond', 'căn 3PN Newtown Diamond' ),
+		'project'  => 'newtown-diamond-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-24 17:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Ngũ Hành Sơn', 'Căn hộ ven biển', 'Mặt bằng căn hộ', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/newtown/newtown-diamond-da-nang-layout-can-2pn.jpg',
+		'image_alt' => 'Chọn căn hộ Newtown Diamond: layout căn 2 phòng ngủ (minh họa bố trí nội thất)',
+		'content'  => <<<HTML
+<p><strong>Chọn căn hộ Newtown Diamond</strong> bắt đầu từ câu hỏi anh chị mua để ở, để cho thuê hay vừa ở vừa cho thuê. Tổ hợp tại ngã tư Trường Sa – Nam Kỳ Khởi Nghĩa (Ngũ Hành Sơn, Đà Nẵng) có 3 tòa 36 tầng với 1.733 căn hộ, chia thành 4 loại chính: 1PN, 1PN+1, 2PN và 3PN, diện tích thông thủy khoảng 34,7 – 131,5 m².</p>
+<p>Bài này đặt 4 loại căn cạnh nhau theo diện tích, giá chỉ từ (tham khảo 12/2026) và nhóm khách phù hợp, để việc chọn căn hộ Newtown Diamond nhanh và đúng nhu cầu hơn.</p>
+<!--hh-featured-->
+<h2>4 loại căn khi chọn căn hộ Newtown Diamond</h2>
+<p>Giá dưới đây là giá chỉ từ, đã gồm VAT và phí bảo trì, chưa trừ chiết khấu; giá từng căn thay đổi theo tòa, tầng, hướng nhìn và từng đợt mở bán.</p>
+<table>
+<tr><th>Loại căn</th><th>Diện tích thông thủy</th><th>Giá chỉ từ (tham khảo)</th><th>Hợp với</th></tr>
+<tr><td>1PN</td><td>34,7 – 45,7 m²</td><td>Khoảng 3,50 tỷ</td><td>Người độc thân, cặp đôi, khách mua cho thuê ngắn ngày</td></tr>
+<tr><td>1PN+1</td><td>68,1 m²</td><td>Khoảng 5,46 tỷ</td><td>Cặp vợ chồng trẻ cần thêm phòng làm việc hoặc phòng cho con nhỏ</td></tr>
+<tr><td>2PN</td><td>73,3 – 94,4 m²</td><td>Khoảng 5,74 tỷ</td><td>Gia đình 3 – 4 người, khách thuê nhóm hoặc gia đình đi du lịch</td></tr>
+<tr><td>3PN</td><td>88,1 – 131,5 m²</td><td>Khoảng 7,22 tỷ</td><td>Gia đình nhiều thế hệ, khách mua căn lớn để ở lâu dài</td></tr>
+</table>
+<p>Giữa hai tòa đang có hàng, mức chỉ từ cũng khác nhau. Tòa The Ruby (đã cất nóc 18/4/2026): 1PN từ khoảng 3,71 tỷ, 2PN bàn giao hoàn thiện từ khoảng 5,74 tỷ, 3PN từ khoảng 7,22 tỷ. Tòa The Diamond: 1PN từ khoảng 3,50 tỷ, 1PN+1 từ khoảng 5,46 tỷ, 2PN từ khoảng 6,53 tỷ, 3PN từ khoảng 9,39 tỷ. Tòa The Sapphire hiện liên hệ để nhận giá.</p>
+
+<h2>Căn 1PN và 1PN+1: vốn vừa, dễ cho thuê</h2>
+<p>Căn 1PN là cửa vào thấp nhất khi chọn căn hộ Newtown Diamond, diện tích từ khoảng 34,7 m². Với khu vực ven biển gần Sheraton Grand Đà Nẵng và sân golf BRG, nhóm khách du lịch cặp đôi, khách công tác thường cần căn gọn, đủ bếp, đủ ban công. Đây là lý do căn 1PN hay được khách mua cho thuê hỏi trước khi chọn căn hộ Newtown Diamond.</p>
+<p>Căn 1PN+1 rộng khoảng 68,1 m², có thêm một phòng đa năng. Phòng này có thể làm phòng làm việc, phòng cho con nhỏ hoặc phòng ngủ phụ cho khách. Nếu anh chị làm việc từ xa hoặc dự định sinh con trong vài năm tới, chọn căn hộ Newtown Diamond loại 1PN+1 giúp khỏi phải đổi căn sớm.</p>
+
+<h2>Căn 2PN Newtown Diamond: lựa chọn cân bằng</h2>
+<p>Căn 2PN rộng khoảng 73,3 – 94,4 m², phù hợp gia đình 3 – 4 người. Layout minh họa của chủ đầu tư cho thấy phòng khách và bàn ăn liền một khối, nối ra ban công; hai phòng ngủ tách hai phía, căn có hai phòng vệ sinh, bếp đặt giữa căn.</p>
+<!--hh-img:img/newtown/newtown-diamond-da-nang-phong-khach-can-2pn.jpg|Chọn căn hộ Newtown Diamond: phòng khách căn 2PN nhìn ra biển qua cửa kính lớn (phối cảnh minh họa)-->
+<p>Với người vừa ở vừa cho thuê, chọn căn hộ Newtown Diamond loại 2PN thường dễ xoay hơn: gia đình tự ở vào mùa thấp điểm, cho khách gia đình hoặc nhóm bạn thuê vào mùa du lịch. Tòa The Ruby có căn 2PN bàn giao hoàn thiện, gồm thiết bị vệ sinh Toto/American Standard hoặc tương đương, mặt lavabo đá, tủ bếp An Cường hoặc tương đương.</p>
+
+<h2>Căn 3PN: không gian lớn và ưu đãi riêng</h2>
+<p>Căn 3PN rộng khoảng 88,1 – 131,5 m². Nếu chọn căn hộ Newtown Diamond cho gia đình có ông bà ở cùng hoặc có hai con, đây là loại nên xem trước. Layout căn 3PN minh họa có ba phòng ngủ xếp cùng một phía, cửa kính lớn, phòng khách – bàn ăn – bếp nằm chung không gian mở, ban công dài.</p>
+<!--hh-img:img/newtown/newtown-diamond-da-nang-layout-can-3pn.jpg|Chọn căn hộ Newtown Diamond: layout căn 3 phòng ngủ (minh họa bố trí nội thất)-->
+<p>Theo chính sách áp dụng từ 28/10 đến 31/12/2026, căn 3PN thuộc quỹ chủ đầu tư tòa The Diamond có quà hoàn thiện không gian sống 380 triệu trừ vào giá; căn có giá từ 8 tỷ được quyền dùng 1 chỗ đỗ ô tô, miễn phí gửi xe 5 năm. Chính sách thay đổi theo từng đợt, anh chị nên hỏi lại trước khi đặt cọc.</p>
+
+<h2>Bàn giao, pháp lý và tiện ích dùng chung</h2>
+<p>Tùy căn, dự án bàn giao thô hoặc hoàn thiện. Bản thô có khóa điện tử, cửa gỗ chống cháy, cửa nhôm kính hộp, lan can kính cường lực, đầu chờ điện nước và internet. Khi chọn căn hộ Newtown Diamond, anh chị nên hỏi rõ căn mình nhắm là thô hay hoàn thiện, vì chi phí làm nội thất sau đó chênh nhau đáng kể.</p>
+<p>Về pháp lý, loại căn nào cũng như nhau nên không phải yếu tố quyết định khi chọn căn hộ Newtown Diamond: căn hộ có sổ hồng sở hữu lâu dài cho người Việt Nam; người nước ngoài chỉ mua trực tiếp từ chủ đầu tư trong hạn mức được phép. Mọi loại căn dùng chung tiện ích tổ hợp: hai hồ bơi vô cực tầng 6, gym, spa, Sky Bar, vườn trên mái, khu vui chơi trẻ em và 6 tầng trung tâm thương mại khối đế. Tổng quan 3 tòa xem ở bài <a href="/newtown-diamond-3-toa-va-newtown-legend/">Newtown Diamond: 3 tòa căn hộ và Newtown Legend</a>.</p>
+<p>Theo <a href="https://vnexpress.net/newtown-diamond-cat-noc-toa-can-ho-dau-tien-5065074.html" target="_blank" rel="noopener">VnExpress</a>, trục Trường Sa nơi dự án tọa lạc nối Đà Nẵng với Hội An và được định hướng tích hợp với mạng lưới giao thông đô thị tương lai, trong đó có tuyến MRT.</p>
+<p class="src">Nguồn: VnExpress – Newtown Diamond cất nóc tòa căn hộ đầu tiên; dữ liệu loại căn, giá chỉ từ, chính sách: tài liệu bán hàng dự án 12/2026.</p>
+
+<h2>Nhận định của Hoàng Hiệp khi chọn căn</h2>
+<p>Câu khách hỏi Hiệp nhiều nhất ở dự án này là với khoảng 5,5 – 6 tỷ nên lấy 1PN+1 tòa The Diamond hay 2PN hoàn thiện tòa The Ruby. Hai mức chỉ từ chỉ cách nhau khoảng 280 triệu. Nếu ưu tiên nhận nhà sớm và không muốn tự làm nội thất, 2PN The Ruby hợp lý hơn; nếu chờ được tòa The Diamond đang xây và thích tự hoàn thiện theo ý mình, 1PN+1 vẫn đáng cân nhắc.</p>
+<p>Với khách mua cho thuê, Hiệp khuyên so mặt bằng giá thuê căn ven biển trước khi chọn căn hộ Newtown Diamond, tham khảo bài <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">thuê căn hộ biển Mỹ Khê: giá theo dự án</a>. Nếu dùng vốn vay, đọc thêm <a href="/vay-mua-can-ho-da-nang-2026-lai-suat/">vay mua căn hộ Đà Nẵng 2026</a> để tính dòng tiền trả nợ.</p>
+<p>Mặt bằng từng tòa, giá và chính sách mới nhất xem tại trang <a href="/du-an/newtown-diamond-da-nang/">Newtown Diamond Đà Nẵng</a>, hoặc trang riêng <a href="/du-an/newtown-the-ruby/">tòa The Ruby</a> và <a href="/du-an/newtown-the-diamond/">tòa The Diamond</a>. Anh chị cần hỗ trợ chọn căn hộ Newtown Diamond theo ngân sách, gọi hoặc nhắn Zalo <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận giá từng căn và layout chi tiết.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Chọn căn hộ Newtown Diamond: so sánh 4 loại căn 2026',
+			'desc'      => 'Chọn căn hộ Newtown Diamond ở Ngũ Hành Sơn, Đà Nẵng: so sánh 1PN, 1PN+1, 2PN, 3PN theo diện tích, giá chỉ từ, nhu cầu ở và cho thuê trước khi xuống tiền.',
+			'points'    => array(
+				'Chọn căn hộ Newtown Diamond trong 4 loại 1PN, 1PN+1, 2PN, 3PN, diện tích thông thủy khoảng 34,7 – 131,5 m²',
+				'Giá chỉ từ khoảng 3,50 tỷ (gồm VAT, phí bảo trì, chưa trừ chiết khấu)',
+				'Căn 2PN tòa The Ruby có loại bàn giao hoàn thiện; căn 3PN có ưu đãi riêng đến 31/12/2026',
+			),
+			'faq'       => array(
+				array( 'Chọn căn hộ Newtown Diamond loại nào để cho thuê?', 'Căn 1PN hợp khách cặp đôi, khách công tác; căn 2PN hợp khách gia đình, nhóm bạn đi du lịch và linh hoạt hơn khi vừa ở vừa cho thuê.' ),
+				array( 'Chọn căn hộ Newtown Diamond với vốn thấp nhất cần bao nhiêu?', 'Căn 1PN chỉ từ khoảng 3,50 tỷ (tham khảo 12/2026, gồm VAT và phí bảo trì, chưa trừ chiết khấu).' ),
+				array( 'Newtown Diamond có sổ hồng không?', 'Căn hộ có sổ hồng sở hữu lâu dài cho người Việt Nam; người nước ngoài mua trực tiếp từ chủ đầu tư trong hạn mức được phép.' ),
+			),
+		),
+		'sources'  => array( 'https://vnexpress.net/newtown-diamond-cat-noc-toa-can-ho-dau-tien-5065074.html' ),
+	);
+	/* ---------------- Nhà phố The Rio Sun Ponte: loại căn, mặt tiền, cách khai thác kinh doanh. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'nha-pho-the-rio-sun-ponte',
+		'title'    => 'Nhà phố The Rio Sun Ponte: 41 căn 6,5 tầng mặt tiền 7,5 m bên sông Hàn, nên ở, kinh doanh hay chọn biệt thự?',
+		'excerpt'  => 'Nhà phố The Rio Sun Ponte cạnh cầu Rồng: 41 căn 6,5 tầng, diện tích 135 – 245,8 m², mặt tiền khoảng 7,5 m. So sánh với biệt thự The Rio, cách khai thác tầng trệt và các câu cần hỏi trước khi chọn căn.',
+		'keyword'  => 'nhà phố The Rio Sun Ponte',
+		'keywords_extra' => array( 'biệt thự The Rio Sun Ponte', 'phân khu The Rio', 'nhà phố ven sông Hàn', 'nhà phố cạnh cầu Rồng' ),
+		'project'  => 'the-rio-sun-ponte',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-25 11:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Ponte Residence', 'Sun Group', 'Sông Hàn', 'Sơn Trà', 'Shophouse' ),
+		'image'    => 'plugin:img/sun-ponte/sun-ponte-nha-pho-the-rio.jpg',
+		'image_alt' => 'Nhà phố The Rio Sun Ponte cạnh tòa tháp căn hộ, mặt đường Trần Hưng Đạo (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Nhà phố The Rio Sun Ponte</strong> là dòng sản phẩm thấp tầng hiếm hoi còn lại ngay bờ Đông sông Hàn, sát chân cầu Rồng. Theo dữ liệu dự án, phân khu The Rio có 41 nhà phố cao 6,5 tầng, diện tích 135 – 245,8 m², cùng các căn biệt thự đơn lập, song lập 180 – 369,3 m², do Aedas thiết kế và ra mắt tháng 7/2025.</p>
+<p>Bài này tập trung vào câu khách hỏi nhiều nhất: nhà phố The Rio Sun Ponte hợp với ai, khai thác tầng trệt ra sao, và khi nào nên chọn biệt thự thay vì nhà phố. Hiệp chỉ dùng số liệu chủ đầu tư và báo chí đã công bố; giá từng căn anh chị liên hệ để nhận theo đợt.</p>
+<!--hh-featured-->
+<h2>Nhà phố The Rio Sun Ponte nằm ở đâu?</h2>
+<p>The Rio là phân khu thấp tầng của tổ hợp <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>, nằm trên trục Trần Hưng Đạo, Sơn Trà, một mặt nhìn ra sông Hàn. Theo <a href="https://vietnambiz.vn/sun-group-ra-mat-phan-khu-thap-tang-cao-cap-the-rio-can-ke-cau-rong-da-nang-20257411933324.htm" target="_blank" rel="noopener">VietnamBiz</a>, phân khu nằm giữa cầu Rồng và cầu Trần Thị Lý, từ dự án đi bộ chưa đầy 5 phút là tới cầu Rồng.</p>
+<p>Vị trí này cho nhà phố The Rio Sun Ponte hai mặt giá trị: phía sông là cảnh quan và không khí thoáng, phía đường Trần Hưng Đạo là dòng xe, dòng khách qua lại. Từ đây đi biển Mỹ Khê khoảng 5 phút, sân bay quốc tế Đà Nẵng khoảng 15 phút, bán đảo Sơn Trà và chùa Linh Ứng khoảng 20 phút (thời gian tham khảo theo trang dự án).</p>
+<table>
+<tr><th>Hạng mục</th><th>Nhà phố The Rio Sun Ponte</th></tr>
+<tr><td>Chủ đầu tư</td><td>Tập đoàn Sun Group (Sun Property)</td></tr>
+<tr><td>Thiết kế</td><td>Aedas</td></tr>
+<tr><td>Số lượng</td><td>41 nhà phố (theo dữ liệu dự án)</td></tr>
+<tr><td>Chiều cao</td><td>6,5 tầng</td></tr>
+<tr><td>Diện tích</td><td>135 – 245,8 m²</td></tr>
+<tr><td>Mặt tiền</td><td>Khoảng 7,5 m, vỉa hè rộng (theo VietnamBiz)</td></tr>
+<tr><td>Pháp lý</td><td>Sở hữu lâu dài</td></tr>
+<tr><td>Tình trạng</td><td>Đang mở bán; ảnh flycam 11/2026 cho thấy dãy nhà phố, biệt thự ven sông đang hoàn thiện</td></tr>
+</table>
+<!--hh-img:img/sun-ponte/sun-ponte-nhin-tu-cau-rong.jpg|Nhà phố The Rio Sun Ponte và tòa tháp căn hộ nhìn từ cầu Rồng, phía xa là cầu Trần Thị Lý (phối cảnh chủ đầu tư)-->
+
+<h2>Thiết kế và công năng nhà phố The Rio</h2>
+<p>Aedas lấy cảm hứng kiến trúc Hội An đương đại cho cả phân khu: mái ngói dốc, ban công nhiều cây xanh, mặt đứng sáng màu. Mỗi nhà phố The Rio Sun Ponte có mặt tiền khoảng 7,5 m, đủ rộng để tầng trệt mở thành một mặt bằng kinh doanh liền mạch, trong khi các tầng trên dành cho gia đình ở.</p>
+<p>Theo các bài báo lúc ra mắt, tầng trệt nhà phố được định hướng làm showroom, cà phê sân vườn, nhà hàng, studio nghệ thuật hoặc văn phòng cho thuê. Cách chia này hợp với chủ nhà muốn "ở trên, kinh doanh dưới" mà không phải tách hai tài sản ở hai nơi.</p>
+<p>Với 6,5 tầng, nhà phố The Rio Sun Ponte có nhiều sàn hơn hẳn một căn hộ trên tháp. Chủ nhà có thể giữ tầng trệt kinh doanh, một hai tầng làm văn phòng, phần còn lại ở. Khi xem bản vẽ, anh chị nên hỏi kỹ vị trí thang máy, lối đi riêng lên tầng ở và chỗ để xe, vì đây là ba điểm quyết định có tách được khách kinh doanh với sinh hoạt gia đình hay không.</p>
+
+<h2>Nhà phố The Rio Sun Ponte hay biệt thự The Rio?</h2>
+<p>Phân khu The Rio có hai dòng chính. Hiệp tóm tắt khác biệt theo số liệu đã công bố để anh chị dễ so:</p>
+<table>
+<tr><th>Tiêu chí</th><th>Nhà phố The Rio</th><th>Biệt thự The Rio</th></tr>
+<tr><td>Loại</td><td>Nhà phố liền kề</td><td>Đơn lập, song lập</td></tr>
+<tr><td>Diện tích</td><td>135 – 245,8 m²</td><td>180 – 369,3 m²</td></tr>
+<tr><td>Chiều cao</td><td>6,5 tầng</td><td>3,5 tầng</td></tr>
+<tr><td>Mặt tiền</td><td>Khoảng 7,5 m</td><td>Lên tới khoảng 15 m</td></tr>
+<tr><td>Hợp với</td><td>Ở kết hợp kinh doanh tầng trệt, văn phòng</td><td>Ở rộng rãi, boutique hotel, homestay, spa, phòng khám</td></tr>
+</table>
+<p>Nói gọn: nhà phố The Rio Sun Ponte mạnh về số sàn và mặt tiền thương mại, biệt thự mạnh về đất rộng, ít tầng, riêng tư hơn. Khách hỏi Hiệp nên chọn loại nào, câu đầu tiên Hiệp hỏi lại là anh chị định tự kinh doanh hay cho thuê nguyên căn, vì hai cách khai thác này dẫn tới hai lựa chọn khác nhau.</p>
+<p>Về số lượng, dữ liệu dự án ghi 41 nhà phố và 16 biệt thự, còn bài báo lúc ra mắt nêu tổng 55 sản phẩm. Con số có thể thay đổi theo đợt công bố, nên anh chị cần hỏi số căn còn trống tại thời điểm xem nhà.</p>
+
+<h2>Khai thác cho thuê, kinh doanh nhà phố ven sông Hàn</h2>
+<p>Lợi thế của nhà phố The Rio Sun Ponte là nguồn khách có sẵn: cư dân tòa tháp căn hộ ngay bên cạnh, khu đô thị Euro Village kề bên và khách du lịch đổ về khu vực cầu Rồng mỗi tối cuối tuần. Ngay trong tổ hợp, tầng 1 – 2 tòa tháp cũng có dãy <a href="/shophouse-khoi-de-sun-ponte/">shophouse khối đế Sun Ponte</a>, tạo thành một trục thương mại liền nhau.</p>
+<p>Khi tính phương án cho thuê, anh chị nên tách hai phần: mặt bằng tầng trệt cho thuê kinh doanh và các tầng trên cho thuê văn phòng hoặc ở dài hạn. Giá thuê căn hộ cùng tổ hợp có thể tham khảo ở bài <a href="/thue-can-ho-sun-ponte-residence/">thuê căn hộ Sun Ponte Residence</a> để hình dung mức khách sẵn sàng trả ở vị trí này.</p>
+<p>Hiệp chưa có số liệu doanh thu thực tế của nhà phố The Rio Sun Ponte vì dãy nhà vẫn đang hoàn thiện, nên không đưa tỷ suất cho thuê trong bài. Ai hứa trước một con số lợi nhuận cụ thể, anh chị nên hỏi lại cơ sở tính.</p>
+
+<h2>Nhận định của Hoàng Hiệp: lưu ý khi chọn nhà phố The Rio</h2>
+<ul>
+<li><strong>Chọn mặt nhìn:</strong> căn sát sông và căn mặt đường Trần Hưng Đạo khác nhau về cảnh quan lẫn lượng khách đi qua; hãy quyết định ưu tiên ở hay ưu tiên kinh doanh trước khi chọn vị trí.</li>
+<li><strong>Hỏi quy định kinh doanh:</strong> ngành nghề nào được mở ở tầng trệt, giờ hoạt động, biển hiệu, chỗ dừng đỗ xe cho khách.</li>
+<li><strong>Đối chiếu pháp lý:</strong> sản phẩm sở hữu lâu dài; xin bản sao văn bản pháp lý và hợp đồng mẫu để xem kỹ trước khi đặt cọc.</li>
+<li><strong>Tiến độ bàn giao:</strong> hỏi thời điểm bàn giao dự kiến và tình trạng hoàn thiện mặt ngoài khi nhận nhà.</li>
+</ul>
+<p>Nếu anh chị đang cân nhắc thêm các khu khác ở bờ Đông, bài <a href="/bat-dong-san-son-tra-2026/">bất động sản Sơn Trà 2026</a> có bức tranh chung của quận. Với người mua để ở lâu dài mà vẫn muốn có thu nhập từ tầng trệt, nhà phố The Rio Sun Ponte là lựa chọn đáng xem vì quỹ đất ven sông trung tâm gần như không còn bổ sung.</p>
+
+<h2>Xem thông tin và giá nhà phố The Rio Sun Ponte</h2>
+<p>Mặt bằng, pháp lý, chính sách và các loại căn được cập nhật tại trang <a href="/du-an/the-rio-sun-ponte/">The Rio – Sun Ponte Residence</a>. Giá nhà phố The Rio Sun Ponte thay đổi theo vị trí, diện tích và từng đợt mở bán, nên Hiệp gửi giá tham khảo theo căn khi anh chị cho biết nhu cầu.</p>
+<p>Anh chị muốn nhận giá, mặt bằng, hẹn xem nhà phố The Rio Sun Ponte hoặc biệt thự The Rio, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để được tư vấn trực tiếp.</p>
+<p class="src">Nguồn: dữ liệu dự án The Rio – Sun Ponte Residence do Hoàng Hiệp tổng hợp; <a href="https://vietnambiz.vn/sun-group-ra-mat-phan-khu-thap-tang-cao-cap-the-rio-can-ke-cau-rong-da-nang-20257411933324.htm" target="_blank" rel="noopener">VietnamBiz</a>, <a href="https://congly.com.vn/the-rio-phan-khu-thap-tang-gioi-han-cua-sun-group-canh-cau-rong-da-nang/" target="_blank" rel="noopener">Báo Công lý</a> (thông tin ra mắt 7/2025). Hình ảnh phối cảnh chủ đầu tư, mang tính tham khảo.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Nhà phố The Rio Sun Ponte: 41 căn 6,5 tầng bên sông Hàn',
+			'desc'      => 'Nhà phố The Rio Sun Ponte cạnh cầu Rồng, Sơn Trà, Đà Nẵng: 41 căn 6,5 tầng, mặt tiền 7,5 m. So sánh biệt thự, cách khai thác kinh doanh và lưu ý khi chọn.',
+			'points'    => array(
+				'Nhà phố The Rio Sun Ponte: 41 căn 6,5 tầng, diện tích 135 – 245,8 m², mặt tiền khoảng 7,5 m',
+				'Biệt thự The Rio đơn lập, song lập 180 – 369,3 m², 3,5 tầng',
+				'Vị trí giữa cầu Rồng và cầu Trần Thị Lý, mặt đường Trần Hưng Đạo, nhìn sông Hàn',
+			),
+			'faq'       => array(
+				array( 'Nhà phố The Rio Sun Ponte có bao nhiêu căn?', 'Theo dữ liệu dự án, phân khu The Rio có 41 nhà phố 6,5 tầng và 16 biệt thự; số căn còn trống thay đổi theo đợt mở bán.' ),
+				array( 'Nhà phố The Rio Sun Ponte rộng bao nhiêu?', 'Diện tích nhà phố The Rio Sun Ponte khoảng 135 – 245,8 m², mặt tiền khoảng 7,5 m theo thông tin công bố.' ),
+				array( 'Nhà phố The Rio có kinh doanh được không?', 'Tầng trệt được định hướng làm showroom, cà phê, nhà hàng, văn phòng; các tầng trên để ở. Nên hỏi chủ đầu tư quy định ngành nghề cụ thể.' ),
+				array( 'Pháp lý The Rio thế nào?', 'Sản phẩm The Rio thuộc Sun Ponte Residence, hình thức sở hữu lâu dài.' ),
+			),
+		),
+		'sources'  => array(
+			'https://vietnambiz.vn/sun-group-ra-mat-phan-khu-thap-tang-cao-cap-the-rio-can-ke-cau-rong-da-nang-20257411933324.htm',
+			'https://congly.com.vn/the-rio-phan-khu-thap-tang-gioi-han-cua-sun-group-canh-cau-rong-da-nang/',
+		),
+	);
+	/* ---------------- Vị trí Hoiana Shores Golf Villas: kết nối, sân golf, tiện ích quần thể. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'vi-tri-hoiana-shores-golf-villas',
+		'title'    => 'Vị trí Hoiana Shores Golf Villas: bên sân golf 18 hố ven biển Nam Hội An, 15 – 20 phút tới phố cổ',
+		'excerpt'  => 'Vị trí Hoiana Shores Golf Villas trong quần thể Hoiana Resort & Golf khoảng 985 ha ở Nam Hội An: sát sân golf Hoiana Shores 18 hố, 15 – 20 phút tới phố cổ Hội An, 45 – 50 phút tới sân bay Đà Nẵng, tiện ích quần thể đã vận hành.',
+		'keyword'  => 'vị trí Hoiana Shores Golf Villas',
+		'keywords_extra' => array( 'biệt thự sân golf Hoiana', 'sân golf Hoiana Shores', 'Hoiana Resort & Golf', 'biệt thự sân golf Nam Hội An' ),
+		'project'  => 'hoiana-shores-golf-villas',
+		'schedule' => '2099-01-01 00:00', // dự kiến 2026-12-25 17:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Hoiana', 'Biệt thự Hội An', 'Hội An', 'Vị trí' ),
+		'image'    => 'plugin:img/hoiana/hoiana-shores-golf-villas-thong-tin.jpg',
+		'image_alt' => 'Vị trí Hoiana Shores Golf Villas: 88 biệt thự sân golf 3 – 5 phòng ngủ bên sân golf Hoiana Shores 18 hố',
+		'content'  => <<<HTML
+<p><strong>Vị trí Hoiana Shores Golf Villas</strong> là điểm khác biệt lớn nhất của dòng biệt thự này: 88 căn biệt thự sân golf nằm ngay bên sân golf Hoiana Shores 18 hố, trong quần thể Hoiana Resort &amp; Golf rộng khoảng 985 ha tại Duy Xuyên (Quảng Nam cũ, nay thuộc TP Đà Nẵng). Từ đây đi phố cổ Hội An khoảng 15 – 20 phút, ra sân bay quốc tế Đà Nẵng khoảng 45 – 50 phút.</p>
+<p>Bài này phân tích vị trí Hoiana Shores Golf Villas theo ba lớp: vị trí trong quần thể, kết nối ra bên ngoài và tiện ích đã vận hành xung quanh, để anh chị hình dung rõ căn biệt thự sẽ được sống và khai thác như thế nào.</p>
+<!--hh-featured-->
+<h2>Vị trí Hoiana Shores Golf Villas trong quần thể Hoiana</h2>
+<p>Hoiana Shores Golf Villas là một phân khu của <a href="/du-an/hoiana-resort-golf/">Hoiana Resort &amp; Golf</a>, khu nghỉ dưỡng tích hợp trải dọc bờ biển Nam Hội An. Khác với phân khu biệt thự biển, vị trí Hoiana Shores Golf Villas bám theo sân golf Hoiana Shores, nên tầm nhìn chính của các căn là thảm cỏ, đồi cát và mặt nước của sân.</p>
+<p>Theo thông tin dự án, phân khu có 88 biệt thự 3 – 5 phòng ngủ, diện tích đất khoảng 710 – 1.500 m², pháp lý sổ đỏ từng căn, sở hữu lâu dài. Chủ đầu tư là Hoiana (Công ty Phát triển Nam Hội An). Với diện tích đất lớn như vậy, mật độ xây dựng của phân khu thấp, mỗi căn có khoảng vườn rộng.</p>
+<table>
+<tr><th>Hạng mục</th><th>Thông tin</th></tr>
+<tr><td>Vị trí</td><td>Quần thể Hoiana, Duy Xuyên (Quảng Nam cũ), Đà Nẵng</td></tr>
+<tr><td>Quy mô quần thể</td><td>Khoảng 985 ha</td></tr>
+<tr><td>Số căn</td><td>88 biệt thự sân golf</td></tr>
+<tr><td>Phòng ngủ</td><td>3 – 5 phòng ngủ</td></tr>
+<tr><td>Diện tích đất</td><td>Khoảng 710 – 1.500 m²</td></tr>
+<tr><td>Pháp lý</td><td>Sổ đỏ từng căn, sở hữu lâu dài</td></tr>
+</table>
+<!--hh-img:img/hoiana/hoiana-quy-hoach-tong-the-nam-hoi-an.jpg|Vị trí Hoiana Shores Golf Villas trong quy hoạch tổng thể khu Nam Hội An: khu sân golf nằm sát dải bờ biển (ảnh quy hoạch tổng thể)-->
+
+<h2>Sân golf Hoiana Shores: lõi của vị trí</h2>
+<p>Giá trị vị trí Hoiana Shores Golf Villas gắn chặt với sân golf bên cạnh. Theo <a href="https://tuoitre.vn/hoiana-shores-duoc-chon-dang-cai-giai-golf-nghiep-du-nam-chau-a-thai-binh-duong-100261031082742624.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>, Hoiana Shores Golf Club đi vào hoạt động từ năm 2019, là sân 18 hố dài hơn 7.000 yard theo phong cách links, địa hình cồn cát ven biển, nhìn ra đại dương và Cù Lao Chàm, do kiến trúc sư Robert Trent Jones Jr. thiết kế.</p>
+<p>Sân từng được Golf Digest vinh danh "Sân golf tốt nhất Việt Nam" năm 2022, có tên trong danh sách 100 sân golf hàng đầu châu Á của Golf Travel năm 2026. Ngày 29/10/2026, sân được chọn đăng cai Giải vô địch golf nghiệp dư nam châu Á – Thái Bình Dương (AAC) lần thứ 18, diễn ra từ 28 đến 31/10/2027, lần đầu tổ chức tại Việt Nam.</p>
+<p>Clubhouse của sân rộng khoảng 6.000 m², kèm nhà hàng Shores Café. Với chủ biệt thự, điều này có nghĩa là sân golf chuẩn thi đấu quốc tế nằm ngay trước cửa, không phải lái xe đi xa mỗi lần ra sân.</p>
+
+<h2>Kết nối từ vị trí Hoiana Shores Golf Villas</h2>
+<p>Ra khỏi quần thể, vị trí Hoiana Shores Golf Villas kết nối với các điểm chính trong vùng theo thời gian di chuyển tham khảo như sau:</p>
+<table>
+<tr><th>Điểm đến</th><th>Thời gian tham khảo</th></tr>
+<tr><td>Phố cổ Hội An</td><td>Khoảng 15 – 20 phút</td></tr>
+<tr><td>Thánh địa Mỹ Sơn (di sản UNESCO)</td><td>Khoảng 45 phút</td></tr>
+<tr><td>Sân bay quốc tế Đà Nẵng</td><td>Khoảng 45 – 50 phút</td></tr>
+</table>
+<p>Khoảng 15 – 20 phút tới phố cổ là đủ gần để khách nghỉ tại biệt thự đi ăn tối, dạo đèn lồng rồi về trong ngày. Quãng 45 – 50 phút ra sân bay quốc tế Đà Nẵng giúp khách quốc tế, nhất là golfer, đi chuyến bay thẳng rồi về thẳng biệt thự.</p>
+<!--hh-img:img/hoiana/hoiana-ket-noi-hang-khong.jpg|Kết nối hàng không từ vị trí Hoiana Shores Golf Villas qua sân bay quốc tế Đà Nẵng tới các thành phố châu Á (bản đồ minh họa)-->
+<p>Tuyến đường ven biển Đà Nẵng – Hội An cũng đang được tính chuyện mở rộng, chi tiết trong bài <a href="/mo-rong-duong-ven-bien-da-nang-hoi-an/">mở rộng đường ven biển Đà Nẵng – Hội An</a>. Khi tuyến này hoàn thành, kết nối từ vị trí Hoiana Shores Golf Villas lên trung tâm Đà Nẵng sẽ thuận hơn.</p>
+
+<h2>Tiện ích quanh vị trí Hoiana Shores Golf Villas</h2>
+<p>Ưu điểm lớn của vị trí Hoiana Shores Golf Villas là tiện ích quần thể đã hoạt động, không phải chờ hình thành. Theo Tuổi Trẻ, tổ hợp Hoiana có bốn khách sạn, hơn 25 nhà hàng và quầy bar, khu vui chơi trẻ em cùng nhiều hoạt động ngoài trời. Trong quần thể có các khách sạn Hoiana Hotel &amp; Suites, New World Hoiana, Rosewood Hội An.</p>
+<ul>
+<li>Sân golf Hoiana Shores 18 hố, clubhouse 6.000 m², nhà hàng Shores Café.</li>
+<li>Bãi biển, hồ bơi, beach club của quần thể.</li>
+<li>Nhà hàng, trung tâm mua sắm, tiện ích thể thao và giải trí.</li>
+<li>Trung tâm giải trí (KTV, bowling, bi-a, golf giả lập, khu trẻ em) mở từ 02/2026.</li>
+</ul>
+<p>Cạnh phân khu sân golf là phân khu <a href="/du-an/hoiana-beach-villas/">Hoiana Beach Villas</a> với 198 biệt thự biển; anh chị muốn so sánh hai dòng có thể đọc thêm bài <a href="/hoiana-beach-villas-biet-thu-bien-7-dong/">Hoiana Beach Villas: 7 dòng biệt thự biển</a>.</p>
+
+<h2>Vị trí Hoiana Shores Golf Villas hợp với ai?</h2>
+<p>Hiệp thấy vị trí Hoiana Shores Golf Villas hợp nhất với ba nhóm khách:</p>
+<ul>
+<li><strong>Người chơi golf thường xuyên:</strong> sân 18 hố chuẩn thi đấu nằm sát nhà, có thể chơi nhiều vòng mỗi chuyến nghỉ.</li>
+<li><strong>Gia đình nhiều thế hệ:</strong> căn 4 – 5 phòng ngủ trên đất rộng, đủ chỗ cho ông bà, con cháu nghỉ cùng nhau.</li>
+<li><strong>Người mua để cho thuê nghỉ dưỡng:</strong> nhắm nhóm khách golf và khách gia đình ở dài ngày, nhất là dịp có giải đấu như AAC 2027.</li>
+</ul>
+<p>Ngược lại, nếu anh chị cần ở thường xuyên và đi làm hằng ngày ở trung tâm Đà Nẵng thì quãng 45 – 50 phút là điểm phải cân nhắc. Khi đó có thể tham khảo thêm các dự án khác trên trang <a href="/biet-thu-hoi-an/">biệt thự Hội An</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Câu khách hỏi Hiệp nhiều nhất về dòng này là "biệt thự sân golf xa biển có thiệt không". Với vị trí Hoiana Shores Golf Villas, thứ người mua trả tiền là tầm nhìn sân golf links ven biển đã có thứ hạng châu Á, cộng với hệ tiện ích quần thể đang chạy thật. Biển vẫn nằm trong quần thể, chỉ là căn không trực diện bờ.</p>
+<p>Trước khi chọn căn, anh chị nên hỏi rõ ba điều: căn nhìn ra hố golf nào và có bị che tầm nhìn sau này không; phí quản lý, bảo trì vườn rộng 710 – 1.500 m² mỗi năm; phương án vận hành cho thuê nếu không tự ở quanh năm. Giá bán chỉ mang tính tham khảo theo từng đợt mở bán, xem thêm trên trang <a href="/du-an/hoiana-shores-golf-villas/">Hoiana Shores Golf Villas</a>.</p>
+<p>Anh chị cần bản đồ vị trí Hoiana Shores Golf Villas, mặt bằng và chính sách mới nhất, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: <a href="https://tuoitre.vn/hoiana-shores-duoc-chon-dang-cai-giai-golf-nghiep-du-nam-chau-a-thai-binh-duong-100261031082742624.htm" target="_blank" rel="noopener">Tuổi Trẻ (31/10/2026)</a>; thông tin dự án Hoiana Shores Golf Villas, tài liệu chủ đầu tư. Thời gian di chuyển mang tính tham khảo.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vị trí Hoiana Shores Golf Villas: sân golf 18 hố, 20 phút',
+			'desc'      => 'Vị trí Hoiana Shores Golf Villas ở Nam Hội An, Đà Nẵng: sát sân golf 18 hố top châu Á, 15 – 20 phút tới phố cổ. Xem kết nối, tiện ích trước khi mua.',
+			'points'    => array(
+				'Vị trí Hoiana Shores Golf Villas: 88 biệt thự bên sân golf Hoiana Shores 18 hố, trong quần thể khoảng 985 ha',
+				'Khoảng 15 – 20 phút tới phố cổ Hội An, 45 – 50 phút tới sân bay quốc tế Đà Nẵng',
+				'Sân golf đăng cai giải nghiệp dư châu Á – Thái Bình Dương AAC 28 – 31/10/2027',
+			),
+			'faq'       => array(
+				array( 'Vị trí Hoiana Shores Golf Villas ở đâu?', 'Trong quần thể Hoiana Resort & Golf, Duy Xuyên (Quảng Nam cũ), nay thuộc TP Đà Nẵng, ngay bên sân golf Hoiana Shores.' ),
+				array( 'Từ Hoiana Shores Golf Villas đi phố cổ Hội An bao lâu?', 'Khoảng 15 – 20 phút; ra sân bay quốc tế Đà Nẵng khoảng 45 – 50 phút; tới Thánh địa Mỹ Sơn khoảng 45 phút.' ),
+				array( 'Sân golf cạnh Hoiana Shores Golf Villas có gì đặc biệt?', 'Sân links 18 hố dài hơn 7.000 yard do Robert Trent Jones Jr. thiết kế, sẽ đăng cai giải AAC lần thứ 18 vào tháng 10/2027.' ),
+				array( 'Hoiana Shores Golf Villas có bao nhiêu căn?', '88 biệt thự 3 – 5 phòng ngủ, đất khoảng 710 – 1.500 m², sổ đỏ từng căn.' ),
+			),
+		),
+		'sources'  => array( 'https://tuoitre.vn/hoiana-shores-duoc-chon-dang-cai-giai-golf-nghiep-du-nam-chau-a-thai-binh-duong-100261031082742624.htm' ),
 	);
 	return $posts;
 }

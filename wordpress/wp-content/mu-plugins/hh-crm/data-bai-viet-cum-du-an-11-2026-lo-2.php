@@ -461,7 +461,7 @@ HTML
 		'keyword'  => 'căn hộ dưới 3 tỷ',
 		'keywords_extra' => array( 'căn hộ Đà Nẵng giá rẻ', 'căn hộ Đà Nẵng 2 tỷ', 'mua căn hộ Đà Nẵng dưới 3 tỷ' ),
 		'schedule' => '2026-11-17 09:00',
-		'rev'      => 2,
+		'rev'      => 3, // 23/12/2026: thêm link về bài mới.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Căn hộ Đà Nẵng', 'Giá căn hộ Đà Nẵng' ),
 		'image'    => 'plugin:img/fours-tower/fours-tower-phoi-canh-4-thap.jpg',
@@ -527,6 +527,7 @@ HTML
 <p>Giá trong bài là giá tham khảo tại thời điểm cập nhật; giỏ hàng giá thấp thay đổi nhanh theo từng đợt mở bán.</p>
 <p>Muốn so sánh hai dự án studio 50 năm: <a href="/sun-saphia-hay-symphony-5-mua-studio-cho-thue/">Sun Saphia hay Symphony 5</a>.</p>
 {$cta('các dự án dưới 3 tỷ')}
+<p>Xem thêm <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a> để biết công viên, hồ bơi và vườn thượng uyển của tòa này.</p>
 HTML
 		,
 		'seo'      => array(

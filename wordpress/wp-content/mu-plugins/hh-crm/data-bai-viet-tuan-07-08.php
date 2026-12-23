@@ -762,6 +762,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'danang-landmark-can-ho-canh-cau-rong',
+		'rev'      => '2312-lk', // 23/12/2026: thêm link về bài mới.
 		'title'    => 'Danang Landmark: căn hộ cạnh cầu Rồng, giá và pháp lý 2026',
 		'excerpt'  => 'Danang Landmark là tháp đôi Dragon – Phoenix với 454 căn cạnh công viên APEC, cầu Rồng; đủ điều kiện kinh doanh từ 3/2026, giá khoảng 94 – 130 triệu/m².',
 		'keyword'  => 'Danang Landmark cạnh cầu Rồng',
@@ -826,6 +827,7 @@ HTML
 <p>Điểm cần cân nhắc: đơn giá thuộc nhóm cao của thị trường, và dự án còn trong giai đoạn xây dựng. Nếu muốn so sánh với căn hộ bờ Đông sông Hàn, xem bài <a href="/so-sanh-can-ho-ven-song-han/">so sánh căn hộ ven sông Hàn</a>.</p>
 
 <p>Xem thêm trang dự án <a href="/du-an/danang-landmark/">Danang Landmark</a>, nhóm <a href="/san-pham/duplex/">căn duplex Đà Nẵng</a> và các dự án <a href="/khu-vuc/hai-chau/">khu Hải Châu</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận bảng giá Danang Landmark cạnh cầu Rồng, danh sách căn view sông Hàn và chính sách thanh toán mới nhất.</p>
+<p>Một lựa chọn khác ven sông Hàn là M Riverside, xem bài <a href="/chon-can-ho-m-riverside-da-nang/">chọn căn hộ M Riverside Đà Nẵng</a> để so sánh studio, 1PN và 2PN.</p>
 HTML
 		,
 		'seo'      => array(
@@ -856,6 +858,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'm-riverside-da-nang-gia-chinh-sach',
+		'rev'      => '2312-lk', // 23/12/2026: thêm link về bài mới.
 		'title'    => 'M Riverside Đà Nẵng: giá bán và chính sách bán hàng 2026',
 		'excerpt'  => 'M Riverside Đà Nẵng có 312 căn ven sông Hàn tại số 6 đường 2/9, giá khoảng 104 – 136 triệu/m², từ khoảng 3,5 tỷ, chiết khấu tới khoảng 26%.',
 		'keyword'  => 'chính sách M Riverside Đà Nẵng',
@@ -917,6 +920,7 @@ HTML
 <p>Người mua để ở lâu dài cho gia đình nên cân nhắc diện tích căn khá nhỏ và tính chất căn hộ dịch vụ. Nếu ưu tiên căn hộ chung cư sở hữu lâu dài cùng khu, có thể xem <a href="/danang-landmark-can-ho-canh-cau-rong/">Danang Landmark cạnh cầu Rồng</a> hoặc <a href="/masteri-da-nang-gia-tien-do-ban-giao/">Masteri Đà Nẵng</a>.</p>
 
 <p>Xem trang dự án <a href="/du-an/m-riverside-da-nang/">M Riverside Đà Nẵng</a> và danh sách <a href="/loai-du-an/cao-tang/">căn hộ Đà Nẵng</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận chính sách M Riverside Đà Nẵng mới nhất, bảng giá sau chiết khấu, căn đẹp theo view và tính toán phương án thanh toán phù hợp.</p>
+<p>Phân vân giữa các loại căn, anh chị xem bài <a href="/chon-can-ho-m-riverside-da-nang/">chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN</a> theo nhu cầu ở và cho thuê.</p>
 HTML
 		,
 		'seo'      => array(
