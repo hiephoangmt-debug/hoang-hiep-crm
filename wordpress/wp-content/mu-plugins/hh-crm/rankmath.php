@@ -109,6 +109,11 @@ function hh_rm_project_overrides() {
 			'kw'    => 'Spana Tower,Spana Tower Hòa Xuân,Spana Tower Đà Nẵng,Sun Spana Tower',
 			'title' => 'Spana Tower Hòa Xuân Đà Nẵng: Bảng giá, chính sách %s',
 		),
+		// 24/12/2026: trang con penthouse – tách từ khoá khỏi bài /penthouse-spana-tower/ (anh Hiệp duyệt "đăng").
+		'penthouse-spana-tower' => array(
+			'kw'    => 'penthouse duplex Spana Tower,Spana Tower tầng 22,layout penthouse Spana',
+			'title' => 'Penthouse duplex Spana Tower: 52 căn trần 7 m tầng 22',
+		),
 		's-light-tower' => array(
 			'kw'    => 'S-Light Tower Đà Nẵng,S-Light Tower,S Light Tower Đà Nẵng,giá S-Light Tower',
 			'title' => 'S-Light Tower Đà Nẵng: Bảng giá, chính sách %s',
