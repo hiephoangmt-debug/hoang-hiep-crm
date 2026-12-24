@@ -456,6 +456,24 @@ footer nav a{color:#ffb067}
 .mb-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:22px}
 .mb-tabs button{border:1px solid var(--line);background:#fff;color:var(--green-800);border-radius:999px;padding:9px 15px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .mb-tabs button.on{background:var(--green-800);border-color:var(--green-800);color:#fff}
+.mb-map{position:relative}.mb-hs{position:absolute;inset:0}.mb-hs[hidden]{display:none}
+.mb-hs button{position:absolute;border:2px solid transparent;background:rgba(255,255,255,0);border-radius:4px;cursor:pointer;padding:0;transition:background .15s,border-color .15s}
+.mb-hs button:hover,.mb-hs button:focus-visible{background:rgba(244,122,31,.28);border-color:#f47a1f;outline:0}
+.mb-hs button.on{background:rgba(244,122,31,.45);border-color:#d4550a;box-shadow:0 0 0 3px rgba(255,255,255,.8)}
+.mb-hs.pulse button{animation:hsPulse 1.6s ease-in-out 2}
+@keyframes hsPulse{50%{background:rgba(244,122,31,.22);border-color:#f47a1f}}
+.pk{display:grid;grid-template-columns:240px 1fr;gap:20px;margin-top:16px;background:#fff;border:2px solid #f47a1f;border-radius:20px;padding:18px;box-shadow:var(--shadow);scroll-margin-top:90px}
+.pk[hidden]{display:none}.pk-l img{width:100%;height:300px;object-fit:contain;background:#f6f8fc;border-radius:12px}
+.pk-tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4550a;font-weight:800;margin:0}
+.pk-code{font-size:30px;font-weight:800;color:var(--green-900);margin:2px 0 4px;font-variant-numeric:tabular-nums}
+.pk-meta{margin:0 0 6px;color:var(--ink)}.pk-gift{margin:0 0 10px;font-size:14px;color:#b4450a;background:#fff3e8;border-radius:8px;padding:6px 10px;display:inline-block}
+.pk-flab{margin:4px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}
+.pk-floors{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.pk-floors button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.pk-floors button.on{background:var(--green-800);border-color:var(--green-800);color:#fff}
+.pk-form{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pk-form input{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px}.pk-form button{grid-column:1/-1}
+.pk-ct{display:flex;gap:8px;margin-top:8px}.pk-ct .btn{flex:1;text-align:center;padding:11px 10px;font-size:14px}.pk-zalo{background:#0068ff;color:#fff}.pk-call{background:var(--green-800);color:#fff}
+.pk-note{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+@media(max-width:760px){.mb-map{overflow-x:auto;-webkit-overflow-scrolling:touch}.mb-map>img,.mb-map{min-width:0}.pk{grid-template-columns:1fr;padding:14px}.pk-l img{height:200px}.pk-form{grid-template-columns:1fr}.pk-code{font-size:26px}}
 .mb-view{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}
 .mb-view img{width:100%;border-radius:12px;cursor:zoom-in;background:#fff}
 .mb-view figcaption{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;padding:12px 6px 2px;font-size:14px;color:var(--muted)}
@@ -490,6 +508,9 @@ footer nav a{color:#ffb067}
 .w2{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow)}
 .w2-head h3{font-family:var(--serif);color:var(--green-900);font-size:clamp(1.25rem,2.6vw,1.6rem);margin:6px 0 18px;line-height:1.3}
 .w2-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.w2-iframe{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:6/5;background:#e9eef5}.w2-iframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.w2-photo{margin:18px 0 0}.w2-photo img{width:100%;height:auto;aspect-ratio:760/220;object-fit:cover;border-radius:14px;display:block}.w2-photo figcaption{font-size:.85rem;color:var(--muted);margin-top:8px;text-align:center}
+@media(max-width:760px){.w2-photo img{aspect-ratio:16/9}}
 .w2-map{margin:0}.w2-map svg{width:100%;height:auto;display:block;border-radius:14px}
 .w2-map figcaption{font-size:.82rem;color:var(--muted);margin-top:8px;text-align:center}
 .w2-map figcaption a{color:var(--gold-dark);font-weight:600}
@@ -514,6 +535,8 @@ footer nav a{color:#ffb067}
 .lk-tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--amber,#f47a1f);color:#fff;padding:6px 12px;border-radius:999px;font-weight:700}
 .lk-sub{opacity:.85;max-width:720px}.lk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
 .lk-img{width:100%;height:150px;object-fit:contain;background:#f6f8fc;border-radius:10px;margin-bottom:4px}
+.lk-gift{font-size:13.5px;color:#b4450a;background:#fff3e8;border-radius:8px;padding:5px 8px;margin:2px 0}.lk-gift b{color:#b4450a}
+.lk-dl{margin-top:16px;text-align:center;font-weight:600;color:var(--green-900)}.lk-dl .gcd{color:#d4550a;font-variant-numeric:tabular-nums}
 .lk-card{background:#fff;border:1px solid #e3e8f2;border-radius:16px;padding:18px 16px;box-shadow:0 10px 26px -16px rgba(11,26,58,.35);display:flex;flex-direction:column;gap:6px}
 .lk-type{font-weight:800;font-size:18px;color:var(--green-900,#0b1a3a);margin:0}.lk-list{margin:0;font-size:14px;opacity:.8}
 .lk-after{margin:4px 0 8px;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.lk-lab{flex-basis:100%;font-weight:600;opacity:.8}.lk-blur{font:700 24px/1 var(--serif,serif);color:var(--amber,#f47a1f);filter:blur(5px);user-select:none}.lk-ico{font-size:18px}
@@ -567,7 +590,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 </head>
 <body data-subject="Lead ADS Tòa F2 FourS Tower">
 
-<div class="topbar offer">⏳ Căn giữ chính sách cũ – chiết khấu tới 19%, số lượng có hạn <a href="#dang-ky">Giữ suất ngay</a></div>
+<div class="topbar offer">🎁 Quà nội thất Nhà Xinh tới <b>100 triệu</b> – đến hết 31/12<span class="gcd-wrap"> · còn <span class="tcd gcd"></span></span> <a href="#gia-an">Giữ quà ngay</a></div>
 
 <nav class="nav" aria-label="Các trang dự án">
   <div class="container">
@@ -594,7 +617,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
       <div class="hero-nums">
         <div><b>25%</b><span>vốn tự có đến khi nhận nhà</span></div>
         <div><b>0%</b><span>lãi suất 24 tháng khi vay 70%</span></div>
-        <div><b>19%</b><span>chiết khấu căn giữ chính sách cũ · số lượng có hạn</span></div>
+        <div><b>100tr</b><span>quà nội thất Nhà Xinh · đến hết 31/12</span></div>
       </div>
       <ul class="trust">
         <li>Sun Group phát triển</li>
@@ -606,7 +629,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
       <a href="#gia-an" class="hero-peek">🔒 Xem giá sau chiết khấu căn F2 còn trống ↓</a>
     </div>
     <form class="form-card lead-form" id="hero-form" aria-labelledby="hero-form-title">
-      <div class="flag offer">⏳ Căn giữ chính sách cũ – chiết khấu tới 19%, số lượng có hạn</div>
+      <div class="flag offer">🎁 Quà nội thất Nhà Xinh tới 100 triệu – đến hết 31/12/2026</div>
       <h2 id="hero-form-title">Nhận bảng tính vốn &amp; giỏ hàng căn đẹp</h2>
       <p>Gửi qua Zalo trong 15 phút – không cần gặp mặt</p>
       <ul class="get">
@@ -629,9 +652,11 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 <!-- GIÁ ẨN: móc tò mò -->
 <section class="lock-sec" id="gia-an"><div class="container">
   <span class="lk-tag">Căn còn trống · cập nhật theo ngày</span>
-  <h2>Căn F2 còn trống đang có giá bao nhiêu <em>sau chiết khấu</em>?</h2>
-  <p class="lk-sub">Giá niêm yết là công khai. Giá sau chiết khấu khác nhau theo từng căn, tầng và view – bấm vào loại căn, em gửi đúng giá của căn còn trống qua Zalo.</p>
-  <div class="lk-grid"><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-studio-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn Studio Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">Studio</p><p class="lk-list">Giá niêm yết từ 1,98 tỷ</p><p class="lk-after"><span class="lk-lab">Sau chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn Studio" data-title="Giá sau chiết khấu căn Studio còn trống" data-sub="Để lại số Zalo, em gửi giá sau chiết khấu, tầng và view của các căn Studio còn trống – trong 15 phút (giờ hành chính)." data-btn="Mở giá căn Studio →">Mở giá căn này →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 1 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">1 phòng ngủ</p><p class="lk-list">Giá niêm yết từ 2,22 tỷ</p><p class="lk-after"><span class="lk-lab">Sau chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 1PN" data-title="Giá sau chiết khấu căn 1 phòng ngủ còn trống" data-sub="Để lại số Zalo, em gửi giá sau chiết khấu, tầng và view của các căn 1 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Mở giá căn 1 phòng ngủ →">Mở giá căn này →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 2 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">2 phòng ngủ</p><p class="lk-list">Giá niêm yết khoảng 2,9 tỷ</p><p class="lk-after"><span class="lk-lab">Sau chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 2PN" data-title="Giá sau chiết khấu căn 2 phòng ngủ còn trống" data-sub="Để lại số Zalo, em gửi giá sau chiết khấu, tầng và view của các căn 2 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Mở giá căn 2 phòng ngủ →">Mở giá căn này →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-3pn-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 3 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">3 phòng ngủ</p><p class="lk-list">Giá niêm yết khoảng 5,91 tỷ</p><p class="lk-after"><span class="lk-lab">Sau chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 3PN" data-title="Giá sau chiết khấu căn 3 phòng ngủ còn trống" data-sub="Để lại số Zalo, em gửi giá sau chiết khấu, tầng và view của các căn 3 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Mở giá căn 3 phòng ngủ →">Mở giá căn này →</button></div></div>
+  <h2>Căn F2 còn trống có giá bao nhiêu <em>sau quà Nhà Xinh</em>?</h2>
+  <p class="lk-sub">Giá niêm yết <b>đã gồm VAT và 2% kinh phí bảo trì</b>, chưa trừ quà nội thất Nhà Xinh và các chiết khấu. Bấm vào loại căn – em gửi <b>nhanh bảng tính</b> giá đúng căn còn trống qua Zalo.</p>
+  <div class="lk-grid"><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-studio-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn Studio Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">Studio</p><p class="lk-list">Giá niêm yết từ 1,98 tỷ</p><p class="lk-gift">🎁 Quà Nhà Xinh <b>35 triệu</b> trừ thẳng vào giá</p><p class="lk-after"><span class="lk-lab">Sau quà &amp; chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn Studio" data-title="Bảng tính giá căn Studio sau quà Nhà Xinh" data-sub="Để lại số Zalo, em gửi bảng tính giá sau quà Nhà Xinh 35 triệu và chiết khấu, tầng và view của các căn Studio còn trống – trong 15 phút (giờ hành chính)." data-btn="Nhận bảng tính căn Studio →">⚡ Nhận nhanh bảng tính →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 1 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">1 phòng ngủ</p><p class="lk-list">Giá niêm yết từ 2,22 tỷ</p><p class="lk-gift">🎁 Quà Nhà Xinh <b>50 triệu</b> trừ thẳng vào giá</p><p class="lk-after"><span class="lk-lab">Sau quà &amp; chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 1PN" data-title="Bảng tính giá căn 1 phòng ngủ sau quà Nhà Xinh" data-sub="Để lại số Zalo, em gửi bảng tính giá sau quà Nhà Xinh 50 triệu và chiết khấu, tầng và view của các căn 1 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Nhận bảng tính căn 1 phòng ngủ →">⚡ Nhận nhanh bảng tính →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 2 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">2 phòng ngủ</p><p class="lk-list">Giá niêm yết khoảng 2,9 tỷ</p><p class="lk-gift">🎁 Quà Nhà Xinh <b>75 triệu</b> trừ thẳng vào giá</p><p class="lk-after"><span class="lk-lab">Sau quà &amp; chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 2PN" data-title="Bảng tính giá căn 2 phòng ngủ sau quà Nhà Xinh" data-sub="Để lại số Zalo, em gửi bảng tính giá sau quà Nhà Xinh 75 triệu và chiết khấu, tầng và view của các căn 2 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Nhận bảng tính căn 2 phòng ngủ →">⚡ Nhận nhanh bảng tính →</button></div><div class="lk-card"><img class="lk-img" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-3pn-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn 3 phòng ngủ Tòa F2 FourS Tower" loading="lazy" decoding="async"><p class="lk-type">3 phòng ngủ</p><p class="lk-list">Giá niêm yết từ 5,91 tỷ</p><p class="lk-gift">🎁 Quà Nhà Xinh <b>100 triệu</b> trừ thẳng vào giá</p><p class="lk-after"><span class="lk-lab">Sau quà &amp; chiết khấu</span><span class="lk-blur">▒,▒▒ tỷ</span><span class="lk-ico">🔒</span></p><button type="button" class="btn btn-gold lk-btn" data-pop data-interest="ADS – mở giá ẩn 3PN" data-title="Bảng tính giá căn 3 phòng ngủ sau quà Nhà Xinh" data-sub="Để lại số Zalo, em gửi bảng tính giá sau quà Nhà Xinh 100 triệu và chiết khấu, tầng và view của các căn 3 phòng ngủ còn trống – trong 15 phút (giờ hành chính)." data-btn="Nhận bảng tính căn 3 phòng ngủ →">⚡ Nhận nhanh bảng tính →</button></div></div>
+
+  <p class="lk-dl">⏳ Quà nội thất Nhà Xinh áp dụng <b>đến hết 31/12/2026</b><span class="gcd-wrap"> – còn <b class="gcd"></b></span></p>
 </div></section>
 
 <!-- TRẮC NGHIỆM 3 CÂU -->
@@ -748,13 +773,32 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
     <div class="center rv">
       <span class="eyebrow">Mặt bằng chi tiết Tòa F2</span>
       <h2 class="title">Xem từng tầng, <em>từng loại căn</em></h2>
-      <p class="lead">Bấm vào ảnh để phóng to – xem mã căn, diện tích tim tường và thông thủy của từng căn.</p>
+      <p class="lead"><b>Chạm vào từng căn trên mặt bằng tầng 8–19</b> để xem mã căn, diện tích và nhận bảng giá đúng căn đó.</p>
     </div>
     <div class="mb-tabs rv" id="mbFloors" role="tablist" aria-label="Chọn tầng"><button type="button" data-k="tang-1">Tầng 1</button><button type="button" data-k="tang-2">Tầng 2</button><button type="button" data-k="tang-3">Tầng 3</button><button type="button" data-k="tang-3a">Tầng 3A</button><button type="button" data-k="tang-5">Tầng 5</button><button type="button" data-k="tang-6">Tầng 6</button><button type="button" data-k="tang-7">Tầng 7</button><button type="button" data-k="tang-8-19" class="on">Tầng 8–19</button></div>
     <figure class="mb-view rv">
-      <img id="mbFloorImg" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower-1000.jpg" data-full="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower.jpg" width="1000" height="707" alt="Mặt bằng tầng 8–19 Tòa F2 FourS Tower" loading="lazy" decoding="async">
+      <div class="mb-map" id="mbMap"><img id="mbFloorImg" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower-1000.jpg" data-full="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower.jpg" width="1000" height="707" alt="Mặt bằng tầng 8–19 Tòa F2 FourS Tower" loading="lazy" decoding="async"><div class="mb-hs" id="mbHs"></div></div>
       <figcaption><span id="mbFloorCap"><b>Tầng điển hình 8–19:</b> 32 căn/tầng gồm Studio, 1PN, 1PN+, 2PN và 3PN góc.</span><a href="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower.jpg" id="mbFloorFull" target="_blank" rel="noopener">Mở ảnh gốc ↗</a></figcaption>
     </figure>
+    <div class="pk" id="mbPick" hidden>
+      <div class="pk-l"><img id="pkImg" src="" width="900" height="1273" alt="" loading="lazy" decoding="async"></div>
+      <div class="pk-r">
+        <p class="pk-tag">Căn đang chọn</p>
+        <p class="pk-code" id="pkCode">F2-xx-24</p>
+        <p class="pk-meta" id="pkMeta"></p>
+        <p class="pk-gift" id="pkGift"></p>
+        <p class="pk-flab">Tầng mong muốn</p>
+        <div class="pk-floors" id="pkFloors"><button type="button" data-f="8–11">Tầng 8–11</button><button type="button" data-f="12–15">Tầng 12–15</button><button type="button" data-f="16–19" class="on">Tầng 16–19</button></div>
+        <form class="lead-form pk-form" id="pkForm">
+          <input name="phone" type="tel" placeholder="Số điện thoại / Zalo *" autocomplete="tel" required pattern="[0-9 +.]{9,14}" inputmode="tel" aria-label="Số điện thoại / Zalo">
+          <input name="name" placeholder="Tên anh/chị (không bắt buộc)" autocomplete="name" aria-label="Tên">
+          <input type="hidden" name="toa" value="F2"><input type="hidden" name="interest" id="pkInterest" value="ADS – chọn căn trên mặt bằng"><input type="hidden" name="need" id="pkNeed" value="">
+          <button class="btn btn-gold" type="submit" id="pkBtn">Nhận bảng giá căn này →</button>
+        </form>
+        <div class="pk-ct"><a href="https://zalo.me/0904567009" target="_blank" rel="noopener" class="btn pk-zalo">💬 Zalo 0904 567 009</a><a href="tel:0904567009" class="btn pk-call">📞 Gọi ngay</a></div>
+        <p class="pk-note">Nhắn Zalo kèm mã căn để được báo giá nhanh. Diện tích theo mặt bằng chủ đầu tư phát hành, mang tính tham khảo.</p>
+      </div>
+    </div>
     <div class="mb-units">
       <div class="mb-ulist rv" id="mbUnits" role="group" aria-label="Chọn loại căn"><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-studio-fours-tower.jpg" data-d="Căn Studio: không gian mở, logia riêng, phù hợp người trẻ hoặc cho thuê." class="on"><b>Studio</b><small>TT ~30–34 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-fours-tower.jpg" data-d="Căn 1 phòng ngủ: phòng ngủ tách biệt, phòng khách và bếp riêng."><b>1 phòng ngủ</b><small>TT ~42 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-plus-fours-tower.jpg" data-d="Căn 1PN+: thêm phòng đa năng làm phòng làm việc hoặc phòng ngủ nhỏ."><b>1PN+</b><small>TT ~47–61 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-1wc-fours-tower.jpg" data-d="Căn 1PN+ dạng 2 phòng ngủ nhỏ, 1 vệ sinh (~53 m²): tối ưu chi phí cho gia đình trẻ."><b>1PN+ (2 PN nhỏ)</b><small>TT ~53 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-fours-tower.jpg" data-d="Căn góc 2 phòng ngủ 2 vệ sinh: kính cong góc, nhiều mặt thoáng, logia rộng."><b>2PN 2WC góc</b><small>TT ~59–64 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-goc-fours-tower.jpg" data-d="Căn 2 phòng ngủ 2 vệ sinh: hai phòng ngủ đều có cửa sổ, khu bếp – ăn liền phòng khách."><b>2PN 2WC</b><small>TT ~59–64 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-3pn-fours-tower.jpg" data-d="Căn góc 3 phòng ngủ: rộng ~86 m² thông thủy, phù hợp gia đình đa thế hệ."><b>3 phòng ngủ</b><small>TT ~85–87 m²</small></button></div>
       <figure class="mb-view rv">
@@ -802,6 +846,31 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
   addEventListener('keydown', function (e) { if (e.key === 'Escape' && !z.hidden) close(); });
 })();
 </script>
+<script>
+/* Chọn căn trên mặt bằng tầng 8–19 */
+(function(){
+var U=[["24", 22.0, 24.34, 7.67, 14.34, 94.9, 86.3, "3pn"], ["25", 29.67, 24.34, 4.8, 9.15, 33.9, 30.1, "studio"], ["26", 34.47, 24.34, 6.07, 13.87, 65.4, 58.7, "2pn-2wc-goc"], ["27", 32.8, 38.21, 7.73, 6.13, 36.8, 32.6, "1pn"], ["28", 32.8, 44.34, 7.73, 8.21, 46.5, 41.8, "1pn-plus"], ["29", 40.53, 45.09, 5.6, 14.91, 61.6, 55.8, "2pn-2wc"], ["30", 46.13, 45.09, 5.8, 14.91, 67.0, 60.8, "2pn-2wc"], ["31", 51.93, 45.09, 5.8, 14.91, 67.0, 60.8, "2pn-2wc"], ["32", 57.73, 45.09, 5.6, 14.91, 61.6, 55.8, "2pn-2wc"], ["02", 63.33, 38.21, 7.53, 6.13, 36.8, 32.6, "1pn"], ["01", 63.33, 44.34, 7.53, 8.21, 46.5, 41.8, "1pn-plus"], ["03", 63.33, 24.34, 6.0, 13.87, 65.4, 58.7, "2pn-2wc-goc"], ["3A", 69.33, 24.34, 4.67, 9.15, 33.9, 30.1, "studio"], ["05", 74.0, 24.34, 7.87, 14.34, 94.9, 86.3, "3pn"], ["23", 22.0, 39.43, 9.2, 8.21, 58.4, 53.0, "2pn-1wc"], ["22", 22.0, 47.64, 9.2, 8.02, 58.4, 53.0, "2pn-1wc"], ["21", 22.0, 55.66, 9.2, 7.74, 58.4, 53.0, "2pn-1wc"], ["20", 22.0, 63.4, 9.2, 5.19, 38.2, 33.2, "1pn"], ["19", 22.0, 68.58, 7.67, 11.6, 70.5, 63.4, "2pn-2wc-goc"], ["18", 29.67, 68.58, 4.8, 11.6, 33.9, 30.1, "studio"], ["17", 34.47, 68.58, 5.93, 11.6, 52.3, 47.5, "2pn-1wc"], ["16", 40.4, 62.45, 5.73, 15.09, 67.0, 61.0, "2pn-2wc"], ["15", 46.13, 62.45, 5.8, 15.09, 67.0, 61.0, "2pn-2wc"], ["12B", 51.93, 62.45, 5.8, 15.09, 67.0, 61.0, "2pn-2wc"], ["12A", 57.73, 62.45, 5.6, 15.09, 67.0, 61.0, "2pn-2wc"], ["12", 63.33, 68.58, 6.0, 11.6, 55.3, 50.2, "2pn-1wc"], ["11", 69.33, 68.58, 4.67, 11.6, 33.9, 30.1, "studio"], ["10", 74.0, 68.58, 7.87, 11.6, 70.5, 63.2, "2pn-2wc-goc"], ["09", 72.53, 63.4, 9.33, 5.19, 38.2, 33.2, "1pn"], ["08", 72.53, 55.66, 9.33, 7.74, 58.4, 53.0, "2pn-1wc"], ["07", 72.53, 47.64, 9.33, 8.02, 58.4, 53.0, "2pn-1wc"], ["06", 72.53, 39.43, 9.33, 8.21, 58.4, 53.0, "2pn-1wc"]];
+var B='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/';
+var T={'studio':['Studio',35],'1pn':['1 phòng ngủ',50],'1pn-plus':['1 phòng ngủ +',50],'2pn-1wc':['2 phòng ngủ · 1 WC',75],'2pn-2wc':['2 phòng ngủ · 2 WC',75],'2pn-2wc-goc':['2 phòng ngủ góc · 2 WC',75],'3pn':['3 phòng ngủ',100]};
+var $=function(s){return document.querySelector(s)},hs=$('#mbHs'),pk=$('#mbPick'),cur=null,fl='16–19';
+var n=function(x){return String(x).replace('.',',')};
+U.forEach(function(u){var b=document.createElement('button');b.type='button';b.style.cssText='left:'+u[1]+'%;top:'+u[2]+'%;width:'+u[3]+'%;height:'+u[4]+'%';b.setAttribute('aria-label','Căn F2-xx-'+u[0]+', '+T[u[7]][0]+', thông thủy '+n(u[6])+' m²');b.dataset.c=u[0];
+ b.addEventListener('click',function(e){e.stopPropagation();pick(u,b)});hs.appendChild(b)});
+function code(){return 'F2-'+fl+'-'+cur[0]}
+function upd(){if(!cur)return;var t=T[cur[7]];$('#pkCode').textContent='F2-xx-'+cur[0];
+ $('#pkMeta').innerHTML='<b>'+t[0]+'</b> · Tim tường '+n(cur[5])+' m² · Thông thủy '+n(cur[6])+' m² · tầng '+fl;
+ $('#pkGift').innerHTML='🎁 Quà nội thất Nhà Xinh <b>'+t[1]+' triệu</b> trừ thẳng vào giá';
+ $('#pkInterest').value='ADS – chọn căn F2-xx-'+cur[0]+' (tầng '+fl+')';$('#pkNeed').value='Căn số '+cur[0]+' · '+t[0]+' · TT '+n(cur[6])+' m² · tầng mong muốn '+fl;
+ $('#pkBtn').textContent='Nhận bảng giá căn F2-xx-'+cur[0]+' →'}
+function pick(u,b){cur=u;hs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var t=T[u[7]];
+ var im=$('#pkImg');im.src=B+'toa-f2-can-'+u[7]+'-fours-tower.jpg';im.alt='Mặt bằng căn '+t[0]+' Tòa F2 FourS Tower';
+ pk.hidden=false;upd();pk.scrollIntoView({behavior:'smooth',block:'nearest'});try{gtag('event','select_unit',{event_label:'F2-'+u[0]})}catch(e){}}
+document.querySelectorAll('#pkFloors button').forEach(function(b){b.addEventListener('click',function(){fl=b.dataset.f;document.querySelectorAll('#pkFloors button').forEach(function(x){x.classList.toggle('on',x===b)});upd()})});
+document.querySelectorAll('#mbFloors button').forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.k==='tang-8-19';hs.hidden=!on;if(!on)pk.hidden=true})});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){hs.classList.add('pulse');io.disconnect()}},{threshold:.5});io.observe(hs)}
+})();
+</script>
+
 
 <!-- TOÀN CẢNH 360° -->
 <section id="tour-360" aria-labelledby="h-360" style="background:var(--green-900);color:#fff">
@@ -980,33 +1049,8 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
   </div>
   <div class="w2-grid">
     <figure class="w2-map">
-      <svg viewBox="0 0 360 300" role="img" aria-label="Sơ đồ minh họa vị trí Sun FourS Tower: phía đông là sông Cổ Cò, danh thắng Ngũ Hành Sơn và biển Sơn Thủy cách khoảng 2 km; sân bay Đà Nẵng ở phía bắc, Hội An ở phía nam" font-family="inherit">
-        <rect width="360" height="300" rx="14" fill="#f6f1ec"/>
-        <path d="M286 0H360V300H262C276 240 294 180 284 120 278 70 300 30 286 0Z" fill="#1f3f82" opacity=".9"/>
-        <path d="M286 0C300 30 278 70 284 120 294 180 276 240 262 300" fill="none" stroke="#ffb067" stroke-width="5" stroke-dasharray="2 7" stroke-linecap="round"/>
-        <text x="324" y="22" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">↑ Sơn Trà</text>
-        <text x="324" y="160" fill="#fff" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(90 324 160)">BIỂN ĐÔNG</text>
-        <path d="M212 0C200 60 222 110 206 160 194 210 214 255 204 300" fill="none" stroke="#7fa6d9" stroke-width="9" stroke-linecap="round"/>
-        <text x="198" y="100" fill="#1f3f82" font-size="11" font-weight="700" text-anchor="end">sông Cổ Cò</text>
-        <path d="M226 96l10-16 9 16zM240 96l9-20 10 20zM252 96l7-12 7 12z" fill="#0b1a3a" opacity=".75"/>
-        <text x="246" y="70" fill="#0b1a3a" font-size="10" font-weight="700" text-anchor="middle">Ngũ Hành Sơn</text>
-        <path d="M108 170 H272" stroke="#f07b1f" stroke-width="2.5" stroke-dasharray="6 5"/>
-        <path d="M274 170l-10-5v10z" fill="#f07b1f"/>
-        <rect x="138" y="140" width="80" height="24" rx="12" fill="#f07b1f"/>
-        <text x="178" y="156" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">~2 km · 5'</text>
-        <text x="236" y="192" fill="#0b1a3a" font-size="11" font-weight="700" text-anchor="middle">Biển</text>
-        <text x="236" y="205" fill="#0b1a3a" font-size="11" font-weight="700" text-anchor="middle">Sơn Thủy</text>
-        <circle cx="90" cy="170" r="22" fill="#f07b1f" opacity=".22"/>
-        <circle cx="90" cy="170" r="11" fill="#f07b1f" stroke="#fff" stroke-width="3"/>
-        <rect x="14" y="198" width="168" height="40" rx="9" fill="#0b1a3a"/>
-        <text x="98" y="215" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">SUN FOURS TOWER</text>
-        <text x="98" y="230" fill="#ffb067" font-size="9.5" text-anchor="middle">Nguyễn Phước Lan – Minh Mạng</text>
-        <path d="M90 148 V44" stroke="#5a6275" stroke-width="2" stroke-dasharray="4 5"/>
-        <text x="16" y="30" fill="#0b1a3a" font-size="11.5" font-weight="700">✈ Sân bay Đà Nẵng · 10'</text>
-        <path d="M90 242 V276" stroke="#5a6275" stroke-width="2" stroke-dasharray="4 5"/>
-        <text x="100" y="286" fill="#0b1a3a" font-size="11" font-weight="700">↓ hướng Hội An</text>
-      </svg>
-      <figcaption>Sơ đồ minh họa, không theo tỉ lệ · <a href="https://maps.app.goo.gl/yy5cwvUcBVJZqtSF9" target="_blank" rel="noopener">Xem Google Maps ↗</a></figcaption>
+      <div class="w2-iframe"><iframe src="https://maps.google.com/maps?q=Ng%C3%A3%20t%C6%B0%20Nguy%E1%BB%85n%20Ph%C6%B0%E1%BB%9Bc%20Lan%20v%C3%A0%20Minh%20M%E1%BA%A1ng%2C%20Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng&z=14&hl=vi&output=embed" title="Bản đồ vị trí Sun FourS Tower – ngã tư Nguyễn Phước Lan – Minh Mạng, Đà Nẵng" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <figcaption>Bản đồ thật · kéo, phóng to để xem đường ra biển Sơn Thủy, sông Cổ Cò · <a href="https://maps.app.goo.gl/yy5cwvUcBVJZqtSF9" target="_blank" rel="noopener">Mở Google Maps ↗</a></figcaption>
     </figure>
     <ul class="w2-list">
       <li><i>✈️</i><div><b>Xuống máy bay, 10 phút về tới nhà</b><span>Sân bay quốc tế Đà Nẵng gần, ở xa ra thăm nhà hay đón người thân đều tiện.</span></div></li>
@@ -1016,6 +1060,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
       <li><i>🛒</i><div><b>5 phút AEON Mall · 8 phút điểm bắn pháo hoa DIFF</b><span>Gần FPT City, Làng Đại học – khu dân cư hiện hữu, không phải nơi hoang vắng.</span></div></li>
     </ul>
   </div>
+  <figure class="w2-photo"><img src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@cc794fe27a3961cf8c7f7c7a664e2e323c5ffc9e/landing-pages/assets/fourstower/img/flycam-song-bien-son-thuy-sun-fours-tower.jpg" width="760" height="220" alt="Ảnh flycam thực tế từ khu đất Sun FourS Tower: sông Cổ Cò, bãi tắm Sơn Thủy, biển Đông, núi Sơn Trà và Ngũ Hành Sơn" loading="lazy" decoding="async"><figcaption>📸 Ảnh flycam thực tế chụp từ khu đất dự án: sông Cổ Cò – bãi tắm Sơn Thủy – biển Đông, xa xa là núi Sơn Trà và Ngũ Hành Sơn</figcaption></figure>
   <div class="w2-cta"><div><b>Ở xa chưa ra được Đà Nẵng?</b><span>Em gọi video Zalo, đi thực tế từ dự án ra biển cho anh/chị xem tận mắt.</span></div><button type="button" class="btn btn-gold" data-pop data-interest="Xem vị trí qua video call (khách ở xa)" data-title="Xem vị trí thực tế qua video call" data-sub="Để lại số Zalo, em gọi video dẫn anh/chị xem dự án, đường ra biển và khu xung quanh." data-btn="Hẹn gọi video cho tôi →">Hẹn gọi video xem vị trí</button></div>
 </div>
 </div>
@@ -1070,7 +1115,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
       <div class="advisor"><div class="av">H</div><div><b>Hoàng Phạm Đình Hiệp</b><span>Giám đốc kinh doanh Sun FourS Tower · trả lời trực tiếp, không qua tổng đài<br>Zalo/Hotline: <a href="https://zalo.me/0904567009" target="_blank" rel="noopener">0904 567 009</a></span></div></div>
     </div>
     <form class="form-card lead-form rv" aria-labelledby="cta-form-title">
-      <div class="flag offer">⏳ Căn giữ chính sách cũ – chiết khấu tới 19%, số lượng có hạn</div>
+      <div class="flag offer">🎁 Quà nội thất Nhà Xinh tới 100 triệu – đến hết 31/12/2026</div>
       <h3 id="cta-form-title">Giữ chỗ &amp; nhận bảng tính</h3>
       <p>Gửi qua Zalo – không cần gặp mặt</p>
       <div class="field"><label for="c-name">Họ và tên</label><input id="c-name" name="name" placeholder="Tên anh/chị (không bắt buộc)" autocomplete="name"></div>
@@ -1807,5 +1852,12 @@ const watch = setInterval(() => {
 })();
 </script>
 <script src="https://script.google.com/macros/s/AKfycbyChbG-uvItjVlRk7JgLrwpUS6Cgah4nIA6BWHuEwgbXBqSlvAPJNSdZdp6pQ91d_rN/exec?js=1" data-key="kGYgRtNhbHZr" async></script>
+<script>
+/* Đếm ngược quà Nhà Xinh đến hết 31/12/2026 */
+(function(){var END=new Date('2026-12-31T23:59:59+07:00').getTime(),els=document.querySelectorAll('.gcd'),w=document.querySelectorAll('.gcd-wrap');
+function p(n){return (n<10?'0':'')+n}
+function t(){var s=Math.floor((END-Date.now())/1000);if(s<=0){w.forEach(function(e){e.style.display='none'});return}
+var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,txt=(d?d+' ngày ':'')+p(hh)+':'+p(m)+':'+p(x);els.forEach(function(e){e.textContent=txt});setTimeout(t,1000)}t()})();
+</script>
 </body>
 </html>
