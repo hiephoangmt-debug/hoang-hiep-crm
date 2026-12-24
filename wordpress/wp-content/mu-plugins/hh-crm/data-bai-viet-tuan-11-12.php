@@ -297,7 +297,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'thue-can-ho-bien-my-khe-gia-theo-du-an',
-		'rev'      => '2312-go', // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => '2412-lk', // 23/12/2026: gỡ link về bài chưa đăng.
 		'title'    => 'Thuê căn hộ gần biển Mỹ Khê: giá thuê theo từng dự án 2026',
 		'excerpt'  => 'Thuê căn hộ biển Mỹ Khê 2026: Times Square khoảng 25 – 40 triệu/tháng, Wyndham Soleil studio khoảng 20 triệu, Hiyori Garden 2PN 15 – 25 triệu và các dự án gần biển (tham khảo).',
 		'keyword'  => 'thuê căn hộ biển Mỹ Khê',
@@ -346,6 +346,7 @@ HTML
 <li><strong>Thuê ngắn ngày trong chung cư:</strong> hỏi rõ tòa nhà có cho phép không, vì cho thuê căn hộ ngắn ngày trong chung cư phải đăng ký hoạt động theo quy định (xem <a href="https://vnexpress.net/cho-thue-can-ho-ngan-ngay-trong-chung-cu-phai-dang-ky-hoat-dong-5062683.html">VnExpress</a>).</li>
 </ul>
 
+<p>Nếu tính mua để cho thuê ven biển Trường Sa, xem bài <a href="/chon-can-ho-newtown-diamond-1pn-2pn-3pn/">chọn căn hộ Newtown Diamond</a> theo từng loại căn.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Với người thuê căn hộ biển Mỹ Khê để ở dài hạn, căn cách biển 1 – 2 km thường cho mức giá hợp lý hơn đáng kể mà vẫn thuận tiện đi biển hằng ngày. Với chủ nhà đang cân nhắc mua để cho thuê, hãy lấy giá thuê ở mức giữa của khoảng giá, không lấy mức cao nhất trên tin rao, khi tính lợi suất. Danh mục căn mặt biển để mua xem bài <a href="/can-ho-view-bien-da-nang-my-khe/">căn hộ view biển Đà Nẵng</a>.</p>
 <p>Xem căn đang cho thuê tại <a href="/cho-thue/">cho thuê bất động sản Đà Nẵng</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để thuê căn hộ biển Mỹ Khê đúng ngân sách: nhận danh sách căn đang cho thuê thật, kèm giá và ảnh thực tế.</p>

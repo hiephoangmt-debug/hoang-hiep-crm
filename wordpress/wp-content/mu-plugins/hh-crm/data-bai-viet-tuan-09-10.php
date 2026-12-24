@@ -10,7 +10,7 @@ function hh_posts_tuan_09_10( $posts ) {
 	/* ---------------------------------------------------------------- Tuần 9 */
 	$posts[] = array(
 		'slug'     => 'newtown-diamond-3-toa-va-newtown-legend',
-		'rev'      => '2312-lk2', // 23/12/2026: link về bài mới. // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => '2412-lk', // 23/12/2026: link về bài mới. // 23/12/2026: gỡ link về bài chưa đăng.
 		'title'    => 'Newtown Diamond: 3 tòa căn hộ và phân khu thấp tầng Newtown Legend',
 		'excerpt'  => 'Newtown Diamond gồm 3 tòa The Ruby, The Sapphire, The Diamond (1.733 căn) và phân khu Newtown Legend 24 biệt thự, 36 shophouse trên trục biển Trường Sa.',
 		'keyword'  => '3 tòa Newtown Diamond',
@@ -79,6 +79,7 @@ function hh_posts_tuan_09_10( $posts ) {
 <li>Khu BBQ, yoga, vườn thiền, khu vui chơi trẻ em, nhà trẻ.</li>
 </ul>
 
+<p>Cần chọn loại căn cụ thể, anh chị đọc bài <a href="/chon-can-ho-newtown-diamond-1pn-2pn-3pn/">chọn căn hộ Newtown Diamond 1PN, 1PN+1, 2PN hay 3PN</a> theo nhu cầu ở và cho thuê.</p>
 <h2>Nhận định của Hoàng Hiệp: chọn tòa nào trong 3 tòa Newtown Diamond?</h2>
 <p>Nếu cần nhận nhà sớm để ở hoặc cho thuê, The Ruby là lựa chọn đáng cân nhắc nhất vì đã cất nóc. Nếu muốn dòng tiền nhẹ hơn theo tiến độ, có thể xem The Sapphire hoặc The Diamond. Khách tài chính lớn, cần tài sản thấp tầng giữ giá dài hạn nên xem Newtown Legend, đặc biệt shophouse mặt trục Trường Sa.</p>
 <p>Anh chị có thể so sánh 3 tòa Newtown Diamond với các dự án khác cùng khu vực trong bài <a href="/bat-dong-san-ngu-hanh-son-2026/">bất động sản Ngũ Hành Sơn 2026</a> hoặc danh sách <a href="/loai-du-an/can-ho-so-huu-lau-dai/">căn hộ sở hữu lâu dài Đà Nẵng</a>.</p>

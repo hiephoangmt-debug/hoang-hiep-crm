@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.583
+- Link về bài tiện ích FPT Plaza 4 và chọn căn Newtown Diamond (đăng 24/12) từ 4 bài cũ.
+
 ## 2.20.582 (giao diện 2.16.95)
 - Hỏi đồng ý cookie: Google Analytics chạy chế độ Consent Mode (mặc định không lưu cookie), Metricool chỉ tải khi khách bấm Đồng ý; nhớ lựa chọn 12 tháng; link "Cài đặt cookie" ở chân trang; trang chính sách cập nhật đoạn cookie.
 

@@ -2169,7 +2169,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ FPT City Đà Nẵng', 'giá thuê FPT Plaza 3', 'thuê căn hộ Ngũ Hành Sơn' ),
 		'project'        => 'fpt-plaza-3',
 		'schedule'       => '2026-11-28 17:45',
-		'rev'            => 4, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 5, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'FPT City', 'Ngũ Hành Sơn', 'FPT Plaza' ),
 		'image'          => 'plugin:img/fpt-plaza-3/fpt-plaza-3-flycam-cac-toa-fpt-plaza.jpg',
@@ -2225,6 +2225,7 @@ HTML
 <h2>Cần thuê căn hộ FPT Plaza?</h2>
 <p>Hiệp đang nhận căn cho thuê ở cả ba tòa FPT Plaza từ chủ nhà. Anh chị nhắn ngân sách, số phòng ngủ và ngày dọn vào, Hiệp gửi danh sách căn phù hợp kèm ảnh thật, hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/fpt-plaza-3/#giao-dich">mục Thuê · Mua bán FPT Plaza 3</a>. Chủ nhà muốn gửi cho thuê cũng liên hệ cùng số.</p>
 <p>Khu FPT City vẫn đang mở rộng: báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a> đã đưa tin khởi công tòa chung cư FPT Plaza 4, nghĩa là nguồn căn để thuê căn hộ FPT Plaza sẽ còn tăng trong vài năm tới.</p>
+<p>Với tòa mới FPT Plaza 4, xem chi tiết <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a>: công viên 5.400 m², hồ bơi tầng 1 và tầng 20.</p>
 <p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a>; thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
 HTML
 		,
