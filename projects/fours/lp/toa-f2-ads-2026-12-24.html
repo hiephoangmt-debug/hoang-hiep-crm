@@ -1759,7 +1759,7 @@ const watch = setInterval(() => {
   if (k !== curKey) { curKey = k; since = Date.now(); }
   const onPage = Date.now() - t0;
   if (k && onPage > 10000 && scrollY > 300 && Date.now() - since > 8000) { if (tease('👋 ' + ASK[k][1], k)) clearInterval(watch); }
-  else if (onPage > 60000 && tease(CTX.teaser)) clearInterval(watch);
+  else if (onPage > 25000 && tease('Chào anh/chị 👋 Anh/chị đang xem căn <b>mấy phòng ngủ</b>? Em gửi <b>giá sau chiết khấu</b> căn F2 còn trống qua Zalo nhé.')) clearInterval(watch);
 }, 1000);
 })();
 </script>
