@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-22T21:41:30+00:00",
+    "updated": "2026-12-24T06:34:58+00:00",
     "posts": [
         {
             "slug": "cao-toc-noi-thi-da-nang-chu-lai-huong-tuyen",
@@ -2329,6 +2329,12 @@
             "publish": "2026-12-24 12:30",
             "file": "bai/giang-sinh-casamia-hoi-an.txt",
             "rev": 2
+        },
+        {
+            "slug": "cang-lien-chieu-45268-ty-tau-18000-teu",
+            "title": "Cảng Liên Chiểu 45.268 tỷ: Đà Nẵng đã có Tiên Sa, vì sao vẫn xây cảng tàu 18.000 TEU?",
+            "publish": "2026-12-24 14:00",
+            "file": "bai/cang-lien-chieu-45268-ty-tau-18000-teu.txt"
         }
     ]
 }
