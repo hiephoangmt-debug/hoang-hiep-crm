@@ -318,7 +318,7 @@ const TERR = TW === 'F5' ? ['16'] : [];   // mái cánh thấp = sân vườn t�
 // từ tầng 3A nhìn xuống: sân riêng tầng 3 có vạch chia từng căn
 let YARD3 = null;
 function addYard3() {
-  if (!YARD3) { const c = document.createElement('canvas'); c.width = c.height = 4; YARD3 = new THREE.CanvasTexture(c); const im = new Image();
+  if (!YARD3) { const c = document.createElement('canvas'); c.width = c.height = 4; YARD3 = new THREE.CanvasTexture(c); const im = (() => { const _i = new Image(); _i.crossOrigin = 'anonymous'; return _i; })();
     im.onload = () => { const c2 = document.createElement('canvas'); c2.width = im.width; c2.height = im.height; const x = c2.getContext('2d'); x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, c2.width, c2.height), a = d.data;
       for (let i = 0; i < a.length; i += 4) { const r = a[i], g = a[i + 1], b = a[i + 2], lite = g > 200 && g - b > 40 && r > 180 && g > r + 8, line = g - b > 28 && g - r > 12 && g - r < 40 && g > 90 && r > 65; if (!lite && !line) a[i + 3] = 0; }
       x.putImageData(d, 0, 0); const t = new THREE.CanvasTexture(c2); t.colorSpace = ptex.colorSpace; YARD3 = t; placeFloor(); };
@@ -405,7 +405,7 @@ function draw() {
   }
   ptex.needsUpdate = true;
 }
-function loadFloor() { placeFloor(); const im = new Image(); im.onload = () => { planImg = im; draw(); }; im.src = `mb/${TW.toLowerCase()}-${mbKey(floor)}.webp?v=8`; draw(); }
+function loadFloor() { placeFloor(); const im = (() => { const _i = new Image(); _i.crossOrigin = 'anonymous'; return _i; })(); im.onload = () => { planImg = im; draw(); }; im.src = `mb/${TW.toLowerCase()}-${mbKey(floor)}.webp?v=8`; draw(); }
 
 // ===== Điều khiển =====
 let yaw = 0, pitch = 0, fov = 50, auto = false;
