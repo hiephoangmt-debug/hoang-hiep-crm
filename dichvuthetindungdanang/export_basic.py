@@ -26,6 +26,14 @@ html{scroll-padding-top:84px}
 .lead-form .lf-ok{text-align:center;padding:18px 6px}
 .lead-form .lf-ok b{display:block;font-size:1.15rem;margin-bottom:6px}
 .hero-side{display:none}
+.lbx{margin:28px 0 8px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.lbx-h{font-weight:800;color:#fff;font-size:1.1rem;text-align:center;margin:0 0 18px}
+.lbx-g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.lbx-t{font-weight:700;color:#ffb15c;margin:0 0 10px}
+.lbx ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.lbx a{display:inline-block;padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#dbe4f5;text-decoration:none;font-size:.88rem}
+.lbx a:hover{border-color:#ffb15c;color:#fff}
+@media(max-width:900px){.lbx-g{grid-template-columns:1fr;gap:20px}}
 @media(min-width:1100px){
 .phero .container{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:48px}
 .phero .container>*{grid-column:1}
@@ -214,6 +222,37 @@ def convert(s):
     return s
 
 
+D2 = "https://www.dichvuthetindungdanang.com/"
+LINKBOX_GROUPS = [
+    ("Đáo hạn theo ngân hàng", [("Đáo hạn thẻ " + n + " Đà Nẵng", "dao-han-the-" + s + "-da-nang") for n, s in
+        [("BIDV", "bidv"), ("Vietcombank", "vietcombank"), ("VietinBank", "vietinbank"), ("Techcombank", "techcombank"), ("VPBank", "vpbank"),
+         ("MB Bank", "mb-bank"), ("ACB", "acb"), ("Sacombank", "sacombank"), ("TPBank", "tpbank"), ("VIB", "vib")]]),
+    ("Theo khu vực & dịch vụ", [("Đáo hạn thẻ tín dụng Hải Châu", "dao-han-the-tin-dung-hai-chau"), ("Đáo hạn thẻ tín dụng Thanh Khê", "dao-han-the-tin-dung-thanh-khe"),
+        ("Đáo hạn thẻ tín dụng Sơn Trà", "dao-han-the-tin-dung-son-tra"), ("Rút tiền thẻ tín dụng tận nơi Đà Nẵng", "rut-tien-the-tin-dung-tan-noi-da-nang"),
+        ("Rút tiền thẻ tín dụng phí thấp", "rut-tien-the-tin-dung-phi-thap"), ("Rút tiền ví trả sau Đà Nẵng", "rut-tien-vi-tra-sau-da-nang"),
+        ("Đáo hạn thẻ tín dụng Đà Nẵng", "dao-han-the-tin-dung-da-nang"), ("Rút tiền thẻ tín dụng Đà Nẵng", "rut-tien-the-tin-dung-da-nang"), ("Bảng phí dịch vụ", "bang-phi")]),
+    ("Cẩm nang thẻ tín dụng", [("Đáo hạn thẻ tín dụng là gì", "dao-han-the-tin-dung-la-gi"), ("Trả chậm thẻ tín dụng bị phạt bao nhiêu", "tra-cham-the-tin-dung-bi-phat-bao-nhieu"),
+        ("Ngày sao kê và ngày đến hạn", "ngay-sao-ke-va-ngay-den-han"),
+        ("Mở thẻ tín dụng tại Đà Nẵng cần giấy tờ gì", D2 + "mo-the-tin-dung-tai-da-nang-can-gi/"),
+        ("Trễ hạn thẻ tín dụng bao nhiêu ngày bị nợ xấu", D2 + "tre-han-the-tin-dung-1-ngay-co-sao-khong/"),
+        ("Cách kiểm tra CIC online miễn phí", D2 + "cach-kiem-tra-cic-online/"),
+        ("Thanh toán tối thiểu thẻ tín dụng là bao nhiêu", D2 + "thanh-toan-toi-thieu-the-tin-dung-la-gi/"),
+        ("Cách tính ngày miễn lãi thẻ tín dụng", D2 + "cach-tinh-ngay-mien-lai-the-tin-dung/"),
+        ("Mở thẻ tín dụng không chứng minh thu nhập", D2 + "mo-the-tin-dung-khong-chung-minh-thu-nhap/")]),
+]
+
+
+def linkbox(name):
+    """Khối link nội bộ + link sang dichvuthetindungdanang.com ở chân mọi trang (bỏ link tới chính trang đang xem)."""
+    me = "" if name == "index.html" else name[:-5]
+    cols = []
+    for title, items in LINKBOX_GROUPS:
+        li = "".join('<li><a href="%s">%s</a></li>' % (u if u.startswith("http") else SITE + u, html.escape(t))
+                     for t, u in items if u != me)
+        cols.append('<div><p class="lbx-t">%s</p><ul>%s</ul></div>' % (title, li))
+    return '<nav class="lbx" aria-label="Tìm nhanh dịch vụ thẻ tín dụng"><p class="lbx-h">Tìm nhanh dịch vụ thẻ tín dụng tại Đà Nẵng</p><div class="lbx-g">' + "".join(cols) + '</div></nav>'
+
+
 def main():
     out = os.path.join(HERE, "basic"); os.makedirs(out, exist_ok=True)
     srcs = [(os.path.join(HERE, "ladipage", f), f) for f in sorted(os.listdir(os.path.join(HERE, "ladipage")))]
@@ -222,6 +261,8 @@ def main():
         s = set_seo(convert(open(path, encoding="utf-8").read()), name)
         s = s.replace("</aside>", SIDE_GO + "</aside>", 1) if '<aside class="side"' in s else s
         s = re.sub(r'(<section class="phero">\s*<div class="container">)', lambda m: m.group(1) + hero_side(name), s, count=1)
+        if name != "old-home.html" and '<p class="disclaimer">' in s:
+            s = s.replace('<p class="disclaimer">', linkbox(name) + '<p class="disclaimer">', 1)
         open(os.path.join(out, name), "w", encoding="utf-8").write(s)
         print(name, len(s) // 1024, "KB")
 
