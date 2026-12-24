@@ -44,7 +44,7 @@ function hh_csdl_content() {
 				'<strong>Google Maps, Zalo, Facebook</strong>: bản đồ và nút liên hệ trên trang có thể tải nội dung từ các dịch vụ này.',
 			)
 		)
-		. $p( 'Anh/chị có thể chặn hoặc xoá cookie trong cài đặt trình duyệt. Website vẫn xem được bình thường khi tắt cookie.' )
+		. $p( 'Khi vào web lần đầu, anh/chị được hỏi có cho phép cookie thống kê không. Chỉ khi bấm "Đồng ý", Google Analytics mới lưu cookie và Metricool mới được bật; bấm "Từ chối" thì không. Có thể đổi lựa chọn bất cứ lúc nào ở link "Cài đặt cookie" cuối trang, hoặc chặn, xoá cookie trong cài đặt trình duyệt. Website vẫn xem được bình thường khi tắt cookie.' )
 		. $h( '5. Lưu giữ và bảo vệ' )
 		. $p( 'Hiệp lưu thông tin cho tới khi anh/chị yêu cầu xoá hoặc không còn nhu cầu tư vấn. Website dùng kết nối mã hoá HTTPS; chỉ Hiệp truy cập được danh sách khách để lại thông tin.' )
 		. $h( '6. Quyền của anh/chị' )
@@ -63,7 +63,7 @@ function hh_csdl_content() {
 
 /** Tạo / xuất bản trang (một lần cho mỗi bản nội dung). Chạy khi vào trang quản trị và sau mỗi lần web tự cập nhật. */
 function hh_csdl_ensure_page( $force = false ) {
-	if ( '2' === (string) get_option( 'hh_csdl_page_created' ) || ( ! $force && ! current_user_can( 'publish_pages' ) ) ) {
+	if ( '3' === (string) get_option( 'hh_csdl_page_created' ) || ( ! $force && ! current_user_can( 'publish_pages' ) ) ) {
 		return;
 	}
 	$data = array(
@@ -81,7 +81,7 @@ function hh_csdl_ensure_page( $force = false ) {
 	update_post_meta( $id, 'rank_math_title', 'Chính sách bảo vệ dữ liệu cá nhân - Hoàng Hiệp' );
 	update_post_meta( $id, 'rank_math_description', 'Chính sách bảo vệ dữ liệu cá nhân của hiephoangmt.com, tư vấn bất động sản Đà Nẵng: thu thập gì, dùng vào việc gì, cách yêu cầu xoá thông tin.' );
 	update_option( 'wp_page_for_privacy_policy', (int) $id );
-	update_option( 'hh_csdl_page_created', '2', false );
+	update_option( 'hh_csdl_page_created', '3', false );
 }
 add_action( 'admin_init', 'hh_csdl_ensure_page' );
 add_action( 'hh_su_after', static fn() => hh_csdl_ensure_page( true ), 25 );

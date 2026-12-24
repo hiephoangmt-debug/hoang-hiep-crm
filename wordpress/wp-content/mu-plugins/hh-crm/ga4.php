@@ -2,6 +2,7 @@
 /**
  * Google Analytics 4 cho hiephoangmt.com (anh Hiệp tạo property 24/11/2026, mã đo lường G-CTXK4CGRLN).
  * Gắn thẻ gtag vào mọi trang (kể cả landing dự án – cùng dùng wp_head), không đo khi đăng nhập quản trị.
+ * Hỏi đồng ý cookie (24/12/2026): Consent Mode – mặc định không lưu cookie thống kê, chỉ bật khi khách bấm Đồng ý (cookie-dong-y.php).
  * Sự kiện thêm: generate_lead (form gửi xong, trang quay lại ?lien-he=ok), click_zalo, click_call.
  */
 defined( 'ABSPATH' ) || exit;
@@ -19,6 +20,8 @@ add_action( 'wp_head', function () {
 <script async src="https://www.googletagmanager.com/gtag/js?id=<?php echo esc_attr( HH_GA4_ID ); ?>"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c='';try{c=localStorage.getItem('hh_consent')||'';}catch(e){}if(!c){var m=document.cookie.match(/(?:^|; )hh_consent=([^;]+)/);c=m?m[1]:'';}
+var g=c==='yes'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});})();
 gtag('js',new Date());gtag('config','<?php echo $id; // phpcs:ignore ?>');
 (function(){
 try{var q=new URLSearchParams(location.search);if(q.get('lien-he')==='ok'){gtag('event','generate_lead',{event_label:'form-web',page_path:location.pathname});}}catch(e){}
