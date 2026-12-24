@@ -1,0 +1,17 @@
+const PH=[
+ {s:'kk-05',m:'card',box:[190,440,700,1000],t0:w('s0','hiệp')-.2,t1:en('s0')+.1,lab:'Penthouse Spana · bộ sưu tập 52 căn (chủ đầu tư, 10/9/2026)'},
+ {s:'ko-55',m:'card',box:[40,470,1000,563],t0:w('s2','hai',1)-.15,t1:w('s2','theo')+.1,lab:'Phối cảnh: 2 tháp Spana hai bên đường lên cầu Hòa Xuân (CĐT)'},
+ {s:'kk-16',m:'band',t0:w('s3','còn')-.15,t1:w('s3','nhìn',2)+.05,lab:'Phối cảnh ban công penthouse (chủ đầu tư)'},
+ {s:'pano',m:'pano',t0:w('s3','nhìn',2)-.1,t1:en('s3')+.15,lab:'Ảnh flycam thực tế tại vị trí dự án (tài liệu chủ đầu tư)',labs:[[0.136,'Downtown · ngã ba sông · biển'],[0.379,'Sông Cẩm Lệ · sân bay'],[0.621,'Hướng Tây Nam'],[0.864,'Hòa Quý · Ngũ Hành Sơn']]},
+ {s:'ko-59',m:'card',box:[60,450,960,540],t0:st('s4')-.1,t1:w('s4','trần')+.05,lab:'Chiều cao các tầng · tài liệu chủ đầu tư'},
+ {s:'pt-44',m:'card',box:[40,450,1000,563],t0:w('s4','trần')-.1,t1:w('s4','với')+.05,lab:'Gợi ý penthouse thông tầng · ảnh minh họa (chủ đầu tư)'},
+ {s:'kk-11',m:'card',box:[40,450,1000,563],t0:w('s4','với')-.1,t1:en('s4')+.1,lab:'Layout gợi ý penthouse loại 2 · tăng 66% diện tích (CĐT)'},
+ {s:'s1t22',m:'card',box:[40,450,1000,707],t0:w('s5','pen')-.15,t1:w('s5','bạn')+.05,lab:'Mặt bằng tầng 22 tòa S1 · tài liệu chủ đầu tư'},
+ {s:'pt-45',m:'band',t0:w('s5','bạn')-.1,t1:en('s5')+.1,lab:'Gợi ý nội thất penthouse · ảnh minh họa (chủ đầu tư)'},
+ {s:'ko-66',m:'band',t0:w('s7','hồ')-.15,t1:w('s7','phòng')+.05,lab:'Bể bơi · ảnh minh họa (chủ đầu tư)'},
+ {s:'ko-64',m:'band',t0:w('s7','phòng'),t1:w('s7','spa')+.05,lab:'Phòng gym · ảnh minh họa (chủ đầu tư)'},
+ {s:'ko-65',m:'band',t0:w('s7','spa'),t1:w('s7','sảnh')+.05,lab:'Spa · steam · sauna · ảnh minh họa (chủ đầu tư)'},
+ {s:'ko-67',m:'band',t0:w('s7','sảnh'),t1:w('s7','sân')+.05,lab:'Sảnh lễ tân · ảnh minh họa (chủ đầu tư)'},
+ {s:'ko-54',m:'band',t0:w('s7','sân'),t1:w('s7','và',1)+.05,lab:'Phối cảnh Spana Tower (chủ đầu tư)'},
+ {s:'kk-14',m:'band',t0:st('s9')-.1,t1:w('s9','hiệp')+.05,lab:'Phối cảnh Spana Tower bên sông Cẩm Lệ (chủ đầu tư)'},
+];
