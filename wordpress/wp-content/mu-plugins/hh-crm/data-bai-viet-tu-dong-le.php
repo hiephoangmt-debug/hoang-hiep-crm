@@ -6373,6 +6373,7 @@ HTML
 		/* ---------------- 24/12 12:30 – Giáng sinh Casamia Hội An: bộ ảnh anh Hiệp gửi 24/12/2026 (resort Nhaan, lối đi, biệt thự ven hồ, dãy shophouse). Chờ anh Hiệp trả lời "đăng". */
 	$posts[] = array(
 		'slug'     => 'giang-sinh-casamia-hoi-an',
+		'rev'      => 1, // 24/12: nạp lại sau khi web tải xong ảnh trong bài.
 		'title'    => 'Giáng sinh ở Casamia Hội An: đèn lồng, cây thông mây tre và resort Nhaan trang trí Noel',
 		'excerpt'  => 'Giáng sinh Casamia Hội An năm nay mang màu riêng: cây thông ghép đèn lồng, nơ nhung đỏ trên lồng tre, lối đi treo đèn mây giữa vườn. Hiệp chia sẻ bộ ảnh thực tế và vài điều về cuộc sống ở khu biệt thự sinh thái Võng Nhi.',
 		'keyword'  => 'Giáng sinh Casamia Hội An',
