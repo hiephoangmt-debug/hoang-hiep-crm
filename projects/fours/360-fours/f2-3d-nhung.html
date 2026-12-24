@@ -491,7 +491,7 @@ function pick(e) {
     <div class="mc">Mã căn <b>${esc(maCan(u))}</b>${layImg(u, floor) ? ' · <button type="button" class="v3l" data-v3>Xem 3D căn</button>' : ''}</div>
     ${layImg(u, floor) ? `<a class="lay" href="${cardImg(u, floor)}" target="_blank" rel="noopener" title="Bấm để xem lớn"><img src="${cardImg(u, floor)}" alt="Mặt bằng căn ${esc(TYPE_VI[t] || t)} Sun FourS Tower"></a>` : ''}
     <form class="lf" data-ma="${esc(maCan(u))}" data-ty="${esc(TYPE_VI[t] || t)}" data-tt="${esc(String(tt(u)))}"><input name="phone" type="tel" inputmode="tel" required pattern="[0-9 +.]{9,14}" placeholder="SĐT / Zalo" aria-label="Số điện thoại hoặc Zalo"><button type="submit">Nhận bảng giá</button></form>
-    <div class="b2"><a href="https://zalo.me/0904567009" target="_blank" rel="noopener">💬 Zalo</a><a href="tel:0904567009">📞 0904 567 009</a></div>`;
+    <div class="b2"><a href="https://zalo.me/0904567009" target="_blank" rel="noopener">💬 Zalo</a><a href="tel:0904567009">📞 Gọi ngay</a></div>`;
   bindLead(c.querySelector('.lf'));
   c.querySelector('.x').onclick = () => { c.hidden = true; $('lead').style.display = 'none'; sel = null; draw(); }; c.hidden = false; c.className = ''; c.style.transform = ''; placeCard();
   const vb = c.querySelector('[data-v3]'); if (vb) vb.onclick = () => open3D(u, '');
