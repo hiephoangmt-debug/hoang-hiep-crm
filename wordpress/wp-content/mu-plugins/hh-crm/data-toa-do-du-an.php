@@ -22,6 +22,10 @@ add_filter(
 			'masteri-da-nang'        => '16.033250, 108.228083', // 16°01'59.7"N 108°13'41.1"E
 			'sun-saphia-residence'   => '16.021158, 108.257356', // theo bản đồ Google My Maps trên trang dự án (23/12/2026)
 			'the-camellia-son-tra'   => '16.104439, 108.256453', // ngã tư Lê Văn Lương – Lê Đức Thọ, Sơn Trà (Google Maps, 23/12/2026)
+			'hoiana-residences'                           => '15.831434, 108.404388', // Google Maps: Hoiana Residences (25/12/2026)
+			'hoiana-beach-villas'                         => '15.827133, 108.407884', // Google Maps: Hoiana Beach Villas (25/12/2026)
+			'hoiana-shores-golf-villas'                   => '15.821579, 108.404569', // Google Maps: sân Hoiana Shores Golf Club – biệt thự nằm cạnh sân (25/12/2026)
+			'hoiana-resort-golf'                          => '15.831434, 108.404388', // Google Maps: khu khách sạn – Hoiana Residences, giữa quần thể (25/12/2026)
 			'a-la-carte-da-nang-beach'                    => '16.068731, 108.244693', // Google Maps: tên + địa chỉ khớp (23/12/2026)
 			'alize-da-nang'                               => '16.063161, 108.246047', // Google Maps: tên + địa chỉ khớp (23/12/2026)
 			'alphanam-luxury-altara-suites-da-nang'       => '16.077798, 108.245056', // Google Maps: Four Points by Sheraton (23/12/2026)
