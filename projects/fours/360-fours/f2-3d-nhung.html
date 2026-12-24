@@ -31,6 +31,7 @@ html,body{height:100%;margin:0;overflow:hidden;background:var(--bg);color:var(--
 .lg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 #card{position:fixed;z-index:6;left:10px;right:10px;margin:0 auto;bottom:calc(64px + env(safe-area-inset-bottom,0px));max-width:440px;max-height:44vh;overflow:auto;background:#fff;color:var(--navy);
   border-radius:14px;border-top:4px solid #d4a64e;box-shadow:0 12px 34px #0008;padding:10px 12px;font-size:13px}
+#card .v3l{border:0;background:none;color:#1f3f82;text-decoration:underline;font:inherit;font-size:12px;cursor:pointer;padding:0}#card .b2{display:flex;gap:6px}#card .b2 a{flex:1;text-align:center;font-size:13px;font-weight:700;padding:8px 6px;border-radius:8px;text-decoration:none;background:#f3efe6;color:#13285a}#card .b2 a:first-child{background:#0068ff;color:#fff}
 #card .mc{font-size:13px;margin:2px 0 6px}#card .mc b{font-size:15px;color:#d4a64e;letter-spacing:.02em}#card .lf{display:flex;gap:6px;margin:0 0 6px}#card .lf input{flex:1;min-width:0;border:1px solid #ccd3e0;border-radius:8px;padding:8px 10px;font:inherit;font-size:13px}#card .lf button{border:0;border-radius:8px;background:#f47a1f;color:#fff;font-weight:700;font-size:13px;padding:8px 12px;cursor:pointer;white-space:nowrap}#card .ok{font-size:13px;background:#eaf7ee;color:#1d6b3a;border-radius:8px;padding:8px 10px;margin:0 0 6px}
 #card.fl{left:0;right:auto;top:0;bottom:auto;margin:0;width:clamp(260px,30vw,380px);max-height:none;overflow:visible;display:flex;flex-direction:column;padding:8px 10px 10px}
 #card.fl .lay{order:-1;float:none;width:auto;margin:0 0 6px}#card.fl .lay img{height:clamp(170px,42vh,330px)}
@@ -485,12 +486,11 @@ function pick(e) {
   { const h = ray.intersectObject(plan)[0]; cardP = h ? h.point.clone() : null; cardK = TW + '|' + floor; }
   auto = false; $('rot').classList.remove('on');
   const t = ty(u), pr = best(u), sold = isSold(u);
-  c.innerHTML = `<button class="x" aria-label="Đóng">×</button><h4>${esc(TYPE_VI[t] || t)} · tòa ${TW} · tầng ${esc(floor)}</h4>
-    <div class="s"><b>${String(tt(u)).replace('.', ',')} m²</b> thông thủy${san(u) ? `<br>${TD ? (hasSv(u, floor) ? 'Sân vườn' : 'Ban công') : 'Ban công, sân vườn'} <b>${vn(san(u))} m²</b>` : ''}</div>
+  c.innerHTML = `<button class="x" aria-label="Đóng">×</button><h4>${esc(TYPE_VI[t] || t)} · tầng ${esc(floor)} · ${String(tt(u)).replace('.', ',')} m²</h4>
+    <div class="mc">Mã căn <b>${esc(maCan(u))}</b>${layImg(u, floor) ? ' · <button type="button" class="v3l" data-v3>Xem 3D căn</button>' : ''}</div>
     ${layImg(u, floor) ? `<a class="lay" href="${cardImg(u, floor)}" target="_blank" rel="noopener" title="Bấm để xem lớn"><img src="${cardImg(u, floor)}" alt="Mặt bằng căn ${esc(TYPE_VI[t] || t)} Sun FourS Tower"></a>` : ''}
-    <div class="mc">Mã căn <b>${esc(maCan(u))}</b></div>
-    <form class="lf" data-ma="${esc(maCan(u))}" data-ty="${esc(TYPE_VI[t] || t)}" data-tt="${esc(String(tt(u)))}"><input name="phone" type="tel" inputmode="tel" required pattern="[0-9 +.]{9,14}" placeholder="SĐT / Zalo nhận bảng giá" aria-label="Số điện thoại hoặc Zalo"><button type="submit">Nhận bảng giá</button></form>
-    <div class="b">${layImg(u, floor) ? '<button type="button" data-v3>Xem 3D căn hộ</button>' : ''}<a class="n" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhắn Zalo mã căn này</a><a class="g" href="tel:0904567009">Gọi 0904 567 009</a></div>`;
+    <form class="lf" data-ma="${esc(maCan(u))}" data-ty="${esc(TYPE_VI[t] || t)}" data-tt="${esc(String(tt(u)))}"><input name="phone" type="tel" inputmode="tel" required pattern="[0-9 +.]{9,14}" placeholder="SĐT / Zalo" aria-label="Số điện thoại hoặc Zalo"><button type="submit">Nhận bảng giá</button></form>
+    <div class="b2"><a href="https://zalo.me/0904567009" target="_blank" rel="noopener">💬 Zalo</a><a href="tel:0904567009">📞 0904 567 009</a></div>`;
   bindLead(c.querySelector('.lf'));
   c.querySelector('.x').onclick = () => { c.hidden = true; $('lead').style.display = 'none'; sel = null; draw(); }; c.hidden = false; c.className = ''; c.style.transform = ''; placeCard();
   const vb = c.querySelector('[data-v3]'); if (vb) vb.onclick = () => open3D(u, '');
