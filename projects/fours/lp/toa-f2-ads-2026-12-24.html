@@ -479,6 +479,8 @@ footer nav a{color:#ffb067}
 .v360-btn{position:relative;display:block;width:100%;border:0;padding:0;border-radius:14px;overflow:hidden;cursor:pointer;background:#000;aspect-ratio:16/9}
 .v360-btn img{width:100%;height:100%;object-fit:cover;opacity:.75}.v360-btn span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#f47a1f;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;font-size:17px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .v360 iframe{display:block;width:100%;height:78vh;min-height:520px;border:0;border-radius:14px;background:#000}
+.v3d{position:relative;margin-top:18px;border-radius:20px;overflow:hidden;background:#0b1a3a;box-shadow:var(--shadow);height:min(82vh,760px);min-height:540px}.v3d iframe{display:block;width:100%;height:100%;border:0}.v3d-load{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;cursor:pointer}
+@media(max-width:760px){.v3d{height:78vh;min-height:520px;border-radius:14px;margin-left:-8px;margin-right:-8px}}
 .mb-view{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}
 .mb-view img{width:100%;border-radius:12px;cursor:zoom-in;background:#fff}
 .mb-view figcaption{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;padding:12px 6px 2px;font-size:14px;color:var(--muted)}
@@ -775,126 +777,25 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 <section id="mat-bang">
   <div class="container">
     <div class="center rv">
-      <span class="eyebrow">Mặt bằng chi tiết Tòa F2</span>
-      <h2 class="title">Xem từng tầng, <em>từng loại căn</em></h2>
-      <p class="lead"><b>Chạm vào từng căn trên mặt bằng tầng 8–19</b> để xem mã căn, diện tích và nhận bảng giá đúng căn đó.</p>
+      <span class="eyebrow">Chọn căn Tòa F2</span>
+      <h2 class="title">Xoay tòa, chọn tầng, <em>chạm vào căn</em> để xem mặt bằng và nhận bảng giá</h2>
+      <p class="lead">Mô hình 3D dựng từ mặt bằng chủ đầu tư, đặt trên ảnh flycam chụp tại khu đất – thấy rõ căn nào nhìn ra sông, biển, Ngũ Hành Sơn.</p>
     </div>
-    <div class="mb-tabs rv" id="mbFloors" role="tablist" aria-label="Chọn tầng"><button type="button" data-k="tang-1">Tầng 1</button><button type="button" data-k="tang-2">Tầng 2</button><button type="button" data-k="tang-3">Tầng 3</button><button type="button" data-k="tang-3a">Tầng 3A</button><button type="button" data-k="tang-5">Tầng 5</button><button type="button" data-k="tang-6">Tầng 6</button><button type="button" data-k="tang-7">Tầng 7</button><button type="button" data-k="tang-8-19" class="on">Tầng 8–19</button></div>
-    <figure class="mb-view rv">
-      <div class="mb-map" id="mbMap"><img id="mbFloorImg" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower-1000.jpg" data-full="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower.jpg" width="1000" height="707" alt="Mặt bằng tầng 8–19 Tòa F2 FourS Tower" loading="lazy" decoding="async"><div class="mb-hs" id="mbHs"></div></div>
-      <figcaption><span id="mbFloorCap"><b>Tầng điển hình 8–19:</b> 32 căn/tầng gồm Studio, 1PN, 1PN+, 2PN và 3PN góc.</span><a href="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/mat-bang-tang-8-19-toa-f2-fours-tower.jpg" id="mbFloorFull" target="_blank" rel="noopener">Mở ảnh gốc ↗</a></figcaption>
-    </figure>
-    <div class="pk" id="mbPick" hidden>
-      <div class="pk-l"><img id="pkImg" src="" width="900" height="1273" alt="" loading="lazy" decoding="async"></div>
-      <div class="pk-r">
-        <p class="pk-tag">Căn đang chọn</p>
-        <p class="pk-code" id="pkCode">F2-xx-24</p>
-        <p class="pk-meta" id="pkMeta"></p>
-        <p class="pk-gift" id="pkGift"></p>
-        <p class="pk-flab">Chọn tầng (tòa F2 không có tầng 13, 14 – thay bằng 12A, 12B)</p>
-        <div class="pk-floors" id="pkFloors"><button type="button" data-f="8">8</button><button type="button" data-f="9">9</button><button type="button" data-f="10">10</button><button type="button" data-f="11">11</button><button type="button" data-f="12">12</button><button type="button" data-f="12A">12A</button><button type="button" data-f="12B">12B</button><button type="button" data-f="15" class="on">15</button><button type="button" data-f="16">16</button><button type="button" data-f="17">17</button><button type="button" data-f="18">18</button><button type="button" data-f="19">19</button></div>
-        <form class="lead-form pk-form" id="pkForm">
-          <input name="phone" type="tel" placeholder="Số điện thoại / Zalo *" autocomplete="tel" required pattern="[0-9 +.]{9,14}" inputmode="tel" aria-label="Số điện thoại / Zalo">
-          <input name="name" placeholder="Tên anh/chị (không bắt buộc)" autocomplete="name" aria-label="Tên">
-          <input type="hidden" name="toa" value="F2"><input type="hidden" name="interest" id="pkInterest" value="ADS – chọn căn trên mặt bằng"><input type="hidden" name="need" id="pkNeed" value="">
-          <button class="btn btn-gold" type="submit" id="pkBtn">Nhận bảng giá căn này →</button>
-        </form>
-        <div class="pk-ct"><a href="https://zalo.me/0904567009" target="_blank" rel="noopener" class="btn pk-zalo">💬 Zalo 0904 567 009</a><a href="tel:0904567009" class="btn pk-call">📞 Gọi ngay</a></div>
-        <p class="pk-note">Nhắn Zalo kèm mã căn để được báo giá nhanh. Diện tích theo mặt bằng chủ đầu tư phát hành, mang tính tham khảo.</p>
-      </div>
-    </div>
-    <div class="mb-units">
-      <div class="mb-ulist rv" id="mbUnits" role="group" aria-label="Chọn loại căn"><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-studio-fours-tower.jpg" data-d="Căn Studio: không gian mở, logia riêng, phù hợp người trẻ hoặc cho thuê." class="on"><b>Studio</b><small>TT ~30–34 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-fours-tower.jpg" data-d="Căn 1 phòng ngủ: phòng ngủ tách biệt, phòng khách và bếp riêng."><b>1 phòng ngủ</b><small>TT ~42 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-1pn-plus-fours-tower.jpg" data-d="Căn 1PN+: thêm phòng đa năng làm phòng làm việc hoặc phòng ngủ nhỏ."><b>1PN+</b><small>TT ~47–61 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-1wc-fours-tower.jpg" data-d="Căn 1PN+ dạng 2 phòng ngủ nhỏ, 1 vệ sinh (~53 m²): tối ưu chi phí cho gia đình trẻ."><b>1PN+ (2 PN nhỏ)</b><small>TT ~53 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-fours-tower.jpg" data-d="Căn góc 2 phòng ngủ 2 vệ sinh: kính cong góc, nhiều mặt thoáng, logia rộng."><b>2PN 2WC góc</b><small>TT ~59–64 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-2pn-2wc-goc-fours-tower.jpg" data-d="Căn 2 phòng ngủ 2 vệ sinh: hai phòng ngủ đều có cửa sổ, khu bếp – ăn liền phòng khách."><b>2PN 2WC</b><small>TT ~59–64 m²</small></button><button type="button" data-img="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-3pn-fours-tower.jpg" data-d="Căn góc 3 phòng ngủ: rộng ~86 m² thông thủy, phù hợp gia đình đa thế hệ."><b>3 phòng ngủ</b><small>TT ~85–87 m²</small></button></div>
-      <figure class="mb-view rv">
-        <img id="mbUnitImg" src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/toa-f2-can-studio-fours-tower.jpg" width="900" height="1273" alt="Mặt bằng căn Studio Tòa F2 FourS Tower" loading="lazy" decoding="async">
-        <figcaption><span id="mbUnitCap">Căn Studio: không gian mở, logia riêng, phù hợp người trẻ hoặc cho thuê.</span><button type="button" class="btn btn-gold" style="padding:10px 18px;font-size:14px" data-pop data-interest="ADS – mặt bằng căn" data-title="Căn loại này còn tầng nào, hướng nào?" data-sub="Danh sách căn còn trống theo tầng, hướng, view – kèm mặt bằng và giá sau chiết khấu, gửi qua Zalo." data-btn="Gửi cho tôi →" id="mbUnitBtn">Xem căn loại này còn trống</button></figcaption>
-      </figure>
-    </div>
-    <div class="v360" id="v360">
-      <div class="v360-head"><span class="eyebrow">Mô hình 3D thực tế</span><h3>Xoay tòa F2, chọn tầng, chạm vào căn để xem mặt bằng</h3><p>Mô hình 3D dựng từ mặt bằng chủ đầu tư, đặt trên ảnh flycam 360° chụp tại khu đất – thấy rõ căn nào nhìn ra sông, biển, Ngũ Hành Sơn.</p></div>
-      <button type="button" class="v360-btn" id="v360Btn"><img src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@d9bfb2002ec5937ffd47ebf8ef59a4a13499c0df/landing-pages/assets/toan-canh-360-sun-fours-tower-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"><span>▶ Mở mô hình 3D chọn căn</span></button>
-    </div>
+    <div class="v3d" id="v3d"><div class="v3d-load">Đang tải mô hình 3D…</div></div>
     <p class="note center">* Mặt bằng do chủ đầu tư phát hành, diện tích mang tính tương đối; thông số chính thức theo hợp đồng mua bán.</p>
   </div>
 </section>
-<div class="mb-zoom" id="mbZoom" hidden role="dialog" aria-modal="true" aria-label="Phóng to mặt bằng"><div class="bar"><span id="mbZoomT"></span><span><a id="mbZoomA" href="#" target="_blank" rel="noopener">Ảnh gốc ↗</a> <button type="button" aria-label="Đóng">×</button></span></div><div class="sc"><img id="mbZoomImg" alt=""></div></div>
 <script>
-/* Mặt bằng chi tiết: đổi tầng, đổi loại căn, phóng to ảnh */
-(function () {
-  var B = 'https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/', $ = function (s) { return document.querySelector(s); };
-  var CAP = {'tang-1': ['Tầng 1', 'Tầng 1 (cao 6 m): sảnh đón và căn hộ tầng trệt, bao quanh là sân vườn cảnh quan.'],'tang-2': ['Tầng 2', 'Tầng 2: khu tiện ích có hồ bơi, phòng thay đồ và 10 căn hộ có ban công lớn.'],'tang-3': ['Tầng 3', 'Tầng 3: các căn hộ có sân vườn riêng, sân vườn lớn nhất ~69 m² thông thủy.'],'tang-3a': ['Tầng 3A', 'Tầng 3A (thay cho tầng 4): 32 căn, vành đai sân vườn bao quanh khối căn hộ.'],'tang-5': ['Tầng 5', 'Tầng 5: 32 căn, có sân vườn ngoài trời.'],'tang-6': ['Tầng 6', 'Tầng 6: 32 căn, có sân vườn ngoài trời.'],'tang-7': ['Tầng 7', 'Tầng 7: 32 căn, tầng cuối cùng có vành đai sân vườn trước khi lên tầng điển hình.'],'tang-8-19': ['Tầng 8–19', 'Tầng điển hình 8–19: 32 căn/tầng gồm Studio, 1PN, 1PN+, 2PN và 3PN góc.']};
-  var fi = $('#mbFloorImg');
-  document.querySelectorAll('#mbFloors button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var k = b.dataset.k, c = CAP[k];
-      document.querySelectorAll('#mbFloors button').forEach(function (x) { x.classList.toggle('on', x === b); });
-      fi.src = B + 'mat-bang-' + k + '-toa-f2-fours-tower-1000.jpg';
-      fi.dataset.full = B + 'mat-bang-' + k + '-toa-f2-fours-tower.jpg';
-      fi.alt = 'Mặt bằng ' + c[0].toLowerCase() + ' Tòa F2 FourS Tower';
-      $('#mbFloorFull').href = fi.dataset.full;
-      $('#mbFloorCap').innerHTML = '<b>' + c[1].split(':')[0] + ':</b>' + c[1].split(':').slice(1).join(':');
-    });
-  });
-  var ui = $('#mbUnitImg');
-  document.querySelectorAll('#mbUnits button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      document.querySelectorAll('#mbUnits button').forEach(function (x) { x.classList.toggle('on', x === b); });
-      var n = b.querySelector('b').textContent;
-      ui.src = b.dataset.img; ui.alt = 'Mặt bằng căn ' + n + ' Tòa F2 FourS Tower';
-      $('#mbUnitCap').textContent = b.dataset.d;
-      var btn = $('#mbUnitBtn'); btn.dataset.interest = 'ADS – mặt bằng ' + n; btn.dataset.title = 'Căn ' + n + ' còn tầng nào, hướng nào?';
-    });
-  });
-  var z = $('#mbZoom'), zi = $('#mbZoomImg');
-  var open = function (img) { zi.src = img.dataset.full || img.src; zi.alt = img.alt; $('#mbZoomT').textContent = img.alt; $('#mbZoomA').href = zi.src; z.hidden = false; document.body.style.overflow = 'hidden'; };
-  var close = function () { z.hidden = true; document.body.style.overflow = ''; };
-  [fi, ui].forEach(function (img) { img.addEventListener('click', function () { open(img); }); });
-  z.querySelector('.bar button').addEventListener('click', close);
-  zi.addEventListener('click', close);
-  addEventListener('keydown', function (e) { if (e.key === 'Escape' && !z.hidden) close(); });
-})();
-</script>
-<script>
-/* Chọn căn trên mặt bằng tầng 8–19 */
-(function(){
-var U=[["24", 22.0, 24.34, 7.67, 14.34, 94.9, 86.3, "3BR"], ["25", 29.67, 24.34, 4.8, 9.15, 33.9, 30.1, "STU"], ["26", 34.47, 24.34, 6.07, 13.87, 65.4, 58.7, "2BR"], ["27", 32.8, 38.21, 7.73, 6.13, 36.8, 32.6, "STU"], ["28", 32.8, 44.34, 7.73, 8.21, 46.5, 41.8, "1BR"], ["29", 40.53, 45.09, 5.6, 14.91, 61.6, 55.8, "1BR+"], ["30", 46.13, 45.09, 5.8, 14.91, 67.0, 60.8, "1BR+"], ["31", 51.93, 45.09, 5.8, 14.91, 67.0, 60.8, "1BR+"], ["32", 57.73, 45.09, 5.6, 14.91, 61.6, 55.8, "1BR+"], ["02", 63.33, 38.21, 7.53, 6.13, 36.8, 32.6, "STU"], ["01", 63.33, 44.34, 7.53, 8.21, 46.5, 41.8, "1BR"], ["03", 63.33, 24.34, 6.0, 13.87, 65.4, 58.7, "2BR"], ["03A", 69.33, 24.34, 4.67, 9.15, 33.9, 30.1, "STU"], ["05", 74.0, 24.34, 7.87, 14.34, 94.9, 86.3, "3BR"], ["23", 22.0, 39.43, 9.2, 8.21, 58.4, 53, "1BR+"], ["22", 22.0, 47.64, 9.2, 8.02, 58.4, 53, "1BR+"], ["21", 22.0, 55.66, 9.2, 7.74, 58.4, 53, "1BR+"], ["20", 22.0, 63.4, 9.2, 5.19, 38.2, 33.2, "STU"], ["19", 22.0, 68.58, 7.67, 11.6, 70.5, 63.4, "2BR"], ["18", 29.67, 68.58, 4.8, 11.6, 33.9, 30.1, "STU"], ["17", 34.47, 68.58, 5.93, 11.6, 52.3, 47.5, "1BR+"], ["16", 40.4, 62.45, 5.73, 15.09, 67.0, 61, "1BR+"], ["15", 46.13, 62.45, 5.8, 15.09, 67.0, 61, "1BR+"], ["12B", 51.93, 62.45, 5.8, 15.09, 67.0, 61, "1BR+"], ["12A", 57.73, 62.45, 5.6, 15.09, 67.0, 61, "1BR+"], ["12", 63.33, 68.58, 6.0, 11.6, 55.3, 50.2, "1BR+"], ["11", 69.33, 68.58, 4.67, 11.6, 33.9, 30.1, "STU"], ["10", 74.0, 68.58, 7.87, 11.6, 70.5, 63.2, "2BR"], ["09", 72.53, 63.4, 9.33, 5.19, 38.2, 33.2, "STU"], ["08", 72.53, 55.66, 9.33, 7.74, 58.4, 53, "1BR+"], ["07", 72.53, 47.64, 9.33, 8.02, 58.4, 53, "1BR+"], ["06", 72.53, 39.43, 9.33, 8.21, 58.4, 53, "1BR+"]];
-var B='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/';
-var T={'STU':['Studio',35,'studio'],'1BR':['1 phòng ngủ',50,'1pn'],'1BR+':['1 phòng ngủ +',50,'1pn-plus'],'2BR':['2 phòng ngủ',75,'2pn-2wc'],'3BR':['3 phòng ngủ',100,'3pn']};
-var LAY='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@70196250c83ab0bddfcc2863738bc92932e19128/landing-pages/assets/fourstower/img/can-f2/f2-layout-u-',NOLAY={'02':1,'27':1};
-var $=function(s){return document.querySelector(s)},hs=$('#mbHs'),pk=$('#mbPick'),cur=null,fl='15';
-var n=function(x){return String(x).replace('.',',')};
-U.forEach(function(u){var b=document.createElement('button');b.type='button';b.style.cssText='left:'+u[1]+'%;top:'+u[2]+'%;width:'+u[3]+'%;height:'+u[4]+'%';b.setAttribute('aria-label','Căn số '+u[0]+', '+T[u[7]][0]+', thông thủy '+n(u[6])+' m²');b.dataset.c=u[0];
- b.addEventListener('click',function(e){e.stopPropagation();pick(u,b)});hs.appendChild(b)});
-function code(){return 'F2-'+(/^\d[AB]?$/.test(fl)?'0'+fl:fl)+'-'+cur[0]}
-function upd(){if(!cur)return;var t=T[cur[7]];$('#pkCode').textContent=code();
- $('#pkMeta').innerHTML='<b>'+t[0]+'</b> · Tim tường '+n(cur[5])+' m² · Thông thủy '+n(cur[6])+' m²';
- $('#pkGift').innerHTML='🎁 Quà nội thất Nhà Xinh <b>'+t[1]+' triệu</b> trừ thẳng vào giá';
- $('#pkInterest').value='ADS – chọn căn '+code();$('#pkNeed').value='Căn '+code()+' · '+t[0]+' · TT '+n(cur[6])+' m²';
- $('#pkBtn').textContent='Nhận bảng giá căn '+code()+' →'}
-function pick(u,b){cur=u;hs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var t=T[u[7]];
- var im=$('#pkImg');im.src=NOLAY[u[0]]?B+'toa-f2-can-'+t[2]+'-fours-tower.jpg':LAY+u[0].toLowerCase()+'.jpg';im.alt='Mặt bằng căn '+t[0]+' Tòa F2 FourS Tower';
- pk.hidden=false;upd();pk.scrollIntoView({behavior:'smooth',block:'nearest'});try{gtag('event','select_unit',{event_label:'F2-'+u[0]})}catch(e){}}
-document.querySelectorAll('#pkFloors button').forEach(function(b){b.addEventListener('click',function(){fl=b.dataset.f;document.querySelectorAll('#pkFloors button').forEach(function(x){x.classList.toggle('on',x===b)});upd()})});
-document.querySelectorAll('#mbFloors button').forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.k==='tang-8-19';hs.hidden=!on;if(!on)pk.hidden=true})});
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){hs.classList.add('pulse');io.disconnect()}},{threshold:.5});io.observe(hs)}
+/* Mô hình 3D chọn căn hiện thẳng trên trang (tải khi khách cuộn gần tới) */
+(function(){var box=document.getElementById('v3d');if(!box)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@b25620ed6687e69c501d0f088fabd74e2ffd5fc9/projects/fours/360-fours/f2-3d-nhung.html',done=false;
+function load(){if(done)return;done=true;fetch(SRC).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var f=document.createElement('iframe');f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.setAttribute('allowfullscreen','');f.allow='fullscreen; accelerometer; gyroscope';f.srcdoc=t;box.innerHTML='';box.appendChild(f)}).catch(function(){done=false;box.querySelector('.v3d-load').textContent='Chưa tải được mô hình – chạm để thử lại'})}
+box.addEventListener('click',function(){if(!box.querySelector('iframe'))load()});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){load();io.disconnect()}},{rootMargin:'900px 0px'});io.observe(box)}else load();
+var seen=false;if('IntersectionObserver' in window)new IntersectionObserver(function(es){if(es[0].isIntersecting&&!seen){seen=true;try{sessionStorage.setItem('chat_teased','1');var ct=document.getElementById('chatTeaser');if(ct)ct.hidden=true}catch(e){}}},{threshold:.4}).observe(box);
 })();
 </script>
 
 
-<!-- TOÀN CẢNH 360° -->
-<section id="tour-360" aria-labelledby="h-360" style="background:var(--green-900);color:#fff">
-  <div class="container">
-    <div class="center rv">
-      <span class="eyebrow" style="color:var(--gold-light)">Toàn cảnh 360°</span>
-      <h2 class="title" id="h-360" style="color:#fff">Đứng giữa khu đất, xoay một vòng – <em style="color:var(--gold-light)">sông, biển, núi quanh Tòa F2</em></h2>
-      <p class="lead" style="color:rgba(255,255,255,.85)">Ảnh flycam thực tế chụp ngay trên khu đất, có đánh dấu mặt bằng các tòa: Tòa F2 (Mai), sông Cổ Cò, bãi tắm Sơn Thủy, Ngũ Hành Sơn, núi Sơn Trà. Kéo để xoay, bấm ⛶ để xem toàn màn hình.</p>
-    </div>
-    <div class="t360-box rv">
-      <button type="button" class="t360" data-pano="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@d9bfb2002ec5937ffd47ebf8ef59a4a13499c0df/landing-pages/assets/toan-canh-360-sun-fours-tower.jpg" aria-label="Xem ảnh 360 độ toàn cảnh khu đất Sun FourS Tower"><img src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@d9bfb2002ec5937ffd47ebf8ef59a4a13499c0df/landing-pages/assets/toan-canh-360-sun-fours-tower-800.jpg" width="800" height="450" alt="Toàn cảnh 360° khu đất Sun FourS Tower: Tòa F2, sông Cổ Cò, bãi tắm Sơn Thủy, Ngũ Hành Sơn" loading="lazy" decoding="async"><span class="t360-play">▶ Bấm để xoay 360°</span></button>
-    </div>
-    <p class="center" style="margin-top:24px"><button type="button" class="btn btn-gold" data-pop data-interest="ADS – căn view đẹp, mục 360" data-title="Căn view biển – sông nào còn trống?" data-sub="Danh sách căn view đẹp Tòa F2 còn trống, kèm mặt bằng và giá sau chiết khấu – gửi qua Zalo." data-btn="Gửi danh sách cho tôi →">Xem căn view đẹp còn trống</button></p>
-  </div>
-</section>
 
 <!-- HÌNH ẢNH -->
 <section id="hinh-anh" style="padding-top:0">
@@ -1868,12 +1769,6 @@ function p(n){return (n<10?'0':'')+n}
 function t(){var s=Math.floor((END-Date.now())/1000);if(s<=0){w.forEach(function(e){e.style.display='none'});return}
 var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,txt=(d?d+' ngày ':'')+p(hh)+':'+p(m)+':'+p(x);els.forEach(function(e){e.textContent=txt});setTimeout(t,1000)}t()})();
 </script>
-<script>
-/* Mô hình 3D chọn căn: bản riêng cho web (không cần đăng nhập), chỉ tải khi khách bấm */
-(function(){var b=document.getElementById('v360Btn');if(!b)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@b25620ed6687e69c501d0f088fabd74e2ffd5fc9/projects/fours/360-fours/f2-3d-nhung.html';
-b.addEventListener('click',function(){var s=b.querySelector('span');try{sessionStorage.setItem('chat_teased','1');var ct=document.getElementById('chatTeaser');if(ct)ct.hidden=true}catch(e){}if(s)s.textContent='Đang tải mô hình 3D...';
-fetch(SRC).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var f=document.createElement('iframe');f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.setAttribute('allowfullscreen','');f.allow='fullscreen; accelerometer; gyroscope';f.srcdoc=t;b.replaceWith(f);try{gtag('event','open_3d_f2')}catch(e){}})
-.catch(function(){if(s)s.textContent='Chưa tải được – bấm thử lại'});});})();
-</script>
+
 </body>
 </html>
