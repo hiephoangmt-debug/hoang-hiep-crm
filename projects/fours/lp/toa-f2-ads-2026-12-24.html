@@ -468,7 +468,7 @@ footer nav a{color:#ffb067}
 .pk-code{font-size:30px;font-weight:800;color:var(--green-900);margin:2px 0 4px;font-variant-numeric:tabular-nums}
 .pk-meta{margin:0 0 6px;color:var(--ink)}.pk-gift{margin:0 0 10px;font-size:14px;color:#b4450a;background:#fff3e8;border-radius:8px;padding:6px 10px;display:inline-block}
 .pk-flab{margin:4px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}
-.pk-floors{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.pk-floors button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.pk-floors{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.pk-floors button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 0;min-width:46px;font:inherit;font-size:14px;cursor:pointer}
 .pk-floors button.on{background:var(--green-800);border-color:var(--green-800);color:#fff}
 .pk-form{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pk-form input{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px}.pk-form button{grid-column:1/-1}
 .pk-ct{display:flex;gap:8px;margin-top:8px}.pk-ct .btn{flex:1;text-align:center;padding:11px 10px;font-size:14px}.pk-zalo{background:#0068ff;color:#fff}.pk-call{background:var(--green-800);color:#fff}
@@ -786,8 +786,8 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
         <p class="pk-code" id="pkCode">F2-xx-24</p>
         <p class="pk-meta" id="pkMeta"></p>
         <p class="pk-gift" id="pkGift"></p>
-        <p class="pk-flab">Tầng mong muốn</p>
-        <div class="pk-floors" id="pkFloors"><button type="button" data-f="8–11">Tầng 8–11</button><button type="button" data-f="12–15">Tầng 12–15</button><button type="button" data-f="16–19" class="on">Tầng 16–19</button></div>
+        <p class="pk-flab">Chọn tầng (tòa F2 không có tầng 13, 14 – thay bằng 12A, 12B)</p>
+        <div class="pk-floors" id="pkFloors"><button type="button" data-f="8">8</button><button type="button" data-f="9">9</button><button type="button" data-f="10">10</button><button type="button" data-f="11">11</button><button type="button" data-f="12">12</button><button type="button" data-f="12A">12A</button><button type="button" data-f="12B">12B</button><button type="button" data-f="15" class="on">15</button><button type="button" data-f="16">16</button><button type="button" data-f="17">17</button><button type="button" data-f="18">18</button><button type="button" data-f="19">19</button></div>
         <form class="lead-form pk-form" id="pkForm">
           <input name="phone" type="tel" placeholder="Số điện thoại / Zalo *" autocomplete="tel" required pattern="[0-9 +.]{9,14}" inputmode="tel" aria-label="Số điện thoại / Zalo">
           <input name="name" placeholder="Tên anh/chị (không bắt buộc)" autocomplete="name" aria-label="Tên">
@@ -848,21 +848,22 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 <script>
 /* Chọn căn trên mặt bằng tầng 8–19 */
 (function(){
-var U=[["24", 22.0, 24.34, 7.67, 14.34, 94.9, 86.3, "3pn"], ["25", 29.67, 24.34, 4.8, 9.15, 33.9, 30.1, "studio"], ["26", 34.47, 24.34, 6.07, 13.87, 65.4, 58.7, "2pn-2wc-goc"], ["27", 32.8, 38.21, 7.73, 6.13, 36.8, 32.6, "1pn"], ["28", 32.8, 44.34, 7.73, 8.21, 46.5, 41.8, "1pn-plus"], ["29", 40.53, 45.09, 5.6, 14.91, 61.6, 55.8, "2pn-2wc"], ["30", 46.13, 45.09, 5.8, 14.91, 67.0, 60.8, "2pn-2wc"], ["31", 51.93, 45.09, 5.8, 14.91, 67.0, 60.8, "2pn-2wc"], ["32", 57.73, 45.09, 5.6, 14.91, 61.6, 55.8, "2pn-2wc"], ["02", 63.33, 38.21, 7.53, 6.13, 36.8, 32.6, "1pn"], ["01", 63.33, 44.34, 7.53, 8.21, 46.5, 41.8, "1pn-plus"], ["03", 63.33, 24.34, 6.0, 13.87, 65.4, 58.7, "2pn-2wc-goc"], ["3A", 69.33, 24.34, 4.67, 9.15, 33.9, 30.1, "studio"], ["05", 74.0, 24.34, 7.87, 14.34, 94.9, 86.3, "3pn"], ["23", 22.0, 39.43, 9.2, 8.21, 58.4, 53.0, "2pn-1wc"], ["22", 22.0, 47.64, 9.2, 8.02, 58.4, 53.0, "2pn-1wc"], ["21", 22.0, 55.66, 9.2, 7.74, 58.4, 53.0, "2pn-1wc"], ["20", 22.0, 63.4, 9.2, 5.19, 38.2, 33.2, "1pn"], ["19", 22.0, 68.58, 7.67, 11.6, 70.5, 63.4, "2pn-2wc-goc"], ["18", 29.67, 68.58, 4.8, 11.6, 33.9, 30.1, "studio"], ["17", 34.47, 68.58, 5.93, 11.6, 52.3, 47.5, "2pn-1wc"], ["16", 40.4, 62.45, 5.73, 15.09, 67.0, 61.0, "2pn-2wc"], ["15", 46.13, 62.45, 5.8, 15.09, 67.0, 61.0, "2pn-2wc"], ["12B", 51.93, 62.45, 5.8, 15.09, 67.0, 61.0, "2pn-2wc"], ["12A", 57.73, 62.45, 5.6, 15.09, 67.0, 61.0, "2pn-2wc"], ["12", 63.33, 68.58, 6.0, 11.6, 55.3, 50.2, "2pn-1wc"], ["11", 69.33, 68.58, 4.67, 11.6, 33.9, 30.1, "studio"], ["10", 74.0, 68.58, 7.87, 11.6, 70.5, 63.2, "2pn-2wc-goc"], ["09", 72.53, 63.4, 9.33, 5.19, 38.2, 33.2, "1pn"], ["08", 72.53, 55.66, 9.33, 7.74, 58.4, 53.0, "2pn-1wc"], ["07", 72.53, 47.64, 9.33, 8.02, 58.4, 53.0, "2pn-1wc"], ["06", 72.53, 39.43, 9.33, 8.21, 58.4, 53.0, "2pn-1wc"]];
+var U=[["24", 22.0, 24.34, 7.67, 14.34, 94.9, 86.3, "3BR"], ["25", 29.67, 24.34, 4.8, 9.15, 33.9, 30.1, "STU"], ["26", 34.47, 24.34, 6.07, 13.87, 65.4, 58.7, "2BR"], ["27", 32.8, 38.21, 7.73, 6.13, 36.8, 32.6, "STU"], ["28", 32.8, 44.34, 7.73, 8.21, 46.5, 41.8, "1BR"], ["29", 40.53, 45.09, 5.6, 14.91, 61.6, 55.8, "1BR+"], ["30", 46.13, 45.09, 5.8, 14.91, 67.0, 60.8, "1BR+"], ["31", 51.93, 45.09, 5.8, 14.91, 67.0, 60.8, "1BR+"], ["32", 57.73, 45.09, 5.6, 14.91, 61.6, 55.8, "1BR+"], ["02", 63.33, 38.21, 7.53, 6.13, 36.8, 32.6, "STU"], ["01", 63.33, 44.34, 7.53, 8.21, 46.5, 41.8, "1BR"], ["03", 63.33, 24.34, 6.0, 13.87, 65.4, 58.7, "2BR"], ["03A", 69.33, 24.34, 4.67, 9.15, 33.9, 30.1, "STU"], ["05", 74.0, 24.34, 7.87, 14.34, 94.9, 86.3, "3BR"], ["23", 22.0, 39.43, 9.2, 8.21, 58.4, 53, "1BR+"], ["22", 22.0, 47.64, 9.2, 8.02, 58.4, 53, "1BR+"], ["21", 22.0, 55.66, 9.2, 7.74, 58.4, 53, "1BR+"], ["20", 22.0, 63.4, 9.2, 5.19, 38.2, 33.2, "STU"], ["19", 22.0, 68.58, 7.67, 11.6, 70.5, 63.4, "2BR"], ["18", 29.67, 68.58, 4.8, 11.6, 33.9, 30.1, "STU"], ["17", 34.47, 68.58, 5.93, 11.6, 52.3, 47.5, "1BR+"], ["16", 40.4, 62.45, 5.73, 15.09, 67.0, 61, "1BR+"], ["15", 46.13, 62.45, 5.8, 15.09, 67.0, 61, "1BR+"], ["12B", 51.93, 62.45, 5.8, 15.09, 67.0, 61, "1BR+"], ["12A", 57.73, 62.45, 5.6, 15.09, 67.0, 61, "1BR+"], ["12", 63.33, 68.58, 6.0, 11.6, 55.3, 50.2, "1BR+"], ["11", 69.33, 68.58, 4.67, 11.6, 33.9, 30.1, "STU"], ["10", 74.0, 68.58, 7.87, 11.6, 70.5, 63.2, "2BR"], ["09", 72.53, 63.4, 9.33, 5.19, 38.2, 33.2, "STU"], ["08", 72.53, 55.66, 9.33, 7.74, 58.4, 53, "1BR+"], ["07", 72.53, 47.64, 9.33, 8.02, 58.4, 53, "1BR+"], ["06", 72.53, 39.43, 9.33, 8.21, 58.4, 53, "1BR+"]];
 var B='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@e7d68ad6ad1e3261f135cc653c55e6c700a276b0/landing-pages/assets/fourstower/img/';
-var T={'studio':['Studio',35],'1pn':['1 phòng ngủ',50],'1pn-plus':['1 phòng ngủ +',50],'2pn-1wc':['2 phòng ngủ · 1 WC',75],'2pn-2wc':['2 phòng ngủ · 2 WC',75],'2pn-2wc-goc':['2 phòng ngủ góc · 2 WC',75],'3pn':['3 phòng ngủ',100]};
-var $=function(s){return document.querySelector(s)},hs=$('#mbHs'),pk=$('#mbPick'),cur=null,fl='16–19';
+var T={'STU':['Studio',35,'studio'],'1BR':['1 phòng ngủ',50,'1pn'],'1BR+':['1 phòng ngủ +',50,'1pn-plus'],'2BR':['2 phòng ngủ',75,'2pn-2wc'],'3BR':['3 phòng ngủ',100,'3pn']};
+var LAY='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@70196250c83ab0bddfcc2863738bc92932e19128/landing-pages/assets/fourstower/img/can-f2/f2-layout-u-',NOLAY={'02':1,'27':1};
+var $=function(s){return document.querySelector(s)},hs=$('#mbHs'),pk=$('#mbPick'),cur=null,fl='15';
 var n=function(x){return String(x).replace('.',',')};
-U.forEach(function(u){var b=document.createElement('button');b.type='button';b.style.cssText='left:'+u[1]+'%;top:'+u[2]+'%;width:'+u[3]+'%;height:'+u[4]+'%';b.setAttribute('aria-label','Căn F2-xx-'+u[0]+', '+T[u[7]][0]+', thông thủy '+n(u[6])+' m²');b.dataset.c=u[0];
+U.forEach(function(u){var b=document.createElement('button');b.type='button';b.style.cssText='left:'+u[1]+'%;top:'+u[2]+'%;width:'+u[3]+'%;height:'+u[4]+'%';b.setAttribute('aria-label','Căn số '+u[0]+', '+T[u[7]][0]+', thông thủy '+n(u[6])+' m²');b.dataset.c=u[0];
  b.addEventListener('click',function(e){e.stopPropagation();pick(u,b)});hs.appendChild(b)});
 function code(){return 'F2-'+fl+'-'+cur[0]}
-function upd(){if(!cur)return;var t=T[cur[7]];$('#pkCode').textContent='F2-xx-'+cur[0];
- $('#pkMeta').innerHTML='<b>'+t[0]+'</b> · Tim tường '+n(cur[5])+' m² · Thông thủy '+n(cur[6])+' m² · tầng '+fl;
+function upd(){if(!cur)return;var t=T[cur[7]];$('#pkCode').textContent=code();
+ $('#pkMeta').innerHTML='<b>'+t[0]+'</b> · Tim tường '+n(cur[5])+' m² · Thông thủy '+n(cur[6])+' m²';
  $('#pkGift').innerHTML='🎁 Quà nội thất Nhà Xinh <b>'+t[1]+' triệu</b> trừ thẳng vào giá';
- $('#pkInterest').value='ADS – chọn căn F2-xx-'+cur[0]+' (tầng '+fl+')';$('#pkNeed').value='Căn số '+cur[0]+' · '+t[0]+' · TT '+n(cur[6])+' m² · tầng mong muốn '+fl;
- $('#pkBtn').textContent='Nhận bảng giá căn F2-xx-'+cur[0]+' →'}
+ $('#pkInterest').value='ADS – chọn căn '+code();$('#pkNeed').value='Căn '+code()+' · '+t[0]+' · TT '+n(cur[6])+' m²';
+ $('#pkBtn').textContent='Nhận bảng giá căn '+code()+' →'}
 function pick(u,b){cur=u;hs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var t=T[u[7]];
- var im=$('#pkImg');im.src=B+'toa-f2-can-'+u[7]+'-fours-tower.jpg';im.alt='Mặt bằng căn '+t[0]+' Tòa F2 FourS Tower';
+ var im=$('#pkImg');im.src=NOLAY[u[0]]?B+'toa-f2-can-'+t[2]+'-fours-tower.jpg':LAY+u[0].toLowerCase()+'.jpg';im.alt='Mặt bằng căn '+t[0]+' Tòa F2 FourS Tower';
  pk.hidden=false;upd();pk.scrollIntoView({behavior:'smooth',block:'nearest'});try{gtag('event','select_unit',{event_label:'F2-'+u[0]})}catch(e){}}
 document.querySelectorAll('#pkFloors button').forEach(function(b){b.addEventListener('click',function(){fl=b.dataset.f;document.querySelectorAll('#pkFloors button').forEach(function(x){x.classList.toggle('on',x===b)});upd()})});
 document.querySelectorAll('#mbFloors button').forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.k==='tang-8-19';hs.hidden=!on;if(!on)pk.hidden=true})});
