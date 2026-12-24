@@ -5421,7 +5421,7 @@ HTML
 	/* ---------------- 17/12 10:15 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'penthouse-spana-tower',
-		'rev'      => 1, // 24/12: link tới trang dự án Penthouse Spana Tower.
+		'rev'      => 2, // 24/12: link tới trang dự án Penthouse Spana Tower.
 		'title'    => 'Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá',
 		'excerpt'  => 'Penthouse Spana Tower gồm 52 căn trên tầng 22 – tầng trên cùng của hai tòa S1 (27 căn) và S2 (25 căn) ở chân cầu Hòa Xuân. Hiệp tổng hợp loại căn, diện tích, gợi ý duplex tầng lửng, giá tham khảo và cách thanh toán.',
 		'keyword'  => 'penthouse Spana Tower',
@@ -6373,7 +6373,7 @@ HTML
 		/* ---------------- 24/12 12:30 – Giáng sinh Casamia Hội An: bộ ảnh anh Hiệp gửi 24/12/2026 (resort Nhaan, lối đi, biệt thự ven hồ, dãy shophouse). Chờ anh Hiệp trả lời "đăng". */
 	$posts[] = array(
 		'slug'     => 'giang-sinh-casamia-hoi-an',
-		'rev'      => 1, // 24/12: nạp lại sau khi web tải xong ảnh trong bài.
+		'rev'      => 2, // 24/12: nạp lại sau khi web tải xong ảnh trong bài.
 		'title'    => 'Giáng sinh ở Casamia Hội An: đèn lồng, cây thông mây tre và resort Nhaan trang trí Noel',
 		'excerpt'  => 'Giáng sinh Casamia Hội An năm nay mang màu riêng: cây thông ghép đèn lồng, nơ nhung đỏ trên lồng tre, lối đi treo đèn mây giữa vườn. Hiệp chia sẻ bộ ảnh thực tế và vài điều về cuộc sống ở khu biệt thự sinh thái Võng Nhi.',
 		'keyword'  => 'Giáng sinh Casamia Hội An',

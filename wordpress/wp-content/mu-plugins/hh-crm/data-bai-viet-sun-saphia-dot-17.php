@@ -18,7 +18,7 @@ function hh_posts_sun_saphia_dot_17( $posts ) {
 	/* ---------------- 14/12 11:30 – Giáng sinh ---------------- */
 	$posts[] = array(
 		'slug'     => 'giang-sinh-gan-sun-saphia-residence',
-		'rev'      => 1, // 24/12: link tới bài Giáng sinh Casamia Hội An.
+		'rev'      => 2, // 24/12: link tới bài Giáng sinh Casamia Hội An.
 		'title'    => 'Giáng sinh gần Sun Saphia Residence 2026: chợ Giáng sinh hơn 70 gian hàng, nhà thờ, phố cổ Hội An và sân bay trang hoàng',
 		'excerpt'  => 'Giáng sinh gần Sun Saphia Residence có gì? Chợ Giáng sinh Đà Nẵng hơn 70 gian hàng trên trục Võ Nguyên Giáp, nhà thờ Chính tòa, phố cổ Hội An đèn lồng và khách sạn Hội An kín 90% phòng từ 24/12.',
 		'keyword'  => 'Giáng sinh gần Sun Saphia Residence',
