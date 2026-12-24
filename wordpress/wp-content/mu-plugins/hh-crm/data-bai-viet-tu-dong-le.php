@@ -6368,6 +6368,82 @@ HTML
 		),
 		'sources'  => array( 'https://tuoitre.vn/hoiana-shores-duoc-chon-dang-cai-giai-golf-nghiep-du-nam-chau-a-thai-binh-duong-100261031082742624.htm' ),
 	);
+		/* ---------------- Nháp 24/12 – Giáng sinh Casamia Hội An: bộ ảnh anh Hiệp gửi 24/12/2026 (resort Nhaan, lối đi, biệt thự ven hồ, dãy shophouse). Chờ anh Hiệp trả lời "đăng". */
+	$posts[] = array(
+		'slug'     => 'giang-sinh-casamia-hoi-an',
+		'title'    => 'Giáng sinh ở Casamia Hội An: đèn lồng, cây thông mây tre và resort Nhaan trang trí Noel',
+		'excerpt'  => 'Giáng sinh Casamia Hội An năm nay mang màu riêng: cây thông ghép đèn lồng, nơ nhung đỏ trên lồng tre, lối đi treo đèn mây giữa vườn. Hiệp chia sẻ bộ ảnh thực tế và vài điều về cuộc sống ở khu biệt thự sinh thái Võng Nhi.',
+		'keyword'  => 'Giáng sinh Casamia Hội An',
+		'keywords_extra' => array( 'Noel Casamia Hội An', 'resort Nhaan Hội An', 'biệt thự Casamia Hội An' ),
+		'project'  => 'casamia-hoi-an',
+		'schedule' => '2099-01-01 00:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Casamia', 'Hội An' ),
+		'image'    => 'plugin:img/casamia-hoi-an/casamia-hoi-an-resort-nhaan-tapestry-collection-by-hilton.jpg',
+		'image_alt' => 'Giáng sinh Casamia Hội An – cổng resort Nhaan thắt nơ đỏ như hộp quà Noel (ảnh thực tế 12/2026)',
+		'content'  => <<<HTML
+<p><strong>Giáng sinh Casamia Hội An</strong> năm 2026 không có tuyết giả hay cây thông nhựa cao vút. Thay vào đó là cây thông ghép từ đèn lồng đỏ vàng, nơ nhung đỏ thắt trên lồng tre, lối đi treo đèn mây giữa vườn cây xanh. Bộ ảnh dưới đây chụp thực tế tại khu nghỉ dưỡng Nhaan và khu biệt thự Casamia ở Võng Nhi, Cẩm Thanh, cách phố cổ Hội An chừng 5 km.</p>
+<p>Hiệp gom lại bộ ảnh, kèm vài thông tin về khu này cho anh chị đang tìm một nơi nghỉ lễ cuối năm, hoặc đang cân nhắc một căn biệt thự sinh thái gần phố cổ.</p>
+<!--hh-featured-->
+
+<h2>Giáng sinh Casamia Hội An: Noel theo kiểu làng quê Việt</h2>
+<p>Điểm dễ nhận ra nhất của Giáng sinh Casamia Hội An là chất liệu. Ban trang trí dùng mây tre, đèn lồng, quả châu nhung và nơ đỏ, đặt cạnh tường bê tông trần và mảng cây xanh phủ kín ban công. Không khí Giáng sinh Casamia Hội An vì thế ấm nhưng không lòe loẹt, hợp với kiến trúc xanh của khu.</p>
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-cay-thong-long-den-sanh.jpg|Giáng sinh Casamia Hội An: cây thông ghép đèn lồng đỏ vàng ở sảnh, phía trước là cụm lồng tre thắt nơ nhung (ảnh thực tế)-->
+<p>Trong sảnh, biểu tượng của Giáng sinh Casamia Hội An là cây thông cao nhiều tầng được ghép hoàn toàn bằng đèn lồng đỏ và vàng, mỗi tầng quấn dây xanh và thắt nơ nhung. Phía trước là cụm lồng tre đan, đầu mỗi lồng cài một chiếc nơ đỏ, trên cùng là ngôi sao đèn LED. Đứng ở góc nào trong sảnh cũng chụp được một tấm ảnh đẹp.</p>
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-cay-thong-den-long-do-vang.jpg|Cây thông đèn lồng nhìn qua khung cửa – điểm chụp ảnh được khách thích nhất mùa Giáng sinh-->
+
+<h2>Lối đi đèn mây và quầy bar mùa Giáng sinh Casamia Hội An</h2>
+<p>Ra ngoài vườn, lối lát đá nhỏ dẫn vào khu phòng được cắm hai hàng cột tre, mỗi cột treo một chiếc đèn mây đan thắt khăn đỏ. Hai bên là hoa ban tím, hoa giấy và thảm cây bụi xanh mướt. Buổi tối khi đèn bật lên, cả lối đi – góc đẹp nhất của Giáng sinh Casamia Hội An – thành một đường hầm ánh vàng.</p>
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-loi-di-den-long-den-may.jpg|Lối đi treo đèn mây và khăn đỏ giữa vườn cây, dẫn vào khu phòng (ảnh thực tế)-->
+<p>Ở quầy bar, Giáng sinh Casamia Hội An chọn tông trắng kem: nhà bánh gừng, hai cây thông trắng trang trí quả châu, chú người tuyết đội mũ đỏ và dải kim tuyến xanh chạy dọc mặt quầy. Ngoài sân, cây sứ được treo quả châu nhung cam và trái thông khô – chi tiết nhỏ nhưng đủ để nhận ra mùa lễ đã về.</p>
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-quay-bar-trang-tri-noel.jpg|Quầy bar trang trí Noel tông trắng kem với nhà bánh gừng, cây thông trắng và người tuyết-->
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-qua-chau-trang-tri-cay-xanh.jpg|Quả châu nhung và trái thông treo trên cành sứ, phía sau là mặt tòa nhà phủ cây xanh-->
+
+<h2>Resort Nhaan: khách sạn Tapestry Collection by Hilton đầu tiên tại Việt Nam</h2>
+<p>Phần lớn ảnh trang trí trong bài chụp ở Nhaan Resort &amp; Spa Hội An. Theo thông cáo của Hilton, đây là khách sạn đầu tiên tại Việt Nam thuộc thương hiệu Tapestry Collection by Hilton, gồm 174 phòng nằm bên sông nước Võng Nhi. Kiến trúc do KTS Võ Trọng Nghĩa thiết kế theo hướng đưa cây xanh vào công trình: mỗi ban công là một bồn cây, mảng xanh rủ xuống phủ kín mặt tiền.</p>
+<!--hh-img:img/casamia-hoi-an/casamia-hoi-an-resort-nhaan-tapestry-collection-by-hilton.jpg|Cổng resort Nhaan Hội An thắt nơ đỏ như hộp quà mùa Giáng sinh, mặt tiền phủ cây xanh-->
+<p>Resort cách phố cổ Hội An khoảng 5 km và cách biển Cửa Đại khoảng 750 m, có hồ bơi vô cực, spa trên mái và bốn nhà hàng. Ngày thường, khu này đã là chỗ nghỉ yên tĩnh cho khách muốn tránh đám đông phố cổ; mùa Giáng sinh Casamia Hội An, cổng chính được bọc nơ đỏ như một hộp quà lớn.</p>
+<!--hh-img:img/casamia-hoi-an/giang-sinh-casamia-hoi-an-loi-vao-resort-nhaan.jpg|Lối vào resort Nhaan: bãi xe đạp cho khách, vườn cây nhiệt đới và tường cổng thắt nơ Giáng sinh-->
+
+<h2>Biệt thự và shophouse Casamia Hội An quanh resort</h2>
+<p>Bước ra khỏi resort là khu ở của <a href="/du-an/casamia-hoi-an/">Casamia Hội An</a>: quần thể biệt thự sinh thái khoảng 15,6 ha với 216 căn gồm shophouse, biệt thự song lập, đơn lập và biệt thự VIP, nằm trong vùng lõi khu dự trữ sinh quyển thế giới Cù Lao Chàm – Hội An. Dự án đã bàn giao, nhiều căn đã có người ở.</p>
+<!--hh-img:img/casamia-hoi-an/casamia-hoi-an-biet-thu-ven-ho-loi-di-dao.jpg|Biệt thự Casamia Hội An mái ngói dốc bên hồ, lối đi dạo có ban công ngắm cảnh (ảnh thực tế)-->
+<p>Biệt thự mái ngói dốc lấy cảm hứng nhà phố cổ, xếp dọc mặt hồ, có lối đi dạo và ban công nhìn ra nước. Dọc trục đường chính là dãy shophouse ba tầng đã có cửa hàng tiện lợi và nhiều mặt bằng kinh doanh, đủ cho nhu cầu mua sắm hằng ngày của cư dân và khách nghỉ.</p>
+<!--hh-img:img/casamia-hoi-an/casamia-hoi-an-day-shophouse-mat-duong.jpg|Dãy shophouse Casamia Hội An mặt đường chính, tầng trệt đã có cửa hàng tiện lợi-->
+<p>Cùng chủ đầu tư còn có hai dự án đang mở bán ở Hội An: <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca</a> với chuỗi công viên nội khu (xem <a href="/tien-ich-casamia-balanca-5-cong-vien/">tiện ích Casamia Balanca</a>) và <a href="/du-an/casamia-calm-hoi-an/">Casamia Calm</a>. Ai thích không khí ở Casamia Hội An có thể xem hai dự án này nếu muốn mua mới.</p>
+
+<h2>Đón Giáng sinh ở Casamia Hội An: vài gợi ý</h2>
+<ul>
+<li><strong>Chụp ảnh:</strong> đến dự Giáng sinh Casamia Hội An nên đi buổi sáng khi trời dịu, lối đi đèn mây và vườn hoa ban lên màu đẹp; tối nên quay lại sảnh để chụp cây thông đèn lồng.</li>
+<li><strong>Đi lại:</strong> từ phố cổ đi xe khoảng 10 – 15 phút, có thể đạp xe men theo đường làng Cẩm Thanh.</li>
+<li><strong>Kết hợp:</strong> buổi chiều ra biển Cửa Đại, tối về phố cổ thả đèn hoa đăng.</li>
+</ul>
+<!--hh-img:img/casamia-hoi-an/casamia-hoi-an-hoa-ban-tim.jpg|Hoa ban tím nở trong khu Casamia Hội An dịp cuối năm-->
+<p>So với Giáng sinh Casamia Hội An, không khí Noel ở Đà Nẵng lại khác hẳn – sôi động, nhiều ánh đèn hơn. Anh chị có thể so sánh với bài <a href="/giang-sinh-gan-sun-saphia-residence/">Giáng sinh gần Sun Saphia Residence</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Hiệp thích Giáng sinh Casamia Hội An vì nó cho thấy đúng tinh thần của khu: sống chậm, gần thiên nhiên, dùng vật liệu địa phương thay vì đồ trang trí đại trà. Với người mua biệt thự nghỉ dưỡng, một khu đã vận hành thật – có resort thương hiệu quốc tế, có cư dân, có cửa hàng – là điểm cộng lớn so với dự án còn trên giấy.</p>
+<p>Anh chị muốn xem biệt thự Casamia Hội An chuyển nhượng, hoặc so sánh với Casamia Balanca và Casamia Calm đang mở bán, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: ảnh thực tế tại Casamia Hội An và resort Nhaan tháng 12/2026; <a href="https://stories.hilton.com/apac/releases/tapestry-collection-by-hilton-debuts-in-vietnam-with-nhaan-resort-spa-hoi-an" target="_blank" rel="noopener">thông cáo Hilton về Nhaan Resort &amp; Spa Hội An</a>; <a href="https://www.euronews.com/2026/08/10/now-open-a-gorgeous-new-resort-overlooking-the-waterways-of-hoi-an" target="_blank" rel="noopener">Euronews (10/8/2026)</a>.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Giáng sinh Casamia Hội An 2026: đèn lồng, resort Nhaan',
+			'desc'      => 'Giáng sinh Casamia Hội An 2026: cây thông đèn lồng, lối đi đèn mây ở resort Nhaan, biệt thự ven hồ tại Võng Nhi gần phố cổ. Xem bộ ảnh thực tế.',
+			'points'    => array(
+				'Giáng sinh Casamia Hội An: cây thông ghép đèn lồng, lồng tre thắt nơ nhung, lối đi treo đèn mây',
+				'Resort Nhaan – Tapestry Collection by Hilton đầu tiên tại Việt Nam, 174 phòng, KTS Võ Trọng Nghĩa thiết kế',
+				'Casamia Hội An: 15,6 ha, 216 căn biệt thự và shophouse, đã bàn giao, cách phố cổ khoảng 5 km',
+			),
+			'faq'       => array(
+				array( 'Giáng sinh Casamia Hội An trang trí ở đâu đẹp nhất?', 'Sảnh resort Nhaan với cây thông ghép đèn lồng đỏ vàng, lối đi treo đèn mây ngoài vườn và cổng chính thắt nơ đỏ như hộp quà.' ),
+				array( 'Casamia Hội An ở đâu?', 'Thôn Võng Nhi, Cẩm Thanh (nay thuộc phường Hội An Đông, TP Đà Nẵng), cách phố cổ khoảng 5 km, gần biển Cửa Đại.' ),
+				array( 'Resort Nhaan Hội An thuộc thương hiệu nào?', 'Tapestry Collection by Hilton – khách sạn đầu tiên của thương hiệu này tại Việt Nam, 174 phòng.' ),
+				array( 'Có mua được biệt thự Casamia Hội An không?', 'Dự án đã bàn giao, có căn chuyển nhượng. Hai dự án cùng chủ đầu tư đang mở bán là Casamia Balanca và Casamia Calm.' ),
+			),
+		),
+		'sources'  => array( 'https://stories.hilton.com/apac/releases/tapestry-collection-by-hilton-debuts-in-vietnam-with-nhaan-resort-spa-hoi-an', 'https://www.euronews.com/2026/08/10/now-open-a-gorgeous-new-resort-overlooking-the-waterways-of-hoi-an' ),
+	);
 	return $posts;
 }
 
