@@ -18,10 +18,10 @@ function drawVec(t){
   // s5 ring M Landmark
   {const a=win(t,st('s5')+.4,w('s5','pen')+.1,.3,.3);if(a>0)ring(Q.mlm,30,'#9AA4B2',a);}
   // s6/s8 dim + plots faint
-  {const a=Math.max(win(t,st('s6'),en('s6'),.4,.4),win(t,w('s7','và',1)-.2,en('s8')+.2,.4,.4),win(t,w('s9','hiệp')-.2,TOTAL+1,.4,.4));
+  {const a=Math.max(win(t,st('s6'),en('s6'),.4,.4),win(t,w('s7','và',1)-.2,en('s8')+.2,.4,.4),win(t,w('s9','bạn')-.2,TOTAL+1,.4,.4));
    if(a>0){[D.ne,D.sw].forEach(P=>{fillPoly(P,'#F6C34A',.25*a);outline(P,1,'#F6C34A',5,a);});}}
   // s7 junction
   {const a=win(t,w('s7','và',1)+.6,en('s7')+.1,.4,.4);if(a>0){poly(D.br,ease((t-w('s7','và',1)-.6)/1.2),{color:'#FF8A5B',glow:'rgba(0,0,0,.6)',core:'#FFE0D0',width:14,alpha:a,blur:4});ring(Q.junN,40,'#FF8A5B',a);ring(Q.junS,34,'#FF8A5B',a);}}
   // dim overlays for card-heavy scenes
-  {const d=Math.max(win(t,w('s1','nhưng')-.3,en('s1'),.4,.4),win(t,st('s6'),en('s6'),.4,.4)*.9,win(t,st('s8'),en('s8')+.1,.4,.4),win(t,w('s0','bảy')-.2,en('s0'),.4,.3));if(d>0)SP.push({k:'c',q:[-999,-999],r:1,a:d});}
+  {const d=Math.max(win(t,w('s1','nhưng')-.3,en('s1'),.4,.4),win(t,st('s6'),en('s6'),.4,.4)*.9,win(t,st('s8'),en('s8')+.1,.4,.4),win(t,st('s9')-.1,w('s9','bạn'),.4,.4),win(t,w('s0','bảy')-.2,en('s0'),.4,.3));if(d>0)SP.push({k:'c',q:[-999,-999],r:1,a:d});}
 }
