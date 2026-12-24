@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.578 (giao diện 2.16.92)
+- Trang dự án nhà ở xã hội chỉ để tham khảo: bỏ nút Zalo/Gọi, form nhận bảng giá, thanh liên hệ, khu Thuê · Mua bán; thêm ghi chú Hoàng Hiệp không phân phối nhà ở xã hội.
+- 4 bài nhà ở xã hội: thay câu liên hệ bằng ghi chú tham khảo.
+
 ## 2.20.577
 - Trang Penthouse Spana Tower: giữ tiêu đề SEO riêng "Penthouse duplex Spana Tower: 52 căn trần 7 m tầng 22" (không dùng mẫu Bảng giá, chính sách).
 

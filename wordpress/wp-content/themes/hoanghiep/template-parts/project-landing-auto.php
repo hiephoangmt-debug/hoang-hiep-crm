@@ -48,9 +48,11 @@ $card   = static function ( $img, $label = '', $big = false ) use ( $url, $alt, 
 $phone  = '0904 567 009';
 $zalo   = 'https://zalo.me/0904567009';
 $resale = function_exists( 'hh_project_is_resale' ) && hh_project_is_resale( $id );
+// Nhà ở xã hội: Hoàng Hiệp không phân phối – trang chỉ để tham khảo, không nút liên hệ, không form (anh Hiệp 24/12/2026).
+$info_only = has_term( 'nha-o-xa-hoi', 'loai-du-an', $id ) || 0 === strpos( (string) get_post_field( 'post_name', $id ), 'nha-o-xa-hoi' );
 $status = hh_option_label( hh_project_schema(), 'hh_p_status', $m( 'hh_p_status' ) );
 // Dự án đã / đang bàn giao: thêm khu Thuê · Mua bán (khách cần thuê, cần mua lại; chủ nhà gửi thuê, gửi bán) – anh Hiệp 28/11/2026.
-$handed = $resale || in_array( (string) $m( 'hh_p_status' ), array( 'dang-ban-giao', 'da-ban-giao' ), true );
+$handed = ! $info_only && ( $resale || in_array( (string) $m( 'hh_p_status' ), array( 'dang-ban-giao', 'da-ban-giao' ), true ) );
 
 // Tên: phần cuối in nghiêng vàng như mẫu ("The Poet <em>Residence</em>").
 $name_html = static function ( $t ) use ( $e ) {
@@ -292,7 +294,7 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
       <span class="lang-switch__item is-active" aria-current="true">VI</span><?php foreach ( array( 'en' => 'English', 'ko' => '한국어' ) as $lc => $ln ) : ?><a class="lang-switch__item" href="<?php echo esc_url( ( hh_project_en_pair()[ $lc ] ?? '' ) ?: hh_translate_url( trailingslashit( get_permalink() ), $lc ) ); ?>" hreflang="<?php echo esc_attr( $lc ); ?>" lang="<?php echo esc_attr( $lc ); ?>" title="<?php echo esc_attr( $ln ); ?>"><?php echo esc_html( strtoupper( $lc ) ); ?></a><?php endforeach; ?>
     </nav>
     <?php endif; ?>
-    <a class="btn btn-gold" href="#dang-ky"><?php echo $resale ? 'Nhận danh sách căn' : 'Nhận bảng giá'; ?></a>
+    <?php if ( ! $info_only ) : ?><a class="btn btn-gold" href="#dang-ky"><?php echo $resale ? 'Nhận danh sách căn' : 'Nhận bảng giá'; ?></a><?php endif; ?>
   </div>
 </header>
 
@@ -321,10 +323,12 @@ $form_opts = $unit_rows ? wp_list_pluck( $unit_rows, 0 ) : array_values( wp_list
         <?php foreach ( $stats as list( $num, $lb ) ) : ?><div class="chip"><b><?php echo $e( $num ); ?></b><span><?php echo $e( $lb ); ?></span></div><?php endforeach; ?>
       </div>
       <?php endif; ?>
+<?php if ( ! $info_only ) : ?>
       <div class="acts">
         <a class="btn btn-gold" href="#dang-ky"><?php echo $resale ? 'Nhận danh sách căn đang bán' : 'Nhận bảng giá & căn trống'; ?></a>
         <a class="btn btn-ghost js-zalo" href="<?php echo esc_url( $zalo ); ?>" target="_blank" rel="noopener">Zalo <?php echo $e( $phone ); ?></a>
       </div>
+<?php endif; ?>
     </div>
     <?php if ( $side_img ) : ?>
     <figure class="hero-img" style="margin:0">
@@ -613,7 +617,7 @@ if ( ! $parent ) {
           <h3><?php echo $e( $u['name'] . ( $u['area'] ? ' · ' . $u['area'] : '' ) ); ?></h3>
           <?php if ( $u['bed'] ) : ?><div class="meta"><span><?php echo $e( is_numeric( $u['bed'] ) ? $u['bed'] . ' phòng ngủ' : $u['bed'] ); ?></span></div><?php endif; ?>
           <?php if ( $u['price'] ) : ?><div class="price"><?php echo $e( $u['price'] ); ?></div><?php endif; ?>
-          <a class="btn btn-navy" href="#dang-ky" data-type="<?php echo esc_attr( $u['name'] ); ?>">Nhận giá căn này</a>
+          <?php if ( ! $info_only ) : ?><a class="btn btn-navy" href="#dang-ky" data-type="<?php echo esc_attr( $u['name'] ); ?>">Nhận giá căn này</a><?php endif; ?>
         </div>
       </article>
       <?php endforeach; ?>
@@ -710,7 +714,7 @@ if ( ! $parent ) {
         <thead><tr><th>Dòng sản phẩm</th><th>Khu</th><th>Diện tích đất</th><th>Ghi chú</th></tr></thead>
         <tbody><?php foreach ( $gio as $r ) : ?><tr><td><?php echo $e( $r[0] ?? '' ); ?></td><td><?php echo $e( $r[1] ?? '' ); ?></td><td class="num"><?php echo $e( $r[3] ?? '' ); ?></td><td class="ghi-chu"><?php echo $e( $r[4] ?? '' ); ?></td></tr><?php endforeach; ?></tbody>
       </table></div>
-      <p style="margin:12px 0 0"><a class="btn btn-gold" href="#dang-ky">Nhận bảng hàng đầy đủ qua Zalo</a></p>
+      <?php if ( ! $info_only ) : ?><p style="margin:12px 0 0"><a class="btn btn-gold" href="#dang-ky">Nhận bảng hàng đầy đủ qua Zalo</a></p><?php endif; ?>
     </div>
     <?php endif; ?>
     <p class="note">Giá tham khảo, chưa trừ chiết khấu; giá và căn còn trống thay đổi theo đợt – để lại số, Hoàng Hiệp gửi bảng giá cập nhật qua Zalo.</p>
@@ -729,10 +733,12 @@ if ( ! $parent ) {
       <tbody><?php foreach ( $price_log as $r ) : ?><tr><td class="num"><?php echo $e( $r[0] ); ?></td><td><?php echo $e( $r[1] ); ?></td><td class="num gia"><?php echo $e( $r[2] ); ?></td><td class="ghi-chu"><?php echo $e( $r[3] ); ?></td></tr><?php endforeach; ?></tbody>
     </table></div>
     <p class="note">Giá do Hoàng Hiệp tổng hợp từ thị trường để khách tham khảo, không phải chào bán căn cụ thể; giá thực tế thay đổi theo từng căn và từng ngày.</p>
+<?php if ( ! $info_only ) : ?>
     <div class="acts" style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
       <a class="btn btn-gold js-zalo" href="<?php echo esc_url( $zalo ); ?>" target="_blank" rel="noopener">Hỏi giá thực tế qua Zalo</a>
       <a class="btn" href="tel:0904567009" style="border:1px solid var(--line);color:var(--navy)">Gọi <?php echo $e( $phone ); ?></a>
     </div>
+<?php endif; ?>
   </div>
 </section>
 <?php endif; ?>
@@ -864,7 +870,7 @@ $gd_link = static fn( $need, $title, $txt, $cls = 'btn btn-gold gd-btn' ) => '<a
         <?php $std_kw = $m( 'hh_p_handover_std' ) && function_exists( 'hoanghiep_std_kw' ) ? hoanghiep_std_kw( $m( 'hh_p_handover_std' ) ) : array( 'intro' => '', 'cards' => array() ); // Tách theo khu bằng từ khóa (28/11/2026). ?>
         <?php $std_wide = mb_strlen( $m( 'hh_p_handover_std' ) ) > 300 || $std_kw['cards']; // Tiêu chuẩn bàn giao dài hoặc tách được thẻ: để hết chiều ngang dưới hai cột. ?>
         <?php if ( $m( 'hh_p_handover_std' ) && ! $std_wide ) : ?><div class="std"><b>Tiêu chuẩn bàn giao</b><br><?php echo $e( $m( 'hh_p_handover_std' ) ); ?></div><?php endif; ?>
-        <p class="note">Bản sao văn bản pháp lý: nhắn Zalo <?php echo $e( $phone ); ?> để nhận.</p>
+        <?php if ( ! $info_only ) : ?><p class="note">Bản sao văn bản pháp lý: nhắn Zalo <?php echo $e( $phone ); ?> để nhận.</p><?php endif; ?>
         <?php if ( $progress && count( $progress ) < 3 ) : ?>
         <div class="vband rv" style="margin-top:18px;grid-template-columns:<?php echo 1 === count( $progress ) ? '1fr' : '1fr 1fr'; ?>"><?php foreach ( $progress as $img ) { echo $card( $img, $cap( $img ), true ); } // phpcs:ignore ?></div>
         <?php endif; ?>
@@ -1052,6 +1058,14 @@ $cta_pol   = array_slice( $cta_pol, 0, 4 );
 $cta_title = $m( 'hh_p_offer_title' );
 $cta_get   = $resale ? array( 'Danh sách căn đang bán, giá thật', 'Kiểm tra sổ, định giá căn', 'Hẹn xem nhà trong tuần' ) : array( 'Bảng giá từng căn, từng tầng', 'Phiếu tính giá theo phương án thanh toán', 'Căn đẹp còn trống, chính sách mới nhất' );
 ?>
+<?php if ( $info_only ) : ?>
+<section id="dang-ky" aria-labelledby="h-info">
+  <div class="container">
+    <h2 class="title" id="h-info">Thông tin tham khảo</h2>
+    <p class="note">Trang này chỉ tổng hợp thông tin công khai về <?php echo $e( $short_name ); ?> để anh chị tham khảo. Hoàng Hiệp không phân phối nhà ở xã hội. Hồ sơ đăng ký mua, thuê nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
+  </div>
+</section>
+<?php else : ?>
 <section class="cta cta-offer" id="dang-ky" aria-labelledby="h-cta">
   <?php if ( $hero ) : ?><img class="bg" src="<?php echo esc_url( $url( $hero, 'large' ) ); ?>" alt="" loading="lazy" decoding="async"><?php endif; ?>
   <div class="container">
@@ -1085,6 +1099,7 @@ $cta_get   = $resale ? array( 'Danh sách căn đang bán, giá thật', 'Kiểm
     </form>
   </div>
 </section>
+<?php endif; ?>
 <?php // Dự án con: không liệt kê các dự án khác cùng tổ hợp để khách không bị sao nhãng (anh Hiệp 28/11/2026). ?>
 <?php
 // Dòng phụ thanh bám đáy: ưu tiên ưu đãi (chiết khấu, giá từ), viết thành câu tự nhiên.
@@ -1104,6 +1119,7 @@ if ( ! $bar_num && $stats ) {
 	$bar_num = 'số căn' === $l ? $stats[0][0] . ' căn hộ' : $stats[0][1] . ': ' . $stats[0][0];
 }
 ?>
+<?php if ( ! $info_only ) : ?>
 <a class="stick-cta" href="#dang-ky" hidden><span><b><?php echo $e( $short_name ); ?></b><?php if ( $bar_num ) : ?><small><?php echo $e( $bar_num ); ?></small><?php endif; ?></span><em><?php echo $resale ? 'Nhận danh sách căn' : 'Nhận bảng giá'; ?></em></a>
 <script>
 // Thanh "Nhận bảng giá" bám đáy màn hình: hiện khi đã cuộn qua phần đầu, ẩn khi khung đăng ký đang hiện.
@@ -1112,13 +1128,14 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es){inCta
 function upd(){bar.hidden=inCta||window.scrollY<window.innerHeight*0.9;}
 addEventListener('scroll',upd,{passive:true});upd();})();
 </script>
+<?php endif; ?>
 </main>
 
 <footer class="foot">
   <div class="container"><?php echo $e( $title . ( $m( 'hh_p_address' ) ? ' – ' . $m( 'hh_p_address' ) : '' ) ); ?>. Thông tin, hình ảnh tổng hợp từ tài liệu chủ đầu tư, mang tính tham khảo; giá và chính sách có thể thay đổi. Tư vấn: Hoàng Hiệp – <?php echo $e( $phone ); ?>. <a href="<?php echo esc_url( home_url( '/' ) ); ?>" style="color:var(--gold2)">← Về trang chủ</a> · <a href="<?php echo esc_url( home_url( '/du-an/' ) ); ?>" style="color:var(--gold2)">Xem các dự án khác</a> <br><a class="foot-fb" href="<?php echo esc_url( function_exists( 'hoanghiep_opt' ) && hoanghiep_opt( 'hh_facebook' ) ? hoanghiep_opt( 'hh_facebook' ) : 'https://www.facebook.com/hiephoangmt' ); ?>" target="_blank" rel="noopener">Theo dõi Hoàng Hiệp trên Facebook</a></div>
 </footer>
 
-<div class="float"><?php if ( function_exists( 'hh_tl' ) && hh_tl() ) : ?><a class="wa" href="<?php echo esc_url( hoanghiep_whatsapp_url() ); ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><?php echo hoanghiep_whatsapp_icon(); // phpcs:ignore ?></a><?php endif; ?><a class="zl js-zalo" href="<?php echo esc_url( $zalo ); ?>" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a><a class="call" href="tel:0904567009" aria-label="Gọi <?php echo esc_attr( $phone ); ?>">Gọi</a></div>
+<?php if ( ! $info_only ) : ?><div class="float"><?php if ( function_exists( 'hh_tl' ) && hh_tl() ) : ?><a class="wa" href="<?php echo esc_url( hoanghiep_whatsapp_url() ); ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><?php echo hoanghiep_whatsapp_icon(); // phpcs:ignore ?></a><?php endif; ?><a class="zl js-zalo" href="<?php echo esc_url( $zalo ); ?>" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a><a class="call" href="tel:0904567009" aria-label="Gọi <?php echo esc_attr( $phone ); ?>">Gọi</a></div><?php endif; ?>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh"><button type="button" aria-label="Đóng">×</button><img alt=""></div>
 <div class="tv" id="tv" role="dialog" aria-modal="true" aria-label="Tham quan trực tuyến" hidden><div class="tv-bar"><b></b><a href="#" target="_blank" rel="noopener">Mở tab mới ↗</a><button type="button" aria-label="Đóng">×</button></div><iframe title="Tham quan trực tuyến" allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer; autoplay" allowfullscreen loading="lazy"></iframe></div>
 <script>

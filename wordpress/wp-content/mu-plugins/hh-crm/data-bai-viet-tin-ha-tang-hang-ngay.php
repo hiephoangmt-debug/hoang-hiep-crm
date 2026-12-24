@@ -739,7 +739,7 @@ HTML
 		'keywords_extra' => array( 'nhà ở xã hội Đà Nẵng 2026', '113 khu đất nhà ở xã hội Đà Nẵng', 'mua nhà ở xã hội Đà Nẵng', 'Quyết định 2259/QĐ-UBND' ),
 		'project'        => '',
 		'schedule'       => '2026-11-14 07:00',
-		'rev'            => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'            => 3, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Nhà ở xã hội', 'Chính sách nhà ở', 'Hạ tầng Đà Nẵng' ),
 		'image'          => 'plugin:img/tin-tuc/da-nang-khoi-cong-8-du-an-nha-o-xa-hoi-4575-can-cuoi-2026.jpg',
@@ -782,7 +782,7 @@ HTML
 <li><a href="/du-an/nha-o-xa-hoi-bac-hoa-khanh/">Nhà ở xã hội Bắc Hòa Khánh</a> – khu Liên Chiểu, gần khu công nghiệp, phù hợp công nhân và người lao động.</li>
 <li><a href="/du-an/nha-o-xa-hoi-con-tien-hoi-an/">Nhà ở xã hội Khu đô thị Cồn Tiến (Hội An)</a> và <a href="/du-an/nha-o-xa-hoi-nui-thanh-chu-lai/">Khu nhà ở xã hội Núi Thành (Chu Lai)</a> – vùng Quảng Nam cũ, nơi có các khu đất lớn trong danh mục 113 khu (Hội An Tây, Chu Lai).</li>
 </ul>
-<p>Cần kiểm tra điều kiện mua nhà ở xã hội Đà Nẵng hoặc so sánh với căn hộ thương mại giá vừa, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội, bài viết chỉ để anh chị tham khảo. Hồ sơ mua, thuê nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
 <p class="src">Nguồn: buổi làm việc về nhà ở xã hội ngày 10/11/2026 theo VnExpress, CafeF, Báo Đầu tư, VietTimes, Vietbao (10 – 11/11/2026); Quyết định 2259/QĐ-UBND ngày 22/5/2026 về danh mục 113 vị trí khu đất phát triển nhà ở xã hội theo VnEconomy, Báo Xây dựng, Bộ Xây dựng (5/2026). Bài viết theo trích yếu báo chí, chưa đọc toàn văn các văn bản.</p>
 HTML
 		,
@@ -892,6 +892,7 @@ HTML
 	$vh = '<a href="/du-an/viet-huong-lakeside-hoa-xuan/">Việt Hương Lakeside</a>';
 	$posts[] = array(
 		'slug'           => 'nha-o-xa-hoi-viet-huong-lakeside-hoa-xuan',
+		'rev'            => 2, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
 		'title'          => 'Nhà ở xã hội Việt Hương Lakeside Hòa Xuân: 1.306 căn, 14 tầng, giá tạm tính khoảng 20,7 triệu/m²',
 		'excerpt'        => 'Toàn cảnh nhà ở xã hội Việt Hương Lakeside tại khu đất chung cư số 5, KDC Nam cầu Cẩm Lệ (Hòa Xuân): 4 khối 14 tầng, 1.306 căn, giấy phép xây dựng 18/12/2025, khởi công 19/12/2025, giá tạm tính khoảng 20,7 triệu/m², đợt 1 đã bốc thăm 15/10/2026.',
 		'keyword'        => 'nhà ở xã hội Việt Hương Lakeside',
@@ -943,7 +944,7 @@ HTML
 <li><strong>Cơ hội cho người chưa trúng đợt 1:</strong> theo dõi đợt nhận hồ sơ tiếp theo và căn thương mại; chuẩn bị sẵn giấy xác nhận đối tượng, thu nhập để không lỡ hạn.</li>
 </ul>
 <h2>Dự án chịu ảnh hưởng</h2>
-<p>Trang dự án {$vh} cập nhật thông tin, tiến độ và các đợt nhận hồ sơ. Khu Hòa Xuân còn nhiều dự án đất nền, nhà phố ven sông Cẩm Lệ – anh chị cần so sánh với nhà ở xã hội Việt Hương Lakeside, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để được hướng dẫn điều kiện và hồ sơ.</p>
+<p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội, bài viết chỉ để anh chị tham khảo. Hồ sơ mua, thuê nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng. Xem thêm <a href="/khoi-cong-8-du-an-nha-o-xa-hoi-da-nang-2026/">8 dự án nhà ở xã hội Đà Nẵng khởi công 2026</a>.</p>
 <p class="src">Nguồn: <a href="https://danang.gov.vn/vi/web/dng/w/cong-khai-thong-tin-tiep-nhan-ho-so-dang-ky-mua-nha-o-xa-hoi-tai-khu-dat-chung-cu-so-5-thuoc-khu-b-khu-dan-cu-nam-cau-cam-le">Cổng thông tin điện tử TP Đà Nẵng</a>, <a href="https://hoaxuan.danang.gov.vn/ve-viec-lay-y-kien-ve-dieu-chinh-quy-hoach-chi-tiet-ty-le-1-500-du-an-nha-o-xa-hoi-tai-khu-dat-chung-cu-so-5-thuoc-khu-b-khu-dan-cu-nam-cau-cam-le/">UBND phường Hòa Xuân</a>, <a href="https://baodanang.vn/hon-1-000-khach-hang-boc-tham-du-an-nha-o-xa-hoi-b5-hoa-xuan-3355268.html">Báo Đà Nẵng</a>, CafeLand; bảng thông tin công trường (Hoàng Hiệp chụp 11/2026). Giá tạm tính, mang tính tham khảo.</p>
 HTML
 		,
@@ -978,7 +979,7 @@ HTML
 		'keywords_extra' => array( 'nhà ở xã hội Ngũ Hành Sơn', 'nhà ở xã hội Đà Nẵng 2026', 'khu đất A2-4 đường Ngũ Hành Sơn', 'A&T Peninsula nhà ở xã hội' ),
 		'project'        => 'peninsula-da-nang',
 		'schedule'       => '2026-11-18 19:15', // Tin tức lên sớm nhất (anh Hiệp 18/11/2026).
-		'rev'            => 2, // 20/11: QĐ 3128/QĐ-UBND, chỉ tiêu quy hoạch, phối cảnh, bản đồ quy hoạch, link trang dự án.
+		'rev'            => 3, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Nhà ở xã hội', 'Ngũ Hành Sơn', 'Cầu Tiên Sơn' ),
 		'image'          => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-song-cam-le-nhin-ve-trung-tam.jpg',
@@ -1030,7 +1031,7 @@ HTML
 <li><a href="/du-an/peninsula-da-nang/">Peninsula Đà Nẵng</a> và <a href="/du-an/peninsula-private-da-nang/">Peninsula Private</a>: cùng nhóm nhà đầu tư; năng lực triển khai của nhóm được thể hiện qua tiến độ các dự án này.</li>
 <li><a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a>: nằm phía đầu cầu Tiên Sơn bên Hải Châu (cạnh Cung thể thao Tiên Sơn); khu vực hai đầu cầu sẽ đông dân cư hơn khi nhà ở xã hội cầu Tiên Sơn hoàn thành.</li>
 </ul>
-<p>Cần theo dõi khi nhà ở xã hội cầu Tiên Sơn mở nhận hồ sơ, hoặc tìm căn hộ thương mại khu vực này, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội; thông tin nhà ở xã hội cầu Tiên Sơn trong bài chỉ để anh chị tham khảo. Hồ sơ đăng ký nhà ở xã hội cầu Tiên Sơn nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
 <p class="src">Nguồn: hồ sơ quy hoạch tổng mặt bằng dự án do trang Danang 35K Feet đăng tải (11/2026); <a href="https://cafeland.vn/tin-tuc/doanh-nghiep-nao-thuc-hien-du-an-nha-o-xa-hoi-hon-1225-ty-dong-tai-thanh-pho-da-nang-153347.html">CafeLand</a> (17/7/2026); <a href="https://tuoitre.vn/du-an-nha-o-xa-hoi-hon-1225-ti-dong-vua-duoc-da-nang-giao-chu-dau-tu-thuc-hien-100260716175913488.htm">Tuổi Trẻ</a>. Số liệu theo hồ sơ đang lập, có thể thay đổi khi được phê duyệt.</p>
 HTML
 		,
@@ -1655,6 +1656,7 @@ HTML
 	/* ---------------- 23/11 – Nhà ở xã hội An Hòa Sun Home nhận hồ sơ 104 căn từ 2/12 ---------------- */
 	$posts[] = array(
 		'slug'           => 'nha-o-xa-hoi-sun-home-son-tra-104-can',
+		'rev'            => 2, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
 		'title'          => 'Nhà ở xã hội Sun Home Sơn Trà nhận hồ sơ 104 căn từ 2/12/2026: giá khoảng 6,38 triệu/m², chỉ dành cho hộ di dời 3 chung cư cũ',
 		'excerpt'        => 'Sun Group mở nhận hồ sơ mua 104 căn nhà ở xã hội tòa SH2, Khu dân cư An Hòa (Sun Home) trên đường Vân Đồn, phường Sơn Trà từ 2/12/2026 đến 5/1/2027. Giá khoảng 6,38 triệu đồng/m², đối tượng là hộ giải tỏa chung cư Thuận Phước, Lâm đặc sản Hòa Cường, Hòa Minh.',
 		'keyword'        => 'nhà ở xã hội Sun Home Sơn Trà',
@@ -1693,7 +1695,7 @@ HTML
 <li><a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a> – dự án Sun Group ven sông Hàn gần khu Sun Home, hưởng lợi khi khu dân cư An Hòa hoàn thiện hạ tầng.</li>
 <li><a href="/du-an/sun-cosmo-residence/">Sun Cosmo Residence</a> – căn hộ Sun Group ven sông Hàn, cùng nhóm dự án đô thị bờ sông của chủ đầu tư.</li>
 </ul>
-<p>Cần tư vấn chọn căn hộ ven sông Hàn của Sun Group hoặc thông tin các đợt mở bán nhà ở xã hội Đà Nẵng, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội, bài viết chỉ để anh chị tham khảo. Hồ sơ mua, thuê nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
 <p class="src">Nguồn: VnExpress (Sun Group mở bán nhà xã hội cho cư dân tái định cư); CafeF, Người Quan Sát, Tiền Phong (104 căn tòa SH2, giá khoảng 6,38 triệu đồng/m², thời gian nhận hồ sơ); CafeLand (Sở Xây dựng đồng ý đưa 347 căn vào kinh doanh). Giá và thủ tục theo thông báo chính thức của chủ đầu tư và Sở Xây dựng.</p>
 HTML
 		,

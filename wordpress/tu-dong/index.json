@@ -693,7 +693,7 @@
             "title": "Đà Nẵng sắp khởi công 8 dự án nhà ở xã hội, khoảng 4.575 căn trong 2 tháng cuối năm 2026",
             "publish": "2026-11-14 07:00",
             "file": "bai/khoi-cong-8-du-an-nha-o-xa-hoi-da-nang-2026.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "da-nang-khoi-cong-8-du-an-nha-o-xa-hoi-4575-can-cuoi-2026"
             ]
@@ -896,7 +896,8 @@
             "slug": "nha-o-xa-hoi-viet-huong-lakeside-hoa-xuan",
             "title": "Nhà ở xã hội Việt Hương Lakeside Hòa Xuân: 1.306 căn, 14 tầng, giá tạm tính khoảng 20,7 triệu/m²",
             "publish": "2026-11-18 10:00",
-            "file": "bai/nha-o-xa-hoi-viet-huong-lakeside-hoa-xuan.txt"
+            "file": "bai/nha-o-xa-hoi-viet-huong-lakeside-hoa-xuan.txt",
+            "rev": 2
         },
         {
             "slug": "ban-lai-sun-saphia-residence-sau-khi-co-so",
@@ -940,7 +941,7 @@
             "title": "Nhà ở xã hội cầu Tiên Sơn: 2 tháp 31 tầng, 731 căn, vốn khoảng 1.225 tỷ đồng",
             "publish": "2026-11-18 19:15",
             "file": "bai/nha-o-xa-hoi-cau-tien-son-731-can.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "khu-do-thi-quoc-te-da-phuoc-3-giai-doan",
@@ -1440,7 +1441,8 @@
             "slug": "nha-o-xa-hoi-sun-home-son-tra-104-can",
             "title": "Nhà ở xã hội Sun Home Sơn Trà nhận hồ sơ 104 căn từ 2/12/2026: giá khoảng 6,38 triệu/m², chỉ dành cho hộ di dời 3 chung cư cũ",
             "publish": "2026-11-23 10:00",
-            "file": "bai/nha-o-xa-hoi-sun-home-son-tra-104-can.txt"
+            "file": "bai/nha-o-xa-hoi-sun-home-son-tra-104-can.txt",
+            "rev": 2
         },
         {
             "slug": "khoi-cong-khu-do-thi-so-1-mang-den-sun-group",
