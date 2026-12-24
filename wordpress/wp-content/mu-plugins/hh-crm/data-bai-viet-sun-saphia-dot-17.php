@@ -18,6 +18,7 @@ function hh_posts_sun_saphia_dot_17( $posts ) {
 	/* ---------------- 14/12 11:30 – Giáng sinh ---------------- */
 	$posts[] = array(
 		'slug'     => 'giang-sinh-gan-sun-saphia-residence',
+		'rev'      => 1, // 24/12: link tới bài Giáng sinh Casamia Hội An.
 		'title'    => 'Giáng sinh gần Sun Saphia Residence 2026: chợ Giáng sinh hơn 70 gian hàng, nhà thờ, phố cổ Hội An và sân bay trang hoàng',
 		'excerpt'  => 'Giáng sinh gần Sun Saphia Residence có gì? Chợ Giáng sinh Đà Nẵng hơn 70 gian hàng trên trục Võ Nguyên Giáp, nhà thờ Chính tòa, phố cổ Hội An đèn lồng và khách sạn Hội An kín 90% phòng từ 24/12.',
 		'keyword'  => 'Giáng sinh gần Sun Saphia Residence',
@@ -66,6 +67,7 @@ function hh_posts_sun_saphia_dot_17( $posts ) {
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Hiệp thấy mùa Giáng sinh gần Sun Saphia Residence có lợi thế ít người để ý: dự án nằm giữa trục sự kiện ven biển Đà Nẵng và Hội An, nên khách ở đây có thể dự chợ Giáng sinh, đi lễ ở trung tâm hay dạo phố cổ trong cùng một tối. Khi khách sạn Hội An kín 90% phòng từ 24/12, căn hộ du lịch ven biển có cơ hội đón phần khách đặt muộn. Dự án đang trong giai đoạn xây dựng, nên đây là con số tham khảo cho người tính chuyện cho thuê sau bàn giao, không phải cam kết doanh thu.</p>
 <p>Cần tư vấn căn hộ ven biển tại {$saphia}, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Ở phía Nam, Giáng sinh lại mang màu làng quê với đèn lồng và lồng tre – xem bộ ảnh <a href="/giang-sinh-casamia-hoi-an/">Giáng sinh Casamia Hội An</a>.</p>
 <p class="src">Nguồn: Tuổi Trẻ (chợ Giáng sinh 25/11/2026; đặt phòng dịp Giáng sinh – năm mới 7/12/2026); cẩm nang DanangStay (trang trí sân bay); thông tin dự án theo tài liệu chủ đầu tư. Lịch lễ, giờ mở cửa có thể thay đổi, nên kiểm tra lại trước khi đi.</p>
 HTML
 		,

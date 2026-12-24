@@ -5421,6 +5421,7 @@ HTML
 	/* ---------------- 17/12 10:15 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'penthouse-spana-tower',
+		'rev'      => 1, // 24/12: link tới trang dự án Penthouse Spana Tower.
 		'title'    => 'Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá',
 		'excerpt'  => 'Penthouse Spana Tower gồm 52 căn trên tầng 22 – tầng trên cùng của hai tòa S1 (27 căn) và S2 (25 căn) ở chân cầu Hòa Xuân. Hiệp tổng hợp loại căn, diện tích, gợi ý duplex tầng lửng, giá tham khảo và cách thanh toán.',
 		'keyword'  => 'penthouse Spana Tower',
@@ -5462,6 +5463,7 @@ HTML
 <!--hh-img:img/spana-tower/spana-tower-penthouse-tang-22-toa-s2.jpg|Mặt bằng tầng 22 tòa S2 – penthouse Spana Tower có studio, 1PN, 1PN+ và 2PN (đã ẩn mã căn)-->
 <h2>Duplex penthouse Spana Tower: thêm tầng lửng trong căn</h2>
 <p>Theo hỏi đáp của chủ đầu tư cho penthouse khu Hòa Xuân, trần penthouse cao tới khoảng 7 m nên khách có thể làm thêm tầng lửng thành căn duplex. Chủ đầu tư có bản gợi ý duplex cho từng căn: căn 1PN bố trí thành 1PN+, căn 2PN góc thành 3PN.</p>
+<p>Layout duplex tầng dưới và tầng lửng của 4 mẫu căn, tầm nhìn từng hướng và bảng loại căn có tại trang <a href="/du-an/penthouse-spana-tower/">penthouse duplex Spana Tower</a>.</p>
 <ul>
 <li><strong>Giá tính theo căn</strong>, không tính thêm tiền cho diện tích tầng lửng.</li>
 <li>Tầng lửng do khách <strong>tự hoàn thiện</strong>, không được ảnh hưởng kết cấu, cơ điện, kiến trúc tòa nhà.</li>
@@ -6368,7 +6370,7 @@ HTML
 		),
 		'sources'  => array( 'https://tuoitre.vn/hoiana-shores-duoc-chon-dang-cai-giai-golf-nghiep-du-nam-chau-a-thai-binh-duong-100261031082742624.htm' ),
 	);
-		/* ---------------- Nháp 24/12 – Giáng sinh Casamia Hội An: bộ ảnh anh Hiệp gửi 24/12/2026 (resort Nhaan, lối đi, biệt thự ven hồ, dãy shophouse). Chờ anh Hiệp trả lời "đăng". */
+		/* ---------------- 24/12 12:30 – Giáng sinh Casamia Hội An: bộ ảnh anh Hiệp gửi 24/12/2026 (resort Nhaan, lối đi, biệt thự ven hồ, dãy shophouse). Chờ anh Hiệp trả lời "đăng". */
 	$posts[] = array(
 		'slug'     => 'giang-sinh-casamia-hoi-an',
 		'title'    => 'Giáng sinh ở Casamia Hội An: đèn lồng, cây thông mây tre và resort Nhaan trang trí Noel',
@@ -6376,7 +6378,7 @@ HTML
 		'keyword'  => 'Giáng sinh Casamia Hội An',
 		'keywords_extra' => array( 'Noel Casamia Hội An', 'resort Nhaan Hội An', 'biệt thự Casamia Hội An' ),
 		'project'  => 'casamia-hoi-an',
-		'schedule' => '2099-01-01 00:00',
+		'schedule' => '2026-12-24 12:30',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Casamia', 'Hội An' ),
 		'image'    => 'plugin:img/casamia-hoi-an/casamia-hoi-an-resort-nhaan-tapestry-collection-by-hilton.jpg',

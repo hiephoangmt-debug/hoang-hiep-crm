@@ -181,7 +181,7 @@ HTML
 	/* ---------------- 3. Casamia Balanca – Tiện ích ---------------- */
 	$posts[] = array(
 		'slug'     => 'tien-ich-casamia-balanca-5-cong-vien',
-		'rev'      => 2, // 21/12: link tới bài M Village.
+		'rev'      => 3, // 24/12: link tới bài Giáng sinh Casamia Hội An.
 		'title'    => 'Tiện ích Casamia Balanca: 5 công viên chủ đề, bể bơi Olympic, bến du thuyền trong khu 31,1 ha',
 		'excerpt'  => 'Tiện ích Casamia Balanca Hội An: 5 công viên chủ đề (Wellness, Sport Park, Grand Central Park, Floral Park, Nipa Park), bể bơi tiêu chuẩn Olympic, khách sạn 5*, bến du thuyền, trường mầm non quốc tế – tiện ích theo từng phân khu.',
 		'keyword'  => 'tiện ích Casamia Balanca',
@@ -243,6 +243,7 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Mỗi lần dẫn khách đi xem, điều Hiệp thấy khách thích nhất ở tiện ích Casamia Balanca là quỹ đất công viên lớn và dòng sông nội khu – thứ khó tìm ở các dự án nhà phố trong phố. Khách mua để ở nên chọn Park Home sát Grand Central Park; khách cho thuê nghỉ dưỡng nên xem La Riva, Forestside vì hồ bơi riêng và cảnh quan sông, rừng dừa là điểm bán phòng tốt.</p>
 <p>Cần bảng hàng từng phân khu, sơ đồ vị trí căn so với tiện ích, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo). Thông tin dự án xem tại trang <a href="/du-an/casamia-balanca-hoi-an/">Casamia Balanca Hội An</a>.</p>
+<p>Muốn xem không khí một khu Casamia đã vận hành, anh chị có thể xem bộ ảnh <a href="/giang-sinh-casamia-hoi-an/">Giáng sinh Casamia Hội An</a> tại khu Võng Nhi.</p>
 <p class="src">Nguồn: tài liệu chủ đầu tư Tập đoàn Đạt Phương, chính sách bán hàng từ 09/09/2026; Tạp chí Công Thương.</p>
 HTML
 		,

@@ -1225,9 +1225,9 @@
         {
             "slug": "tien-ich-casamia-balanca-5-cong-vien",
             "title": "Tiện ích Casamia Balanca: 5 công viên chủ đề, bể bơi Olympic, bến du thuyền trong khu 31,1 ha",
-            "publish": "2026-11-24 12:15",
+            "publish": "2026-11-24 09:30",
             "file": "bai/tien-ich-casamia-balanca-5-cong-vien.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "gia-biet-thu-furama-villas-da-nang-2026",
@@ -2078,7 +2078,8 @@
             "slug": "giang-sinh-gan-sun-saphia-residence",
             "title": "Giáng sinh gần Sun Saphia Residence 2026: chợ Giáng sinh hơn 70 gian hàng, nhà thờ, phố cổ Hội An và sân bay trang hoàng",
             "publish": "2026-12-14 11:30",
-            "file": "bai/giang-sinh-gan-sun-saphia-residence.txt"
+            "file": "bai/giang-sinh-gan-sun-saphia-residence.txt",
+            "rev": 1
         },
         {
             "slug": "khach-nga-va-sun-saphia-residence",
@@ -2206,7 +2207,8 @@
             "slug": "penthouse-spana-tower",
             "title": "Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá",
             "publish": "2026-12-17 10:15",
-            "file": "bai/penthouse-spana-tower.txt"
+            "file": "bai/penthouse-spana-tower.txt",
+            "rev": 1
         },
         {
             "slug": "cat-noc-sun-solar-residence",
@@ -2324,7 +2326,7 @@
         {
             "slug": "giang-sinh-casamia-hoi-an",
             "title": "Giáng sinh ở Casamia Hội An: đèn lồng, cây thông mây tre và resort Nhaan trang trí Noel",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-24 12:30",
             "file": "bai/giang-sinh-casamia-hoi-an.txt"
         }
     ]
