@@ -1869,8 +1869,11 @@ function t(){var s=Math.floor((END-Date.now())/1000);if(s<=0){w.forEach(function
 var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,txt=(d?d+' ngày ':'')+p(hh)+':'+p(m)+':'+p(x);els.forEach(function(e){e.textContent=txt});setTimeout(t,1000)}t()})();
 </script>
 <script>
-/* Mô hình 3D chọn căn: chỉ tải khi khách bấm */
-(function(){var b=document.getElementById('v360Btn');if(!b)return;b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://crm-sale-danang.netlify.app/360/fours/?tw=F2&t=15';f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.allow='fullscreen; accelerometer; gyroscope';f.setAttribute('allowfullscreen','');b.replaceWith(f);try{gtag('event','open_3d_f2')}catch(e){}})})();
+/* Mô hình 3D chọn căn: bản riêng cho web (không cần đăng nhập), chỉ tải khi khách bấm */
+(function(){var b=document.getElementById('v360Btn');if(!b)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@b25620ed6687e69c501d0f088fabd74e2ffd5fc9/projects/fours/360-fours/f2-3d-nhung.html';
+b.addEventListener('click',function(){var s=b.querySelector('span');if(s)s.textContent='Đang tải mô hình 3D...';
+fetch(SRC).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var f=document.createElement('iframe');f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.setAttribute('allowfullscreen','');f.allow='fullscreen; accelerometer; gyroscope';f.srcdoc=t;b.replaceWith(f);try{gtag('event','open_3d_f2')}catch(e){}})
+.catch(function(){if(s)s.textContent='Chưa tải được – bấm thử lại'});});})();
 </script>
 </body>
 </html>
