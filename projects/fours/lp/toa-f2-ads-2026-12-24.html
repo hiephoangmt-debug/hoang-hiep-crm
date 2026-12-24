@@ -1871,7 +1871,7 @@ var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=
 <script>
 /* Mô hình 3D chọn căn: bản riêng cho web (không cần đăng nhập), chỉ tải khi khách bấm */
 (function(){var b=document.getElementById('v360Btn');if(!b)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@b25620ed6687e69c501d0f088fabd74e2ffd5fc9/projects/fours/360-fours/f2-3d-nhung.html';
-b.addEventListener('click',function(){var s=b.querySelector('span');if(s)s.textContent='Đang tải mô hình 3D...';
+b.addEventListener('click',function(){var s=b.querySelector('span');try{sessionStorage.setItem('chat_teased','1');var ct=document.getElementById('chatTeaser');if(ct)ct.hidden=true}catch(e){}if(s)s.textContent='Đang tải mô hình 3D...';
 fetch(SRC).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var f=document.createElement('iframe');f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.setAttribute('allowfullscreen','');f.allow='fullscreen; accelerometer; gyroscope';f.srcdoc=t;b.replaceWith(f);try{gtag('event','open_3d_f2')}catch(e){}})
 .catch(function(){if(s)s.textContent='Chưa tải được – bấm thử lại'});});})();
 </script>
