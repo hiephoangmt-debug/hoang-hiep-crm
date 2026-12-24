@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.580 (giao diện 2.16.94)
+- Đăng trang Chính sách bảo vệ dữ liệu cá nhân (/chinh-sach-du-lieu-ca-nhan/): lưu đến khi khách yêu cầu xoá, xử lý yêu cầu xoá trong 7 ngày; đặt làm trang chính sách riêng tư của WordPress; link ở chân trang.
+
 ## 2.20.579 (giao diện 2.16.93)
 - Nhà ở xã hội: bỏ câu mời gọi Zalo / số điện thoại trong hỏi đáp tự tạo và dòng "Tư vấn" ở chân trang.
 

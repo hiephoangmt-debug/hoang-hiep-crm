@@ -68,7 +68,7 @@ $hh_t = function_exists( 'hh_lang' ) && 'vi' !== hh_lang() ? hh_lang_strings( hh
 		</div>
 	</div>
 	<div class="site-footer__bottom">
-		<div class="container">© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) ); ?> · hiephoangmt.com</div>
+		<div class="container">© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) ); ?> · hiephoangmt.com<?php if ( function_exists( 'hh_csdl_url' ) && hh_csdl_url() ) : ?> · <a href="<?php echo esc_url( hh_csdl_url() ); ?>">Chính sách dữ liệu cá nhân</a><?php endif; ?></div>
 	</div>
 </footer>
 

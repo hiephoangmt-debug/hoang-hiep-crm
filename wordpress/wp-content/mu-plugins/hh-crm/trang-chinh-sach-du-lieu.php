@@ -1,7 +1,7 @@
 <?php
 /**
  * Trang "Chính sách bảo vệ dữ liệu cá nhân" (/chinh-sach-du-lieu-ca-nhan/).
- * Tạo một lần ở dạng NHÁP khi quản trị viên vào trang quản trị: anh Hiệp duyệt và trả lời "đăng" mới xuất bản.
+ * Anh Hiệp duyệt "đăng" ngày 24/12/2026: tạo / xuất bản trang một lần (bản 2); trang đã có (nháp cũ) thì cập nhật nội dung và xuất bản.
  * Nội dung chỉ mô tả đúng những gì website đang làm (form để lại thông tin, email, Telegram, Google Analytics, Metricool).
  */
 
@@ -46,7 +46,7 @@ function hh_csdl_content() {
 		)
 		. $p( 'Anh/chị có thể chặn hoặc xoá cookie trong cài đặt trình duyệt. Website vẫn xem được bình thường khi tắt cookie.' )
 		. $h( '5. Lưu giữ và bảo vệ' )
-		. $p( '[ANH HIỆP ĐIỀN: thời gian lưu thông tin khách, ví dụ "đến khi anh/chị yêu cầu xoá" hoặc "tối đa 24 tháng".] Website dùng kết nối mã hoá HTTPS; chỉ Hiệp truy cập được danh sách khách để lại thông tin.' )
+		. $p( 'Hiệp lưu thông tin cho tới khi anh/chị yêu cầu xoá hoặc không còn nhu cầu tư vấn. Website dùng kết nối mã hoá HTTPS; chỉ Hiệp truy cập được danh sách khách để lại thông tin.' )
 		. $h( '6. Quyền của anh/chị' )
 		. $ul(
 			array(
@@ -56,35 +56,38 @@ function hh_csdl_content() {
 				'Rút lại sự đồng ý bất cứ lúc nào.',
 			)
 		)
-		. $p( 'Chỉ cần nhắn Zalo hoặc gọi ' . esc_html( $phone ) . ' và nói "xoá thông tin của tôi". Hiệp xử lý trong vòng [ANH HIỆP ĐIỀN: số ngày, ví dụ 3 ngày làm việc].' )
+		. $p( 'Chỉ cần nhắn Zalo hoặc gọi ' . esc_html( $phone ) . ' và nói "xoá thông tin của tôi". Hiệp xử lý trong vòng 7 ngày.' )
 		. $h( '7. Cập nhật chính sách' )
-		. $p( 'Khi chính sách thay đổi, Hiệp cập nhật trên trang này và ghi ngày cập nhật. Cập nhật lần cuối: [ngày đăng].' );
+		. $p( 'Khi chính sách thay đổi, Hiệp cập nhật trên trang này và ghi ngày cập nhật. Cập nhật lần cuối: 24/12/2026.' );
 }
 
-/** Tạo trang nháp (một lần). */
-function hh_csdl_ensure_page() {
-	if ( get_option( 'hh_csdl_page_created' ) || ! current_user_can( 'publish_pages' ) ) {
+/** Tạo / xuất bản trang (một lần cho mỗi bản nội dung). Chạy khi vào trang quản trị và sau mỗi lần web tự cập nhật. */
+function hh_csdl_ensure_page( $force = false ) {
+	if ( '2' === (string) get_option( 'hh_csdl_page_created' ) || ( ! $force && ! current_user_can( 'publish_pages' ) ) ) {
 		return;
 	}
-	if ( ! get_page_by_path( HH_CSDL_SLUG, OBJECT, 'page' ) ) {
-		$id = wp_insert_post(
-			array(
-				'post_type'    => 'page',
-				'post_status'  => 'draft',
-				'post_title'   => 'Chính sách bảo vệ dữ liệu cá nhân',
-				'post_name'    => HH_CSDL_SLUG,
-				'post_content' => hh_csdl_content(),
-				'meta_input'   => array(
-					'rank_math_title'       => 'Chính sách bảo vệ dữ liệu cá nhân - Hoàng Hiệp',
-					'rank_math_description' => 'Chính sách bảo vệ dữ liệu cá nhân của hiephoangmt.com, tư vấn bất động sản Đà Nẵng: thu thập gì, dùng vào việc gì, cách yêu cầu xoá thông tin.',
-				),
-			),
-			true
-		);
-		if ( is_wp_error( $id ) || ! $id ) {
-			return;
-		}
+	$data = array(
+		'post_type'    => 'page',
+		'post_status'  => 'publish',
+		'post_title'   => 'Chính sách bảo vệ dữ liệu cá nhân',
+		'post_name'    => HH_CSDL_SLUG,
+		'post_content' => hh_csdl_content(),
+	);
+	$page = get_page_by_path( HH_CSDL_SLUG, OBJECT, 'page' );
+	$id   = $page ? wp_update_post( array( 'ID' => $page->ID ) + $data, true ) : wp_insert_post( $data, true );
+	if ( is_wp_error( $id ) || ! $id ) {
+		return;
 	}
-	update_option( 'hh_csdl_page_created', 1, false );
+	update_post_meta( $id, 'rank_math_title', 'Chính sách bảo vệ dữ liệu cá nhân - Hoàng Hiệp' );
+	update_post_meta( $id, 'rank_math_description', 'Chính sách bảo vệ dữ liệu cá nhân của hiephoangmt.com, tư vấn bất động sản Đà Nẵng: thu thập gì, dùng vào việc gì, cách yêu cầu xoá thông tin.' );
+	update_option( 'wp_page_for_privacy_policy', (int) $id );
+	update_option( 'hh_csdl_page_created', '2', false );
 }
 add_action( 'admin_init', 'hh_csdl_ensure_page' );
+add_action( 'hh_su_after', static fn() => hh_csdl_ensure_page( true ), 25 );
+
+/** Link trang (chỉ khi đã xuất bản). */
+function hh_csdl_url() {
+	$page = get_page_by_path( HH_CSDL_SLUG, OBJECT, 'page' );
+	return ( $page && 'publish' === $page->post_status ) ? get_permalink( $page ) : '';
+}
