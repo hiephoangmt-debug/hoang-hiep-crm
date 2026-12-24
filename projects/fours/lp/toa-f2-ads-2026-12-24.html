@@ -474,6 +474,11 @@ footer nav a{color:#ffb067}
 .pk-ct{display:flex;gap:8px;margin-top:8px}.pk-ct .btn{flex:1;text-align:center;padding:11px 10px;font-size:14px}.pk-zalo{background:#0068ff;color:#fff}.pk-call{background:var(--green-800);color:#fff}
 .pk-note{font-size:12.5px;color:var(--muted);margin:10px 0 0}
 @media(max-width:760px){.mb-map{overflow-x:auto;-webkit-overflow-scrolling:touch}.mb-map>img,.mb-map{min-width:0}.pk{grid-template-columns:1fr;padding:14px}.pk-l img{height:200px}.pk-form{grid-template-columns:1fr}.pk-code{font-size:26px}}
+.v360{margin-top:30px;background:var(--green-900);color:#fff;border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.v360-head h3{color:#fff;margin:4px 0 6px;font-size:22px}.v360-head p{color:rgba(255,255,255,.82);margin:0 0 14px;font-size:15px}.v360-head .eyebrow{color:var(--gold-light)}
+.v360-btn{position:relative;display:block;width:100%;border:0;padding:0;border-radius:14px;overflow:hidden;cursor:pointer;background:#000;aspect-ratio:16/9}
+.v360-btn img{width:100%;height:100%;object-fit:cover;opacity:.75}.v360-btn span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#f47a1f;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;font-size:17px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.v360 iframe{display:block;width:100%;height:78vh;min-height:520px;border:0;border-radius:14px;background:#000}
 .mb-view{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}
 .mb-view img{width:100%;border-radius:12px;cursor:zoom-in;background:#fff}
 .mb-view figcaption{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;padding:12px 6px 2px;font-size:14px;color:var(--muted)}
@@ -805,6 +810,10 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
         <figcaption><span id="mbUnitCap">Căn Studio: không gian mở, logia riêng, phù hợp người trẻ hoặc cho thuê.</span><button type="button" class="btn btn-gold" style="padding:10px 18px;font-size:14px" data-pop data-interest="ADS – mặt bằng căn" data-title="Căn loại này còn tầng nào, hướng nào?" data-sub="Danh sách căn còn trống theo tầng, hướng, view – kèm mặt bằng và giá sau chiết khấu, gửi qua Zalo." data-btn="Gửi cho tôi →" id="mbUnitBtn">Xem căn loại này còn trống</button></figcaption>
       </figure>
     </div>
+    <div class="v360" id="v360">
+      <div class="v360-head"><span class="eyebrow">Mô hình 3D thực tế</span><h3>Xoay tòa F2, chọn tầng, chạm vào căn để xem mặt bằng</h3><p>Mô hình 3D dựng từ mặt bằng chủ đầu tư, đặt trên ảnh flycam 360° chụp tại khu đất – thấy rõ căn nào nhìn ra sông, biển, Ngũ Hành Sơn.</p></div>
+      <button type="button" class="v360-btn" id="v360Btn"><img src="https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@d9bfb2002ec5937ffd47ebf8ef59a4a13499c0df/landing-pages/assets/toan-canh-360-sun-fours-tower-800.jpg" width="800" height="450" alt="" loading="lazy" decoding="async"><span>▶ Mở mô hình 3D chọn căn</span></button>
+    </div>
     <p class="note center">* Mặt bằng do chủ đầu tư phát hành, diện tích mang tính tương đối; thông số chính thức theo hợp đồng mua bán.</p>
   </div>
 </section>
@@ -856,7 +865,7 @@ var $=function(s){return document.querySelector(s)},hs=$('#mbHs'),pk=$('#mbPick'
 var n=function(x){return String(x).replace('.',',')};
 U.forEach(function(u){var b=document.createElement('button');b.type='button';b.style.cssText='left:'+u[1]+'%;top:'+u[2]+'%;width:'+u[3]+'%;height:'+u[4]+'%';b.setAttribute('aria-label','Căn số '+u[0]+', '+T[u[7]][0]+', thông thủy '+n(u[6])+' m²');b.dataset.c=u[0];
  b.addEventListener('click',function(e){e.stopPropagation();pick(u,b)});hs.appendChild(b)});
-function code(){return 'F2-'+fl+'-'+cur[0]}
+function code(){return 'F2-'+(/^\d[AB]?$/.test(fl)?'0'+fl:fl)+'-'+cur[0]}
 function upd(){if(!cur)return;var t=T[cur[7]];$('#pkCode').textContent=code();
  $('#pkMeta').innerHTML='<b>'+t[0]+'</b> · Tim tường '+n(cur[5])+' m² · Thông thủy '+n(cur[6])+' m²';
  $('#pkGift').innerHTML='🎁 Quà nội thất Nhà Xinh <b>'+t[1]+' triệu</b> trừ thẳng vào giá';
@@ -1858,6 +1867,10 @@ const watch = setInterval(() => {
 function p(n){return (n<10?'0':'')+n}
 function t(){var s=Math.floor((END-Date.now())/1000);if(s<=0){w.forEach(function(e){e.style.display='none'});return}
 var d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,txt=(d?d+' ngày ':'')+p(hh)+':'+p(m)+':'+p(x);els.forEach(function(e){e.textContent=txt});setTimeout(t,1000)}t()})();
+</script>
+<script>
+/* Mô hình 3D chọn căn: chỉ tải khi khách bấm */
+(function(){var b=document.getElementById('v360Btn');if(!b)return;b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://crm-sale-danang.netlify.app/360/fours/?tw=F2&t=15';f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.allow='fullscreen; accelerometer; gyroscope';f.setAttribute('allowfullscreen','');b.replaceWith(f);try{gtag('event','open_3d_f2')}catch(e){}})})();
 </script>
 </body>
 </html>
