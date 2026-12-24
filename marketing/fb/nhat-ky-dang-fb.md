@@ -592,3 +592,16 @@
 | 23/12/2026 | Sun | 13:30 video (anh gửi) | Nam Hòa Xuân – đảo 508 ha giữa 3 dòng sông (481812325) + TikTok 13:35 (481817339), Threads 13:40 (481817545), YT Shorts 13:45 (481817743); bìa marketing/video-bia/nam-hoa-xuan-dao-508ha-2312.jpg | /du-an/sun-riverpolis/ |
 | 23/12/2026 | Hoàng Hiệp | 14:30 video (anh yêu cầu, bài thứ 3 trong ngày) | Nam Hòa Xuân 508 ha – hook: Ở Mỹ có người đi phà về nhà (481817953), không link | – |
 | 23/12/2026 | Casamia | 15:00 video (anh yêu cầu) | Đạt Phương là ai – chủ đầu tư Casamia (481844109), bìa marketing/video-bia/dat-phuong-chu-dau-tu-casamia-2312.jpg, video Drive DatPhuong_v4_9x16 | /du-an/casamia-balanca-hoi-an/ |
+| 24/12/2026 | Sun | 09:00 Đà Nẵng Downtown – tháp Aurora phân tầng chức năng (504 căn hộ, 396 phòng lưu trú, 2 penthouse; theo tài liệu giới thiệu), thẻ sun-aurora-phan-tang-2412-x (483465763) | /du-an/da-nang-downtown/ |
+| 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:05 | Aurora phân tầng (483466232) | /du-an/da-nang-downtown/ |
+| 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:15 | Aurora phân tầng – BỘ 3 ẢNH (483466314) | – |
+| 24/12/2026 | Casamia | 09:30 Hỏi đáp 07: Park Home và Park Villa (thẻ + 3 ảnh) (483472082) | /du-an/casamia-balanca-hoi-an/ |
+| 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 09:35 | Casamia hỏi đáp 07 (483472569) | /du-an/casamia-balanca-hoi-an/ |
+| 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 09:45 | Casamia hỏi đáp 07 – BỘ 3 ẢNH (483472636) | – |
+| 24/12/2026 | Sun | 19:00 Spana Tower – tiến độ (ảnh flycam 11/2026, khoảng tầng 10, bàn giao dự kiến 30/6/2027), thẻ sun-spana-tien-do-2412-x (483472833) | /du-an/spana-tower/ |
+| 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:05 | Spana tiến độ (483472942) | /du-an/spana-tower/ |
+| 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:15 | Spana tiến độ – BỘ 3 ẢNH (483473032) | – |
+| 24/12/2026 | Casamia | 19:30 Hỏi đáp 08: Forestside hay Waterside (thẻ + 3 ảnh) (483473132) | /du-an/casamia-balanca-hoi-an/ |
+| 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Casamia hỏi đáp 08 (483473237) | /du-an/casamia-balanca-hoi-an/ |
+| 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Casamia hỏi đáp 08 – BỘ 3 ẢNH (483473322) | – |
+| CHỜ | Sun | 25/12 | (bài web 25/12 11:30) Nhà phố The Rio Sun Ponte – xét cho 25/12 19:00 | nha-pho-the-rio-sun-ponte |
