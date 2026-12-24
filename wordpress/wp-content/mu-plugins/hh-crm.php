@@ -13,7 +13,7 @@ if ( defined( 'HH_CRM_VERSION' ) ) {
 	return;
 }
 
-define( 'HH_CRM_VERSION', '2.20.580' );
+define( 'HH_CRM_VERSION', '2.20.581' );
 // Đổi giá trị này khi một bản đổi cách hiển thị chung của web → xoá toàn bộ bộ nhớ đệm một lần.
 define( 'HH_CACHE_FLUSH', '2026-12-14c' ); // 14/12c: dịch phần còn sót bản en/ko (các trang dự án).
 define( 'HH_CRM_DIR', __DIR__ . '/hh-crm/' );
@@ -253,6 +253,7 @@ require HH_CRM_DIR . 'data-casamia-hoi-an-anh.php';
 require HH_CRM_DIR . 'trang-thong-ke-dau-tu.php';
 require HH_CRM_DIR . 'trang-ban-do-du-an.php';
 require HH_CRM_DIR . 'trang-chinh-sach-du-lieu.php';
+require HH_CRM_DIR . 'form-dong-y.php';
 require HH_CRM_DIR . 'trang-chinh-sach-bang-tinh.php';
 require HH_CRM_DIR . 'setup.php';
 require HH_CRM_DIR . 'houzez-import.php';
