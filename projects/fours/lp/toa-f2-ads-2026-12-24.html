@@ -787,7 +787,7 @@ document.addEventListener('click', function (e) { var a = e.target.closest && e.
 </section>
 <script>
 /* Mô hình 3D chọn căn hiện thẳng trên trang (tải khi khách cuộn gần tới) */
-(function(){var box=document.getElementById('v3d');if(!box)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@f9846f70d27ce171eb1827cc4d601bf5ca663bbc/projects/fours/360-fours/f2-3d-nhung.html',done=false;
+(function(){var box=document.getElementById('v3d');if(!box)return;var SRC='https://cdn.jsdelivr.net/gh/hiephoangmt-debug/hoang-hiep-crm@ad7e146490fed3dfeb649ab3e7d0c54033ce6215/projects/fours/360-fours/f2-3d-nhung.html',done=false;
 function load(){if(done)return;done=true;fetch(SRC).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var f=document.createElement('iframe');f.title='Mô hình 3D Tòa F2 – chọn tầng, chọn căn';f.setAttribute('allowfullscreen','');f.allow='fullscreen; accelerometer; gyroscope';f.srcdoc=t;box.innerHTML='';box.appendChild(f)}).catch(function(){done=false;box.querySelector('.v3d-load').textContent='Chưa tải được mô hình – chạm để thử lại'})}
 box.addEventListener('click',function(){if(!box.querySelector('iframe'))load()});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){load();io.disconnect()}},{rootMargin:'900px 0px'});io.observe(box)}else load();
