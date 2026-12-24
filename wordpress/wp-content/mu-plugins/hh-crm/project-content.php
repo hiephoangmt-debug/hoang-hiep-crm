@@ -270,7 +270,24 @@ function hh_project_timeline( $post_id = null ) {
 /** Hỏi đáp (đã qua bộ lọc hh_project_faq – VD đổi câu hỏi theo cách khách hay gõ trên Google). */
 function hh_project_faq( $post_id = null ) {
 	$post_id = $post_id ?: get_the_ID();
-	return (array) apply_filters( 'hh_project_faq', hh_project_faq_base( $post_id ), $post_id );
+	$faq     = (array) apply_filters( 'hh_project_faq', hh_project_faq_base( $post_id ), $post_id );
+	if ( hh_project_info_only( $post_id ) ) { // Nhà ở xã hội: bỏ câu mời gọi / Zalo / số điện thoại trong hỏi đáp.
+		foreach ( $faq as &$r ) {
+			if ( isset( $r[1] ) ) {
+				$parts = preg_split( '/(?<=[.!?])\s+/u', (string) $r[1] );
+				$r[1]  = trim( implode( ' ', array_filter( $parts, static fn( $p ) => ! preg_match( '/0904|Zalo|Hiệp hỗ trợ|liên hệ Hoàng Hiệp/iu', $p ) ) ) );
+			}
+		}
+		unset( $r );
+		$faq = array_values( array_filter( $faq, static fn( $r ) => '' !== trim( (string) ( $r[1] ?? '' ) ) ) );
+	}
+	return $faq;
+}
+
+/** Nhà ở xã hội: Hoàng Hiệp không phân phối – trang dự án chỉ để tham khảo, không nút / câu liên hệ (anh Hiệp 24/12/2026). */
+function hh_project_info_only( $post_id = null ) {
+	$post_id = $post_id ?: get_the_ID();
+	return has_term( 'nha-o-xa-hoi', 'loai-du-an', $post_id ) || 0 === strpos( (string) get_post_field( 'post_name', $post_id ), 'nha-o-xa-hoi' );
 }
 
 /** Hỏi đáp: dùng câu đã nhập, chưa có thì tự tạo từ thông tin dự án. */
