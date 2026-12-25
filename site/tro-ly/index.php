@@ -55,17 +55,21 @@ $muc = (string) ($v['muc'] ?? ''); $xin = !empty($v['xin']);
 if (!$dk && isset(MUC[$muc])) $dan .= ' Tôi đang dừng ở phần ' . MUC[$muc] . '.';
 if (!$dk) $dan .= ' Cách nói: ấm, lịch sự, như người tư vấn giỏi biết lắng nghe. Câu đầu cho thấy đã hiểu điều tôi quan tâm, rồi trả lời đúng ý trong khoảng 90 chữ, có số thì nêu số, chưa chắc thì nói chưa chắc. Không hối thúc, không nói sắp hết căn, không hứa lời lãi. '
 	. ($xin ? 'Không hỏi thêm gì ở cuối, vì ngay bên dưới đã có ô để tôi ghi số Zalo.' : 'Kết bằng đúng một câu hỏi nhẹ, dễ trả lời, về nhu cầu của tôi. Lượt này đừng xin số điện thoại.');
-if (!$dk && !$k && $muc !== 'tuyen-dung') $dan .= ' Chỉ gợi ý trong chín dự án của TATI Collection: ' . implode(', ', TEN) . '. Không nhắc dự án khác.';
-if (!$dk && $muc === 'tuyen-dung') $dan .= ' Tôi hỏi về việc làm tại Tatiland, không hỏi mua nhà. Thông tin: Nhân viên kinh doanh, chưa cần kinh nghiệm, đào tạo từ đầu, có người kèm tới giao dịch đầu tiên; Chuyên viên kinh doanh, hỗ trợ 50 - 100% marketing; Chuyên gia kinh doanh, lương 7 - 10 triệu cộng hoa hồng và thưởng; Trưởng nhóm kinh doanh; Trưởng phòng kinh doanh, lương 10 - 20 triệu. Văn phòng 23 - 25 Nguyễn Phước Lan, Đà Nẵng. Gửi hồ sơ ngay trên trang. Mức nào không có ở đây thì nói sẽ trao đổi khi gặp.';
+$them = [];
+if (!$dk && !$k && $muc !== 'tuyen-dung') $them[] = 'Chỉ gợi ý trong chín dự án của TATI Collection: ' . implode(', ', TEN) . '. Không nhắc dự án khác, không nói chuyện thuê. Gợi ý nhiều nhất hai dự án hợp nhất, mỗi dự án một lý do.';
+if (!$dk && $muc === 'tuyen-dung') $them[] = 'Tôi hỏi về việc làm tại Tatiland, không hỏi mua nhà. Thông tin: Nhân viên kinh doanh, chưa cần kinh nghiệm, đào tạo từ đầu, có người kèm tới giao dịch đầu tiên; Chuyên viên kinh doanh, hỗ trợ 50 - 100% marketing; Chuyên gia kinh doanh, lương 7 - 10 triệu cộng hoa hồng và thưởng; Trưởng nhóm kinh doanh; Trưởng phòng kinh doanh, lương 10 - 20 triệu. Văn phòng 23 - 25 Nguyễn Phước Lan, Đà Nẵng. Gửi hồ sơ ngay trên trang. Mức nào không có ở đây thì nói sẽ trao đổi khi gặp.';
 $en = ($v['n'] ?? '') === 'en' && !$dk;
 if ($en) $dan = 'I am viewing ' . ($k ? 'the ' . TEN[$k] . ' project page' : 'the project list') . ' on the TATI Collection website managed by Mr Hiep. Please reply in English only, answer my question directly and briefly, state prices as figures and never use the words cheap or expensive, do not introduce yourself again and do not send links' . ($k ? ', and only talk about this project' : '') . '.';
 if ($en) {
 	$dan .= ' Tone: warm, courteous, a good listener. Show you understood, answer in about 80 words, give figures when you have them and say so when unsure. No pressure, no claims that homes are selling out, no promised returns. ' . ($xin ? 'Do not ask anything at the end, a box for my Zalo number is right below.' : 'End with exactly one light question about my needs. Do not ask for my phone number this time.');
-	if (!$k && $muc !== 'tuyen-dung') $dan .= ' Only suggest from these nine projects: ' . implode(', ', TEN) . '.';
-	if ($muc === 'tuyen-dung') $dan .= ' I am asking about jobs at Tatiland, not buying. Facts: Sales associate, no experience needed, trained from scratch, accompanied until the first sale; Sales specialist, 50 - 100% marketing support; Senior sales specialist, salary VND 7 - 10 million plus commission and bonus; Sales team leader; Sales manager, salary VND 10 - 20 million. Office: 23 - 25 Nguyen Phuoc Lan, Da Nang. Apply on this page.';
+	$them = [];
+	if (!$k && $muc !== 'tuyen-dung') $them[] = 'Only suggest from these nine projects: ' . implode(', ', TEN) . '. Suggest at most two, with one reason each.';
+	if ($muc === 'tuyen-dung') $them[] = 'I am asking about jobs at Tatiland, not buying. Facts: Sales associate, no experience needed, trained from scratch, accompanied until the first sale; Sales specialist, 50 - 100% marketing support; Senior sales specialist, salary VND 7 - 10 million plus commission and bonus; Sales team leader; Sales manager, salary VND 10 - 20 million. Office: 23 - 25 Nguyen Phuoc Lan, Da Nang. Apply on this page.';
 }
-if ($mo !== '' && !$dk) $dan .= $en ? ' You have just asked me: "' . $mo . '" My next message answers that.' : ' Em vừa hỏi tôi: "' . $mo . '" Câu tiếp theo của tôi là trả lời câu đó.';
-array_unshift($ls, ['role'=>'user', 'text'=>$dan], ['role'=>'assistant', 'text'=>$en ? 'Certainly. Please go ahead with your question.' : 'Dạ vâng ạ, mời anh/chị đặt câu hỏi.']);
+if ($mo !== '' && !$dk) $them[] = $en ? 'You have just asked me: "' . $mo . '" My next message answers that.' : 'Em vừa hỏi tôi: "' . $mo . '" Câu tiếp theo của tôi là trả lời câu đó.';
+$dau = [];
+foreach (array_merge([$dan], $them) as $x) { $dau[] = ['role'=>'user', 'text'=>$x]; $dau[] = ['role'=>'assistant', 'text'=>$en ? 'Understood. Please go on.' : 'Dạ vâng ạ, em nhớ rồi.']; }
+$ls = array_merge($dau, array_slice($ls, -6));
 @set_time_limit(110);
 $url = 'https://tati-collection.com/' . ($k ? "du-an/$k/" : ($muc === 'tuyen-dung' ? 'tuyen-dung/' : ''));
 [$m, $r] = goi(NGUON . '/wp-admin/admin-ajax.php', ['action'=>'hh_chat', 'conv'=>'tati' . $conv, 'page'=>ma($k), 'lang'=>$en ? 'en' : 'vi', 'messages'=>json_encode($ls, JSON_UNESCAPED_UNICODE), 'src_url'=>$url, 'src_title'=>'TATI Collection' . ($k ? ' - ' . TEN[$k] : ''), 'src_first'=>'https://tati-collection.com/?utm_source=tati-collection&utm_medium=chat']);
