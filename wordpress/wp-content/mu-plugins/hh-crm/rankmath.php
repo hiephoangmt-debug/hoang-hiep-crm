@@ -114,6 +114,10 @@ function hh_rm_project_overrides() {
 			'kw'    => 'penthouse duplex Spana Tower,Spana Tower tầng 22,layout penthouse Spana',
 			'title' => 'Penthouse duplex Spana Tower: 52 căn trần 7 m tầng 22',
 		),
+		'penthouse-cora-tower' => array(
+			'kw'    => 'penthouse Cora Tower,Cora Tower tầng 25,duplex Cora Tower',
+			'title' => 'Penthouse Cora Tower: 48 căn tầng 25, layout tầng lửng',
+		),
 		's-light-tower' => array(
 			'kw'    => 'S-Light Tower Đà Nẵng,S-Light Tower,S Light Tower Đà Nẵng,giá S-Light Tower',
 			'title' => 'S-Light Tower Đà Nẵng: Bảng giá, chính sách %s',
