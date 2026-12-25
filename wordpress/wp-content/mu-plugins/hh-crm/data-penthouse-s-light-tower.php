@@ -6,7 +6,7 @@
  * (nhận nhà dự kiến 30/06/2028, vay 70% hỗ trợ lãi 24 tháng).
  * Không ghi mã căn: mô tả theo nhóm diện tích, hướng. Bản vẽ không ghi số phòng ngủ, không có mặt bằng tầng lửng →
  * không tự thêm. Chưa có giá penthouse → "Liên hệ".
- * Anh Hiệp duyệt "đăng" 25/12/2026. Chiều 25/12: thêm 2 mặt bằng gợi ý duplex từ bộ layout penthouse CĐT gửi đại lý (chờ duyệt).
+ * Anh Hiệp duyệt "đăng" 25/12/2026. Chiều 25/12: thêm 2 mặt bằng gợi ý duplex từ bộ layout penthouse CĐT gửi đại lý (anh Hiệp duyệt "đăng").
  */
 
 defined( 'ABSPATH' ) || exit;
