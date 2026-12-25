@@ -173,13 +173,16 @@ body.tda .ct{padding-bottom:calc(var(--b)*.56 + 30px)!important}}
 /* anh tap the: van tinh; anh tan ra ngoai mep, khong phu len nguoi */
 .dv>div:after,.gd h2:after,#van-hoa .tdb h2:before{display:none!important}
 .dv,#van-hoa .tdb{overflow:hidden}
-@media(min-width:761px){.dv:before,#van-hoa .tdb:before{--l:clamp(70px,9vw,170px);left:calc(41.667% - var(--l));width:calc(var(--l) + 90px);top:-60px;bottom:-60px;animation:none;z-index:0;background:url(../../img/doi-ngu-dinh-son-tra.jpg) 0 50%/auto 100% no-repeat;transform:scaleX(-1);filter:blur(30px) saturate(.9);-webkit-mask-image:linear-gradient(90deg,#000 32%,rgba(0,0,0,.6) 52%,rgba(0,0,0,.2) 76%,transparent);mask-image:linear-gradient(90deg,#000 32%,rgba(0,0,0,.6) 52%,rgba(0,0,0,.2) 76%,transparent)}#van-hoa .tdb:before{background-image:url(../../img/vh3-dong-doi.jpg)}
-.dv>div,#van-hoa .tdb h2,#van-hoa .tdb p,.dv>img,#van-hoa .tdb img{position:relative;z-index:1}.dv>img,#van-hoa .tdb img{--m:linear-gradient(90deg,transparent,#000 3.4%);-webkit-mask-image:var(--m);mask-image:var(--m)}}
+@media(min-width:761px){.dv:before,#van-hoa .tdb:before{--l:clamp(230px,30vw,620px);left:calc(41.667% - var(--l));width:calc(var(--l) + 90px);top:-60px;bottom:-60px;animation:none;z-index:0;background:url(../../img/doi-ngu-dinh-son-tra.jpg) 0 50%/auto 100% no-repeat;transform:scaleX(-1);filter:blur(44px);-webkit-mask-image:linear-gradient(90deg,#000 16%,rgba(0,0,0,.82) 26%,rgba(0,0,0,.6) 38%,rgba(0,0,0,.38) 51%,rgba(0,0,0,.2) 65%,rgba(0,0,0,.08) 81%,transparent);mask-image:linear-gradient(90deg,#000 16%,rgba(0,0,0,.82) 26%,rgba(0,0,0,.6) 38%,rgba(0,0,0,.38) 51%,rgba(0,0,0,.2) 65%,rgba(0,0,0,.08) 81%,transparent)}#van-hoa .tdb:before{background-image:url(../../img/vh3-dong-doi.jpg)}
+.dv>div,#van-hoa .tdb h2,#van-hoa .tdb p,.dv>img,#van-hoa .tdb img{position:relative;z-index:1}.dv>img,#van-hoa .tdb img{--m:linear-gradient(90deg,transparent,rgba(0,0,0,.5) 1.8%,#000 4%);-webkit-mask-image:var(--m);mask-image:var(--m)}}
 @media(max-width:760px){.dv>img,.gd>img{--m:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 18%);-webkit-mask-image:var(--m);mask-image:var(--m)}#van-hoa .tdb img{--m:linear-gradient(0deg,transparent,rgba(0,0,0,.6) 5%,#000 10%);-webkit-mask-image:var(--m);mask-image:var(--m);margin-bottom:6px}.dv>div,.gd h2{padding-bottom:18px}}
-/* chi chan trang co song, lan rat nhe va cham */
-@keyframes lan{0%,100%{background-position:50% 0,50% 0}50%{background-position:50% calc(var(--b)*.055),50% 0}}
-.gk:before,.so:before,.bia div:before{animation:none!important}footer:before{animation:lan 13s ease-in-out infinite!important}
-@media(prefers-reduced-motion:reduce){footer:before{animation:none!important}}
+/* chi chan trang co song: cat dung yen, lop bot tho rat cham, khong troi ngang */
+@keyframes tho{0%,100%{transform:translate3d(0,0,0);opacity:1}50%{transform:translate3d(0,4px,0);opacity:.86}}
+.gk:before,.so:before,.bia div:before,footer:before{animation:none!important}
+footer:before{background:url(../../img/bo-cat.webp) 50% 0/auto 100% repeat-x}footer:after{content:"";position:absolute;left:0;right:0;bottom:calc(100% - var(--b)*.44);height:var(--b);background:url(../../img/bo-song.webp) 50% 0/auto 100% repeat-x;pointer-events:none;z-index:1;animation:tho 18s cubic-bezier(.45,0,.55,1) infinite}
+body:has(#gioi-thieu:not([hidden])) footer:after{display:none}
+@media(prefers-reduced-motion:reduce){footer:after{animation:none}}
+footer:before,footer:after,.gk:before,.so:before,.bia div:before{-webkit-mask-image:linear-gradient(#000 70%,transparent 99%);mask-image:linear-gradient(#000 70%,transparent 99%)}
 </style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="../../img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="../../">Trang chủ</a><a href="../../tin-tuc/">Tin tức</a><a href="../../#lien-he">Liên hệ</a></div><a class="nn" href="/en/tin-tuc/sun-group-vinh-danh-tatiland-2025/" hreflang="en" lang="en" aria-label="English version" onclick="this.href=this.href.split('#')[0]+location.hash">EN</a></header>
 <main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>Sun Group vinh danh Tatiland: Đại lý Bứt phá và Đại lý xuất sắc 2025</h1><p class="ngay">Tin ngày <time datetime="2026-03-16">16/03/2026</time>. Đăng bởi TATI Collection ngày 25/12/2026.</p>
