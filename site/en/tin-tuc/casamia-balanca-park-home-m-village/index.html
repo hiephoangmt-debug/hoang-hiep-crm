@@ -155,9 +155,21 @@ body h1,body h2,.vhd,.ld2,.gk p{font-family:Quest,Mont,sans-serif!important;font
 
 /* van nuoc bien mo tren moi mang xanh dam */
 footer,#mn,.gk,.vmo,.gd,.dv,#van-hoa .tdb,.bia,.so,.ts.kc,#cp header,#tb li:nth-child(4){background-image:url(/img/van-nuoc.webp)!important;background-size:1400px 1000px!important;background-position:50% 0}footer{background-position:50% 30%}
-/* mep bo bien noi anh voi mang xanh: cat uot, bot song, tan vao nuoc */
-footer{position:relative}footer:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 2px);height:clamp(84px,12.5vw,210px);background:url(/img/bo-cat.webp) 50% 100%/auto 100% repeat-x;pointer-events:none;z-index:1}
-body.tt1 footer{margin-top:clamp(84px,12.5vw,210px)}@media(max-width:760px){body.tda .ct{padding-bottom:96px!important}}
+/* mep bo bien noi mang xanh voi anh: nen cat dung yen, lop song lan ra vao va troi ngang */
+:root{--b:clamp(54px,7.4vw,124px);--bd:clamp(48px,6.4vw,108px)}
+@keyframes sx{to{background-position-x:calc(50% - var(--w)),50%}}@keyframes sy{0%,100%{background-position-y:0,0}50%{background-position-y:calc(var(--b)*.13),0}}
+@keyframes dx{0%,100%{background-position-x:0,0}50%{background-position-x:calc(var(--bd)*-.13),0}}@keyframes dy{to{background-position-y:var(--w),0}}
+@keyframes van{to{background-position:calc(50% + 1400px) 1000px}}
+footer,.dv,#van-hoa .tdb,.gk,.so{position:relative}
+footer:before,.gk:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - var(--b)*.44);height:var(--b);--w:calc(var(--b)*8.571);background:url(/img/bo-song.webp) 50% 0/auto 100% repeat-x,url(/img/bo-cat.webp) 50% 0/auto 100% repeat-x;pointer-events:none;z-index:1;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}
+footer{padding-top:calc(var(--b)*.44 + 26px)}.gk{padding-top:calc(var(--b)*.44 + 40px)}
+body.tt1 footer,body:has(.muc:not([hidden])) footer{margin-top:calc(var(--b)*.56 + 34px)}body:has(#gioi-thieu:not([hidden])) footer{margin-top:0;padding-top:34px}body:has(#gioi-thieu:not([hidden])) footer:before{display:none}
+@media(min-width:761px){.dv:before,#van-hoa .tdb:before{content:"";position:absolute;top:0;bottom:0;left:calc(41.667% - var(--bd)*.46);width:var(--bd);--w:calc(var(--bd)*8.571);background:url(/img/bo-song-doc.webp) 0 0/100% auto repeat-y,url(/img/bo-cat-doc.webp) 0 0/100% auto repeat-y;pointer-events:none;z-index:2;animation:dy 70s linear infinite,dx 7s ease-in-out infinite}
+.so:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - var(--b)*.36);height:calc(var(--b)*.8);--w:calc(var(--b)*6.857);background:url(/img/bo-song.webp) 50% 0/auto 100% repeat-x,url(/img/bo-cat.webp) 50% 0/auto 100% repeat-x;pointer-events:none;z-index:1;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}.so{padding-top:calc(var(--b)*.36 + 22px)!important}.bia div{padding-bottom:calc(var(--b)*.5 + 20px)!important}
+footer,.dv,.gk,#van-hoa .tdb{animation:van 150s linear infinite}}
+@media(max-width:760px){.dv>div,.gd h2,.bia div,#van-hoa .tdb h2{position:relative!important}.dv>div:after,.gd h2:after,.bia div:before,#van-hoa .tdb h2:before{content:"";position:absolute;left:0;right:0;width:auto;height:var(--b);--w:calc(var(--b)*8.571);margin:0;pointer-events:none;z-index:2;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}.dv>div:after,.gd h2:after{top:calc(100% - var(--b)*.44);background:url(/img/bo-song-nguoc.webp) 50% 0/auto 100% repeat-x,url(/img/bo-cat-nguoc.webp) 50% 0/auto 100% repeat-x;--b:-54px;height:54px;top:calc(100% - 24px);--w:463px}.bia div:before,#van-hoa .tdb h2:before{bottom:calc(100% - var(--b)*.44);background:url(/img/bo-song.webp) 50% 0/auto 100% repeat-x,url(/img/bo-cat.webp) 50% 0/auto 100% repeat-x}#van-hoa .tdb h2{width:100%;padding-top:10px!important}#van-hoa .tdb h2:before{bottom:calc(100% + 24px - var(--b)*.44)}.dv>div{padding-bottom:50px}.gd h2{padding-bottom:50px}.bia div{padding-top:44px!important}
+body.tda .ct{padding-bottom:calc(var(--b)*.56 + 30px)!important}}
+@media(prefers-reduced-motion:reduce){footer,.dv,.gk,.tdb,footer:before,.gk:before,.so:before,.dv:before,.tdb:before,.dv>div:after,.gd h2:after,.bia div:before,.tdb h2:before{animation:none!important}}
 .nb a,#cb{border:2px solid #fff!important;box-shadow:0 3px 14px rgba(6,48,58,.32)}
 </style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="/img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="../../">Home</a><a href="../../tin-tuc/">News</a><a href="../../#lien-he">Contact</a></div><a class="nn" href="/tin-tuc/casamia-balanca-park-home-m-village/" hreflang="vi" lang="vi" aria-label="Bản tiếng Việt" onclick="this.href=this.href.split('#')[0]+location.hash">VI</a></header>
