@@ -117,3 +117,7 @@ body h1,body h2,.vhd,.ld2,.gk p{font-family:Quest,Mont,sans-serif!important;font
 .hinhb img{display:block;width:100%;height:auto}.hinhb.v img{max-width:560px;margin:0 auto}.hinhb.v img[src$=webp]{max-width:none;border:1px solid var(--line)}
 .mapt{height:min(62vh,440px);background:#e3f0ec;overflow:hidden;text-align:left}.mapt ul{margin:0;padding:24px 40px}.mapt .gim i{pointer-events:none}.mapt .gim.gphu i{background:var(--t)}
 @media(max-width:600px){.so3{grid-template-columns:1fr;padding:6px 0}.so3 div{padding:15px 8px}.so3 div+div{border-left:0;border-top:1px solid var(--line)}.dongb li{grid-template-columns:1fr;padding:9px 0 9px 28px}.dongb li b{text-align:left}.dongb li:before{left:2px}.dongb li:not(:last-child):after{left:6.5px}.mapt{height:360px;margin-inline:calc(22px*-1)}.cotb span{font-size:14.5px}.cotb b{font-size:15.5px}}
+
+/* Nut doi ngon ngu */
+.nn{font:500 13.5px/1 Mont,sans-serif;color:inherit;text-decoration:none;border:1px solid currentColor;padding:7px 10px;margin-left:clamp(12px,1.8vw,26px);opacity:.85;flex:none}.nn:hover{opacity:1;color:var(--t)}
+@media(max-width:600px){#hd:has(.nx)>a:first-child{flex:none}#hd:has(.nx){column-gap:10px}.nx{gap:11px!important}.nx a{font-size:12.5px!important;white-space:nowrap}#hd:has(.nx) .nn{margin-left:0;padding:6px 8px;font-size:12px}}
