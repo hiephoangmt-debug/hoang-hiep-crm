@@ -616,3 +616,4 @@
 | 25/12/2026 | Casamia | 09:30 | Hỏi đáp 09 The Boutique – thẻ + 3 ảnh (485013696) + Threads 09:35 (485019255), TikTok 09:45 (485013747) | /du-an/casamia-balanca-hoi-an/ |
 | 25/12/2026 | Sun | 19:00 | (bài web 25/12 11:30) Nhà phố The Rio Sun Ponte – thẻ sun-the-rio-ponte-2512-x (485020148) + Threads 19:05 (485020269), TikTok 19:15 (485020359) | /nha-pho-the-rio-sun-ponte/ |
 | 25/12/2026 | Casamia | 19:30 | Hỏi đáp 10 Tiện ích đã có / dự kiến – thẻ + 3 ảnh (485019783) + Threads 19:35 (485020064), TikTok 19:45 (485020105) | /du-an/casamia-balanca-hoi-an/ |
+| 25/12/2026 | Hoàng Hiệp | 11:00 | (bài web 23/12 15:15, thay lịch "Người nước ngoài mua căn hộ") Có 2–3 tỷ nên mua căn hộ nào (5 dự án, bỏ Saphia vì tạm dừng) – hook: "Có 2–3 tỷ… quên hỏi 3 câu" – ảnh bia-bai -fb; tin phụ Newtown Diamond, FPT Plaza 4 (không link) – 485115082 | /2-3-ty-nen-mua-can-ho-nao-da-nang/ (+ /chon-can-ho-newtown-diamond-1pn-2pn-3pn/ /tien-ich-noi-khu-fpt-plaza-4/ tin phụ) |
