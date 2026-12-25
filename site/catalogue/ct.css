@@ -39,3 +39,5 @@ details{border-top:1px solid var(--l)}summary{padding:15px 34px 15px 0;cursor:po
 /* chu can deu hai ben */
 .bd p,.to p,.ly p:last-child,details p{text-align:justify;text-wrap:pretty}section>p.m,.bia div p:last-child{text-align:justify;text-align-last:center}
 @media(min-width:821px){.ly{grid-template-columns:repeat(3,1fr)}.ls{gap:0}}@media(max-width:820px){.bd{grid-template-columns:1fr}.bdt{min-height:430px}}
+.bia>img{height:auto;min-height:0;aspect-ratio:1600/902}
+@media(min-width:1500px){.bia>img{aspect-ratio:2/1;object-position:50% 12%}}
