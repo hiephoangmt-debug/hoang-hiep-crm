@@ -118,6 +118,10 @@ function hh_rm_project_overrides() {
 			'kw'    => 'penthouse Cora Tower,Cora Tower tầng 25,duplex Cora Tower',
 			'title' => 'Penthouse Cora Tower: 48 căn tầng 25, layout tầng lửng',
 		),
+		'penthouse-danang-landmark' => array(
+			'kw'    => 'penthouse Danang Landmark,duplex Danang Landmark,Danang Landmark tầng 31',
+			'title' => 'Penthouse Danang Landmark: 5 căn, duplex 390 m²',
+		),
 		'penthouse-s-light-tower' => array(
 			'kw'    => 'penthouse S-Light Tower,S-Light Tower tầng 22,penthouse view sông Hàn',
 			'title' => 'Penthouse S-Light Tower: 32 căn tầng 22 view 3 sông',
