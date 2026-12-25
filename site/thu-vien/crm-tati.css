@@ -51,3 +51,7 @@ html header:has(>.top) .tabs :not(button):not(a){color:var(--ts)!important}
 @media(min-width:1000px){html header>.top::before{content:"";flex:none;width:150px;height:19px;margin-right:12px;background:url(https://tati-collection.com/img/logo-ngang.svg) left center/contain no-repeat}}
 html :is(.panel,.soldnews){border-radius:0!important;box-shadow:none!important}
 html .ai-fab{border-radius:25px!important;background:var(--tc)!important}
+html #homeDa{background:#fff!important;overflow-x:hidden}
+@media(min-width:960px){html :is(.hd-grid,.hd-more){display:flex!important;flex-wrap:wrap;justify-content:center;gap:28px 24px}html .hd-grid>.hd-card{width:calc((100% - 48px)/3)}html .hd-more>*{width:calc((100% - 72px)/4)}}
+html .hp-ft{background:var(--td);color:#fff!important;box-shadow:0 0 0 100vmax var(--td);clip-path:inset(0 -100vmax);border:0!important;margin-top:56px!important;padding-block:30px!important}
+html .hp-ft :is(b,a,span,div,p,small){color:#fff!important}
