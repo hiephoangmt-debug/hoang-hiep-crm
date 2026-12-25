@@ -147,3 +147,40 @@ HTML;
 	);
 	return $projects;
 }
+
+/**
+ * 25/12/2026: thêm 2 ảnh gợi ý duplex vào trang đã đăng (danh sách ảnh trên web khác bản gốc nên fix_meta không khớp).
+ * Chạy một lần: nối dòng còn thiếu vào cuối hh_p_image_links rồi đưa dự án vào hàng chờ tải ảnh.
+ */
+function hh_penthouse_s_light_duplex_img_apply() {
+	if ( get_option( 'hh_ph_sl_duplex_img' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'penthouse-s-light-tower', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$cur   = (string) get_post_meta( $p->ID, 'hh_p_image_links', true );
+	$lines = array(
+		'plugin:img/s-light-tower/penthouse-s-light-tower-duplex-tang-duoi.jpg | Gợi ý duplex penthouse S-Light Tower – tầng dưới (tầng 1 duplex): phòng khách, bếp, cầu thang lên tầng lửng (bản vẽ chủ đầu tư) | mặt bằng | Gợi ý duplex – tầng dưới',
+		'plugin:img/s-light-tower/penthouse-s-light-tower-duplex-tang-lung.jpg | Gợi ý duplex penthouse S-Light Tower – tầng lửng (tầng 2 duplex): bố trí phòng ngủ (bản vẽ chủ đầu tư) | mặt bằng | Gợi ý duplex – tầng lửng',
+	);
+	$add = array();
+	foreach ( $lines as $l ) {
+		$file = strtok( $l, ' ' );
+		if ( false === strpos( $cur, $file ) ) {
+			$add[] = $l;
+		}
+	}
+	if ( $add ) {
+		update_post_meta( $p->ID, 'hh_p_image_links', rtrim( $cur ) . "\n" . implode( "\n", $add ) );
+		if ( function_exists( 'hh_img_links_queue' ) ) {
+			hh_img_links_queue( $p->ID );
+		}
+		if ( function_exists( 'hh_cache_purge_ids' ) ) {
+			hh_cache_purge_ids( array( $p->ID ), 'ảnh gợi ý duplex S-Light' );
+		}
+	}
+	update_option( 'hh_ph_sl_duplex_img', 1, false );
+}
+add_action( 'init', 'hh_penthouse_s_light_duplex_img_apply', 120 );
