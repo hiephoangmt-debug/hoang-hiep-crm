@@ -4473,6 +4473,7 @@ function hh_posts_shop_khoi_de_du_an( $posts ) {
 	/* ---------------- 11/12 14:00 – Shop khối đế Cora Tower ---------------- */
 	$posts[] = array(
 		'slug'     => 'shop-khoi-de-cora-tower',
+		'rev'      => 2, // 25/12: link bài Shop khối đế S-Light Tower.
 		'title'    => 'Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ',
 		'excerpt'  => 'Shop khối đế Cora Tower tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm Sun NeO City: giỏ hàng 5 shop tầng 1 tòa A2, diện tích, giá tham khảo, chính sách CSƯĐ 06, tiến độ thanh toán và những điều cần hỏi trước khi mua.',
 		'keyword'  => 'shop khối đế Cora Tower',
@@ -4515,6 +4516,7 @@ function hh_posts_shop_khoi_de_du_an( $posts ) {
 <p>Cùng khoảng 5 – 6 tỷ, khách có thể mua căn 2PN hoặc một shop nhỏ. Căn hộ dễ cho thuê ở, thanh khoản rộng hơn; shop khối đế Cora Tower có giá thuê theo m² cao hơn nhưng phụ thuộc mật độ cư dân và mặt tiền. Hiệp thường khuyên khách chưa có kinh nghiệm cho thuê mặt bằng nên bắt đầu từ shop diện tích nhỏ, mặt tiền rộng, gần lối vào chính của tòa.</p>
 <h2>Câu cần hỏi chủ đầu tư trước khi đặt cọc</h2>
 {$hoi}
+<p>Cùng khu Sun NeO City, S-Light Tower có 38 shop tầng 1 ở ngã tư Nguyễn Đình Thi – 29/3, xem mặt bằng và diện tích tại bài <a href="/shop-khoi-de-s-light-tower/">shop khối đế S-Light Tower</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Shop khối đế Cora Tower có lợi thế vị trí giao lộ trung tâm Sun NeO City và chính sách hỗ trợ nội thất kinh doanh, nhưng là sản phẩm dài hạn: tiền thuê chỉ thật sự ổn khi hai tòa và các dự án xung quanh đã có người ở. Muốn so với shop khối đế các dự án khác ở Đà Nẵng, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
 {$cta}
@@ -4543,6 +4545,7 @@ HTML
 	/* ---------------- 11/12 20:30 – Shophouse khối đế Spana Tower ---------------- */
 	$posts[] = array(
 		'slug'     => 'shophouse-khoi-de-spana-tower',
+		'rev'      => 2, // 25/12: link bài Shop khối đế S-Light Tower.
 		'title'    => 'Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m, diện tích 46 – 148 m² chân cầu Hòa Xuân',
 		'excerpt'  => 'Shophouse khối đế Spana Tower nằm ở tầng 1 hai tòa S1, S2 chân cầu Hòa Xuân: mặt tiền, diện tích điển hình theo bản vẽ chủ đầu tư, tiện ích tầng 2, chính sách và những điều cần hỏi trước khi mua để kinh doanh hay cho thuê.',
 		'keyword'  => 'shophouse khối đế Spana Tower',
@@ -4585,6 +4588,7 @@ HTML
 <p>Căn hộ Spana Tower dễ cho thuê ở và dễ bán lại hơn; shophouse khối đế Spana Tower cần vốn lớn hơn nhưng giá thuê mặt bằng thường tính theo mặt tiền và lưu lượng khách. Nếu mục tiêu là dòng tiền ổn định trong 1 – 2 năm đầu, căn hộ an toàn hơn; nếu mục tiêu là tài sản kinh doanh lâu dài ở cửa ngõ Nam Hòa Xuân, shop đáng cân nhắc.</p>
 <h2>Câu cần hỏi chủ đầu tư</h2>
 {$hoi}
+<p>So sánh thêm với 38 shop tầng 1 của S-Light Tower, ngã tư Nguyễn Đình Thi – 29/3: <a href="/shop-khoi-de-s-light-tower/">shop khối đế S-Light Tower</a>.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Shophouse khối đế Spana Tower có điểm mạnh hiếm: mặt tiền rộng và nằm đúng chân cầu. Điểm cần cân nhắc là chưa có giá công khai và khu vực còn đang hình thành dân cư. So sánh với shop khối đế Cora và các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a> và bài <a href="/cora-spana-s-light-sun-neo-city-nen-chon-toa-nao/">nên chọn tòa nào ở Sun NeO City</a>.</p>
 {$cta}
@@ -6453,7 +6457,7 @@ HTML
 		'sources'  => array( 'https://stories.hilton.com/apac/releases/tapestry-collection-by-hilton-debuts-in-vietnam-with-nhaan-resort-spa-hoi-an', 'https://www.euronews.com/2026/08/10/now-open-a-gorgeous-new-resort-overlooking-the-waterways-of-hoi-an' ),
 	);
 
-	/* ---------------- NHÁP 25/12 – Shop khối đế S-Light Tower (chờ anh Hiệp trả lời "đăng") ---------------- */
+	/* ---------------- 25/12 17:15 – Shop khối đế S-Light Tower (anh Hiệp duyệt "đăng") ---------------- */
 	// Nguồn: mặt bằng tầng 1 S-Light Tower (bộ layout shophouse khối đế CĐT gửi đại lý) và tài liệu đào tạo
 	// "Shop khối đế, Penthouse Nam Đà Nẵng" 28/7/2026 của CĐT. Không ghi mã căn, không đăng giá rumor.
 	$posts[] = array(
@@ -6463,7 +6467,7 @@ HTML
 		'keyword'  => 'shop khối đế S-Light Tower',
 		'keywords_extra' => array( 'shophouse S-Light Tower', 'shop tầng 1 S-Light Tower', 'shophouse Sun NeO City' ),
 		'project'  => 's-light-tower',
-		'schedule' => '2099-01-01 00:00',
+		'schedule' => '2026-12-25 17:15',
 		'category' => 'Tin dự án',
 		'tags'     => array( 'S-Light Tower', 'Shophouse', 'Sun NeO City' ),
 		'image'    => 'plugin:img/s-light-tower/s-light-tower-phoi-canh-ven-song-cau-hoa-xuan.jpg',

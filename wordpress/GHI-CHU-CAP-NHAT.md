@@ -3,6 +3,8 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.593 – Bài Shop khối đế S-Light Tower (ảnh mặt bằng tầng 1), link về từ bài shop Cora và shophouse Spana
+
 ## 2.20.592 – Penthouse S-Light Tower: mục gợi ý duplex (2 mặt bằng CĐT), 3 loại penthouse theo tài liệu đào tạo CĐT
 
 ## 2.20.591 – Danang Landmark: bản dịch EN/KO cho diện tích penthouse, duplex mới

@@ -1918,13 +1918,15 @@
             "slug": "shop-khoi-de-cora-tower",
             "title": "Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ",
             "publish": "2026-12-11 14:00",
-            "file": "bai/shop-khoi-de-cora-tower.txt"
+            "file": "bai/shop-khoi-de-cora-tower.txt",
+            "rev": 2
         },
         {
             "slug": "shophouse-khoi-de-spana-tower",
             "title": "Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m, diện tích 46 – 148 m² chân cầu Hòa Xuân",
             "publish": "2026-12-11 20:30",
-            "file": "bai/shophouse-khoi-de-spana-tower.txt"
+            "file": "bai/shophouse-khoi-de-spana-tower.txt",
+            "rev": 2
         },
         {
             "slug": "shophouse-khoi-de-capital-square",
@@ -2343,7 +2345,7 @@
         {
             "slug": "shop-khoi-de-s-light-tower",
             "title": "Shop khối đế S-Light Tower: 38 shop tầng 1 hai tòa SL1, SL2, 42,1 – 107,9 m²",
-            "publish": "2099-01-01 00:00",
+            "publish": "2026-12-25 17:15",
             "file": "bai/shop-khoi-de-s-light-tower.txt"
         }
     ]
