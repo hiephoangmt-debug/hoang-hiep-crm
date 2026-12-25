@@ -53,3 +53,9 @@ X=dict(s=S,ng='25/12/2026',a='da-nang-lon',alt=_t(('Thành phố Đà Nẵng bê
  n='Kế hoạch 172/KH-LĐLĐ ngày 30/11/2026 của Liên đoàn Lao động thành phố Đà Nẵng.')
 nn=f"Nguồn: {X['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."
 EN[nn]='Source: Plan 172/KH-LĐLĐ dated 30 November 2026, Da Nang Federation of Labour. For reference at the date of posting and subject to change.'
+import re
+for v in list(EN):
+    e=EN[v]
+    e=e.replace('31/01 to 03/02/2027','31 January to 3 February 2027').replace('01 to 03/02/2027','1 to 3 February 2027').replace('from 31/01 to 03/02,','from 31 January to 3 February,')
+    e=re.sub(r'(\d{2} to \d{2})/01/2027',r'\1 January 2027',e)
+    EN[v]=e
