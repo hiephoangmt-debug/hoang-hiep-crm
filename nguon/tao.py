@@ -86,7 +86,7 @@ body=re.sub(r'href="#([a-z-]+)"',lambda m:f'href="{DGG[m[1]]}"' if m[1] in DGG e
 open(F,'w',encoding='utf8').write(head+css+mmcss+'</style>\n</head>\n<body>\n'+mm+'\n'+body)
 
 # ---- trang tin tuc rieng, sitemap, robots, llms.txt ----
-import html
+import html,glob
 W='https://tati-collection.com/';E=lambda x:html.escape(x,quote=True)
 def rel(x): return re.sub(r'url\((font|img)/',r'url(../../\1/',x)
 fonts=rel(head[head.index('<style>')+7:]);css2=rel(css)
@@ -95,12 +95,15 @@ def dv_khoi(d):
     if 'cot' in d: mx=max(v for _,v,_ in d['cot']);return '<figure class="cotb">'+''.join(f'<div><span>{a}</span><b>{c}</b><i style="--w:{v/mx*100:.1f}%"></i></div>' for a,v,c in d['cot'])+n+'</figure>'
     if 'so' in d: return '<div class="so3">'+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in d['so'])+'</div>'
     if 'dong' in d: return '<figure class="dongb"><ol>'+''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in d['dong'])+'</ol>'+n+'</figure>'
+    if 'h3' in d: return f'<h3>{d["h3"]}</h3>'
     if 'trich' in d: return f'<blockquote class="tri"><p>{d["trich"]}</p></blockquote>'
     if 'hinh' in d: return f'<figure class="hinhb{" v" if d.get("v") else ""}"><img src="../../img/{d["hinh"]}" alt="{E(d["n"])}" loading="lazy">{n}</figure>'
     if 'map' in d: return f'<figure class="mapb"><div class="mapt" data-l="{d.get("l",0)}" data-d="{E(json.dumps(d["map"],ensure_ascii=False))}"><ul>'+''.join(f'<li>{x[0]}</li>' for x in d['map'])+'</ul></div>'+n+'</figure>'
 def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
 iso=lambda n:f'{n[6:]}-{n[3:5]}-{n[:2]}'
+import tin_sau2 as TS
 for x in TIN:
+    lq=[y for y in TIN if y is not x and y['da'] and y['da']==x['da']];lq=(lq+[y for y in TIN if y is not x and y not in lq and not y['da']])[:3]
     u=f'{W}tin-tuc/{x["s"]}/';pj=P.get(x['da'])
     ld=[{'@context':'https://schema.org','@type':'NewsArticle','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':DANG,'dateModified':DANG,'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png'}}},
      {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tin tức','item':W+'tin-tuc/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]},
@@ -109,8 +112,9 @@ for x in TIN:
 <span class="im"><img src="../../img/{x['a']}.jpg" alt="{E(x['alt'])}"></span>
 <p class="mo1">{x['m']}</p><div class="dc1"><h2>Điểm chính</h2><ul>{''.join(f'<li>{k}</li>' for k in x['k'])}</ul></div>
 {''.join(f'<section><h2>{h}</h2>'+''.join(map(doan,ds))+'</section>' for h,ds in x['b'])}
-<section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if i==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for i,(a,b) in enumerate(x['q']))}</div></section>
-<p class="nt">Nguồn: {x['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi.</p>
+<section><h2>Câu hỏi thường gặp về {TS.TK[x['s']][0]}</h2><div class="hd">{''.join(f'<details{" open" if i==0 else ""}><summary><h3>{a}</h3></summary><p>{b}</p></details>' for i,(a,b) in enumerate(x['q']))}</div></section>
+<p class="nt">Nguồn: {x['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi.</p>{'<p class="nt">'+TS.NG2[x['s']][0]+'</p>' if x['s'] in TS.NG2 else ''}
+<section class="lq"><h2>Đọc thêm tin bất động sản Đà Nẵng</h2><ul>{''.join(f'<li><a href="../{y["s"]}/">{y["t"]}</a></li>' for y in lq)}</ul></section>
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
 KC=body[body.index('<button id="cb"'):body.index('<script>',body.index('<button id="cb"'))]
@@ -160,12 +164,17 @@ for id_,duong,tt,mt in MT:
         if k==id_: h=h[:a.start()]+a[0].replace(' hidden','')+h[a.end():]
         elif k in('gioi-thieu','bo-suu-tap','su-kien','van-hoa'): h=h[:a.start()]+a[0]+h[h.index('</section>',a.end()):] if k!='gioi-thieu' else h
     a=h.index(f'id="{id_}"');h=h[:a]+h[a:].replace('<h2>','<h1>',1).replace('</h2>','</h1>',1)
+    assert TS.H1M[id_][0] in h,id_;h=TS.rut(h.replace(*TS.H1M[id_],1))
     if id_!='lien-he': h=h.replace('<section class="ct" id="lien-he">','<section class="ct" id="lien-he" hidden>',1)
     os.makedirs(f'{G}/site/{duong}',exist_ok=True);open(f'{G}/site/{duong}/index.html','w',encoding='utf8').write(h)
 from bai_du_an import BAI
 import trang_du_an
 usd=trang_du_an.tao(G,W,ZL,P,TIN,BAI,fonts,css2,body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/','src="../../img/'),DANG,kchat)
 us=[W]+[W+d+'/' for _,d,_,_ in MT if d not in('tin-tuc','van-hoa')]+usd+[W+'tin-tuc/']+[x['u'] for x in TIN]+[W+'van-hoa/']+[x['u'] for x in VH]
+for f_ in glob.glob(G+'/site/du-an/*/index.html'):
+    k_=f_.split('/')[-2];h=open(f_,encoding='utf8').read()
+    if k_ in P: open(f_,'w',encoding='utf8').write(TS.duan(h,P[k_]['n']))
+h=TS.rut(open(F,encoding='utf8').read()).replace('<h2>Dự án nổi bật</h2>','<h2>Dự án nổi bật tại Đà Nẵng, Hội An</h2>').replace('<h2>Tin mới</h2>','<h2>Tin bất động sản Đà Nẵng mới</h2>');open(F,'w',encoding='utf8').write(h)
 import dich;us+=dich.chay(G,W,P)
 open(G+'/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{DANG}</lastmod></url>' for u in us)+'</urlset>\n')
 open(G+'/site/robots.txt','w').write('User-agent: *\nAllow: /\n\n'+''.join(f'User-agent: {b}\nAllow: /\n\n' for b in('Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','PerplexityBot','ClaudeBot'))+f'Sitemap: {W}sitemap.xml\n')
@@ -173,3 +182,6 @@ open(G+'/site/llms.txt','w',encoding='utf8').write('# TATI Collection\n\n> Thư�
 
 K='7c1e5b0a94f24d3e8a6fd2c95be0713a'
 open(f'{G}/site/{K}.txt','w').write(K)  # khoa IndexNow (Bing), cong khai theo quy dinh
+for f_ in glob.glob(G+'/site/**/index.html',recursive=True):
+    if re.search('catalogue|xem-3d|tro-ly',f_): continue
+    h=open(f_,encoding='utf8').read();open(f_,'w',encoding='utf8').write(TS.ktanh(h,os.path.dirname(f_),G+'/site'))

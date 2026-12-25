@@ -3,7 +3,7 @@ import re,json,os,html,glob
 VI=re.compile('[à-ỹÀ-ỸđĐăĂơƠưƯ]')
 TH=['','January','February','March','April','May','June','July','August','September','October','November','December']
 def chay(G,W,P):
-    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));from van_hoa import EN as VE;import muc_trang;T={**VE,**T};J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
+    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));from van_hoa import EN as VE;import muc_trang;from tin_sau2 import EN as TE;T={**VE,**T,**TE};J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
     J=sorted(J.items(),key=lambda x:-len(x[0]))
     so=lambda s:s.translate(str.maketrans('.,',',.'))
     def ngay(s):

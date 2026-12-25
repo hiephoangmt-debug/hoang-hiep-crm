@@ -88,3 +88,7 @@ for x in TIN:
     x['b']=ra
 TIN+=MOI
 TIN.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True)
+from tin_sau2 import ghep
+for x in TIN: ghep(x,None)
+from tin_cong_doan import X as CD
+TIN.insert(0,CD)
