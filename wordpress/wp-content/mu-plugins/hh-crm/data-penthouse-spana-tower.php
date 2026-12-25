@@ -148,7 +148,11 @@ HTML;
 		),
 		'content' => $content,
 		// Bản trước 25/12 (chưa có link penthouse Cora Tower) – để trang đã đăng được cập nhật.
-		'fix_content' => array( str_replace( '<p>So sánh thêm với <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a> (48 căn tầng 25) và penthouse', '<p>So sánh thêm với penthouse', $content ) ),
+		// Web lưu "&" thành "&amp;" (kses) nên khai cả hai dạng.
+		'fix_content' => array_map(
+			static fn( $c ) => str_replace( '<p>So sánh thêm với <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a> (48 căn tầng 25) và penthouse', '<p>So sánh thêm với penthouse', $c ),
+			array( $content, preg_replace( '/&(?![a-z#0-9]+;)/', '&amp;', $content ) )
+		),
 		'sources' => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
 	);
 	return $projects;

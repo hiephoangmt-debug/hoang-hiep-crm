@@ -3,6 +3,8 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.587 – Penthouse Spana Tower: fix_content khai thêm dạng "&amp;" (web lưu & thành &amp;) để nội dung mới có link Cora được áp dụng
+
 ## 2.20.586 – Trang Penthouse Spana Tower: cập nhật nội dung đã đăng (fix_content) để hiện link sang Penthouse Cora Tower
 
 ## 2.20.585 – Trang dự án mới Penthouse Cora Tower (/du-an/penthouse-cora-tower/), link về từ trang Penthouse Sun NeO City và Penthouse Spana Tower
