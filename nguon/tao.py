@@ -13,8 +13,10 @@ ZL='https://zalo.me/0904567009'
 nav=[('gioi-thieu','Giới thiệu'),('bo-suu-tap','Bộ sưu tập'),('ban-do','Bản đồ'),('su-kien','Tin tức'),('tuyen-dung','Tuyển dụng'),('van-hoa','Văn hóa'),('lien-he','Liên hệ')]
 nv=''.join(f'<a href="#{a}">{b}</a>' for a,b in nav)
 def im(f,a,c='',l=1): return f'<span class="im {c}"><img src="img/{f}.jpg" alt="{a}"{" loading=lazy" if l else ""}></span>'
-the=''.join(f'<a class="th" href="#{k}">{im(p["h"],p["n"])}<h3>{p["n"]}</h3><p>{p["l"]}</p><small>{p["t"]}</small></a>' for k,p in P.items())
-noi=''.join(x+'</a>' for x in the.split('</a>') if any(f'#{k}"' in x for k in('sun-saphia','fours-tower','s-light-tower','casamia-balanca')))
+from bai_du_an import BAI as BD
+lkd=lambda k:f'du-an/{k}/' if k in BD else f'#{k}'
+the=''.join(f'<a class="th" href="{lkd(k)}" data-k="{k}">{im(p["h"],p["n"])}<h3>{p["n"]}</h3><p>{p["l"]}</p><small>{p["t"]}</small></a>' for k,p in P.items())
+noi=''.join(x+'</a>' for x in the.split('</a>') if any(f'data-k="{k}"' in x for k in('sun-saphia','fours-tower','s-light-tower','casamia-balanca')))
 # ban do: the trai, the phai
 L=['symphony-5','spana-tower','cora-tower','fours-tower'];R=['sun-galaxy','s-light-tower','sun-saphia','casamia-balanca'];Y=[80,233,386,539]
 D={'symphony-5':(502,55),'spana-tower':(472,459),'cora-tower':(507,489),'fours-tower':(586,546),'sun-galaxy':(545,303),'s-light-tower':(537,448),'sun-saphia':(678,471),'casamia-balanca':(700,606)}
@@ -70,7 +72,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 <button id="cb" type="button" aria-expanded="false" aria-controls="cp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg><span>Chat</span></button>
 <section id="cp" aria-label="Trợ lý TATI" hidden><header><b>Trợ lý TATI</b><button type="button" id="cx" aria-label="Đóng">×</button></header><div id="cl" aria-live="polite"></div><div id="cg"></div><form id="cf"><input id="ci" autocomplete="off" placeholder="Hỏi về dự án, vị trí, giá..." aria-label="Câu hỏi"><button>Gửi</button></form></section>
 <script>
-const P={json.dumps(P,ensure_ascii=False)};
+const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))};
 {js}
 </script>
 </body>
@@ -95,7 +97,7 @@ for x in TIN:
 {''.join(f'<section><h2>{h}</h2>'+''.join(map(doan,ds))+'</section>' for h,ds in x['b'])}
 <section><h2>Câu hỏi thường gặp</h2>{''.join(f'<h3>{a}</h3><p>{b}</p>' for a,b in x['q'])}</section>
 <p class="nt">Nguồn: {x['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi.</p>
-<div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../#{x["da"]}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
+<div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
 def trang(tt,mo,u,anh,ld,noi_,sau='../../'):
     f=fonts if sau=='../../' else fonts.replace('../../','../');c=css2 if sau=='../../' else css2.replace('../../','../')
@@ -110,10 +112,13 @@ for x in TIN:
     d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h']))
 ds=(bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')+f'<div class="band"><div class="tin">{tn}</div></div>').replace('src="img/','src="../img/').replace('href="tin-tuc/','href="').replace('<h2>Tin','<h1>Tin').replace('kiện</h2>','kiện</h1>')
 open(G+'/site/tin-tuc/index.html','w',encoding='utf8').write(trang('Tin tức bất động sản Đà Nẵng, Hội An','Tin dự án, hạ tầng, du lịch và kinh nghiệm mua nhà tại Đà Nẵng, Hội An do TATI Collection tổng hợp, ghi rõ nguồn và ngày.',W+'tin-tuc/','pho-song',{'@context':'https://schema.org','@type':'CollectionPage','name':'Tin tức TATI Collection','url':W+'tin-tuc/','hasPart':[{'@type':'NewsArticle','headline':x['t'],'url':x['u']} for x in TIN]},'<main class="muc">'+ds+'</main>','../'))
-us=[W,W+'tin-tuc/']+[x['u'] for x in TIN]
+from bai_du_an import BAI
+import trang_du_an
+usd=trang_du_an.tao(G,W,ZL,P,TIN,BAI,fonts,css2,body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/','src="../../img/'),DANG)
+us=[W]+usd+[W+'tin-tuc/']+[x['u'] for x in TIN]
 open(G+'/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{DANG}</lastmod></url>' for u in us)+'</urlset>\n')
 open(G+'/site/robots.txt','w').write('User-agent: *\nAllow: /\n\n'+''.join(f'User-agent: {b}\nAllow: /\n\n' for b in('Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','PerplexityBot','ClaudeBot'))+f'Sitemap: {W}sitemap.xml\n')
-open(G+'/site/llms.txt','w',encoding='utf8').write('# TATI Collection\n\n> Thương hiệu phân phối nhà ở của Công ty Cổ phần Đầu tư Địa ốc Tati (Tatiland) tại Đà Nẵng, Hội An. Văn phòng 23 - 25 Nguyễn Phước Lan, Đà Nẵng. Hotline 0901 654 999. Email lienhe@tati-collection.com.\n\n## Dự án đang giới thiệu\n'+''.join(f'- {p["n"]}: {p["l"]}. {p["t"]}.\n' for p in P.values())+'\n## Tin tức\n'+''.join(f'- [{x["t"]}]({x["u"]}): {x["m"]}\n' for x in TIN))
+open(G+'/site/llms.txt','w',encoding='utf8').write('# TATI Collection\n\n> Thương hiệu phân phối nhà ở của Công ty Cổ phần Đầu tư Địa ốc Tati (Tatiland) tại Đà Nẵng, Hội An. Văn phòng 23 - 25 Nguyễn Phước Lan, Đà Nẵng. Hotline 0901 654 999. Email lienhe@tati-collection.com.\n\n## Dự án đang giới thiệu\n'+''.join(f'- {p["n"]}: {p["l"]}. {p["t"]}.\n' for p in P.values())+'\n## Trang dự án\n'+''.join(f'- [{P[k]["n"]}]({W}du-an/{k}/): {b["mo"]}\n' for k,b in BAI.items())+'\n## Tin tức\n'+''.join(f'- [{x["t"]}]({x["u"]}): {x["m"]}\n' for x in TIN))
 
 K='7c1e5b0a94f24d3e8a6fd2c95be0713a'
 open(f'{G}/site/{K}.txt','w').write(K)  # khoa IndexNow (Bing), cong khai theo quy dinh
