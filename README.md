@@ -11,3 +11,5 @@ Nhánh này chỉ chứa web TATI Collection, tách khỏi `main`.
 - Không đưa mật khẩu, API key vào kho này: kho đang công khai.
 
 - Tin tức: sửa `nguon/tin.py` (mỗi bài một trang `/tin-tuc/<slug>/`), chạy `tao.py` sẽ tự tạo trang, sitemap, robots, llms.txt.
+
+- Chat: `site/tro-ly/index.php` là cầu nối tới chat AI của hiephoangmt.com, không chứa khóa API.

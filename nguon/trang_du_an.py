@@ -1,7 +1,7 @@
 # Tao trang /du-an/<slug>/ tu bai_du_an.py. Goi tu tao.py
 import json,os,html
 E=lambda x:html.escape(str(x),quote=True)
-def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG):
+def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     js=open(G+'/nguon/trang-du-an.js',encoding='utf8').read();cs=open(G+'/nguon/trang-du-an.css',encoding='utf8').read()
     I=lambda a,t,c='',lz=1:f'<span class="im {c}"><img src="../../img/{a}.jpg" alt="{E(t)}"{" loading=lazy" if lz else ""}></span>'
     ps=lambda a:''.join(f'<p>{x}</p>' for x in a)
@@ -46,6 +46,6 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG):
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(b['tt'])} | TATI Collection</title><meta name="description" content="{E(b['mo'])}"><link rel="canonical" href="{u}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><meta name="theme-color" content="#2CA095"><meta property="og:type" content="article"><meta property="og:site_name" content="TATI Collection"><meta property="og:url" content="{u}"><meta property="og:title" content="{E(b['tt'])}"><meta property="og:description" content="{E(b['mo'])}"><meta property="og:image" content="{W}img/{b['anh']}.jpg"><meta property="og:locale" content="vi_VN"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{fonts}{css2}{cs}</style></head><body class="tda">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="../../img/logo-ngang.svg" alt="TATI Collection"></a><div class="nd">{"".join(f'<a href="#{a}">{t}</a>' for a,t in muc)}<a href="#lien-he">Liên hệ</a></div></header>
-<main>{"".join(H)}</main>{footer}<script>const ZL="{ZL}",TDA="{E(p['n'])}";{kb}{js}</script></body></html>'''
+<main>{"".join(H)}</main>{footer}<script>const ZL="{ZL}",TDA="{E(p['n'])}";{kb}{js}</script>{kchat(k)}</body></html>'''
         d=f'{G}/site/du-an/{k}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(doc)
     return us

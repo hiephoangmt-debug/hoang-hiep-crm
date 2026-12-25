@@ -70,7 +70,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 <footer><img src="img/logo-trang.svg" alt="TATI Collection"><dl><div><dt>Văn phòng</dt><dd>23 - 25 Nguyễn Phước Lan, Đà Nẵng</dd></div><div><dt>Hotline</dt><dd><a href="tel:0901654999">0901 654 999</a></dd></div><div><dt>Email</dt><dd><a href="mailto:lienhe@tati-collection.com">lienhe@tati-collection.com</a></dd></div></dl><p>Thuộc Công ty Cổ phần Đầu tư Địa ốc Tati (Tatiland). Hình phối cảnh mang tính minh họa. Thông tin dự án để tham khảo, không thay cho tài liệu của chủ đầu tư.</p></footer>
 <div class="nb"><a href="{ZL}" target="_blank" rel="noopener" aria-label="Nhắn Zalo 0904 567 009">Zalo</a><a href="tel:0901654999" aria-label="Gọi 0901 654 999"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.6 1.6a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg></a></div>
 <button id="cb" type="button" aria-expanded="false" aria-controls="cp" aria-label="Mở chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg><span>Chat</span></button>
-<section id="cp" aria-label="Trợ lý TATI" hidden><header><b>Trợ lý TATI</b><button type="button" id="cx" aria-label="Đóng">×</button></header><div id="cl" aria-live="polite"></div><div id="cg"></div><form id="cf"><input id="ci" autocomplete="off" placeholder="Hỏi về dự án, vị trí, giá..." aria-label="Câu hỏi"><button>Gửi</button></form></section>
+<section id="cp" aria-label="Trợ lý TATI" hidden><header><b>Trợ lý TATI</b><button type="button" id="cx" aria-label="Đóng">×</button></header><div id="cl" aria-live="polite"></div><div id="cg"></div><form id="cf"><input id="ci" autocomplete="off" placeholder="Hỏi về dự án, vị trí, giá..." aria-label="Câu hỏi"><button>Gửi</button></form><small class="luu">Nội dung chat được lưu để đội tư vấn liên hệ lại khi bạn để số điện thoại.</small></section>
 <script>
 const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))};
 {js}
@@ -99,7 +99,10 @@ for x in TIN:
 <p class="nt">Nguồn: {x['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi.</p>
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
-def trang(tt,mo,u,anh,ld,noi_,sau='../../'):
+KC=body[body.index('<button id="cb"'):body.index('<script>',body.index('<button id="cb"'))]
+chatjs=open(G+'/nguon/chat.js',encoding='utf8').read()
+def kchat(da): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}"}};\n{chatjs}</script>'
+def trang(tt,mo,u,anh,ld,noi_,sau='../../',da=''):
     f=fonts if sau=='../../' else fonts.replace('../../','../');c=css2 if sau=='../../' else css2.replace('../../','../')
     ft=body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/',f'src="{sau}img/')
     return f'''<!DOCTYPE html>
@@ -107,14 +110,14 @@ def trang(tt,mo,u,anh,ld,noi_,sau='../../'):
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{f}{c}</style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}#lien-he">Liên hệ</a></div></header>
 {noi_}
-{ft}</body></html>'''
+{ft}{kchat(da)}</body></html>'''
 for x in TIN:
-    d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h']))
+    d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
 ds=(bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')+f'<div class="band"><div class="tin">{tn}</div></div>').replace('src="img/','src="../img/').replace('href="tin-tuc/','href="').replace('<h2>Tin','<h1>Tin').replace('kiện</h2>','kiện</h1>')
 open(G+'/site/tin-tuc/index.html','w',encoding='utf8').write(trang('Tin tức bất động sản Đà Nẵng, Hội An','Tin dự án, hạ tầng, du lịch và kinh nghiệm mua nhà tại Đà Nẵng, Hội An do TATI Collection tổng hợp, ghi rõ nguồn và ngày.',W+'tin-tuc/','pho-song',{'@context':'https://schema.org','@type':'CollectionPage','name':'Tin tức TATI Collection','url':W+'tin-tuc/','hasPart':[{'@type':'NewsArticle','headline':x['t'],'url':x['u']} for x in TIN]},'<main class="muc">'+ds+'</main>','../'))
 from bai_du_an import BAI
 import trang_du_an
-usd=trang_du_an.tao(G,W,ZL,P,TIN,BAI,fonts,css2,body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/','src="../../img/'),DANG)
+usd=trang_du_an.tao(G,W,ZL,P,TIN,BAI,fonts,css2,body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/','src="../../img/'),DANG,kchat)
 us=[W]+usd+[W+'tin-tuc/']+[x['u'] for x in TIN]
 open(G+'/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{DANG}</lastmod></url>' for u in us)+'</urlset>\n')
 open(G+'/site/robots.txt','w').write('User-agent: *\nAllow: /\n\n'+''.join(f'User-agent: {b}\nAllow: /\n\n' for b in('Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','PerplexityBot','ClaudeBot'))+f'Sitemap: {W}sitemap.xml\n')
