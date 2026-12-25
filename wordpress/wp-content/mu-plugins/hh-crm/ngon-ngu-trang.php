@@ -330,6 +330,17 @@ function hh_tl_translate_html_run( $html ) {
 		}
 		if ( '<' === $p[0] ) {
 			if ( preg_match( '#^<(script|style|textarea|svg|!--)#i', $p ) ) {
+				// Sơ đồ SVG (bản đồ chọn căn): chỉ dịch chú thích <title> hiện khi rê chuột.
+				if ( ! $skip && 0 === stripos( $p, '<svg' ) && false !== stripos( $p, '<title' ) ) {
+					$parts[ $i ] = preg_replace_callback(
+						'#(<title\b[^>]*>)(.*?)(</title>)#si',
+						static function ( $tm2 ) use ( $h, $e ) {
+							$t = hh_tl_text( $h( trim( $tm2[2] ) ) );
+							return '' !== $t ? $tm2[1] . $e( $t ) . $tm2[3] : $tm2[0];
+						},
+						$p
+					);
+				}
 				continue;
 			}
 			if ( preg_match( '#^<([a-z0-9]+)\b#i', $p, $tm ) ) {

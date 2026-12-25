@@ -3,6 +3,8 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.596 – Trang /en/, /ko/: dịch chú thích <title> trong sơ đồ SVG chọn căn (trước đây bỏ qua cả khối SVG)
+
 ## 2.20.595 – Bản tiếng Anh, tiếng Hàn trang Penthouse Danang Landmark (/en/du-an/penthouse-danang-landmark/)
 
 ## 2.20.594 – Penthouse S-Light Tower: gắn 2 ảnh gợi ý duplex vào trang đã đăng (chạy một lần)
