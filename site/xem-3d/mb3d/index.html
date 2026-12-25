@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="robots" content="noindex">
-<script src="../en.js?v=2"></script><title>Mặt bằng 3D</title><script src="moc360.js?v=4"></script>
+<script src="../en.js?v=3"></script><title>Mặt bằng 3D</title><script src="moc360.js?v=4"></script>
 
 <style>
 :root{--bg:#0d3b38;--fg:#eef2ff;--gold:#f6a55e;--navy:#14776e;--font:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
@@ -207,6 +207,7 @@ if (V) {
   const pts = (a) => { const o = []; for (let i = 0; i < a.length; i += 2) o.push(new THREE.Vector2(a[i] / 5, a[i + 1] / 5)); return o; };
   const layer = (L, color, ord, y = 0) => { const pos = [], ix = []; for (const q of L) { const R = q.map(pts), b = pos.length / 3; let T; try { T = THREE.ShapeUtils.triangulateShape(R[0], R.slice(1)); } catch (e) { continue; } for (const k of R) for (const v of k) pos.push(v.x, y, v.y); for (const t of T) ix.push(t[0] + b, t[2] + b, t[1] + b); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(pos.map((_, i) => i % 3 === 1 ? 1 : 0), 3)); g.setIndex(ix); const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({color, transparent: true, depthWrite: false})); m.renderOrder = ord; m.receiveShadow = true; world.add(m); return m; };
+  const SAT = PK === 'symphony-5';
   layer(V.park, 0x8cc466, -12); layer(V.beach, 0xe9dcb4, -12); layer(V.water, 0x35a3d2, -11); layer(V.fr, 0x9a9fa3, -10); layer(V.sw, 0xddd8ca, -9); layer(V.rd, 0x868b90, -8);
   { const pos = []; for (const a of V.ln) { const P = pts(a); let on = true, left = 3; for (let i = 1; i < P.length; i++) { const L = P[i].distanceTo(P[i - 1]), d = P[i].clone().sub(P[i - 1]).normalize(), n = new THREE.Vector2(-d.y, d.x).multiplyScalar(.13); let u = 0; while (u < L) { const e = Math.min(L, u + left); if (on) { const A = P[i - 1].clone().addScaledVector(d, u), B = P[i - 1].clone().addScaledVector(d, e); for (const [q, s] of [[A, 1], [B, 1], [B, -1], [A, 1], [B, -1], [A, -1]]) pos.push(q.x + n.x * s, 0, q.y + n.y * s); } left -= e - u; u = e; if (left < 1e-3) { on = !on; left = on ? 3 : 4; } } } }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({color: 0xf4f4f0, side: THREE.DoubleSide, transparent: true, depthWrite: false})); m.renderOrder = -7; world.add(m); }
@@ -217,8 +218,18 @@ if (V) {
       const o = pos.length / 3; for (const p of P) { pos.push(p.x, h, p.y); nor.push(0, 1, 0); col.push(...rf); } for (const t of THREE.ShapeUtils.triangulateShape(P, [])) ix.push(o + t[0], o + t[2], o + t[1]); });
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(ix); const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({vertexColors: true, side: THREE.DoubleSide})); m.castShadow = m.receiveShadow = true; world.add(m); return m; };
   block(V.b.map((a) => [pts(a.slice(1)), a[0] / 2]));
+  if (SAT) { // nền ảnh vệ tinh thật, thay cho nền vẽ
+    for (const m of [...world.children]) m.visible = false;
+    const G = [108.228082, 16.08975], KX = 111320 * Math.cos(G[1] * Math.PI / 180), KY = 110574;
+    [[15, 6, 8], [17, 8, 9], [19, 8, 10]].forEach(([z, N, od]) => { const S = 2 ** z, fx = (G[0] + 180) / 360 * S, fy = (1 - Math.asinh(Math.tan(G[1] * Math.PI / 180)) / Math.PI) / 2 * S, x0 = Math.round(fx - N / 2), y0 = Math.round(fy - N / 2);
+      const lo = (x) => ((x / S * 360 - 180) - G[0]) * KX, la = (y) => -((Math.atan(Math.sinh(Math.PI * (1 - 2 * y / S))) * 180 / Math.PI) - G[1]) * KY;
+      const c = document.createElement('canvas'); c.width = c.height = N * 256; const g = c.getContext('2d'); try { g.filter = 'brightness(1.2) saturate(1.15)'; } catch (e) {} const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+      const a = lo(x0), b = lo(x0 + N), p = la(y0), q = la(y0 + N), m = new THREE.Mesh(new THREE.PlaneGeometry(b - a, q - p), new THREE.MeshBasicMaterial({map: t, transparent: true, depthWrite: false, toneMapped: false, fog: true})); m.rotation.x = -Math.PI / 2; m.position.set((a + b) / 2, .005, (p + q) / 2); m.renderOrder = -14 + od - 8 + 4; world.add(m);
+      let con = N * N; for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => { g.drawImage(im, i * 256, j * 256); if (!--con || con % 16 === 0) t.needsUpdate = true; }; im.onerror = () => { if (!--con) t.needsUpdate = true; }; im.src = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y0 + j}/${x0 + i}`; } });
+    const s = new THREE.Mesh(new THREE.PlaneGeometry(700, 700), new THREE.ShadowMaterial({opacity: .32, depthWrite: false})); s.rotation.x = -Math.PI / 2; s.position.y = .008; s.receiveShadow = true; s.renderOrder = -6; world.add(s);
+  }
   for (const [n, t, f, a] of V.nb) { const P = pts(a), Q2 = P.map((v) => [v.x, v.y]), own = n === D.name, H = f * 3.5 + 6, m = new THREE.Group(); add(m, wall(Q2, 0, H, 4, (h) => h / LV), wallMat); add(m, flat(Q2, H, (x, y) => [x / 9, y / 9]), new THREE.MeshBasicMaterial({color: 0xded8ca, side: THREE.DoubleSide})); world.add(m); m.userData = {own, t, H}; nbs.push(m); const x = P.reduce((q, v) => q + v.x, 0) / P.length, y = P.reduce((q, v) => q + v.y, 0) / P.length; hoodL.push({n: own ? 'Tòa ' + t : n + ' ' + t, x, y, h: f * 3.5 + 8, k: 3, own: own && t}); }
-  for (const [x, y, k] of V.tr) tree(world, x, y, 0, k, Math.round(Math.abs(x * 7 + y)));
+  if (!SAT) for (const [x, y, k] of V.tr) tree(world, x, y, 0, k, Math.round(Math.abs(x * 7 + y)));
   // tên đường nằm trên mặt đường
   const seen = {}; for (const [n, x, y, a, big] of V.nm) { const T = seen[n] ||= (() => { const c = document.createElement('canvas'), g = c.getContext('2d'), F = '800 56px Inter, Arial, sans-serif'; g.font = F; c.width = Math.ceil(g.measureText(n).width) + 24; c.height = 72; const q = c.getContext('2d'); q.font = F; q.textAlign = 'center'; q.textBaseline = 'middle'; q.lineWidth = 9; q.lineJoin = 'round'; q.strokeStyle = '#4b5157'; q.strokeText(n, c.width / 2, 38); q.fillStyle = '#fff'; q.fillText(n, c.width / 2, 38); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = ANI; return {m: new THREE.MeshBasicMaterial({map: t, transparent: true, depthWrite: false, fog: false}), r: c.width / 72}; })();
     const s = big ? 7.5 : 5.2, m = new THREE.Mesh(new THREE.PlaneGeometry(s * T.r, s), T.m); m.rotation.set(-Math.PI / 2, 0, -a); m.position.set(x, .02, y); m.renderOrder = -5; m.userData = {a, road: 1, big, i: T.i = (T.i ?? -1) + 1}; world.add(m); }
@@ -228,7 +239,7 @@ if (V) {
   const bx = document.createElement('div'); bx.id = 'hood'; document.body.append(bx); hoodL.forEach((l) => { l.e = document.createElement('span'); l.e.className = 'k' + l.k; l.e.textContent = l.n; l.e.style.visibility = 'hidden'; bx.append(l.e); });
   const b = document.createElement('button'); b.className = 'btn'; b.id = 'hoodB'; b.textContent = 'Khu vực'; $('topv').after(b);
   b.onclick = () => { const [x, z] = ctr(), a = 0, e = .8, d = innerWidth < 700 ? 2700 : 2050, T = new THREE.Vector3(x, 0, z), az = D.az ?? -.42; fly = {T, n: 0, p: new THREE.Vector3(Math.sin(az) * Math.cos(e), Math.sin(e), Math.cos(az) * Math.cos(e)).multiplyScalar(d).add(T)}; if (!$('card').hidden) shut(); };
-  const c = document.querySelector('.lg span'); c.textContent = 'Đường, sông, nhà theo bản đồ © OpenStreetMap. Khoảng cách tính đường chim bay';
+  const c = document.querySelector('.lg span'); c.textContent = SAT ? 'Ảnh vệ tinh © Esri, Maxar, Earthstar Geographics. Vị trí tòa nhà tương đối. Khoảng cách tính đường chim bay' : 'Đường, sông, nhà theo bản đồ © OpenStreetMap. Khoảng cách tính đường chim bay';
 }
 // đặt khu vực đúng vị trí, đúng hướng của tòa đang xem
 function placeWorld() { if (!V) return; const [a, x, y, k = 1] = V.f[TW] || Object.values(V.f)[0]; world.scale.setScalar(k); shot.scale.setScalar(k); world.rotation.y = a; world.position.set(x, 0, y); world.updateMatrixWorld(true); nbs.forEach((m) => { m.visible = !(m.userData.own && m.userData.t === TW); if (m.userData.own) m.scale.y = hOf(floor) / m.userData.H; }); if (NG) NG.rotation.z = D.north * Math.PI / 180 + a; shot.rotation.y = a; shot.position.set(x, 0, y); shot.updateMatrixWorld(true); shotOn(); }

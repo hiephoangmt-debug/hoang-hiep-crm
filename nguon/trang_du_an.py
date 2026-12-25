@@ -10,10 +10,10 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     us=[]
     F='Ảnh nền là flycam thật quanh khu đất. Bạn xoay đủ 360 độ, đổi tầng ở cột bên phải rồi bấm vào từng căn để xem loại căn và diện tích.'
     BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
-     'symphony-5':('3d/sym','mb3d/?p=symphony-5','Mặt bằng 3D theo bản đồ','Tòa nhà dựng 3D trên nền đường và sông theo bản đồ. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
-     'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên bản đồ','Đủ 363 lô đặt đúng vị trí trên bản đồ thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
-     'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên bản đồ','Tòa tháp dựng 3D trên bản đồ thật ở đường Lê Duẩn. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
-     'sun-galaxy':('3d/galaxy','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa trên bản đồ thật để bạn hình dung tầm nhìn ra sông. Vị trí là tương đối.')}
+     'symphony-5':('3d/sym','mb3d/?p=symphony-5','Mặt bằng 3D trên ảnh vệ tinh','Tòa nhà dựng 3D đúng chỗ trên ảnh vệ tinh thật. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
+     'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên ảnh vệ tinh','Đủ 363 lô đặt khớp với khu đất trên ảnh vệ tinh thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
+     'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên ảnh vệ tinh','Tòa tháp dựng 3D trên đúng lô đất số 9 Lê Duẩn, nhìn từ ảnh vệ tinh thật. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
+     'sun-galaxy':('3d/galaxy','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông. Vị trí là tương đối.')}
     for k,b in BAI.items():
         p=P[k];u=f'{W}du-an/{k}/';us.append(u);lat,lng=p['c'].split(',')
         muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích')]+([('xem-3d','Xem 3D')] if k in BA else [])+([('mat-bang','Mặt bằng')] if b.get('mb') else [])+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
@@ -24,7 +24,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
         H=[f'<section class="bia"><img src="../../img/{b["anh"]}.jpg" alt="{E(p["n"]+", "+p["l"])}"><div><h1>{p["n"]}</h1><p>{b["cau"]}</p></div></section>',
          '<div class="so">'+''.join(f'<div><b>{x}</b><span>{y}</span></div>' for x,y in b['so'])+'</div>',
          f'<section class="kh" id="tong-quan"><h2>Tổng quan {p["n"]}</h2><div class="doc">{ps(b["tq"])}</div>{dl(b["bang"])}</section>',
-         f'<section class="kh nhat" id="vi-tri"><h2>Vị trí {p["n"]}</h2><div class="doc">{ps(b["vt"])}</div>'+(I(*b['anh_vt'],'rong') if b.get('anh_vt') else '')+dl(b['gan'])+f'<iframe title="Bản đồ {E(p["n"])}" src="https://maps.google.com/maps?q={p["c"]}&z=14&hl=vi&output=embed" loading="lazy"></iframe></section>',
+         f'<section class="kh nhat" id="vi-tri"><h2>Vị trí {p["n"]}</h2><div class="doc">{ps(b["vt"])}</div>'+(I(*b['anh_vt'],'rong') if b.get('anh_vt') else '')+dl(b['gan'])+f'<iframe title="Bản đồ {E(p["n"])}" src="https://maps.google.com/maps?q={p["c"]}&t=h&z=17&hl=vi&output=embed" loading="lazy"></iframe></section>',
          f'<section class="kh" id="tien-ich"><h2>Tiện ích trong và quanh khu</h2><div class="ti">'+''.join(f'<div><h3>{x}</h3><p>{y}</p></div>' for x,y in b['noi'])+'</div>'+(f'<h3 class="phu">Ra khỏi cổng</h3><ul class="ds">'+''.join(f'<li>{x}</li>' for x in b['ngoai'])+'</ul>' if b.get('ngoai') else '')+'<div class="ha">'+''.join(f'<figure>{I(a,t+", "+p["n"])}<figcaption>{t}<small>{g}</small></figcaption></figure>' for a,t,g in b['hinh'])+'</div></section>']
         kb=''
         if k in BA:
