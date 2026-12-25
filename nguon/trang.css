@@ -170,9 +170,9 @@ body.tda .ct{padding-bottom:calc(var(--b)*.56 + 30px)!important}}
 /* anh tap the: cat cheo gon voi net trang manh, anh giu nguyen mau, khong phu, khong mo */
 .dv>div:after,.gd h2:after,#van-hoa .tdb h2:before{display:none!important}
 .dv,#van-hoa .tdb{overflow:hidden}
-@media(min-width:761px){.dv:before,#van-hoa .tdb:before{top:0;bottom:0;left:calc(41.667% - 7px);width:calc(58.333% + 7px);background:#fff;animation:none;z-index:0;clip-path:polygon(4.6% 0,60% 0,60% 100%,0 100%)}
+@media(min-width:761px){.dv:before,#van-hoa .tdb:before{top:0;bottom:0;left:calc(41.667% - 2px);width:calc(58.333% + 2px);background:#fff;animation:none;z-index:0;clip-path:polygon(4.6% 0,60% 0,60% 100%,0 100%)}
 .dv>img,#van-hoa .tdb img{position:relative;z-index:1;clip-path:polygon(4.6% 0,100% 0,100% 100%,0 100%)}.dv>div,#van-hoa .tdb h2,#van-hoa .tdb p{position:relative;z-index:1}}
-@media(max-width:760px){.dv>img,.gd>img{border-top:4px solid #fff;box-sizing:content-box!important}#van-hoa .tdb img{border-bottom:4px solid #fff;box-sizing:content-box!important}.dv>div,.gd h2{padding-bottom:30px}}
+@media(max-width:760px){.dv>img,.gd>img{border-top:2px solid #fff;box-sizing:content-box!important}#van-hoa .tdb img{border-bottom:2px solid #fff;box-sizing:content-box!important}.dv>div,.gd h2{padding-bottom:30px}}
 /* chi chan trang co song: cat dung yen, lop bot tho rat cham, khong troi ngang */
 @keyframes tho{0%,100%{transform:translate3d(0,0,0);opacity:1}50%{transform:translate3d(0,4px,0);opacity:.86}}
 .gk:before,.so:before,.bia div:before,footer:before{animation:none!important}
