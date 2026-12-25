@@ -13,20 +13,48 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
         return f'<dl class="ts {l}">'+''.join(f'<div class="c{s}"><dt>{x}</dt><dd>{y}</dd></div>' for s,(x,y) in zip(R,a))+'</dl>'
     ATQ={'casamia-balanca':('ca/phong-khach','Phòng khách nhìn ra sông'),'sun-solar':('da/so-ngay','Tòa tháp ban ngày'),'sun-galaxy':('da/ga-tower','Tòa tháp nhìn từ phía nam'),'s-light-tower':('da/sl-td2','Khu đất nhìn từ trên cao'),'sun-saphia':'da/sa-hb1'}
     def mui(t,a):
-        # lich thanh toan thanh hang mui ten; data-n = so ngay ke tu ngay ky, data-th = so thang
-        o=[];tong=0
+        # lich thanh toan: ba mui ten tom tat, duoi la tung lan dong tien mot dong
+        R=[];tong=0;m_tr=0;m_t='';HA=lambda s:s[:1].upper()+s[1:]
         for x,y in a:
-            m=re.match(r'^(\d+)%(?: x (\d+))?$',x);sl=int(m[2] or 1) if m else 1
-            if m: tong+=int(m[1])*sl
-            elif (z:=re.match(r'^Đủ (\d+)%$',x)): tong=int(z[1])
-            y0=y.replace('1.330','1330');n='';thuan=0
-            if (z:=re.match(r'^Từ ngày (\d+) đến ngày (\d+)$',y0)): A,B=int(z[1]),int(z[2]);n=','.join(str(round(A+(B-A)*i/(sl-1))) for i in range(sl));thuan=1
-            elif (z:=re.match(r'^Ngày(?: thứ)? (\d+(?:, \d+)*)(.*)$',y0)): n=z[1].replace(' ','');thuan=not z[2]
-            th='0' if y.startswith('Khi ký') else ','.join(str(3*i) for i in range(1,sl+1)) if y.startswith('Mỗi ba tháng') else ''
-            moc=re.search('nhận nhà|Nhận nhà|bàn giao',y)
-            o.append(f'<li class="{"moc" if moc else ""}"'+(f' data-n="{n}"' if n else '')+(f' data-th="{th}"' if th else '')+(' data-t="1"' if thuan else '')+f'><b>{x}</b><span>{y}</span>'+(f'<small>Cộng dồn {tong}%</small>' if tong else '')+'</li>')
+            m=re.match(r'^(\d+)%(?: x (\d+))?$',x);sl=int(m[2] or 1) if m else 1;pt=int(m[1]) if m else 0
+            if not m and (z:=re.match(r'^Đủ (\d+)%$',x)): pt=int(z[1])-tong
+            y0,*gh=[s.strip() for s in y.replace('1.330','1330').split(', ')]
+            if re.match(r'^Ngày \d+$',y0):
+                while gh and gh[0].isdigit(): y0+=', '+gh.pop(0)
+            gh=', '.join(gh);kh=[]
+            if (z:=re.match(r'^Từ ngày (\d+) đến ngày (\d+)$',y0)): A,B=int(z[1]),int(z[2]);kh=[('n',round(A+(B-A)*i/(sl-1))) for i in range(sl)]
+            elif (z:=re.match(r'^Ngày(?: thứ)? (\d+(?:, \d+)*)$',y0)): kh=[('n',int(v)) for v in z[1].split(', ')]
+            elif (z:=re.match(r'^(\d+)(?:/(\d{4}))? đến (\d+)/(\d{4})$',y0)):
+                n1=int(z[2] or z[4])*12+int(z[1])-1;kh=[('t',f'{(n1+i)%12+1}/{(n1+i)//12}') for i in range(int(z[4])*12+int(z[3])-n1)]
+            elif y.startswith('Mỗi ba tháng'): kh=[('m',3*i) for i in range(1,sl+1)];gh=''
+            elif y.startswith('Khi ký'): kh=[('m',0)];gh=gh or 'Ký hợp đồng'
+            elif re.match(r'^\d+/\d{4}$',y0): kh=[('t',y0)]
+            elif re.match(r'^\d+/\d{4}$',gh.split(', ')[0]): kh=[('t',gh.split(', ')[0])];gh=', '.join([y0]+gh.split(', ')[1:])
+            else: kh=[('c',y0)]
+            if len(kh)!=sl: assert 0,(t,x,y,kh)
+            for i,(lo,v) in enumerate(kh):
+                tong+=pt;g=gh if i==len(kh)-1 else '';moc=bool(re.search('nhận nhà|bàn giao',(g+' '+(str(v) if lo=='c' else '')).lower()))
+                if moc and not m_tr: m_tr=tong;m_t=v if lo=='t' else (g.split('dự kiến ')[-1] if 'dự kiến' in g else '')
+                R.append((lo,v,pt,tong,g,moc,x if not m and not pt else ''))
         assert tong==100,(t,tong)
-        return f'<div><h3>{t}</h3><ol class="mt" style="--c:{len(a)}">'+''.join(o)+'</ol></div>'
+        o=''
+        for lo,v,pt,tg,g,moc,chu in R:
+            k={'n':f'Ngày {v}','m':'Ngày ký' if v==0 else f'Sau {v} tháng','t':str(v),'c':str(v)}[lo]
+            o+=f'<li class="{"moc" if moc else ""}"'+(f' data-n="{v}"' if lo=='n' else f' data-th="{v}"' if lo=='m' else '')+f'><span class="kh1"><b>{k}</b></span><span class="dg"><b>{chu or f"{pt}%"}</b>'+(f'<i data-p="{pt}"></i>' if pt else '')+'</span><span class="gh">'+(f'<em>{HA(g)}</em>' if g else '')+(f'<small>Đã đóng {tg}%</small>' if tg else '')+f'</span><u><s style="width:{tg}%"></s></u></li>'
+        tt=''
+        if m_tr and m_tr<100: tt=f'<div class="tt3"><p><b>{m_tr}%</b><span>Đóng tới lúc nhận nhà</span></p><p class="moc"><b>Nhận nhà</b><span>{m_t or "Theo hợp đồng"}</span></p><p><b>{100-m_tr}%</b><span>Đóng sau khi nhận nhà</span></p></div>'
+        elif m_tr: tt=f'<div class="tt3 hai"><p><b>{len(R)} lần</b><span>Chia nhỏ số tiền phải đóng</span></p><p class="moc"><b>Nhận nhà</b><span>{m_t or "Theo hợp đồng"}</span></p></div>'
+        return f'<div><h3>{t}</h3>{tt}<ol class="mt">{o}</ol></div>'
+    sz=lambda l:Image.open(f'{G}/site/img/lo/{l}.webp').size
+    L4=lambda q,*n:[q+'-'+x if x else '' for x in n]
+    LOA={'fours-tower':L4('fours','stu','1pnp','2pn','3pn',''),'sun-saphia':L4('saphia','stu','1pnp','2pn'),'symphony-5':L4('sym','stu','1pn','2pn',''),'s-light-tower':L4('slight','stu','1pnp','2pn',''),'spana-tower':L4('spana','stu','1pnp','2pn','3pn','ph'),'cora-tower':L4('cora','stu','1pnp','2pn','3pn',''),'sun-solar':L4('solar','stu','1pn','1pnp','2pn','3pn')}
+    MAU={'casamia-balanca':('Nội thất tham khảo',[('ca-1','Phòng khách nhìn ra sông'),('ca-2','Bếp và bàn ăn'),('ca-3','Phòng ngủ chính'),('ca-4','Phòng ngủ Park Home'),('ca-5','Góc đọc sách Park Home'),('ca-6','Bếp ăn nhà mẫu, ảnh chụp 18/12/2026')]),
+     'sun-saphia':('Phối cảnh nội thất căn hộ',[('sa-3','Studio, chỗ ngủ'),('sa-4','Studio, bếp'),('sa-1','Một phòng ngủ cộng, phòng khách'),('sa-2','Một phòng ngủ cộng, phòng ngủ'),('sa-5','Hai phòng ngủ, phòng khách'),('sa-6','Hai phòng ngủ, phòng ngủ chính')]),
+     'symphony-5':('Ảnh căn hộ mẫu Sun Symphony',[('sy-5','Studio nhìn từ cửa vào'),('sy-4','Studio, chỗ ngủ'),('sy-6','Studio, bàn trang điểm'),('sy-1','Một phòng ngủ, bàn ăn và bếp'),('sy-3','Một phòng ngủ, phòng khách và ban công'),('sy-2','Một phòng ngủ, phòng ngủ')]),
+     'fours-tower':('Phối cảnh 3D từng loại căn',[('fo-stu','Studio'),('fo-1pnp','Một phòng ngủ cộng'),('fo-2pn','Hai phòng ngủ'),('fo-3pn','Ba phòng ngủ')]),
+     'spana-tower':('Phối cảnh căn penthouse',[('sp-1','Phòng khách thông tầng'),('sp-2','Nhìn từ tầng lửng'),('sp-3','Ban công hướng đông bắc')]),
+     'sun-solar':('Phối cảnh căn hộ và tầm nhìn',[('so-1','Căn hộ nhìn ra thành phố'),('so-2','Ban công nhìn ra cầu sông Hàn'),('so-3','Tầng cao nhìn ra sông Hàn')])}
+    GVD={'casamia-balanca':14,'sun-solar':4.5}
     us=[]
     F='Ảnh nền là flycam thật quanh khu đất. Bạn xoay đủ 360 độ, đổi tầng ở cột bên phải rồi bấm vào từng căn để xem loại căn và diện tích.'
     BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora&t=25','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
@@ -70,13 +98,13 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
 <div class="lb"><div id="lt"><div class="ma nho" id="tt">{T[0]["t"]}</div><p class="lo1" id="tn">{T[0]["n"]}</p><label class="scan">Căn bạn quan tâm<input id="can" maxlength="30" placeholder="Ví dụ: căn 12" autocomplete="off"></label><div id="dkt"></div></div></div></div>
 <p class="nt">Bản vẽ của chủ đầu tư, thông số mang tính tương đối. Trang này không thể hiện căn nào còn hay đã bán.</p></section>''')
             kb=f'const TG={json.dumps(T,ensure_ascii=False)};'
-        H.append('<section class="kh" id="loai-nha"><h2>'+('Các dòng nhà' if b.get('mb')=='casamia' else 'Các loại căn')+'</h2><div class="ln">'+''.join(f'<article><h3>{x}</h3><p class="sl">{y}</p><p class="dt">{z}</p><p>{t}</p></article>' for x,y,z,t in b['loai'])+'</div></section>')
+        H.append('<section class="kh" id="loai-nha"><h2>'+('Các dòng nhà' if b.get('mb')=='casamia' else 'Các loại căn')+'</h2><div class="ln">'+''.join('<article>'+(f'<button type="button" class="lo" data-lo="../../img/lo/{l}.webp" aria-label="{E("Phóng to layout "+x)}"><img src="../../img/lo/{l}.webp" alt="{E("Layout "+x+", "+p["n"])}" loading="lazy" width="{sz(l)[0]}" height="{sz(l)[1]}"></button>' if (l:=(LOA.get(k,[])+['']*9)[i]) else '')+f'<div><h3>{x}</h3><p class="sl">{y}</p><p class="dt">{z}</p><p>{t}</p></div></article>' for i,(x,y,z,t) in enumerate(b['loai']))+'</div>'+('<p class="nt">Layout theo bản vẽ chủ đầu tư, bấm vào hình để phóng to. Mỗi tầng có thể khác đôi chút.</p>' if k in LOA else '')+(f'<h3 class="phu">{MAU[k][0]}</h3><div class="cm c{len(MAU[k][1])}">'+''.join(f'<figure><button type="button" class="im" data-lo="../../img/lo/mau-{a}.webp" aria-label="{E("Phóng to ảnh "+c)}"><img src="../../img/lo/mau-{a}.webp" alt="{E(c+", "+p["n"])}" loading="lazy"></button><figcaption>{c}</figcaption></figure>' for a,c in MAU[k][1])+'</div>' if k in MAU else '')+'</section>')
         if b.get('gia'): H.append(f'<section class="kh nhat" id="gia"><h2>Giá {p["n"]} tham khảo</h2><p class="dan">{b["gia_t"]}</p>{luoi(b['gia'],'gi')}<p class="nt">{b["gia_n"]}</p><div class="row"><a class="btn f" href="tel:0901654999">Gọi hỏi giá hôm nay</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a></div></section>')
         if b.get('cs'):
             h=f'<section class="kh" id="chinh-sach"><h2>Chính sách và lịch thanh toán</h2>{luoi(b['cs'],'cs')}<p class="nt">{b["cs_n"]}</p>'
             if b.get('lich'):
                 L=b['lich'];cot=mui;co_ngay=any(' data-' in cot('',y) for x in L for y in x[1:] if y)
-                h+=('<label class="nky">Ngày ký dự kiến của bạn<input type="date" id="nky"></label>' if co_ngay else '')+('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p>'
+                h+=f'<div class="nky"><label>Giá nhà ví dụ (tỷ đồng)<input type="number" id="gnha" min="0.5" max="200" step="0.1" value="{GVD.get(k,3)}" inputmode="decimal"></label>'+('<label>Ngày ký dự kiến của bạn<input type="date" id="nky"></label>' if co_ngay else '')+'</div>'+('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p><p class="nt">Số tiền tính theo giá ví dụ bạn nhập, chưa gồm chiết khấu, thuế và phí bảo trì.</p>'
             H.append(h+'</section>')
         H.append(f'<section class="kh nhat" id="phap-ly"><h2>Pháp lý và tiến độ</h2><div class="doc">{ps(b["pl"])}{ps(b["td"])}</div></section>')
         H.append(f'<section class="kh" id="ly-do"><h2>Năm lý do nên chọn {p["n"]}</h2><ol class="ldo">'+''.join(f'<li><h3>{x}</h3><p>{y}</p></li>' for x,y in b['ld'])+'</ol>'+(f'<div class="cn"><h3>Điều cần cân nhắc</h3><ul>'+''.join(f'<li>{x}</li>' for x in b['can'])+'</ul></div>' if b.get('can') else '')+'</section>')

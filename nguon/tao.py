@@ -102,7 +102,7 @@ for x in TIN:
 <span class="im"><img src="../../img/{x['a']}.jpg" alt="{E(x['alt'])}"></span>
 <p class="mo1">{x['m']}</p><div class="dc1"><h2>Điểm chính</h2><ul>{''.join(f'<li>{k}</li>' for k in x['k'])}</ul></div>
 {''.join(f'<section><h2>{h}</h2>'+''.join(map(doan,ds))+'</section>' for h,ds in x['b'])}
-<section><h2>Câu hỏi thường gặp</h2>{''.join(f'<h3>{a}</h3><p>{b}</p>' for a,b in x['q'])}</section>
+<section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if i==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for i,(a,b) in enumerate(x['q']))}</div></section>
 <p class="nt">Nguồn: {x['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi.</p>
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
