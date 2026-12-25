@@ -488,7 +488,7 @@ HTML
 		'keywords_extra' => array( 'Hoiana Beach Villas', 'Hoiana Resort & Golf', 'biệt thự biển Hội An', 'Marina Villa Hoiana', 'Dune Villa Hoiana' ),
 		'project'  => 'hoiana-beach-villas',
 		'schedule' => '2026-11-06 09:30',
-		'rev'      => 4, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 5, // 15/11: chuẩn SEO 100/100.
 		'category' => 'Dự án',
 		'tags'     => array( 'Hoiana', 'Biệt thự biển', 'Hội An' ),
 		'image_drive' => '1WFS7kd0OZyRm7Tal2kgj2mjQirYoHrr6', // Ảnh bìa: phối cảnh Marina Villa (ảnh dự án đã tải về web).
@@ -546,6 +546,7 @@ HTML
 <li><strong>Ưu tiên tầm nhìn biển, cho thuê phân khúc cao:</strong> Marina Villa trực diện biển; số lượng chỉ 23 căn nên quỹ căn hạn chế.</li>
 <li><strong>Khách cần không gian tổ chức sự kiện riêng:</strong> Patina hoặc Veranda Mansion – mỗi loại chỉ 1 căn, cần trao đổi trực tiếp với chủ đầu tư.</li>
 </ul>
+<p>Nếu thích biệt thự cạnh sân golf hơn mặt biển, xem bài <a href="/vi-tri-hoiana-shores-golf-villas/">vị trí Hoiana Shores Golf Villas</a> ở Nam Hội An.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Biệt thự biển Hoiana phù hợp khách mua để nghỉ dưỡng và cho thuê trong một quần thể đã vận hành thật – khách sạn, golf, nhà hàng, beach club đều đang hoạt động, không phải chờ tiện ích hình thành. Số lượng chỉ 198 căn, mật độ xây dựng thấp, mỗi căn có hồ bơi và vườn riêng. Khi chọn căn, anh chị nên cân nhắc giữa nhóm trực diện biển (Marina) và nhóm giữa vườn (Dune, Azure) theo ngân sách và nhu cầu khai thác; hỏi kỹ phương án vận hành cho thuê, phí quản lý và tiến độ bàn giao trước khi xuống tiền.</p>
 <p>Xem thêm ảnh phối cảnh, bảng loại căn tại <a href="/du-an/hoiana-beach-villas/">trang dự án Hoiana Beach Villas</a>. Nhận bảng giá, chính sách và hồ sơ dự án: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
@@ -2258,7 +2259,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 6, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 7, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2306,6 +2307,7 @@ HTML
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
 <p>Hiệp đang giữ danh sách căn Sun Ponte cho thuê từ chủ nhà, có ảnh thật từng căn. Anh chị nhắn loại căn, ngân sách, ngày dọn vào – Hiệp gửi căn phù hợp và hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/sun-ponte-residence/#giao-dich">mục Thuê · Mua bán Sun Ponte Residence</a>. Chủ nhà có căn muốn cho thuê cũng gửi về cùng số.</p>
 <p>Ảnh và tình hình dự án sau 2 năm thi công được <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a> đăng tải – tham khảo thêm trước khi đi xem căn và thuê căn hộ Sun Ponte.</p>
+<p>Nếu muốn nhà phố để ở kết hợp kinh doanh cạnh cầu Rồng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>.</p>
 <p class="src">Nguồn: bảng căn cho thuê Sun Ponte Residence tháng 11/2026 do Hoàng Hiệp tổng hợp (khoảng 40 căn, full nội thất); <a href="https://vnexpress.net/to-hop-sun-ponte-residence-mat-song-han-sau-2-nam-thi-cong-5078528.html">VnExpress</a>; thông tin dự án theo chủ đầu tư Sun Group. Giá tham khảo, không ghi mã căn.</p>
 HTML
 		,
@@ -4678,7 +4680,7 @@ HTML
 	/* ---------------- 12/12 14:00 – Shophouse khối đế Sun Ponte ---------------- */
 	$posts[] = array(
 		'slug'     => 'shophouse-khoi-de-sun-ponte',
-		'rev'      => 3, // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => 4, // 23/12/2026: gỡ link về bài chưa đăng.
 		'title'    => 'Shophouse khối đế Sun Ponte: 26 shop 2 tầng, tầng 1 cao 7 m bên cầu Rồng',
 		'excerpt'  => 'Shophouse khối đế Sun Ponte Residence trên đường Trần Hưng Đạo: 26 shop 2 tầng, tầng 1 cao 7 m, diện tích 40 – 150 m², shop mặt tiền đến khoảng 308 m²; giá chào bán tham khảo, ai nên mua và câu cần hỏi.',
 		'keyword'  => 'shophouse khối đế Sun Ponte',
@@ -4720,6 +4722,7 @@ HTML
 <p>Penthouse và căn hộ Sun Ponte phù hợp để ở hoặc cho thuê lưu trú; shophouse khối đế Sun Ponte là tài sản kinh doanh, giá trị phụ thuộc mặt tiền và loại khách thuê. Khách cân nhắc giữa hai dòng có thể xem thêm bài <a href="/penthouse-sun-ponte-residence/">penthouse Sun Ponte Residence</a>.</p>
 <h2>Câu cần hỏi chủ đầu tư</h2>
 {$hoi}
+<p>Ngoài shophouse khối đế, Sun Ponte còn phân khu thấp tầng, xem bài <a href="/nha-pho-the-rio-sun-ponte/">nhà phố The Rio Sun Ponte</a>: 41 căn 6,5 tầng mặt tiền 7,5 m.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Shophouse khối đế Sun Ponte có hai điểm mạnh khó tìm: trần tầng 1 cao 7 m và vị trí Trần Hưng Đạo gần cầu Rồng. Giá shop mặt tiền chênh rất lớn so với shop nhỏ, nên chọn theo ngành kinh doanh dự định thay vì chọn theo giá. So sánh với các dự án khác, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>.</p>
 {$cta}
