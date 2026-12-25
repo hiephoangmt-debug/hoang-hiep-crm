@@ -762,7 +762,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'danang-landmark-can-ho-canh-cau-rong',
-		'rev'      => '2512-ph', // 25/12/2026: link trang Penthouse Danang Landmark.
+		'rev'      => '2512-dt', // 25/12/2026: diện tích penthouse, duplex theo catalogue. // 25/12/2026: link trang Penthouse Danang Landmark.
 		'title'    => 'Danang Landmark: căn hộ cạnh cầu Rồng, giá và pháp lý 2026',
 		'excerpt'  => 'Danang Landmark là tháp đôi Dragon – Phoenix với 454 căn cạnh công viên APEC, cầu Rồng; đủ điều kiện kinh doanh từ 3/2026, giá khoảng 94 – 130 triệu/m².',
 		'keyword'  => 'Danang Landmark cạnh cầu Rồng',
@@ -783,7 +783,7 @@ HTML
 <tbody>
 <tr><td>Số tầng</td><td>39 tầng</td><td>31 tầng</td></tr>
 <tr><td>Căn hộ</td><td>Khoảng 249 căn + duplex tầng 38 – 39</td><td>Khoảng 197 căn + 2 penthouse tầng 31</td></tr>
-<tr><td>Sản phẩm đặc biệt</td><td>Duplex khoảng 248,5 – 390,5 m² (3 căn/tầng)</td><td>Penthouse view sông Hàn, công viên APEC</td></tr>
+<tr><td>Sản phẩm đặc biệt</td><td>3 duplex tầng 38 – 39, khoảng 217 – 390,47 m²</td><td>Penthouse view sông Hàn, công viên APEC</td></tr>
 </tbody>
 </table>
 <p>Tổng cộng 454 căn (446 căn hộ ở và 8 căn hộ kết hợp kinh doanh ở khối đế), chung 2 tầng hầm. Dự án rộng khoảng 3.765 m², tổng vốn khoảng 1.600 tỷ đồng, do Cosmos Housing làm chủ đầu tư, DIN Capital hợp tác đầu tư, DINCO thi công.</p>
@@ -795,7 +795,7 @@ HTML
 <tr><td>Căn 2PN view sông Hàn, cầu Rồng</td><td>Khoảng 61 – 68 m²</td><td>Khoảng 5,95 – 6,7 tỷ</td></tr>
 <tr><td>Căn 2PN diện tích lớn</td><td>Khoảng 70 – 229 m²</td><td>Liên hệ</td></tr>
 <tr><td>Căn 3PN</td><td>Khoảng 167 m²</td><td>Liên hệ</td></tr>
-<tr><td>Penthouse, duplex</td><td>Đến khoảng 390,5 m²</td><td>Liên hệ</td></tr>
+<tr><td>Penthouse, duplex</td><td>Khoảng 145,72 – 390,47 m²</td><td>Liên hệ</td></tr>
 <tr><td>Căn hộ kết hợp kinh doanh</td><td>8 căn, tổng khoảng 751,58 m² sàn</td><td>Liên hệ</td></tr>
 </tbody>
 </table>
