@@ -2,19 +2,14 @@
 "tap": 11,
 "ten": "Ngày đầu đi làm",
 "icon": "📒🐣",
-"hook": "Ngày đầu đi làm sale,<br>được giao đúng <span>1 việc</span>…",
-"tiep": "Tập 12: Vy lén nói chuyện với khách của Tùng 👀",
+"hook": "Ngày đầu đi làm sale,<br>sếp giao <span>đúng 1 việc</span>…",
 "lat": [
-6
+3
 ],
 "msgs": [
 [
 "MOI",
-"Chào cả nhà, em là người mới ạ 🐥"
-],
-[
-"MOI",
-"Em mang sổ, bút, học thuộc dự án rồi ạ"
+"Em là người mới ạ. Em học thuộc dự án rồi 🐥"
 ],
 [
 "SEP",
@@ -23,10 +18,6 @@
 [
 "MOI",
 "Dạ gọi khách ạ? Dẫn khách ạ?"
-],
-[
-"STK",
-"VY|🤫|BÍ MẬT"
 ],
 [
 "SEP",
@@ -41,12 +32,9 @@
 "Ăn chung mới biết mai bí thì hỏi ai"
 ],
 [
-"TUNG",
-"Hồi đó ngày đầu của anh cũng vậy 😌"
-],
-[
 "VY",
-"Chị bao trà sữa. Mai em gọi điện, chị ngồi kèm 💅"
+"Mai em gọi khách, chị ngồi kèm 💅"
 ]
-]
+],
+"tiep": "Tập 12: Vy lén nói chuyện với khách của Tùng 👀"
 }

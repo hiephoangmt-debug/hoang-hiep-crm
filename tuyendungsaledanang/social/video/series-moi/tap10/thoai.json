@@ -2,17 +2,12 @@
 [
 "N",
 "",
-"Khách hỏi:  căn này hợp tuổi anh không em?"
+"Thức cả đêm tra phong thủy cho khách. Khách trả lời  1 câu"
 ],
 [
 "TUNG",
 "",
 "Khách hỏi căn này hợp tuổi anh không"
-],
-[
-"TUNG",
-"",
-"Em không biết phong thủy"
 ],
 [
 "VY",
@@ -22,27 +17,12 @@
 [
 "TUNG",
 "",
-"Em tra cả đêm, soạn 2 trang luôn"
-],
-[
-"SEP",
-"",
-"Gửi anh xem trước"
-],
-[
-"TUNG",
-"",
-"Sáng nay em gửi khách rồi."
-],
-[
-"STK",
-"",
-""
+"Em tra cả đêm, soạn 2 trang gửi khách rồi"
 ],
 [
 "KH",
 "",
-"Cảm ơn em. Anh hỏi cho vui thôi, anh mua cho mẹ vợ ở"
+"Cảm ơn em. Anh mua cho mẹ vợ ở"
 ],
 [
 "STK",
@@ -57,6 +37,6 @@
 [
 "VY",
 "",
-"2 trang phong thủy chuyển sang tuổi mẹ vợ"
+"2 trang phong thủy, làm lại từ đầu"
 ]
 ]

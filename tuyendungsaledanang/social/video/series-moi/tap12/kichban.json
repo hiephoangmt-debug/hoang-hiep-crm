@@ -2,35 +2,22 @@
 "tap": 12,
 "ten": "Vy giành khách?",
 "icon": "👀💅",
-"hook": "Vy lén nói chuyện<br>với <span>khách của Tùng</span> 👀",
-"tiep": "Tập 13: Khách nói “OK, anh cọc” 😳",
+"hook": "Vy lén nói chuyện<br>với <span>khách của Tùng</span>… 👀",
 "lat": [
-7
+4
 ],
 "msgs": [
 [
 "TUNG",
-"Chị Vy đang nói chuyện với khách của em 👀"
+"Em đi lấy nước 2 phút, chị Vy đang nói chuyện với khách của em 👀"
 ],
 [
 "HAI",
-"Ui căng"
-],
-[
-"TUNG",
-"Em mới đi lấy nước 2 phút thôi"
-],
-[
-"STK",
-"HAI|🍿|CĂNG"
+"Ui căng 🍿"
 ],
 [
 "TUNG",
 "Chị ấy còn ghi chép gì đó nữa"
-],
-[
-"SEP",
-"Đợi xem đã"
 ],
 [
 "TUNG",
@@ -38,7 +25,7 @@
 ],
 [
 "VY",
-"Mấy câu em quên hỏi nè: mua cho ai ở, cần mấy phòng, khi nào cần nhận nhà. Khách của em, chị chỉ nhắc bài 💅"
+"Mấy câu em quên hỏi nè: mua cho ai ở, cần mấy phòng, khi nào nhận nhà. Khách của em, chị chỉ nhắc bài 💅"
 ],
 [
 "STK",
@@ -48,5 +35,6 @@
 "SEP",
 "Team mình giành nhau… nhắc bài 😌"
 ]
-]
+],
+"tiep": "Tập 13: Khách nói “OK, anh cọc” 😳"
 }

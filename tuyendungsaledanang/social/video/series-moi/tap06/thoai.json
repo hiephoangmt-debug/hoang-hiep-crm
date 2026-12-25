@@ -2,37 +2,17 @@
 [
 "N",
 "",
-"Dẫn khách tới tận cửa. thì phát hiện  quên chìa khóa"
+"Quên chìa khóa căn mẫu. Khách nói:  để anh ."
 ],
 [
 "TUNG",
 "",
-"Em tới căn mẫu với khách rồi"
-],
-[
-"TUNG",
-"",
-".Chìa khóa em để quên ở văn phòng"
+"Tới căn mẫu rồi. chìa khóa em để quên ở văn phòng"
 ],
 [
 "VY",
 "",
 "Chạy về lấy đi, 20 phút"
-],
-[
-"TUNG",
-"",
-"Khách đứng chờ ngoài nắng rồi chị ơi"
-],
-[
-"SEP",
-"",
-"Bình tĩnh. Mời khách ly nước, anh mang qua"
-],
-[
-"STK",
-"",
-""
 ],
 [
 "TUNG",
@@ -47,7 +27,7 @@
 [
 "KH",
 "",
-"Anh làm thợ khóa 20 năm. Cửa này xịn đó em. Căn này giá bao nhiêu?"
+"Anh làm thợ khóa 20 năm. Cửa này xịn đó em. Căn này giá sao?"
 ],
 [
 "STK",

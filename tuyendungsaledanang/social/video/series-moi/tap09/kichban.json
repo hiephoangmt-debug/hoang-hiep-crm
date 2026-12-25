@@ -2,15 +2,14 @@
 "tap": 9,
 "ten": "Mục tiêu năm mới",
 "icon": "🎯😌",
-"hook": "Sếp hỏi mục tiêu năm mới…<br>câu của Tùng làm <span>cả phòng im lặng</span>",
-"tiep": "Tập 10: Khách hỏi phong thủy 🔮",
+"hook": "Sếp hỏi mục tiêu năm mới.<br>Câu của Tùng làm <span>cả phòng im lặng</span>",
 "lat": [
-6
+3
 ],
 "msgs": [
 [
 "SEP",
-"Năm mới, mỗi người 1 mục tiêu nha"
+"Năm mới mỗi người 1 mục tiêu nha"
 ],
 [
 "VY",
@@ -21,28 +20,12 @@
 "Anh đổi xe 😎"
 ],
 [
-"SEP",
-"Tùng?"
-],
-[
 "TUNG",
-"Dạ em chỉ mong 1 điều…"
-],
-[
-"STK",
-"VY|👀|NÓI ĐI"
-],
-[
-"TUNG",
-"Khách hẹn là… đến ạ"
+"Em chỉ mong… khách hẹn là đến ạ"
 ],
 [
 "STK",
 "SEP|😶|IM LẶNG"
-],
-[
-"SEP",
-"Đây là mục tiêu khó nhất công ty"
 ],
 [
 "HAI",
@@ -50,7 +33,8 @@
 ],
 [
 "VY",
-"Năm nay cả team chung 1 mục tiêu luôn 😂"
+"Mục tiêu khó nhất công ty luôn 😂"
 ]
-]
+],
+"tiep": "Tập 10: Khách hỏi phong thủy 🔮"
 }

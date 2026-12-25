@@ -2,35 +2,22 @@
 "tap": 8,
 "ten": "Giao thừa của sale",
 "icon": "🎆📱",
-"hook": "23:59 khách nhắn:<br><span>“Anh suy nghĩ xong rồi em”</span> 🎆",
-"tiep": "Tập 9: Mục tiêu năm mới 🎯",
+"hook": "23:59 khách nhắn:<br><span>“Anh suy nghĩ xong rồi em”</span>… 🎆",
 "lat": [
-6
+3
 ],
 "msgs": [
 [
-"VY",
-"Chúc mừng năm mới cả nhà 🎉"
-],
-[
 "TUNG",
-"Khoan!!! Khách em vừa nhắn 😳"
-],
-[
-"TUNG",
-"“Anh suy nghĩ xong rồi em”"
+"Khách em vừa nhắn: anh suy nghĩ xong rồi em 😳"
 ],
 [
 "SEP",
-"Mở đi, nín thở nè 😤"
+"Mở đi, cả phòng nín thở nè 😤"
 ],
 [
 "STK",
 "VY|🥁|23:59"
-],
-[
-"TUNG",
-"Đang gõ…"
 ],
 [
 "KH",
@@ -41,12 +28,9 @@
 "TUNG|🎆|PHÁO HOA"
 ],
 [
-"VY",
-"Vậy là năm mới có khách sẵn rồi 😌"
-],
-[
 "SEP",
-"Năm sau là… ngày mai. Sáng mai gọi lại chúc Tết 😂"
+"Năm sau là… ngày mai. Sáng mai gọi chúc Tết 😂"
 ]
-]
+],
+"tiep": "Tập 9: Mục tiêu năm mới 🎯"
 }

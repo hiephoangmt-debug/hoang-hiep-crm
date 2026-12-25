@@ -2,7 +2,7 @@
 [
 "N",
 "",
-"Khách nói  OK, anh cọc . và Tùng đứng hình"
+"Khách nói  OK, anh cọc . Tùng đứng hình"
 ],
 [
 "TUNG",
@@ -17,32 +17,12 @@
 [
 "TUNG",
 "",
-".Phiếu điền sao ạ"
-],
-[
-"HAI",
-"",
-"Ủa học rồi mà"
-],
-[
-"TUNG",
-"",
-"Run quá quên hết rồi"
-],
-[
-"STK",
-"",
-""
+".Phiếu điền sao ạ  Run quá quên hết rồi"
 ],
 [
 "SEP",
 "",
-"Ngồi yên đó. Anh qua"
-],
-[
-"SEP",
-"",
-"Lần đầu ai cũng vậy. Anh điền cùng em"
+"Ngồi yên đó. Anh qua điền cùng em"
 ],
 [
 "STK",
@@ -57,6 +37,6 @@
 [
 "HAI",
 "",
-"Tối nay Tùng bao trà sữa"
+"Tối nay Tùng bao trà sữa nha"
 ]
 ]

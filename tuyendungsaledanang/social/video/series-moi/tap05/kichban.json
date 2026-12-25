@@ -2,27 +2,14 @@
 "tap": 5,
 "ten": "Khách lưu tên em là gì?",
 "icon": "📱😳",
-"hook": "Lỡ thấy khách lưu tên mình<br>trong danh bạ là… 😳",
-"tiep": "Tập 6: Quên chìa khóa căn mẫu 🔑",
+"hook": "Khách lưu tên Tùng:<br><span>“ĐỪNG BẮT MÁY”</span><br>1 tuần sau thì sao? 😳",
 "lat": [
-9
+4
 ],
 "msgs": [
 [
 "TUNG",
-"Nãy khách nhờ em gọi thử máy anh ấy"
-],
-[
-"TUNG",
-"Em thấy tên em hiện lên 😳"
-],
-[
-"VY",
-"Lưu gì? Kể nhanh"
-],
-[
-"TUNG",
-"“Tùng nhà đất – ĐỪNG BẮT MÁY” 🥲"
+"Khách lưu tên em là “Tùng nhà đất – ĐỪNG BẮT MÁY” 🥲"
 ],
 [
 "STK",
@@ -34,15 +21,11 @@
 ],
 [
 "TUNG",
-"Rồi em dẫn anh đi xem 3 căn, nói thật hết ưu nhược"
-],
-[
-"TUNG",
-"Tối anh gửi em tấm hình này 👇"
+"Em vẫn dẫn anh xem 3 căn, nói thật hết ưu nhược"
 ],
 [
 "KH",
-"Anh sửa tên em rồi nha: “Tùng – nói thật nhất”. Tuần sau dẫn anh xem tiếp"
+"Anh đổi tên em rồi nha: “Tùng – nói thật nhất”. Tuần sau xem tiếp"
 ],
 [
 "STK",
@@ -50,7 +33,8 @@
 ],
 [
 "VY",
-"Từ “đừng bắt máy” lên “nói thật nhất” trong 1 buổi 😂"
+"Từ “đừng bắt máy” lên “nói thật nhất” trong 1 tuần 😂"
 ]
-]
+],
+"tiep": "Tập 6: Quên chìa khóa căn mẫu 🔑"
 }

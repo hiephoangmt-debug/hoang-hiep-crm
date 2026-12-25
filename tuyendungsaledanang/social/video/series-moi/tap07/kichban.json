@@ -2,39 +2,26 @@
 "tap": 7,
 "ten": "Học thuộc 40 trang bảng giá",
 "icon": "📚😵",
-"hook": "Thức tới 2 giờ sáng học bảng giá…<br>khách hỏi đúng <span>1 câu</span>",
-"tiep": "Tập 8: Giao thừa của sale 🎆",
+"hook": "Thức tới 2 giờ sáng học 40 trang bảng giá.<br>Khách hỏi <span>đúng 1 câu</span>…",
 "lat": [
-7
+4
 ],
 "msgs": [
 [
 "TUNG",
-"Mai em dẫn khách lớn. Em học thuộc 40 trang bảng giá rồi"
+"Em học thuộc 40 trang bảng giá rồi 😎"
 ],
 [
 "VY",
-"Hỏi thử: căn góc tầng 12 hướng gì?"
+"Căn góc tầng 12 hướng gì?"
 ],
 [
 "TUNG",
-"Đông Nam, 2 ban công, view sông 😎"
-],
-[
-"SEP",
-"Ngủ đi em, 2 giờ sáng rồi"
+"Đông Nam, 2 ban công, view sông"
 ],
 [
 "TUNG",
-"Sáng nay em gặp khách rồi…"
-],
-[
-"TUNG",
-"Khách hỏi đúng 1 câu"
-],
-[
-"STK",
-"VY|😶|CÂU GÌ"
+"Sáng nay gặp khách. Khách hỏi đúng 1 câu…"
 ],
 [
 "KH",
@@ -47,10 +34,7 @@
 [
 "SEP",
 "Trang 41: chỗ để xe. Mai học tiếp 😌"
+]
 ],
-[
-"VY",
-"Bảng giá 40 trang thua 1 chỗ để xe 😂"
-]
-]
+"tiep": "Tập 8: Giao thừa của sale 🎆"
 }

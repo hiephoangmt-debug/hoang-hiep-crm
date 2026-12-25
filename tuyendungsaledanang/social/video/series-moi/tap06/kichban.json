@@ -2,35 +2,18 @@
 "tap": 6,
 "ten": "Quên chìa khóa căn mẫu",
 "icon": "🔑😱",
-"hook": "Dẫn khách tới tận cửa…<br>thì phát hiện <span>quên chìa khóa</span> 🔑",
-"tiep": "Tập 7: Học thuộc 40 trang bảng giá 📚",
+"hook": "Quên chìa khóa căn mẫu.<br>Khách nói: <span>“để anh”</span>… 😳",
 "lat": [
-7
+4
 ],
 "msgs": [
 [
 "TUNG",
-"Em tới căn mẫu với khách rồi"
-],
-[
-"TUNG",
-"…Chìa khóa em để quên ở văn phòng 😱"
+"Tới căn mẫu rồi… chìa khóa em để quên ở văn phòng 😱"
 ],
 [
 "VY",
 "Chạy về lấy đi, 20 phút"
-],
-[
-"TUNG",
-"Khách đứng chờ ngoài nắng rồi chị ơi 🥲"
-],
-[
-"SEP",
-"Bình tĩnh. Mời khách ly nước, anh mang qua"
-],
-[
-"STK",
-"VY|🥵|ĐỨNG HÌNH"
 ],
 [
 "TUNG",
@@ -42,7 +25,7 @@
 ],
 [
 "KH",
-"Anh làm thợ khóa 20 năm. Cửa này xịn đó em. Căn này giá bao nhiêu?"
+"Anh làm thợ khóa 20 năm. Cửa này xịn đó em. Căn này giá sao?"
 ],
 [
 "STK",
@@ -52,5 +35,6 @@
 "SEP",
 "Lần sau vẫn phải mang chìa khóa nha Tùng 😌"
 ]
-]
+],
+"tiep": "Tập 7: Học thuộc 40 trang bảng giá 📚"
 }

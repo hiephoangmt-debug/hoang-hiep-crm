@@ -2,12 +2,12 @@
 [
 "N",
 "",
-"Vy lén nói chuyện với  khách của Tùng"
+"Vy lén nói chuyện với  khách của Tùng ."
 ],
 [
 "TUNG",
 "",
-"Chị Vy đang nói chuyện với khách của em"
+"Em đi lấy nước 2 phút, chị Vy đang nói chuyện với khách của em"
 ],
 [
 "HAI",
@@ -17,22 +17,7 @@
 [
 "TUNG",
 "",
-"Em mới đi lấy nước 2 phút thôi"
-],
-[
-"STK",
-"",
-""
-],
-[
-"TUNG",
-"",
 "Chị ấy còn ghi chép gì đó nữa"
-],
-[
-"SEP",
-"",
-"Đợi xem đã"
 ],
 [
 "TUNG",
@@ -42,7 +27,7 @@
 [
 "VY",
 "",
-"Mấy câu em quên hỏi nè: mua cho ai ở, cần mấy phòng, khi nào cần nhận nhà. Khách của em, chị chỉ nhắc bài"
+"Mấy câu em quên hỏi nè: mua cho ai ở, cần mấy phòng, khi nào nhận nhà. Khách của em, chị chỉ nhắc bài"
 ],
 [
 "STK",
