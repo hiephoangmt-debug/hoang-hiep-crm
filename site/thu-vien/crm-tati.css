@@ -71,7 +71,7 @@ html .rail a.on{color:var(--td)!important;box-shadow:inset 3px 0 #f37125!importa
 @media(max-width:899px){html .rail{border-right:0!important;border-bottom:1px solid var(--tl)!important}html .rail a.on{box-shadow:inset 0 -2px #f37125!important}html .ai-fab{font-size:14px!important;padding:10px 15px!important}}
 html .rail :not(.cnt){color:var(--ts)!important}html .rail a.on,html .rail a.on :not(.cnt){color:var(--td)!important}html .rail .cnt{color:#fff!important}
 html .ps *{border-radius:0!important}
-html main a:is(:link,:visited):not(.gold):not(.pri){color:var(--td)}
+html main a:is(:link,:visited):not(.btn){color:var(--td)}html main .btn:not(.ghost):not(.gold):is(a){color:#fff!important}
 /* tong quan du an: kieu catalogue */
 html .ps{display:block!important;border:0!important;background:#fff!important;box-shadow:none!important}
 html .ps-ph{width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:21/9;background-size:cover!important;background-position:50% 45%!important}
