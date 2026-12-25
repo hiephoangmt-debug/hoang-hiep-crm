@@ -72,3 +72,38 @@ html .rail a.on{color:var(--td)!important;box-shadow:inset 3px 0 #f37125!importa
 html .rail :not(.cnt){color:var(--ts)!important}html .rail a.on,html .rail a.on :not(.cnt){color:var(--td)!important}html .rail .cnt{color:#fff!important}
 html .ps *{border-radius:0!important}
 html main a:is(:link,:visited):not(.gold):not(.pri){color:var(--td)}
+/* tong quan du an: kieu catalogue */
+html .ps{display:block!important;border:0!important;background:#fff!important;box-shadow:none!important}
+html .ps-ph{width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:21/9;background-size:cover!important;background-position:50% 45%!important}
+html .ps-c{padding:clamp(28px,3.6vw,48px) 0 34px!important;text-align:center}
+html .ps-h span{color:var(--ts)!important;letter-spacing:0!important;text-transform:none!important;font-weight:500!important;font-size:16px!important}
+html .ps-h h2{color:var(--tt)!important;font-size:clamp(24px,2.4vw,34px)!important;text-transform:uppercase;margin:4px 0 6px!important}
+html .ps-g{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(168px,1fr))!important;gap:0!important;margin:28px 0 14px!important}
+html .ps-g>div{border:0!important;border-top:1px solid var(--tt)!important;border-left:1px solid var(--tl)!important;background:none!important;box-shadow:none!important;padding:20px 14px 18px!important;text-align:center}
+html .ps-g>div:nth-child(even){border-top-color:#f37125!important}
+html .ps-g>div:first-child{border-left:0!important}
+html .ps-g b{font-family:var(--tq)!important;font-weight:400!important;font-size:clamp(26px,2.5vw,36px)!important;color:var(--td)!important;line-height:1.3!important}
+html .ps-bt{justify-content:center!important;margin-top:20px!important}
+html .ps-bt .btn{padding:13px 26px!important}
+html main>section:has(>h2){background:#fff!important;border:0!important;border-top:1px solid var(--tl)!important;border-radius:0!important;box-shadow:none!important;padding:clamp(40px,4.4vw,64px) 0!important;margin:0!important}
+html main>section>h2{text-align:center;text-transform:uppercase;color:var(--tt)!important;font-size:clamp(23px,2.4vw,33px)!important;line-height:1.3!important;margin:0 0 26px!important}
+html main>section>h2>span{display:none!important}
+html main>section .sub{border:0!important;margin-top:38px!important;padding-top:0!important}html main>section>h2+.sub{margin-top:0!important}
+html main>section .sub>h3{text-align:center;color:var(--td)!important;font-size:clamp(19px,1.6vw,23px)!important;margin:0 0 18px!important}
+html main>section .nums{gap:0!important;margin:0 0 26px!important}
+html main>section .nums>div{border:0!important;border-top:1px solid var(--tt)!important;border-radius:0!important;background:none!important;box-shadow:none!important;text-align:center;padding:20px 12px!important}
+html main>section .nums>div:nth-child(even){border-top-color:#f37125!important}
+html main>section .nums>div>:first-child{font-family:var(--tq)!important;font-weight:400!important;font-size:clamp(27px,2.9vw,42px)!important;color:var(--td)!important;line-height:1.25!important}
+html main>section .sub>p{max-width:860px;margin-inline:auto!important;line-height:1.75;text-align:center;text-wrap:pretty}
+html main>section table{border-radius:0!important;border-collapse:collapse!important;border-top:1px solid var(--tt)}
+html main>section th{background:#f2f9f8!important;color:var(--td)!important}
+html main>section :is(td,th){padding:13px 16px!important;border-color:var(--tl)!important;border-radius:0!important}
+html main>section .figs{gap:26px 22px!important;margin:26px 0!important}
+html main>section .figs figure:first-child:nth-last-child(odd){grid-column:1/-1}
+html main>section .figs :is(figure,img),html main>section .map,html main>section .map iframe{border-radius:0!important;border:0!important;box-shadow:none!important}
+html main>section figcaption{text-align:center;color:var(--ts)!important;padding-top:9px!important}
+html main>section ul.dbn{gap:0 40px!important}
+html main>section ul.dbn>li{border:0!important;border-top:1px solid var(--tl)!important;border-radius:0!important;background:none!important;padding-block:17px!important}
+html main>section :is(.warn,.tip,details){border-radius:0!important}
+html main>section details{border:0!important;border-bottom:1px solid var(--tl)!important;background:none!important}
+@media(max-width:700px){html .ps-ph{aspect-ratio:16/10}html .ps-g{grid-template-columns:1fr 1fr!important}html .ps-g>div:nth-child(odd){border-left:0!important}html main>section:has(>h2){padding-inline:2px!important}html main>section :is(td,th){padding:10px 9px!important}html main>section .figs{grid-template-columns:1fr!important}}
