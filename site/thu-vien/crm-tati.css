@@ -1,0 +1,3 @@
+/* Màu TATI cho crm.tati-collection.com. Sửa tệp này để chỉnh màu CRM. */
+html .btn.gold,html .btn.gold:is(:link,:visited){background:#c84d08!important;border-color:#c84d08!important;color:#fff!important}
+html .btn.gold:hover{background:#b8440a!important}
