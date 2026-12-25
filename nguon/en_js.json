@@ -6,15 +6,10 @@
 "Chuyên gia kinh doanh": "Senior sales specialist",
 "Trưởng nhóm kinh doanh": "Sales team leader",
 "Trưởng phòng kinh doanh": "Sales manager",
-"Mới ra trường, chưa cần kinh nghiệm. Có người kèm tới giao dịch đầu tiên.": "Fresh graduates welcome, no experience needed. Someone stays beside you until your first sale.",
 "Đào tạo từ đầu": "Trained from scratch",
-"Đã quen nghề, muốn có thêm khách và bán đều hơn.": "You know the trade and want more clients and steadier sales.",
 "Hỗ trợ 50 - 100% marketing": "50 - 100% marketing support",
-"Bán giỏi, muốn thu nhập đi theo năng lực. Có hoa hồng và thưởng theo giao dịch.": "You sell well and want income to match. Commission and a bonus on every deal.",
 "Lương 7 - 10 triệu": "Salary VND 7 - 10 million",
-"Kéo cả nhóm cùng thắng, dìu người mới trưởng thành.": "You lift the whole team and help newcomers grow.",
 "Dẫn dắt đội": "Lead a team",
-"Tự tay dựng và vận hành phòng kinh doanh của mình.": "Build and run your own sales department.",
 "Lương 10 - 20 triệu": "Salary VND 10 - 20 million",
 "Đợt tuyển này mở vào đầu tháng. Bạn có thể gửi thông tin trước để giữ lịch trao đổi.": "This round opens at the start of the month. You can send your details now to reserve a slot.",
 "Vị trí khác": "Other position",
@@ -111,5 +106,11 @@
 "Toàn màn hình": "Full screen",
 ">Đóng<": ">Close<",
 "toLocaleString('vi-VN')": "toLocaleString('en-US')",
-"Trang chủ": "Home"
+"Trang chủ": "Home",
+"Bạn bắt đầu từ con số không. Có người kèm tới giao dịch đầu tiên.": "You start from zero. Someone stays beside you until your first sale.",
+"Bạn đã quen nghề, muốn thôi đi một mình và bán đều hơn.": "You know the trade, want to stop working alone, and sell more steadily.",
+"Khách cũ giới thiệu khách mới cho bạn. Có hoa hồng và thưởng theo giao dịch.": "Past clients send you new ones. Commission and a bonus on every deal.",
+"Bạn vui khi người khác chốt được căn đầu tiên.": "You are happy when someone else closes their first home.",
+"Bạn tự tay dựng một phòng kinh doanh theo cách mình tin.": "You build a sales department the way you believe in.",
+"Đã chép đường dẫn": "Link copied"
 }
