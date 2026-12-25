@@ -13,11 +13,14 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     ATQ={'casamia-balanca':('ca/phong-khach','Phòng khách nhìn ra sông'),'sun-solar':('da/so-ngay','Tòa tháp ban ngày'),'sun-galaxy':('da/ga-tower','Tòa tháp nhìn từ phía nam'),'s-light-tower':('da/sl-td2','Khu đất nhìn từ trên cao'),'sun-saphia':'da/sa-hb1'}
     us=[]
     F='Ảnh nền là flycam thật quanh khu đất. Bạn xoay đủ 360 độ, đổi tầng ở cột bên phải rồi bấm vào từng căn để xem loại căn và diện tích.'
-    BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
+    BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora&t=25','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
      'symphony-5':('3d/sym','mb3d/?p=symphony-5','Mặt bằng 3D trên ảnh vệ tinh','Tòa nhà dựng 3D đúng chỗ trên ảnh vệ tinh thật. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
      'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên ảnh vệ tinh','Đủ 363 lô đặt khớp với khu đất trên ảnh vệ tinh thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
      'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên ảnh vệ tinh','Tòa tháp dựng 3D trên đúng lô đất số 9 Lê Duẩn, nhìn từ ảnh vệ tinh thật. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
      'sun-galaxy':('3d/galaxy','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông. Vị trí là tương đối.')}
+    KU='https://kuula.co/share/%s&fs=0&vr=0&sd=1&thumbs=%d&chromeless=1&logo=0&info=0'
+    VR={'cora-tower':[('Flycam 360 dự án',KU%('h21k4?',0)),('Flycam 360 khu vực',KU%('hwxDZ?',0))],'spana-tower':[('Flycam 360 dự án',KU%('hVKVY?',0))],'s-light-tower':[('Flycam 360 dự án',KU%('collection/7TqX8?',1))]}
+    vr=lambda k,u3:'' if k not in VR else '<div class="loc" id="b3t" role="group" aria-label="Chọn kiểu xem"><button type="button" data-u="../../xem-3d/'+u3+'" aria-pressed="true">Chọn căn 3D</button>'+''.join(f'<button type="button" data-u="{E(y)}" aria-pressed="false">{x}</button>' for x,y in VR[k])+'</div>'
     for k,b in BAI.items():
         p=P[k];u=f'{W}du-an/{k}/';us.append(u);lat,lng=p['c'].split(',')
         muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích')]+([('xem-3d','Xem 3D')] if k in BA else [])+([('mat-bang','Mặt bằng')] if b.get('mb') else [])+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
@@ -34,7 +37,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
         kb=''
         if k in BA:
             a,u3,t3,g3=BA[k]
-            H.append(f'<section class="kh" id="xem-3d"><h2>{t3}</h2><div class="doc"><p>{g3}</p></div><div class="b3" id="b3" data-u="../../xem-3d/{u3}"><button type="button" class="b3m"><img src="../../img/{a}.jpg" alt="{E(t3+" "+p["n"])}" loading="lazy"><span class="btn f">Mở bản 3D</span></button></div></section>')
+            H.append(f'<section class="kh" id="xem-3d"><h2>{t3}</h2><div class="doc"><p>{g3}</p></div>{vr(k,u3)}<div class="b3" id="b3" data-u="../../xem-3d/{u3}"><button type="button" class="b3m"><img src="../../img/{a}.jpg" alt="{E(t3+" "+p["n"])}" loading="lazy"><span class="btn f">Mở bản 3D</span></button></div></section>')
         if b.get('mb')=='casamia':
             lo=open(G+'/nguon/lo-casamia.json',encoding='utf8').read();d=json.loads(lo)
             H.append(f'''<section class="kh nhat" id="mat-bang"><h2>Chọn lô trên mặt bằng</h2><p class="dan">Bấm vào từng lô để xem mã lô và diện tích. Có đủ {len(d["z"])} lô.</p>

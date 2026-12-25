@@ -128,6 +128,18 @@ body h1,body h2,.vhd,.ld2,.gk p{font-family:Quest,Mont,sans-serif!important;font
 .lu0{opacity:0;translate:0 34px}.lu1{transition:opacity .85s ease var(--tr,0s),translate 1s cubic-bezier(.16,.8,.24,1) var(--tr,0s)!important}.lu0.lt{translate:-46px 0}.lu0.lp{translate:46px 0}.luz img{scale:1.09}.luz.lu2 img{scale:1;transition:scale 1.6s cubic-bezier(.16,.8,.24,1) var(--tr,0s)}
 @media(max-width:760px){.lu0.lt,.lu0.lp{translate:0 34px}}@media print{.lu0{opacity:1;translate:none}}
 .gim span{background:#fff;padding:0 8px;border-radius:3px;text-shadow:none;box-shadow:0 1px 5px rgba(8,48,58,.35);top:-4px}
+
+/* Menu dien thoai */
+#mo{margin-left:auto}#mo+.nn,#hd #mo~.nn{margin-left:16px}#mo .bar{margin-left:-2px}
+#mn{background:#0d5a55;color:#fff}#mn[open]{animation:mnv .35s ease}@keyframes mnv{from{opacity:0;transform:translateY(-14px)}}
+#mn>div{min-height:100%;padding:18px var(--g) max(26px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:18px}
+.mnd{display:flex;align-items:center;justify-content:space-between}.mnd img{height:24px;width:auto}
+#dg{position:relative;right:auto;top:auto;width:46px;height:46px;min-height:0;padding:0;border:0;background:none;cursor:pointer;margin-right:-10px}#dg:before,#dg:after{content:"";position:absolute;left:10px;top:22px;width:26px;height:1.5px;background:#fff;transform:rotate(45deg)}#dg:after{transform:rotate(-45deg)}#dg:focus-visible{outline:1px solid rgba(255,255,255,.45);outline-offset:-4px}
+.mnl{display:flex;flex-direction:column}.mnl a{font:400 clamp(17px,4.9vw,22px)/1.3 Quest,Mont,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#fff;text-align:center;padding:clamp(11px,1.95svh,17px) 0;border-bottom:1px solid rgba(255,255,255,.18)}.mnl a:first-child{border-top:1px solid rgba(255,255,255,.18)}.mnl a:active,.mnl a:hover{color:#ffc79a}
+.mnc{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mnc a{font:500 15px/1.2 Mont,sans-serif;padding:0 8px;min-height:50px;display:flex;align-items:center;justify-content:center;white-space:nowrap}.mnc p{grid-column:1/-1;margin:4px 0 0;text-align:center;font-size:14px;color:#cfe8e4}
+/* Dien thoai: anh lien he nam duoi chu, khong dinh vao anh phia tren */
+@media(max-width:760px){.ct{display:flex!important;flex-direction:column}.ct>div{order:1}.ct>img{order:2}}
+@media(max-width:760px){.ct>div{padding-bottom:34px!important}.ct .btn.w{border:1px solid currentColor}.dv .btn{font-size:14px;padding-inline:8px;white-space:nowrap}}
 </style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="/img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="../../">Home</a><a href="../../tin-tuc/">News</a><a href="../../#lien-he">Contact</a></div><a class="nn" href="/tin-tuc/sun-group-vinh-danh-tatiland-2025/" hreflang="vi" lang="vi" aria-label="Bản tiếng Việt" onclick="this.href=this.href.split('#')[0]+location.hash">VI</a></header>
 <main class="bai"><nav class="ddn" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">News</a></nav><h1>Sun Group honours Tatiland: Breakthrough Agency and Outstanding Agency 2025</h1><p class="ngay">News of <time datetime="2026-03-16">16 March 2026</time>. Published by TATI Collection on 25 December 2026.</p>

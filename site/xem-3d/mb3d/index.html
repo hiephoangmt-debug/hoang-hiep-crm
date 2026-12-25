@@ -150,8 +150,26 @@ function grassPaint(g, W, H, n, wrap) { let r = 91; const rnd = () => (r = (r * 
 
 const cvTex = (w, h, f, rep) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = ANI; if (rep) t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
 const grassTx = cvTex(256, 256, (g, w, h) => { g.fillStyle = '#a3bd72'; g.fillRect(0, 0, w, h); grassPaint(g, w, h, 3000, true); }, true);
+// mặt đứng vẽ theo phối cảnh từng dự án: 4 gian x 4 tầng mỗi ô ảnh
+const KM = {cora: {k: '#f1f0ec', n: '#55585c', g: ['#8fa3b0', '#4d5f6e', '#2f3c48'], tr: 26, sa: 20, bc: .5, gach: '#c9c8c2', de: ['#efeae0', '#c8ccca', '#e9c98f']},
+  slight: {k: '#e4d8c3', n: '#8a7d6b', g: ['#a9bcc6', '#6d8492', '#40525f'], tr: 14, sa: 26, bc: 1, gach: '#d6c6a8', de: ['#d9c6a4', '#a9b6bb', '#f0cf94']},
+  spana: {k: '#f3f1ed', n: '#9aa3ad', g: ['#a7bccd', '#6a86a0', '#3f586f'], tr: 34, sa: 12, bc: .3, gach: '#d2a98a', de: ['#b98663', '#8fa1ad', '#f0c88d']},
+  'symphony-5': {k: '#ece6da', n: '#a65b3f', g: ['#9db4c2', '#5d7788', '#374a58'], tr: 22, sa: 20, bc: .55, gach: '#a65b3f', de: ['#d9cdb8', '#93a7b3', '#f0c88d']}}[PK];
+const mat = (kieu) => { const T = cvTex(1024, 1024, (g, W, H) => { let r = 37; const R = () => (r = (r * 16807) % 2147483647) / 2147483647, bw = W / 4, fh = H / 4, K = KM;
+  g.fillStyle = kieu === 'cam' ? '#5b3a26' : K.n; g.fillRect(0, 0, W, H);
+  for (let f = 0; f < 4; f++) for (let b = 0; b < 4; b++) { const x = b * bw, y = f * fh, am = R() < .1, q = g.createLinearGradient(x, y, x + bw * .7, y + fh); (am ? ['#dcc7a0', '#a58c69', '#6f6150'] : K.g).forEach((c, i) => q.addColorStop(i / 2, c)); g.fillStyle = q; const rong = (b + f) % 3 ? 26 : 74; g.fillRect(x + rong, y + 30, bw - rong * 2, fh - 50);
+    g.fillStyle = 'rgba(255,255,255,.17)'; g.beginPath(); g.moveTo(x + bw * .3, y + 30); g.lineTo(x + bw * .52, y + 30); g.lineTo(x + bw * .34, y + fh - 20); g.lineTo(x + bw * .16, y + fh - 20); g.fill();
+    g.fillStyle = '#2b3036'; g.fillRect(x + bw / 2 - 2, y + 30, 4, fh - 50);
+    if (kieu !== 'cam' && R() < K.bc) { g.fillStyle = 'rgba(224,238,244,.6)'; g.fillRect(x + 14, y + fh - 96, bw - 28, 74); g.fillStyle = K.k; g.fillRect(x + 10, y + fh - 100, bw - 20, 7); } }
+  if (kieu === 'cam') { for (let i = 0; i < 44; i++) { g.fillStyle = ['#e8853a', '#d9702a', '#f09a4c'][i % 3]; const x = (i * 40 + (R() * 14 | 0)) % W, h = (1 + (R() * 3 | 0)) * fh, y = (R() * 4 | 0) * fh; g.fillRect(x, y, 21, h); g.fillRect(x, y - H, 21, h); } g.fillStyle = '#e07b30'; for (let f = 0; f <= 4; f++) g.fillRect(0, f * fh - 9, W, 18); return; }
+  if (kieu === 'gach') { g.fillStyle = K.gach; for (let b = 0; b < 4; b++) g.fillRect(b * bw - 34, 0, 68, H); g.fillRect(W - 34, 0, 34, H); for (let f = 0; f <= 4; f++) g.fillRect(0, f * fh - 17, W, 34); return; }
+  g.fillStyle = K.k; for (let f = 0; f <= 4; f++) g.fillRect(0, f * fh - K.sa / 2, W, K.sa); for (let b = 0; b <= 4; b++) g.fillRect(b * bw - K.tr / 2, 0, K.tr, H);
+  if (PK === 'spana') for (let b = 0; b < 4; b++) g.fillRect(b * bw + bw / 2 - 7, 0, 14, H);
+  if (PK === 'symphony-5') { g.fillStyle = K.gach; for (let b = 0; b < 4; b += 2) g.fillRect(b * bw + 11, 0, 30, H); } }, true); T.repeat.set(.25, .25); return T; };
+const deTex = () => { const T = cvTex(1024, 832, (g, W, H) => { const K = KM.de; g.fillStyle = K[0]; g.fillRect(0, 0, W, H); const y1 = H * .46, q = g.createLinearGradient(0, y1, 0, H); q.addColorStop(0, K[1]); q.addColorStop(1, K[2]); g.fillStyle = q; g.fillRect(0, y1 + 26, W, H - y1 - 46); const p = g.createLinearGradient(0, 0, 0, y1); p.addColorStop(0, '#7f95a3'); p.addColorStop(1, '#54697a'); g.fillStyle = p; g.fillRect(0, 34, W, y1 - 70);
+  g.fillStyle = 'rgba(40,46,52,.65)'; for (let i = 0; i < 16; i++) g.fillRect(i * 64 + 30, y1 + 26, 4, H - y1 - 46); g.fillStyle = K[0]; for (let i = 0; i <= 8; i++) g.fillRect(i * 128 - 12, 0, 24, H); for (let i = 0; i < 64; i++) g.fillRect(i * 16, 34, 5, y1 - 70); g.fillStyle = 'rgba(0,0,0,.16)'; g.fillRect(0, y1 + 26, W, 14); }, true); T.repeat.set(.5, 1); return T; };
 const lam = (o) => new THREE.MeshLambertMaterial({side: THREE.DoubleSide, ...o});
-const wallMat = lam({map: ftex}), podMat = lam({map: ptx}), slabMat = lam({color: 0xf6f3ec}), gardMat = lam({map: grassTx}), roofMat = lam({color: 0xe9e5dc});
+const lm = (T, k = .34) => lam({map: T, emissive: 0xffffff, emissiveMap: T, emissiveIntensity: k}), wallMat = KM ? lm(mat('')) : lam({map: ftex}), camMat = PK === 'cora' ? lm(mat('cam'), .45) : null, gachMat = PK === 'spana' ? lm(mat('gach')) : null, podMat = KM ? lm(deTex()) : lam({map: ptx}), slabMat = lam({color: 0xf6f3ec}), gardMat = lam({map: grassTx}), roofMat = lam({color: 0xe9e5dc});
 const railMat = new THREE.MeshBasicMaterial({color: 0xdfeef7, transparent: true, opacity: .38, side: THREE.DoubleSide, depthWrite: false}), railTop = new THREE.LineBasicMaterial({color: 0xffffff});
 const treeM = [0, 1, 2, 3].map((i) => { const t = treeTx.clone(); t.repeat.set(.246, 1); t.offset.set(i / 4 + .002, 0); t.needsUpdate = true; return new THREE.SpriteMaterial({map: t, alphaTest: .4}); });
 const shadeM = new THREE.MeshBasicMaterial({transparent: true, depthWrite: false, map: cvTex(64, 64, (g) => { const q = g.createRadialGradient(32, 32, 4, 32, 32, 31); q.addColorStop(0, 'rgba(20,34,12,.55)'); q.addColorStop(1, 'rgba(20,34,12,0)'); g.fillStyle = q; g.fillRect(0, 0, 64, 64); })});
@@ -263,7 +281,10 @@ function build() {
   for (const t of shown()) { const T = D.towers[t], P = (f) => shp(t, planOf(t, f)), body = shp(t, T.plans[T.body || D.body || 'typ']), pod = shp(t, T.plans['1'] || T.plans[T.podO || D.podO || 'typ']), FL = flOf(t);
     if (floor !== '1') { add(bld, wall(pod, 0, PH, 8, (h) => h / PH), podMat); if (T.plans['1']) add(bld, flat(pod, PH - .08, (x, y) => [x / 9, y / 9]), roofMat); } // khối đế ôm trọn shop tầng 1, phần nhô ra có mái
     if (T.parts) { add(bld, flat(pod, PH - .04, (x, y) => [x / 9, y / 9]), gardMat); for (const [o, lv] of T.parts) { const Q2 = shp(t, {o}), ht = Math.min(hm, PH + lv * LV); add(bld, wall(Q2, PH, ht, 4, (h) => (h - PH) / LV), wallMat); if (ht < hm - .1 || !planOf(t, floor)) { add(bld, flat(Q2, ht, (x, y) => [x / 9, y / 9]), gardMat); add(bld, wall(Q2, ht, ht + 1.1, 4, () => 0), railMat, false, false).renderOrder = 3; } } }
-    else if (hm > PH + .1) add(bld, wall(body, PH, hm, 4, (h) => (h - PH) / LV), wallMat);
+    else if (hm > PH + .1) { const V4 = (h) => (h - PH) / LV, zc = camMat ? PH + LV * 18 : gachMat ? PH + LV * 6 : 0;
+      if (camMat && hm > zc) { add(bld, wall(body, PH, zc - 1.6, 4, V4), wallMat); add(bld, wall(body, zc - 1.6, zc, 4, V4), lam({color: 0x4b4f54})); add(bld, wall(body, zc, hm, 4, V4), camMat); }
+      else if (gachMat && hm > zc) { add(bld, wall(body, PH, zc, 4, V4), gachMat); add(bld, wall(body, zc, hm, 4, V4), wallMat); }
+      else add(bld, wall(body, PH, hm, 4, V4), gachMat || wallMat); }
     let sd = 5; for (const f of FL) { const h = hOf(f); if (h > hm + .01) break; const O = P(f), cur = f === floor; if (!cur && !(T.garden ? T.garden.includes(f) : GAR.has(f))) continue;
       add(bld, wall(O, h - .5, h, 4, () => .02), slabMat); if (cur) continue;
       add(bld, flat(O, h, (x, y) => [x / 9, y / 9]), gardMat);
