@@ -4,7 +4,7 @@ KHO="hiephoangmt-debug/hoang-hiep-crm"; NHANH="claude/tati-collection-web"
 WEB="/home/smarzpnn/tati-collection.com"; NHA="/home/smarzpnn/tati-cap-nhat"
 cd "$NHA" || exit 1
 exec 9>khoa; flock -n 9 || exit 0
-MOI=$(curl -fsSL -m 60 "https://github.com/$KHO/info/refs?service=git-upload-pack" | tr -d '\0' | grep -a "refs/heads/$NHANH\$" | grep -aoE '[0-9a-f]{40}' | tail -1)
+MOI=$(curl -fsSL -m 60 "https://github.com/$KHO/info/refs?service=git-upload-pack" | tr -d '\0' | grep -aoE "[0-9a-f]{40} refs/heads/$NHANH\$" | cut -c1-40)
 [ -n "$MOI" ] || { echo "$(date '+%F %T') khong doc duoc GitHub" >> nhat-ky.txt; exit 1; }
 [ "$MOI" = "$(cat ban-dang-chay 2>/dev/null)" ] && exit 0
 rm -rf tam && mkdir tam || exit 1
