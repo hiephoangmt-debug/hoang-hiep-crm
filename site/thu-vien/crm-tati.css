@@ -157,3 +157,7 @@ html #tong-quan:has(iframe[src*="/du-an/fours/"]) #psBox{order:5}
 html #tong-quan:has(iframe[src*="/du-an/fours/"]) details.tq-stat{order:6}
 html #tong-quan:has(iframe[src*="/du-an/fours/"]) .ps-ph{display:none!important}
 html #tong-quan:has(iframe[src*="/du-an/fours/"]) .da-p{border:0!important;padding-inline:0!important}
+/* trang du an mo rieng: bo dau trang cu khi da co catalogue */
+html body:has(main>iframe[src*="/catalogue/"])>header.hero,html body:has(main>iframe[src*="/catalogue/"]) .hero{display:none!important}
+html main:has(>iframe[src*="/catalogue/"]){max-width:none!important;padding:0!important;margin:0!important;width:100%!important}
+html #tong-quan:has(iframe[src*="/du-an/fours/"]) .panel.da-p{padding-block:6px 0!important}
