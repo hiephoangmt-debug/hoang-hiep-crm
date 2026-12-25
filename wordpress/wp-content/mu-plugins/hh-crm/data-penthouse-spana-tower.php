@@ -105,7 +105,7 @@ function hh_dataset_penthouse_spana_tower( $projects ) {
 
 <h2>Penthouse Spana Tower hợp với ai?</h2>
 <p>Hợp với người mua để ở lâu dài, muốn không gian riêng và tầm nhìn không bị che (không có căn nào phía trên), hoặc người muốn giữ tài sản số lượng ít. Chưa hợp nếu cần vào ở ngay với ngân sách gọn: căn bàn giao thô, phải dự trù chi phí làm lửng, điện nước, nội thất và hoàn thiện trong 12 tháng từ ngày bàn giao (quá hạn phải đóng phí bằng 8% giá trị căn hộ).</p>
-<p>So sánh thêm với penthouse các dự án khác tại <a href="/penthouse-spana-cora-s-light-sun-neo-city/">penthouse Sun NeO City</a>.</p>
+<p>So sánh thêm với <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a> (48 căn tầng 25) và penthouse các dự án khác tại <a href="/penthouse-spana-cora-s-light-sun-neo-city/">penthouse Sun NeO City</a>.</p>
 
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Penthouse Spana Tower là cách hiếm hoi để có căn trần 7 m ở Đà Nẵng với tổng tiền vài tỷ. Hiệp khuyên anh chị chọn hướng trước, diện tích sau: các căn góc đầu sông và mặt Đông Bắc tòa S2 được giữ chỗ nhiều nhất. Trước khi ký nên hỏi rõ và ghi vào hợp đồng: cách ghi diện tích tầng lửng trên giấy tờ, chiều cao thông thủy chính thức và quyền sử dụng sân vườn, mái.</p>

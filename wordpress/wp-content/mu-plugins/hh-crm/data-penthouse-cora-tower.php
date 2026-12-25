@@ -4,7 +4,7 @@
  * Nguồn: bộ layout penthouse của chủ đầu tư (mặt bằng tầng 25 và mặt bằng tầng lửng gợi ý tòa A1, A2 – anh Hiệp chuyển 04/11/2026),
  * chính sách bán hàng Cora Tower 11/2026 (cọc penthouse 300 triệu, vay 70%, hỗ trợ lãi 24 tháng).
  * Không ghi mã căn: mô tả theo loại căn, diện tích. Chưa có giá penthouse → "Liên hệ" (không tự thêm giá).
- * NHÁP: chưa require trong plugin – chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 25/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
