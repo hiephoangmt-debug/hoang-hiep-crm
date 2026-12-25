@@ -49,8 +49,9 @@ if (!$ls || end($ls)['role'] !== 'user') ra(['ok'=>false], 400);
 $conv = substr(preg_replace('/[^a-z0-9]/', '', strtolower((string) ($v['c'] ?? ''))), 0, 24); if (strlen($conv) < 8) ra(['ok'=>false], 400);
 $dk = !empty($v['dk']); /* form dang ky: chi can luu so */
 $dan = 'Tôi đang xem ' . ($k ? 'trang dự án ' . TEN[$k] : 'danh sách dự án') . ' trên website TATI Collection do anh Hiệp quản lý. Nhờ em trả lời thẳng câu hỏi, ngắn gọn, không cần giới thiệu lại bản thân, không gửi đường link' . ($k ? ', chỉ nói về dự án này' : '') . '.';
+$dan .= ' Không dùng từ rẻ hoặc đắt, chỉ nói mức giá cụ thể.';
 $en = ($v['n'] ?? '') === 'en' && !$dk;
-if ($en) $dan = 'I am viewing ' . ($k ? 'the ' . TEN[$k] . ' project page' : 'the project list') . ' on the TATI Collection website managed by Mr Hiep. Please reply in English only, answer my question directly and briefly, do not introduce yourself again and do not send links' . ($k ? ', and only talk about this project' : '') . '.';
+if ($en) $dan = 'I am viewing ' . ($k ? 'the ' . TEN[$k] . ' project page' : 'the project list') . ' on the TATI Collection website managed by Mr Hiep. Please reply in English only, answer my question directly and briefly, state prices as figures and never use the words cheap or expensive, do not introduce yourself again and do not send links' . ($k ? ', and only talk about this project' : '') . '.';
 array_unshift($ls, ['role'=>'user', 'text'=>$dan], ['role'=>'assistant', 'text'=>$en ? 'Certainly. Please go ahead with your question.' : 'Dạ vâng ạ, mời anh/chị đặt câu hỏi.']);
 @set_time_limit(110);
 $url = 'https://tati-collection.com/' . ($k ? "#$k" : '');
@@ -61,5 +62,6 @@ if ($m !== 200 || $t === '' || $che === 'limit') ra(['ok'=>false, 'ly'=>'ban'], 
 $t = preg_replace('/\[([^\]]+)\]\((?:https?:)?[^)]*\)/u', '$1', $t);
 $t = preg_replace('~(?:https?://|www\.)\S+|hiephoangmt\.com\S*~iu', '', $t);
 $t = preg_replace(['/\bem Hiệp\b/u', '/\b(?:anh )?(?:Hoàng )?Hiệp\b(?! (?:hội|hòa|định))/u'], ['em', 'đội TATI'], $t);
+$t = preg_replace(['/giá rẻ/u','/(?<!\p{L})rẻ nhất/u','/(?<!\p{L})rẻ hơn/u','/(?<!\p{L})rẻ(?!\p{L})/u','/(?<!\p{L})đắt nhất/u','/(?<!\p{L})đắt hơn/u','/(?<!\p{L})đắt(?!\p{L})/u'], ['giá tốt','giá thấp nhất','giá thấp hơn','giá tốt','giá cao nhất','giá cao hơn','giá cao'], $t);
 if ($en) $t = preg_replace('/\b(?:Mr\.? )?(?:Hoang )?(?:Hiep|Hiệp)\b/u', 'the TATI team', $t);
 ra(['ok'=>true, 't'=>trim(preg_replace('/[ \t]{2,}/', ' ', $t)), 'ai'=>$che === 'ai', 'so'=>!empty($d['data']['lead'])]);
