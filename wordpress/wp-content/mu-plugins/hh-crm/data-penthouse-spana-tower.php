@@ -4,7 +4,7 @@
  * Nguồn: hồ sơ "Profile Penthouse Spana Tower" anh Hiệp gửi 24/12/2026 (tài liệu bán hàng, Q&A shophouse – penthouse 8/2026,
  * CSƯĐ 04/Spana Tower/SPG/07-2026, phiếu tính giá 12/2026, mặt bằng tầng 22 và layout duplex gợi ý của chủ đầu tư).
  * Không ghi mã căn: mô tả theo loại căn, diện tích, hướng. Giá chỉ ghi khoảng triệu/m² theo phiếu tính giá (tham khảo).
- * NHÁP: chưa require trong plugin – chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 24/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -147,6 +147,8 @@ HTML;
 			'rank_math_focus_keyword' => 'penthouse duplex Spana Tower,Spana Tower tầng 22,layout penthouse Spana',
 		),
 		'content' => $content,
+		// Bản trước 25/12 (chưa có link penthouse Cora Tower) – để trang đã đăng được cập nhật.
+		'fix_content' => array( str_replace( '<p>So sánh thêm với <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a> (48 căn tầng 25) và penthouse', '<p>So sánh thêm với penthouse', $content ) ),
 		'sources' => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
 	);
 	return $projects;
