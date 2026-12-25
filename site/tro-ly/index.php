@@ -2,8 +2,8 @@
 /* Cau noi chat TATI -> chat AI cua hiephoangmt.com (cung chu so huu). Khong chua khoa API nao o day. */
 header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
 const NGUON = 'https://hiephoangmt.com';
-const TRANG = ['casamia-balanca'=>'casamia-balanca-hoi-an','sun-saphia'=>'sun-saphia-residence','fours-tower'=>'fours-tower','symphony-5'=>'symphony-5-sun-symphony-residence','s-light-tower'=>'s-light-tower','spana-tower'=>'spana-tower','cora-tower'=>'cora-tower','sun-galaxy'=>'sun-galaxy-complex'];
-const TEN = ['casamia-balanca'=>'Casamia Balanca','sun-saphia'=>'Sun Saphia Residence','fours-tower'=>'FourS Tower','symphony-5'=>'Sun Symphony 5','s-light-tower'=>'S-Light Tower','spana-tower'=>'Spana Tower','cora-tower'=>'Cora Tower','sun-galaxy'=>'Sun Galaxy Complex'];
+const TRANG = ['casamia-balanca'=>'casamia-balanca-hoi-an','sun-saphia'=>'sun-saphia-residence','fours-tower'=>'fours-tower','symphony-5'=>'symphony-5-sun-symphony-residence','s-light-tower'=>'s-light-tower','spana-tower'=>'spana-tower','cora-tower'=>'cora-tower','sun-galaxy'=>'sun-galaxy-complex','sun-solar'=>'sun-solar-residence'];
+const TEN = ['casamia-balanca'=>'Casamia Balanca','sun-saphia'=>'Sun Saphia Residence','fours-tower'=>'FourS Tower','symphony-5'=>'Sun Symphony 5','s-light-tower'=>'S-Light Tower','spana-tower'=>'Spana Tower','cora-tower'=>'Cora Tower','sun-galaxy'=>'Sun Galaxy Complex','sun-solar'=>'Sun Solar Residence'];
 function ra($a, $m = 200) { http_response_code($m); echo json_encode($a, JSON_UNESCAPED_UNICODE); exit; }
 function kho() { $d = dirname(__DIR__, 2) . '/tati-cap-nhat/chat'; if (!is_dir($d)) @mkdir($d, 0700, true); return is_dir($d) && is_writable($d) ? $d : sys_get_temp_dir(); }
 function goi($url, $post = null, $giay = 90) {

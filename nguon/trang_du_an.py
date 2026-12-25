@@ -8,9 +8,15 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     ps=lambda a:''.join(f'<p>{x}</p>' for x in a)
     dl=lambda a:'<dl class="bg">'+''.join(f'<div><dt>{x}</dt><dd>{y}</dd></div>' for x,y in a)+'</dl>'
     us=[]
+    F='Ảnh nền là flycam thật quanh khu đất. Bạn xoay đủ 360 độ, đổi tầng ở cột bên phải rồi bấm vào từng căn để xem loại căn và diện tích.'
+    BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
+     'symphony-5':('3d/sym','mb3d/?p=symphony-5','Mặt bằng 3D theo bản đồ','Tòa nhà dựng 3D trên nền đường và sông theo bản đồ. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
+     'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên bản đồ','Đủ 363 lô đặt đúng vị trí trên bản đồ thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
+     'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên bản đồ','Tòa tháp dựng 3D trên bản đồ thật ở đường Lê Duẩn. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
+     'sun-galaxy':('3d/galaxy','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa trên bản đồ thật để bạn hình dung tầm nhìn ra sông. Vị trí là tương đối.')}
     for k,b in BAI.items():
         p=P[k];u=f'{W}du-an/{k}/';us.append(u);lat,lng=p['c'].split(',')
-        muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích')]+([('mat-bang','Mặt bằng')] if b.get('mb') else [])+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
+        muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích')]+([('xem-3d','Xem 3D')] if k in BA else [])+([('mat-bang','Mặt bằng')] if b.get('mb') else [])+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
         ld=[{'@context':'https://schema.org','@type':'Article','headline':b['tt'],'description':b['mo'],'image':[f'{W}img/{b["anh"]}.jpg'],'datePublished':DANG,'dateModified':DANG,'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png'}},
           'about':{'@type':'Residence','name':p['n'],'description':b['tq'][0],'url':u,'image':f'{W}img/{b["anh"]}.jpg','address':{'@type':'PostalAddress','streetAddress':p['l'],'addressLocality':'Đà Nẵng','addressCountry':'VN'},'geo':{'@type':'GeoCoordinates','latitude':float(lat),'longitude':float(lng)},'amenityFeature':[{'@type':'LocationFeatureSpecification','name':x,'value':True} for x,_ in b['noi']]}},
          {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':p['n'],'item':u}]},
@@ -21,6 +27,9 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
          f'<section class="kh nhat" id="vi-tri"><h2>Vị trí {p["n"]}</h2><div class="doc">{ps(b["vt"])}</div>'+(I(*b['anh_vt'],'rong') if b.get('anh_vt') else '')+dl(b['gan'])+f'<iframe title="Bản đồ {E(p["n"])}" src="https://maps.google.com/maps?q={p["c"]}&z=14&hl=vi&output=embed" loading="lazy"></iframe></section>',
          f'<section class="kh" id="tien-ich"><h2>Tiện ích trong và quanh khu</h2><div class="ti">'+''.join(f'<div><h3>{x}</h3><p>{y}</p></div>' for x,y in b['noi'])+'</div>'+(f'<h3 class="phu">Ra khỏi cổng</h3><ul class="ds">'+''.join(f'<li>{x}</li>' for x in b['ngoai'])+'</ul>' if b.get('ngoai') else '')+'<div class="ha">'+''.join(f'<figure>{I(a,t+", "+p["n"])}<figcaption>{t}<small>{g}</small></figcaption></figure>' for a,t,g in b['hinh'])+'</div></section>']
         kb=''
+        if k in BA:
+            a,u3,t3,g3=BA[k]
+            H.append(f'<section class="kh" id="xem-3d"><h2>{t3}</h2><div class="doc"><p>{g3}</p></div><div class="b3" id="b3" data-u="../../xem-3d/{u3}"><button type="button" class="b3m"><img src="../../img/{a}.jpg" alt="{E(t3+" "+p["n"])}" loading="lazy"><span class="btn f">Mở bản 3D</span></button></div></section>')
         if b.get('mb')=='casamia':
             lo=open(G+'/nguon/lo-casamia.json',encoding='utf8').read();d=json.loads(lo)
             H.append(f'''<section class="kh nhat" id="mat-bang"><h2>Chọn lô trên mặt bằng</h2><p class="dan">Bấm vào từng lô để xem mã lô và diện tích. Có đủ {len(d["z"])} lô.</p>
