@@ -75,7 +75,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))};
 {js}
 </script>
-</body>
+<script src="thu-vien/luot.js" defer></script></body>
 </html>'''
 open(F,'w',encoding='utf8').write(head+css+mmcss+'</style>\n</head>\n<body>\n'+mm+'\n'+body)
 
@@ -117,7 +117,7 @@ def trang(tt,mo,u,anh,ld,noi_,sau='../../',da=''):
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{f}{c}</style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}#lien-he">Liên hệ</a></div></header>
 {noi_}
-{ft}{kchat(da)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script></body></html>'''
+{ft}{kchat(da)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
 for x in TIN:
     d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
 ds=(bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')+f'<div class="band"><div class="gth"><p class="ld2">Tin nào cũng ghi rõ nguồn, ngày và điều gì còn chờ xác nhận.</p><p>Chúng tôi chọn những tin có ích cho người đang tìm nhà: dự án mới, hạ tầng sắp làm, trường học, du lịch và chính sách. Mỗi bài viết gọn, có con số để bạn tự đánh giá.</p></div><div class="tin">{tn}</div></div>').replace('src="img/','src="../img/').replace('href="tin-tuc/','href="').replace('<h2>Tin','<h1>Tin').replace('kiện</h2>','kiện</h1>')
