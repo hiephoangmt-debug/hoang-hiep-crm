@@ -260,7 +260,7 @@ if (V) {
   const c = document.querySelector('.lg span'); c.textContent = SAT ? 'Ảnh vệ tinh © Esri, Maxar, Earthstar Geographics. Vị trí tòa nhà tương đối. Khoảng cách tính đường chim bay' : 'Đường, sông, nhà theo bản đồ © OpenStreetMap. Khoảng cách tính đường chim bay';
 }
 // đặt khu vực đúng vị trí, đúng hướng của tòa đang xem
-function placeWorld() { if (!V) return; const [a, x, y, k = 1] = V.f[TW] || Object.values(V.f)[0]; world.scale.setScalar(k); shot.scale.setScalar(k); world.rotation.y = a; world.position.set(x, 0, y); world.updateMatrixWorld(true); nbs.forEach((m) => { m.visible = !(m.userData.own && m.userData.t === TW); if (m.userData.own) m.scale.y = hOf(floor) / m.userData.H; }); if (NG) NG.rotation.z = D.north * Math.PI / 180 + a; shot.rotation.y = a; shot.position.set(x, 0, y); shot.updateMatrixWorld(true); shotOn(); }
+function placeWorld() { if (!V) return; const [a, x, y, k = 1] = V.f[TW] || Object.values(V.f)[0]; world.scale.setScalar(k); shot.scale.setScalar(k); world.rotation.y = a; world.position.set(x, 0, y); world.updateMatrixWorld(true); nbs.forEach((m) => { m.visible = !(m.userData.own && (S5 || m.userData.t === TW)); if (m.userData.own) m.scale.y = hOf(floor) / m.userData.H; }); if (NG) NG.rotation.z = D.north * Math.PI / 180 + a; shot.rotation.y = a; shot.position.set(x, 0, y); shot.updateMatrixWorld(true); shotOn(); }
 let hoodN = 0, hoodA = null, hoodK = 1; const hv = new THREE.Vector3();
 function hood() { if (!V || photo) return;
   // tên đường luôn đọc xuôi theo hướng đang nhìn
@@ -274,18 +274,19 @@ function hood() { if (!V || photo) return;
 // ===== tòa nhà + mặt bằng tầng đang chọn =====
 const bld = new THREE.Group(); scene.add(bld); let tops = [];
 const imgs = {}, loadImg = (n) => imgs[n] || (imgs[n] = new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = 'mb/' + n + '?v=3'; }));
+let FULL = PK === 'symphony-5' && !Q.get('t') && !EMBED; const S5 = PK === 'symphony-5' ? (await import('./sym5.js?v=1')).default(THREE, {bld, add, wall, flat, tree, cvTex, lam, lm, rng, PH, LV, inPoly, dSeg}) : null;
 const shown = () => D.solo ? [TW] : TWS;
 const free = (g) => g.traverse((o) => { if (o.geometry && !o.isSprite) o.geometry.dispose(); });
 function build() {
-  free(bld); bld.clear(); tops.forEach((t) => t.tex.dispose()); tops = []; const hm = hOf(floor);
+  free(bld); bld.clear(); tops.forEach((t) => t.tex.dispose()); tops = []; const hm = FULL ? S5.cao : hOf(floor); if (S5) S5.dung(TWS.map((t, a) => D.towers[t].parts.map(([o, lv], j) => [shp(t, {o}), lv, a ? j + 1 : 0])), shp('S5A', D.towers.S5A.plans.pod), hm);
   for (const t of shown()) { const T = D.towers[t], P = (f) => shp(t, planOf(t, f)), body = shp(t, T.plans[T.body || D.body || 'typ']), pod = shp(t, T.plans['1'] || T.plans[T.podO || D.podO || 'typ']), FL = flOf(t);
-    if (floor !== '1') { add(bld, wall(pod, 0, PH, 8, (h) => h / PH), podMat); if (T.plans['1']) add(bld, flat(pod, PH - .08, (x, y) => [x / 9, y / 9]), roofMat); } // khối đế ôm trọn shop tầng 1, phần nhô ra có mái
-    if (T.parts) { add(bld, flat(pod, PH - .04, (x, y) => [x / 9, y / 9]), gardMat); for (const [o, lv] of T.parts) { const Q2 = shp(t, {o}), ht = Math.min(hm, PH + lv * LV); add(bld, wall(Q2, PH, ht, 4, (h) => (h - PH) / LV), wallMat); if (ht < hm - .1 || !planOf(t, floor)) { add(bld, flat(Q2, ht, (x, y) => [x / 9, y / 9]), gardMat); add(bld, wall(Q2, ht, ht + 1.1, 4, () => 0), railMat, false, false).renderOrder = 3; } } }
+    if (S5) {} else if (floor !== '1') { add(bld, wall(pod, 0, PH, 8, (h) => h / PH), podMat); if (T.plans['1']) add(bld, flat(pod, PH - .08, (x, y) => [x / 9, y / 9]), roofMat); } // khối đế ôm trọn shop tầng 1, phần nhô ra có mái
+    if (S5) {} else if (T.parts) { add(bld, flat(pod, PH - .04, (x, y) => [x / 9, y / 9]), gardMat); for (const [o, lv] of T.parts) { const Q2 = shp(t, {o}), ht = Math.min(hm, PH + lv * LV); add(bld, wall(Q2, PH, ht, 4, (h) => (h - PH) / LV), wallMat); if (ht < hm - .1 || !planOf(t, floor)) { add(bld, flat(Q2, ht, (x, y) => [x / 9, y / 9]), gardMat); add(bld, wall(Q2, ht, ht + 1.1, 4, () => 0), railMat, false, false).renderOrder = 3; } } }
     else if (hm > PH + .1) { const V4 = (h) => (h - PH) / LV, zc = camMat ? PH + LV * 18 : gachMat ? PH + LV * 6 : 0;
       if (camMat && hm > zc) { add(bld, wall(body, PH, zc - 1.6, 4, V4), wallMat); add(bld, wall(body, zc - 1.6, zc, 4, V4), lam({color: 0x4b4f54})); add(bld, wall(body, zc, hm, 4, V4), camMat); }
       else if (gachMat && hm > zc) { add(bld, wall(body, PH, zc, 4, V4), gachMat); add(bld, wall(body, zc, hm, 4, V4), wallMat); }
       else add(bld, wall(body, PH, hm, 4, V4), gachMat || wallMat); }
-    let sd = 5; for (const f of FL) { const h = hOf(f); if (h > hm + .01) break; const O = P(f), cur = f === floor; if (!cur && !(T.garden ? T.garden.includes(f) : GAR.has(f))) continue;
+    let sd = 5; if (!FULL) for (const f of FL) { const h = hOf(f); if (h > hm + .01) break; const O = P(f), cur = f === floor; if (!cur && !(T.garden ? T.garden.includes(f) : GAR.has(f))) continue;
       add(bld, wall(O, h - .5, h, 4, () => .02), slabMat); if (cur) continue;
       add(bld, flat(O, h, (x, y) => [x / 9, y / 9]), gardMat);
       const r = add(bld, wall(O, h, h + 1.1, 4, () => 0), railMat, false, false); r.renderOrder = 3; const n = O.length, lg = new THREE.BufferGeometry().setFromPoints([...O, O[0]].map(([x, y]) => new THREE.Vector3(x, h + 1.1, y))); bld.add(new THREE.Line(lg, railTop));
@@ -293,12 +294,12 @@ function build() {
       const spots = (st, mg, lo, hi) => { for (let y = Math.min(...ys); y < Math.max(...ys); y += st) for (let x = Math.min(...xs); x < Math.max(...xs); x += st) { const a = x + rnd() * st, b = y + rnd() * st; if (!inPoly(O, a, b) || dSeg(O, a, b) < mg || inPoly(body, a, b) || dSeg(body, a, b) < mg + .3) continue; if (up && hi > .3 && inPoly(up, a, b)) continue; tree(bld, a, b, h, lo + rnd() * (hi - lo), i++); } };
       spots(4.5, 1.1, .5, .62); spots(1.9, .45, .16, .24); }
     // mặt bằng: ảnh CĐT + mã căn, vẽ ở đúng cao độ tầng
-    const pl = planOf(t, floor); if (!pl) continue; const S = Math.min(2.5, 4096 / Math.max(pl.w, pl.h)), c = document.createElement('canvas'); c.width = Math.round(pl.w * S); c.height = Math.round(pl.h * S);
+    const pl = FULL ? null : planOf(t, floor); if (!pl) continue; const S = Math.min(2.5, 4096 / Math.max(pl.w, pl.h)), c = document.createElement('canvas'); c.width = Math.round(pl.w * S); c.height = Math.round(pl.h * S);
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = ANI; const O = pl.o, w = shp(t, pl);
     const m = add(bld, flat(w, hm + .03, (x, y, k) => [O[k][0] / pl.w, 1 - O[k][1] / pl.h]), crisp(new THREE.MeshBasicMaterial({map: tex, side: THREE.DoubleSide, toneMapped: false})), false, false);
     const e = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(w.map(([x, y]) => new THREE.Vector3(x, hm + .06, y))), railTop); bld.add(e);
     tops.push({t, pl, S, c, tex, m}); if (!D.solo) { const cx = w.reduce((a, q) => a + q[0], 0) / w.length, y0 = Math.max(...w.map((q) => q[1])); bld.add(label('Tòa ' + t, cx, y0 + 2.5, hm + 1, 1.9)); } }
-  if (D.pool) add(bld, flat(D.pool, PH + .05, () => [0, 0]), lam({color: 0x4fb3cf}), false);
+  if (D.pool && !S5) add(bld, flat(D.pool, PH + .05, () => [0, 0]), lam({color: 0x4fb3cf}), false);
   placeWorld();
   // cây quanh khu đất
   if (!V) {
@@ -380,7 +381,10 @@ if (FC) { const E = renderer.domElement, pt = new Map(); let gap = 0; const zoom
     else if (pt.size === 2) { const [a, b] = [...pt.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap && g > 5) zoom(gap / g); gap = g; } });
   for (const t of ['pointerup', 'pointercancel']) E.addEventListener(t, (e) => { pt.delete(e.pointerId); gap = 0; });
   E.addEventListener('wheel', (e) => { if (photo) { e.preventDefault(); zoom(Math.exp(Math.max(-60, Math.min(60, e.deltaY)) * .0016)); } }, {passive: false}); }
-function look(top, snap) { if (photo) { if (moc) moc.set(false); return lookP(snap); } const [x, z] = ctr(), hm = hOf(floor), P = D.both ? (([a, b, c, d]) => [[a, b], [c, b], [c, d], [a, d]])(boxB()) : shp(TW, planOf(TW, floor)), a = tall() ? 1.42 : D.az ?? -.42, e = top ? 1.569 : .92, dir = top ? new THREE.Vector3(tall() ? .0004 : 0, 1, tall() ? 0 : .0004) : new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)), T = new THREE.Vector3(x, hm, z), p = new THREE.Vector3();
+function lookF(snap) { const hm = S5.cao, T = new THREE.Vector3(0, hm * .4, 0), a = -1.16, e = .5, dir = new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)), c = camera.clone(), p = new THREE.Vector3(); c.clearViewOffset(); let d = 90;
+  for (let i = 0; i < 90; i++) { p.copy(dir).multiplyScalar(d).add(T); c.position.copy(p); c.lookAt(T); c.updateMatrixWorld(); let ok = true; for (const x of [-48, 48]) for (const z of [-42, 42]) for (const y of [0, hm + 6]) { const v = new THREE.Vector3(x, y, z).project(c); if (Math.abs(v.x) > .9 || v.y > .84 || v.y < -.74) ok = false; } if (ok) break; d *= 1.03; }
+  if (snap) { camera.position.copy(p); ctl.target.copy(T); ctl.update(); } else fly = {p, T, n: 0}; }
+function look(top, snap) { if (FULL && !top) return lookF(snap); if (photo) { if (moc) moc.set(false); return lookP(snap); } const [x, z] = ctr(), hm = hOf(floor), P = D.both ? (([a, b, c, d]) => [[a, b], [c, b], [c, d], [a, d]])(boxB()) : shp(TW, planOf(TW, floor)), a = tall() ? 1.42 : D.az ?? -.42, e = top ? 1.569 : .92, dir = top ? new THREE.Vector3(tall() ? .0004 : 0, 1, tall() ? 0 : .0004) : new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)), T = new THREE.Vector3(x, hm, z), p = new THREE.Vector3();
   // lùi máy vừa đủ để cả mặt bằng nằm gọn trong màn hình
   const c = camera.clone(); c.clearViewOffset(); const L = innerWidth < 700 ? .97 : .84, U = EMBED ? .88 : .8, B = innerWidth < 700 ? .7 : .72; let d = 30;
   for (let i = 0; i < 90; i++) { p.copy(dir).multiplyScalar(d).add(T); c.position.copy(p); c.lookAt(T); c.updateMatrixWorld(); let ok = true; for (const [X, Z] of P) { const v = new THREE.Vector3(X, hm, Z).project(c); if (Math.abs(v.x) > L || v.y > U || v.y < -B) { ok = false; break; } } if (ok) break; d *= 1.04; }
@@ -425,12 +429,12 @@ function place() { const c = $('card'), L = $('lead'); let tx = 0, ty = 0;
   ox += (tx - ox) * .15; oy += (ty - oy) * .15; if (Math.abs(ox) + Math.abs(oy) > .5) camera.setViewOffset(innerWidth, innerHeight, ox, oy, innerWidth, innerHeight); else camera.clearViewOffset(); }
 
 // ===== tầng, tòa, nút =====
-function floorUI() { const F = flOf(TW); $('flSel').innerHTML = F.slice().reverse().map((f) => `<option value="${f}">Tầng ${f}</option>`).join(''); $('flSel').value = floor; $('fl').querySelectorAll('button').forEach((b) => b.remove());
-  F.slice().reverse().forEach((f) => { const b = document.createElement('button'); b.textContent = f; b.className = f === floor ? 'on' : ''; b.setAttribute('aria-label', 'Tầng ' + f); b.onclick = () => setFloor(f); $('fl').appendChild(b); }); }
-function setFloor(f, quiet) { if (!flOf(TW).includes(f)) return; const d = hOf(f) - hOf(floor); floor = f; sel = null; cardP = null; $('card').hidden = true; fly = null; if (!photo) { camera.position.y += d; ctl.target.y += d; } floorUI(); build(); if (photo) lookP(); if (EMBED && !quiet) parent.postMessage({type: 'f4floor', f}, location.origin); }
+function floorUI() { const F = flOf(TW); $('flSel').innerHTML = F.slice().reverse().map((f) => `<option value="${f}">Tầng ${f}</option>`).join(''); if (S5) $('flSel').insertAdjacentHTML('afterbegin', '<option value="ALL">Toàn tòa</option>'); $('flSel').value = FULL ? 'ALL' : floor; if (S5) $('sub').textContent = FULL ? 'Chọn tầng để xem mặt bằng và diện tích từng căn' : 'Chạm vào căn trên mặt bằng để xem chi tiết'; $('fl').querySelectorAll('button').forEach((b) => b.remove());
+  F.slice().reverse().forEach((f) => { const b = document.createElement('button'); b.textContent = f; b.className = f === floor && !FULL ? 'on' : ''; b.setAttribute('aria-label', 'Tầng ' + f); b.onclick = () => setFloor(f); $('fl').appendChild(b); }); }
+function setFloor(f, quiet) { if (S5 && (f === 'ALL' || FULL)) { FULL = f === 'ALL'; if (!FULL) floor = f; sel = null; cardP = null; $('card').hidden = true; floorUI(); build(); look(); return; } if (!flOf(TW).includes(f)) return; const d = hOf(f) - hOf(floor); floor = f; sel = null; cardP = null; $('card').hidden = true; fly = null; if (!photo) { camera.position.y += d; ctl.target.y += d; } floorUI(); build(); if (photo) lookP(); if (EMBED && !quiet) parent.postMessage({type: 'f4floor', f}, location.origin); }
 $('flSel').onchange = () => setFloor($('flSel').value);
 $('twSel').innerHTML = TWS.map((t) => `<option value="${t}">Tòa ${t}</option>`).join(''); $('twSel').value = TW; if (EMBED || TWS.length < 2) $('twSel').hidden = true;
-$('twSel').onchange = () => { TW = $('twSel').value; sel = null; cardP = null; $('card').hidden = true; if (!flOf(TW).includes(floor)) floor = flOf(TW)[0]; floorUI(); build(); look(); };
+$('twSel').onchange = () => { FULL = false; TW = $('twSel').value; sel = null; cardP = null; $('card').hidden = true; if (!flOf(TW).includes(floor)) floor = flOf(TW)[0]; floorUI(); build(); look(); };
 $('go').onclick = () => look(); $('topv').onclick = () => look(true);
 if (EMBED) { addEventListener('message', (e) => { if (e.origin === location.origin && e.data && e.data.type === 'f4floor' && e.data.f !== floor) setFloor(String(e.data.f).toUpperCase(), true); });
   document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="/bang-hang.html"]'); if (!a) return; const q = new URL(a.href, location.href).searchParams; if (!q.get('unit')) return; e.preventDefault(); parent.postMessage({type: 'f4unit', unit: q.get('unit'), act: q.get('act') || ''}, location.origin); }); }
