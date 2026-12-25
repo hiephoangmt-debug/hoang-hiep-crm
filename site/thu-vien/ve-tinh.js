@@ -9,5 +9,5 @@ const doi=k=>{on=k;M.setLayoutProperty('vt','visibility',k?'visible':'none');L.f
 else if(l.type=='symbol'){M.setPaintProperty(l.id,'text-color',k?'#ffffff':c.p['text-color']);M.setPaintProperty(l.id,'text-halo-color',k?'rgba(8,48,58,.85)':c.p['text-halo-color'])}
 else if(l.id=='nuoc'){M.setPaintProperty(l.id,'fill-color',k?'#2aa7cb':c.p['fill-color']);M.setPaintProperty(l.id,'fill-opacity',k?(x.nuoc??.42):1)}
 else if(l.source=='o'||AN.includes(l.id))M.setLayoutProperty(l.id,'visibility',k?'none':c.v)});b.textContent=k?(EN?'Drawn map':'Bản đồ vẽ'):(EN?'Satellite':'Ảnh vệ tinh')};
-b.onclick=()=>doi(!on);if(x.nut)x.nut.append(b);else{b.style.cssText='position:absolute;right:10px;top:84px;z-index:2;border:0;border-radius:4px;background:#fff;color:#14776e;font:500 13px/1 Mont,Inter,sans-serif;padding:10px 12px;box-shadow:0 1px 6px rgba(10,60,55,.3);cursor:pointer';M.getContainer().append(b)}
+b.onclick=()=>doi(!on);if(x.nut)x.nut.append(b);else{b.style.cssText='position:absolute;right:10px;top:104px;z-index:2;border:0;border-radius:4px;background:#fff;color:#14776e;font:500 13px/1 Mont,Inter,sans-serif;padding:10px 12px;box-shadow:0 1px 6px rgba(10,60,55,.3);cursor:pointer';M.getContainer().append(b)}
 doi(1)};M.isStyleLoaded()?lam():M.once('load',lam)};
