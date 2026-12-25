@@ -46,7 +46,7 @@ def chay(G,W,P):
         if isinstance(o,dict): return {a:di(b,a) for a,b in o.items()}
         return o
     TS=re.compile(r'''(["'(`])(?:\.\./)*(img/|font/|thu-vien/|xem-3d/|ho-so/|tro-ly/|favicon\.svg|apple-touch-icon\.png)''')
-    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['gioi-thieu/index.html','bo-suu-tap/index.html','ban-do/index.html','tuyen-dung/index.html','lien-he/index.html','tin-tuc/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/tin-tuc/*/index.html'))+['van-hoa/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/van-hoa/*/index.html'))
+    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['gioi-thieu/index.html','bo-suu-tap/index.html','ban-do/index.html','tuyen-dung/index.html','lien-he/index.html','tin-tuc/index.html']+[x for x in sorted(x[len(G)+6:] for x in glob.glob(G+"/site/tin-tuc/*/index.html")) if "chuyen-xe-cong-doan" not in x]+['van-hoa/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/van-hoa/*/index.html'))
     for f in F:
         t=open(f'{G}/site/{f}',encoding='utf8').read();duong=f[:-10];u=W+duong
         t=re.sub(r'<link rel="alternate" hreflang[^>]*>|<a class="nn"[^>]*>[^<]*</a>','',t)
