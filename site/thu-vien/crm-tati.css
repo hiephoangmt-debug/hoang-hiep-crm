@@ -121,3 +121,31 @@ html main>#kiem-tra>h2::before{background-image:url("data:image/svg+xml,%3Csvg%2
 html:has(main>section>h2){scrollbar-width:none}html:has(main>section>h2)::-webkit-scrollbar{display:none}
 @media(min-width:960px){html main>section :is(table,.warn,.tip,details,ul.k,ul.dbn){max-width:1040px;margin-inline:auto!important}}
 html main>section table{margin-top:26px!important}
+/* catalogue: hinh truoc, chu gon */
+html main>section .sub:has(>.figs){display:flex!important;flex-direction:column}
+html main>section .sub:has(>.figs)>*{order:3;width:100%}
+html main>section .sub:has(>.figs)>h3{order:1}html main>section .sub:has(>.figs)>.figs{order:2;margin:6px 0 30px!important}
+html main>section .figs{grid-template-columns:repeat(6,1fr)!important}
+html main>section .figs>figure{grid-column:span 2;margin:0!important}
+html main>section .figs>figure:first-child:nth-last-child(n+3){grid-column:1/-1!important}
+html main>section .figs>figure:first-child:nth-last-child(2),html main>section .figs>figure:first-child:nth-last-child(2)~figure,html main>section .figs>figure:first-child:nth-last-child(3)~figure,html main>section .figs>figure:first-child:nth-last-child(5)~figure{grid-column:span 3!important}
+html main>section .figs>figure:only-child{grid-column:1/-1!important}
+html main>section .figs>figure:first-child:nth-last-child(n+3) img{max-height:560px;object-fit:cover}
+/* bang hai cot thanh o thong tin */
+html main>section table:not(:has(tr>:nth-child(3))){display:block!important;border-top:0!important;max-width:none!important}
+html main>section table:not(:has(tr>:nth-child(3))) :is(thead){display:block}
+html main>section table:not(:has(tr>:nth-child(3))) tbody{display:grid!important;grid-template-columns:repeat(3,1fr);gap:0 26px}
+html main>section table:not(:has(tr>:nth-child(3))) tr{display:block!important;border-top:1px solid var(--tl);padding:15px 0 17px;background:none!important}
+html main>section table:not(:has(tr>:nth-child(3))) :is(td){display:block!important;padding:0!important;border:0!important;background:none!important;width:auto!important}
+html main>section table:not(:has(tr>:nth-child(3))) td:first-child{font-size:14px;color:var(--ts)!important;font-weight:400!important}
+html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-size:16px;line-height:1.5;color:var(--td)!important;font-weight:600}
+html main>section table:not(:has(tr>:nth-child(3))) tr:has(>th){grid-column:1/-1;border:0;text-align:center;padding:0 0 12px}
+html main>section table:not(:has(tr>:nth-child(3))) th{display:inline!important;background:none!important;padding:0 8px!important;border:0!important;font-weight:500!important}
+html main>#tong-quan>h2+.sub table:not(:has(tr>:nth-child(3))) tr:has(>th){display:none!important}
+/* danh sach thanh y co dau tich */
+html main>section ul.k{list-style:none!important;padding:0!important;display:grid!important;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:18px!important}
+html main>section ul.k>li{list-style:none!important;position:relative;padding:4px 0 4px 32px!important;margin:0!important;line-height:1.6}
+html main>section ul.k>li::before{content:""!important;position:absolute;left:3px;top:10px;width:15px;height:8px;border:solid #f37125;border-width:0 0 2px 2px;transform:rotate(-45deg);background:none!important}
+html main>section ul.k>li::marker{content:""}
+html main>section :is(.warn,.tip){border:0!important;border-left:3px solid var(--tt)!important;background:#f2f9f8!important;font-size:14.5px!important;margin-top:20px!important}
+@media(max-width:700px){html main>section .figs{grid-template-columns:1fr 1fr!important;gap:14px 10px!important}html main>section .figs>figure{grid-column:span 1!important}html main>section .figs>figure:first-child,html main>section .figs>figure:last-child:nth-child(even){grid-column:1/-1!important}html main>section table:not(:has(tr>:nth-child(3))) tbody{grid-template-columns:1fr 1fr;gap:0 16px}html main>section ul.k{grid-template-columns:1fr}}
