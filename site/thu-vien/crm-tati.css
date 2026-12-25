@@ -149,3 +149,5 @@ html main>section ul.k>li::before{content:""!important;position:absolute;left:3p
 html main>section ul.k>li::marker{content:""}
 html main>section :is(.warn,.tip){border:0!important;border-left:3px solid var(--tt)!important;background:#f2f9f8!important;font-size:14.5px!important;margin-top:20px!important}
 @media(max-width:700px){html main>section .figs{grid-template-columns:1fr 1fr!important;gap:14px 10px!important}html main>section .figs>figure{grid-column:span 1!important}html main>section .figs>figure:first-child,html main>section .figs>figure:last-child:nth-child(even){grid-column:1/-1!important}html main>section table:not(:has(tr>:nth-child(3))) tbody{grid-template-columns:1fr 1fr;gap:0 16px}html main>section ul.k{grid-template-columns:1fr}}
+html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-weight:500!important}
+@media(max-width:700px){html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-size:14.5px!important}html main>section table:not(:has(tr>:nth-child(3))) td:first-child{font-size:13px!important}}
