@@ -3,7 +3,7 @@ import re,json,os,html,glob
 VI=re.compile('[à-ỹÀ-ỸđĐăĂơƠưƯ]')
 TH=['','January','February','March','April','May','June','July','August','September','October','November','December']
 def chay(G,W,P):
-    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
+    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));from van_hoa import EN as VE;T={**VE,**T};J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
     J=sorted(J.items(),key=lambda x:-len(x[0]))
     so=lambda s:s.translate(str.maketrans('.,',',.'))
     def ngay(s):
@@ -46,7 +46,7 @@ def chay(G,W,P):
         if isinstance(o,dict): return {a:di(b,a) for a,b in o.items()}
         return o
     TS=re.compile(r'''(["'(`])(?:\.\./)*(img/|font/|thu-vien/|xem-3d/|ho-so/|tro-ly/|favicon\.svg|apple-touch-icon\.png)''')
-    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['tin-tuc/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/tin-tuc/*/index.html'))
+    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['tin-tuc/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/tin-tuc/*/index.html'))+['van-hoa/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/van-hoa/*/index.html'))
     for f in F:
         t=open(f'{G}/site/{f}',encoding='utf8').read();duong=f[:-10];u=W+duong
         t=re.sub(r'<link rel="alternate" hreflang[^>]*>|<a class="nn"[^>]*>[^<]*</a>','',t)
