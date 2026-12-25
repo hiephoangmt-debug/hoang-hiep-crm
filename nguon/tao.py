@@ -30,7 +30,7 @@ bd='<div class="mpk"><div class="mps"><button type="button" data-b="dn" aria-pre
 import sys;sys.path.insert(0,G+'/nguon')
 from tin import TIN,DANG
 def the_tin(x,c='',l=1): return f'<a class="tn {c}" href="tin-tuc/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx"><time>{x["ng"]}</time><b>{x["t"]}</b><span>{x["m"].split(". ")[0].rstrip(".")}.</span><i>Đọc bài</i></span></a>'
-tn=the_tin(TIN[0],'to',0)+''.join(the_tin(x) for x in TIN[1:7])+''.join(the_tin(x,'to ng') for x in TIN[7:])
+tn=the_tin(TIN[0],'to',0)+''.join(the_tin(x) for x in TIN[1:10])+''.join(the_tin(x,'to ng' if i%2 else 'to') for i,x in enumerate(TIN[10:],1))
 tn2=''.join(the_tin(x) for x in TIN[:3])
 def bang(a,b,h,p='50% 50%'): return f'<div class="tdb"><img src="img/{a}.jpg" alt="" style="object-position:{p}"><h2>{b}</h2><p>{h}</p></div>'
 CH=[('vh2-hop','Cả đội trong buổi họp tại văn phòng Tatiland','Mỗi tuần bắt đầu bằng một lần ngồi lại','Đầu tuần, chúng tôi chào cờ rồi vào họp. Người vừa có giao dịch kể lại vì sao khách chọn mình. Người chưa có thì nói thẳng mình đang vướng ở đâu.','Không ai phải tự mò mẫm một mình. Dự án mới nào cũng có buổi đào tạo riêng, để ai ra gặp khách cũng hiểu rõ điều mình nói.'),
@@ -84,7 +84,14 @@ import html
 W='https://tati-collection.com/';E=lambda x:html.escape(x,quote=True)
 def rel(x): return re.sub(r'url\((font|img)/',r'url(../../\1/',x)
 fonts=rel(head[head.index('<style>')+7:]);css2=rel(css)
-def doan(d): return '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
+def dv_khoi(d):
+    n=f'<figcaption>{d["n"]}</figcaption>' if d.get('n') else ''
+    if 'cot' in d: mx=max(v for _,v,_ in d['cot']);return '<figure class="cotb">'+''.join(f'<div><span>{a}</span><b>{c}</b><i style="--w:{v/mx*100:.1f}%"></i></div>' for a,v,c in d['cot'])+n+'</figure>'
+    if 'so' in d: return '<div class="so3">'+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in d['so'])+'</div>'
+    if 'dong' in d: return '<figure class="dongb"><ol>'+''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in d['dong'])+'</ol>'+n+'</figure>'
+    if 'hinh' in d: return f'<figure class="hinhb{" v" if d.get("v") else ""}"><img src="../../img/{d["hinh"]}" alt="{E(d["n"])}" loading="lazy">{n}</figure>'
+    if 'map' in d: return f'<figure class="mapb"><div class="mapt" data-l="{d.get("l",0)}" data-d="{E(json.dumps(d["map"],ensure_ascii=False))}"><ul>'+''.join(f'<li>{x[0]}</li>' for x in d['map'])+'</ul></div>'+n+'</figure>'
+def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
 iso=lambda n:f'{n[6:]}-{n[3:5]}-{n[:2]}'
 for x in TIN:
     u=f'{W}tin-tuc/{x["s"]}/';pj=P.get(x['da'])
@@ -110,7 +117,7 @@ def trang(tt,mo,u,anh,ld,noi_,sau='../../',da=''):
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{f}{c}</style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}#lien-he">Liên hệ</a></div></header>
 {noi_}
-{ft}{kchat(da)}</body></html>'''
+{ft}{kchat(da)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script></body></html>'''
 for x in TIN:
     d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
 ds=(bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')+f'<div class="band"><div class="gth"><p class="ld2">Tin nào cũng ghi rõ nguồn, ngày và điều gì còn chờ xác nhận.</p><p>Chúng tôi chọn những tin có ích cho người đang tìm nhà: dự án mới, hạ tầng sắp làm, trường học, du lịch và chính sách. Mỗi bài viết gọn, có con số để bạn tự đánh giá.</p></div><div class="tin">{tn}</div></div>').replace('src="img/','src="../img/').replace('href="tin-tuc/','href="').replace('<h2>Tin','<h1>Tin').replace('kiện</h2>','kiện</h1>')

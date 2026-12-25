@@ -52,12 +52,12 @@ dict(s='duong-sat-do-thi-da-nang-hoi-an-chu-lai',ng='23/12/2026',a='cat-bien',al
 dict(s='casamia-balanca-park-home-m-village',ng='21/12/2026',a='casamia-pho',alt='Dãy nhà phố và hàng cây tại Casamia Balanca, Hội An',da='casamia-balanca',
  t='Casamia Balanca hợp tác M Village: Park Home theo hướng lưu trú dài ngày',st='Casamia Balanca và M Village: Park Home có gì mới',
  m='Dòng nhà Park Home tại Casamia Balanca Hội An được phát triển cùng M Village. Nội thất ra sao, hợp với ai và bốn câu cần hỏi trước khi mua để cho thuê.',
- k=['M Village tham gia từ nội thất, vật liệu tới định hướng vận hành','Áp dụng cho dòng nhà Park Home tại Casamia Balanca','Thiết kế gọn, nhiều gỗ, hợp khách ở dài ngày','Chưa công bố điều khoản vận hành và chia doanh thu'],
+ k=['M Village tham gia từ nội thất, vật liệu tới định hướng vận hành','Áp dụng cho dòng nhà Park Home tại Casamia Balanca','Thiết kế gọn, nhiều gỗ, hợp khách ở dài ngày','Chương trình 50 căn, chủ nhà nhận 45% doanh thu thuần'],
  b=[('Hai bên hợp tác những gì?',['Theo công bố của chủ đầu tư trong tháng 12/2026, M Village đồng hành cùng dòng nhà Park Home ở bốn phần: nội thất, vật liệu, cách tổ chức không gian và định hướng vận hành.','Ý tưởng chung là một căn nhà gọn gàng, dễ dùng, đủ ấm cúng để khách ở lại nhiều ngày chứ không chỉ ghé qua một đêm.']),
  ('Bên trong Park Home',['Phối cảnh cho thấy tường sáng màu, sàn gỗ và đồ gỗ tông trung tính, điểm bằng tranh cam và xanh rêu. Phòng ngủ có tủ âm tường và đèn đọc sách riêng. Góc đọc sách mở ra sân vườn qua cửa kính lớn.','Cách bày trí này hợp với gia đình đi nghỉ dài ngày, nhóm bạn và người làm việc từ xa.']),
- ('Bốn câu nên hỏi nếu mua để cho thuê',[[('Hợp đồng','Có bắt buộc giao nhà cho đơn vị vận hành không, thời hạn bao lâu?'),('Doanh thu','Chia theo cách nào, chi phí nào chủ nhà phải trả?'),('Quyền ở','Mỗi năm chủ nhà được ở bao nhiêu đêm?'),('Nội thất','Phần trong phối cảnh có nằm trong giá bán không?')],'Đến nay chưa có con số doanh thu hay cam kết lợi nhuận nào được công bố cho Park Home. Bạn nên chờ văn bản rõ ràng rồi hãy tính dòng tiền.']),
+ ('Bốn câu nên hỏi nếu mua để cho thuê',[[('Hợp đồng','Có bắt buộc giao nhà cho đơn vị vận hành không, thời hạn bao lâu?'),('Doanh thu','Chia theo cách nào, chi phí nào chủ nhà phải trả?'),('Quyền ở','Mỗi năm chủ nhà được ở bao nhiêu đêm?'),('Nội thất','Phần trong phối cảnh có nằm trong giá bán không?')],'Chủ đầu tư chưa đưa ra cam kết lợi nhuận cho Park Home. Bạn nên xin các điều khoản trên bằng văn bản trước khi đặt cọc.']),
  ('Vị trí của Casamia Balanca',['Khu nhà nằm ven sông, cạnh rừng dừa Bảy Mẫu, phía đông phố cổ Hội An. Nơi đây yên tĩnh, nhiều cây, đủ gần để ra phố cổ buổi tối và đủ xa để ngủ ngon.'])],
- q=[('M Village làm gì tại Casamia Balanca?','Tham gia thiết kế nội thất, chọn vật liệu, tổ chức không gian và định hướng vận hành cho dòng nhà Park Home.'),('Park Home có cam kết lợi nhuận không?','Thông tin đã công bố chưa nêu cam kết lợi nhuận hay cách chia doanh thu.')],
+ q=[('M Village làm gì tại Casamia Balanca?','Tham gia thiết kế nội thất, chọn vật liệu, tổ chức không gian và định hướng vận hành cho dòng nhà Park Home.'),('Park Home chia doanh thu thế nào?','Theo công bố ngày 8/5/2026, chủ nhà nhận 45% doanh thu thuần trong chương trình 50 căn. Chưa có cam kết lợi nhuận.')],
  n='Thông tin chủ đầu tư công bố tháng 12/2026.'),
 dict(s='penthouse-spana-tower-tang-22',ng='17/12/2026',a='spana-cau',alt='Phối cảnh hai tòa Spana Tower ở cửa ngõ Hòa Xuân, Đà Nẵng',da='spana-tower',
  t='Penthouse Spana Tower: 52 căn trên tầng 22, trần cao khoảng 7 m',st='Penthouse Spana Tower: 52 căn tầng 22, giá tham khảo',
@@ -74,9 +74,17 @@ dict(s='truong-thpt-hoa-xuan-da-nang',ng='14/12/2026',a='cora-tong',alt='Khu đ�
  m='Đà Nẵng duyệt chủ trương xây trường THPT tại phường Hòa Xuân trên khu đất 34.000 m², vốn khoảng 190,74 tỷ đồng. Quy mô, tiến độ và ý nghĩa với gia đình có con.',
  k=['Quyết định chủ trương đầu tư ngày 14/12/2026','Khu đất 34.000 m², tổng mức đầu tư khoảng 190,74 tỷ đồng','30 phòng học, 50 lớp, khoảng 2.250 học sinh','Chưa công bố ngày khởi công'],
  b=[('Trường có quy mô thế nào?',['Trường được xây mới tại phường Hòa Xuân. Khối học chính cao bốn tầng, đi cùng thư viện, hội trường, nhà đa năng, sân bóng và đường chạy.','Với 50 lớp, trường đủ chỗ cho khoảng 2.250 học sinh.']),
- ('Vì sao tin này đáng chú ý?',['Hòa Xuân đông dân lên rất nhanh nhưng còn thiếu trường cấp ba. Nhiều gia đình phải đưa con sang phường khác học. Có trường trong khu, chặng đường từ mầm non tới hết phổ thông mới thật sự liền mạch.','Với người mua nhà để ở, câu hỏi con học trường nào thường quan trọng không kém giá.']),
+ ('Vì sao tin này đáng chú ý?',['Hòa Xuân đông dân lên rất nhanh, trong khi cả phường mới có một trường cấp ba. Thêm một trường nghĩa là thêm chỗ học gần nhà, chặng đường từ mầm non tới hết phổ thông liền mạch hơn.','Với người mua nhà để ở, câu hỏi con học trường nào thường quan trọng không kém giá.']),
  ('Bao giờ trường đón học sinh?',['Chưa có mốc chính thức. Sau chủ trương đầu tư còn các bước lập dự án, thiết kế, chọn nhà thầu rồi mới khởi công, thường mất vài năm.','Nếu con bạn sắp vào lớp 10, hãy tính theo những trường đang hoạt động. Nếu con còn nhỏ, đây là một điểm cộng thật sự cho khu Hòa Xuân.'])],
  q=[('Trường THPT Hòa Xuân có bao nhiêu lớp?','50 lớp với khoảng 2.250 học sinh, theo quyết định ngày 14/12/2026.'),('Trường THPT Hòa Xuân khi nào khởi công?','Quyết định mới là chủ trương đầu tư, chưa nêu ngày khởi công.')],
  n='Quyết định chủ trương đầu tư của UBND TP Đà Nẵng ngày 14/12/2026.'),
 ]
+from tin_them import SAU,MOI
+for x in TIN:
+    n=len(x['b']);ra=[]
+    for i,bk in enumerate(x['b']+[None]):
+        ra+=[(h,d) for j,h,d in SAU.get(x['s'],[]) if min(j,n)==i]
+        if bk: ra.append(bk)
+    x['b']=ra
+TIN+=MOI
 TIN.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True)
