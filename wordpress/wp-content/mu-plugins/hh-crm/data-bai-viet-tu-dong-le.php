@@ -4475,7 +4475,7 @@ function hh_posts_shop_khoi_de_du_an( $posts ) {
 	/* ---------------- 11/12 14:00 – Shop khối đế Cora Tower ---------------- */
 	$posts[] = array(
 		'slug'     => 'shop-khoi-de-cora-tower',
-		'rev'      => 2, // 25/12: link bài Shop khối đế S-Light Tower.
+		'rev'      => 3, // 25/12 tối: số shop theo tài liệu đào tạo CĐT. // 25/12: link bài Shop khối đế S-Light Tower.
 		'title'    => 'Shop khối đế Cora Tower: 5 shop tầng 1 tòa A2, 43,8 – 87,3 m², khoảng 5,17 – 9,12 tỷ',
 		'excerpt'  => 'Shop khối đế Cora Tower tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm Sun NeO City: giỏ hàng 5 shop tầng 1 tòa A2, diện tích, giá tham khảo, chính sách CSƯĐ 06, tiến độ thanh toán và những điều cần hỏi trước khi mua.',
 		'keyword'  => 'shop khối đế Cora Tower',
@@ -4493,6 +4493,15 @@ function hh_posts_shop_khoi_de_du_an( $posts ) {
 <p>Cora Tower gồm hai tòa A1, A2, mỗi tòa 616 căn hộ điển hình (28 căn mỗi tầng), dự kiến bàn giao 30/7/2027. Tầng đế mỗi tòa dành cho shop mặt đường. Vị trí giao lộ hai trục chính của Sun NeO City giúp shop nhận cả hai nguồn khách: cư dân trong hơn 1.200 căn hộ của hai tòa và người đi lại trên trục Nguyễn Phước Lan nối cầu Hòa Xuân với khu Nam Hòa Xuân.</p>
 <p>Sun Property đưa shop khối đế Cora Tower vào đợt mở bán penthouse – shophouse khối đế giới hạn từ tháng 8/2026, cùng với Spana Tower và S-Light Tower, theo <a href="{$dantri}">Dân trí</a>.</p>
 <!--hh-img:img/tin-tuc/gia-cora-tower-sun-neo-city.jpg|Shop khối đế Cora Tower nằm ở tầng đế hai tòa A1, A2 tại trung tâm Sun NeO City (phối cảnh chủ đầu tư)-->
+<p>Theo tài liệu đào tạo shop khối đế – penthouse Nam Đà Nẵng của chủ đầu tư (28/7/2026), shop khối đế Cora Tower có tổng 62 shop, nhiều nhất trong ba dự án Cora, Spana, S-Light:</p>
+<table>
+<thead><tr><th>Tòa</th><th>Mặt đường Nguyễn Phước Lan và 29/3</th><th>Nội khu</th><th>Tổng</th></tr></thead>
+<tbody>
+<tr><td>A1</td><td>19</td><td>13</td><td>32</td></tr>
+<tr><td>A2</td><td>18</td><td>12</td><td>30</td></tr>
+<tr><td>Tổng</td><td>37</td><td>25</td><td>62</td></tr>
+</tbody>
+</table>
 <h2>Giỏ hàng shop khối đế Cora Tower tháng 11/2026</h2>
 <table>
 <thead><tr><th>Diện tích thông thủy</th><th>Giá tham khảo (gồm VAT &amp; phí bảo trì)</th><th>Đơn giá quy đổi</th></tr></thead>
@@ -4536,6 +4545,7 @@ HTML
 			),
 			'faq'       => array(
 				array( 'Shop khối đế Cora Tower giá bao nhiêu?', 'Giỏ hàng 11/2026: khoảng 5,17 – 9,12 tỷ mỗi shop (gồm VAT và phí bảo trì), tương đương khoảng 98 – 134 triệu/m² tùy vị trí.' ),
+				array( 'Cora Tower có bao nhiêu shop khối đế?', 'Theo tài liệu đào tạo của chủ đầu tư, Cora Tower có 62 shop tầng 1: tòa A1 32 shop (19 mặt đường Nguyễn Phước Lan và 29/3, 13 nội khu), tòa A2 30 shop (18 mặt đường, 12 nội khu).' ),
 				array( 'Shop khối đế Cora Tower rộng bao nhiêu?', 'Các shop tầng 1 tòa A2 trong giỏ hàng 11/2026 có diện tích thông thủy 43,8 – 87,3 m².' ),
 				array( 'Đặt cọc shop khối đế Cora Tower bao nhiêu?', 'Theo CSƯĐ 06, đặt cọc 300 triệu đồng mỗi shop; tiến độ 15% rồi mỗi quý 10% đến 70% khi nhận nhà.' ),
 				array( 'Shop khối đế Cora Tower hợp kinh doanh gì?', 'Hợp dịch vụ phục vụ cư dân: cà phê, cửa hàng tiện lợi, nhà thuốc, phòng khám, giặt ủi, salon. Cần hỏi chủ đầu tư danh mục ngành nghề được phép.' ),
@@ -4547,7 +4557,7 @@ HTML
 	/* ---------------- 11/12 20:30 – Shophouse khối đế Spana Tower ---------------- */
 	$posts[] = array(
 		'slug'     => 'shophouse-khoi-de-spana-tower',
-		'rev'      => 2, // 25/12: link bài Shop khối đế S-Light Tower.
+		'rev'      => 3, // 25/12 tối: số shop theo tài liệu đào tạo CĐT. // 25/12: link bài Shop khối đế S-Light Tower.
 		'title'    => 'Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m, diện tích 46 – 148 m² chân cầu Hòa Xuân',
 		'excerpt'  => 'Shophouse khối đế Spana Tower nằm ở tầng 1 hai tòa S1, S2 chân cầu Hòa Xuân: mặt tiền, diện tích điển hình theo bản vẽ chủ đầu tư, tiện ích tầng 2, chính sách và những điều cần hỏi trước khi mua để kinh doanh hay cho thuê.',
 		'keyword'  => 'shophouse khối đế Spana Tower',
@@ -4562,7 +4572,16 @@ HTML
 <p><strong>Shophouse khối đế Spana Tower</strong> là dãy shop tầng 1 của hai tòa S1, S2 cao 22 tầng tại lô A1-3, A1-4 Sun NeO City, ngay chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan. Theo mặt bằng kích thước của chủ đầu tư, căn điển hình rộng khoảng 88 m² với mặt tiền khoảng 6,2 m; căn góc mặt tiền khoảng 7,5 m; diện tích cả dãy từ khoảng 46 m² đến gần 148 m². Thông tin chung của dự án xem tại trang <a href="/du-an/spana-tower/">Spana Tower</a>.</p>
 <!--hh-featured-->
 <h2>Shophouse khối đế Spana Tower có những loại nào?</h2>
-<p>Mỗi tòa S1, S2 bố trí khoảng 24 – 25 shop mặt đường, vỉa hè bao quanh khối đế. Từ bản vẽ kích thước tầng 1 của chủ đầu tư:</p>
+<p>Theo tài liệu đào tạo shop khối đế – penthouse Nam Đà Nẵng của chủ đầu tư (28/7/2026), shophouse khối đế Spana Tower có tổng 50 shop:</p>
+<table>
+<thead><tr><th>Tòa</th><th>Mặt đường Nguyễn Phước Lan</th><th>Nội khu</th><th>Tổng</th></tr></thead>
+<tbody>
+<tr><td>S1</td><td>14</td><td>12</td><td>26</td></tr>
+<tr><td>S2</td><td>12</td><td>12</td><td>24</td></tr>
+<tr><td>Tổng</td><td>26</td><td>24</td><td>50</td></tr>
+</tbody>
+</table>
+<p>Từ bản vẽ kích thước tầng 1 của chủ đầu tư:</p>
 <table>
 <thead><tr><th>Loại shop</th><th>Mặt tiền</th><th>Diện tích</th></tr></thead>
 <tbody>
@@ -4601,7 +4620,7 @@ HTML
 			'seo_title' => 'Shophouse khối đế Spana Tower: mặt tiền 6,2 – 7,5 m',
 			'desc'      => 'Shophouse khối đế Spana Tower chân cầu Hòa Xuân: shop điển hình 88 m², mặt tiền 6,2 m, căn góc 7,5 m, diện tích 46 – 148 m²; vị trí, chính sách, lưu ý.',
 			'points'    => array(
-				'Shophouse khối đế Spana Tower: tầng 1 hai tòa S1, S2, khoảng 24 – 25 shop mỗi tòa',
+				'Shophouse khối đế Spana Tower: 50 shop tầng 1 – tòa S1 26 shop, tòa S2 24 shop (26 mặt đường Nguyễn Phước Lan, 24 nội khu)',
 				'Shop điển hình khoảng 88 m², mặt tiền 6,2 m; căn góc mặt tiền 7,5 m; cả dãy 46 – 148 m²',
 				'Chân cầu Hòa Xuân, mặt tiền Nguyễn Phước Lan; tầng 2 là tiện ích nội khu',
 				'Giá từng shop: liên hệ; bàn giao dự kiến 30/6/2027',
@@ -4609,7 +4628,7 @@ HTML
 			'faq'       => array(
 				array( 'Shophouse khối đế Spana Tower rộng bao nhiêu?', 'Theo bản vẽ chủ đầu tư: shop điển hình khoảng 88 m² (thông thủy 82,8 m²), cả dãy từ khoảng 46 m² đến gần 148 m².' ),
 				array( 'Mặt tiền shophouse khối đế Spana Tower bao nhiêu?', 'Căn điển hình mặt tiền khoảng 6,2 m, căn góc khoảng 7,5 m.' ),
-				array( 'Spana Tower có bao nhiêu shophouse?', 'Mỗi tòa S1, S2 có khoảng 24 – 25 shop mặt đường ở tầng 1.' ),
+				array( 'Spana Tower có bao nhiêu shophouse?', 'Theo tài liệu đào tạo của chủ đầu tư, Spana Tower có 50 shop tầng 1: tòa S1 26 shop (14 mặt đường Nguyễn Phước Lan, 12 nội khu), tòa S2 24 shop (12 mặt đường, 12 nội khu).' ),
 				array( 'Giá shophouse khối đế Spana Tower?', 'Chủ đầu tư chưa công bố công khai; liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng shop.' ),
 			),
 		),
