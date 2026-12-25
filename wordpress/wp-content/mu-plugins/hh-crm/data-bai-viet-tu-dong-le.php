@@ -4381,6 +4381,7 @@ HTML
 	$sl = '/du-an/s-light-tower/';
 	$posts[] = array(
 		'slug'     => 'can-tang-22-s-light-tower',
+		'rev'      => 2, // 25/12: link trang Penthouse S-Light Tower.
 		'title'    => 'Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa',
 		'excerpt'  => 'Căn tầng 22 S-Light Tower là tầng trên cùng hai tòa SL1, SL2: 32 căn thông thủy 57,6 – 95,1 m², bản vẽ ghi rõ ba hướng nhìn sông Hàn, sông Cẩm Lệ và sông Đô Tỏa. Diện tích từng nhóm căn, hướng nhìn, chính sách.',
 		'keyword'  => 'căn tầng 22 S-Light Tower',
@@ -4422,6 +4423,7 @@ HTML
 <li><strong>Hợp:</strong> người muốn tầm nhìn sông rộng nhất dự án, diện tích từ 57,6 m² trở lên; người mua để ở lâu dài hoặc giữ tài sản.</li>
 <li><strong>Cần hỏi thêm:</strong> loại phòng ngủ từng căn (bản vẽ chưa ghi), chênh giá so với tầng thấp, chống nóng – chống thấm tầng mái, phí quản lý.</li>
 </ul>
+<p>Số căn, diện tích, hướng nhìn và mặt bằng từng tòa SL1, SL2 tổng hợp tại trang <a href="/du-an/penthouse-s-light-tower/">penthouse S-Light Tower</a>.</p>
 <p>So sánh với tầng đỉnh Spana và Cora, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a>. Nhận mặt bằng tầng 22 và vị trí từng căn: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: bộ layout tầng 22 S-Light Tower của chủ đầu tư (11/2026); chính sách bán hàng 01/SL; ảnh flycam tiến độ 11/2026. Thông số chính thức theo hợp đồng mua bán.</p>
 HTML

@@ -53,7 +53,7 @@ add_filter( 'hh_news_posts', 'hh_posts_penthouse_spana_cora_s_light' );
 function hh_posts_penthouse_spana_cora_s_light( $posts ) {
 	$posts[] = array(
 		'slug'          => 'penthouse-spana-cora-s-light-sun-neo-city',
-		'rev'           => '2512-cora',
+		'rev'           => '2512-sl',
 		'title'         => 'Penthouse Spana, Cora, S-Light: tầng đỉnh giới hạn của Sun Group tại Hòa Xuân',
 		'excerpt'       => 'Sun Property giới thiệu dòng penthouse tầng trên cùng của ba dự án Spana Tower (tầng 22), Cora Tower (tầng 25) và S-Light Tower (tầng 22) tại Sun NeO City, Đà Nẵng – số căn ít, tầm nhìn sông thoáng nhất, có gợi ý thiết kế duplex tầng lửng.',
 		'keyword'       => 'penthouse Sun NeO City',
@@ -93,6 +93,7 @@ function hh_posts_penthouse_spana_cora_s_light( $posts ) {
 <p>Theo chính sách bán hàng tháng 11/2026, penthouse Cora Tower đặt cọc 300 triệu; penthouse S-Light Tower áp dụng CSBH 01/SL (từ 17/8/2026), cũng đặt cọc 300 triệu. Cả ba dự án đều có phương án vay tối đa 70% với hỗ trợ lãi suất 24 tháng và Sun Early Key – thanh toán đủ 70% là nhận nhà sử dụng. Mức chiết khấu thanh toán sớm khác nhau theo từng dự án và thay đổi theo tháng.</p>
 <p>Chi tiết từng dự án: <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách Spana Tower</a>, <a href="/chinh-sach-ban-hang-cora-tower-thang-11-2026/">chính sách Cora Tower</a>, <a href="/chinh-sach-ban-hang-s-light-tower-thang-11-2026/">chính sách S-Light Tower</a> tháng 11/2026. Báo <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm">Dân trí</a> đã đưa tin Sun Property ra mắt dòng penthouse, shophouse khối đế giới hạn từ tháng 8/2026.</p>
 
+<p>Riêng S-Light Tower có 32 căn penthouse tầng 22 nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa – xem mặt bằng hai tòa tại <a href="/du-an/penthouse-s-light-tower/">penthouse S-Light Tower</a>.</p>
 <p>Riêng Cora Tower có 48 căn penthouse tầng 25 – xem số căn, diện tích và tầng lửng gợi ý tại <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a>.</p>
 <p>Riêng Spana Tower có 52 căn penthouse (tòa S1 27 căn, tòa S2 25 căn) – xem chi tiết tại <a href="/penthouse-spana-tower/">penthouse Spana Tower</a> và layout duplex từng mẫu căn ở trang <a href="/du-an/penthouse-spana-tower/">penthouse duplex Spana Tower</a>.</p>
 <h2>Câu hỏi nên hỏi khi chọn penthouse Sun NeO City</h2>

@@ -6,7 +6,7 @@
  * (nhận nhà dự kiến 30/06/2028, vay 70% hỗ trợ lãi 24 tháng).
  * Không ghi mã căn: mô tả theo nhóm diện tích, hướng. Bản vẽ không ghi số phòng ngủ, không có mặt bằng tầng lửng →
  * không tự thêm. Chưa có giá penthouse → "Liên hệ".
- * NHÁP: chưa require trong plugin – chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 25/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
