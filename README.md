@@ -9,3 +9,5 @@ Nhánh này chỉ chứa web TATI Collection, tách khỏi `main`.
 - `site/thu-vien/`: MapLibre GL 4.7.1 (BSD-3), dùng cho bản đồ.
 - Hotline 0901 654 999, Zalo 0904 567 009.
 - Không đưa mật khẩu, API key vào kho này: kho đang công khai.
+
+- Tin tức: sửa `nguon/tin.py` (mỗi bài một trang `/tin-tuc/<slug>/`), chạy `tao.py` sẽ tự tạo trang, sitemap, robots, llms.txt.
