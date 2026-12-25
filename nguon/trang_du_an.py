@@ -1,3 +1,4 @@
+import re
 # Tao trang /du-an/<slug>/ tu bai_du_an.py. Goi tu tao.py
 import json,os,html
 from PIL import Image
@@ -11,6 +12,21 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
         n=len(a);R={1:[12],2:[6]*2,3:[4]*3,4:[6]*4 if l=='cs' else [3]*4,5:[4]*3+[6]*2 if l!='cs' else [6]*2+[4]*3,6:[4]*6,7:[4]*3+[3]*4,8:[3]*8}.get(n,[4]*n)
         return f'<dl class="ts {l}">'+''.join(f'<div class="c{s}"><dt>{x}</dt><dd>{y}</dd></div>' for s,(x,y) in zip(R,a))+'</dl>'
     ATQ={'casamia-balanca':('ca/phong-khach','Phòng khách nhìn ra sông'),'sun-solar':('da/so-ngay','Tòa tháp ban ngày'),'sun-galaxy':('da/ga-tower','Tòa tháp nhìn từ phía nam'),'s-light-tower':('da/sl-td2','Khu đất nhìn từ trên cao'),'sun-saphia':'da/sa-hb1'}
+    def mui(t,a):
+        # lich thanh toan thanh hang mui ten; data-n = so ngay ke tu ngay ky, data-th = so thang
+        o=[];tong=0
+        for x,y in a:
+            m=re.match(r'^(\d+)%(?: x (\d+))?$',x);sl=int(m[2] or 1) if m else 1
+            if m: tong+=int(m[1])*sl
+            elif (z:=re.match(r'^Đủ (\d+)%$',x)): tong=int(z[1])
+            y0=y.replace('1.330','1330');n='';thuan=0
+            if (z:=re.match(r'^Từ ngày (\d+) đến ngày (\d+)$',y0)): A,B=int(z[1]),int(z[2]);n=','.join(str(round(A+(B-A)*i/(sl-1))) for i in range(sl));thuan=1
+            elif (z:=re.match(r'^Ngày(?: thứ)? (\d+(?:, \d+)*)(.*)$',y0)): n=z[1].replace(' ','');thuan=not z[2]
+            th='0' if y.startswith('Khi ký') else ','.join(str(3*i) for i in range(1,sl+1)) if y.startswith('Mỗi ba tháng') else ''
+            moc=re.search('nhận nhà|Nhận nhà|bàn giao',y)
+            o.append(f'<li class="{"moc" if moc else ""}"'+(f' data-n="{n}"' if n else '')+(f' data-th="{th}"' if th else '')+(' data-t="1"' if thuan else '')+f'><b>{x}</b><span>{y}</span>'+(f'<small>Cộng dồn {tong}%</small>' if tong else '')+'</li>')
+        assert tong==100,(t,tong)
+        return f'<div><h3>{t}</h3><ol class="mt" style="--c:{len(a)}">'+''.join(o)+'</ol></div>'
     us=[]
     F='Ảnh nền là flycam thật quanh khu đất. Bạn xoay đủ 360 độ, đổi tầng ở cột bên phải rồi bấm vào từng căn để xem loại căn và diện tích.'
     BA={'fours-tower':('3d/fours','fours/?embed=1&t=12','Mặt bằng 3D trên flycam 360',F),'sun-saphia':('3d/saphia','saphia/?embed=1','Mặt bằng 3D trên flycam 360',F),'cora-tower':('3d/cora','mb3d/?p=cora&t=25','Mặt bằng 3D trên flycam 360',F),'s-light-tower':('3d/slight','mb3d/?p=slight','Mặt bằng 3D trên flycam 360',F),'spana-tower':('3d/spana','mb3d/?p=spana','Mặt bằng 3D trên flycam 360',F),
@@ -59,8 +75,8 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
         if b.get('cs'):
             h=f'<section class="kh" id="chinh-sach"><h2>Chính sách và lịch thanh toán</h2>{luoi(b['cs'],'cs')}<p class="nt">{b["cs_n"]}</p>'
             if b.get('lich'):
-                L=b['lich'];cot=lambda t,a:f'<div><h3>{t}</h3><ol>'+''.join(f'<li><b>{x}</b><span>{y}</span></li>' for x,y in a)+'</ol></div>'
-                h+=('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p>'
+                L=b['lich'];cot=mui;co_ngay=any(' data-' in cot('',y) for x in L for y in x[1:] if y)
+                h+=('<label class="nky">Ngày ký dự kiến của bạn<input type="date" id="nky"></label>' if co_ngay else '')+('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p>'
             H.append(h+'</section>')
         H.append(f'<section class="kh nhat" id="phap-ly"><h2>Pháp lý và tiến độ</h2><div class="doc">{ps(b["pl"])}{ps(b["td"])}</div></section>')
         H.append(f'<section class="kh" id="ly-do"><h2>Năm lý do nên chọn {p["n"]}</h2><ol class="ldo">'+''.join(f'<li><h3>{x}</h3><p>{y}</p></li>' for x,y in b['ld'])+'</ol>'+(f'<div class="cn"><h3>Điều cần cân nhắc</h3><ul>'+''.join(f'<li>{x}</li>' for x in b['can'])+'</ul></div>' if b.get('can') else '')+'</section>')

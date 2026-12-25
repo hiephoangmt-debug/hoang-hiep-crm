@@ -44,3 +44,7 @@ window.chonLo=m=>{const i=Z.findIndex(z=>z[1]==m);if(i>=0){chon(i,1);(innerWidth
 $('tang').onclick=e=>{const b=e.target.closest('button');if(!b)return;ch=+b.dataset.i;const t=TG[ch];document.querySelectorAll('#tang button').forEach(x=>x.setAttribute('aria-pressed',x==b));W=t.w;H=t.h;const m=$('mbi');m.setAttribute('width',W);m.setAttribute('height',H);m.setAttribute('href',t.i);$('tt').textContent=t.t;$('tn').textContent=t.n;het()};
 $('dkt').innerHTML=FORM('Nhận giá căn này');gan($('dkt'),()=>{const c=$('can').value.trim();return (c?c+', ':'')+TG[ch].t+' tại '+TDA})}
 }
+
+if($('nky')){const EN=document.documentElement.lang=='en',k=$('nky'),d2=x=>String(x).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+d2(d.getMonth()+1)+'-'+d2(d.getDate()),ra=d=>EN?d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):d2(d.getDate())+'/'+d2(d.getMonth()+1)+'/'+d.getFullYear();k.value=iso(new Date());
+const tinh=()=>{const g=(k.value||iso(new Date())).split('-').map(Number);document.querySelectorAll('.mt li').forEach(l=>{const n=l.dataset.n,th=l.dataset.th;if(!n&&!th)return;let u=l.querySelector('.ngs');if(!u){u=document.createElement('p');u.className='ngs';l.querySelector('span').after(u);if(l.dataset.t)l.querySelector('span').hidden=true}
+u.innerHTML=(n||th).split(',').map(x=>{const d=n?new Date(g[0],g[1]-1,g[2]+ +x):new Date(g[0],g[1]-1+ +x,g[2]);return `<i>${n?`<em>${EN?'Day':'Ngày'} ${(+x).toLocaleString(EN?'en-US':'vi-VN')}</em>`:''}${ra(d)}</i>`}).join('')})};k.onchange=k.oninput=tinh;tinh()}

@@ -111,7 +111,7 @@ BAI['symphony-5']=dict(
  gia_t='Giá tham khảo tháng 12/2026',gia_n='Chưa trừ chiết khấu. Giá thay đổi theo tầng, hướng nhìn và chính sách từng đợt.',
  cs=[('Đặt cọc','100 triệu đồng'),('Không vay','Giảm 5%'),('Vay ngân hàng','Tới 70%, hỗ trợ lãi suất 30 tháng, chậm nhất 31/03/2029')],
  cs_n='Theo chính sách bán hàng tháng 12/2026.',
- lich=[('Không vay',[('15%','Ngày thứ 10'),('10% x 5','Ngày 130, 250, 370, 490, 610'),('5%','Ngày 730, đủ 70%'),('5% x 5','Từ ngày 850 đến ngày 1.330'),('5%','Khi bàn giao, dự kiến 30/06/2030')])],lich_n='Ngày tính từ ngày ký thỏa thuận. Tiền đặt cọc được trừ vào đợt đầu.',
+ lich=[('Không vay',[('15%','Ngày thứ 10'),('10% x 5','Ngày 130, 250, 370, 490, 610'),('5%','Ngày 730, đủ 70%'),('5% x 5','Từ ngày 850 đến ngày 1.330'),('5%','Khi bàn giao, dự kiến 30/06/2030')])],lich_n='Ngày tính từ ngày ký thỏa thuận. Tiền đặt cọc được trừ vào đợt đầu. Nếu có đợt rơi sau ngày bàn giao, bạn hỏi lại lịch chính thức.',
  pl=['Thời hạn sở hữu 50 năm. Bạn nên yêu cầu xem văn bản đủ điều kiện bán và thư bảo lãnh ngân hàng trước khi ký.'],td=['Tháng 12/2026, công trường đang làm móng và tầng hầm. Người trả đủ 70% dự kiến nhận căn để dùng từ 30/06/2028. Bàn giao chính thức dự kiến 30/06/2030.'],
  ld=[('Mặt tiền sông Hàn','Bước xuống nhà là đường ven sông và công viên.'),('Ở giữa thành phố','Qua cầu là trung tâm hành chính, sau lưng là biển.'),('Trả chậm, trả dài','Lịch không vay trải dài hơn ba năm rưỡi.'),('Nhiều căn nhỏ','Studio chiếm hơn một nửa, dễ chọn theo ngân sách.'),('Tiện ích trên cao','Sàn yoga ở tầng 27 nhìn về biển.')],
  can=['Thời hạn sở hữu 50 năm.','Bàn giao chính thức dự kiến giữa năm 2030, thời gian chờ dài.','Nhận nhà thô, cần tính thêm chi phí hoàn thiện.'],
