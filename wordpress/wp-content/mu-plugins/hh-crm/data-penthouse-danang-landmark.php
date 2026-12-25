@@ -5,7 +5,7 @@
  * căn hộ Duplex 01 – 03 tầng 38 – 39 tháp Dragon: diện tích thông thủy từng tầng và tổng), mặt bằng tầng 31 đã vẽ lại
  * trên web, dữ liệu dự án Danang Landmark (pháp lý 03/03/2026, bàn giao dự kiến 2027, quy định thanh toán).
  * Giá penthouse, duplex chưa có → "Liên hệ" (không tự thêm giá).
- * NHÁP: chưa require trong plugin – chờ anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 25/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;

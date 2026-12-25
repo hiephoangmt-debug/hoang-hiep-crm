@@ -3918,6 +3918,7 @@ HTML
 	$dt = '/du-an/da-nang-downtown/';
 	$posts[] = array(
 		'slug'     => 'penthouse-thap-aurora-da-nang-downtown',
+		'rev'      => 2, // 25/12: link trang Penthouse Danang Landmark.
 		'title'    => 'Penthouse tháp Aurora Đà Nẵng Downtown: 2 căn tầng 68 – 69 trên tòa tháp 408 m cao nhất miền Trung',
 		'excerpt'  => 'Penthouse tháp Aurora Đà Nẵng Downtown theo tài liệu giới thiệu chỉ có 2 căn, mỗi tầng 68 và 69 một căn, trên tòa tháp 69 tầng cao 408 m của Sun Group ven sông Hàn. Phân tầng tòa tháp, tiến độ dự án và những gì chưa được công bố.',
 		'keyword'  => 'penthouse tháp Aurora Đà Nẵng Downtown',
@@ -3961,6 +3962,7 @@ HTML
 <p>Chủ đầu tư chưa công bố bảng giá chính thức cho căn hộ cũng như penthouse tháp Aurora Đà Nẵng Downtown. Mức thị trường đang lưu hành cho các phân khu khoảng 60 – 100 triệu/m², chỉ để tham khảo, không áp dụng cho penthouse. Giá penthouse tháp Aurora Đà Nẵng Downtown: chưa công bố.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Penthouse trên tòa cao nhất miền Trung chắc chắn là sản phẩm "một không hai", nhưng hiện mới ở mức tài liệu giới thiệu. Ai quan tâm có thể để lại thông tin để Hiệp báo khi chủ đầu tư mở bán tòa tháp; trong lúc chờ, anh chị có thể xem penthouse các dự án đã có bản vẽ ở bài <a href="{$tong}">penthouse Đà Nẵng: dự án và giá</a> hoặc <a href="{$neo}">penthouse Spana, Cora, S-Light</a> của Sun Group tại Hòa Xuân.</p>
+<p>Penthouse đã có bản vẽ chủ đầu tư ngay bên sông Hàn, gần cầu Rồng: <a href="/du-an/penthouse-danang-landmark/">penthouse Danang Landmark</a> – 2 căn tầng 31 và 3 duplex tầng 38 – 39.</p>
 <p>Đăng ký nhận thông tin: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: tài liệu giới thiệu phân tầng tháp Aurora (tham khảo, chưa phải công bố chính thức); CafeF; dữ liệu dự án Đà Nẵng Downtown.</p>
 HTML

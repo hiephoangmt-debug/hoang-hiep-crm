@@ -762,7 +762,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'danang-landmark-can-ho-canh-cau-rong',
-		'rev'      => '2312-lk2', // 23/12/2026: link về bài mới. // 23/12/2026: gỡ link về bài chưa đăng.
+		'rev'      => '2512-ph', // 25/12/2026: link trang Penthouse Danang Landmark.
 		'title'    => 'Danang Landmark: căn hộ cạnh cầu Rồng, giá và pháp lý 2026',
 		'excerpt'  => 'Danang Landmark là tháp đôi Dragon – Phoenix với 454 căn cạnh công viên APEC, cầu Rồng; đủ điều kiện kinh doanh từ 3/2026, giá khoảng 94 – 130 triệu/m².',
 		'keyword'  => 'Danang Landmark cạnh cầu Rồng',
@@ -799,6 +799,7 @@ HTML
 <tr><td>Căn hộ kết hợp kinh doanh</td><td>8 căn, tổng khoảng 751,58 m² sàn</td><td>Liên hệ</td></tr>
 </tbody>
 </table>
+<p>Diện tích, số phòng ngủ và layout từng căn penthouse tầng 31, duplex tầng 38 – 39 tổng hợp tại trang <a href="/du-an/penthouse-danang-landmark/">penthouse Danang Landmark</a>.</p>
 <p>Mặt bằng giá được các nguồn ghi khoảng 94 – 130 triệu/m², có trang phân phối nêu khoảng 110 triệu/m², tùy tầng và hướng view. Giá chính thức theo bảng giá chủ đầu tư từng đợt.</p>
 
 <h2>Pháp lý Danang Landmark cạnh cầu Rồng</h2>
