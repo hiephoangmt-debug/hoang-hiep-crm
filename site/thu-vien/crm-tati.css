@@ -151,3 +151,9 @@ html main>section :is(.warn,.tip){border:0!important;border-left:3px solid var(-
 @media(max-width:700px){html main>section .figs{grid-template-columns:1fr 1fr!important;gap:14px 10px!important}html main>section .figs>figure{grid-column:span 1!important}html main>section .figs>figure:first-child,html main>section .figs>figure:last-child:nth-child(even){grid-column:1/-1!important}html main>section table:not(:has(tr>:nth-child(3))) tbody{grid-template-columns:1fr 1fr;gap:0 16px}html main>section ul.k{grid-template-columns:1fr}}
 html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-weight:500!important}
 @media(max-width:700px){html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-size:14.5px!important}html main>section table:not(:has(tr>:nth-child(3))) td:first-child{font-size:13px!important}}
+/* du an da co catalogue: anh va thong diep len truoc, bang so chinh sach xuong duoi */
+html #tong-quan.on:has(iframe[src*="/du-an/fours/"]){display:flex!important;flex-direction:column}
+html #tong-quan:has(iframe[src*="/du-an/fours/"]) #psBox{order:5}
+html #tong-quan:has(iframe[src*="/du-an/fours/"]) details.tq-stat{order:6}
+html #tong-quan:has(iframe[src*="/du-an/fours/"]) .ps-ph{display:none!important}
+html #tong-quan:has(iframe[src*="/du-an/fours/"]) .da-p{border:0!important;padding-inline:0!important}
