@@ -72,7 +72,7 @@ def chay(G,W,P):
         e=''.join(ra);e=TS.sub(r'\1/\2',e)
         e=re.sub(r'(<label[^>]*>)Location(?=\s*<)',r'\1Position',e)
         e=re.sub(r'<b>(\d+) ('+'|'.join(TH[1:])+r') (\d{4})</b>',lambda m:f'<b>{m[1]} {m[2][:3]} {m[3]}</b>',e)
-        e=e.replace('<html lang="vi">','<html lang="en">').replace('content="vi_VN"','content="en_US"').replace('&hl=vi','&hl=en').replace("'name:vi'","'name:en'").replace(f'<link rel="canonical" href="{u}">',f'<link rel="canonical" href="{W}en/{duong}">').replace(f'property="og:url" content="{u}"',f'property="og:url" content="{W}en/{duong}"')
+        e=e.replace('<html lang="vi">','<html lang="en" translate="no" class="notranslate">').replace('<meta charset="utf-8">','<meta charset="utf-8"><meta name="google" content="notranslate">',1).replace('content="vi_VN"','content="en_US"').replace('&hl=vi','&hl=en').replace("'name:vi'","'name:en'").replace(f'<link rel="canonical" href="{u}">',f'<link rel="canonical" href="{W}en/{duong}">').replace(f'property="og:url" content="{u}"',f'property="og:url" content="{W}en/{duong}"')
         e=re.sub(r'(data-u="/xem-3d/[^"]*)"',lambda m:m[1]+'&l=en"',e)
         e=e.replace('<meta name="robots"',alt+'<meta name="robots"',1) if '<meta name="robots"' in e else e.replace('</title>','</title>'+alt,1)
         e=e.replace('</header>',nut('/'+duong,'VI','vi','Bản tiếng Việt')+'</header>',1)
