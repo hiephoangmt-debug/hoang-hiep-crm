@@ -69,3 +69,6 @@ html .rail a:hover{color:var(--td)!important}
 html .rail a.on{color:var(--td)!important;box-shadow:inset 3px 0 #f37125!important;background:#f2f9f8!important}
 @media(min-width:900px){html .rail::before{content:"";flex:none;display:block;height:24px;margin:8px 8px 18px;background:url(https://tati-collection.com/img/logo-ngang.svg) left center/contain no-repeat}}
 @media(max-width:899px){html .rail{border-right:0!important;border-bottom:1px solid var(--tl)!important}html .rail a.on{box-shadow:inset 0 -2px #f37125!important}html .ai-fab{font-size:14px!important;padding:10px 15px!important}}
+html .rail *{color:var(--ts)!important}html .rail a.on,html .rail a.on *{color:var(--td)!important}html .rail a :is(.badge,.n,b,i,em)[class]{color:#fff!important}
+html .ps *{border-radius:0!important}
+html main a:is(:link,:visited):not(.gold):not(.pri){color:var(--td)}
