@@ -3,7 +3,7 @@ import re,json,os,html,glob
 VI=re.compile('[à-ỹÀ-ỸđĐăĂơƠưƯ]')
 TH=['','January','February','March','April','May','June','July','August','September','October','November','December']
 def chay(G,W,P):
-    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));from van_hoa import EN as VE;T={**VE,**T};J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
+    T=json.load(open(G+'/nguon/en.json',encoding='utf8'));from van_hoa import EN as VE;import muc_trang;T={**VE,**T};J=json.load(open(G+'/nguon/en_js.json',encoding='utf8'));N='|'.join(re.escape(p['n']) for p in P.values());thieu=set()
     J=sorted(J.items(),key=lambda x:-len(x[0]))
     so=lambda s:s.translate(str.maketrans('.,',',.'))
     def ngay(s):
@@ -46,7 +46,7 @@ def chay(G,W,P):
         if isinstance(o,dict): return {a:di(b,a) for a,b in o.items()}
         return o
     TS=re.compile(r'''(["'(`])(?:\.\./)*(img/|font/|thu-vien/|xem-3d/|ho-so/|tro-ly/|favicon\.svg|apple-touch-icon\.png)''')
-    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['tin-tuc/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/tin-tuc/*/index.html'))+['van-hoa/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/van-hoa/*/index.html'))
+    F=['index.html']+[f'du-an/{k}/index.html' for k in P if os.path.exists(f'{G}/site/du-an/{k}/index.html')]+['gioi-thieu/index.html','bo-suu-tap/index.html','ban-do/index.html','tuyen-dung/index.html','lien-he/index.html','tin-tuc/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/tin-tuc/*/index.html'))+['van-hoa/index.html']+sorted(x[len(G)+6:] for x in glob.glob(G+'/site/van-hoa/*/index.html'))
     for f in F:
         t=open(f'{G}/site/{f}',encoding='utf8').read();duong=f[:-10];u=W+duong
         t=re.sub(r'<link rel="alternate" hreflang[^>]*>|<a class="nn"[^>]*>[^<]*</a>','',t)
@@ -75,7 +75,7 @@ def chay(G,W,P):
         e=re.sub(r'(<label[^>]*>)Location(?=\s*<)',r'\1Position',e)
         e=re.sub(r'<b>(\d+) ('+'|'.join(TH[1:])+r') (\d{4})</b>',lambda m:f'<b>{m[1]} {m[2][:3]} {m[3]}</b>',e)
         e=e.replace('<html lang="vi">','<html lang="en" translate="no" class="notranslate">').replace('<meta charset="utf-8">','<meta charset="utf-8"><meta name="google" content="notranslate">',1).replace('content="vi_VN"','content="en_US"').replace('&hl=vi','&hl=en').replace("'name:vi'","'name:en'").replace(f'<link rel="canonical" href="{u}">',f'<link rel="canonical" href="{W}en/{duong}">').replace(f'property="og:url" content="{u}"',f'property="og:url" content="{W}en/{duong}"')
-        e=re.sub(r'(data-u="/xem-3d/[^"]*)"',lambda m:m[1]+'&l=en"',e)
+        e=e.replace('<base href="/">','<base href="/en/">');e=re.sub(r'(/img/cs-[a-z-]+)\.jpg',r'\1-en.jpg',e);e=re.sub(r'(data-u="/xem-3d/[^"]*)"',lambda m:m[1]+'&l=en"',e)
         e=e.replace('<meta name="robots"',alt+'<meta name="robots"',1) if '<meta name="robots"' in e else e.replace('</title>','</title>'+alt,1)
         e=e.replace('</header>',nut('/'+duong,'VI','vi','Bản tiếng Việt')+'</header>',1)
         d=f'{G}/site/en/{duong}';os.makedirs(d,exist_ok=True);open(d+'index.html','w',encoding='utf8').write(e)

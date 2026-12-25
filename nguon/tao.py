@@ -76,11 +76,13 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 <button id="cb" type="button" aria-expanded="false" aria-controls="cp" aria-label="Mở chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg><span>Chat</span></button>
 <section id="cp" aria-label="Trợ lý TATI" hidden><header><b>Trợ lý TATI</b><button type="button" id="cx" aria-label="Đóng">×</button></header><div id="cl" aria-live="polite"></div><div id="cg"></div><form id="cf"><input id="ci" autocomplete="off" placeholder="Hỏi về dự án, vị trí, giá..." aria-label="Câu hỏi"><button>Gửi</button></form><small class="luu">Nội dung chat được lưu để đội tư vấn liên hệ lại khi bạn để số điện thoại.</small></section>
 <script>
-const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))};
+const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))},TV="";
 {js}
 </script>
-<script src="thu-vien/luot.js" defer></script></body>
+<script>const CHAT={{da:"",ten:"",muc:TV||"trang-chu"}}</script><script src="/thu-vien/tro-ly.js?v=1" defer></script><script src="thu-vien/luot.js" defer></script></body>
 </html>'''
+DGG={'gioi-thieu':'gioi-thieu/','bo-suu-tap':'bo-suu-tap/','ban-do':'ban-do/','su-kien':'tin-tuc/','tuyen-dung':'tuyen-dung/','van-hoa':'van-hoa/','lien-he':'lien-he/','trang-chu':'./'}
+body=re.sub(r'href="#([a-z-]+)"',lambda m:f'href="{DGG[m[1]]}"' if m[1] in DGG else m[0],body)
 open(F,'w',encoding='utf8').write(head+css+mmcss+'</style>\n</head>\n<body>\n'+mm+'\n'+body)
 
 # ---- trang tin tuc rieng, sitemap, robots, llms.txt ----
@@ -112,17 +114,16 @@ for x in TIN:
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
 KC=body[body.index('<button id="cb"'):body.index('<script>',body.index('<button id="cb"'))]
-chatjs=open(G+'/nguon/chat.js',encoding='utf8').read()
-def kchat(da): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}"}};\n{chatjs}</script>'
-def trang(tt,mo,u,anh,ld,noi_,sau='../../',da=''):
+def kchat(da,muc=''): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}",muc:"{muc}"}}</script><script src="/thu-vien/tro-ly.js?v=1" defer></script>'
+def trang(tt,mo,u,anh,ld,noi_,sau='../../',da='',muc='bai-tin'):
     f=fonts if sau=='../../' else fonts.replace('../../','../');c=css2 if sau=='../../' else css2.replace('../../','../')
     ft=body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/',f'src="{sau}img/')
     return f'''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(tt)} | TATI Collection</title><meta name="description" content="{E(mo)}"><link rel="canonical" href="{u}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="{sau}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{sau}apple-touch-icon.png"><meta name="theme-color" content="#2CA095"><meta property="og:type" content="article"><meta property="og:site_name" content="TATI Collection"><meta property="og:url" content="{u}"><meta property="og:title" content="{E(tt)}"><meta property="og:description" content="{E(mo)}"><meta property="og:image" content="{W}img/{anh}.jpg"><meta property="og:locale" content="vi_VN"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{f}{c}</style></head><body class="tt1">
-<header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}#lien-he">Liên hệ</a></div></header>
+<header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}lien-he/">Liên hệ</a></div></header>
 {noi_}
-{ft}{kchat(da)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
+{ft}{kchat('',muc)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
 for x in TIN:
     d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
 for i,x in enumerate(VH):
@@ -138,17 +139,33 @@ for i,x in enumerate(VH):
 {''.join(f'<section><h2>{a}</h2>'+''.join(map(doan,b))+'</section>' for a,b in x['b'])}
 <section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if k==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for k,(a,b) in enumerate(x['q']))}</div></section>
 <p class="nt">Đăng bởi TATI Collection ngày 25/12/2026. Các chi tiết đời thường trong bài được viết lại từ nhịp sống chung của đội ngũ, không nói về riêng một ai.</p>
-<div class="row"><button class="btn f" type="button" id="cse">Chia sẻ câu chuyện này</button><a class="btn" href="../../#tuyen-dung">Xem vị trí đang tuyển</a></div><p class="ngay" id="csb" role="status" hidden>Đã chép đường dẫn, bạn dán vào nơi muốn gửi</p><script>document.getElementById("cse").onclick=async()=>{{const u=location.origin+location.pathname;try{{if(navigator.share){{await navigator.share({{title:document.querySelector("h1").textContent,url:u}});return}}await navigator.clipboard.writeText(u);document.getElementById("csb").hidden=false}}catch(e){{}}}}</script></main>
+<div class="row"><button class="btn f" type="button" id="cse">Chia sẻ câu chuyện này</button><a class="btn" href="../../tuyen-dung/">Xem vị trí đang tuyển</a></div><p class="ngay" id="csb" role="status" hidden>Đã chép đường dẫn, bạn dán vào nơi muốn gửi</p><script>document.getElementById("cse").onclick=async()=>{{const u=location.origin+location.pathname;try{{if(navigator.share){{await navigator.share({{title:document.querySelector("h1").textContent,url:u}});return}}await navigator.clipboard.writeText(u);document.getElementById("csb").hidden=false}}catch(e){{}}}}</script></main>
 <section class="band kha"><h2>Câu chuyện khác</h2><div class="tin">{''.join(the_vh(y) for y in kh).replace('src="img/','src="../../img/').replace('href="van-hoa/','href="../')}</div></section>'''
-    d=f'{G}/site/van-hoa/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['t'],x['m'],u,x['a'],ld,h).replace('<a href="../../tin-tuc/">Tin tức</a>','<a href="../../van-hoa/">Văn hóa</a>',1))
+    d=f'{G}/site/van-hoa/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['t'],x['m'],u,x['a'],ld,h,muc='bai-vh').replace('<a href="../../tin-tuc/">Tin tức</a>','<a href="../../van-hoa/">Văn hóa</a>',1))
 vs=body[body.index('<section class="muc" id="van-hoa"'):];vs=vs[vs.index('>')+1:vs.index('</section>')].replace('src="img/','src="../img/').replace('href="van-hoa/','href="').replace('<h2><span','<h1><span').replace('con người</h2>','con người</h1>')
-open(G+'/site/van-hoa/index.html','w',encoding='utf8').write(trang('Văn hóa Tatiland: câu chuyện con người và công việc','Những câu chuyện về cách đội ngũ Tatiland học, ra quân, ăn mừng và chăm nhau tại Đà Nẵng.',W+'van-hoa/','vh3-dong-doi',{'@context':'https://schema.org','@type':'CollectionPage','name':'Văn hóa và con người','url':W+'van-hoa/','hasPart':[{'@type':'Article','headline':x['t'],'url':x['u']} for x in VH]},'<main class="muc" id="van-hoa">'+vs+'</main>','../').replace('<a href="../tin-tuc/">Tin tức</a>','<a href="../#tuyen-dung">Tuyển dụng</a>',1))
+open(G+'/site/van-hoa/index.html','w',encoding='utf8').write(trang('Văn hóa Tatiland: câu chuyện con người và công việc','Những câu chuyện về cách đội ngũ Tatiland học, ra quân, ăn mừng và chăm nhau tại Đà Nẵng.',W+'van-hoa/','vh3-dong-doi',{'@context':'https://schema.org','@type':'CollectionPage','name':'Văn hóa và con người','url':W+'van-hoa/','hasPart':[{'@type':'Article','headline':x['t'],'url':x['u']} for x in VH]},'<main class="muc" id="van-hoa">'+vs+'</main>','../').replace('<a href="../tin-tuc/">Tin tức</a>','<a href="../tuyen-dung/">Tuyển dụng</a>',1))
 ds=(bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')+f'<div class="band"><div class="gth"><p class="ld2">Tin nào cũng ghi rõ nguồn, ngày và điều gì còn chờ xác nhận.</p><p>Chúng tôi chọn những tin có ích cho người đang tìm nhà: dự án mới, hạ tầng sắp làm, trường học, du lịch và chính sách. Mỗi bài viết gọn, có con số để bạn tự đánh giá.</p></div><div class="tin">{tn}</div></div>').replace('src="img/','src="../img/').replace('href="tin-tuc/','href="').replace('<h2>Tin','<h1>Tin').replace('kiện</h2>','kiện</h1>')
 open(G+'/site/tin-tuc/index.html','w',encoding='utf8').write(trang('Tin tức bất động sản Đà Nẵng, Hội An','Tin dự án, hạ tầng, du lịch và kinh nghiệm mua nhà tại Đà Nẵng, Hội An do TATI Collection tổng hợp, ghi rõ nguồn và ngày.',W+'tin-tuc/','pho-song',{'@context':'https://schema.org','@type':'CollectionPage','name':'Tin tức TATI Collection','url':W+'tin-tuc/','hasPart':[{'@type':'NewsArticle','headline':x['t'],'url':x['u']} for x in TIN]},'<main class="muc">'+ds+'</main>','../'))
+# ---- moi muc mot trang rieng, co anh va loi gioi thieu rieng khi chia se ----
+from muc_trang import MT
+MTU=[]
+for id_,duong,tt,mt in MT:
+    h=open(F,encoding='utf8').read();u=W+duong+'/';MTU.append(duong+'/index.html')
+    t0=re.search(r'<title>(.*?)</title>',h)[1];m0=re.search(r'name="description" content="(.*?)"',h)[1]
+    h=h.replace('<meta charset="utf-8">','<meta charset="utf-8"><base href="/">',1).replace(t0,E(tt)+' | TATI Collection').replace(m0,E(mt)).replace(f'<link rel="canonical" href="{W}">',f'<link rel="canonical" href="{u}">').replace(f'property="og:url" content="{W}"',f'property="og:url" content="{u}"').replace(f'property="og:image" content="{W}img/chia-se-2.jpg"',f'property="og:image" content="{W}img/cs-{duong}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"')
+    h=h.replace(mm,'',1).replace('TV="";',f'TV="{id_}";',1)
+    i=h.index('<main id="home">');j=h.index('</main>',i);h=h[:i]+'<main id="home" hidden>'+h[j:]
+    for k in ('gioi-thieu','bo-suu-tap','su-kien','van-hoa','ban-do','tuyen-dung'):
+        a=re.search(rf'<section[^>]*id="{k}"[^>]*>',h)
+        if k==id_: h=h[:a.start()]+a[0].replace(' hidden','')+h[a.end():]
+        elif k in('gioi-thieu','bo-suu-tap','su-kien','van-hoa'): h=h[:a.start()]+a[0]+h[h.index('</section>',a.end()):] if k!='gioi-thieu' else h
+    a=h.index(f'id="{id_}"');h=h[:a]+h[a:].replace('<h2>','<h1>',1).replace('</h2>','</h1>',1)
+    if id_!='lien-he': h=h.replace('<section class="ct" id="lien-he">','<section class="ct" id="lien-he" hidden>',1)
+    os.makedirs(f'{G}/site/{duong}',exist_ok=True);open(f'{G}/site/{duong}/index.html','w',encoding='utf8').write(h)
 from bai_du_an import BAI
 import trang_du_an
 usd=trang_du_an.tao(G,W,ZL,P,TIN,BAI,fonts,css2,body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/','src="../../img/'),DANG,kchat)
-us=[W]+usd+[W+'tin-tuc/']+[x['u'] for x in TIN]+[W+'van-hoa/']+[x['u'] for x in VH]
+us=[W]+[W+d+'/' for _,d,_,_ in MT if d not in('tin-tuc','van-hoa')]+usd+[W+'tin-tuc/']+[x['u'] for x in TIN]+[W+'van-hoa/']+[x['u'] for x in VH]
 import dich;us+=dich.chay(G,W,P)
 open(G+'/site/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc><lastmod>{DANG}</lastmod></url>' for u in us)+'</urlset>\n')
 open(G+'/site/robots.txt','w').write('User-agent: *\nAllow: /\n\n'+''.join(f'User-agent: {b}\nAllow: /\n\n' for b in('Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','PerplexityBot','ClaudeBot'))+f'Sitemap: {W}sitemap.xml\n')
