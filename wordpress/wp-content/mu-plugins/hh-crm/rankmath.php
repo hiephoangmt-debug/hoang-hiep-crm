@@ -118,6 +118,10 @@ function hh_rm_project_overrides() {
 			'kw'    => 'penthouse Cora Tower,Cora Tower tầng 25,duplex Cora Tower',
 			'title' => 'Penthouse Cora Tower: 48 căn tầng 25, layout tầng lửng',
 		),
+		'penthouse-s-light-tower' => array(
+			'kw'    => 'penthouse S-Light Tower,S-Light Tower tầng 22,penthouse view sông Hàn',
+			'title' => 'Penthouse S-Light Tower: 32 căn tầng 22 view 3 sông',
+		),
 		's-light-tower' => array(
 			'kw'    => 'S-Light Tower Đà Nẵng,S-Light Tower,S Light Tower Đà Nẵng,giá S-Light Tower',
 			'title' => 'S-Light Tower Đà Nẵng: Bảng giá, chính sách %s',
