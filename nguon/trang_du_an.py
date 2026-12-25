@@ -1,5 +1,6 @@
 # Tao trang /du-an/<slug>/ tu bai_du_an.py. Goi tu tao.py
 import json,os,html
+from PIL import Image
 E=lambda x:html.escape(str(x),quote=True)
 def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     js=open(G+'/nguon/trang-du-an.js',encoding='utf8').read();cs=open(G+'/nguon/trang-du-an.css',encoding='utf8').read()
@@ -9,7 +10,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     us=[]
     for k,b in BAI.items():
         p=P[k];u=f'{W}du-an/{k}/';us.append(u);lat,lng=p['c'].split(',')
-        muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích'),('mat-bang','Mặt bằng')]+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
+        muc=[('tong-quan','Tổng quan'),('vi-tri','Vị trí'),('tien-ich','Tiện ích')]+([('mat-bang','Mặt bằng')] if b.get('mb') else [])+([('gia','Giá')] if b.get('gia') else [])+([('chinh-sach','Thanh toán')] if b.get('cs') else [])+[('hoi-dap','Hỏi đáp')]
         ld=[{'@context':'https://schema.org','@type':'Article','headline':b['tt'],'description':b['mo'],'image':[f'{W}img/{b["anh"]}.jpg'],'datePublished':DANG,'dateModified':DANG,'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png'}},
           'about':{'@type':'Residence','name':p['n'],'description':b['tq'][0],'url':u,'image':f'{W}img/{b["anh"]}.jpg','address':{'@type':'PostalAddress','streetAddress':p['l'],'addressLocality':'Đà Nẵng','addressCountry':'VN'},'geo':{'@type':'GeoCoordinates','latitude':float(lat),'longitude':float(lng)},'amenityFeature':[{'@type':'LocationFeatureSpecification','name':x,'value':True} for x,_ in b['noi']]}},
          {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':p['n'],'item':u}]},
@@ -28,13 +29,21 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
 <div class="lb"><div class="lc"><label>Dãy<select id="sday"></select></label><label>Lô<select id="slo"></select></label></div><div id="lt" aria-live="polite"><p>Chưa chọn lô nào. Bấm vào sơ đồ hoặc chọn dãy và lô ở trên.</p></div></div></div>
 <p class="nt">Sơ đồ và diện tích theo tài liệu chủ đầu tư, mang tính tham khảo. Trang này không thể hiện lô nào còn hay đã bán, bạn hỏi trực tiếp để biết.</p></section>''')
             kb=f'const LO={lo};'
+        elif b.get('mb'):
+            T=[dict(t=t,i=f'../../img/{i}.webp',w=Image.open(f'{G}/site/img/{i}.webp').size[0],h=Image.open(f'{G}/site/img/{i}.webp').size[1],n=n) for t,i,n in b['mb']]
+            H.append(f'''<section class="kh nhat" id="mat-bang"><h2>Chọn căn trên mặt bằng</h2><p class="dan">Chọn tầng, phóng to để đọc số căn và diện tích ghi trên bản vẽ.</p>
+<div class="loc" id="tang" role="group" aria-label="Chọn tầng">{"".join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x["t"]}</button>' for i,x in enumerate(T))}</div>
+<div class="sd"><div class="sdk trang"><svg id="sd" viewBox="0 0 {T[0]["w"]} {T[0]["h"]}" role="img" aria-label="Mặt bằng {E(p["n"])}"><image id="mbi" href="{T[0]["i"]}" width="{T[0]["w"]}" height="{T[0]["h"]}"/></svg><div class="zz"><button type="button" id="zc" aria-label="Phóng to">+</button><button type="button" id="zt" aria-label="Thu nhỏ">−</button><button type="button" id="zv" aria-label="Xem cả tầng">⤢</button></div></div>
+<div class="lb"><div id="lt"><div class="ma nho" id="tt">{T[0]["t"]}</div><p class="lo1" id="tn">{T[0]["n"]}</p><label class="scan">Căn bạn quan tâm<input id="can" maxlength="30" placeholder="Ví dụ: căn 12" autocomplete="off"></label><a class="btn f" href="tel:0901654999">Gọi hỏi căn này</a><button class="btn" type="button" id="hz">Hỏi qua Zalo</button><p class="bao" id="bao"></p></div></div></div>
+<p class="nt">Bản vẽ của chủ đầu tư, thông số mang tính tương đối. Trang này không thể hiện căn nào còn hay đã bán.</p></section>''')
+            kb=f'const TG={json.dumps(T,ensure_ascii=False)};'
         H.append('<section class="kh" id="loai-nha"><h2>'+('Các dòng nhà' if b.get('mb')=='casamia' else 'Các loại căn')+'</h2><div class="ln">'+''.join(f'<article><h3>{x}</h3><p class="sl">{y}</p><p class="dt">{z}</p><p>{t}</p></article>' for x,y,z,t in b['loai'])+'</div></section>')
         if b.get('gia'): H.append(f'<section class="kh nhat" id="gia"><h2>Giá {p["n"]} tham khảo</h2><p class="dan">{b["gia_t"]}</p>{dl(b["gia"])}<p class="nt">{b["gia_n"]}</p><div class="row"><a class="btn f" href="tel:0901654999">Gọi hỏi giá hôm nay</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a></div></section>')
         if b.get('cs'):
             h=f'<section class="kh" id="chinh-sach"><h2>Chính sách và lịch thanh toán</h2>{dl(b["cs"])}<p class="nt">{b["cs_n"]}</p>'
             if b.get('lich'):
                 L=b['lich'];cot=lambda t,a:f'<div><h3>{t}</h3><ol>'+''.join(f'<li><b>{x}</b><span>{y}</span></li>' for x,y in a)+'</ol></div>'
-                h+='<div class="loc" id="lich">'+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay",x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p>'
+                h+=('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p>'
             H.append(h+'</section>')
         H.append(f'<section class="kh nhat" id="phap-ly"><h2>Pháp lý và tiến độ</h2><div class="doc">{ps(b["pl"])}{ps(b["td"])}</div></section>')
         H.append(f'<section class="kh" id="ly-do"><h2>Năm lý do nên chọn {p["n"]}</h2><ol class="ldo">'+''.join(f'<li><h3>{x}</h3><p>{y}</p></li>' for x,y in b['ld'])+'</ol>'+(f'<div class="cn"><h3>Điều cần cân nhắc</h3><ul>'+''.join(f'<li>{x}</li>' for x in b['can'])+'</ul></div>' if b.get('can') else '')+'</section>')
