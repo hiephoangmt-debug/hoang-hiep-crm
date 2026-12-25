@@ -604,10 +604,15 @@
 | 24/12/2026 | Casamia | 19:30 Hỏi đáp 08: Forestside hay Waterside (thẻ + 3 ảnh) (483473132) | /du-an/casamia-balanca-hoi-an/ |
 | 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Casamia hỏi đáp 08 (483473237) | /du-an/casamia-balanca-hoi-an/ |
 | 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Casamia hỏi đáp 08 – BỘ 3 ẢNH (483473322) | – |
-| CHỜ | Sun | 25/12 | (bài web 25/12 11:30) Nhà phố The Rio Sun Ponte – xét cho 25/12 19:00 | nha-pho-the-rio-sun-ponte |
+| ĐÃ DÙNG 25/12 19:00 | Sun | 25/12 | (bài web 25/12 11:30) Nhà phố The Rio Sun Ponte – xét cho 25/12 19:00 | nha-pho-the-rio-sun-ponte |
 | 24/12/2026 | Hoàng Hiệp | 11:00 video (đăng lại – bản 23/12 17:00 lỗi thumbnail, anh Hiệp báo chưa lên) | Metro 103 km Đà Nẵng – Chu Lai (483491312), link ở cuối bình luận; video thay khung 11:00 | /duong-sat-do-thi-da-nang-chu-lai-103km-24-ga/ |
 | 24/12/2026 | Web hiephoangmt | 14:00 | Bài web cảng Liên Chiểu 45.268 tỷ (4 bản đồ từ video) | /cang-lien-chieu-45268-ty-tau-18000-teu/ |
 | 24/12/2026 | Hoàng Hiệp | 17:00 video (anh gửi, thay khung 17:00) | Cảng Liên Chiểu – hook: Đà Nẵng đã có cảng Tiên Sa, sao còn xây cảng Liên Chiểu 45.268 tỷ? (483754889), không link | /cang-lien-chieu-45268-ty-tau-18000-teu/ |
 | 24/12/2026 | TikTok (@hiephoangmt, brand Sun) | 17:05 | Video cảng Liên Chiểu (483755074) | – |
 | 24/12/2026 | Threads (@hiephoangmt, brand Sun) | 17:10 | Video cảng Liên Chiểu (483768287) | /cang-lien-chieu-45268-ty-tau-18000-teu/ |
 | 24/12/2026 | YouTube Shorts (brand Sun) | 17:15 | Video cảng Liên Chiểu (483769148) | /cang-lien-chieu-45268-ty-tau-18000-teu/ |
+| 25/12/2026 | YouTube (@hiephoangmt, brand Sun) | 07:10 | Đăng lại Shorts đường 138 m ĐN – Chu Lai (bản 23/12 lỗi quota YouTube) – 484958370 https://www.youtube.com/shorts/b8nEiuDwfXc | /duong-138m-da-nang-chu-lai-6-lan-khoi-cong-2027/ |
+| 25/12/2026 | Sun | 09:00 | FourS Tower tiến độ 12/2026 – album 4 ảnh flycam thực tế (485013290) + Threads 09:05 (485013480), TikTok 09:15 bộ 3 ảnh (485013547) | /du-an/fours-tower/ |
+| 25/12/2026 | Casamia | 09:30 | Hỏi đáp 09 The Boutique – thẻ + 3 ảnh (485013696) + Threads 09:35 (485019255), TikTok 09:45 (485013747) | /du-an/casamia-balanca-hoi-an/ |
+| 25/12/2026 | Sun | 19:00 | (bài web 25/12 11:30) Nhà phố The Rio Sun Ponte – thẻ sun-the-rio-ponte-2512-x (485020148) + Threads 19:05 (485020269), TikTok 19:15 (485020359) | /nha-pho-the-rio-sun-ponte/ |
+| 25/12/2026 | Casamia | 19:30 | Hỏi đáp 10 Tiện ích đã có / dự kiến – thẻ + 3 ảnh (485019783) + Threads 19:35 (485020064), TikTok 19:45 (485020105) | /du-an/casamia-balanca-hoi-an/ |
