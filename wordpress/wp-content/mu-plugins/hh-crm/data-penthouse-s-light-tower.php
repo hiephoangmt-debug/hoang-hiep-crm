@@ -6,7 +6,7 @@
  * (nhận nhà dự kiến 30/06/2028, vay 70% hỗ trợ lãi 24 tháng).
  * Không ghi mã căn: mô tả theo nhóm diện tích, hướng. Bản vẽ không ghi số phòng ngủ, không có mặt bằng tầng lửng →
  * không tự thêm. Chưa có giá penthouse → "Liên hệ".
- * Anh Hiệp duyệt "đăng" 25/12/2026.
+ * Anh Hiệp duyệt "đăng" 25/12/2026. Chiều 25/12: thêm 2 mặt bằng gợi ý duplex từ bộ layout penthouse CĐT gửi đại lý (chờ duyệt).
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -24,6 +24,9 @@ function hh_dataset_penthouse_s_light_tower( $projects ) {
 		$i( 'penthouse-s-light-tower-tang-22-toa-sl1', 'Mặt bằng tầng 22 penthouse tòa SL1 S-Light Tower, phía sông Cẩm Lệ (bản vẽ chủ đầu tư)', 'mặt bằng', 'Tầng 22 – tòa SL1' ),
 		$i( 'penthouse-s-light-tower-tang-22-toa-sl2', 'Mặt bằng tầng 22 penthouse tòa SL2 S-Light Tower, phía sông Đô Tỏa (bản vẽ chủ đầu tư)', 'mặt bằng', 'Tầng 22 – tòa SL2' ),
 	);
+	$img_old = $img;
+	$img[]   = $i( 'penthouse-s-light-tower-duplex-tang-duoi', 'Gợi ý duplex penthouse S-Light Tower – tầng dưới (tầng 1 duplex): phòng khách, bếp, cầu thang lên tầng lửng (bản vẽ chủ đầu tư)', 'mặt bằng', 'Gợi ý duplex – tầng dưới' );
+	$img[]   = $i( 'penthouse-s-light-tower-duplex-tang-lung', 'Gợi ý duplex penthouse S-Light Tower – tầng lửng (tầng 2 duplex): bố trí phòng ngủ (bản vẽ chủ đầu tư)', 'mặt bằng', 'Gợi ý duplex – tầng lửng' );
 
 	$content = <<<'HTML'
 <p><strong>Penthouse S-Light Tower</strong> là 32 căn trên tầng 22 – tầng cao nhất của hai tòa SL1 và SL2 thuộc <a href="/du-an/s-light-tower/">S-Light Tower</a>, dự án căn hộ Sun Group tại ngã tư Nguyễn Đình Thi – đường 29/3, khu đô thị <a href="/du-an/sun-neo-city/">Sun NeO City</a> (Hòa Xuân, Đà Nẵng). Đây là dự án duy nhất ở Sun NeO City mà bản vẽ tầng đỉnh ghi rõ ba hướng nhìn sông: sông Hàn, sông Cẩm Lệ và sông Đô Tỏa.</p>
@@ -87,6 +90,24 @@ function hh_dataset_penthouse_s_light_tower( $projects ) {
 <p>Nguồn: mặt bằng tầng 22 S-Light Tower của chủ đầu tư; chính sách bán hàng 01/SL. Thông số trong bản vẽ chỉ mang tính tương đối, thông số chính thức theo hợp đồng mua bán.</p>
 HTML;
 
+	// 25/12/2026 chiều: bộ layout chủ đầu tư có thêm 2 mặt bằng gợi ý duplex tầng 22 (anh Hiệp gửi).
+	$content_old = $content;
+	$dup         = <<<'HTML'
+<h2>Gợi ý duplex penthouse S-Light Tower</h2>
+<p>Bộ layout penthouse chủ đầu tư gửi đại lý có thêm 2 mặt bằng gợi ý duplex cho tầng 22: cả 32 căn của hai tòa SL1, SL2 đều có phương án làm thêm tầng lửng. Theo bản vẽ, tầng dưới (tầng 1 duplex) bố trí phòng khách, bếp, bàn ăn và cầu thang trong căn; tầng lửng (tầng 2 duplex) bố trí các phòng ngủ.</p>
+<p>Tài liệu đào tạo penthouse – shop khối đế Nam Đà Nẵng của chủ đầu tư (28/7/2026) chia 32 căn penthouse S-Light thành 3 loại: loại 2 (16 căn), loại 3 (14 căn) và loại 4 (2 căn). Số căn mỗi loại trùng với 3 nhóm diện tích trên mặt bằng: 57,6 – 59 m² (16 căn), 69,3 – 85,4 m² (14 căn) và 95,1 m² (2 căn).</p>
+<p>Bản vẽ gợi ý duplex chỉ ghi diện tích thông thủy tầng 22 (57,6 – 95,1 m²), chưa ghi diện tích tầng lửng của từng căn. Anh chị cần diện tích tầng lửng và chi phí làm thêm, Hiệp gửi kèm khi gửi layout căn.</p>
+HTML;
+	$content = str_replace( "\n<h2>Chính sách và thanh toán penthouse S-Light Tower</h2>", "\n" . $dup . "\n<h2>Chính sách và thanh toán penthouse S-Light Tower</h2>", $content );
+	$content = str_replace( '<td>Ba hướng sông Hàn – Cẩm Lệ – Đô Tỏa</td></tr>', '<td>Ba hướng sông Hàn – Cẩm Lệ – Đô Tỏa, có gợi ý duplex</td></tr>', $content );
+
+	$fix_meta = array(
+		'hh_p_type'        => 'Penthouse tầng 22 view ba sông',
+		'hh_p_highlights'  => "32 căn trên tầng 22 – tầng cao nhất hai tòa SL1, SL2\nBản vẽ ghi ba hướng nhìn: sông Hàn, sông Cẩm Lệ, sông Đô Tỏa\nKhông có studio, căn từ 57,6 m² đến 95,1 m²\nXem pháo hoa DIFF trên sông Hàn",
+		'hh_p_faq'         => "Penthouse S-Light Tower có bao nhiêu căn? | 32 căn trên tầng 22: mỗi tòa SL1, SL2 16 căn, diện tích hai tòa giống nhau.\nPenthouse S-Light Tower rộng bao nhiêu? | Thông thủy 57,6 – 95,1 m², gồm các nhóm 57,6; 59,0; 69,3; 76,0; 85,4 và 95,1 m².\nPenthouse S-Light Tower nhìn ra đâu? | Mặt bằng chủ đầu tư ghi ba hướng: sông Hàn phía Nguyễn Đình Thi, sông Cẩm Lệ phía tòa SL1, sông Đô Tỏa phía tòa SL2.\nĐặt cọc penthouse S-Light Tower bao nhiêu? | 300 triệu theo chính sách bán hàng 01/SL; vay tối đa 70%, hỗ trợ lãi 24 tháng.\nKhi nào nhận nhà penthouse S-Light Tower? | Dự kiến 30/06/2028, khi thanh toán đủ 70%.",
+		'hh_p_image_links' => implode( "\n", $img_old ),
+	);
+
 	$projects[] = array(
 		'slug'    => 'penthouse-s-light-tower',
 		'title'   => 'Penthouse S-Light Tower – 32 căn tầng 22 tòa SL1, SL2',
@@ -98,7 +119,7 @@ HTML;
 		'meta'    => array(
 			'hh_p_status'       => 'dang-mo-ban',
 			'hh_p_developer'    => 'Tập đoàn Sun Group (Sun Property phát triển)',
-			'hh_p_type'         => 'Penthouse tầng 22 view ba sông',
+			'hh_p_type'         => 'Penthouse tầng 22 view ba sông, có gợi ý duplex',
 			'hh_p_address'      => 'Tầng 22 tòa SL1, SL2 S-Light Tower, ngã tư Nguyễn Đình Thi – đường 29/3, Sun NeO City, Hòa Xuân, Đà Nẵng',
 			'hh_p_map_coords'   => '16.024741, 108.234726', // tọa độ S-Light Tower (Google Maps, 23/12/2026)
 			'hh_p_blocks'       => 'Tầng 22 của 2 tòa SL1 (16 căn) và SL2 (16 căn)',
@@ -110,14 +131,18 @@ HTML;
 			'hh_p_loan'         => 'Vay tối đa 70%, hỗ trợ lãi suất 24 tháng',
 			'hh_p_policy'       => "Đặt cọc penthouse 300 triệu (CSBH 01/SL)\nVay tối đa 70%, hỗ trợ lãi 24 tháng\nThanh toán đủ 70% là nhận nhà",
 			'hh_p_unit_types'   => "Căn 57,6 – 59 m² (2PN theo bảng loại căn dự án) | 57,6 – 59,0 m² | 2 | Liên hệ\nCăn 69,3 m² | 69,3 m² | – | Liên hệ\nCăn 76 m² (3PN góc theo bảng loại căn dự án) | 76,0 m² | 3 | Liên hệ\nCăn 85,4 m² | 85,4 m² | – | Liên hệ\nCăn lớn nhất | 95,1 m² | – | Liên hệ",
-			'hh_p_highlights'   => "32 căn trên tầng 22 – tầng cao nhất hai tòa SL1, SL2\nBản vẽ ghi ba hướng nhìn: sông Hàn, sông Cẩm Lệ, sông Đô Tỏa\nKhông có studio, căn từ 57,6 m² đến 95,1 m²\nXem pháo hoa DIFF trên sông Hàn",
+			'hh_p_highlights'   => "32 căn trên tầng 22 – tầng cao nhất hai tòa SL1, SL2\nBản vẽ ghi ba hướng nhìn: sông Hàn, sông Cẩm Lệ, sông Đô Tỏa\nKhông có studio, căn từ 57,6 m² đến 95,1 m²\nXem pháo hoa DIFF trên sông Hàn\nCó mặt bằng gợi ý duplex: làm thêm tầng lửng cho phòng ngủ",
+			'hh_p_duplex_desc'  => 'Cả 32 căn penthouse tầng 22 (tòa SL1, SL2) có mặt bằng gợi ý duplex của chủ đầu tư: tầng dưới phòng khách, bếp; làm thêm tầng lửng bố trí phòng ngủ. Liên hệ để nhận layout và diện tích tầng lửng từng căn.',
 			'hh_p_image_links'  => implode( "\n", $img ),
-			'hh_p_faq'          => "Penthouse S-Light Tower có bao nhiêu căn? | 32 căn trên tầng 22: mỗi tòa SL1, SL2 16 căn, diện tích hai tòa giống nhau.\nPenthouse S-Light Tower rộng bao nhiêu? | Thông thủy 57,6 – 95,1 m², gồm các nhóm 57,6; 59,0; 69,3; 76,0; 85,4 và 95,1 m².\nPenthouse S-Light Tower nhìn ra đâu? | Mặt bằng chủ đầu tư ghi ba hướng: sông Hàn phía Nguyễn Đình Thi, sông Cẩm Lệ phía tòa SL1, sông Đô Tỏa phía tòa SL2.\nĐặt cọc penthouse S-Light Tower bao nhiêu? | 300 triệu theo chính sách bán hàng 01/SL; vay tối đa 70%, hỗ trợ lãi 24 tháng.\nKhi nào nhận nhà penthouse S-Light Tower? | Dự kiến 30/06/2028, khi thanh toán đủ 70%.",
+			'hh_p_faq'          => "Penthouse S-Light Tower có bao nhiêu căn? | 32 căn trên tầng 22: mỗi tòa SL1, SL2 16 căn, diện tích hai tòa giống nhau.\nPenthouse S-Light Tower rộng bao nhiêu? | Thông thủy 57,6 – 95,1 m², gồm các nhóm 57,6; 59,0; 69,3; 76,0; 85,4 và 95,1 m².\nPenthouse S-Light Tower nhìn ra đâu? | Mặt bằng chủ đầu tư ghi ba hướng: sông Hàn phía Nguyễn Đình Thi, sông Cẩm Lệ phía tòa SL1, sông Đô Tỏa phía tòa SL2.\nĐặt cọc penthouse S-Light Tower bao nhiêu? | 300 triệu theo chính sách bán hàng 01/SL; vay tối đa 70%, hỗ trợ lãi 24 tháng.\nKhi nào nhận nhà penthouse S-Light Tower? | Dự kiến 30/06/2028, khi thanh toán đủ 70%.\nPenthouse S-Light Tower có làm duplex được không? | Có. Chủ đầu tư có 2 mặt bằng gợi ý duplex tầng 22: tầng dưới là phòng khách, bếp; tầng lửng bố trí phòng ngủ. Diện tích tầng lửng từng căn liên hệ Hoàng Hiệp.",
 			'rank_math_title'         => 'Penthouse S-Light Tower: 32 căn tầng 22 view 3 sông',
 			'rank_math_description'   => 'Penthouse S-Light Tower tại Sun NeO City, Hòa Xuân Đà Nẵng: 32 căn tầng 22 tòa SL1, SL2, 57,6 – 95,1 m², nhìn sông Hàn, Cẩm Lệ, Đô Tỏa. Xem mặt bằng, cọc.',
 			'rank_math_focus_keyword' => 'penthouse S-Light Tower,S-Light Tower tầng 22,penthouse view sông Hàn',
 		),
-		'content' => $content,
+		'fix_meta' => $fix_meta,
+		'content'  => $content,
+		// Bản trước (chưa có gợi ý duplex) – web lưu "&" thành "&amp;" nên khai cả hai dạng.
+		'fix_content' => array( $content_old, preg_replace( '/&(?![a-z#0-9]+;)/', '&amp;', $content_old ) ),
 		'sources' => array( 'https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn' ),
 	);
 	return $projects;
