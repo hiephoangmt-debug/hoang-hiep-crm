@@ -1,0 +1,226 @@
+{
+ "spana-tower": {
+  "sh": [
+   "Mặt tiền phố dưới chân hai tòa tháp cửa ngõ Hòa Xuân, có vỉa hè rộng và vườn cây đi bộ. Hợp mở quán cà phê, siêu thị nhỏ, văn phòng giao dịch, dịch vụ cho cư dân.",
+   [
+    [
+     "Số lượng",
+     "50 căn, tầng 1"
+    ],
+    [
+     "Diện tích thông thủy",
+     "40,8 đến 138,6 m²"
+    ],
+    [
+     "Bề ngang phổ biến",
+     "6,2 đến 7,5 m"
+    ],
+    [
+     "Hướng ra",
+     "26 căn mặt đường, 24 căn nội khu"
+    ]
+   ],
+   [
+    [
+     "sh-sp-s1",
+     "Tầng 1, tòa S1"
+    ],
+    [
+     "sh-sp-s2",
+     "Tầng 1, tòa S2"
+    ]
+   ],
+   [
+    [
+     "mau-sp-pho-1",
+     "Vườn đi bộ trước dãy shophouse"
+    ],
+    [
+     "mau-sp-pho-2",
+     "Lối dạo giữa hai tòa tháp"
+    ],
+    [
+     "mau-sp-pho-3",
+     "Mặt tiền shophouse ven đường"
+    ]
+   ]
+  ],
+  "ph": [
+   "Tầng cao nhất của hai tòa, trần cao khoảng 7 m, làm được tầng lửng. Hình bên dưới có cả mặt bằng gốc và gợi ý chia hai tầng của chủ đầu tư.",
+   [
+    [
+     "Số lượng",
+     "52 căn, tầng 22"
+    ],
+    [
+     "Diện tích",
+     "33,7 đến 96,5 m²"
+    ],
+    [
+     "Trần",
+     "Cao khoảng 7 m"
+    ],
+    [
+     "Tòa S1 và S2",
+     "27 căn và 25 căn"
+    ]
+   ],
+   [
+    [
+     "ph-sp-s1",
+     "Tầng 22, tòa S1"
+    ],
+    [
+     "ph-sp-s2",
+     "Tầng 22, tòa S2"
+    ],
+    [
+     "ph-sp-s1d",
+     "Gợi ý duplex, tòa S1"
+    ],
+    [
+     "ph-sp-s2d",
+     "Gợi ý duplex, tòa S2"
+    ]
+   ]
+  ]
+ },
+ "cora-tower": {
+  "sh": [
+   "Dãy cửa hàng quay ra vòng xoay 29 Tháng 3 và đường Nguyễn Phước Lan, xe đi từ hướng nào cũng nhìn thấy bảng hiệu.",
+   [
+    [
+     "Số lượng",
+     "62 căn, tầng 1"
+    ],
+    [
+     "Diện tích thông thủy",
+     "38,3 đến 126,6 m²"
+    ],
+    [
+     "Bề ngang phổ biến",
+     "6,2 m"
+    ],
+    [
+     "Hướng ra",
+     "37 căn mặt đường, 25 căn nội khu"
+    ]
+   ],
+   [
+    [
+     "sh-co-a1",
+     "Tầng 1, tòa A1"
+    ],
+    [
+     "sh-co-a2",
+     "Tầng 1, tòa A2"
+    ]
+   ],
+   []
+  ],
+  "ph": [
+   "Mỗi tòa có 24 căn trên tầng cao nhất, làm được tầng lửng. Mặt bằng tầng lửng là gợi ý của chủ đầu tư, người mua tự hoàn thiện theo quy định của tòa nhà.",
+   [
+    [
+     "Số lượng",
+     "48 căn, tầng 25"
+    ],
+    [
+     "Diện tích",
+     "51,9 đến 88,6 m²"
+    ],
+    [
+     "Kiểu nhà",
+     "Làm được tầng lửng"
+    ],
+    [
+     "Tòa A1 và A2",
+     "24 căn mỗi tòa"
+    ]
+   ],
+   [
+    [
+     "ph-co-a1",
+     "Tầng 25, tòa A1"
+    ],
+    [
+     "ph-co-a1l",
+     "Gợi ý tầng lửng, tòa A1"
+    ],
+    [
+     "ph-co-a2",
+     "Tầng 25, tòa A2"
+    ],
+    [
+     "ph-co-a2l",
+     "Gợi ý tầng lửng, tòa A2"
+    ]
+   ]
+  ]
+ },
+ "s-light-tower": {
+  "sh": [
+   "Shophouse bọc quanh chân hai tòa, quay ra đường Nguyễn Đình Thi và 29 Tháng 3, ngay ngã ba sông có gió và tầm nhìn thoáng.",
+   [
+    [
+     "Số lượng",
+     "38 căn, tầng 1"
+    ],
+    [
+     "Diện tích thông thủy",
+     "42,1 đến 107,9 m²"
+    ],
+    [
+     "Tòa SL1 và SL2",
+     "19 căn mỗi tòa"
+    ],
+    [
+     "Hướng ra",
+     "27 căn mặt đường, 11 căn nội khu"
+    ]
+   ],
+   [
+    [
+     "sh-sl-1",
+     "Tầng 1, tòa SL1"
+    ],
+    [
+     "sh-sl-2",
+     "Tầng 1, tòa SL2"
+    ]
+   ],
+   []
+  ],
+  "ph": [
+   "Tầng 22 của hai tòa tháp đôi, trần cao, nhìn ra sông Cẩm Lệ, sông Đô Tỏa và sông Hàn. Mỗi tòa chỉ có 16 căn.",
+   [
+    [
+     "Số lượng",
+     "32 căn, tầng 22"
+    ],
+    [
+     "Diện tích",
+     "57,6 đến 95,1 m²"
+    ],
+    [
+     "Kiểu nhà",
+     "Làm được tầng lửng"
+    ],
+    [
+     "Tòa SL1 và SL2",
+     "16 căn mỗi tòa"
+    ]
+   ],
+   [
+    [
+     "ph-sl-1",
+     "Tầng 22, tòa SL1"
+    ],
+    [
+     "ph-sl-2",
+     "Tầng 22, tòa SL2"
+    ]
+   ]
+  ]
+ }
+}

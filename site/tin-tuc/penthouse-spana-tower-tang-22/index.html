@@ -159,22 +159,27 @@ footer,#mn,.gk,.vmo,.gd,.dv,#van-hoa .tdb,.bia,.so,.ts.kc,#cp header,#tb li:nth-
 :root{--b:clamp(54px,7.4vw,124px);--bd:clamp(48px,6.4vw,108px)}
 @keyframes sx{to{background-position-x:calc(50% - var(--w)),50%}}@keyframes sy{0%,100%{background-position-y:0,0}50%{background-position-y:calc(var(--b)*.13),0}}
 @keyframes dx{0%,100%{background-position-x:0,0}50%{background-position-x:calc(var(--bd)*-.13),0}}@keyframes dy{to{background-position-y:var(--w),0}}
-@keyframes van{to{background-position:calc(50% + 1400px) 1000px}}
 footer,.dv,#van-hoa .tdb,.gk,.so{position:relative}
 footer:before,.gk:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - var(--b)*.44);height:var(--b);--w:calc(var(--b)*8.571);background:url(../../img/bo-song.webp) 50% 0/auto 100% repeat-x,url(../../img/bo-cat.webp) 50% 0/auto 100% repeat-x;pointer-events:none;z-index:1;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}
 footer{padding-top:calc(var(--b)*.44 + 26px)}.gk{padding-top:calc(var(--b)*.44 + 40px)}
 body.tt1 footer,body:has(.muc:not([hidden])) footer{margin-top:calc(var(--b)*.56 + 34px)}body:has(#gioi-thieu:not([hidden])) footer{margin-top:0;padding-top:34px}body:has(#gioi-thieu:not([hidden])) footer:before{display:none}
 @media(min-width:761px){.dv:before,#van-hoa .tdb:before{content:"";position:absolute;top:0;bottom:0;left:calc(41.667% - var(--bd)*.46);width:var(--bd);--w:calc(var(--bd)*8.571);background:url(../../img/bo-song-doc.webp) 0 0/100% auto repeat-y,url(../../img/bo-cat-doc.webp) 0 0/100% auto repeat-y;pointer-events:none;z-index:2;animation:dy 70s linear infinite,dx 7s ease-in-out infinite}
 .so:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - var(--b)*.36);height:calc(var(--b)*.8);--w:calc(var(--b)*6.857);background:url(../../img/bo-song.webp) 50% 0/auto 100% repeat-x,url(../../img/bo-cat.webp) 50% 0/auto 100% repeat-x;pointer-events:none;z-index:1;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}.so{padding-top:calc(var(--b)*.36 + 22px)!important}.bia div{padding-bottom:calc(var(--b)*.5 + 20px)!important}
-footer,.dv,.gk,#van-hoa .tdb{animation:van 150s linear infinite}}
+}
 @media(max-width:760px){.dv>div,.gd h2,.bia div,#van-hoa .tdb h2{position:relative!important}.dv>div:after,.gd h2:after,.bia div:before,#van-hoa .tdb h2:before{content:"";position:absolute;left:0;right:0;width:auto;height:var(--b);--w:calc(var(--b)*8.571);margin:0;pointer-events:none;z-index:2;animation:sx 70s linear infinite,sy 7s ease-in-out infinite}.dv>div:after,.gd h2:after{top:calc(100% - var(--b)*.44);background:url(../../img/bo-song-nguoc.webp) 50% 0/auto 100% repeat-x,url(../../img/bo-cat-nguoc.webp) 50% 0/auto 100% repeat-x;--b:-54px;height:54px;top:calc(100% - 24px);--w:463px}.bia div:before,#van-hoa .tdb h2:before{bottom:calc(100% - var(--b)*.44);background:url(../../img/bo-song.webp) 50% 0/auto 100% repeat-x,url(../../img/bo-cat.webp) 50% 0/auto 100% repeat-x}#van-hoa .tdb h2{width:100%;padding-top:10px!important}#van-hoa .tdb h2:before{bottom:calc(100% + 24px - var(--b)*.44)}.dv>div{padding-bottom:50px}.gd h2{padding-bottom:50px}.bia div{padding-top:44px!important}
 body.tda .ct{padding-bottom:calc(var(--b)*.56 + 30px)!important}}
 @media(prefers-reduced-motion:reduce){footer,.dv,.gk,.tdb,footer:before,.gk:before,.so:before,.dv:before,.tdb:before,.dv>div:after,.gd h2:after,.bia div:before,.tdb h2:before{animation:none!important}}
 .nb a,#cb{border:2px solid #fff!important;box-shadow:0 3px 14px rgba(6,48,58,.32)}
-/* anh tap the: anh tan dan vao nen xanh, khong cat song, khong duong ranh */
-.dv:before,#van-hoa .tdb:before,.dv>div:after,.gd h2:after,#van-hoa .tdb h2:before{display:none!important}
-@media(min-width:761px){.dv>img,#van-hoa .tdb img{--m:linear-gradient(90deg,transparent,rgba(0,0,0,.12) 2.5%,rgba(0,0,0,.5) 6.5%,rgba(0,0,0,.86) 10.5%,#000 14%);-webkit-mask-image:var(--m);mask-image:var(--m)}}
-@media(max-width:760px){.dv>img,.gd>img{--m:linear-gradient(transparent,rgba(0,0,0,.5) 8%,rgba(0,0,0,.88) 14%,#000 19%);-webkit-mask-image:var(--m);mask-image:var(--m)}#van-hoa .tdb img{--m:linear-gradient(0deg,transparent,rgba(0,0,0,.5) 7%,rgba(0,0,0,.88) 12%,#000 16%);-webkit-mask-image:var(--m);mask-image:var(--m);margin-bottom:6px}.dv>div,.gd h2{padding-bottom:18px}}
+/* anh tap the: van tinh; anh tan ra ngoai mep, khong phu len nguoi */
+.dv>div:after,.gd h2:after,#van-hoa .tdb h2:before{display:none!important}
+.dv,#van-hoa .tdb{overflow:hidden}
+@media(min-width:761px){.dv:before,#van-hoa .tdb:before{--l:clamp(70px,9vw,170px);left:calc(41.667% - var(--l));width:calc(var(--l) + 90px);top:-60px;bottom:-60px;animation:none;z-index:0;background:url(../../img/doi-ngu-dinh-son-tra.jpg) 0 50%/auto 100% no-repeat;transform:scaleX(-1);filter:blur(30px) saturate(.9);-webkit-mask-image:linear-gradient(90deg,#000 32%,rgba(0,0,0,.6) 52%,rgba(0,0,0,.2) 76%,transparent);mask-image:linear-gradient(90deg,#000 32%,rgba(0,0,0,.6) 52%,rgba(0,0,0,.2) 76%,transparent)}#van-hoa .tdb:before{background-image:url(../../img/vh3-dong-doi.jpg)}
+.dv>div,#van-hoa .tdb h2,#van-hoa .tdb p,.dv>img,#van-hoa .tdb img{position:relative;z-index:1}.dv>img,#van-hoa .tdb img{--m:linear-gradient(90deg,transparent,#000 3.4%);-webkit-mask-image:var(--m);mask-image:var(--m)}}
+@media(max-width:760px){.dv>img,.gd>img{--m:linear-gradient(transparent,rgba(0,0,0,.6) 9%,#000 18%);-webkit-mask-image:var(--m);mask-image:var(--m)}#van-hoa .tdb img{--m:linear-gradient(0deg,transparent,rgba(0,0,0,.6) 5%,#000 10%);-webkit-mask-image:var(--m);mask-image:var(--m);margin-bottom:6px}.dv>div,.gd h2{padding-bottom:18px}}
+/* chi chan trang co song, lan rat nhe va cham */
+@keyframes lan{0%,100%{background-position:50% 0,50% 0}50%{background-position:50% calc(var(--b)*.055),50% 0}}
+.gk:before,.so:before,.bia div:before{animation:none!important}footer:before{animation:lan 13s ease-in-out infinite!important}
+@media(prefers-reduced-motion:reduce){footer:before{animation:none!important}}
 </style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="../../img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="../../">Trang chủ</a><a href="../../tin-tuc/">Tin tức</a><a href="../../#lien-he">Liên hệ</a></div><a class="nn" href="/en/tin-tuc/penthouse-spana-tower-tang-22/" hreflang="en" lang="en" aria-label="English version" onclick="this.href=this.href.split('#')[0]+location.hash">EN</a></header>
 <main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>Penthouse Spana Tower: 52 căn trên tầng 22, trần cao khoảng 7 m</h1><p class="ngay">Tin ngày <time datetime="2026-12-17">17/12/2026</time>. Đăng bởi TATI Collection ngày 25/12/2026.</p>
