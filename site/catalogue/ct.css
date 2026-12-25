@@ -42,3 +42,4 @@ details{border-top:1px solid var(--l)}summary{padding:15px 34px 15px 0;cursor:po
 .bia>img{height:auto;min-height:0;aspect-ratio:1600/902}
 @media(min-width:1500px){.bia>img{aspect-ratio:2/1;object-position:50% 12%}}
 .crm{overflow:hidden;scrollbar-width:none}.crm nav,.crm footer{display:none}.crm body{padding-bottom:50px}
+.bia div p:last-child{max-width:70ch!important;text-wrap:balance;text-align:center}
