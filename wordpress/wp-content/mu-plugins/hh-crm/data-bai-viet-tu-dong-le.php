@@ -6452,6 +6452,89 @@ HTML
 		),
 		'sources'  => array( 'https://stories.hilton.com/apac/releases/tapestry-collection-by-hilton-debuts-in-vietnam-with-nhaan-resort-spa-hoi-an', 'https://www.euronews.com/2026/08/10/now-open-a-gorgeous-new-resort-overlooking-the-waterways-of-hoi-an' ),
 	);
+
+	/* ---------------- NHÁP 25/12 – Shop khối đế S-Light Tower (chờ anh Hiệp trả lời "đăng") ---------------- */
+	// Nguồn: mặt bằng tầng 1 S-Light Tower (bộ layout shophouse khối đế CĐT gửi đại lý) và tài liệu đào tạo
+	// "Shop khối đế, Penthouse Nam Đà Nẵng" 28/7/2026 của CĐT. Không ghi mã căn, không đăng giá rumor.
+	$posts[] = array(
+		'slug'     => 'shop-khoi-de-s-light-tower',
+		'title'    => 'Shop khối đế S-Light Tower: 38 shop tầng 1 hai tòa SL1, SL2, 42,1 – 107,9 m²',
+		'excerpt'  => 'Shop khối đế S-Light Tower tại ngã tư Nguyễn Đình Thi – đường 29/3, Sun NeO City: 38 shop tầng 1 hai tòa SL1, SL2, diện tích thông thủy 42,1 – 107,9 m², 27 shop mặt đường và 11 shop nội khu, ngành hàng gợi ý của chủ đầu tư.',
+		'keyword'  => 'shop khối đế S-Light Tower',
+		'keywords_extra' => array( 'shophouse S-Light Tower', 'shop tầng 1 S-Light Tower', 'shophouse Sun NeO City' ),
+		'project'  => 's-light-tower',
+		'schedule' => '2099-01-01 00:00',
+		'category' => 'Tin dự án',
+		'tags'     => array( 'S-Light Tower', 'Shophouse', 'Sun NeO City' ),
+		'image'    => 'plugin:img/s-light-tower/s-light-tower-phoi-canh-ven-song-cau-hoa-xuan.jpg',
+		'image_alt' => 'Shop khối đế S-Light Tower – tầng đế hai tòa SL1, SL2 ven sông, cầu Hòa Xuân (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Shop khối đế S-Light Tower</strong> là 38 shop ở tầng 1 của hai tòa SL1, SL2 thuộc <a href="/du-an/s-light-tower/">S-Light Tower</a>, nằm ở ngã tư Nguyễn Đình Thi – đường 29/3, khu đô thị Sun NeO City (Hòa Xuân, Đà Nẵng). Mặt bằng tầng 1 của chủ đầu tư ghi diện tích thông thủy từng shop từ 42,1 đến 107,9 m²; mỗi tòa 19 shop bao quanh sảnh căn hộ.</p>
+<!--hh-featured-->
+<h2>Shop khối đế S-Light Tower nằm ở đâu?</h2>
+<p>S-Light Tower gồm hai tòa 22 tầng, gần 800 căn hộ, đường 29/3 chạy giữa hai tòa. Tầng 1 mỗi tòa là dãy shop bao quanh, mặt trước nhìn đường Nguyễn Đình Thi phía sông Hàn, hai bên là đường 29/3 và các tuyến Trưng Lương 15, Trưng Lương 17. Sun Property đưa shop khối đế S-Light vào đợt mở bán penthouse – shophouse khối đế giới hạn cùng Spana Tower và Cora Tower, theo <a href="{$dantri}">Dân trí</a>.</p>
+<!--hh-img:img/s-light-tower/shop-khoi-de-s-light-tower-mat-bang-tang-1.jpg|Mặt bằng tầng 1 S-Light Tower: 38 shop khối đế hai tòa SL1, SL2 (bản vẽ chủ đầu tư)-->
+<h2>Số shop và diện tích shop khối đế S-Light Tower</h2>
+<p>Theo tài liệu đào tạo shop khối đế – penthouse Nam Đà Nẵng của chủ đầu tư (28/7/2026), S-Light Tower có 38 shop:</p>
+<table>
+<thead><tr><th>Tòa</th><th>Mặt đường Nguyễn Đình Thi và 29/3</th><th>Nội khu</th><th>Tổng</th></tr></thead>
+<tbody>
+<tr><td>SL1</td><td>14</td><td>5</td><td>19</td></tr>
+<tr><td>SL2</td><td>13</td><td>6</td><td>19</td></tr>
+<tr><td>Tổng</td><td>27</td><td>11</td><td>38</td></tr>
+</tbody>
+</table>
+<p>Diện tích shop khối đế S-Light Tower theo mặt bằng tầng 1:</p>
+<ul>
+<li>Tòa SL1: 45,1 – 105,3 m². Nhiều shop nhỏ khoảng 45 – 50 m² ở dãy mặt Nguyễn Đình Thi; dãy mặt đường 29/3 có các shop lớn khoảng 89,8 – 102,7 m².</li>
+<li>Tòa SL2: 42,1 – 107,9 m². Dãy mặt đường 29/3 có các shop khoảng 85,4 – 97,1 m²; shop lớn nhất 107,9 m² nằm phía đường Trưng Lương 15.</li>
+</ul>
+<p>Bản vẽ thể hiện mỗi shop có khu kinh doanh phía trước và khu phòng ở phía sau, hợp mô hình vừa ở vừa kinh doanh. Thông số trong bản vẽ chỉ mang tính tương đối, thông số chính thức theo hợp đồng mua bán.</p>
+<!--hh-img:img/s-light-tower/shop-khoi-de-s-light-tower-tang-1-toa-sl1.jpg|Shop khối đế tòa SL1 S-Light Tower – 19 shop tầng 1, mặt đường Nguyễn Đình Thi, 29/3 và Trưng Lương 17 (bản vẽ chủ đầu tư)-->
+<!--hh-img:img/s-light-tower/shop-khoi-de-s-light-tower-tang-1-toa-sl2.jpg|Shop khối đế tòa SL2 S-Light Tower – 19 shop tầng 1, mặt đường Nguyễn Đình Thi, 29/3 và Trưng Lương 15 (bản vẽ chủ đầu tư)-->
+<h2>Ngành hàng gợi ý cho shop khối đế S-Light Tower</h2>
+<p>Tài liệu đào tạo của chủ đầu tư gợi ý nhóm ngành hàng cho shop khối đế các dự án Nam Đà Nẵng:</p>
+<ul>
+<li>Bán lẻ phục vụ cư dân: siêu thị mini, cửa hàng tiện lợi, thực phẩm sạch, hoa quả nhập khẩu, mẹ &amp; bé, điện máy mini, nội thất, thời trang.</li>
+<li>Dịch vụ: ngân hàng, ATM, chuyển phát nhanh, giặt là, dịch vụ vệ sinh, coworking space.</li>
+</ul>
+<p>Gần 800 căn hộ S-Light và các tòa Spana, Cora xung quanh là nguồn khách ngay dưới chân shop khối đế S-Light Tower. Shop mặt đường 29/3 – trục chính của khu đô thị – hợp ngành cần khách vãng lai; shop nội khu hợp dịch vụ cho cư dân tòa nhà.</p>
+<h2>Shop khối đế S-Light Tower so với Spana, Cora</h2>
+<table>
+<thead><tr><th>Dự án</th><th>Số shop</th><th>Vị trí</th></tr></thead>
+<tbody>
+<tr><td>S-Light Tower</td><td>38</td><td>Ngã tư Nguyễn Đình Thi – 29/3, phía sông Hàn</td></tr>
+<tr><td><a href="/shophouse-khoi-de-spana-tower/">Spana Tower</a></td><td>50</td><td>Mặt đường Nguyễn Phước Lan, chân cầu Hòa Xuân</td></tr>
+<tr><td><a href="/shop-khoi-de-cora-tower/">Cora Tower</a></td><td>62</td><td>Giao lộ Nguyễn Phước Lan – 29/3, trung tâm Sun NeO City</td></tr>
+</tbody>
+</table>
+<p>Shop khối đế S-Light Tower ít nhất trong ba dự án, nên mỗi shop chịu ít cạnh tranh cùng tòa hơn. Đổi lại S-Light nhận nhà muộn nhất (căn hộ dự kiến 30/6/2028), nên lượng cư dân về ở cũng đến sau Spana và Cora.</p>
+<h2>Câu cần hỏi chủ đầu tư trước khi đặt cọc</h2>
+{$hoi}
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Shop khối đế S-Light Tower có lợi thế số lượng giới hạn và vị trí ngã tư nhìn về sông Hàn, nhưng là sản phẩm dài hạn: nên tính 1 – 2 năm sau khi nhận nhà để hai tòa và khu đô thị đông dân. Muốn so với shop khối đế các dự án khác ở Đà Nẵng, xem bài <a href="{$tong}">shop khối đế Đà Nẵng có nên đầu tư</a>; penthouse cùng dự án xem tại <a href="/du-an/penthouse-s-light-tower/">penthouse S-Light Tower</a>, mặt bằng căn hộ xem bài <a href="/mat-bang-s-light-tower-loai-can-dien-tich/">mặt bằng S-Light Tower</a>.</p>
+{$cta}
+<p class="src">Nguồn: mặt bằng tầng 1 S-Light Tower và tài liệu đào tạo shop khối đế – penthouse Nam Đà Nẵng (28/7/2026) của chủ đầu tư; Dân trí 11/8/2026. Giá và chính sách liên hệ, chính thức theo hợp đồng.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Shop khối đế S-Light Tower: 38 shop, 42 – 108 m²',
+			'desc'      => 'Shop khối đế S-Light Tower tại Sun NeO City, Hòa Xuân: 38 shop tầng 1 tòa SL1, SL2, 42,1 – 107,9 m², 27 shop mặt đường. Xem mặt bằng, ngành hàng.',
+			'points'    => array(
+				'Shop khối đế S-Light Tower: 38 shop tầng 1 hai tòa SL1, SL2 (19 shop mỗi tòa)',
+				'Diện tích thông thủy 42,1 – 107,9 m², 27 shop mặt đường Nguyễn Đình Thi và 29/3, 11 shop nội khu',
+				'Ngã tư Nguyễn Đình Thi – đường 29/3, phía sông Hàn, Sun NeO City',
+				'Ít shop nhất trong ba dự án Spana (50), Cora (62), S-Light (38)',
+			),
+			'faq'       => array(
+				array( 'Shop khối đế S-Light Tower có bao nhiêu shop?', '38 shop ở tầng 1: tòa SL1 19 shop (14 mặt đường, 5 nội khu), tòa SL2 19 shop (13 mặt đường, 6 nội khu).' ),
+				array( 'Shop khối đế S-Light Tower rộng bao nhiêu?', 'Diện tích thông thủy theo mặt bằng tầng 1 từ 42,1 đến 107,9 m².' ),
+				array( 'Shop khối đế S-Light Tower nằm ở đâu?', 'Tầng 1 hai tòa SL1, SL2 tại ngã tư Nguyễn Đình Thi – đường 29/3, khu đô thị Sun NeO City, Hòa Xuân, Đà Nẵng.' ),
+				array( 'Shop khối đế S-Light Tower giá bao nhiêu?', 'Giá theo từng shop và đợt bán, liên hệ Hoàng Hiệp 0904 567 009 để nhận giá và chính sách mới nhất.' ),
+			),
+		),
+		'sources'  => array( $dantri ),
+	);
 	return $posts;
 }
 
