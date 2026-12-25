@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DV Claude API
  * Description: API riêng để sửa web từ xa bằng khoá bí mật (header X-DV-Key). Tạo / thu hồi khoá ở Công cụ → Khoá API Claude.
- * Phiên bản 2: thêm đọc / tạo / sửa bài viết theo slug.
+ * Phiên bản 3: thêm đọc / tạo / sửa bài viết theo slug, ảnh đại diện, meta bài, đọc mã giao diện (chỉ đọc).
  * Chỉ cho đọc/ghi file .html .json .css .js trong wp-content/mu-plugins (mỗi lần ghi đều tự lưu bản sao) và cho dùng REST API WordPress với quyền quản trị.
  * Đặt file này vào: wp-content/mu-plugins/dv-claude-api.php
  */
@@ -128,6 +128,63 @@ add_action('rest_api_init', function () {
             if (is_wp_error($id)) return $id;
             $p = get_post($id);
             return ['ok' => true, 'id' => $id, 'slug' => $p->post_name, 'status' => $p->post_status, 'created' => !$old, 'url' => get_permalink($id)];
+        }]);
+
+    /* ---------- v3: dữ liệu ảnh & meta của bài, ảnh đại diện, đọc mã giao diện (chỉ đọc) ---------- */
+    register_rest_route('dvapi/v1', '/meta', ['methods' => 'GET', 'permission_callback' => 'dvapi_perm',
+        'callback' => function (WP_REST_Request $r) {
+            $p = get_page_by_path(sanitize_title($r->get_param('slug')), OBJECT, 'post');
+            if (!$p) return new WP_Error('dvapi_404', 'Không có bài', ['status' => 404]);
+            $m = [];
+            foreach (get_post_meta($p->ID) as $k => $v) { $m[$k] = is_array($v) && count($v) === 1 ? maybe_unserialize($v[0]) : $v; }
+            $tid = get_post_thumbnail_id($p->ID);
+            return ['id' => $p->ID, 'meta' => $m, 'thumbnail_id' => $tid, 'thumbnail_url' => $tid ? wp_get_attachment_url($tid) : null];
+        }]);
+    /* Ghi một meta: {slug, key, value}. Không cho ghi khoá bắt đầu bằng _wp hoặc _edit. */
+    register_rest_route('dvapi/v1', '/meta', ['methods' => 'POST', 'permission_callback' => 'dvapi_perm',
+        'callback' => function (WP_REST_Request $r) {
+            $p = get_page_by_path(sanitize_title($r->get_param('slug')), OBJECT, 'post');
+            if (!$p) return new WP_Error('dvapi_404', 'Không có bài', ['status' => 404]);
+            $k = (string) $r->get_param('key');
+            if ($k === '' || preg_match('/^_(wp|edit)/', $k)) return new WP_Error('dvapi_key', 'Khoá meta không được phép', ['status' => 403]);
+            update_post_meta($p->ID, $k, wp_slash($r->get_param('value')));
+            return ['ok' => true, 'id' => $p->ID, 'key' => $k];
+        }]);
+    /* Ảnh đại diện: {slug, url, alt}. Tải ảnh về thư viện Media (dùng lại nếu đã tải cùng url) rồi đặt làm ảnh đại diện. */
+    register_rest_route('dvapi/v1', '/thumb', ['methods' => 'POST', 'permission_callback' => 'dvapi_perm',
+        'callback' => function (WP_REST_Request $r) {
+            $uid = (int) get_option(DVAPI_USER); if ($uid) wp_set_current_user($uid);
+            $p = get_page_by_path(sanitize_title($r->get_param('slug')), OBJECT, 'post');
+            if (!$p) return new WP_Error('dvapi_404', 'Không có bài', ['status' => 404]);
+            $url = esc_url_raw((string) $r->get_param('url'));
+            if (!preg_match('#^https://images\.unsplash\.com/#', $url)) return new WP_Error('dvapi_url', 'Chỉ nhận ảnh từ images.unsplash.com', ['status' => 400]);
+            $found = get_posts(['post_type' => 'attachment', 'meta_key' => '_dvapi_src', 'meta_value' => $url, 'numberposts' => 1, 'fields' => 'ids']);
+            if ($found) { $aid = $found[0]; }
+            else {
+                require_once ABSPATH . 'wp-admin/includes/media.php';
+                require_once ABSPATH . 'wp-admin/includes/file.php';
+                require_once ABSPATH . 'wp-admin/includes/image.php';
+                $tmp = download_url($url, 60);
+                if (is_wp_error($tmp)) return $tmp;
+                $name = sanitize_file_name(($r->get_param('name') ?: $p->post_name) . '.jpg');
+                $aid = media_handle_sideload(['name' => $name, 'tmp_name' => $tmp], $p->ID, (string) $r->get_param('alt'));
+                if (is_wp_error($aid)) { @unlink($tmp); return $aid; }
+                update_post_meta($aid, '_dvapi_src', $url);
+            }
+            if ($r->get_param('alt')) update_post_meta($aid, '_wp_attachment_image_alt', sanitize_text_field($r->get_param('alt')));
+            set_post_thumbnail($p->ID, $aid);
+            return ['ok' => true, 'id' => $p->ID, 'attachment_id' => $aid, 'url' => wp_get_attachment_url($aid), 'reused' => (bool) $found];
+        }]);
+    /* Đọc (chỉ đọc) file .php trong mu-plugins để xem giao diện lấy ảnh, tiêu đề từ đâu */
+    register_rest_route('dvapi/v1', '/php', ['methods' => 'GET', 'permission_callback' => 'dvapi_perm',
+        'callback' => function (WP_REST_Request $r) {
+            $rel = ltrim(str_replace('\\', '/', (string) $r->get_param('path')), '/');
+            if ($rel === '' || strpos($rel, '..') !== false || strtolower(pathinfo($rel, PATHINFO_EXTENSION)) !== 'php' || $rel === 'dv-claude-api.php')
+                return new WP_Error('dvapi_path', 'Đường dẫn không hợp lệ', ['status' => 400]);
+            $f = WPMU_PLUGIN_DIR . '/' . $rel; if (!is_file($f)) return new WP_Error('dvapi_404', 'Không có file', ['status' => 404]);
+            $c = file_get_contents($f);
+            $c = preg_replace("/(define\\s*\\(\\s*'[A-Z_]*(KEY|SALT|PASSWORD|SECRET|TOKEN)[A-Z_]*'\\s*,\\s*)'[^']*'/i", "$1'***'", $c);
+            return ['path' => $rel, 'size' => strlen($c), 'content_b64' => base64_encode($c)];
         }]);
 });
 
