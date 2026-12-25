@@ -2,7 +2,7 @@
 window.veTinh=(M,x={})=>{const EN=document.documentElement.lang=='en'||/[?&]l=en\b/.test(location.search),AN=x.an||[],GIU=x.giu||[];
 const lam=()=>{const L=M.getStyle().layers.filter(l=>!GIU.includes(l.id)&&l.id!='vt'),dau=L.find(l=>l.type!='background');
 M.addSource('vt',{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:(EN?'Satellite imagery':'Ảnh vệ tinh')+' © Esri, Maxar, Earthstar Geographics'});
-M.addLayer({id:'vt',type:'raster',source:'vt',paint:{'raster-brightness-min':.07,'raster-saturation':.16,'raster-contrast':.04,'raster-fade-duration':150}},dau&&dau.id);
+M.addLayer({id:'vt',type:'raster',source:'vt',paint:{'raster-brightness-min':.17,'raster-saturation':.2,'raster-contrast':.02,'raster-fade-duration':150}},dau&&dau.id);
 const cu={};L.forEach(l=>{cu[l.id]={v:(l.layout||{}).visibility||'visible',p:l.paint||{}}});
 const b=document.createElement('button');b.type='button';b.className='nvt';let on=0;
 const doi=k=>{on=k;M.setLayoutProperty('vt','visibility',k?'visible':'none');L.forEach(l=>{const c=cu[l.id];if(l.type=='background'){M.setPaintProperty(l.id,'background-color',k?'#2f8fae':c.p['background-color'])}
