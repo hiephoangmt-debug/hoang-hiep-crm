@@ -200,20 +200,24 @@ footer:before,footer:after,.gk:before,.so:before,.bia div:before{-webkit-mask-im
 /* bai van hoa: trich dan va cau chuyen khac */
 .bai section .tri{margin:28px 0;padding:26px clamp(22px,4vw,44px);background:var(--deep) url(/img/van-nuoc.webp) 50% 0/1400px 1000px;clip-path:polygon(0 0,100% 0,calc(100% - 26px) 100%,0 100%)}.bai section .tri p{margin:0;color:#fff;font:400 clamp(18px,1.7vw,22px)/1.55 Quest,Mont,sans-serif;text-align:left!important;text-wrap:balance}
 .kha{padding-bottom:clamp(50px,6vw,84px)}.kha h2{text-align:center}
-/* anh Gioi thieu: khung net xanh manh cung do nghieng, long lech voi anh */
-.ck .xe,.ck article:nth-child(even) .xe{position:relative;overflow:visible;clip-path:none;--n:clamp(40px,9vw,150px);--l:clamp(13px,1.5vw,22px);--d:2px;margin-bottom:var(--l)}
-.ck .xe:before,.ck .xe:after{content:"";position:absolute;inset:var(--l) 0 calc(var(--l)*-1) calc(var(--l)*.75);background:var(--t);clip-path:polygon(0 0,100% 0,calc(100% - var(--n)) 100%,0 100%)}
-.ck .xe:after{background:#fff;clip-path:polygon(var(--d) var(--d),calc(100% - var(--d)*1.45) var(--d),calc(100% - var(--n) - var(--d)*.72) calc(100% - var(--d)),var(--d) calc(100% - var(--d)))}
-.ck .xe img{position:absolute;inset:0 calc(var(--l)*.75) 0 0;width:calc(100% - var(--l)*.75);height:100%;object-fit:cover;z-index:1;clip-path:polygon(0 0,100% 0,calc(100% - var(--n)) 100%,0 100%)}
-.ck article:nth-child(even) .xe:before,.ck article:nth-child(even) .xe:after{inset:var(--l) calc(var(--l)*.75) calc(var(--l)*-1) 0;clip-path:polygon(var(--n) 0,100% 0,100% 100%,0 100%)}
-.ck article:nth-child(even) .xe:after{clip-path:polygon(calc(var(--n) + var(--d)*.72) var(--d),calc(100% - var(--d)) var(--d),calc(100% - var(--d)) calc(100% - var(--d)),calc(var(--d)*1.45) calc(100% - var(--d)))}
-.ck article:nth-child(even) .xe img{inset:0 0 0 calc(var(--l)*.75);clip-path:polygon(var(--n) 0,100% 0,100% 100%,0 100%)}
+/* anh Gioi thieu, Tuyen dung: anh nam giua khung net xanh, khe deu bon phia, nghieng nhe */
+.ck .xe,.ck article:nth-child(even) .xe{position:relative;overflow:visible;clip-path:none;height:auto;aspect-ratio:3/2;--n:13%;--l:clamp(10px,1.05vw,16px);--d:2px;margin:0}
+.ck .xe:before,.ck .xe:after{content:"";position:absolute;inset:0;background:var(--t);clip-path:polygon(0 0,100% 0,calc(100% - var(--n)) 100%,0 100%)}
+.ck .xe:after{background:#fff;clip-path:polygon(var(--d) var(--d),calc(100% - var(--d)*1.24) var(--d),calc(100% - var(--n) - var(--d)*.82) calc(100% - var(--d)),var(--d) calc(100% - var(--d)))}
+.ck .xe img{position:absolute;inset:var(--l);width:calc(100% - var(--l)*2);height:calc(100% - var(--l)*2);object-fit:cover;z-index:1;clip-path:polygon(0 0,calc(100% - var(--l)*.22) 0,calc(100% - var(--n) + var(--l)*.0) 100%,0 100%)}
+.ck article:nth-child(even) .xe:before{clip-path:polygon(var(--n) 0,100% 0,100% 100%,0 100%)}
+.ck article:nth-child(even) .xe:after{clip-path:polygon(calc(var(--n) + var(--d)*.82) var(--d),calc(100% - var(--d)) var(--d),calc(100% - var(--d)) calc(100% - var(--d)),calc(var(--d)*1.24) calc(100% - var(--d)))}
+.ck article:nth-child(even) .xe img{clip-path:polygon(var(--n) 0,100% 0,100% 100%,calc(var(--l)*.22) 100%)}
+.ck p{text-wrap:pretty}
 button.btn{border:0;cursor:pointer;font-family:inherit}#csb{margin:14px 0 0}
 .hinhb.luz img,.ck .xe.luz img,.ck .luz .xe img{scale:1}.bai figure{padding-top:4px}
-@media(max-width:760px){.ck .xe,.ck article:nth-child(even) .xe{margin-inline:22px}}
 /* tuyen dung */
 .tdk{padding:0!important;margin:clamp(26px,3vw,40px) 0 0}#tuyen-dung .vhd{text-align:center;margin-top:clamp(48px,5.6vw,80px)}.tdm{max-width:680px;margin:12px auto 0;text-align:center;color:var(--soft);line-height:1.75;text-wrap:balance}.tdm.ket{margin:clamp(30px,3.6vw,48px) auto 24px}
 .bai.tdb2{padding:0;margin-top:clamp(30px,4vw,56px)}.hai{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:22px 0 0;text-align:left}.hai>div{border-top:2px solid var(--t);padding-top:16px}.hai>div:first-child{border-color:#d9560b}.hai h3{margin:0 0 6px!important}.hai ul{list-style:none;margin:0;padding:0}.hai li{padding:11px 0;border-top:1px solid #d6e8e5;line-height:1.65;color:var(--ink)}.hai li:first-child{border:0}@media(max-width:640px){.hai{grid-template-columns:1fr}}
+/* ra soat dien thoai */
+@media(max-width:760px){body{padding-bottom:0!important}footer{padding-bottom:56px}.tin+.row,.tin+.vhd{margin-top:34px}.hs .nt,.nt.ca{text-align:center!important;text-align-last:center!important;text-wrap:balance}
+body:has(#cb) .nb{display:flex;gap:8px;right:62px;bottom:calc(16px + env(safe-area-inset-bottom))}#cb{bottom:calc(16px + env(safe-area-inset-bottom))}.cuon .nb,.cuon #cb{transform:translateY(80px)!important}}
+@media(max-width:600px){.nx a:first-child:not(:only-child){display:none}.nx{gap:16px!important}.nx a{font-size:13.5px!important}}
 </style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="../../"><img src="/img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="../../">Home</a><a href="../../van-hoa/">Culture</a><a href="../../#lien-he">Contact</a></div><a class="nn" href="/van-hoa/bua-com-chung-va-nhung-ban-tay/" hreflang="vi" lang="vi" aria-label="Bản tiếng Việt" onclick="this.href=this.href.split('#')[0]+location.hash">VI</a></header>
 <main class="bai"><nav class="ddn" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Culture</a></nav><h1>The best piece goes into someone else's bowl</h1><p class="ngay"><span>Together</span></p>
