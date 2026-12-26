@@ -18,18 +18,21 @@ if (trim((string) ($_POST['web'] ?? '')) !== '') ra(['ok'=>true]); /* o an, chi 
 $s = static fn($k, $n) => mb_substr(trim(preg_replace('/[\x00-\x1F\x7F]+/u', ' ', (string) ($_POST[$k] ?? '')) ?? ''), 0, $n);
 $ten = $s('ten', 60); $sdt = preg_replace('/^\+?84/', '0', preg_replace('/[^\d+]/', '', $s('so', 20))); $mail = $s('email', 100); $vt = $s('vt', 60); $loi = $s('loi', 800);
 if ($ten === '' || !preg_match('/^0[35789]\d{8}$/', $sdt) || ($mail !== '' && !filter_var($mail, FILTER_VALIDATE_EMAIL))) ra(['ok'=>false, 'ly'=>'thieu'], 400);
-$f = $_FILES['tep'] ?? null;
+$ng = $s('ng', 120); $f = $_FILES['tep'] ?? null; $co = is_array($f) && ($f['error'] ?? null) !== UPLOAD_ERR_NO_FILE; /* tep khong bat buoc */
+$duoi = $kieu = '';
+if ($co) {
 if (!$f || !is_int($f['error'] ?? null) || $f['error'] !== UPLOAD_ERR_OK || !is_uploaded_file($f['tmp_name']) || $f['size'] < 1 || $f['size'] > TOIDA) ra(['ok'=>false, 'ly'=>'tep'], 400);
 $duoi = strtolower(pathinfo((string) $f['name'], PATHINFO_EXTENSION)); $kieu = strtolower((string) (new finfo(FILEINFO_MIME_TYPE))->file($f['tmp_name']));
 if (!isset(LOAI[$duoi]) || !in_array($kieu, LOAI[$duoi], true)) ra(['ok'=>false, 'ly'=>'loai'], 400);
+}
 if (qua('ip' . ($_SERVER['REMOTE_ADDR'] ?? ''), 3600, 5) || qua('ngay', 86400, 80)) ra(['ok'=>false, 'ly'=>'nhieu'], 429);
-$d = kho(); $ma = date('Ymd-His') . '-' . bin2hex(random_bytes(4)); $tepmoi = "$ma.$duoi"; $luu = false; $nd = (string) file_get_contents($f['tmp_name']);
-$chu = "Hồ sơ ứng tuyển từ tati-collection.com\n\nHọ tên: $ten\nSố Zalo: $sdt\nEmail: " . ($mail ?: 'không ghi') . "\nVị trí: " . ($vt ?: 'chưa chọn') . "\nLời nhắn: " . ($loi ?: 'không có') . "\nThời gian: " . (new DateTime('now', new DateTimeZone('Asia/Ho_Chi_Minh')))->format('H:i d/m/Y') . "\nTệp đính kèm: $tepmoi\n\nChỉ mở tệp khi bạn thấy đúng là hồ sơ ứng tuyển.\n";
+$d = kho(); $ma = date('Ymd-His') . '-' . bin2hex(random_bytes(4)); $tepmoi = $co ? "$ma.$duoi" : ''; $luu = false; $nd = $co ? (string) file_get_contents($f['tmp_name']) : '';
+$chu = "Hồ sơ ứng tuyển từ tati-collection.com\n\nHọ tên: $ten\nSố Zalo: $sdt\nEmail: " . ($mail ?: 'không ghi') . "\nVị trí: " . ($vt ?: 'chưa chọn') . "\nLời nhắn: " . ($loi ?: 'không có') . "\nThời gian: " . (new DateTime('now', new DateTimeZone('Asia/Ho_Chi_Minh')))->format('H:i d/m/Y') . "\nNguồn: " . ($ng ?: 'không rõ') . ($co ? "\nTệp đính kèm: $tepmoi\n\nChỉ mở tệp khi bạn thấy đúng là hồ sơ ứng tuyển.\n" : "\nTệp đính kèm: chưa có\n");
 if ($d) {
-	$luu = move_uploaded_file($f['tmp_name'], "$d/$tepmoi") && @file_put_contents("$d/$ma.txt", $chu, LOCK_EX) !== false; @chmod("$d/$tepmoi", 0600); @chmod("$d/$ma.txt", 0600);
+	$luu = (!$co || move_uploaded_file($f['tmp_name'], "$d/$tepmoi")) && @file_put_contents("$d/$ma.txt", $chu, LOCK_EX) !== false; if ($co) @chmod("$d/$tepmoi", 0600); @chmod("$d/$ma.txt", 0600);
 	foreach (glob("$d/*") ?: [] as $x) if (@filemtime($x) < time() - 180 * 86400) @unlink($x); /* xoa ho so cu qua 180 ngay */
 }
 $ra = 'tati' . bin2hex(random_bytes(12)); $h = ['MIME-Version: 1.0', 'From: TATI Collection <' . DEN . '>', "Content-Type: multipart/mixed; boundary=\"$ra\""]; if ($mail !== '') $h[] = "Reply-To: <$mail>";
-$than = "--$ra\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($chu)) . "--$ra\r\nContent-Type: $kieu; name=\"$tepmoi\"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"$tepmoi\"\r\n\r\n" . chunk_split(base64_encode($nd)) . "--$ra--\r\n";
+$than = "--$ra\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($chu)) . ($co ? "--$ra\r\nContent-Type: $kieu; name=\"$tepmoi\"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"$tepmoi\"\r\n\r\n" . chunk_split(base64_encode($nd)) : '') . "--$ra--\r\n";
 $gui = @mail(DEN, mb_encode_mimeheader("Hồ sơ ứng tuyển: $ten" . ($vt ? ", $vt" : ''), 'UTF-8', 'B', "\r\n"), $than, implode("\r\n", $h), '-f' . DEN);
 ra(['ok'=>$gui || $luu, 'thu'=>$gui], $gui || $luu ? 200 : 502);
