@@ -286,5 +286,273 @@
  "Nói Hiệp ngân sách và mục đích (ở, cho thuê hay đầu tư) – Hiệp so sánh giúp 2 – 3 căn phù hợp nhất theo chính sách đang áp dụng, gửi phiếu tính giá từng căn để anh chị cân nhắc.": [
   "Tell Hiep your budget and goal (living, renting out or investing) – Hiep will compare the 2 – 3 best-fitting units under current policies and send a quote for each so you can decide.",
   "예산과 목적(거주·임대·투자)을 Hiep에게 알려 주세요. 현재 정책 기준 가장 알맞은 2~3세대를 비교해 세대별 견적을 보내드립니다."
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 9% · 70% chiết khấu 2%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 9% discount · 70% gets a 2% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 9% 할인 · 70% 납부 시 2% 할인"
+ ],
+ "Thanh toán sớm 95%": [
+  "Early payment 95%",
+  "95% 조기 납부"
+ ],
+ "9% thanh toán sớm": [
+  "9% early-payment discount",
+  "조기 납부 9% 할인"
+ ],
+ "Thanh toán sớm 70%": [
+  "Early payment 70%",
+  "70% 조기 납부"
+ ],
+ "2% thanh toán sớm": [
+  "2% early-payment discount",
+  "조기 납부 2% 할인"
+ ],
+ "Trước 25/01/2027": [
+  "Before January 25, 2027",
+  "2027년 1월 25일 이전"
+ ],
+ "Thông tin tham khảo 01/2027 – chính sách thay đổi theo từng đợt, liên hệ Hoàng Hiệp 0904 567 009 để nhận phiếu tính giá căn cụ thể": [
+  "Reference information 01/2027 – policies change with each phase; contact Hoang Hiep 0904 567 009 for a price sheet for a specific unit",
+  "참고 정보 2027.01 – 정책은 차수마다 바뀝니다. 세대별 가격표는 호앙 히엡 0904 567 009로 문의하십시오"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Căn ký thủ tục trước 08/8/2026: 95% chiết khấu 11,5% · 70% chiết khấu 4,5% · 50% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25) – Units with paperwork signed before August 8, 2026: 95% gets a 11.5% discount · 70% gets a 4.5% discount · 50% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 2026년 8월 8일 이전 서류 체결 세대: 95% 납부 시 11.5% 할인 · 70% 납부 시 4.5% 할인 · 50% 납부 시 1% 할인"
+ ],
+ "Thanh toán sớm 95% (Căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 95% (Units with paperwork signed before August 8, 2026)",
+  "95% 조기 납부 (2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "11,5% thanh toán sớm": [
+  "11.5% early-payment discount",
+  "조기 납부 11.5% 할인"
+ ],
+ "Thanh toán sớm 70% (Căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 70% (Units with paperwork signed before August 8, 2026)",
+  "70% 조기 납부 (2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "4,5% thanh toán sớm": [
+  "4.5% early-payment discount",
+  "조기 납부 4.5% 할인"
+ ],
+ "Thanh toán sớm 50% (Căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 50% (Units with paperwork signed before August 8, 2026)",
+  "50% 조기 납부 (2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "1% thanh toán sớm": [
+  "1% early-payment discount",
+  "조기 납부 1% 할인"
+ ],
+ "Căn ký thủ tục trước 08/8/2026": [
+  "Units with paperwork signed before August 8, 2026",
+  "2026년 8월 8일 이전 서류 체결 세대"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Căn ký thủ tục từ 08/8/2026: 95% chiết khấu 8% · 70% chiết khấu 1,5%": [
+  "Early payment in January 2027 (deadline January 25) – Units with paperwork signed from August 8, 2026: 95% gets a 8% discount · 70% gets a 1.5% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 2026년 8월 8일부터 서류 체결 세대: 95% 납부 시 8% 할인 · 70% 납부 시 1.5% 할인"
+ ],
+ "Thanh toán sớm 95% (Căn ký thủ tục từ 08/8/2026)": [
+  "Early payment 95% (Units with paperwork signed from August 8, 2026)",
+  "95% 조기 납부 (2026년 8월 8일부터 서류 체결 세대)"
+ ],
+ "8% thanh toán sớm": [
+  "8% early-payment discount",
+  "조기 납부 8% 할인"
+ ],
+ "Thanh toán sớm 70% (Căn ký thủ tục từ 08/8/2026)": [
+  "Early payment 70% (Units with paperwork signed from August 8, 2026)",
+  "70% 조기 납부 (2026년 8월 8일부터 서류 체결 세대)"
+ ],
+ "1,5% thanh toán sớm": [
+  "1.5% early-payment discount",
+  "조기 납부 1.5% 할인"
+ ],
+ "Căn ký thủ tục từ 08/8/2026": [
+  "Units with paperwork signed from August 8, 2026",
+  "2026년 8월 8일부터 서류 체결 세대"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 10% · 70% chiết khấu 3,5% · 50% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 10% discount · 70% gets a 3.5% discount · 50% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 10% 할인 · 70% 납부 시 3.5% 할인 · 50% 납부 시 1% 할인"
+ ],
+ "10% thanh toán sớm": [
+  "10% early-payment discount",
+  "조기 납부 10% 할인"
+ ],
+ "3,5% thanh toán sớm": [
+  "3.5% early-payment discount",
+  "조기 납부 3.5% 할인"
+ ],
+ "Thanh toán sớm 50%": [
+  "Early payment 50%",
+  "50% 조기 납부"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Tòa F1, F5 – căn ký thủ tục trước 08/8/2026: 95% chiết khấu 11,5% · 70% chiết khấu 4,5% · 50% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25) – Towers F1, F5 – units with paperwork signed before August 8, 2026: 95% gets a 11.5% discount · 70% gets a 4.5% discount · 50% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – F1, F5동 – 2026년 8월 8일 이전 서류 체결 세대: 95% 납부 시 11.5% 할인 · 70% 납부 시 4.5% 할인 · 50% 납부 시 1% 할인"
+ ],
+ "Thanh toán sớm 95% (Tòa F1, F5 – căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 95% (Towers F1, F5 – units with paperwork signed before August 8, 2026)",
+  "95% 조기 납부 (F1, F5동 – 2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "Thanh toán sớm 70% (Tòa F1, F5 – căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 70% (Towers F1, F5 – units with paperwork signed before August 8, 2026)",
+  "70% 조기 납부 (F1, F5동 – 2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "Thanh toán sớm 50% (Tòa F1, F5 – căn ký thủ tục trước 08/8/2026)": [
+  "Early payment 50% (Towers F1, F5 – units with paperwork signed before August 8, 2026)",
+  "50% 조기 납부 (F1, F5동 – 2026년 8월 8일 이전 서류 체결 세대)"
+ ],
+ "Tòa F1, F5 – căn ký thủ tục trước 08/8/2026": [
+  "Towers F1, F5 – units with paperwork signed before August 8, 2026",
+  "F1, F5동 – 2026년 8월 8일 이전 서류 체결 세대"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Tòa F1, F5 – căn ký thủ tục từ 08/8/2026: 95% chiết khấu 8% · 70% chiết khấu 1,5%": [
+  "Early payment in January 2027 (deadline January 25) – Towers F1, F5 – units with paperwork signed from August 8, 2026: 95% gets a 8% discount · 70% gets a 1.5% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – F1, F5동 – 2026년 8월 8일부터 서류 체결 세대: 95% 납부 시 8% 할인 · 70% 납부 시 1.5% 할인"
+ ],
+ "Thanh toán sớm 95% (Tòa F1, F5 – căn ký thủ tục từ 08/8/2026)": [
+  "Early payment 95% (Towers F1, F5 – units with paperwork signed from August 8, 2026)",
+  "95% 조기 납부 (F1, F5동 – 2026년 8월 8일부터 서류 체결 세대)"
+ ],
+ "Thanh toán sớm 70% (Tòa F1, F5 – căn ký thủ tục từ 08/8/2026)": [
+  "Early payment 70% (Towers F1, F5 – units with paperwork signed from August 8, 2026)",
+  "70% 조기 납부 (F1, F5동 – 2026년 8월 8일부터 서류 체결 세대)"
+ ],
+ "Tòa F1, F5 – căn ký thủ tục từ 08/8/2026": [
+  "Towers F1, F5 – units with paperwork signed from August 8, 2026",
+  "F1, F5동 – 2026년 8월 8일부터 서류 체결 세대"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Tòa F2: 95% chiết khấu 10% · 70% chiết khấu 3,5% · 50% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25) – Tower F2: 95% gets a 10% discount · 70% gets a 3.5% discount · 50% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – F2동: 95% 납부 시 10% 할인 · 70% 납부 시 3.5% 할인 · 50% 납부 시 1% 할인"
+ ],
+ "Thanh toán sớm 95% (Tòa F2)": [
+  "Early payment 95% (Tower F2)",
+  "95% 조기 납부 (F2동)"
+ ],
+ "Thanh toán sớm 70% (Tòa F2)": [
+  "Early payment 70% (Tower F2)",
+  "70% 조기 납부 (F2동)"
+ ],
+ "Thanh toán sớm 50% (Tòa F2)": [
+  "Early payment 50% (Tower F2)",
+  "50% 조기 납부 (F2동)"
+ ],
+ "Tòa F2": [
+  "Tower F2",
+  "F2동"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 5%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 5% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 5% 할인"
+ ],
+ "5% thanh toán sớm": [
+  "5% early-payment discount",
+  "조기 납부 5% 할인"
+ ],
+ "trước 25/01/2027": [
+  "by 25/01/2027",
+  "2027.01.25 이전"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Căn hộ & shop khối đế: 95% chiết khấu 6,5%": [
+  "Early payment in January 2027 (deadline January 25) – Apartments & podium shops: 95% gets a 6.5% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 아파트 및 포디엄 상가: 95% 납부 시 6.5% 할인"
+ ],
+ "Thanh toán sớm 95% (Căn hộ & shop khối đế)": [
+  "Early payment 95% (Apartments & podium shops)",
+  "95% 조기 납부 (아파트 및 포디엄 상가)"
+ ],
+ "6,5% thanh toán sớm": [
+  "6.5% early-payment discount",
+  "조기 납부 6.5% 할인"
+ ],
+ "Căn hộ & shop khối đế": [
+  "Apartments & podium shops",
+  "아파트 및 포디엄 상가"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 8,5% · 70% chiết khấu 2%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 8.5% discount · 70% gets a 2% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 8.5% 할인 · 70% 납부 시 2% 할인"
+ ],
+ "8,5% thanh toán sớm": [
+  "8.5% early-payment discount",
+  "조기 납부 8.5% 할인"
+ ],
+ "Thanh toán sớm 95% chiết khấu 8,5% – hạn 25/01/2027": [
+  "Early payment of 95% gets an 8.5% discount – deadline January 25, 2027",
+  "95% 조기 납부 시 8.5% 할인 – 2027년 1월 25일 마감"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 8,5% · 70% chiết khấu 3% · 50% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 8.5% discount · 70% gets a 3% discount · 50% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 8.5% 할인 · 70% 납부 시 3% 할인 · 50% 납부 시 1% 할인"
+ ],
+ "3% thanh toán sớm": [
+  "3% early-payment discount",
+  "조기 납부 3% 할인"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Căn hộ Symphony 1, 2, 3: 95% chiết khấu 8%": [
+  "Early payment in January 2027 (deadline January 25) – Symphony 1, 2, 3 apartments: 95% gets a 8% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 심포니 1, 2, 3 아파트: 95% 납부 시 8% 할인"
+ ],
+ "Thanh toán sớm 95% (Căn hộ Symphony 1, 2, 3)": [
+  "Early payment 95% (Symphony 1, 2, 3 apartments)",
+  "95% 조기 납부 (심포니 1, 2, 3 아파트)"
+ ],
+ "Căn hộ Symphony 1, 2, 3": [
+  "Symphony 1, 2, 3 apartments",
+  "심포니 1, 2, 3 아파트"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Shop khối đế Symphony 1, 2, 3: 95% chiết khấu 10% · 70% chiết khấu 5% · 50% chiết khấu 3,5%": [
+  "Early payment in January 2027 (deadline January 25) – Symphony 1, 2, 3 podium shops: 95% gets a 10% discount · 70% gets a 5% discount · 50% gets a 3.5% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 심포니 1, 2, 3 포디엄 상가: 95% 납부 시 10% 할인 · 70% 납부 시 5% 할인 · 50% 납부 시 3.5% 할인"
+ ],
+ "Thanh toán sớm 95% (Shop khối đế Symphony 1, 2, 3)": [
+  "Early payment 95% (Symphony 1, 2, 3 podium shops)",
+  "95% 조기 납부 (심포니 1, 2, 3 포디엄 상가)"
+ ],
+ "Thanh toán sớm 70% (Shop khối đế Symphony 1, 2, 3)": [
+  "Early payment 70% (Symphony 1, 2, 3 podium shops)",
+  "70% 조기 납부 (심포니 1, 2, 3 포디엄 상가)"
+ ],
+ "Thanh toán sớm 50% (Shop khối đế Symphony 1, 2, 3)": [
+  "Early payment 50% (Symphony 1, 2, 3 podium shops)",
+  "50% 조기 납부 (심포니 1, 2, 3 포디엄 상가)"
+ ],
+ "Shop khối đế Symphony 1, 2, 3": [
+  "Symphony 1, 2, 3 podium shops",
+  "심포니 1, 2, 3 포디엄 상가"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01): 95% chiết khấu 3%": [
+  "Early payment in January 2027 (deadline January 25): 95% gets a 3% discount",
+  "2027년 1월 조기 납부(1월 25일 마감): 95% 납부 시 3% 할인"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) – Shop khối đế The Panoma: 95% chiết khấu 6% · 70% chiết khấu 1%": [
+  "Early payment in January 2027 (deadline January 25) – The Panoma podium shops: 95% gets a 6% discount · 70% gets a 1% discount",
+  "2027년 1월 조기 납부(1월 25일 마감) – 더 파노마 포디엄 상가: 95% 납부 시 6% 할인 · 70% 납부 시 1% 할인"
+ ],
+ "Thanh toán sớm 95% (Shop khối đế The Panoma)": [
+  "Early payment 95% (The Panoma podium shops)",
+  "95% 조기 납부 (더 파노마 포디엄 상가)"
+ ],
+ "6% thanh toán sớm": [
+  "6% early-payment discount",
+  "조기 납부 6% 할인"
+ ],
+ "Thanh toán sớm 70% (Shop khối đế The Panoma)": [
+  "Early payment 70% (The Panoma podium shops)",
+  "70% 조기 납부 (더 파노마 포디엄 상가)"
+ ],
+ "Shop khối đế The Panoma": [
+  "The Panoma podium shops",
+  "더 파노마 포디엄 상가"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01)": [
+  "Early payment, January 2027 (deadline 25/01)",
+  "2027년 1월 조기 납부(1월 25일 마감)"
+ ],
+ "Thanh toán sớm tháng 01/2027 (hạn 25/01) ·": [
+  "Early payment, January 2027 (deadline 25/01) ·",
+  "2027년 1월 조기 납부(1월 25일 마감) ·"
  ]
 }

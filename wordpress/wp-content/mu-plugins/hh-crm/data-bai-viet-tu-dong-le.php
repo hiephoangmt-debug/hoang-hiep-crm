@@ -2782,6 +2782,7 @@ function hh_posts_ve_tinh_a( $posts ) {
 		'keywords_extra' => array( 'hỗ trợ lãi suất Cora Tower', 'Sun Early Key Cora Tower' ),
 		'project'  => 'cora-tower',
 		'schedule' => '2026-12-03 09:30',
+		'rev'      => 2, // 26/12: chiết khấu thanh toán sớm tháng 01/2027.
 		'category' => 'Kinh nghiệm mua nhà',
 		'tags'     => array( 'Cora Tower', 'Sun NeO City', 'Vay mua nhà' ),
 		'image'    => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-toan-canh-ven-song-cam-le.jpg',
@@ -2827,7 +2828,7 @@ function hh_posts_ve_tinh_a( $posts ) {
 <tbody>
 <tr><td>Vay 70%</td><td>Vốn ban đầu thấp, 24 tháng chưa trả lãi, gốc; nhận nhà khi đủ 70%</td><td>Sau hỗ trợ trả lãi theo ngân hàng; cần chứng minh thu nhập</td></tr>
 <tr><td>Không vay</td><td>Chiết khấu thêm 5%; không lo lãi suất sau ân hạn</td><td>Cần dòng tiền lớn hơn trong 40 tháng</td></tr>
-<tr><td>Thanh toán sớm 95% (đợt 12/2026)</td><td>Chiết khấu thêm 7%, hạn 25/12/2026</td><td>Phù hợp khách có sẵn vốn</td></tr>
+<tr><td>Thanh toán sớm 95% (đợt 01/2027)</td><td>Chiết khấu thêm 6,5%, hạn 25/01/2027</td><td>Phù hợp khách có sẵn vốn</td></tr>
 </tbody>
 </table>
 <p>Khách hay hỏi Hiệp nên chọn cách nào: nếu căn mua để cho thuê và tiền thuê đủ trả lãi sau ân hạn, vay mua Cora Tower giúp giữ vốn cho việc khác; nếu đã có sẵn tiền, chiết khấu 5% khi không vay thường lợi hơn.</p>
@@ -4385,7 +4386,7 @@ HTML
 	$sl = '/du-an/s-light-tower/';
 	$posts[] = array(
 		'slug'     => 'can-tang-22-s-light-tower',
-		'rev'      => 2, // 25/12: link trang Penthouse S-Light Tower.
+		'rev'      => 3, // 26/12: chiết khấu thanh toán sớm tháng 01/2027. // 25/12: link trang Penthouse S-Light Tower.
 		'title'    => 'Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa',
 		'excerpt'  => 'Căn tầng 22 S-Light Tower là tầng trên cùng hai tòa SL1, SL2: 32 căn thông thủy 57,6 – 95,1 m², bản vẽ ghi rõ ba hướng nhìn sông Hàn, sông Cẩm Lệ và sông Đô Tỏa. Diện tích từng nhóm căn, hướng nhìn, chính sách.',
 		'keyword'  => 'căn tầng 22 S-Light Tower',
@@ -4420,7 +4421,7 @@ HTML
 <!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-toan-canh-khu-do-thi.jpg|Toàn cảnh khu đô thị quanh căn tầng 22 S-Light Tower – ngã ba sông Hàn, Cẩm Lệ, Đô Tỏa (ảnh flycam 11/2026)-->
 <h2>Tiến độ và chính sách</h2>
 <p>Tháng 11/2026, S-Light Tower đang thi công phần ngầm hai tháp: hố đào có hệ giằng chống thép, đã dựng 2 cẩu tháp. Dự án gồm hai tòa 22 tầng nổi, 3 tầng hầm, gần 800 căn hộ, ra mắt tháng 6/2026 như <a href="https://cafef.vn/sun-property-ra-mat-s-light-tower-tam-diem-vuong-khi-trung-tam-nam-da-nang-188260622082242751.chn">CafeF</a> đưa tin.</p>
-<p>Căn tầng đỉnh S-Light áp dụng chính sách bán hàng 01/SL (từ 17/8/2026), đặt cọc 300 triệu; chương trình hiện có Early Bird 3%, chiết khấu thêm khi không vay và thanh toán sớm 95% chiết khấu 9,5% (hạn 25/12/2026, các mức trừ nối tiếp theo điều kiện). Giá căn tầng 22 S-Light Tower từng căn: liên hệ; căn hộ thường của dự án chỉ từ khoảng 3,01 tỷ (căn 1PN+ 49,3 m², gồm VAT và phí bảo trì, trước chiết khấu).</p>
+<p>Căn tầng đỉnh S-Light áp dụng chính sách bán hàng 01/SL (từ 17/8/2026), đặt cọc 300 triệu; chương trình hiện có Early Bird 3%, chiết khấu thêm khi không vay và thanh toán sớm 95% chiết khấu 8,5% (hạn 25/01/2027, các mức trừ nối tiếp theo điều kiện). Giá căn tầng 22 S-Light Tower từng căn: liên hệ; căn hộ thường của dự án chỉ từ khoảng 3,01 tỷ (căn 1PN+ 49,3 m², gồm VAT và phí bảo trì, trước chiết khấu).</p>
 <h2>Có nên chọn căn tầng 22 S-Light Tower?</h2>
 <p>Căn tầng đỉnh thường ít căn chung tầng hơn tầng điển hình và không bị tòa khác che tầm nhìn. Đổi lại, giá thường cao hơn căn cùng diện tích ở tầng thấp, và tầng mái cần được chống nóng, chống thấm tốt. Vì vậy trước khi chọn căn tầng 22 S-Light Tower, anh chị nên so tổng giá với căn cùng nhóm diện tích ở tầng 15 – 20 để thấy rõ phần trả thêm cho tầm nhìn.</p>
 <ul>
@@ -4919,7 +4920,7 @@ HTML
 	/* ---------------- 14/12 21:45 – Giá penthouse Spana Tower tầng 22 tòa S1 (bảng giá CĐT 12/2026; không ghi mã căn) ---------------- */
 	$posts[] = array(
 		'slug'     => 'gia-penthouse-spana-tower-tang-22',
-		'rev'      => 2, // 17/12: thêm link về trang Penthouse Spana Tower.
+		'rev'      => 3, // 26/12: hạn thanh toán sớm tháng 01/2027. // 17/12: thêm link về trang Penthouse Spana Tower.
 		'title'    => 'Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ',
 		'excerpt'  => 'Bảng giá tầng 22 (tầng penthouse) tòa S1 Spana Tower tháng 12/2026 có 3 mức theo cách thanh toán: vay, thanh toán theo tiến độ và thanh toán sớm. Căn 1PN 53,3 m² thông thủy chỉ từ khoảng 3,72 tỷ (thanh toán sớm); căn 2PN lớn nhất 96,5 m² khoảng 7,43 – 8,40 tỷ. Hiệp tổng hợp theo loại căn, không ghi mã căn.',
 		'keyword'  => 'giá penthouse Spana Tower',
@@ -4953,7 +4954,7 @@ HTML
 <ul>
 <li><strong>Giá vay:</strong> mức cao nhất, áp dụng khi khách vay ngân hàng (vay tối đa 70%, có hỗ trợ lãi suất theo chính sách).</li>
 <li><strong>Giá theo tiến độ:</strong> thấp hơn giá vay khoảng 5%, áp dụng khi tự thanh toán theo các đợt (không vay).</li>
-<li><strong>Giá thanh toán sớm:</strong> thấp hơn giá vay khoảng 11 – 12%, áp dụng khi thanh toán sớm 95% trong hạn chính sách (tháng 12/2026: hạn 25/12) – xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</li>
+<li><strong>Giá thanh toán sớm:</strong> thấp hơn giá vay khoảng 11 – 12% theo bảng giá 12/2026, áp dụng khi thanh toán sớm 95% trong hạn chính sách; tháng 01/2027 chiết khấu thanh toán sớm 95% là 5% (tháng 12 là 5,5%), hạn 25/01/2027 – xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</li>
 </ul>
 <p>Ví dụ căn 1PN 53,3 m² dãy Đông Bắc: vay khoảng 4,21 tỷ, theo tiến độ khoảng 4,00 tỷ, thanh toán sớm khoảng 3,72 tỷ – chênh gần 500 triệu giữa mức cao nhất và thấp nhất. Chi tiết các đợt thanh toán xem trên <a href="/du-an/spana-tower/">trang dự án Spana Tower</a>.</p>
 <!--hh-img:img/spana-tower/spana-tower-tien-do-11-2026-2-toa-ven-song-cau-hoa-xuan.jpg|Tiến độ Spana Tower tháng 11/2026: 2 tòa bên sông Cẩm Lệ, chân cầu Hòa Xuân (ảnh thực tế)-->
@@ -4973,7 +4974,7 @@ HTML
 <p>Tính theo m² thông thủy, giá penthouse Spana Tower dãy Đông Bắc rẻ nhất tầng. Đơn giá do Hiệp tự tính từ bảng giá (giá chia diện tích thông thủy), làm tròn, chỉ để so sánh.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Giá penthouse Spana Tower tầng 22 cho thấy chênh lệch theo dãy rất lớn: cùng diện tích, dãy rẻ hơn có thể tiết kiệm hơn 1 tỷ. Người mua ở thật nên ưu tiên căn hợp hướng nắng, gió; người mua cho thuê nên so tiền chênh với mức giá thuê có thể tăng thêm nhờ view.</p>
-<p>Nếu có sẵn tiền, thanh toán sớm trước 25/12/2026 giúp giảm khoảng 11 – 12% so với giá vay. Khi so giá penthouse Spana Tower với các tầng thấp hơn, nên so cùng cách thanh toán. Hợp đồng mua bán căn hộ hình thành trong tương lai thực hiện theo <a href="https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx" target="_blank" rel="noopener">Luật Kinh doanh bất động sản</a>; nên đối chiếu phiếu tính giá và tiến độ thanh toán từng căn trước khi ký.</p>
+<p>Nếu có sẵn tiền, thanh toán sớm 95% trước 25/01/2027 vẫn giảm khoảng 10,5 – 11,5% so với giá vay (chiết khấu tháng 01/2027 thấp hơn tháng 12 0,5%). Khi so giá penthouse Spana Tower với các tầng thấp hơn, nên so cùng cách thanh toán. Hợp đồng mua bán căn hộ hình thành trong tương lai thực hiện theo <a href="https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx" target="_blank" rel="noopener">Luật Kinh doanh bất động sản</a>; nên đối chiếu phiếu tính giá và tiến độ thanh toán từng căn trước khi ký.</p>
 <p>Tổng quan 52 căn, loại căn từng tòa và mặt bằng tầng 22 xem trang <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>.</p>
 HTML
 		,
@@ -4990,7 +4991,7 @@ HTML
 				array( 'Giá penthouse Spana Tower tầng 22 bao nhiêu?', 'Theo bảng giá tháng 12/2026, căn 1PN 53,3 m² thông thủy từ khoảng 3,72 tỷ (thanh toán sớm) đến khoảng 5,57 tỷ (vay); căn 2PN góc 93,2 – 96,5 m² khoảng 7,43 – 8,81 tỷ.' ),
 				array( 'Vì sao mỗi căn có 3 mức giá?', 'Giá thay đổi theo cách thanh toán: vay ngân hàng (cao nhất), thanh toán theo tiến độ (thấp hơn khoảng 5%) và thanh toán sớm 95% (thấp hơn khoảng 11 – 12%).' ),
 				array( 'Tầng penthouse Spana Tower có những loại căn nào?', 'Tầng 22 tòa S1 có căn 1 phòng ngủ (52,3 – 65,3 m² thông thủy) và 2 phòng ngủ (61,5 – 96,5 m² thông thủy).' ),
-				array( 'Hạn thanh toán sớm tháng 12 là khi nào?', 'Theo chính sách tháng 12/2026, hạn thanh toán sớm 95% là 25/12/2026.' ),
+				array( 'Hạn thanh toán sớm tháng 01/2027 là khi nào?', 'Theo chính sách tháng 01/2027, hạn thanh toán sớm 95% là 25/01/2027, chiết khấu 5% (tháng 12/2026 là 5,5%).' ),
 			),
 		),
 		'sources'  => array( 'https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx' ),
@@ -5452,7 +5453,7 @@ HTML
 	/* ---------------- 17/12 10:15 – Penthouse Spana Tower: trang tổng hợp 52 căn tầng 22 (tài liệu đào tạo CĐT 28/7/2026, mặt bằng tầng 22 S1, S2 – đã xoá mã căn). Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'penthouse-spana-tower',
-		'rev'      => 2, // 24/12: link tới trang dự án Penthouse Spana Tower.
+		'rev'      => 3, // 26/12: chiết khấu thanh toán sớm tháng 01/2027. // 24/12: link tới trang dự án Penthouse Spana Tower.
 		'title'    => 'Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá',
 		'excerpt'  => 'Penthouse Spana Tower gồm 52 căn trên tầng 22 – tầng trên cùng của hai tòa S1 (27 căn) và S2 (25 căn) ở chân cầu Hòa Xuân. Hiệp tổng hợp loại căn, diện tích, gợi ý duplex tầng lửng, giá tham khảo và cách thanh toán.',
 		'keyword'  => 'penthouse Spana Tower',
@@ -5510,7 +5511,7 @@ HTML
 <ul>
 <li><strong>Không vay:</strong> giãn thanh toán 38 tháng, đóng đủ 70% là nhận nhà sử dụng sớm (Sun Early Key).</li>
 <li><strong>Vay ngân hàng 70%:</strong> hỗ trợ lãi suất 24 tháng, ân hạn gốc cùng thời gian.</li>
-<li><strong>Thanh toán sớm 95%:</strong> hạn 25/12/2026, chiết khấu thêm 5,5% cộng chiết khấu không vay 5%.</li>
+<li><strong>Thanh toán sớm 95%:</strong> hạn 25/01/2027, chiết khấu thêm 5% (tháng 01/2027) cộng chiết khấu không vay 5%.</li>
 </ul>
 <p>Bàn giao dự kiến 30/6/2027, sở hữu lâu dài. Chi tiết từng mốc xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</p>
 <h2>Penthouse Spana Tower hợp với ai?</h2>

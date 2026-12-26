@@ -88,6 +88,7 @@ require HH_CRM_DIR . 'data-fusion-csbh-11-2026.php';
 require HH_CRM_DIR . 'chan-ban-tin-tong-hop.php';
 require HH_CRM_DIR . 'data-sun-chinh-sach-11-2026.php';
 require HH_CRM_DIR . 'data-sun-chinh-sach-12-2026.php';
+require HH_CRM_DIR . 'data-sun-chinh-sach-01-2027.php';
 require HH_CRM_DIR . 'data-s-light-12-2026.php';
 require HH_CRM_DIR . 'data-premier-village-11-2026.php';
 require HH_CRM_DIR . 'data-bo-sung-du-an-11-2026.php';
