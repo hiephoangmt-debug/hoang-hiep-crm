@@ -5510,8 +5510,8 @@ HTML
 <p>Theo chính sách bán hàng Spana Tower tháng 12/2026:</p>
 <ul>
 <li><strong>Không vay:</strong> giãn thanh toán 38 tháng, đóng đủ 70% là nhận nhà sử dụng sớm (Sun Early Key).</li>
-<li><strong>Vay ngân hàng 70%:</strong> hỗ trợ lãi suất 24 tháng, ân hạn gốc cùng thời gian.</li>
-<li><strong>Thanh toán sớm 95%:</strong> hạn 25/01/2027, chiết khấu thêm 5% (tháng 01/2027) cộng chiết khấu không vay 5%.</li>
+<li><strong>Vay ngân hàng 70%:</strong> hỗ trợ lãi suất 22 tháng (chính sách tháng 01/2027), ân hạn gốc cùng thời gian.</li>
+<li><strong>Thanh toán sớm 95%:</strong> chậm nhất 25/01/2027, chiết khấu thêm 5% (tháng 01/2027) cộng chiết khấu không vay 5% và quà tặng an cư 3%, tổng 13%. Booking 100 triệu/vị trí.</li>
 </ul>
 <p>Bàn giao dự kiến 30/6/2027, sở hữu lâu dài. Chi tiết từng mốc xem <a href="/chinh-sach-ban-hang-spana-tower-thang-11-2026/">chính sách bán hàng Spana Tower</a>.</p>
 <h2>Penthouse Spana Tower hợp với ai?</h2>

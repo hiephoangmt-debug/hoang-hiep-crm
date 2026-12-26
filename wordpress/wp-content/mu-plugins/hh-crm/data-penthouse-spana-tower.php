@@ -112,6 +112,21 @@ function hh_dataset_penthouse_spana_tower( $projects ) {
 <p>Nhận mặt bằng tầng 22, layout duplex từng căn, bảng dòng tiền ba phương án và căn còn trống trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: tài liệu bán hàng, Q&A shophouse – penthouse (8/2026), CSƯĐ 04/Spana Tower/SPG/07-2026 và phiếu tính giá 12/2026 của chủ đầu tư; ảnh flycam thực tế 16/12/2026; tiến độ cầu Hòa Xuân theo VietTimes, Nhà Đầu Tư. Thông tin tham khảo, số chính thức theo văn bản ký kết.</p>
 HTML;
+	// Bản đang trên web (25/12/2026) – để trang được cập nhật chính sách tháng 01/2027.
+	$content_2512 = $content;
+	// Chính sách bán hàng penthouse Spana Tower tháng 01/2027 (Sun Property, anh Hiệp gửi 26/12/2026).
+	$content = strtr(
+		$content,
+		array(
+			'vay tối đa 70%, hỗ trợ lãi suất tối đa 24 tháng, không muộn hơn 30/6/2028; trả nợ trước hạn miễn phí trong thời gian hỗ trợ.' => 'vay tối đa 70%, hỗ trợ lãi suất 22 tháng (chính sách tháng 01/2027); trả nợ trước hạn miễn phí trong thời gian hỗ trợ.',
+			'<li><strong>Thanh toán sớm 95%:</strong> chiết khấu sâu nhất, mức ưu đãi giảm dần theo quý.</li>' => '<li><strong>Thanh toán sớm 95%:</strong> chiết khấu sâu nhất; tháng 01/2027 chiết khấu thêm 5%, chậm nhất 25/01/2027.</li>',
+			'<p>Đặt cọc 100 triệu với Studio, 1PN+, 2PN và 150 triệu với 3PN.' => '<p>Chính sách tháng 01/2027 cho penthouse Spana Tower: quà tặng an cư 3%, chiết khấu không vay 5%, thanh toán sớm 95% chiết khấu thêm 5% (chậm nhất 25/01/2027), Sun Early Key thanh toán 70% nhận nhà, hỗ trợ lãi suất 22 tháng. Cộng dồn: vay ngân hàng được 3%, thanh toán theo tiến độ 8%, thanh toán sớm 95% tổng 13%. Giá penthouse chỉ từ khoảng 3,7 tỷ, booking 100 triệu/vị trí.</p>' . "\n" . '<p>Đặt cọc 100 triệu với Studio, 1PN+, 2PN và 150 triệu với 3PN.',
+		)
+	);
+	$meta_2512 = array(
+		'hh_p_loan'   => 'Vay tối đa 70%, hỗ trợ lãi suất tối đa 24 tháng (không muộn hơn 30/6/2028)',
+		'hh_p_policy' => "Đặt cọc 100 triệu (Studio, 1PN+, 2PN) · 150 triệu (3PN)\nThanh toán giãn: đủ 70% trong 13 tháng là nhận căn\nThanh toán sớm 95%: chiết khấu sâu nhất\nMiễn phí quản lý 1 năm",
+	);
 
 	$projects[] = array(
 		'slug'    => 'penthouse-spana-tower',
@@ -135,8 +150,8 @@ HTML;
 			'hh_p_handover'     => 'Nhận căn để sử dụng dự kiến 30/6/2027 (đóng đủ 70%)',
 			'hh_p_handover_std' => 'Bàn giao thô, không ngăn tường',
 			'hh_p_legal'        => 'Đủ điều kiện bán nhà ở hình thành trong tương lai (Sở Xây dựng 05/5/2026), sở hữu lâu dài',
-			'hh_p_loan'         => 'Vay tối đa 70%, hỗ trợ lãi suất tối đa 24 tháng (không muộn hơn 30/6/2028)',
-			'hh_p_policy'       => "Đặt cọc 100 triệu (Studio, 1PN+, 2PN) · 150 triệu (3PN)\nThanh toán giãn: đủ 70% trong 13 tháng là nhận căn\nThanh toán sớm 95%: chiết khấu sâu nhất\nMiễn phí quản lý 1 năm",
+			'hh_p_loan'         => 'Vay tối đa 70%, hỗ trợ lãi suất 22 tháng (chính sách 01/2027)',
+			'hh_p_policy'       => "Booking 100 triệu/vị trí · đặt cọc 100 triệu (Studio, 1PN+, 2PN) · 150 triệu (3PN)\nQuà tặng an cư: chiết khấu 3%\nKhông vay: chiết khấu 5%\nThanh toán sớm 95%: chiết khấu thêm 5% (chậm nhất 25/01/2027)\nSun Early Key: thanh toán 70% nhận nhà\nHỗ trợ lãi suất 22 tháng\nMiễn phí quản lý 1 năm\nThông tin tham khảo 01/2027 – chính sách thay đổi theo từng đợt",
 			'hh_p_price_m2'     => 'Khoảng 67 – 76 triệu/m² thông thủy tầng dưới (phiếu tính giá 12/2026, gồm VAT & KPBT)',
 			'hh_p_unit_types'   => "Studio | 33,7 m² | 1 | Liên hệ\nPenthouse 1PN+ | 44,5 – 70,4 m² (duplex 78,8 – 118 m²) | 1 + phòng nhỏ | Liên hệ\nPenthouse 2PN | 60,5 – 75,6 m² (duplex 105,9 – 127,9 m²) | 2 | Liên hệ\nPenthouse 3PN | 74,7 – 96,5 m² (duplex 125,2 – 158,7 m²) | 3 | Liên hệ",
 			'hh_p_highlights'   => "Chỉ 52 căn trên tổng khoảng 1.281 căn Spana Tower, chỉ có ở tầng 22\nTrần 7 m, làm thêm tầng lửng 28 – 66 m² thành duplex\nKhông có căn nào phía trên, căn góc đầu sông thoáng hai mặt\nChân cầu Hòa Xuân, khoảng 10 phút tới trung tâm và sân bay",
@@ -147,12 +162,13 @@ HTML;
 			'rank_math_focus_keyword' => 'penthouse duplex Spana Tower,Spana Tower tầng 22,layout penthouse Spana',
 		),
 		'content' => $content,
+		'fix_meta' => array_map( static fn( $v ) => array( $v ), $meta_2512 ),
 		// Bản trước 25/12 (chưa có link penthouse Cora Tower) – để trang đã đăng được cập nhật.
 		// Web lưu "&" thành "&amp;" (kses) nên khai cả hai dạng.
 		'fix_content' => array_map(
 			static fn( $c ) => str_replace( '<p>So sánh thêm với <a href="/du-an/penthouse-cora-tower/">penthouse Cora Tower</a> (48 căn tầng 25) và penthouse', '<p>So sánh thêm với penthouse', $c ),
-			array( $content, preg_replace( '/&(?![a-z#0-9]+;)/', '&amp;', $content ) )
-		),
+			array( $content_2512, preg_replace( '/&(?![a-z#0-9]+;)/', '&amp;', $content_2512 ) )
+		) + array( 2 => $content_2512, 3 => preg_replace( '/&(?![a-z#0-9]+;)/', '&amp;', $content_2512 ) ),
 		'sources' => array( 'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm' ),
 	);
 	return $projects;
