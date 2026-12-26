@@ -3302,5 +3302,85 @@ HTML
 		),
 	);
 
+	/* ---------------- 27/12 – Giá đất cụ thể 3 khu tại Đà Nẵng (QĐ 5986, 5987, 5988/QĐ-UBND) – NHÁP chờ anh Hiệp "đăng". */
+	$posts[] = array(
+		'slug'           => 'gia-dat-cu-the-da-nang-12-2026',
+		'title'          => 'Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m²',
+		'excerpt'        => 'UBND TP Đà Nẵng duyệt giá đất cụ thể cho 3 khu: tòa phức hợp căn hộ – khách sạn ở Hòa Cường 343.090.661 đồng/m² đất ở, lô A1-12 – A1-14 đường Như Nguyệt 88.406.042 đồng/m², khu du lịch sinh thái Nam Ô 18.123.563 đồng/m².',
+		'keyword'        => 'giá đất cụ thể Đà Nẵng',
+		'keywords_extra' => array( 'Quyết định 5986/QĐ-UBND', 'Quyết định 5987/QĐ-UBND', 'Quyết định 5988/QĐ-UBND', 'giá đất Hòa Cường', 'giá đất Như Nguyệt', 'khu du lịch sinh thái Nam Ô' ),
+		'project'        => 'da-nang-downtown',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Giá đất', 'Pháp lý dự án' ),
+		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt'      => 'Giá đất cụ thể Đà Nẵng 12/2026: khu trung tâm Hải Châu hai bờ sông Hàn (ảnh flycam thực tế)',
+		'content'        => <<<'HTML'
+<p>Bảng <strong>giá đất cụ thể Đà Nẵng 12/2026</strong> vừa có thêm ba quyết định của UBND thành phố, theo Báo Đà Nẵng ngày 24/12/2026. Ba mức giá chênh nhau rất xa: khu đất ở của một tòa phức hợp căn hộ – khách sạn tại phường Hòa Cường được duyệt 343.090.661 đồng/m², ba lô đất thương mại dịch vụ đường Như Nguyệt (phường Hải Châu) 88.406.042 đồng/m², còn Khu du lịch sinh thái Nam Ô 18.123.563 đồng/m².</p>
+<p>Cả ba mức giá đất cụ thể Đà Nẵng này đều là giá để tính phần nghĩa vụ tài chính chủ đầu tư phải nộp thêm (nếu có) khi dự án được điều chỉnh quy hoạch, không phải giá bán. Bài này tóm tắt từng quyết định, giải thích vì sao các con số khác nhau và điều người mua căn hộ ở khu trung tâm nên lưu ý.</p>
+<!--hh-featured-->
+<h2>Giá đất cụ thể Đà Nẵng 12/2026: ba quyết định mới</h2>
+<table>
+<thead><tr><th>Quyết định</th><th>Khu đất</th><th>Loại đất</th><th>Giá đất cụ thể</th><th>Thời điểm định giá</th></tr></thead>
+<tbody>
+<tr><td>5986/QĐ-UBND</td><td>Tòa nhà phức hợp căn hộ và khách sạn Đà Nẵng, phường Hòa Cường</td><td>Đất ở</td><td>343.090.661 đồng/m²</td><td>21/11/2025</td></tr>
+<tr><td>5987/QĐ-UBND</td><td>Lô A1-12, A1-13, A1-14 đường Như Nguyệt, phường Hải Châu</td><td>Đất thương mại dịch vụ (thời hạn còn lại 32 năm 6 tháng)</td><td>88.406.042 đồng/m²</td><td>15/4/2026</td></tr>
+<tr><td>5988/QĐ-UBND</td><td>Khu du lịch sinh thái Nam Ô</td><td>Đất thương mại dịch vụ (thời hạn còn lại 45 năm)</td><td>18.123.563 đồng/m²</td><td>30/6/2025</td></tr>
+</tbody>
+</table>
+<p>Với đợt giá đất cụ thể Đà Nẵng này, Báo Đà Nẵng không nêu diện tích từng khu và tên chủ đầu tư, nên Hiệp chỉ ghi đúng những gì đã công bố. Ngày ký của từng quyết định cũng chưa được nêu; con số giá đất tính tại "thời điểm định giá" trong bảng.</p>
+
+<h2>Hòa Cường: 343 triệu/m² cho đất ở tòa phức hợp căn hộ – khách sạn</h2>
+<p>Trong ba quyết định giá đất cụ thể Đà Nẵng, Quyết định 5986/QĐ-UBND duyệt giá đất ở tại dự án Tòa nhà phức hợp căn hộ và khách sạn Đà Nẵng, phường Hòa Cường: 343.090.661 đồng/m², tính tại ngày 21/11/2025. Giá này làm cơ sở thu bổ sung nghĩa vụ tài chính (nếu có) do điều chỉnh quy hoạch chi tiết tỷ lệ 1/500.</p>
+<p>Đây là mức cao nhất trong ba quyết định, và thuộc nhóm cao so với các mức giá đất cụ thể Đà Nẵng từng công bố trên web của Hiệp. Ví dụ, giá đất cụ thể Alphanam Luxury ở An Hải được duyệt 96,7 triệu/m² (xem bài <a href="/gia-dat-cu-the-alphanam-luxury-an-hai/">giá đất cụ thể Alphanam Luxury</a>). Lý do chênh lệch lớn: đất ở được sở hữu lâu dài, còn đất thương mại dịch vụ có thời hạn; vị trí và mật độ xây dựng sau điều chỉnh cũng khác nhau.</p>
+<!--hh-img:img/s-light-tower/s-light-tower-tien-do-11-2026-flycam-nhin-ve-trung-tam-hai-chau.jpg|Giá đất cụ thể Đà Nẵng 12/2026 tập trung ở khu trung tâm Hải Châu, Hòa Cường ven sông Hàn (ảnh flycam thực tế 11/2026)-->
+
+<h2>Như Nguyệt: 88,4 triệu/m² cho ba lô đất thương mại dịch vụ</h2>
+<p>Quyết định giá đất cụ thể Đà Nẵng thứ hai (5987/QĐ-UBND) duyệt giá 88.406.042 đồng/m² cho các lô A1-12, A1-13 và A1-14 đường Như Nguyệt, phường Hải Châu. Đây là đất thương mại dịch vụ, thời hạn sử dụng còn lại 32 năm 6 tháng, giá tính tại ngày 15/4/2026.</p>
+<p>Mục đích là thu bổ sung nghĩa vụ tài chính (nếu có) do điều chỉnh quy hoạch tổng mặt bằng tỷ lệ 1/500 khu phức hợp căn hộ du lịch, văn phòng đa năng kết hợp thương mại dịch vụ. Đường Như Nguyệt nằm ở bờ Tây sông Hàn, đoạn gần cầu Thuận Phước, cửa sông nhìn ra vịnh Đà Nẵng.</p>
+
+<h2>Nam Ô: 18,1 triệu/m² cho khu du lịch sinh thái</h2>
+<p>Mức giá đất cụ thể Đà Nẵng thấp nhất thuộc Quyết định 5988/QĐ-UBND: 18.123.563 đồng/m² đất thương mại dịch vụ tại Khu du lịch sinh thái Nam Ô, thời hạn còn lại 45 năm, tính tại ngày 30/6/2025. Giá này dùng để tính nghĩa vụ tài chính phát sinh (nếu có) do điều chỉnh quy hoạch.</p>
+<p>Mức giá thấp hơn nhiều so với hai khu trung tâm vì Nam Ô nằm ở phía Tây Bắc thành phố, cạnh đèo Hải Vân, chủ yếu là đất du lịch quy mô lớn, mật độ xây dựng thấp.</p>
+
+<h2>Giá đất cụ thể Đà Nẵng khác gì giá bán căn hộ?</h2>
+<p>Giá đất cụ thể là con số Nhà nước dùng để tính tiền sử dụng đất, tiền thuê đất hoặc phần chênh lệch chủ đầu tư phải nộp khi quy hoạch thay đổi (ví dụ tăng tầng cao, đổi công năng). Giá này tính tại một thời điểm định giá cụ thể, thường là lúc có quyết định điều chỉnh, nên có thể lùi về trước cả năm như trường hợp Hòa Cường (21/11/2025) hay Nam Ô (30/6/2025).</p>
+<p>Vì vậy giá đất cụ thể Đà Nẵng không phải giá thị trường. Giá bán căn hộ còn gồm chi phí xây dựng, hạ tầng, thuế, lãi vay và lợi nhuận, nên không so trực tiếp được với giá đất cụ thể. Muốn so mặt bằng giá căn hộ, anh chị xem <a href="/bang-gia-nha-dat-da-nang-thang-12-2026/">bảng giá nhà đất Đà Nẵng tháng 12/2026</a>.</p>
+
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Thứ nhất, các quyết định giá đất cụ thể Đà Nẵng tháng 12 cho thấy thành phố đang xử lý dứt điểm phần nghĩa vụ tài chính của những dự án đã điều chỉnh quy hoạch. Với người mua, đây là tín hiệu tốt: dự án hoàn tất nghĩa vụ tài chính thì mới đủ điều kiện làm sổ cho từng căn.</p>
+<p>Thứ hai, mức 343 triệu/m² ở Hòa Cường phản ánh giá trị đất ở khu trung tâm ven sông Hàn rất cao. Quỹ đất ở trung tâm gần như không còn, nên căn hộ có sổ lâu dài tại Hòa Cường, Hải Châu giữ giá tốt về dài hạn.</p>
+<p>Thứ ba, khi chủ đầu tư phải nộp thêm tiền đất theo giá đất cụ thể Đà Nẵng sau điều chỉnh, chi phí này có thể được tính vào giá các đợt mở bán sau. Người mua nên hỏi rõ dự án đã hoàn thành nghĩa vụ tài chính chưa và tiến độ cấp sổ trước khi xuống tiền.</p>
+
+<h2>Dự án chịu ảnh hưởng</h2>
+<p>Các dự án trên web của Hiệp nằm gần hai khu đất trung tâm có giá đất cụ thể Đà Nẵng vừa được duyệt:</p>
+<ul>
+<li><a href="/du-an/da-nang-downtown/">Đà Nẵng Downtown</a> (01 Phan Đăng Lưu, phường Hòa Cường): căn hộ Sun Group ven sông Hàn, cùng phường với khu đất ở 343 triệu/m², nên mặt bằng giá đất khu này là tham chiếu trực tiếp.</li>
+<li><a href="/du-an/danang-landmark/">Danang Landmark</a> (Bạch Đằng nối dài, cạnh công viên APEC, phường Hòa Cường): tháp đôi căn hộ sở hữu lâu dài cùng khu vực.</li>
+<li><a href="/du-an/the-sunrise-bay-da-phuoc/">The Sunrise Bay</a> (đường Nguyễn Tất Thành, cửa sông Hàn): gần đường Như Nguyệt và cầu Thuận Phước, nơi có ba lô đất thương mại dịch vụ 88,4 triệu/m².</li>
+</ul>
+<p>Anh chị cần so sánh giá căn hộ khu trung tâm, nhắn Zalo 0904 567 009 để Hiệp gửi bảng giá và tình trạng pháp lý từng dự án.</p>
+<p class="src">Nguồn: <a href="https://baodanang.vn/phe-duyet-gia-dat-tai-mot-so-khu-phuc-hop-khu-du-lich-tren-dia-ban-3362597.html" target="_blank" rel="noopener">Báo Đà Nẵng – Phê duyệt giá đất tại một số khu phức hợp, khu du lịch trên địa bàn (24/12/2026)</a>.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m²',
+			'desc'      => 'Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m². Xem từng quyết định và tác động tới giá căn hộ.',
+			'points'    => array(
+				'QĐ 5986/QĐ-UBND: đất ở tòa phức hợp căn hộ – khách sạn tại Hòa Cường 343.090.661 đồng/m² (tính tại 21/11/2025)',
+				'QĐ 5987/QĐ-UBND: lô A1-12 – A1-14 đường Như Nguyệt 88.406.042 đồng/m² đất thương mại dịch vụ',
+				'QĐ 5988/QĐ-UBND: Khu du lịch sinh thái Nam Ô 18.123.563 đồng/m²; cả ba để thu nghĩa vụ tài chính do điều chỉnh quy hoạch',
+			),
+			'faq'       => array(
+				array( 'Giá đất cụ thể Đà Nẵng 12/2026 cao nhất là bao nhiêu?', 'Đất ở tại Tòa nhà phức hợp căn hộ và khách sạn Đà Nẵng, phường Hòa Cường: 343.090.661 đồng/m² theo Quyết định 5986/QĐ-UBND, tính tại 21/11/2025.' ),
+				array( 'Giá đất Như Nguyệt được duyệt bao nhiêu?', 'Các lô A1-12, A1-13, A1-14 đường Như Nguyệt, phường Hải Châu: 88.406.042 đồng/m² đất thương mại dịch vụ, thời hạn còn lại 32 năm 6 tháng (Quyết định 5987/QĐ-UBND).' ),
+				array( 'Các mức giá này dùng để làm gì?', 'Làm cơ sở thu bổ sung nghĩa vụ tài chính (nếu có) do điều chỉnh quy hoạch; không phải giá bán căn hộ hay giá đất thị trường.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/phe-duyet-gia-dat-tai-mot-so-khu-phuc-hop-khu-du-lich-tren-dia-ban-3362597.html',
+		),
+	);
+
 	return $posts;
 }
