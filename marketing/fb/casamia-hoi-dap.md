@@ -30,8 +30,8 @@ Cách viết mỗi bài:
 | 8 | Forestside hay Waterside – chọn rừng dừa hay ven sông? | Cùng đất 250–336 m², song lập/đơn lập. Forestside 106 căn cạnh rừng dừa; Waterside 67 căn ven kênh, sông. | QA | biệt thự ven kênh, rừng dừa | 24/12 19:30 |
 | 9 | The Boutique là loại nhà gì? | Nhà liền kề, 46 căn, đất 169–178 m². | QA | dãy phố, đường nội khu | 25/12 09:30 |
 | 10 | Tiện ích nào đã có, cái nào còn "dự kiến"? | Đã hoàn thành: 5 công viên (Hill, Sport, Grand Central, Floral, Nipa), sân bóng rổ, khu vui chơi, gym ngoài trời, trường mầm non; cụm 7 sân pickleball (5/2026). Clubhouse: ảnh thực tế 18/12/2026 đang hoàn thiện nội thất. Hội nghị + khách sạn 5* dự kiến 2027; TTTM đang đàm phán đối tác. | QA, ảnh 18/12 | công viên, pickleball, clubhouse | 20/12 13:15 (bài Clubhouse, một phần); 25/12 19:30 |
-| 11 | Trong khu có trường học cho con nhỏ không? | Trường mầm non (đã hoàn thành theo CĐT); quy hoạch 553 có đất nhà trẻ 3.352,55 m². | QA, 553 | khu vui chơi trẻ em | |
-| 12 | Đặt cọc bao nhiêu để giữ căn? | Đặt cọc 300 triệu (CSBH 09/09/2026, áp dụng đến khi có chính sách thay thế). | CSBH | gia đình trước nhà | |
+| 11 | Trong khu có trường học cho con nhỏ không? | Trường mầm non (đã hoàn thành theo CĐT); quy hoạch 553 có đất nhà trẻ 3.352,55 m². | QA, 553 | khu vui chơi trẻ em | 26/12 09:30 |
+| 12 | Đặt cọc bao nhiêu để giữ căn? | Đặt cọc 300 triệu (CSBH 09/09/2026, áp dụng đến khi có chính sách thay thế). | CSBH | gia đình trước nhà | 26/12 19:30 |
 | 13 | Vay ngân hàng được bao nhiêu, ân hạn thế nào? | Hỗ trợ vay 70%, hỗ trợ lãi suất 0% 24 tháng, ân hạn nợ gốc 24 tháng (phương án vay). | CSBH | phòng khách, bếp | |
 | 14 | Không vay thì có lợi gì? | Phương án không vay: hưởng lãi suất 11% cho số tiền thanh toán sớm; chiết khấu thanh toán sớm 95%: Park Home 5%, Forestside 2% (thô) / 4% (nội thất); khách thân thiết Forestside +1%. | CSBH | | |
 | 15 | Nhận nhà thô hay nội thất – chênh nhau bao nhiêu? | Park Home: chiết khấu 3,5 tỷ khi nhận thô (quỹ căn quy định), giao T12/2026; nội thất giao T3/2027. Forestside: chiết khấu 4 tỷ khi nhận thô, giao T12/2026; nội thất giao T6/2027 (phương án không vay). | CSBH | nhà mẫu hoàn thiện vs nhà vườn | |
