@@ -13,7 +13,7 @@ TTS={
 F15_CU={'95%':'11,5%','70%':'4,5%','50%':'1%'}
 # chua co trang tren web, giu lai de dung khi can
 KHAC={'symphony-123-can-ho':{'95%':'8%'},'symphony-123-shop':{'95%':'10%','70%':'5%','50%':'3,5%'},'sonata':{'95%':'3%'},'panoma-shop':{'95%':'6%','70%':'1%'}}
-EB={'fours-tower':'For tower F2 under the policy from 26/09/2026, supplemented 17/10/2026. Early payment offers cannot be combined.','symphony-5':'Under the December 2026 sales policy.','s-light-tower':'Under policy 01/SL from 9/7/2026 and the penthouse supplement from 17/8/2026.','spana-tower':'Under policy 03 in force from 3/6/2026.','cora-tower':'Under policy 06.1 in force from 21/08/2026.','sun-solar':'Under policy CSBH04 in force from 7/8/2026.'}
+EB={'fours-tower':'For tower F2 under the policy from 26/09/2026, supplemented 17/10/2026. Early payment offers cannot be combined.','symphony-5':'Under the December 2026 sales policy.','s-light-tower':'Under policy 01/SL from 9/7/2026 and the penthouse supplement from 17/8/2026.','spana-tower':'Under policy 04 in force from 10/7/2026.','cora-tower':'Under policy 06.1 in force from 21/08/2026.','sun-solar':'Under policy CSBH04 in force from 7/8/2026.'}
 EN={}
 def gan(BAI):
     for k,ds in TTS.items():

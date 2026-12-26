@@ -140,10 +140,10 @@ BAI['s-light-tower']=dict(
  q=[('S-Light Tower ở đâu?','Góc đường 29 Tháng 3 và Nguyễn Đình Thi, phường Hòa Xuân, Đà Nẵng.'),('S-Light Tower có bao nhiêu căn?','830 căn hộ trong hai tòa SL1 và SL2, mỗi tòa 415 căn.'),('S-Light Tower giá bao nhiêu?','Căn một phòng ngủ cộng 49,3 m² tham khảo từ khoảng 3,01 tỷ đồng.'),('Khi nào nhận nhà?','Dự kiến 30/06/2028 khi đã trả đủ 70%.')],n=_n)
 BAI['spana-tower']=dict(
  tt='Spana Tower Hòa Xuân: mặt bằng, giá, lịch thanh toán',
- mo='Spana Tower là hai tòa tháp cửa ngõ Hòa Xuân, 1.237 căn hộ bên sông Cẩm Lệ. Xem mặt bằng từng tầng, diện tích, chính sách và lịch thanh toán 38 tháng.',
+ mo='Spana Tower là hai tòa tháp cửa ngõ Hòa Xuân, 1.187 căn hộ và 50 shophouse bên sông Cẩm Lệ. Xem mặt bằng từng tầng, diện tích, chính sách và lịch thanh toán 38 tháng.',
  anh='da/sp-bia',cau='Hai tòa tháp cửa ngõ Hòa Xuân, bên bờ sông Cẩm Lệ',
- so=[('1.237','căn hộ'),('22','tầng'),('52','căn penthouse tầng 22'),('6/2027','dự kiến nhận nhà')],
- tq=['Spana Tower gồm hai tòa S1 và S2 đứng hai bên trục đường vào khu đô thị Hòa Xuân. Qua sông là tới dự án, nên hai tòa tháp như cánh cổng đón người về nhà.','Tòa S1 có 661 căn, tòa S2 có 576 căn. Tầng 1 là dãy cửa hàng, tầng 2 dành trọn cho tiện ích, căn hộ bắt đầu từ tầng 3.'],
+ so=[('1.187','căn hộ'),('22','tầng'),('52','căn penthouse tầng 22'),('6/2027','dự kiến nhận nhà')],
+ tq=['Spana Tower gồm hai tòa S1 và S2 đứng hai bên trục đường vào khu đô thị Hòa Xuân. Qua sông là tới dự án, nên hai tòa tháp như cánh cổng đón người về nhà.','Dự án có 1.187 căn hộ và 50 shophouse: tòa S1 661 căn, tòa S2 576 căn. Tầng 1 là dãy cửa hàng, tầng 2 dành trọn cho tiện ích, căn hộ bắt đầu từ tầng 3.'],
  bang=[('Vị trí','Cửa ngõ Hòa Xuân, bên sông Cẩm Lệ, Đà Nẵng'),('Đơn vị phát triển','Sun Group'),('Quy mô','Tòa S1 661 căn, tòa S2 576 căn'),('Diện tích đất','4.163 m² và 3.572 m²'),('Chiều cao','22 tầng'),('Nhận nhà dự kiến','30/06/2027 khi đã trả 70%')],
  vt=['Từ Spana Tower qua sông là vào khu trung tâm, đi ngược lại là trọn khu Hòa Xuân với chợ, trường học và công viên. Bờ sông Cẩm Lệ ngay cạnh cho cư dân một chỗ chạy bộ mỗi sáng.'],
  gan=[('Ngay cạnh','Sông Cẩm Lệ, cầu Hòa Xuân'),('Trong khu','Chợ, trường học, hàng quán Hòa Xuân'),('Khoảng 10 phút','Sân bay quốc tế Đà Nẵng')],
@@ -154,12 +154,12 @@ BAI['spana-tower']=dict(
  mb=[('Tòa S1, tầng 3A đến 21','da/mb/sp-s1-3a','Tầng điển hình tòa S1'),('Tòa S2, tầng 8 đến 21','da/mb/sp-s2-8','Tầng điển hình tòa S2'),('Tòa S1, tầng 22','da/mb/sp-s1-22','Penthouse, 27 căn'),('Tòa S1, tầng 2','da/mb/sp-s1-2','Tầng tiện ích'),('Tòa S1, tầng 1','da/mb/sp-s1-1','Cửa hàng')],
  loai=[('Studio','Từ 2,45 tỷ','31,6 m²','Căn gọn, dễ cho thuê.'),('Một phòng ngủ cộng','Báo theo căn','54,2 m²','Thêm phòng nhỏ cho con.'),('Hai phòng ngủ','Báo theo căn','62 đến 79 m²','Nhiều kiểu, có căn góc.'),('Ba phòng ngủ','Báo theo căn','77 đến 95 m²','Căn góc nhìn sông.'),('Penthouse','52 căn','33,7 đến 96,5 m²','Tầng 22, làm được tầng lửng.')],
  gia=[('Studio 31,6 m²','Từ khoảng 2,45 tỷ'),('Penthouse một phòng ngủ, khoảng 53 m²','Từ khoảng 3,72 tỷ'),('Penthouse góc, trên 93 m²','7,43 đến 8,81 tỷ')],gia_t='Giá tham khảo tháng 12/2026',gia_n='Giá penthouse tính theo phương án trả sớm và tùy cách thanh toán. Căn nhìn sông có giá cao hơn.',
- cs=[('Quà an cư','3%'),('Không vay','Giảm 5%'),('Vay ngân hàng','Tới 70%, hỗ trợ lãi suất 24 tháng'),('Nhận nhà sớm','Trả đủ 70% được nhận nhà')],cs_n='Theo chính sách 03 áp dụng từ 3/6/2026. Mức giảm khi trả sớm thay đổi theo đợt.',
+ cs=[('Quà an cư','3%'),('Không vay','Giảm 5%'),('Vay ngân hàng','Tới 70%, hỗ trợ lãi suất 24 tháng'),('Nhận nhà sớm','Trả đủ 70% được nhận nhà')],cs_n='Theo chính sách 04 áp dụng từ 10/7/2026. Mức giảm khi trả sớm thay đổi theo đợt.',
  lich=[('Lịch thanh toán',[('15%','Ngày thứ 15'),('10% x 4','Ngày 60, 120, 210, 300'),('15%','Ngày 390, đủ 70%, nhận nhà'),('5% x 5','Từ ngày 510 đến ngày 990'),('5%','Đợt cuối, dự kiến 30/06/2029')],[('15%','Ngày thứ 10'),('70%','Ngân hàng giải ngân'),('10%','Ngày 60'),('5%','Đợt cuối khi bàn giao')])],lich_n='Phương án không vay giãn trong khoảng 38 tháng. Ngày tính từ ngày ký hợp đồng.',
  pl=['Dự án đủ điều kiện bán từ ngày 05/5/2026. VietinBank phát hành bảo lãnh.'],td=['Tháng 11/2026, tòa nhà đã lên khoảng tầng 10. Dự kiến nhận nhà 30/06/2027.'],
  ld=[('Vị trí cửa ngõ','Vừa vào khu đã tới nhà, ra trung tâm chỉ qua một cây cầu.'),('Nhận nhà sớm','Dự kiến giữa năm 2027, đã lên tới tầng 10.'),('Bên sông','Nhiều căn nhìn ra sông Cẩm Lệ.'),('Nhiều lựa chọn diện tích','Từ studio 31,6 m² tới penthouse gần 97 m².'),('Tiện ích trọn tầng 2','Hồ bơi, phòng tập, khu trẻ em, chỗ làm việc chung.')],
  can=['Gần đầu cầu nên giờ cao điểm có thể đông xe.','Căn hướng tây nên xem nắng chiều trước khi chọn.'],
- q=[('Spana Tower ở đâu?','Ở cửa ngõ khu đô thị Hòa Xuân, bên sông Cẩm Lệ, Đà Nẵng.'),('Spana Tower có bao nhiêu căn?','1.237 căn: tòa S1 661 căn, tòa S2 576 căn.'),('Spana Tower khi nào nhận nhà?','Dự kiến 30/06/2027 khi đã trả đủ 70%.'),('Spana Tower có hỗ trợ vay không?','Có, vay tới 70% và hỗ trợ lãi suất 24 tháng theo chính sách từ 3/6/2026.')],n=_n)
+ q=[('Spana Tower ở đâu?','Ở cửa ngõ khu đô thị Hòa Xuân, bên sông Cẩm Lệ, Đà Nẵng.'),('Spana Tower có bao nhiêu căn?','1.237 căn, gồm 1.187 căn hộ và 50 shophouse: tòa S1 661 căn, tòa S2 576 căn.'),('Spana Tower khi nào nhận nhà?','Dự kiến 30/06/2027 khi đã trả đủ 70%.'),('Spana Tower có hỗ trợ vay không?','Có, vay tới 70% và hỗ trợ lãi suất 24 tháng theo chính sách từ 10/7/2026.')],n=_n)
 BAI['cora-tower']=dict(
  tt='Cora Tower Hòa Xuân: mặt bằng, giá, chính sách mới',
  mo='Cora Tower gồm hai tòa 25 tầng tại vòng xoay 29 Tháng 3, Hòa Xuân, Đà Nẵng. Xem mặt bằng từng tầng, giá studio và một phòng ngủ, chính sách vay, pháp lý.',

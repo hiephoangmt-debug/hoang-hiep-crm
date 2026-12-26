@@ -152,12 +152,12 @@ html main>section :is(.warn,.tip){border:0!important;border-left:3px solid var(-
 html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-weight:500!important}
 @media(max-width:700px){html main>section table:not(:has(tr>:nth-child(3))) td:last-child{font-size:14.5px!important}html main>section table:not(:has(tr>:nth-child(3))) td:first-child{font-size:13px!important}}
 /* du an da co catalogue: anh va thong diep len truoc, bang so chinh sach xuong duoi */
-html #tong-quan.on:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])){display:flex!important;flex-direction:column}
-html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])) #psBox{order:5}
-html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])) details.tq-stat{order:6}
-html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])) .ps-ph{display:none!important}
-html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])) .da-p{border:0!important;padding-inline:0!important}
+html #tong-quan.on:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])){display:flex!important;flex-direction:column}
+html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])) #psBox{order:5}
+html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])) details.tq-stat{order:6}
+html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])) .ps-ph{display:none!important}
+html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])) .da-p{border:0!important;padding-inline:0!important}
 /* trang du an mo rieng: bo dau trang cu khi da co catalogue */
 html body:has(main>iframe[src*="/catalogue/"])>header.hero,html body:has(main>iframe[src*="/catalogue/"]) .hero{display:none!important}
 html main:has(>iframe[src*="/catalogue/"]){max-width:none!important;padding:0!important;margin:0!important;width:100%!important}
-html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"])) .panel.da-p{padding-block:6px 0!important}
+html #tong-quan:has(:is(iframe[src*="/du-an/fours/"],iframe[src*="/du-an/casamia/"],iframe[src*="/du-an/spana/"])) .panel.da-p{padding-block:6px 0!important}
