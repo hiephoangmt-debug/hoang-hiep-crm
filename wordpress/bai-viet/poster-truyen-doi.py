@@ -8,7 +8,7 @@ Bố cục (vuông 1080 hoặc dọc 1080x1350):
   Dòng 2 có chữ nhỏ không chân (Be Vietnam Pro) đứng bên trái, 2 dòng.
 - Dưới: ảnh dự án, mép trên mờ dần vào nền.
 
-Kiểu 2 "anh-tran" (ảnh tràn khung, chữ hoa mảnh + chữ viết tay WindSong): xem main_anh_tran.
+Kiểu 2 "anh-tran" (ảnh tràn khung, chữ hoa mảnh + chữ viết tay Great Vibes): xem main_anh_tran.
 
 Chạy: python3.13 poster-truyen-doi.py <spec.json> <thư mục ảnh hh-crm/img> <ảnh ra.jpg>
 spec: {"size": [1080,1080], "palette": "hoang-hiep" (mặc định) | "dong", "brand": "HOÀNG HIỆP", "brand_sub": "TƯ VẤN BẤT ĐỘNG SẢN",
@@ -131,7 +131,7 @@ def main(spec_path, img_dir, out):
 
 def main_anh_tran(s, img_dir, out):
     """Kiểu 2 – ảnh tràn khung (tham khảo "Find your own corner"): ảnh phủ tối, chữ hoa mảnh trắng,
-    chữ viết tay mảnh (WindSong) đè lệch phải, câu phụ giữa hai đường kẻ, tên thương hiệu nhỏ dưới cùng.
+    chữ viết tay (Great Vibes, anh Hiệp chọn 26/12) đè lệch phải, câu phụ giữa hai đường kẻ, tên thương hiệu nhỏ dưới cùng.
     spec: {"layout": "anh-tran", "line1": "SỐNG TRỌN", "script": "Tầng thượng", "sub": "...", "photo": "...", "accent": "cam"|"trang"}"""
     w, h = s.get('size', [1080, 1080])
     k = w / 1080
@@ -154,7 +154,7 @@ def main_anh_tran(s, img_dir, out):
     d.text((w / 2, cy), s['line1'], font=big, fill=white, anchor='ms')
     bb = d.textbbox((w / 2, cy), s['line1'], font=big, anchor='ms')
     if s.get('script'):
-        sf = font('WindSong-Medium.ttf', round(s.get('script_size', 118) * k))
+        sf = font(s.get('script_font', 'GreatVibes-Regular.ttf'), round(s.get('script_size', 124) * k))  # anh Hiệp chọn Great Vibes 26/12
         d.text((bb[2] - 10 * k, bb[3] + 48 * k), s['script'], font=sf, fill=accent, anchor='rm')
     if s.get('sub'):
         sb = font('BeVietnamPro-Medium.ttf', round(34 * k))
