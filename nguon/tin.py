@@ -95,7 +95,5 @@ from tin_nhaan import X as NH
 TIN.insert(0,NH)
 from tin_giai import X as GT
 TIN.insert(0,GT)
-from tin_booking import X as BK
-TIN.insert(0,BK)
 for x in TIN:
     if x['s']=='casamia-balanca-park-home-m-village': x['dgv']='25/12/2026, cập nhật ngày 26/12/2026';x['sua']='2026-12-26'

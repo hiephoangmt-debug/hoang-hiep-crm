@@ -142,7 +142,7 @@ for i,x in enumerate(VH):
 <p class="mo1">{x['m']}</p>
 {''.join(f'<section><h2>{a}</h2>'+''.join(map(doan,b))+'</section>' for a,b in x['b'])}
 <section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if k==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for k,(a,b) in enumerate(x['q']))}</div></section>
-<p class="nt">Đăng bởi TATI Collection ngày 25/12/2026. Các chi tiết đời thường trong bài được viết lại từ nhịp sống chung của đội ngũ, không nói về riêng một ai.</p>
+<p class="nt">Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}. Các chi tiết đời thường trong bài được viết lại từ nhịp sống chung của đội ngũ, không nói về riêng một ai.</p>
 <div class="row"><button class="btn f" type="button" id="cse">Chia sẻ câu chuyện này</button><a class="btn" href="../../tuyen-dung/">Xem vị trí đang tuyển</a></div><p class="ngay" id="csb" role="status" hidden>Đã chép đường dẫn, bạn dán vào nơi muốn gửi</p><script>document.getElementById("cse").onclick=async()=>{{const u=location.origin+location.pathname;try{{if(navigator.share){{await navigator.share({{title:document.querySelector("h1").textContent,url:u}});return}}await navigator.clipboard.writeText(u);document.getElementById("csb").hidden=false}}catch(e){{}}}}</script></main>
 <section class="band kha"><h2>Câu chuyện khác</h2><div class="tin">{''.join(the_vh(y) for y in kh).replace('src="img/','src="../../img/').replace('href="van-hoa/','href="../')}</div></section>'''
     d=f'{G}/site/van-hoa/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['t'],x['m'],u,x['a'],ld,h,muc='bai-vh').replace('<a href="../../tin-tuc/">Tin tức</a>','<a href="../../van-hoa/">Văn hóa</a>',1))
