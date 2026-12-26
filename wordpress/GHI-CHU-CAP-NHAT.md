@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.599
+- Áp một lần chiết khấu tháng 01/2027 lên giá trị thật của 8 trang dự án chưa được thay (Cora, FourS, Symphony, Sun Solar).
+- Bài M Village rev 3: đồng bộ lại để hiện ảnh trải nghiệm.
+
 ## 2.20.598
 - Chiết khấu thanh toán sớm tháng 01/2027 (hạn 25/01/2027) cho 12 trang dự án Sun Group Đà Nẵng (data-sun-chinh-sach-01-2027.php), bản dịch EN/KO.
 - Penthouse Spana Tower: chính sách 01/2027 (quà an cư 3%, không vay 5%, TT sớm 5%, hỗ trợ lãi suất 22 tháng, giá từ 3,7 tỷ).

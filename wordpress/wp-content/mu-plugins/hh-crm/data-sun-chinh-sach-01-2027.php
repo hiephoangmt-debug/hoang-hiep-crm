@@ -121,3 +121,48 @@ add_filter(
 	},
 	101
 );
+
+/**
+ * Áp một lần lên dữ liệu đang có trên web (26/12/2026): bộ lọc trên chỉ thay khi giá trị trên web khớp đúng bản cũ,
+ * một số trang lệch vài ký tự nên chưa được thay. Ở đây đọc giá trị thật của từng trang và thay các dòng "Thanh toán sớm …".
+ */
+add_action(
+	'init',
+	static function () {
+		if ( 1 <= (int) get_option( 'hh_tts_01_2027_apply' ) ) {
+			return;
+		}
+		$all    = hh_sun_tts_01_2027();
+		$custom = hh_sun_tts_01_custom();
+		foreach ( $all as $slug => $groups ) {
+			$post = get_page_by_path( $slug, OBJECT, 'du-an' );
+			if ( ! $post ) {
+				continue;
+			}
+			$pol = (string) get_post_meta( $post->ID, 'hh_p_policy', true );
+			if ( '' !== $pol ) {
+				$new = str_replace( 'Thông tin tham khảo 12/2026', 'Thông tin tham khảo 01/2027', hh_sun_tts_12_swap( $pol, hh_sun_tts_01_lines( $groups ) ) );
+				if ( $new !== $pol ) {
+					update_post_meta( $post->ID, 'hh_p_policy', $new );
+				}
+			}
+			$tab = (string) get_post_meta( $post->ID, 'hh_p_discount_table', true );
+			if ( '' !== trim( $tab ) && empty( $custom[ $slug ]['hh_p_discount_table'] ) ) {
+				$new = hh_sun_tts_12_swap( $tab, hh_sun_tts_01_rows( $groups ) );
+				if ( $new !== $tab ) {
+					update_post_meta( $post->ID, 'hh_p_discount_table', $new );
+				}
+			}
+			foreach ( $custom[ $slug ] ?? array() as $key => $map ) {
+				$cur = (string) get_post_meta( $post->ID, $key, true );
+				$new = strtr( $cur, $map );
+				if ( '' !== $cur && $new !== $cur ) {
+					update_post_meta( $post->ID, $key, $new );
+				}
+			}
+			clean_post_cache( $post->ID );
+		}
+		update_option( 'hh_tts_01_2027_apply', 1, false );
+	},
+	30
+);
