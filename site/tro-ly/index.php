@@ -1,7 +1,7 @@
 <?php
 /* Cau noi chat TATI -> chat AI cua hiephoangmt.com (cung chu so huu). Khong chua khoa API nao o day. */
 header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
-const NGUON = 'https://hiephoangmt.com';
+const NGUON = 'https://hiephoangmt.com'; const HOP = 'lienhe@tati-collection.com';
 const TRANG = ['casamia-balanca'=>'casamia-balanca-hoi-an','sun-saphia'=>'sun-saphia-residence','fours-tower'=>'fours-tower','symphony-5'=>'symphony-5-sun-symphony-residence','s-light-tower'=>'s-light-tower','spana-tower'=>'spana-tower','cora-tower'=>'cora-tower','sun-galaxy'=>'sun-galaxy-complex','sun-solar'=>'sun-solar-residence'];
 const TEN = ['casamia-balanca'=>'Casamia Balanca','sun-saphia'=>'Sun Saphia Residence','fours-tower'=>'FourS Tower','symphony-5'=>'Sun Symphony 5','s-light-tower'=>'S-Light Tower','spana-tower'=>'Spana Tower','cora-tower'=>'Cora Tower','sun-galaxy'=>'Sun Galaxy Complex','sun-solar'=>'Sun Solar Residence'];
 function ra($a, $m = 200) { http_response_code($m); echo json_encode($a, JSON_UNESCAPED_UNICODE); exit; }
@@ -21,6 +21,17 @@ function ma($k) {
 	if ($m === 200 && (preg_match('/HH_CHAT\s*=\s*\{.*?"page"\s*:\s*"?(\d+)/s', $h, $x) || preg_match('/\bpostid-(\d+)/', $h, $x))) $id = (int) $x[1];
 	if ($id) @file_put_contents($f, $id, LOCK_EX);
 	return $id;
+}
+/* Khach de lai so: gui thu bao, moi so trong mot cuoc chat chi bao mot lan */
+function bao($conv, $noi, $ls, $url) {
+	$cuoi = (string) (end($ls)['text'] ?? '');
+	if (!preg_match('/(?<!\d)(?:\+?84|0)[ .\-]?[35789](?:[ .\-]?\d){8}(?!\d)/', $cuoi, $x)) return false;
+	$so = preg_replace('/^\+?84/', '0', preg_replace('/[^\d+]/', '', $x[0]));
+	$f = kho() . '/d-b' . md5($conv . $so); if (is_file($f)) return true;
+	$chu = "Khách để lại số trên tati-collection.com\n\nSố Zalo: $so\nTrang: $noi\nĐường dẫn: $url\nThời gian: " . (new DateTime('now', new DateTimeZone('Asia/Ho_Chi_Minh')))->format('H:i d/m/Y') . "\n\nNội dung:\n";
+	foreach ($ls as $m) $chu .= ($m['role'] === 'user' ? 'Khách: ' : 'Trợ lý: ') . $m['text'] . "\n";
+	$ok = @mail(HOP, mb_encode_mimeheader("Khách mới TATI: $so, $noi", 'UTF-8', 'B', "\r\n"), chunk_split(base64_encode($chu)), implode("\r\n", ['MIME-Version: 1.0', 'From: TATI Collection <' . HOP . '>', 'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64']), '-f' . HOP);
+	if ($ok) @file_put_contents($f, '1', LOCK_EX); return $ok;
 }
 /* Dem luot theo dia chi va ca ngay */
 function qua($ten, $giay, $toida) {
@@ -48,6 +59,8 @@ $mo = ''; while ($ls && $ls[0]['role'] === 'assistant') $mo = array_shift($ls)['
 if (!$ls || end($ls)['role'] !== 'user') ra(['ok'=>false], 400);
 $conv = substr(preg_replace('/[^a-z0-9]/', '', strtolower((string) ($v['c'] ?? ''))), 0, 24); if (strlen($conv) < 8) ra(['ok'=>false], 400);
 $dk = !empty($v['dk']); /* form dang ky: chi can luu so */
+$noi = $k ? TEN[$k] : (($v['muc'] ?? '') === 'tuyen-dung' ? 'Tuyển dụng' : 'Trang chung');
+$thu = empty($v['hs']) && bao($conv, $noi, $ls, 'https://tati-collection.com/' . ($k ? "du-an/$k/" : '')); /* hs: ho so ung tuyen da co thu rieng */
 $dan = 'Tôi đang xem ' . ($k ? 'trang dự án ' . TEN[$k] : 'danh sách dự án') . ' trên website TATI Collection do anh Hiệp quản lý. Nhờ em trả lời thẳng câu hỏi, ngắn gọn, không cần giới thiệu lại bản thân, không gửi đường link' . ($k ? ', chỉ nói về dự án này' : '') . '.';
 $dan .= ' Không dùng từ rẻ hoặc đắt, chỉ nói mức giá cụ thể.';
 const MUC = ['tong-quan'=>'tổng quan','vi-tri'=>'vị trí','tien-ich'=>'tiện ích','xem-3d'=>'bản 3D','mat-bang'=>'mặt bằng','loai-nha'=>'các loại căn','gioi-han'=>'penthouse và shophouse','gia'=>'giá','chinh-sach'=>'lịch thanh toán','phap-ly'=>'pháp lý','tien-do'=>'tiến độ','lien-he'=>'hẹn xem nhà','tuyen-dung'=>'tuyển dụng','van-hoa'=>'văn hóa công ty','bai-vh'=>'văn hóa công ty','bo-suu-tap'=>'danh sách dự án','ban-do'=>'bản đồ dự án'];
@@ -74,7 +87,7 @@ $ls = array_merge($dau, array_slice($ls, -6));
 $url = 'https://tati-collection.com/' . ($k ? "du-an/$k/" : ($muc === 'tuyen-dung' ? 'tuyen-dung/' : ''));
 [$m, $r] = goi(NGUON . '/wp-admin/admin-ajax.php', ['action'=>'hh_chat', 'conv'=>'tati' . $conv, 'page'=>ma($k), 'lang'=>$en ? 'en' : 'vi', 'messages'=>json_encode($ls, JSON_UNESCAPED_UNICODE), 'src_url'=>$url, 'src_title'=>'TATI Collection' . ($k ? ' - ' . TEN[$k] : ''), 'src_first'=>'https://tati-collection.com/?utm_source=tati-collection&utm_medium=chat']);
 $d = json_decode($r, true); $t = trim((string) ($d['data']['reply'] ?? '')); $che = (string) ($d['data']['mode'] ?? '');
-if ($dk && $m === 200 && !empty($d['data']['lead'])) ra(['ok'=>true, 'so'=>true]);
+if ($dk && ($thu || ($m === 200 && !empty($d['data']['lead'])))) ra(['ok'=>true, 'so'=>true]);
 if ($m !== 200 || $t === '' || $che === 'limit') ra(['ok'=>false, 'ly'=>'ban'], 502);
 $t = preg_replace('/\[([^\]]+)\]\((?:https?:)?[^)]*\)/u', '$1', $t);
 $t = preg_replace('~(?:https?://|www\.)\S+|hiephoangmt\.com\S*~iu', '', $t);
