@@ -22,7 +22,7 @@ add_action(
 		$src  = 'https://tracker.metricool.com/resources/be.js';
 		$hash = HH_METRICOOL_HASH;
 		// Chỉ tải khi khách đã bấm Đồng ý cookie (cookie-dong-y.php gọi window.hhMetricool() lúc bấm).
-		echo '<script data-no-optimize="1" data-cfasync="false">window.hhMetricool=function(){if(window.hhMcDone)return;window.hhMcDone=1;var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="' . esc_attr( $src ) . '",c.onload=function(){beTracker.t({hash:"' . esc_html( $hash ) . '"})},b.appendChild(c)};(function(){var v="";try{v=localStorage.getItem("hh_consent")||""}catch(e){}if(!v){var m=document.cookie.match(/(?:^|; )hh_consent=([^;]+)/);v=m?m[1]:""}if(v==="yes")window.hhMetricool()})();</script>' . "\n";
+		echo '<script data-no-optimize="1" data-cfasync="false">window.hhMetricool=function(){if(window.hhMcDone)return;window.hhMcDone=1;var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="' . esc_attr( $src ) . '",c.onload=function(){beTracker.t({hash:"' . esc_html( $hash ) . '"})},b.appendChild(c)};(function(){var v="";try{v=localStorage.getItem("hh_consent")||""}catch(e){}if(!v){var m=document.cookie.match(/(?:^|; )hh_consent=([^;]+)/);v=m?m[1]:""}if(v!=="no")window.hhMetricool()})();</script>' . "\n";
 	},
 	20
 );

@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.600 (giao diện 2.16.96)
+- Tắt khung hỏi cookie theo yêu cầu anh Hiệp 26/12: Google Analytics và Metricool đếm mọi khách; bỏ link "Cài đặt cookie" ở chân trang; sửa đoạn cookie trong trang chính sách dữ liệu.
+
 ## 2.20.599
 - Áp một lần chiết khấu tháng 01/2027 lên giá trị thật của 8 trang dự án chưa được thay (Cora, FourS, Symphony, Sun Solar).
 - Bài M Village rev 3: đồng bộ lại để hiện ảnh trải nghiệm.

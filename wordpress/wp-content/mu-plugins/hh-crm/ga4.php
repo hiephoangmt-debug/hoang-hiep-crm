@@ -21,7 +21,7 @@ add_action( 'wp_head', function () {
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 (function(){var c='';try{c=localStorage.getItem('hh_consent')||'';}catch(e){}if(!c){var m=document.cookie.match(/(?:^|; )hh_consent=([^;]+)/);c=m?m[1]:'';}
-var g=c==='yes'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});})();
+var g=c==='no'?'denied':'granted'; // 26/12/2026: tắt khung hỏi cookie, mặc định đếm mọi khách (trừ ai đã từng bấm Từ chối).gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});})();
 gtag('js',new Date());gtag('config','<?php echo $id; // phpcs:ignore ?>');
 (function(){
 try{var q=new URLSearchParams(location.search);if(q.get('lien-he')==='ok'){gtag('event','generate_lead',{event_label:'form-web',page_path:location.pathname});}}catch(e){}

@@ -8,6 +8,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// 26/12/2026: anh Hiệp yêu cầu tắt khung hỏi cookie, thống kê đếm mọi khách (GA4 và Metricool chạy cho tất cả).
+return;
+
 add_action(
 	'wp_footer',
 	static function () {
