@@ -622,3 +622,5 @@
 | 26/12/2026 | Casamia | 09:30 | Hỏi đáp Casamia 11 – trường học cho con nhỏ (mầm non, đất nhà trẻ 3.352,55 m², QĐ 553) – thẻ + 3 ảnh – 486226283; Threads 09:35 (486247768), TikTok 09:45 (486247901) | /du-an/casamia-balanca-hoi-an/ |
 | 26/12/2026 | Sun | 19:00 | Sun Cosmo Residence tổng quan: 3,5 ha, ~650 căn hộ, 38 shop, 101 nhà phố, 45 biệt thự – 1 thẻ – 486227205; Threads 19:05 (486248041), TikTok 19:15 (486248169) | /du-an/sun-cosmo-residence/ |
 | 26/12/2026 | Casamia | 19:30 | Hỏi đáp Casamia 12 – đặt cọc 300 triệu (CSBH 09/09/2026) – thẻ + 3 ảnh – 486227378; Threads 19:35 (486249359), TikTok 19:45 (486249485) | /du-an/casamia-balanca-hoi-an/ |
+| 26/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (bài web 25/12 17:30, thay dòng lịch "Bảng so sánh 7 dự án ven biển" → dời): Vị trí Hoiana Shores Golf Villas – hook: "Biệt thự không nằm sát biển thì có thiệt không?" – thẻ hh-hoiana-golf-2612-x – 486310936 | /vi-tri-hoiana-shores-golf-villas/ |
+| CHỜ | Hoàng Hiệp | 27/12+ | Lịch 26/12 11:00 "Bảng so sánh 7 dự án ven biển Võ Nguyên Giáp – bản cập nhật cuối năm" bị tin mới thay | — |
