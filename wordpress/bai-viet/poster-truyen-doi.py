@@ -8,6 +8,8 @@ Bố cục (vuông 1080 hoặc dọc 1080x1350):
   Dòng 2 có chữ nhỏ không chân (Be Vietnam Pro) đứng bên trái, 2 dòng.
 - Dưới: ảnh dự án, mép trên mờ dần vào nền.
 
+Kiểu 2 "anh-tran" (ảnh tràn khung, chữ hoa mảnh + chữ viết tay WindSong): xem main_anh_tran.
+
 Chạy: python3.13 poster-truyen-doi.py <spec.json> <thư mục ảnh hh-crm/img> <ảnh ra.jpg>
 spec: {"size": [1080,1080], "palette": "hoang-hiep" (mặc định) | "dong", "brand": "HOÀNG HIỆP", "brand_sub": "TƯ VẤN BẤT ĐỘNG SẢN",
        "script": "Sống", "line1": "TRẦN 7 MÉT", "small": ["PENTHOUSE", "SPANA TOWER"], "line2": "TẦNG 22",
@@ -77,6 +79,8 @@ def gradient_text(canvas, xy, text, f, anchor='la'):
 def main(spec_path, img_dir, out):
     global P
     s = json.load(open(spec_path, encoding='utf-8'))
+    if s.get('layout') == 'anh-tran':
+        return main_anh_tran(s, img_dir, out)
     P = PALETTES[s.get('palette', 'hoang-hiep')]
     w, h = s.get('size', [1080, 1080])
     k = w / 1080
@@ -121,6 +125,49 @@ def main(spec_path, img_dir, out):
             d.text((b2[0] - 22 * k, mid + (i - 0.5) * 32 * k), t, font=sm, fill=P['small'], anchor='rm')
     if s.get('note'):
         d.text((w - 24 * k, h - 22 * k), s['note'], font=font('BeVietnamPro-Medium.ttf', round(14 * k)), fill=(255, 255, 255), anchor='rs', stroke_width=1, stroke_fill=(60, 40, 30))
+    im.save(out, quality=86, optimize=True, progressive=True)
+    print(out, im.size, Path(out).stat().st_size // 1024, 'KB')
+
+
+def main_anh_tran(s, img_dir, out):
+    """Kiểu 2 – ảnh tràn khung (tham khảo "Find your own corner"): ảnh phủ tối, chữ hoa mảnh trắng,
+    chữ viết tay mảnh (WindSong) đè lệch phải, câu phụ giữa hai đường kẻ, tên thương hiệu nhỏ dưới cùng.
+    spec: {"layout": "anh-tran", "line1": "SỐNG TRỌN", "script": "Tầng thượng", "sub": "...", "photo": "...", "accent": "cam"|"trang"}"""
+    w, h = s.get('size', [1080, 1080])
+    k = w / 1080
+    ph = Image.open(Path(img_dir) / s['photo']).convert('RGB')
+    r = max(w / ph.width, h / ph.height)
+    ph = ph.resize((math.ceil(ph.width * r), math.ceil(ph.height * r)))
+    im = ph.crop(((ph.width - w) // 2, (ph.height - h) // 2, (ph.width - w) // 2 + w, (ph.height - h) // 2 + h))
+    # Phủ tối navy nhẹ, đậm hơn ở giữa (chỗ đặt chữ).
+    ov = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for y in range(h):
+        t = 1 - abs(y / h - 0.48) * 1.6
+        od.line([(0, y), (w, y)], fill=(11, 36, 71, round(80 + 95 * max(0, t))))
+    im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
+    d = ImageDraw.Draw(im)
+    white = (255, 255, 255)
+    accent = (255, 138, 61) if s.get('accent', 'cam') == 'cam' else white
+    big = font('CormorantGaramond[wght].ttf', round(s.get('big', 150) * k), 'Light')
+    cy = h * s.get('y', 0.40)
+    d.text((w / 2, cy), s['line1'], font=big, fill=white, anchor='ms')
+    bb = d.textbbox((w / 2, cy), s['line1'], font=big, anchor='ms')
+    if s.get('script'):
+        sf = font('WindSong-Medium.ttf', round(s.get('script_size', 118) * k))
+        d.text((bb[2] - 10 * k, bb[3] + 48 * k), s['script'], font=sf, fill=accent, anchor='rm')
+    if s.get('sub'):
+        sb = font('BeVietnamPro-Medium.ttf', round(34 * k))
+        y = bb[3] + 175 * k
+        tw = d.textlength(s['sub'], font=sb)
+        x0, x1 = w / 2 - tw / 2 - 40 * k, w / 2 + tw / 2 + 40 * k
+        for yy in (y - 34 * k, y + 30 * k):
+            d.line([(x0, yy), (x1, yy)], fill=white + (0,), width=max(1, round(1.5 * k)))
+        d.text((w / 2, y), s['sub'], font=sb, fill=white, anchor='mm')
+    fb = font('CormorantGaramond[wght].ttf', round(30 * k), 'SemiBold')
+    d.text((w / 2, h - 60 * k), ' '.join(s.get('brand', 'HOÀNG HIỆP')), font=fb, fill=white, anchor='mm')
+    if s.get('note'):
+        d.text((w - 24 * k, h - 22 * k), s['note'], font=font('BeVietnamPro-Medium.ttf', round(14 * k)), fill=white, anchor='rs')
     im.save(out, quality=86, optimize=True, progressive=True)
     print(out, im.size, Path(out).stat().st_size // 1024, 'KB')
 
