@@ -1,0 +1,68 @@
+from tin_sau2 import EN,TK,_k,_t
+S='nhaan-resort-spa-hoi-an-vuon-treo'
+TK[S]=('NHAAN Resort & Spa Hoi An','NHAAN Resort & Spa Hoi An')
+EN['Câu hỏi thường gặp về NHAAN Resort & Spa Hoi An']='Common questions about NHAAN Resort & Spa Hoi An'
+EN['. Đăng bởi TATI Collection ngày 26/12/2026.']='. Published by TATI Collection on 26/12/2026.'
+h=lambda v,e:dict(h3=(v,e))
+a=lambda f,v,e:dict(hinh=f'nhaan-{f}.jpg',n=(v,e))
+B=[
+(('NHAAN Resort Hội An: khu vườn không nằm dưới đất','NHAAN Resort Hội An: a garden that left the ground'),[
+ ('Ở phố cổ, cây thường mọc trên mái ngói. Một bụi dương xỉ bám vào khe, một nhánh hoa giấy vắt qua tường vàng. Không ai trồng, vậy mà ai đi qua cũng ngước nhìn.','In the old town, plants grow on the roofs. A fern takes hold in a crack, a branch of bougainvillea leans over a yellow wall. Nobody planted them, yet everyone who passes looks up.'),
+ ('Cách đó khoảng 5 km, bên sông Cổ Cò, có một nơi khiến bạn cũng phải ngước nhìn như thế. Những hộp ban công bằng bê tông thô nhô ra, thụt vào, và từ mép mỗi hộp, cây đổ xuống từng lớp. Đứng dưới sân nhìn lên, bạn không biết nên gọi đó là một tòa nhà có cây, hay một triền cây có người ở.','About 5 km away on the Cổ Cò River there is a place that makes you look up in the same way. Balconies like boxes of raw concrete step out and back, and greenery spills from every edge. From the courtyard it is hard to say whether this is a building with plants, or a hillside of plants with people living in it.'),
+ ('Đó là NHAAN Resort & Spa Hoi An, khu nghỉ dưỡng 174 phòng khai trương ngày 31/7/2026 tại phường Hội An Đông, Đà Nẵng.','This is NHAAN Resort & Spa Hoi An, a 174-room resort that opened on 31/7/2026 in Hội An Đông ward, Da Nang.')]),
+(('Vườn treo NHAAN: kiến trúc của Võ Trọng Nghĩa','The hanging gardens of NHAAN: architecture by Võ Trọng Nghĩa'),[
+ a('vuon-treo','Mặt đứng khu phòng nghỉ, ban công so le phủ cây','The guest-room façade, with staggered balconies covered in greenery'),
+ ('Kiến trúc sư Võ Trọng Nghĩa lấy ý từ hình khối mái ngói phố Hội, rồi đặt những khoảng xanh lên mái và xen giữa các khối nhà. Bê tông để thô, đá granite và đá sa thạch giữ nguyên thớ. Vật liệu càng mộc, màu lá càng nổi.','Architect Võ Trọng Nghĩa drew on the shapes of the old town’s tiled roofs, then placed greenery on the roofs and between the blocks. The concrete is left raw, the granite and sandstone keep their grain. The plainer the material, the brighter the leaves.'),
+ h('Cây trên cao làm được gì cho người ở dưới?','What do plants up high do for the people below?'),
+ ('Một lớp lá trước cửa kính che bớt nắng gắt, làm dịu ánh sáng hắt vào phòng và giữ cho ban công kín đáo hơn. Sáng ra, thứ đầu tiên bạn thấy không phải tường nhà đối diện mà là lá. Nhìn xa mới tới sông.','A layer of leaves in front of the glass softens harsh sun, calms the light entering the room and keeps the balcony more private. In the morning the first thing you see is not the wall opposite but leaves. The river comes after.'),
+ h('Vì sao chọn cây bản địa?','Why native plants?'),
+ ('Cau, dừa, dừa nước, phong ba đều là cây quen gió biển và nắng miền Trung. Trồng cây hợp đất thì vườn khỏe lâu, ít phải thay. Bài học này đúng với cả một căn nhà phố: chọn cây chịu được chỗ mình ở, đừng chọn cây chỉ đẹp trong ảnh.','Areca palm, coconut, nipa palm and heliotrope tree all know the sea wind and the central Vietnamese sun. Plants that suit the place stay healthy longer and need replacing less. The lesson holds for a townhouse too: choose what can live where you live, not what only looks good in a photo.')]),
+(('Tên gọi NHAAN: “Nhà” và “An”','The name NHAAN: “home” and “peace”'),[
+ dict(trich=('Nhà là nơi về. An là lúc thấy lòng nhẹ. Ghép lại thành tên một khu nghỉ, và cũng là điều ai cũng tìm khi chọn chỗ ở.','Nhà is where you return. An is when the heart feels light. Together they name a resort, and also what everyone looks for in a home.')),
+ ('NHAAN là khu nghỉ đầu tiên tại Việt Nam và Đông Nam Á thuộc Tapestry Collection by Hilton, dòng khách sạn mà mỗi nơi giữ cá tính riêng thay vì làm theo một khuôn. Chủ đầu tư là Tập đoàn Đạt Phương, tổng vốn khoảng 820 tỷ đồng.','NHAAN is the first resort in Vietnam and Southeast Asia in Tapestry Collection by Hilton, a group in which each hotel keeps its own character rather than following one mould. The developer is Đạt Phương Group, with an investment of about VND 820 billion.'),
+ dict(so=[(('174','174'),('phòng và suite','rooms and suites')),(('5 km','5 km'),('tới phố cổ Hội An','to Hội An old town')),(('750 m','750 m'),('tới biển Cửa Đại','to Cửa Đại beach'))])]),
+(('Một ngày ở NHAAN Resort & Spa Hoi An','A day at NHAAN Resort & Spa Hoi An'),[
+ h('Buổi sáng: mở cửa ra là cây','Morning: open the door to greenery'),
+ a('phong','Phòng nghỉ nhìn ra ban công trồng cây','A guest room opening onto a planted balcony'),
+ ('Phòng dùng gỗ sáng màu, tường xám nhạt, gối màu đất nung như màu tường phố Hội. Kéo rèm, bước ra ban công, ngồi xuống chiếc ghế gỗ với ly cà phê. Khoảng mười phút ấy có khi là phần đáng nhớ nhất của chuyến đi.','Rooms use pale timber, soft grey walls and cushions the colour of terracotta, like the walls of the old town. Draw the curtain, step out and sit on the wooden chair with a coffee. Those ten minutes may be the part of the trip you remember most.'),
+ h('Buổi trưa: nghe nước chảy','Midday: listen to the water'),
+ a('ho-rieng','Góc hồ bơi nhìn ra kênh và hàng dừa','A corner of the pool facing the canal and the palms'),
+ ('Một số hạng phòng mở thẳng ra hồ bơi. Trên mái là khu spa và sàn yoga. Trẻ con có câu lạc bộ riêng, người lớn có thể học làm gốm, chạm gỗ, làm đèn lồng, những nghề nuôi sống Hội An từ mấy trăm năm trước.','Some room types open straight onto the pool. The spa and a yoga deck are on the roof. Children have their own club, while adults can try pottery, wood carving or lantern making, crafts that sustained Hội An for centuries.'),
+ h('Buổi tối: đèn lên trên mặt hồ','Evening: lights on the water'),
+ a('ho-boi','Hồ bơi vô cực lúc chạng vạng','The infinity pool at dusk'),
+ ('Khi trời chuyển tím, đèn trong từng ban công sáng lên, in xuống dòng kênh. Từ xa nhìn lại, cả khu nhà giống một chùm đèn lồng lớn treo giữa vườn.','As the sky turns violet, the balconies light up one by one and shine on the canal. From a distance the whole building looks like a great cluster of lanterns hung in a garden.')]),
+(('NHAAN, Casamia Hội An và Casamia Balanca khác nhau thế nào?','NHAAN, Casamia Hội An and Casamia Balanca: what is the difference?'),[
+ ('Ba cái tên này hay bị gọi lẫn. Cả ba đều do Đạt Phương phát triển ở phía đông Hội An, nhưng là ba nơi khác nhau.','The three names are often mixed up. All were developed by Đạt Phương on the eastern side of Hội An, but they are three different places.'),
+ [(('NHAAN Resort & Spa','NHAAN Resort & Spa'),('Khách sạn 174 phòng mang thương hiệu Tapestry Collection by Hilton. Bạn đến ở theo đêm','A 174-room hotel under the Tapestry Collection by Hilton brand. You stay by the night')),
+  (('Casamia Hội An','Casamia Hội An'),('Khu nhà ở và biệt thự 216 căn trên 15,6 ha. NHAAN nằm trong khu này','A community of 216 homes and villas on 15.6 ha. NHAAN sits inside it')),
+  (('Casamia Balanca','Casamia Balanca'),('Dự án tiếp theo, 363 căn trên 31,1 ha, đang mở bán. Kiến trúc và cảnh quan cũng của Võ Trọng Nghĩa','The next project, 363 homes on 31.1 ha, now on sale. Architecture and landscape are also by Võ Trọng Nghĩa'))],
+ a('ven-kenh','Lối dạo ven kênh và những mái ngói trong khu Casamia Hội An','A canal-side path and tiled roofs in Casamia Hội An'),
+ ('Vì vậy khi xem ảnh vườn treo trên mạng, bạn nhớ hỏi ảnh chụp ở đâu. Ảnh trong bài này là NHAAN và khu Casamia Hội An, không phải nhà đang bán tại Casamia Balanca.','So when you see photos of hanging gardens online, ask where they were taken. The pictures in this article show NHAAN and Casamia Hội An, not the homes on sale at Casamia Balanca.')]),
+(('Khu nghỉ dưỡng ở Hội An nói gì với người mua nhà?','What does a Hội An resort tell home buyers?'),[
+ h('Một công trình đã xong để xem tận mắt','A finished work you can see for yourself'),
+ ('Bản vẽ nào cũng đẹp. Công trình đã chạy mới cho biết chủ đầu tư làm tới đâu. Hãy tới NHAAN uống một ly cà phê, sờ vào tường, nhìn góc cửa, xem cây sau vài tháng còn xanh không. Đó là cách kiểm tra đơn giản nhất.','Every drawing is beautiful. Only a building in use shows how well a developer delivers. Have a coffee at NHAAN, touch the walls, look at the corners of the doors, see whether the plants are still green after a few months. It is the simplest check there is.'),
+ h('Khách tới thật, nhưng đừng cộng thay cho mình','Guests do come, but do your own sums'),
+ ('Một thương hiệu quốc tế chọn Hội An Đông cho thấy khu này đón được khách ở lại nhiều ngày. Điều đó tốt cho cả vùng. Nhưng doanh thu của khách sạn không phải doanh thu của một căn nhà. Nếu mua để cho thuê, bạn vẫn cần tính riêng: giá thuê, số đêm kín, phí vận hành.','An international brand choosing Hội An Đông shows the area can host guests for several nights. That is good for everyone nearby. Still, a hotel’s revenue is not a house’s revenue. If you buy to let, do your own sums: rate, occupied nights and running costs.'),
+ a('loi-di','Lối đi giữa những bức tường màu đất nung','A path between terracotta walls')]),
+(('Mang vườn treo Hội An về nhà mình','Bringing a Hội An hanging garden home'),[
+ a('bon-tam','Phòng tắm mở ra khoảng xanh và dòng kênh','A bathroom opening onto greenery and the canal'),
+ ('Không phải ai cũng có cả một tòa nhà để trồng cây. Nhưng một ban công 3 m² vẫn đủ cho một khu vườn nhỏ.','Not everyone has a whole building to plant. A balcony of 3 m² is still enough for a small garden.'),
+ [(('Chọn cây rủ','Trailing plants'),('Trầu bà, dây leo lá nhỏ, để mép ban công mềm đi','Pothos and small-leaved climbers soften the balcony edge')),
+  (('Chừa đường nước','Drainage'),('Đặt khay hứng và kiểm tra lỗ thoát trước mùa mưa','Use trays and check the drain before the rainy season')),
+  (('Tính tải trọng','Weight'),('Chậu đất ướt rất nặng, hỏi ban quản lý trước khi đặt chậu lớn','Wet soil is heavy. Ask building management before adding large pots')),
+  (('Buộc chắc mùa bão','Storm season'),('Hạ chậu treo xuống sàn khi có tin gió lớn','Take hanging pots down when strong wind is forecast'))],
+ ('Rồi một buổi sáng, bạn mở cửa và thấy một chiếc lá mới. Nhà vẫn là nhà cũ, nhưng hôm ấy bạn đứng lại ngoài ban công lâu hơn mọi ngày.','Then one morning you open the door and find a new leaf. It is the same home, but that day you stay on the balcony a little longer than usual.')]),
+]
+X=dict(s=S,ng='26/12/2026',dg='2026-12-26',dgv='26/12/2026',a='nhaan-toan-canh',alt=_t(('Toàn cảnh NHAAN Resort & Spa Hoi An với những khu vườn treo lúc chạng vạng','NHAAN Resort & Spa Hoi An and its hanging gardens at dusk')),da='casamia-balanca',
+ t=_t(('NHAAN Resort Hội An: những khu vườn lơ lửng giữa không trung','NHAAN Resort Hội An: gardens floating in mid-air')),
+ st=_t(('NHAAN Resort Hội An: vườn treo giữa không trung','NHAAN Resort Hội An: gardens in mid-air')),
+ m=_t(('NHAAN Resort & Spa Hoi An có 174 phòng và những khu vườn treo do kiến trúc sư Võ Trọng Nghĩa thiết kế, bên sông Cổ Cò, cách phố cổ khoảng 5 km.','NHAAN Resort & Spa Hoi An has 174 rooms and hanging gardens designed by architect Võ Trọng Nghĩa, on the Cổ Cò River about 5 km from the old town.')),
+ k=[_t(('Khai trương ngày 31/7/2026 tại phường Hội An Đông, Đà Nẵng','Opened on 31/7/2026 in Hội An Đông ward, Da Nang')),_t(('Khu nghỉ đầu tiên thuộc Tapestry Collection by Hilton tại Việt Nam và Đông Nam Á','The first Tapestry Collection by Hilton in Vietnam and Southeast Asia')),_t(('Cây bản địa phủ trên mái và từng ban công so le','Native plants cover the roof and the staggered balconies')),_t(('Nằm trong khu Casamia Hội An, khác với dự án Casamia Balanca đang mở bán','Set within Casamia Hội An, separate from Casamia Balanca, which is now on sale'))],
+ b=[(_t(x),[dict(so=[(_t(p),_t(q)) for p,q in d['so']]) if isinstance(d,dict) and 'so' in d else _k(d) for d in ds]) for x,ds in B],
+ q=[(_t(p),_t(q)) for p,q in [
+ (('NHAAN Resort & Spa Hoi An nằm ở đâu?','Where is NHAAN Resort & Spa Hoi An?'),('Tại làng Võng Nhi, phường Hội An Đông, thành phố Đà Nẵng, cách phố cổ khoảng 5 km và biển Cửa Đại khoảng 750 m.','In Võng Nhi village, Hội An Đông ward, Da Nang, about 5 km from the old town and 750 m from Cửa Đại beach.')),
+ (('Ai thiết kế khu vườn treo ở Hội An này?','Who designed these hanging gardens in Hội An?'),('Kiến trúc sư Võ Trọng Nghĩa, người cũng thiết kế kiến trúc và cảnh quan Casamia Balanca.','Architect Võ Trọng Nghĩa, who also designed the architecture and landscape of Casamia Balanca.')),
+ (('NHAAN Resort có phải là Casamia Balanca không?','Is NHAAN Resort part of Casamia Balanca?'),('Không. NHAAN nằm trong khu Casamia Hội An. Casamia Balanca là dự án khác của cùng chủ đầu tư Đạt Phương.','No. NHAAN sits within Casamia Hội An. Casamia Balanca is a separate project by the same developer, Đạt Phương.')),
+ (('NHAAN Resort Hội An có bao nhiêu phòng?','How many rooms does NHAAN Resort Hội An have?'),('174 phòng và suite, nhiều hạng phòng có ban công riêng hoặc lối ra hồ bơi.','174 rooms and suites, many with a private balcony or direct pool access.'))]],
+ n='Hilton (8/2026), Tập đoàn Đạt Phương, Báo Đầu tư, Báo Công Thương. Ảnh: NHAAN Resort & Spa Hoi An.')
+EN[f"Nguồn: {X['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."]='Sources: Hilton (August 2026), Đạt Phương Group, Báo Đầu tư and Báo Công Thương. Photos: NHAAN Resort & Spa Hoi An. For reference at the date of posting and subject to change.'
