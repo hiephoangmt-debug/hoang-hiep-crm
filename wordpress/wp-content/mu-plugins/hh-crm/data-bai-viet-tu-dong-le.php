@@ -5838,7 +5838,7 @@ HTML
 		'keywords_extra' => array( 'Park Home Casamia Balanca', 'M Village Hội An', 'nhà nghỉ dưỡng cho thuê Hội An', 'Casamia Balanca khai thác lưu trú' ),
 		'project'  => 'casamia-balanca-hoi-an',
 		'schedule' => '2026-12-21 19:30', // anh Hiệp duyệt "đăng" 21/12/2026.
-		'rev'      => 2, // 26/12: thêm mục "Vì sao Park Home chọn M Village" (chờ anh Hiệp trả lời "đăng").
+		'rev'      => 2, // 26/12: thêm mục "Vì sao Park Home chọn M Village" (anh Hiệp duyệt "đăng" 26/12).
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Casamia Balanca', 'Park Home', 'Nội thất', 'Biệt thự Hội An' ),
 		'image'    => 'plugin:img/casamia-balanca/park-home-m-village-phong-khach.jpg',
