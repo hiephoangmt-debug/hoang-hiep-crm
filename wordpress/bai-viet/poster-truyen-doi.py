@@ -1,0 +1,120 @@
+"""
+Mẫu poster "chữ viết tay + chữ hoa có chân màu đồng" (phong cách anh Hiệp chọn 26/12/2026, tham khảo poster Hue Legacy).
+
+Bố cục (vuông 1080 hoặc dọc 1080x1350):
+- Nền kem chuyển hồng đào, vài đường sóng mảnh màu vàng đồng.
+- Trên cùng giữa: tên thương hiệu (chữ hoa có chân, giãn chữ) + dòng nhỏ.
+- Giữa: chữ viết tay lớn (Great Vibes, nâu) đè lên chữ hoa có chân (Cormorant Garamond Bold, tô màu đồng).
+  Dòng 2 có chữ nhỏ không chân (Be Vietnam Pro) đứng bên trái, 2 dòng.
+- Dưới: ảnh dự án, mép trên mờ dần vào nền.
+
+Chạy: python3.13 poster-truyen-doi.py <spec.json> <thư mục ảnh hh-crm/img> <ảnh ra.jpg>
+spec: {"size": [1080,1080], "brand": "HOÀNG HIỆP", "brand_sub": "TƯ VẤN BẤT ĐỘNG SẢN",
+       "script": "Sống", "line1": "TRẦN 7 MÉT", "small": ["PENTHOUSE", "SPANA TOWER"], "line2": "TẦNG 22",
+       "photo": "spana-tower/....jpg", "photo_top": 0.42, "note": "Phối cảnh minh họa"}
+"""
+import json
+import math
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+FONTS = Path(__file__).with_name('fonts')
+BROWN = (110, 66, 38)
+GOLD = (196, 150, 104)
+
+
+def font(name, size, var=None):
+    f = ImageFont.truetype(str(FONTS / name), size)
+    if var:
+        f.set_variation_by_name(var)
+    return f
+
+
+def background(w, h):
+    top, bot = (252, 246, 238), (243, 205, 168)
+    bg = Image.new('RGB', (w, h))
+    px = bg.load()
+    for y in range(h):
+        for x in range(w):
+            t = min(1, max(0, (y / h) * 0.75 + (x / w) * 0.35))
+            px[x, y] = tuple(round(top[i] + (bot[i] - top[i]) * t) for i in range(3))
+    d = ImageDraw.Draw(bg, 'RGBA')
+    for k in range(7):  # sóng mảnh
+        pts = []
+        for x in range(-20, w + 21, 8):
+            y = h * 0.30 + k * 9 + 38 * math.sin(x / w * 2.6 * math.pi + k * 0.25) - x * 0.06
+            pts.append((x, y))
+        d.line(pts, fill=GOLD + (120,), width=2)
+    return bg
+
+
+def gradient_text(canvas, xy, text, f, c1=(214, 160, 112), c2=(122, 72, 40), anchor='la'):
+    mask = Image.new('L', canvas.size, 0)
+    ImageDraw.Draw(mask).text(xy, text, font=f, fill=255, anchor=anchor)
+    box = mask.getbbox()
+    if not box:
+        return box
+    grad = Image.new('RGB', canvas.size)
+    gd = ImageDraw.Draw(grad)
+    for y in range(box[1], box[3] + 1):
+        t = (y - box[1]) / max(1, box[3] - box[1])
+        gd.line([(box[0], y), (box[2], y)], fill=tuple(round(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
+    shadow = mask.filter(ImageFilter.GaussianBlur(3))
+    canvas.paste(Image.new('RGB', canvas.size, (90, 50, 25)), (0, 0), shadow.point(lambda v: v * 0.25))
+    canvas.paste(grad, (0, 0), mask)
+    return box
+
+
+def main(spec_path, img_dir, out):
+    s = json.load(open(spec_path, encoding='utf-8'))
+    w, h = s.get('size', [1080, 1080])
+    k = w / 1080
+    im = background(w, h)
+
+    # Ảnh dự án ở dưới, mép trên mờ dần.
+    if s.get('photo'):
+        top = int(h * s.get('photo_top', 0.42))
+        ph = Image.open(Path(img_dir) / s['photo']).convert('RGB')
+        r = max(w / ph.width, (h - top) / ph.height)
+        ph = ph.resize((math.ceil(ph.width * r), math.ceil(ph.height * r)))
+        ph = ph.crop(((ph.width - w) // 2, 0, (ph.width - w) // 2 + w, h - top))
+        m = Image.new('L', ph.size, 255)
+        md = ImageDraw.Draw(m)
+        fade = int(ph.height * 0.28)
+        for y in range(fade):
+            md.line([(0, y), (w, y)], fill=round(255 * (y / fade) ** 1.6))
+        im.paste(ph, (0, top), m)
+
+    d = ImageDraw.Draw(im)
+    # Thương hiệu
+    fb = font('CormorantGaramond[wght].ttf', round(40 * k), 'SemiBold')
+    d.text((w / 2, 70 * k), ' '.join(s.get('brand', 'HOÀNG HIỆP')), font=fb, fill=BROWN, anchor='mm')
+    if s.get('brand_sub'):
+        d.text((w / 2, 108 * k), ' '.join(s['brand_sub']), font=font('BeVietnamPro-Medium.ttf', round(15 * k)), fill=BROWN, anchor='mm')
+
+    # Dòng 1: chữ hoa đồng, căn phải; chữ viết tay đè bên trái.
+    big = font('CormorantGaramond[wght].ttf', round(s.get('big', 112) * k), 'Bold')
+    y1 = h * s.get('y1', 0.205)
+    right = w - 70 * k
+    b1 = gradient_text(im, (right, y1), s['line1'], big, anchor='ra')
+    if s.get('script'):
+        sf = font('GreatVibes-Regular.ttf', round(s.get('script_size', 150) * k))
+        d.text((b1[0] + 40 * k, b1[1] + (b1[3] - b1[1]) * 0.55), s['script'], font=sf, fill=(120, 72, 40), anchor='rm')
+    # Dòng 2 + chữ nhỏ 2 dòng bên trái.
+    y2 = b1[3] + 18 * k
+    b2 = gradient_text(im, (right, y2), s['line2'], big, anchor='ra')
+    if s.get('small'):
+        sm = font('BeVietnamPro-SemiBold.ttf', round(26 * k))
+        mid = (b2[1] + b2[3]) / 2
+        for i, t in enumerate(s['small'][:2]):
+            d.text((b2[0] - 22 * k, mid + (i - 0.5) * 32 * k), t, font=sm, fill=BROWN, anchor='rm')
+    if s.get('note'):
+        d.text((w - 24 * k, h - 22 * k), s['note'], font=font('BeVietnamPro-Medium.ttf', round(14 * k)), fill=(255, 255, 255), anchor='rs', stroke_width=1, stroke_fill=(60, 40, 30))
+    im.save(out, quality=86, optimize=True, progressive=True)
+    print(out, im.size, Path(out).stat().st_size // 1024, 'KB')
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:4])
