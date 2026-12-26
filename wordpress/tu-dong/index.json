@@ -751,7 +751,7 @@
             "title": "Giá Cora Tower Đà Nẵng bao nhiêu? Studio từ 2,42 tỷ, 1PN+ 3,45 – 3,84 tỷ (11/2026)",
             "publish": "2026-11-15 09:00",
             "file": "bai/gia-cora-tower-da-nang-bao-nhieu.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "tang-cao-hay-tang-thap-sun-saphia-residence",
@@ -768,7 +768,7 @@
             "title": "Cora, Spana hay S-Light: mua căn hộ Sun NeO City Hòa Xuân nên chọn tòa nào?",
             "publish": "2026-11-15 14:00",
             "file": "bai/cora-spana-s-light-sun-neo-city-nen-chon-toa-nao.txt",
-            "rev": 4
+            "rev": 5
         },
         {
             "slug": "mua-sun-saphia-residence-de-o-duoc-khong-can-biet",
@@ -1725,7 +1725,8 @@
             "slug": "vay-mua-cora-tower-ho-tro-lai-suat",
             "title": "Vay mua Cora Tower 2026: vay 70%, hỗ trợ lãi suất 24 tháng, Sun Early Key nhận nhà khi đóng 70%",
             "publish": "2026-12-03 09:30",
-            "file": "bai/vay-mua-cora-tower-ho-tro-lai-suat.txt"
+            "file": "bai/vay-mua-cora-tower-ho-tro-lai-suat.txt",
+            "rev": 2
         },
         {
             "slug": "gia-can-ho-peninsula-private",
@@ -1912,7 +1913,7 @@
             "title": "Căn tầng 22 S-Light Tower: 32 căn tầng đỉnh nhìn ba sông Hàn – Cẩm Lệ – Đô Tỏa",
             "publish": "2026-12-11 09:30",
             "file": "bai/can-tang-22-s-light-tower.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "shop-khoi-de-cora-tower",
@@ -2156,7 +2157,7 @@
             "title": "Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ",
             "publish": "2026-12-14 21:45",
             "file": "bai/gia-penthouse-spana-tower-tang-22.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "quy-hoach-khong-gian-ngam-da-nang",
@@ -2214,7 +2215,7 @@
             "title": "Penthouse Spana Tower: 52 căn tầng 22 hai tòa S1, S2 – loại căn, diện tích, duplex và giá",
             "publish": "2026-12-17 10:15",
             "file": "bai/penthouse-spana-tower.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "cat-noc-sun-solar-residence",

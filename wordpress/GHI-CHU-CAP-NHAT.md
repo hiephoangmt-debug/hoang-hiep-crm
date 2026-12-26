@@ -3,6 +3,12 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.598
+- Chiết khấu thanh toán sớm tháng 01/2027 (hạn 25/01/2027) cho 12 trang dự án Sun Group Đà Nẵng (data-sun-chinh-sach-01-2027.php), bản dịch EN/KO.
+- Penthouse Spana Tower: chính sách 01/2027 (quà an cư 3%, không vay 5%, TT sớm 5%, hỗ trợ lãi suất 22 tháng, giá từ 3,7 tỷ).
+- Ảnh trải nghiệm M Village trong bài Park Home Casamia Balanca.
+- Cập nhật 6 bài đang ghi hạn 25/12/2026.
+
 ## 2.20.597
 - Bản dịch EN/KO trang Penthouse Spana Tower (tr/du-an/penthouse-spana-tower.json, 118 câu).
 
