@@ -58,7 +58,7 @@ function hh_csdl_content() {
 		)
 		. $p( 'Chỉ cần nhắn Zalo hoặc gọi ' . esc_html( $phone ) . ' và nói "xoá thông tin của tôi". Hiệp xử lý trong vòng 7 ngày.' )
 		. $h( '7. Cập nhật chính sách' )
-		. $p( 'Khi chính sách thay đổi, Hiệp cập nhật trên trang này và ghi ngày cập nhật. Cập nhật lần cuối: 24/12/2026.' );
+		. $p( 'Khi chính sách thay đổi, Hiệp cập nhật trên trang này và ghi ngày cập nhật. Cập nhật lần cuối: 26/12/2026.' );
 }
 
 /** Tạo / xuất bản trang (một lần cho mỗi bản nội dung). Chạy khi vào trang quản trị và sau mỗi lần web tự cập nhật. */
@@ -84,6 +84,7 @@ function hh_csdl_ensure_page( $force = false ) {
 	update_option( 'hh_csdl_page_created', '4', false ); // 4: 26/12/2026 bỏ đoạn hỏi cookie.
 }
 add_action( 'admin_init', 'hh_csdl_ensure_page' );
+add_action( 'init', static fn() => hh_csdl_ensure_page( true ), 40 ); // 26/12/2026: cập nhật bản 4 không cần vào trang quản trị (hàm tự thoát khi đã là bản 4).
 add_action( 'hh_su_after', static fn() => hh_csdl_ensure_page( true ), 25 );
 
 /** Link trang (chỉ khi đã xuất bản). */

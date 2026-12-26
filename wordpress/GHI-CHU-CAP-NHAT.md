@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.601
+- Trang chính sách dữ liệu: tự cập nhật bản 4 (bỏ đoạn hỏi cookie) khi web chạy, không cần vào trang quản trị.
+
 ## 2.20.600 (giao diện 2.16.96)
 - Tắt khung hỏi cookie theo yêu cầu anh Hiệp 26/12: Google Analytics và Metricool đếm mọi khách; bỏ link "Cài đặt cookie" ở chân trang; sửa đoạn cookie trong trang chính sách dữ liệu.
 
