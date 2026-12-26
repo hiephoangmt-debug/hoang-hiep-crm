@@ -127,7 +127,7 @@ def trang(tt,mo,u,anh,ld,noi_,sau='../../',da='',muc='bai-tin'):
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script><style>{f}{c}</style></head><body class="tt1">
 <header id="hd" class="on"><a class="lk" href="{sau}"><img src="{sau}img/logo-ngang.svg" alt="TATI Collection"></a><div class="nx"><a href="{sau}">Trang chủ</a><a href="{sau}tin-tuc/">Tin tức</a><a href="{sau}lien-he/">Liên hệ</a></div></header>
 {noi_}
-{ft}{kchat('',muc)}<script src="{sau}thu-vien/ban-do-tin.js" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
+{ft}{kchat('',muc)}<script src="{sau}thu-vien/ban-do-tin.js?v=2" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
 for x in TIN:
     d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
 for i,x in enumerate(VH):
