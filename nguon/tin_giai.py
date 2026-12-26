@@ -39,7 +39,7 @@ B=[
   (('Đáng sống','Livability'),('Ngồi yên mười phút trước hiên, nghe xem tiếng gì lớn nhất','Sit on a porch for ten minutes and listen for the loudest sound'))],
  ('Nếu sau mười phút ấy bạn nghe thấy chim trước khi nghe thấy xe, có lẽ bạn đã hiểu vì sao ba hội đồng khác nhau cùng chọn một nơi.','If after those ten minutes you hear birds before traffic, you may understand why three different juries chose the same place.')]),
 ]
-X=dict(s=S,ng='26/12/2026',dg='2026-12-26',dgv='26/12/2026',a='casamia-giai-thuong-ban-tay',alt=_t(('Hình vẽ tay toàn cảnh Casamia Balanca Hội An với cây bút chì','A hand-drawn view of Casamia Balanca Hội An with a pencil')),da='casamia-balanca',
+X=dict(s=S,ng='26/12/2026',dg='2026-12-26',dgv='26/12/2026',a='casamia-giai-thuong-ban-tay',alt=_t(('Hình vẽ tay toàn cảnh Casamia Balanca Hội An với bàn tay cầm bút chì','A hand-drawn view of Casamia Balanca Hội An with a hand holding a pencil')),da='casamia-balanca',
  t=_t(('Casamia Balanca và ba giải thưởng về cảnh quan, quy hoạch, không gian sống','Casamia Balanca and its three awards for landscape, planning and living space')),
  st=_t(('Giải thưởng Casamia Balanca Hội An: 2021, 2022, 2025','Casamia Balanca Hội An awards: 2021, 2022, 2025')),
  m=_t(('Casamia Balanca Hội An nhận giải PropertyGuru 2021, giải Bạc Quy hoạch đô thị quốc gia 2022 và Dự án đáng sống 2025. Ba giải nói gì với người mua nhà?','Casamia Balanca Hội An won at PropertyGuru 2021, took Silver at the 2022 National Urban Planning Award and was a Livable Project in 2025. What do they tell buyers?')),
