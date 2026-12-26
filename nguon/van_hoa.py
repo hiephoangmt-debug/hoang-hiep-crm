@@ -3,7 +3,7 @@ EN={}
 def T(v,e): EN[v]=e;return v
 TD=T('Tatiland đang tuyển người ở Đà Nẵng không?','Is Tatiland hiring in Da Nang?'),T('Có. Mục Tuyển dụng trên trang này cập nhật vị trí theo từng tháng, và bạn gửi hồ sơ được ngay trên trang. Người mới được đào tạo từ những buổi đầu tiên.','Yes. The Careers section on this site is updated every month, and you can send your application right on the page. Newcomers are trained from their very first sessions.')
 VH=[
-dict(s='muoi-mot-lan-duoc-khach-tin',ng='26/12/2026',dgv='26/12/2026',a='da/sp-cao',alt=T('Hai tòa Spana Tower nhìn từ trên cao, phối cảnh','The two Spana Tower blocks from above, artist’s impression'),
+dict(s='muoi-mot-lan-duoc-khach-tin',ng='26/12/2026',dgv='26/12/2026',a='vh3-booking-spana',alt=T('Tám bạn trong đội ngũ booking penthouse Spana Tower từ 12 đến 24/12/2026','The eight team members behind the Spana Tower penthouse bookings, 12 to 24/12/2026'),
  t=T('Mười một lần được khách tin','Eleven times a client said yes'),
  m=T('Từ 12 đến 24/12/2026, tám anh chị Tatiland có mười một lượt đặt chỗ Penthouse Spana Tower. Chuyện đáng kể lại nằm ở những buổi tối trước đó.','Between 12 and 24/12/2026, eight Tatiland colleagues brought in eleven penthouse reservations at Spana Tower. The part worth telling is the evenings that came before.'),
  b=[(T('Chín giờ tối, điện thoại sáng lên','Nine in the evening, the phone lights up'),[
