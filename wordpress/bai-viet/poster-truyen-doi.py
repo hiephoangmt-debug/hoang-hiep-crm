@@ -9,7 +9,7 @@ Bố cục (vuông 1080 hoặc dọc 1080x1350):
 - Dưới: ảnh dự án, mép trên mờ dần vào nền.
 
 Chạy: python3.13 poster-truyen-doi.py <spec.json> <thư mục ảnh hh-crm/img> <ảnh ra.jpg>
-spec: {"size": [1080,1080], "brand": "HOÀNG HIỆP", "brand_sub": "TƯ VẤN BẤT ĐỘNG SẢN",
+spec: {"size": [1080,1080], "palette": "hoang-hiep" (mặc định) | "dong", "brand": "HOÀNG HIỆP", "brand_sub": "TƯ VẤN BẤT ĐỘNG SẢN",
        "script": "Sống", "line1": "TRẦN 7 MÉT", "small": ["PENTHOUSE", "SPANA TOWER"], "line2": "TẦNG 22",
        "photo": "spana-tower/....jpg", "photo_top": 0.42, "note": "Phối cảnh minh họa"}
 """
@@ -21,8 +21,14 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FONTS = Path(__file__).with_name('fonts')
-BROWN = (110, 66, 38)
-GOLD = (196, 150, 104)
+# Tông màu Hoàng Hiệp (theo main.css): navy #0b2447, cam #ea580c / #ff8a3d, nền #fff1e8.
+PALETTES = {
+    'hoang-hiep': {'bg': ((255, 255, 255), (255, 228, 206)), 'wave': (255, 138, 61), 'brand': (11, 36, 71),
+                   'script': (234, 88, 12), 'big': ((36, 72, 122), (11, 36, 71)), 'small': (11, 36, 71), 'shadow': (11, 36, 71)},
+    'dong': {'bg': ((252, 246, 238), (243, 205, 168)), 'wave': (196, 150, 104), 'brand': (110, 66, 38),
+             'script': (120, 72, 40), 'big': ((214, 160, 112), (122, 72, 40)), 'small': (110, 66, 38), 'shadow': (90, 50, 25)},
+}
+P = PALETTES['hoang-hiep']
 
 
 def font(name, size, var=None):
@@ -33,7 +39,7 @@ def font(name, size, var=None):
 
 
 def background(w, h):
-    top, bot = (252, 246, 238), (243, 205, 168)
+    top, bot = P['bg']
     bg = Image.new('RGB', (w, h))
     px = bg.load()
     for y in range(h):
@@ -46,11 +52,12 @@ def background(w, h):
         for x in range(-20, w + 21, 8):
             y = h * 0.30 + k * 9 + 38 * math.sin(x / w * 2.6 * math.pi + k * 0.25) - x * 0.06
             pts.append((x, y))
-        d.line(pts, fill=GOLD + (120,), width=2)
+        d.line(pts, fill=P['wave'] + (110,), width=2)
     return bg
 
 
-def gradient_text(canvas, xy, text, f, c1=(214, 160, 112), c2=(122, 72, 40), anchor='la'):
+def gradient_text(canvas, xy, text, f, anchor='la'):
+    c1, c2 = P['big']
     mask = Image.new('L', canvas.size, 0)
     ImageDraw.Draw(mask).text(xy, text, font=f, fill=255, anchor=anchor)
     box = mask.getbbox()
@@ -62,13 +69,15 @@ def gradient_text(canvas, xy, text, f, c1=(214, 160, 112), c2=(122, 72, 40), anc
         t = (y - box[1]) / max(1, box[3] - box[1])
         gd.line([(box[0], y), (box[2], y)], fill=tuple(round(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
     shadow = mask.filter(ImageFilter.GaussianBlur(3))
-    canvas.paste(Image.new('RGB', canvas.size, (90, 50, 25)), (0, 0), shadow.point(lambda v: v * 0.25))
+    canvas.paste(Image.new('RGB', canvas.size, P['shadow']), (0, 0), shadow.point(lambda v: v * 0.25))
     canvas.paste(grad, (0, 0), mask)
     return box
 
 
 def main(spec_path, img_dir, out):
+    global P
     s = json.load(open(spec_path, encoding='utf-8'))
+    P = PALETTES[s.get('palette', 'hoang-hiep')]
     w, h = s.get('size', [1080, 1080])
     k = w / 1080
     im = background(w, h)
@@ -90,9 +99,9 @@ def main(spec_path, img_dir, out):
     d = ImageDraw.Draw(im)
     # Thương hiệu
     fb = font('CormorantGaramond[wght].ttf', round(40 * k), 'SemiBold')
-    d.text((w / 2, 70 * k), ' '.join(s.get('brand', 'HOÀNG HIỆP')), font=fb, fill=BROWN, anchor='mm')
+    d.text((w / 2, 70 * k), ' '.join(s.get('brand', 'HOÀNG HIỆP')), font=fb, fill=P['brand'], anchor='mm')
     if s.get('brand_sub'):
-        d.text((w / 2, 108 * k), ' '.join(s['brand_sub']), font=font('BeVietnamPro-Medium.ttf', round(15 * k)), fill=BROWN, anchor='mm')
+        d.text((w / 2, 108 * k), ' '.join(s['brand_sub']), font=font('BeVietnamPro-Medium.ttf', round(15 * k)), fill=P['brand'], anchor='mm')
 
     # Dòng 1: chữ hoa đồng, căn phải; chữ viết tay đè bên trái.
     big = font('CormorantGaramond[wght].ttf', round(s.get('big', 112) * k), 'Bold')
@@ -101,7 +110,7 @@ def main(spec_path, img_dir, out):
     b1 = gradient_text(im, (right, y1), s['line1'], big, anchor='ra')
     if s.get('script'):
         sf = font('GreatVibes-Regular.ttf', round(s.get('script_size', 150) * k))
-        d.text((b1[0] + 40 * k, b1[1] + (b1[3] - b1[1]) * 0.55), s['script'], font=sf, fill=(120, 72, 40), anchor='rm')
+        d.text((b1[0] + 40 * k, b1[1] + (b1[3] - b1[1]) * 0.55), s['script'], font=sf, fill=P['script'], anchor='rm')
     # Dòng 2 + chữ nhỏ 2 dòng bên trái.
     y2 = b1[3] + 18 * k
     b2 = gradient_text(im, (right, y2), s['line2'], big, anchor='ra')
@@ -109,7 +118,7 @@ def main(spec_path, img_dir, out):
         sm = font('BeVietnamPro-SemiBold.ttf', round(26 * k))
         mid = (b2[1] + b2[3]) / 2
         for i, t in enumerate(s['small'][:2]):
-            d.text((b2[0] - 22 * k, mid + (i - 0.5) * 32 * k), t, font=sm, fill=BROWN, anchor='rm')
+            d.text((b2[0] - 22 * k, mid + (i - 0.5) * 32 * k), t, font=sm, fill=P['small'], anchor='rm')
     if s.get('note'):
         d.text((w - 24 * k, h - 22 * k), s['note'], font=font('BeVietnamPro-Medium.ttf', round(14 * k)), fill=(255, 255, 255), anchor='rs', stroke_width=1, stroke_fill=(60, 40, 30))
     im.save(out, quality=86, optimize=True, progressive=True)
