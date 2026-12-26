@@ -13,5 +13,5 @@ def truc(ds,coc=''):
     h='<ol class="tt">'+(f'<li class="co"><span class="mc">Bắt đầu</span><i></i><b>Cọc</b><small>{coc}</small></li>' if coc else '');tr=0;tm=''
     for c,m,g,n in ds:
         k=cach(tm,m) if tm else '';d=c-tr
-        h+=f'<li class="{"nn" if n else ""}">'+(f'<em>{k}</em>' if k else '')+f'<span class="mc">{m}</span><i></i><b>'+(f'{d}<sup>%</sup>' if d else 'Nhận nhà')+f'</b><small>{g+"<br>" if g else ""}Đã đóng {c}%</small></li>';tr=c;tm=m
+        h+=f'<li class="{"nn" if n else ""}">'+(f'<em>{k}</em>' if k else '')+f'<span class="mc"'+(f' data-n="{m[5:]}"' if m.startswith('Ngày ') else '')+f'>{m}</span><i></i><b>'+(f'{d}<sup>%</sup>' if d else 'Nhận nhà')+f'</b><small>{g+"<br>" if g else ""}Đã đóng {c}%</small></li>';tr=c;tm=m
     return h+'</ol>'

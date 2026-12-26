@@ -1,6 +1,6 @@
 # Noi dung trang Tuyen dung (Viet, Anh). Vi tri va muc luong nam o dau nguon/trang.js
 from van_hoa import T
-def ck(a,alt,h,*p): return f'<article><div class="xe"><img src="img/{a}.jpg" alt="{alt}" loading="lazy"></div><div><h3>{h}</h3>'+''.join(f'<p>{x}</p>' for x in p)+'</div></article>'
+def ck(a,alt,h,*p): return f'<article><div class="xe"><img src="img/{a}.jpg" alt="{alt}" loading="lazy"><i class="lgx" aria-hidden="true"></i></div><div><h3>{h}</h3>'+''.join(f'<p>{x}</p>' for x in p)+'</div></article>'
 MO=T('Có thể bạn đang đọc trang này lúc đêm đã khuya.','Perhaps you are reading this late at night.')
 GT=f'''<div class="gth"><p class="ld2">{MO}</p><p>{T('Màn hình mở sẵn vài tin tuyển dụng, trong đầu có một câu hỏi chưa dám nói với ai: mình có làm được không? Chúng tôi từng ngồi đúng chỗ đó. Nên trang này không hứa điều to tát. Chúng tôi kể thật công việc ra sao, ai sẽ đi cùng bạn, và để bạn tự quyết định.','A few job ads are open on the screen, and one question you have not said aloud to anyone: could I really do this? We have sat in that same place. So this page makes no grand promises. We will tell you what the work is like, who will walk with you, and leave the decision to you.')}</p></div>'''
 BA='<h3 class="vhd">'+T('Bạn đang ở đâu trên con đường này?','Where are you on this road?')+'</h3><div class="ck tdk">'+ck('vh-dao-tao',T('Buổi đào tạo dành cho đội ngũ kinh doanh','A training session for the sales team'),

@@ -3,6 +3,10 @@ const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelecto
 $$('.tab').forEach(t=>{const b=$$('button',t),p=b.map(x=>document.getElementById(x.dataset.k));const c=i=>b.forEach((x,j)=>{x.setAttribute('aria-selected',i==j);p[j].hidden=i!=j});b.forEach((x,i)=>x.onclick=()=>c(i));t.chon=c;c(+t.dataset.m||0)});
 /* bam toa tren so do */
 $$('.kt').forEach(g=>g.addEventListener('click',()=>$('#tab-toa').chon(+g.dataset.i)));
+/* lich thanh toan: doi "Ngay N" thanh ngay thang nam theo ngay ky */
+{const T=$$('.tt').filter(t=>$('[data-n]',t)),H=new Date(),iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10),O2=[];
+const tinh=v=>{const[y,m,d]=v.split('-').map(Number);if(!(y>2020&&y<2100))return;O2.forEach(o=>{if(o.value!=v)o.value=v});T.forEach(t=>$$('[data-n]',t).forEach(e=>{const x=new Date(y,m-1,d+ +e.dataset.n);e.textContent=[x.getDate(),x.getMonth()+1].map(n=>String(n).padStart(2,'0')).join('/')+'/'+x.getFullYear()}))};
+T.forEach(t=>{const l=document.createElement('label');l.className='nk';l.textContent='Ngày ký ';const i=document.createElement('input');i.type='date';i.value=iso(H);i.oninput=()=>i.value&&tinh(i.value);O2.push(i);l.append(i);t.before(l)});if(T.length)tinh(iso(H))}
 /* muc dang doc */
 const L=$$('nav a');
 const O=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)L.forEach(a=>{const o=a.hash=='#'+x.target.id;a.classList.toggle('on',o);if(o)a.parentNode.scrollTo({left:a.offsetLeft-120})})}),{rootMargin:'-30% 0px -65%'});$$('section[id]').forEach(s=>O.observe(s));
