@@ -1,3 +1,4 @@
+from tin_chungnhan import DA as CNDA
 import re
 # Tao trang /du-an/<slug>/ tu bai_du_an.py. Goi tu tao.py
 import json,os,html
@@ -112,7 +113,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
                 L=b['lich'];cot=mui;co_ngay=any(' data-' in cot('',y) for x in L for y in x[1:] if y)
                 h+=f'<div class="nky"><label>Giá nhà ví dụ (tỷ đồng)<input type="number" id="gnha" min="0.5" max="200" step="0.1" value="{GVD.get(k,3)}" inputmode="decimal"></label>'+('<label>Ngày ký dự kiến của bạn<input type="date" id="nky"></label>' if co_ngay else '')+'</div>'+('<div class="loc" id="lich"'+(' hidden' if len(L)<2 else '')+'>')+''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if i==0 else "false"}">{x[0]}</button>' for i,x in enumerate(L))+'</div>'+''.join(f'<div class="lh"{" hidden" if i else ""}>{cot("Không vay" if len(x)>2 and x[2] else x[0],x[1])}{cot("Vay ngân hàng",x[2]) if len(x)>2 and x[2] else ""}</div>' for i,x in enumerate(L))+f'<p class="nt">{b["lich_n"]}</p><p class="nt">Số tiền tính theo giá ví dụ bạn nhập, chưa gồm chiết khấu, thuế và phí bảo trì.</p>'
             H.append(h+'</section>')
-        H.append(f'<section class="kh nhat" id="phap-ly"><h2>Pháp lý</h2><div class="doc">{ps(b["pl"])}</div></section>')
+        H.append(f'<section class="kh nhat" id="phap-ly"><h2>Pháp lý</h2><div class="doc">{ps(b["pl"])}</div>'+(f'<div class="cnd"><button type="button" class="im" data-lo="../../img/chung-nhan-{CNDA[k][0]}.jpg" aria-label="{CNDA[k][2]}"><img src="../../img/chung-nhan-{CNDA[k][0]}.jpg" alt="{CNDA[k][2]}" loading="lazy"></button><p>{CNDA[k][1]}</p></div>' if k in CNDA else '')+'</section>')
         H.append(f'<section class="kh" id="tien-do"><h2>Tiến độ {p["n"]}</h2><div class="doc">{ps(b["td"])}</div>'+(f'<div class="cm c{len(TDO[k])}">'+''.join(f'<figure><button type="button" class="im" data-lo="../../img/lo/{a}.webp" aria-label="{E("Phóng to ảnh "+c)}"><img src="../../img/lo/{a}.webp" alt="{E(c+", "+p["n"])}" loading="lazy"></button><figcaption>{c}<small>{d}</small></figcaption></figure>' for a,c,d in TDO[k])+'</div>' if k in TDO else '')+'</section>')
         H.append(f'<section class="kh" id="ly-do"><h2>Năm lý do nên chọn {p["n"]}</h2><ol class="ldo">'+''.join(f'<li><h3>{x}</h3><p>{y}</p></li>' for x,y in b['ld'])+'</ol>'+(f'<div class="cn"><h3>Điều cần cân nhắc</h3><ul>'+''.join(f'<li>{x}</li>' for x in b['can'])+'</ul></div>' if b.get('can') else '')+'</section>')
         tn=[t for t in TIN if t['da']==k]
