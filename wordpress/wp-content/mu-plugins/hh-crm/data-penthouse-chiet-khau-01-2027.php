@@ -29,6 +29,11 @@ function hh_penthouse_ck_01_2027() {
 			'meta'    => array(
 				'hh_p_policy' => array( 'Thanh toán đủ 70% là nhận nhà' => "Thanh toán đủ 70% là nhận nhà\nThanh toán sớm 95%: chiết khấu 8,5%; 70%: 2% (CSBH 01/2027, đến 25/01/2027)" ),
 			),
+			// Web đang thiếu mục "Chính sách và thanh toán": chèn mục này trước phần so sánh nếu chưa có.
+			'insert'  => array(
+				'before' => '<h2>So sánh penthouse S-Light Tower với Spana và Cora</h2>',
+				'html'   => "<h2>Chính sách và thanh toán penthouse S-Light Tower</h2>\n<p>Penthouse S-Light Tower áp dụng chính sách bán hàng 01/SL: đặt cọc 300 triệu, vay tối đa 70% có hỗ trợ lãi suất 24 tháng, thanh toán đủ 70% là nhận nhà (Sun Early Key). Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 8,5%, thanh toán sớm 70% được chiết khấu 2%, áp dụng đến hết 25/01/2027. Mức chiết khấu thay đổi theo tháng, chi tiết tại <a href=\"/chinh-sach-ban-hang-s-light-tower-thang-11-2026/\">chính sách bán hàng S-Light Tower</a>.</p>\n\n",
+			),
 			'faq_add' => 'Penthouse S-Light Tower có chiết khấu thanh toán sớm không? | Có. Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 8,5%, thanh toán sớm 70% được chiết khấu 2%, áp dụng đến hết 25/01/2027.',
 		),
 	);
@@ -80,6 +85,9 @@ add_action(
 				continue;
 			}
 			$content = hh_penthouse_ck_swap( (string) $post->post_content, $c['content'] );
+			if ( ! empty( $c['insert'] ) && false === strpos( $content, '01/2027' ) && false !== strpos( $content, $c['insert']['before'] ) ) {
+				$content = str_replace( $c['insert']['before'], $c['insert']['html'] . $c['insert']['before'], $content );
+			}
 			if ( $content !== $post->post_content ) {
 				wp_update_post( array( 'ID' => $post->ID, 'post_content' => $content ) );
 			}
