@@ -3,7 +3,7 @@
  * Penthouse Cora Tower và Penthouse S-Light Tower: chiết khấu thanh toán sớm (TTS) tháng 01/2027 – anh Hiệp xác nhận 27/12/2026
  * mức chung của tòa áp dụng cho penthouse. Cora: TTS 95% chiết khấu 6,5%. S-Light: TTS 95% 8,5%, TTS 70% 2%. Hạn 25/01/2027.
  * Nội dung trên web có thể khác bản gốc (kses), nên sửa một lần trực tiếp vào bài và meta đang có; dataset cũng đổi theo để lần nhập sau đúng.
- * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 27/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
