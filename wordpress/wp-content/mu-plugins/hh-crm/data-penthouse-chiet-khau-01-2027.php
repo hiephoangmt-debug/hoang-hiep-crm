@@ -1,0 +1,105 @@
+<?php
+/**
+ * Penthouse Cora Tower và Penthouse S-Light Tower: chiết khấu thanh toán sớm (TTS) tháng 01/2027 – anh Hiệp xác nhận 27/12/2026
+ * mức chung của tòa áp dụng cho penthouse. Cora: TTS 95% chiết khấu 6,5%. S-Light: TTS 95% 8,5%, TTS 70% 2%. Hạn 25/01/2027.
+ * Nội dung trên web có thể khác bản gốc (kses), nên sửa một lần trực tiếp vào bài và meta đang có; dataset cũng đổi theo để lần nhập sau đúng.
+ * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/** Các chỗ cần thay: slug => [ content => [cũ => mới], meta => [key => [cũ => mới]], faq_add => dòng FAQ ]. */
+function hh_penthouse_ck_01_2027() {
+	return array(
+		'penthouse-cora-tower'    => array(
+			'content' => array(
+				'<li><strong>Không vay:</strong> có chiết khấu thêm theo chính sách từng đợt.</li>' =>
+					'<li><strong>Không vay, thanh toán sớm:</strong> chính sách tháng 01/2027 chiết khấu 6,5% khi thanh toán sớm 95%, áp dụng đến hết 25/01/2027.</li>',
+			),
+			'meta'    => array(
+				'hh_p_policy' => array( 'Không vay: chiết khấu thêm theo chính sách từng đợt' => 'Thanh toán sớm 95%: chiết khấu 6,5% (CSBH 01/2027, đến 25/01/2027)' ),
+			),
+			'faq_add' => 'Penthouse Cora Tower có chiết khấu thanh toán sớm không? | Có. Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 6,5%, áp dụng đến hết 25/01/2027.',
+		),
+		'penthouse-s-light-tower' => array(
+			'content' => array(
+				'Mức chiết khấu thanh toán sớm thay đổi theo tháng, chi tiết tại' =>
+					'Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 8,5%, thanh toán sớm 70% được chiết khấu 2%, áp dụng đến hết 25/01/2027. Mức chiết khấu thay đổi theo tháng, chi tiết tại',
+			),
+			'meta'    => array(
+				'hh_p_policy' => array( 'Thanh toán đủ 70% là nhận nhà' => "Thanh toán đủ 70% là nhận nhà\nThanh toán sớm 95%: chiết khấu 8,5%; 70%: 2% (CSBH 01/2027, đến 25/01/2027)" ),
+			),
+			'faq_add' => 'Penthouse S-Light Tower có chiết khấu thanh toán sớm không? | Có. Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 8,5%, thanh toán sớm 70% được chiết khấu 2%, áp dụng đến hết 25/01/2027.',
+		),
+	);
+}
+
+/** Thay chuỗi một lần (không thay lại nếu chuỗi mới đã có). */
+function hh_penthouse_ck_swap( $text, $pairs ) {
+	foreach ( $pairs as $old => $new ) {
+		if ( false === strpos( $text, $new ) ) {
+			$text = str_replace( $old, $new, $text );
+		}
+	}
+	return $text;
+}
+
+add_filter(
+	'hh_project_dataset',
+	static function ( $projects ) {
+		$all = hh_penthouse_ck_01_2027();
+		foreach ( $projects as $i => $p ) {
+			$c = $all[ $p['slug'] ?? '' ] ?? null;
+			if ( ! $c ) {
+				continue;
+			}
+			$projects[ $i ]['content'] = hh_penthouse_ck_swap( (string) ( $p['content'] ?? '' ), $c['content'] );
+			foreach ( $c['meta'] as $key => $pairs ) {
+				$projects[ $i ]['meta'][ $key ] = hh_penthouse_ck_swap( (string) ( $p['meta'][ $key ] ?? '' ), $pairs );
+			}
+			$faq = (string) ( $p['meta']['hh_p_faq'] ?? '' );
+			if ( false === strpos( $faq, $c['faq_add'] ) ) {
+				$projects[ $i ]['meta']['hh_p_faq'] = trim( $faq . "\n" . $c['faq_add'] );
+			}
+		}
+		return $projects;
+	},
+	53
+);
+
+// Sửa một lần trên web: bài và meta đang có.
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'hh_penthouse_ck_01_2027_apply' ) ) {
+			return;
+		}
+		foreach ( hh_penthouse_ck_01_2027() as $slug => $c ) {
+			$post = get_page_by_path( $slug, OBJECT, 'du-an' );
+			if ( ! $post ) {
+				continue;
+			}
+			$content = hh_penthouse_ck_swap( (string) $post->post_content, $c['content'] );
+			if ( $content !== $post->post_content ) {
+				wp_update_post( array( 'ID' => $post->ID, 'post_content' => $content ) );
+			}
+			foreach ( $c['meta'] as $key => $pairs ) {
+				$cur = (string) get_post_meta( $post->ID, $key, true );
+				$new = hh_penthouse_ck_swap( $cur, $pairs );
+				if ( $new !== $cur ) {
+					update_post_meta( $post->ID, $key, $new );
+				}
+			}
+			$faq = (string) get_post_meta( $post->ID, 'hh_p_faq', true );
+			if ( '' !== $faq && false === strpos( $faq, $c['faq_add'] ) ) {
+				update_post_meta( $post->ID, 'hh_p_faq', trim( $faq . "\n" . $c['faq_add'] ) );
+			}
+			update_post_meta( $post->ID, '_hh_data_touched', time() );
+			if ( function_exists( 'hh_cache_purge_ids' ) ) {
+				hh_cache_purge_ids( array( $post->ID ), 'chiết khấu penthouse 01/2027' );
+			}
+		}
+		update_option( 'hh_penthouse_ck_01_2027_apply', 1, false );
+	},
+	125
+);
