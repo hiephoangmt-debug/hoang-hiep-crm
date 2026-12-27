@@ -112,15 +112,17 @@ add_action(
 	125
 );
 
-// 27/12 tối: lần sửa đầu chưa chèn được mục "Chính sách và thanh toán" vào trang S-Light. Chèn lại một lần, chỉ khi trang chưa có mục này.
+// 27/12 tối: lần sửa đầu chưa chèn được (trang con, get_page_by_path không thấy) mục "Chính sách và thanh toán" vào trang S-Light. Chèn lại một lần, chỉ khi trang chưa có mục này.
 add_action(
 	'init',
 	static function () {
-		if ( get_option( 'hh_penthouse_ck_01_2027_insert_v2' ) ) {
+		if ( get_option( 'hh_penthouse_ck_01_2027_insert_v3' ) ) {
 			return;
 		}
 		$c    = hh_penthouse_ck_01_2027()['penthouse-s-light-tower']['insert'];
-		$post = get_page_by_path( 'penthouse-s-light-tower', OBJECT, 'du-an' );
+		// Trang con của S-Light Tower: get_page_by_path cần cả đường dẫn cha, nên tìm theo slug.
+		$found = get_posts( array( 'post_type' => 'du-an', 'name' => 'penthouse-s-light-tower', 'post_status' => 'any', 'numberposts' => 1 ) );
+		$post  = $found ? $found[0] : null;
 		if ( $post ) {
 			$content = (string) $post->post_content;
 			if ( false === strpos( $content, 'Chính sách và thanh toán penthouse S-Light Tower' ) ) {
@@ -135,7 +137,7 @@ add_action(
 				}
 			}
 		}
-		update_option( 'hh_penthouse_ck_01_2027_insert_v2', 1, false );
+		update_option( 'hh_penthouse_ck_01_2027_insert_v3', 1, false );
 	},
 	130
 );
