@@ -3,7 +3,7 @@
  * Spana Tower – ảnh tiến độ tháng 12/2026: 5 ảnh flycam công trường anh Hiệp gửi 27/12/2026
  * (img/spana-tower/spana-tower-tien-do-12-2026-*). Nối thêm vào danh sách ảnh trang Spana Tower (5 ảnh)
  * và trang Penthouse Spana Tower (2 ảnh), không đụng chỗ đã sửa tay. Không ghi số tầng: chưa có xác nhận.
- * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 27/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;

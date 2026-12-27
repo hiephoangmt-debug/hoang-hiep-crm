@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.603 (27/12/2026)
+- Spana Tower: thêm 5 ảnh tiến độ 12/2026 vào trang dự án và 2 ảnh vào trang Penthouse Spana Tower.
+
 ## 2.20.602 (27/12/2026)
 - Sun Ponte Residence: mục pháp lý "Đã có sổ hồng (cấp từ 10/12/2026)"; số tòa sửa thành 1 tòa nhà 26 tầng gồm 2 khối tháp T1, T2 nối cầu trên cao.
 
