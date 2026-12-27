@@ -8,9 +8,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
-add_filter(
-	'hh_project_dataset',
-	static function ( $projects ) {
+/** Ảnh tiến độ 12/2026 cần thêm, theo slug dự án. */
+function hh_spana_tien_do_12_2026_lines() {
 		$img = static fn( $file, $alt ) => "plugin:img/spana-tower/spana-tower-tien-do-12-2026-$file.jpg | $alt (tiến độ 12/2026) | tiến độ";
 		$add = array(
 			'spana-tower'           => array(
@@ -25,6 +24,13 @@ add_filter(
 				$img( 'hai-toa-ben-song-cam-le', 'Hai tòa Spana Tower bên sông Cẩm Lệ, penthouse nằm ở tầng 22' ),
 			),
 		);
+		return $add;
+}
+
+add_filter(
+	'hh_project_dataset',
+	static function ( $projects ) {
+		$add = hh_spana_tien_do_12_2026_lines();
 		foreach ( $projects as $i => $p ) {
 			$slug = $p['slug'] ?? '';
 			if ( ! isset( $add[ $slug ] ) ) {
@@ -43,4 +49,30 @@ add_filter(
 		return $projects;
 	},
 	61
+);
+
+// Web đã sửa danh sách ảnh (bỏ mã căn…) nên fix_meta không khớp: ghi thẳng một lần vào meta đang có, rồi xếp hàng tải ảnh.
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'hh_spana_tien_do_12_2026_apply' ) ) {
+			return;
+		}
+		foreach ( hh_spana_tien_do_12_2026_lines() as $slug => $lines ) {
+			$post = get_page_by_path( $slug, OBJECT, 'du-an' );
+			if ( ! $post ) {
+				continue;
+			}
+			$cur = (string) get_post_meta( $post->ID, 'hh_p_image_links', true );
+			if ( false === strpos( $cur, 'tien-do-12-2026' ) ) {
+				update_post_meta( $post->ID, 'hh_p_image_links', trim( $cur . "\n" . implode( "\n", $lines ) ) );
+				update_post_meta( $post->ID, '_hh_data_touched', time() );
+				if ( function_exists( 'hh_img_links_queue' ) ) {
+					hh_img_links_queue( $post->ID );
+				}
+			}
+		}
+		update_option( 'hh_spana_tien_do_12_2026_apply', 1, false );
+	},
+	30
 );
