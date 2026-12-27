@@ -29,7 +29,7 @@ KV=[('Bên sông Hàn',['sun-solar','symphony-5','sun-galaxy']),('Hòa Xuân',['
 bd='<div class="mpk"><div class="mps"><button type="button" data-b="dn" aria-pressed="true">Toàn cảnh</button>'+''.join(f'<h3>{t}</h3>'+''.join(f'<button type="button" data-b="{k}" aria-pressed="false">{P[k]["n"]}</button>' for k in ks) for t,ks in KV)+'</div><label class="mpc">Chọn dự án<select><option value="dn">Toàn cảnh</option>'+''.join(f'<optgroup label="{t}">'+''.join(f'<option value="{k}">{P[k]["n"]}</option>' for k in ks)+'</optgroup>' for t,ks in KV)+'</select></label><div class="mpm"><div id="bando"></div><div id="bdt" hidden></div></div></div><p class="nt">Vị trí Sun Galaxy Complex là tương đối.</p>'
 import sys;sys.path.insert(0,G+'/nguon')
 from tin import TIN,DANG
-def the_tin(x,c='',l=1): return f'<a class="tn {c}" href="tin-tuc/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx"><time>{x["ng"]}</time><b>{x["t"]}</b><span>{x["m"].split(". ")[0].rstrip(".")}.</span><i>Đọc bài</i></span></a>'
+def the_tin(x,c='',l=1): return f'<a class="tn {c}" href="tin-tuc/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx">{"<time>"+x["ng"]+"</time>" if x["ng"] else ""}<b>{x["t"]}</b><span>{x["m"].split(". ")[0].rstrip(".")}.</span><i>Đọc bài</i></span></a>'
 tn=the_tin(TIN[0],'to',0)+''.join(the_tin(x) for x in TIN[1:10])+''.join(the_tin(x,'to ng' if i%2 else 'to') for i,x in enumerate(TIN[10:],1))
 from tin_chungnhan import GT as CNGT
 from van_hoa import VH,EN as VHEN
@@ -103,7 +103,8 @@ def dv_khoi(d):
     if 'hinh' in d: return f'<figure class="hinhb{" v" if d.get("v") else ""}"><img src="../../img/{d["hinh"]}" alt="{E(d["n"])}" loading="lazy">{n}</figure>'
     if 'map' in d: return f'<figure class="mapb"><div class="mapt" data-l="{d.get("l",0)}" data-d="{E(json.dumps(d["map"],ensure_ascii=False))}"><ul>'+''.join(f'<li>{x[0]}</li>' for x in d['map'])+'</ul></div>'+n+'</figure>'
 def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
-iso=lambda n:f'{n[6:]}-{n[3:5]}-{n[:2]}'
+iso=lambda n:f'{n[3:]}-{n[:2]}' if len(n)==7 else f'{n[6:]}-{n[3:5]}-{n[:2]}'
+ngay=lambda n:f'Tin {"tháng" if len(n)==7 else "ngày"} <time datetime="{iso(n)}">{n}</time>. ' if n else ''
 import tin_sau2 as TS
 import shutil
 for v in('/site','/site/en'): shutil.rmtree(G+v+'/tin-tuc/tatiland-dai-ly-phan-phoi-chinh-thuc-2026',ignore_errors=True)
@@ -113,7 +114,7 @@ for x in TIN:
     ld=[{'@context':'https://schema.org','@type':'NewsArticle','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':x.get('dg',DANG),'dateModified':x.get('sua',x.get('dg',DANG)),'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png'}}},
      {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tin tức','item':W+'tin-tuc/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]},
      {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':b}} for a,b in x['q']]}]
-    x['h']=f'''<main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>{x['t']}</h1><p class="ngay">Tin ngày <time datetime="{iso(x['ng'])}">{x['ng']}</time>. Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}.</p>
+    x['h']=f'''<main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>{x['t']}</h1><p class="ngay">{ngay(x['ng'])}Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}.</p>
 <span class="im"><img src="../../img/{x['a']}.jpg" alt="{E(x['alt'])}"></span>
 <p class="mo1">{x['m']}</p><div class="dc1"><h2>Điểm chính</h2><ul>{''.join(f'<li>{k}</li>' for k in x['k'])}</ul></div>
 {''.join(f'<section><h2>{h}</h2>'+''.join(map(doan,ds))+'</section>' for h,ds in x['b'])}
