@@ -153,6 +153,19 @@ function ds_img_local($url, $w = 0)
     if (file_exists(trailingslashit($up['basedir']) . $file)) {
         return trailingslashit($up['baseurl']) . $file . '?v=3';
     }
+    // No local copy yet: queue it so the plugin's hourly job mirrors it (Wikimedia rate-limits hotlinks).
+    if (strpos($url, 'https://upload.wikimedia.org/') === 0) {
+        $GLOBALS['ds_img_missing'][$url] = 1;
+        if (empty($GLOBALS['ds_img_missing_hooked'])) {
+            $GLOBALS['ds_img_missing_hooked'] = 1;
+            add_action('shutdown', function () {
+                $q = (array) get_option('pqt_mirror_queue', []);
+                $n = count($q);
+                foreach (array_keys((array) $GLOBALS['ds_img_missing']) as $u) $q[$u] = 1;
+                if (count($q) !== $n) update_option('pqt_mirror_queue', array_slice($q, -300, null, true), false);
+            });
+        }
+    }
     return $url;
 }
 

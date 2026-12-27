@@ -496,3 +496,31 @@ add_action('rest_api_init', function () {
         },
     ]);
 });
+
+
+/* Hourly: mirror Wikimedia photos that pages used before a local copy existed (queued by the theme). */
+add_action('init', function () {
+    if (!wp_next_scheduled('pqt_mirror_queue_run')) wp_schedule_event(time() + 300, 'hourly', 'pqt_mirror_queue_run');
+});
+add_action('pqt_mirror_queue_run', function () {
+    $q = (array) get_option('pqt_mirror_queue', []);
+    if (!$q) return;
+    @set_time_limit(240);
+    $dir = trailingslashit(wp_upload_dir()['basedir']) . 'pq-img/';
+    wp_mkdir_p($dir);
+    $saved = 0; $tries = 0;
+    foreach (array_keys($q) as $u) {
+        $path = $dir . md5($u) . '.' . (preg_match('/\.png$/i', $u) ? 'png' : 'jpg');
+        if (file_exists($path)) { unset($q[$u]); continue; }
+        if (++$tries > 15) break;
+        $res = wp_remote_get($u, ['timeout' => 40, 'user-agent' => 'PhuQuocToday/1.0 (https://phuquoc-today.com) WordPress']);
+        $code = is_wp_error($res) ? 0 : wp_remote_retrieve_response_code($res);
+        $body = is_wp_error($res) ? '' : wp_remote_retrieve_body($res);
+        if ($code === 200 && strlen($body) > 2000) { file_put_contents($path, $body); unset($q[$u]); $saved++; }
+        elseif ($code === 429) break;
+        elseif ($code === 404) unset($q[$u]);
+        sleep(3);
+    }
+    update_option('pqt_mirror_queue', $q, false);
+    if ($saved) do_action('litespeed_purge_all');
+});
