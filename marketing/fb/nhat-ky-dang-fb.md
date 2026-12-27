@@ -629,3 +629,4 @@
 | 27/12/2026 | Casamia | 09:30 | Hỏi đáp 13: vay 70%, HTLS 0% 24 tháng, ân hạn gốc 24 tháng; Threads 09:35 (487574055), TikTok 09:45 (487574127) | 487573788 |
 | 27/12/2026 | Sun | 19:00 | (bài web 11/12) Shop khối đế Cora Tower 62 shop; Threads 19:05 (487574931), TikTok 19:15 (487575439) | 487574527 /shop-khoi-de-cora-tower/ |
 | 27/12/2026 | Casamia | 19:30 | Hỏi đáp 14: không vay – lãi suất 11% tiền trả sớm, CK 5% / 2–4%, thân thiết +1%; Threads 19:35 (487575469), TikTok 19:45 (487575507) | 487574580 |
+| 27/12/2026 | Hoàng Hiệp | 11:00 | VIDEO (anh Hiệp gửi) Khu thương mại tự do 1.881 ha – "biến Đà Nẵng thành Dubai?", bìa chữ to 2 giây đầu; Reel, link /khu-thuong-mai-tu-do-da-nang/ ở bình luận (thay lượt 11:00) | 487645419 |
