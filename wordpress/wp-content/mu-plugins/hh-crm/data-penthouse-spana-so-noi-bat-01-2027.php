@@ -3,7 +3,7 @@
  * Penthouse Spana Tower: ô "Con số nổi bật" theo chính sách 01/2027 – chiết khấu cộng dồn tối đa 13%
  * (quà tặng an cư 3% + không vay 5% + thanh toán sớm 95% thêm 5%, chậm nhất 25/01/2027). Trước đó ô tự rút số lớn nhất
  * của một dòng (5%) nên hiện "Chiết khấu tối đa 5%" và thanh đáy "Chiết khấu đến 5%".
- * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 27/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
