@@ -2259,7 +2259,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ Sun Ponte Residence', 'thuê căn hộ view sông Hàn', 'thuê căn hộ Sơn Trà full nội thất' ),
 		'project'        => 'sun-ponte-residence',
 		'schedule'       => '2026-11-29 08:15',
-		'rev'            => 7, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 8, // 27/12/2026: thêm link sổ hồng Sun Ponte.  // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'Sun Ponte Residence', 'Sông Hàn', 'Sơn Trà' ),
 		'image'          => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -2302,6 +2302,7 @@ HTML
 <li><strong>Kiểm tra danh sách nội thất:</strong> căn "full nội thất" vẫn khác nhau ở máy giặt, lò vi sóng, rèm, bộ chăn ga.</li>
 <li><strong>Chọn hướng theo nhu cầu:</strong> mặt sông đẹp nhưng nắng chiều, mặt phố yên tĩnh hơn – nên xem tận nơi.</li>
 <li><strong>Hợp đồng và tạm trú:</strong> ghi rõ thời hạn, cọc, điều kiện trả trước hạn; khách nước ngoài cần chủ nhà khai báo lưu trú. Xem thêm <a href="/cho-thue-can-ho-da-nang-hop-dong-thue-tam-tru/">kinh nghiệm hợp đồng thuê và tạm trú</a>.</li>
+<li><strong>Hỏi căn đã có sổ chưa:</strong> Sun Ponte đã được cấp sổ từ 10/12/2026, căn có sổ làm hợp đồng thuê và khai báo lưu trú rõ ràng hơn. Xem <a href="/sun-ponte-residence-co-so-hong/">sổ hồng Sun Ponte Residence</a>.</li>
 </ul>
 <p>So sánh thêm giá thuê các dự án ven sông Hàn khác trong bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a>.</p>
 <h2>Cần thuê căn hộ Sun Ponte?</h2>
@@ -5753,7 +5754,7 @@ HTML
 	$posts[] = array(
 		'slug'     => 'so-hong-sun-symphony-residence',
 		'old_slug' => array( 'so-hong-sun-ponte-residence' ),
-		'rev'      => 2,
+		'rev'      => 4, // 27/12/2026: link sang bài sổ hồng Sun Ponte (anh Hiệp duyệt "đăng").
 		'title'    => 'Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị',
 		'excerpt'  => 'Sổ hồng Sun Symphony Residence: chủ đầu tư đã gửi thông báo nhận Giấy chứng nhận cho khách hàng, nhận tại 1 Phan Đăng Lưu, Đà Nẵng. Lịch tiếp nhận, nghĩa vụ tài chính và lưu ý khi mua chuyển nhượng.',
 		'keyword'  => 'sổ hồng Sun Symphony Residence',
@@ -5808,7 +5809,7 @@ HTML
 
 <h2>Sổ hồng Sun Symphony Residence và các dự án Sun Group khác</h2>
 <p>Sun Symphony Residence rộng khoảng 8 ha bên sông Hàn, gồm 3 tòa căn hộ S1, S2, S3 với 1.313 căn hộ, 77 shop khối đế và 200 sản phẩm thấp tầng (theo <a href="https://cafeland.vn/du-an/du-an-sun-symphony-residence-da-nang-4336.html" target="_blank" rel="noopener">CafeLand</a>). Toàn bộ thông tin dự án, mặt bằng, giá xem tại trang <a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a>.</p>
-<p>Tổ hợp <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a> cạnh cầu Rồng cũng đang bàn giao và sắp đến lượt trả sổ. Quy trình cấp sổ ở dự án đang bàn giao khác có thể tham khảo bài <a href="/thu-tuc-cap-so-hong-sun-saphia-residence/">thủ tục cấp sổ hồng Sun Saphia Residence</a>.</p>
+<p>Tổ hợp <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a> cạnh cầu Rồng cũng đã có sổ: Giấy chứng nhận cấp từ ngày 10/12/2026, chi tiết trong bài <a href="/sun-ponte-residence-co-so-hong/">sổ hồng Sun Ponte Residence đã được cấp</a>. Quy trình cấp sổ ở dự án đang bàn giao khác có thể tham khảo bài <a href="/thu-tuc-cap-so-hong-sun-saphia-residence/">thủ tục cấp sổ hồng Sun Saphia Residence</a>.</p>
 <p>Anh chị đang có căn cần hỏi về sổ hồng Sun Symphony Residence, hoặc muốn mua lại căn đã có sổ, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ kiểm tra giấy tờ.</p>
 HTML
 		,
@@ -7114,7 +7115,7 @@ HTML
 	);
 
 	/* ---------------- Sổ hồng Sun Ponte Residence: ảnh sổ đã cấp 10/12/2026 anh Hiệp gửi 27/12/2026 (đã che tên chủ sở hữu và số vào sổ).
-	 * Không đăng ảnh sổ, không ghi mã căn, tên chủ. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	 * Không đăng ảnh sổ, không ghi mã căn, tên chủ. Anh Hiệp duyệt "đăng" 27/12/2026. ---------------- */
 	$posts[] = array(
 		'slug'     => 'sun-ponte-residence-co-so-hong',
 		'title'    => 'Sổ hồng Sun Ponte Residence đã được cấp: trên sổ ghi gì và chủ căn cần làm gì',
@@ -7122,7 +7123,7 @@ HTML
 		'keyword'  => 'sổ hồng Sun Ponte Residence',
 		'keywords_extra' => array( 'Sun Ponte có sổ chưa', 'Giấy chứng nhận Sun Ponte Residence', 'pháp lý Sun Ponte Residence', 'mua lại căn Sun Ponte có sổ' ),
 		'project'  => 'sun-ponte-residence',
-		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule' => '2026-12-27 18:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý', 'Sun Ponte Residence' ),
 		'image'    => 'plugin:img/sun-ponte/sun-ponte-toan-canh-cau-rong.jpg',

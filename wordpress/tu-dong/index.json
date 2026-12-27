@@ -1554,7 +1554,7 @@
             "title": "Thuê căn hộ Sun Ponte Residence 2026: giá thuê studio đến 3PN full nội thất bên sông Hàn, cạnh cầu Rồng",
             "publish": "2026-11-29 08:15",
             "file": "bai/thue-can-ho-sun-ponte-residence.txt",
-            "rev": 7
+            "rev": 8
         },
         {
             "slug": "thue-can-ho-masteri-rivera-danang",
@@ -2247,7 +2247,7 @@
             "title": "Sổ hồng Sun Symphony Residence: chủ đầu tư gửi thông báo nhận Giấy chứng nhận, lịch tiếp nhận và hồ sơ cần chuẩn bị",
             "publish": "2026-12-20 18:45",
             "file": "bai/so-hong-sun-symphony-residence.txt",
-            "rev": 3,
+            "rev": 4,
             "old_slug": [
                 "so-hong-sun-ponte-residence"
             ]
@@ -2395,7 +2395,7 @@
         {
             "slug": "sun-ponte-residence-co-so-hong",
             "title": "Sổ hồng Sun Ponte Residence đã được cấp: trên sổ ghi gì và chủ căn cần làm gì",
-            "publish": "2099-01-01 02:00",
+            "publish": "2026-12-27 18:30",
             "file": "bai/sun-ponte-residence-co-so-hong.txt"
         }
     ]
