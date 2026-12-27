@@ -1,5 +1,6 @@
 </main>
 <?php $c = ds_contact(); ?>
+<?php if (is_front_page()) { echo ds_wave_svg('ds-wave--foot'); } // phpcs:ignore ?>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">

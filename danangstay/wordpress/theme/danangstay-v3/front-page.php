@@ -17,19 +17,7 @@ $areas = [
 ];
 ?>
 
-<section class="hero">
-  <div class="hero__media"><?php echo ds_img('hero', ds_text('hero_caption'), '100vw', ['loading' => 'eager', 'fetchpriority' => 'high']); // phpcs:ignore ?></div>
-  <div class="wrap hero__inner">
-    <div class="hero__meta"><span class="kicker"><?php echo esc_html(ds_text('hero_kicker')); ?></span><i></i></div>
-    <h1 class="display"><?php ds_e('hero_title'); ?></h1>
-    <p class="hero__sub"><?php echo esc_html(ds_text('hero_sub')); ?></p>
-    <div class="hero__ctas">
-      <a class="btn btn--solid" href="#discover"><?php echo esc_html(ds_text('hero_cta_explore')); ?> <?php echo ds_icon('arrow'); // phpcs:ignore ?></a>
-      <a class="btn btn--light" href="#reserve"><?php echo esc_html(ds_text('hero_cta_stay')); ?></a>
-    </div>
-  </div>
-  <span class="hero__caption"><?php echo esc_html(ds_text('hero_caption')); ?></span>
-</section>
+<?php echo ds_home_hero(); // phpcs:ignore ?>
 
 <section class="section">
   <div class="wrap intro">
