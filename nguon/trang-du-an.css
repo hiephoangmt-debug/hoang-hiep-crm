@@ -102,3 +102,5 @@
 @media(max-width:1100px){.kh .mt .kh1 em{text-align:right!important;display:block}.kh .mt .dg b{font-size:26px!important;text-align:left!important}}
 
 .cnd{display:flex;gap:28px;align-items:center;justify-content:center;margin:26px auto 0;max-width:760px}.cnd button{flex:0 0 min(280px,44%);padding:0;border:0;background:none;cursor:pointer}.cnd .im{aspect-ratio:1200/1240!important;height:auto!important}.cnd p{flex:1;text-align:left}@media(max-width:620px){.cnd{flex-direction:column}.cnd button{flex:none;width:min(300px,86%)}.cnd p{text-align:center}}
+
+.cnd .im:has(img[src*=fpt-plaza-4]){aspect-ratio:1280/854!important}.cnd button:has(img[src*=fpt-plaza-4]){flex-basis:min(420px,56%)}@media(max-width:620px){.cnd button:has(img[src*=fpt-plaza-4]){flex:none;width:100%}}

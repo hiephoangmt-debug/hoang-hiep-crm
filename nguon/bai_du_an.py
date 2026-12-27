@@ -224,3 +224,4 @@ BAI['sun-solar']=dict(
  q=[('Sun Solar Residence ở đâu?','Số 9 đường Lê Duẩn, phường Hải Châu, Đà Nẵng, cách cầu sông Hàn khoảng 300 m.'),('Sun Solar Residence có bao nhiêu căn?','Khoảng 256 căn hộ trong một tòa 20 tầng.'),('Sun Solar Residence sở hữu bao lâu?','Căn hộ sở hữu lâu dài.'),('Khi nào nhận nhà?','Dự kiến nhận căn để sử dụng từ 28/04/2027 khi đã trả tối thiểu 70%. Bàn giao chính thức dự kiến 30/04/2029.'),('Sun Solar Residence giá bao nhiêu?','Giá niêm yết trong bảng tháng 10/2026 từ khoảng 4,12 tỷ đồng cho căn 33 m², chưa trừ chiết khấu.')],
  n='Tài liệu chủ đầu tư, chính sách CSBH04 và ảnh lễ cất nóc 17/12/2026.')
 import tts;tts.gan(BAI)
+import du_an_fpt;du_an_fpt.gan(BAI)

@@ -90,7 +90,7 @@ bai('tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4',('phân phối căn hộ FP
  ('Trên sân khấu FPT Plaza 4 Đà Nẵng, Tatiland trao chứng nhận cho tám đơn vị cùng phân phối căn hộ. Chuyện về lòng tin giữa những người làm nghề.','On the FPT Plaza 4 stage in Da Nang, Tatiland presented certificates to eight fellow distributors. A story about trust within the trade.'),
  [('Tatiland trao chứng nhận cho tám đơn vị phân phối FPT Plaza 4','Tatiland certified eight FPT Plaza 4 distributors'),('FPT Plaza 4 có 1.395 căn hộ, phường Ngũ Hành Sơn','FPT Plaza 4 has 1,395 apartments in Ngũ Hành Sơn ward'),('Tatiland phân phối chính thức cả FPT Plaza 3 và FPT Plaza 4','Tatiland is official distributor of both FPT Plaza 3 and FPT Plaza 4')],
  [(('Lễ trao chứng nhận đơn vị phân phối FPT Plaza 4','The FPT Plaza 4 distributor ceremony'),[
-   ('Phần lớn những lần đứng trên sân khấu, chúng tôi là người nhận. Hôm ấy thì khác. Màn hình phía sau ghi tên Tatiland ở hàng đầu, bên dưới là tám đơn vị bạn.','Most times on a stage, we are the ones receiving. That day was different. The screen behind showed Tatiland’s name at the top, with eight fellow companies below.'),
+   ('Phần lớn những lần đứng trên sân khấu, chúng tôi là người nhận. Ngày 04/12/2025 thì khác. Màn hình phía sau ghi tên Tatiland ở hàng đầu, bên dưới là tám đơn vị bạn.','Most times on a stage, we are the ones receiving. 04/12/2025 was different. The screen behind showed Tatiland’s name at the top, with eight fellow companies below.'),
    ('Tám tấm chứng nhận lần lượt được trao. Từ hôm đó, tất cả cùng giới thiệu một tòa nhà tới người mua.','Eight certificates were handed over one by one. From that day, all of them have introduced the same building to buyers.')]),
   (('Căn hộ FPT Plaza 4 Đà Nẵng: thông tin chính','FPT Plaza 4 Da Nang apartments: key facts'),[
    [(('Nơi xây tòa nhà','Where it stands'),('Lô B5-3, đường Hoàng Minh Thắng, phường Ngũ Hành Sơn, Đà Nẵng','Lot B5-3, Hoàng Minh Thắng street, Ngũ Hành Sơn ward, Da Nang')),
@@ -98,7 +98,7 @@ bai('tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4',('phân phối căn hộ FP
     (('Quy mô tòa nhà','Building size'),('20 tầng nổi, 3 tầng hầm, 1.395 căn hộ','20 floors, 3 basements, 1,395 apartments')),
     (('Ngày khởi công FPT Plaza 4','FPT Plaza 4 groundbreaking'),('19/03/2025','19/03/2025')),
     (('Đủ điều kiện mở bán','Cleared for sale'),('Công văn 9146/SXD-QLN của Sở Xây dựng Đà Nẵng, ngày 20/11/2025','Da Nang Department of Construction letter 9146/SXD-QLN of 20/11/2025')),
-    (('Đưa vào sử dụng','Expected opening'),('Dự kiến quý II/2027','Expected in the second quarter of 2027'))]]),
+    (('Đưa vào sử dụng','Expected opening'),('Dự kiến quý IV/2027','Expected in the fourth quarter of 2027'))]]),
   (('Nhiều đại lý cùng bán một dự án, người mua được gì?','Many distributors, one project: what does the buyer gain?'),[
    ('Người mua thường sợ nhất cảnh hỏi ba nơi, nghe ba giá. Trao chứng nhận là cách để những người cùng bán nhận chung một trách nhiệm: đúng bảng hàng, đúng chính sách, đúng quy trình đặt cọc.','What buyers fear most is asking three places and hearing three prices. Certificates are how fellow sellers take on one shared duty: the right listing, the right policy, the right deposit process.'),
    ('Bạn hỏi ở đâu cũng nên nhận cùng một câu trả lời. Nếu nghe hai câu khác nhau, hãy yêu cầu xem văn bản của chủ đầu tư.','Wherever you ask, the answer should be the same. If you hear two different ones, ask to see the developer’s document.'),
@@ -148,8 +148,8 @@ bai('dai-ly-vuot-troi-sun-symphony-residence-2025',('danh hiệu Đại lý vư�
  ('Bảng vinh danh của Sun Property ngày 29/04/2025.','Sun Property plaque of 29/04/2025.'))
 
 SG='sun-group-vinh-danh-tatiland-2025'
-# ngay ghi tren tung giay, bang; Hoiana chi biet thang; FPT Plaza 4 chua ro ngay nen khong ghi (xep = vi tri trong danh sach)
-NGAY={'tatiland-dai-ly-phan-phoi-sun-saphia-residence':'23/10/2026','tatiland-doi-tac-phan-phoi-s-light-tower':'24/06/2026','tatiland-dai-ly-phan-phoi-hoiana-beach-villas':'05/2026','tatiland-dai-ly-but-pha-2025-sun-property':'12/01/2026','dai-ly-vuot-troi-sun-symphony-residence-2025':'29/04/2025','tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4':''}
+# ngay ghi tren tung giay, bang; Hoiana chi biet thang; FPT Plaza 4: album Kickoff chup va tai len ngay 04/12/2025
+NGAY={'tatiland-dai-ly-phan-phoi-sun-saphia-residence':'23/10/2026','tatiland-doi-tac-phan-phoi-s-light-tower':'24/06/2026','tatiland-dai-ly-phan-phoi-hoiana-beach-villas':'05/2026','tatiland-dai-ly-but-pha-2025-sun-property':'12/01/2026','dai-ly-vuot-troi-sun-symphony-residence-2025':'29/04/2025','tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4':'04/12/2025'}
 def khoa(x):
     n=x.get('xep') or x['ng']
     if len(n)==7: n='01/'+n
@@ -158,7 +158,7 @@ def gan(T):
     """them 6 bai rieng; bai Sun Group chi con danh hieu Dai ly xuat sac 2025"""
     for x in reversed(BO):
         x['ng']=NGAY[x['s']]
-        if not x['ng']: x['xep']='21/11/2025'
+        if 'fpt-plaza-4' in x['s']: x['da']='fpt-plaza-4'
         T.insert(0,x)
     x=next(a for a in T if a['s']==SG)
     x['t']=_t(('Đại lý xuất sắc 2025: Sun Property vinh danh Tatiland tại Đà Nẵng','Outstanding Agent 2025: Sun Property honours Tatiland in Da Nang'))
@@ -193,8 +193,8 @@ GT+=_khoi('vd',('Danh hiệu Sun Property trao cho Tatiland','Honours from Sun P
  ('vinh-danh-but-pha-2025-cup','tatiland-dai-ly-but-pha-2025-sun-property','Đại lý Bứt phá 2025, ngày 12/01/2026','Breakthrough Agent 2025, 12/01/2026','Kỷ niệm chương Đại lý Bứt phá 2025','Breakthrough Agent 2025 trophy'),
  ('vinh-danh-vuot-troi-symphony','dai-ly-vuot-troi-sun-symphony-residence-2025','Đại lý vượt trội Sun Symphony, ngày 29/04/2025','Sun Symphony Outperforming Agent, 29/04/2025','Bảng Đại lý vượt trội Sun Symphony Residence','Sun Symphony Residence Outperforming Agent plaque')])
 
-EN.update({'Tin tháng':'News of','Đăng bởi TATI Collection ngày 27/12/2026.':'Published by TATI Collection on 27/12/2026.','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
-DA={'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
+EN.update({'Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.':'Tatiland presented certificates to eight fellow distributors of FPT Plaza 4 on 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4':'FPT Plaza 4 distributor certificate ceremony','Tin tháng':'News of','Đăng bởi TATI Collection ngày 27/12/2026.':'Published by TATI Collection on 27/12/2026.','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
+DA={'fpt-plaza-4':('fpt-plaza-4','Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4'),'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
 def bo_bai_gop(G):
     """bai gop cu: hosting khong xoa tep, nen thay bang trang chuyen ve Gioi thieu"""
     import os
