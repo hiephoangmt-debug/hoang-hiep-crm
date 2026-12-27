@@ -212,3 +212,6 @@ VH+=them(T,TD)
 from van_hoa_cu import them as them2
 VH+=them2(T,TD)
 VH.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True) # moi nhat truoc, bai khong ngay nam sau
+
+T('Chọn năm','Choose a year');T('Chuyện thường ngày','Everyday stories')
+for _n in {x['ng'][6:] for x in VH if x['ng']}: T(f'Năm {_n}',_n)

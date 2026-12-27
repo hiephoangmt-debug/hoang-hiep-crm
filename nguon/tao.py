@@ -40,7 +40,23 @@ from tin_chungnhan import GT as CNGT
 from van_hoa import VH,EN as VHEN
 import tuyen_dung as TDg
 def the_vh(x,c='',l=1): return f'<a class="tn {c}" href="van-hoa/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx"><time>{x["ng"] or x["lo"]}</time><b>{x["t"]}</b><span>{x["m"]}</span><i>Đọc câu chuyện</i></span></a>'
-vhn=the_vh(VH[0],'to')+''.join(the_vh(x) for x in VH[1:])
+def vh_nam():
+    """chia theo nam, moi nhat truoc; bai khong ro ngay gom vao cuoi"""
+    nh={}
+    for x in VH: nh.setdefault(x['ng'][6:] or '',[]).append(x)
+    ks=sorted((k for k in nh if k),reverse=True)+([''] if '' in nh else [])
+    ten=lambda k:f'Năm {k}' if k else 'Chuyện thường ngày'
+    r='<div class="nam" role="group" aria-label="Chọn năm">'+''.join(f"""<button type="button" onclick="document.getElementById('n{k or 'tn'}').scrollIntoView({{behavior:'smooth'}})">{k or ten(k)}</button>""" for k in ks)+'</div>'
+    for j,k in enumerate(ks):
+        L=nh[k];n=len(L)
+        if n==1: o=the_vh(L[0],'to');c=''
+        elif n==2: o=''.join(map(the_vh,L));c=' hai'
+        elif n%3==2 and n>5: o=the_vh(L[0],'to')+''.join(map(the_vh,L[1:-1]))+the_vh(L[-1],'to ng');c=''
+        elif n%3==1: o=the_vh(L[0],'to')+''.join(map(the_vh,L[1:]));c=''
+        else: o=''.join(map(the_vh,L));c=' nam5' if n%3==2 else ''
+        r+=f'<h2 class="vhn" id="n{k or "tn"}">{ten(k)}</h2><div class="tin{c}">{o}</div>'
+    return r
+vhn=vh_nam()
 tn2=''.join(the_tin(x) for x in TIN[:3])
 def bang(a,b,h,p='50% 50%'): return f'<div class="tdb"><img src="img/{a}.jpg" alt="" style="object-position:{p}"><h2>{b}</h2><p>{h}</p></div>'
 CH=[('vh2-hop','Cả đội trong buổi họp tại văn phòng Tatiland','Mỗi tuần bắt đầu bằng một lần ngồi lại','Đầu tuần, chúng tôi chào cờ rồi vào họp. Người vừa có giao dịch kể lại vì sao khách chọn mình. Người chưa có thì nói thẳng mình đang vướng ở đâu.','Không ai phải tự mò mẫm một mình. Dự án mới nào cũng có buổi đào tạo riêng, để ai ra gặp khách cũng hiểu rõ điều mình nói.'),
@@ -49,7 +65,7 @@ CH=[('vh2-hop','Cả đội trong buổi họp tại văn phòng Tatiland','Mỗ
 ('vh2-chay-bo','Đội ngũ Tatiland chạy bộ cùng nhau trên đường phố Đà Nẵng','Khỏe cùng nhau thì mới đi xa','Có buổi chiều chúng tôi bỏ điện thoại lại, xỏ giày và chạy. Có hôm ra sân bóng, đỏ một bên, trắng một bên, thua thì mời nước.','Nghề này cần sức bền. Chúng tôi rèn nó trên đường chạy trước khi mang vào công việc.'),
 ('vh3-chung-tay','Các thành viên Tatiland chụm tay trong đêm tiệc','Và luôn có một bàn tay đặt lên tay mình','Chín năm qua có mùa thuận, có mùa ngược. Điều giữ chúng tôi ở lại không nằm trên bảng thành tích, mà ở những bữa cơm chung, những chuyến đi, những lần chụm tay hô to rồi cười.','Nếu bạn đang tìm một nơi để làm việc hết mình và được là chính mình, hãy đến ngồi thử với chúng tôi một buổi sáng thứ Hai.')]
 chuyen=''.join(f'<article>{im(a,b)}<div><h3>{t}</h3><p>{x}</p><p>{y}</p></div></article>' for a,b,t,x,y in CH)
-vh=[('vh2-bien','Cả đội bên bờ biển Đà Nẵng',''),('vh3-tong-ket','Hội nghị tổng kết',''),('vh3-khen-thuong','Khen thưởng tại văn phòng',''),('doi-ngu-dinh-son-tra','Đỉnh Sơn Trà','23/11/2026'),('vh3-bong-da','Giao hữu bóng đá',''),('vh3-len-duong','Lên đường đi cùng nhau',''),('vh2-bac-thang','Một ngày mặc áo trắng',''),('vh3-ra-quan-fpt','Ra quân dự án',''),('vh3-ky-ket','Lễ ký kết phân phối','')]
+vh=[('doi-ngu-dinh-son-tra','Đỉnh Sơn Trà','23/11/2026'),('vh2-bien','Cả đội bên bờ biển Đà Nẵng',''),('vh3-tong-ket','Hội nghị tổng kết',''),('vh3-khen-thuong','Khen thưởng tại văn phòng',''),('vh3-bong-da','Giao hữu bóng đá',''),('vh3-len-duong','Lên đường đi cùng nhau',''),('vh2-bac-thang','Một ngày mặc áo trắng',''),('vh3-ra-quan-fpt','Ra quân dự án',''),('vh3-ky-ket','Lễ ký kết phân phối','')]
 vv=''.join(f'<figure>{im(a,b)}<figcaption>{b}{f"<small>{c}</small>" if c else ""}</figcaption></figure>' for a,b,c in vh)
 body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngang.svg" alt="TATI Collection"></a><nav aria-label="Menu chính">{nv}</nav><div id="np" role="navigation" aria-label="Mục trong trang dự án"><button type="button" data-t="p-tq">Tổng quan</button><button type="button" data-t="p-ha">Hình ảnh</button><button type="button" data-t="p-vt">Vị trí</button><button type="button" data-t="lien-he">Liên hệ</button></div><button id="mo" type="button" aria-haspopup="dialog">Menu<span class="bar"></span></button></header>
 <dialog id="mn" aria-label="Menu"><div><div class="mnd"><img src="img/logo-trang.svg" alt="TATI Collection"><button id="dg" type="button" aria-label="Đóng"></button></div><div class="mnl"><a href="#trang-chu">Trang chủ</a>{nv}</div><div class="mnc"><a class="btn w" href="tel:0901654999">0901 654 999</a><a class="btn f" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhắn Zalo</a><p>23 - 25 Nguyễn Phước Lan, Đà Nẵng</p></div></div></dialog>
@@ -74,7 +90,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 <section class="muc" id="su-kien" data-v hidden>{bang('pho-song','Tin tức và sự kiện','Chuyện của thành phố, của dự án và của người mua nhà','50% 62%')}<div class="band"><div class="gth"><p class="ld2">Tin nào cũng ghi rõ nguồn, ngày và điều gì còn chờ xác nhận.</p><p>Chúng tôi chọn những tin có ích cho người đang tìm nhà: dự án mới, hạ tầng sắp làm, trường học, du lịch và chính sách. Mỗi bài viết gọn, có con số để bạn tự đánh giá.</p></div><div class="tin">{tn}</div></div></section>
 <section class="td muc" id="tuyen-dung" data-v hidden>{bang('da-nang-lon','<span class="tay">Bứt phá</span>Từ người mới đến người dẫn đầu',TDg.PH,'20% 80%')}<div class="band td">{TDg.NHANH}{TDg.GT}{im('vh3-ao-xanh','Đội ngũ Tatiland trước văn phòng 23 - 25 Nguyễn Phước Lan')}{TDg.BA}{TDg.VT}<div class="th-ang" role="tablist" id="tt" aria-label="Tuyển dụng theo tháng"></div><div id="tb" role="tabpanel"></div>{TDg.SAU}<div class="hs" id="ho-so"><h2>{TDg.HS[0]}</h2><p>{TDg.HS[1]}</p><form id="hsf" novalidate><label>Họ tên<input name="ten" maxlength="60" autocomplete="name" required></label><label>Số Zalo<input name="so" type="tel" inputmode="tel" maxlength="16" autocomplete="tel" required></label><label>Email, nếu có<input name="email" type="email" maxlength="100" autocomplete="email"></label><label>Vị trí<select name="vt" id="hsv"></select></label><label class="ca">Lời nhắn, nếu có<textarea name="loi" rows="3" maxlength="800"></textarea></label><label class="ca tep" id="hst"><input name="tep" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><b>Tệp hồ sơ, nếu có</b><span>PDF, Word hoặc ảnh, tối đa 8 MB</span></label><input class="bay" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="ng"><button class="btn f ca">Gửi hồ sơ</button><p class="ca bao" id="hsb" aria-live="polite"></p></form><p class="nt">Hồ sơ chỉ dùng cho việc tuyển dụng của TATI Collection và được xóa khỏi máy chủ web sau 180 ngày.</p></div><p class="tdm ket">{TDg.KET}</p><div class="row"><button class="btn f" type="button" id="tds">{TDg.CSE}</button><a class="btn" href="tel:0904567009">Gọi ứng tuyển</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a></div></div></section>
 <section class="muc" id="van-hoa" data-v hidden>{bang('vh3-dong-doi','<span class="tay">Cùng nhau</span>Văn hóa và con người','Học cùng nhau, ra quân cùng nhau, vui cùng nhau','50% 78%')}<div class="band"><div class="gth"><p class="ld2">Một thương hiệu lớn được dựng lên từ những người chịu đi cùng nhau đủ lâu.</p><p>Chín năm qua, đội ngũ của chúng tôi lớn lên qua từng dự án, từng mùa thị trường. Dưới đây là vài câu chuyện nhỏ về cách chúng tôi làm việc, ăn mừng và chăm nhau mỗi ngày.</p></div>
-<div class="tin">{vhn}</div>
+{vhn}
 <h3 class="vhd">Những ngày bên nhau</h3><div class="vh">{vv}</div></div></section>
 <main id="pj" hidden></main>
 <section class="ct" id="lien-he"><img src="img/pho-song.jpg" alt="Sông Hàn buổi sáng" loading="lazy"><div><h2>Hẹn một buổi xem nhà</h2><p>Bạn kể nhu cầu, chúng tôi sắp lịch đi xem tận nơi.</p><a class="tel" href="tel:0901654999">0901 654 999</a><div class="row"><a class="btn f" href="tel:0901654999">Gọi ngay</a><a class="btn w" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a></div></div></section>
