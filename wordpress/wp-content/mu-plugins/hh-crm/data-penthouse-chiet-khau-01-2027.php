@@ -111,3 +111,31 @@ add_action(
 	},
 	125
 );
+
+// 27/12 tối: lần sửa đầu chưa chèn được mục "Chính sách và thanh toán" vào trang S-Light. Chèn lại một lần, chỉ khi trang chưa có mục này.
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'hh_penthouse_ck_01_2027_insert_v2' ) ) {
+			return;
+		}
+		$c    = hh_penthouse_ck_01_2027()['penthouse-s-light-tower']['insert'];
+		$post = get_page_by_path( 'penthouse-s-light-tower', OBJECT, 'du-an' );
+		if ( $post ) {
+			$content = (string) $post->post_content;
+			if ( false === strpos( $content, 'Chính sách và thanh toán penthouse S-Light Tower' ) ) {
+				$pos = strpos( $content, 'So sánh penthouse S-Light Tower với Spana và Cora' );
+				$h2  = false === $pos ? false : strrpos( substr( $content, 0, $pos ), '<h2' );
+				if ( false !== $h2 ) {
+					$content = substr( $content, 0, $h2 ) . $c['html'] . substr( $content, $h2 );
+					wp_update_post( array( 'ID' => $post->ID, 'post_content' => $content ) );
+					if ( function_exists( 'hh_cache_purge_ids' ) ) {
+						hh_cache_purge_ids( array( $post->ID ), 'chiết khấu penthouse S-Light 01/2027' );
+					}
+				}
+			}
+		}
+		update_option( 'hh_penthouse_ck_01_2027_insert_v2', 1, false );
+	},
+	130
+);
