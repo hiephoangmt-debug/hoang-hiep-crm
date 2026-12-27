@@ -625,3 +625,7 @@
 | 26/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (bài web 25/12 17:30, thay dòng lịch "Bảng so sánh 7 dự án ven biển" → dời): Vị trí Hoiana Shores Golf Villas – hook: "Biệt thự không nằm sát biển thì có thiệt không?" – thẻ hh-hoiana-golf-2612-x – 486310936 | /vi-tri-hoiana-shores-golf-villas/ |
 | CHỜ | Hoàng Hiệp | 27/12+ | Lịch 26/12 11:00 "Bảng so sánh 7 dự án ven biển Võ Nguyên Giáp – bản cập nhật cuối năm" bị tin mới thay | — |
 | 26/12/2026 | Hoàng Hiệp | 17:00 | Tin hạ tầng (bài web 23/12, chưa lên trang): Nút giao phía tây cầu Rồng + cụm nút Nguyễn Văn Linh – Nguyễn Tri Phương – hook: "Từ sân bay vào cầu Rồng chỉ một trục đường, nhưng hai đầu đều đang là điểm nghẽn." – thẻ bia-bai nut-giao-phia-tay-cau-rong-fb, không link – 486549748 | /nut-giao-phia-tay-cau-rong/ |
+| 27/12/2026 | Sun | 09:00 | (bài web 03/12) Bàn giao thô Symphony 5 – thẻ poster; Threads 09:05 (487573911), TikTok 09:15 (487573971) | 487573110 /ban-giao-tho-symphony-5-hoan-thien/ |
+| 27/12/2026 | Casamia | 09:30 | Hỏi đáp 13: vay 70%, HTLS 0% 24 tháng, ân hạn gốc 24 tháng; Threads 09:35 (487574055), TikTok 09:45 (487574127) | 487573788 |
+| 27/12/2026 | Sun | 19:00 | (bài web 11/12) Shop khối đế Cora Tower 62 shop; Threads 19:05 (487574931), TikTok 19:15 (487575439) | 487574527 /shop-khoi-de-cora-tower/ |
+| 27/12/2026 | Casamia | 19:30 | Hỏi đáp 14: không vay – lãi suất 11% tiền trả sớm, CK 5% / 2–4%, thân thiết +1%; Threads 19:35 (487575469), TikTok 19:45 (487575507) | 487574580 |
