@@ -225,3 +225,4 @@ BAI['sun-solar']=dict(
  n='Tài liệu chủ đầu tư, chính sách CSBH04 và ảnh lễ cất nóc 17/12/2026.')
 import tts;tts.gan(BAI)
 import du_an_fpt;du_an_fpt.gan(BAI)
+import du_an_hoiana;du_an_hoiana.gan(BAI)

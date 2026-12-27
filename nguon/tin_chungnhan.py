@@ -159,6 +159,7 @@ def gan(T):
     for x in reversed(BO):
         x['ng']=NGAY[x['s']]
         if 'fpt-plaza-4' in x['s']: x['da']='fpt-plaza-4'
+        if 'hoiana' in x['s']: x['da']='hoiana-beach-villas'
         T.insert(0,x)
     x=next(a for a in T if a['s']==SG)
     x['t']=_t(('Đại lý xuất sắc 2025: Sun Property vinh danh Tatiland tại Đà Nẵng','Outstanding Agent 2025: Sun Property honours Tatiland in Da Nang'))
@@ -194,7 +195,7 @@ GT+=_khoi('vd',('Danh hiệu Sun Property trao cho Tatiland','Honours from Sun P
  ('vinh-danh-vuot-troi-symphony','dai-ly-vuot-troi-sun-symphony-residence-2025','Đại lý vượt trội Sun Symphony, ngày 29/04/2025','Sun Symphony Outperforming Agent, 29/04/2025','Bảng Đại lý vượt trội Sun Symphony Residence','Sun Symphony Residence Outperforming Agent plaque')])
 
 EN.update({'Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.':'Tatiland presented certificates to eight fellow distributors of FPT Plaza 4 on 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4':'FPT Plaza 4 distributor certificate ceremony','Tin tháng':'News of','Đăng bởi TATI Collection ngày 27/12/2026.':'Published by TATI Collection on 27/12/2026.','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
-DA={'fpt-plaza-4':('fpt-plaza-4','Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4'),'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
+DA={'hoiana-beach-villas':('hoiana','Tatiland là đại lý phân phối chính thức dự án Hoiana Beach Villas từ tháng 5/2026, theo chứng nhận của chủ đầu tư.','Chứng nhận phân phối Hoiana Beach Villas'),'fpt-plaza-4':('fpt-plaza-4','Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4'),'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
 def bo_bai_gop(G):
     """bai gop cu: hosting khong xoa tep, nen thay bang trang chuyen ve Gioi thieu"""
     import os
