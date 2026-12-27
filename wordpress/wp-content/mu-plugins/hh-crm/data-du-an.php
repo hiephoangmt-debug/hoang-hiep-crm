@@ -100,7 +100,8 @@ function hh_project_dataset() {
 				'hh_p_developer'      => 'Tập đoàn Sun Group',
 				'hh_p_type'           => 'Căn hộ, penthouse, shophouse, nhà phố, biệt thự',
 				'hh_p_address'        => 'Đường Trần Hưng Đạo, phường An Hải Tây (cũ), Sơn Trà, Đà Nẵng',
-				'hh_p_blocks'         => '1 tòa tháp',
+				'hh_p_blocks'         => '1 tòa nhà 26 tầng gồm 2 khối tháp T1, T2 nối bằng cầu trên cao',
+				'hh_p_legal'          => 'Đã có sổ hồng: Giấy chứng nhận cấp từ 10/12/2026, đất ở đô thị sử dụng lâu dài',
 				'hh_p_floors'         => '26 tầng nổi, 3 tầng hầm',
 				'hh_p_units'          => '495 căn hộ, 7 penthouse, 26 shophouse; 41 nhà phố, 16 biệt thự',
 				'hh_p_ownership'      => 'Sở hữu lâu dài',
@@ -109,6 +110,7 @@ function hh_project_dataset() {
 				'hh_p_shop_desc'      => '26 shophouse tại khối đế tòa tháp.',
 				'hh_p_penthouse_desc' => '7 căn penthouse trên các tầng cao của tòa tháp 26 tầng.',
 			),
+			'fix_meta' => array( 'hh_p_blocks' => '1 tòa tháp' ), // 27/12/2026: sổ hồng ghi tòa T2, ảnh thực tế 2 khối tháp (anh Hiệp gửi).
 			'sources' => array( 'https://batdongsan.com.vn/du-an-can-ho-chung-cu-son-tra-ddn/sun-ponte-residence-da-nang-pj6035', 'https://estuaryresidental.com/du-an/sun-ponte-residence-da-nang/' ),
 		),
 		array(
