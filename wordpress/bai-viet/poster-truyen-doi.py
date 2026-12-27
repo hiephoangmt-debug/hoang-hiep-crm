@@ -164,6 +164,34 @@ def main_anh_tran(s, img_dir, out):
         for yy in (y - 34 * k, y + 30 * k):
             d.line([(x0, yy), (x1, yy)], fill=white + (0,), width=max(1, round(1.5 * k)))
         d.text((w / 2, y), s['sub'], font=sb, fill=white, anchor='mm')
+    if s.get('offer'):
+        # Khối giá / chiết khấu (anh Hiệp 27/12): nền navy mờ, số cam lớn + nhãn trắng, dòng chính sách nhỏ bên dưới.
+        of = s['offer']
+        items = of.get('items', [])
+        top, bot = h * of.get('top', 0.70), h - 100 * k
+        panel = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(panel).rounded_rectangle([44 * k, top, w - 44 * k, bot], radius=round(22 * k), fill=(11, 36, 71, 205))
+        im = Image.alpha_composite(im.convert('RGBA'), panel).convert('RGB')
+        d = ImageDraw.Draw(im)
+        n = max(1, len(items))
+        cw = (w - 88 * k) / n
+        vy = top + (bot - top) * (0.42 if of.get('line') else 0.5)
+        for i, (val, lab) in enumerate(items):
+            cx = 44 * k + cw * (i + 0.5)
+            # Số dùng Cormorant; chữ có dấu (Liên hệ, tỷ, tháng) dùng Be Vietnam Pro vì Cormorant đặt dấu lệch.
+            import re as _re
+            serif = bool(_re.fullmatch(r'[~0-9.,% ]+', val))
+            fn, sz, var = ('CormorantGaramond[wght].ttf', of.get('value_size', 64), 'Bold') if serif else ('BeVietnamPro-SemiBold.ttf', round(of.get('value_size', 64) * 0.72), None)
+            vf = font(fn, round(sz * k), var)
+            while d.textlength(val, font=vf) > cw - 24 * k and vf.size > 20:
+                vf = font(fn, vf.size - 2, var)
+            d.text((cx, vy), val, font=vf, fill=accent, anchor='ms')
+            d.text((cx, vy + 22 * k), lab, font=font('BeVietnamPro-Medium.ttf', round(22 * k)), fill=white, anchor='mt')
+            if i:
+                x = 44 * k + cw * i
+                d.line([(x, top + 24 * k), (x, vy + 44 * k)], fill=(255, 255, 255), width=max(1, round(1 * k)))
+        if of.get('line'):
+            d.text((w / 2, bot - 26 * k), of['line'], font=font('BeVietnamPro-Medium.ttf', round(20 * k)), fill=(255, 214, 186), anchor='ms')
     fb = font('CormorantGaramond[wght].ttf', round(30 * k), 'SemiBold')
     d.text((w / 2, h - 60 * k), ' '.join(s.get('brand', 'HOÀNG HIỆP')), font=fb, fill=white, anchor='mm')
     if s.get('note'):
