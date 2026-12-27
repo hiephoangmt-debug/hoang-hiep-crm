@@ -6584,7 +6584,7 @@ HTML
 		'keyword'  => 'sống ở FPT City Đà Nẵng',
 		'keywords_extra' => array( 'khu đô thị FPT City', 'trường FPT Đà Nẵng', 'căn hộ FPT Plaza', 'an cư Ngũ Hành Sơn' ),
 		'project'  => 'fpt-city-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 28/12/2026 11:30
+		'schedule' => '2026-12-28 11:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Vị trí – tiện ích',
 		'tags'     => array( 'FPT City', 'Ngũ Hành Sơn', 'Tiện ích', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/fpt-city/fpt-city-quy-hoach-phan-khu-chuc-nang.jpg',
@@ -6684,7 +6684,7 @@ HTML
 		'keyword'  => 'chọn căn hộ Grand Marina Đà Nẵng',
 		'keywords_extra' => array( 'mặt bằng căn hộ Grand Marina', 'căn 2PN Grand Marina', 'căn hộ view vịnh Đà Nẵng', 'căn hộ Nguyễn Tất Thành' ),
 		'project'  => 'grand-marina-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 28/12/2026 17:30
+		'schedule' => '2026-12-28 17:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Liên Chiểu', 'Căn hộ ven biển', 'Mặt bằng căn hộ', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-toa-thap-va-vinh-da-nang.jpg',
@@ -6766,7 +6766,7 @@ HTML
 		'keyword'  => 'mặt bằng căn hộ MIA Center Point',
 		'keywords_extra' => array( 'căn Dual Key MIA Center Point', 'căn duplex MIA Center Point', 'căn 2PN MIA Center Point', 'layout căn hộ Liên Chiểu' ),
 		'project'  => 'mia-center-point-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 29/12/2026 11:30 – chờ anh Hiệp trả lời "đăng"
+		'schedule' => '2026-12-29 11:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Mặt bằng căn hộ', 'Liên Chiểu', 'Căn hộ Đà Nẵng', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/mia-center-point/mia-center-point-layout-can-d-dual-key-97-7m2.jpg',
@@ -6862,7 +6862,7 @@ HTML
 		'keyword'  => 'công viên Đầm Sen Sun Riverpolis',
 		'keywords_extra' => array( 'đất nền cạnh công viên Đầm Sen', 'đường chạy bộ ven sông Sun Riverpolis', 'mặt bằng block Đầm Sen' ),
 		'project'  => 'dat-nen-dam-sen-sun-riverpolis',
-		'schedule' => '2099-01-01 00:00', // dự kiến 29/12/2026 17:30
+		'schedule' => '2026-12-29 17:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Vị trí – tiện ích',
 		'tags'     => array( 'Sun Riverpolis', 'Đất nền', 'Hòa Quý' ),
 		'image'    => 'plugin:img/dam-sen/dam-sen-duong-chay-bo-ven-cong-vien.jpg',
@@ -6952,7 +6952,7 @@ HTML
 		'keyword'  => 'FUTA Kim An gần biển Mỹ Khê',
 		'keywords_extra' => array( 'vị trí FUTA Kim An', 'H&A Residence Võ Văn Kiệt', 'căn hộ gần biển Mỹ Khê' ),
 		'project'  => 'futa-kim-an-da-nang',
-		'schedule' => '2099-01-01 00:00', // dự kiến 30/12/2026 11:30
+		'schedule' => '2026-12-30 11:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Vị trí – tiện ích',
 		'tags'     => array( 'Căn hộ ven biển', 'Sơn Trà', 'Cho thuê căn hộ' ),
 		'image'    => 'plugin:img/futa-kim-an/futa-kim-an-da-nang-phoi-canh-vo-van-kiet-bien-my-khe.jpg',
@@ -7032,7 +7032,7 @@ HTML
 		'keyword'  => 'các loại biệt thự Sunneva Island',
 		'keywords_extra' => array( 'biệt thự đơn lập Sunneva Island', 'biệt thự song lập Sunneva Island', 'townhouse Sunneva Island', 'phân khu Habora Centria Rivera' ),
 		'project'  => 'sunneva-island',
-		'schedule' => '2099-01-01 00:00', // dự kiến 30/12/2026 17:30 – chờ anh Hiệp trả lời "đăng"
+		'schedule' => '2026-12-30 17:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Biệt thự Đà Nẵng', 'Sun Group', 'Ngũ Hành Sơn', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/sunneva-island/sunneva-island-phoi-canh-biet-thu-goc.jpg',
