@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('DS_VER', '1.14.4');
+define('DS_VER', '1.15.1');
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/visuals.php';
@@ -18,6 +18,7 @@ require_once __DIR__ . '/inc/sections.php';
 require_once __DIR__ . '/inc/extras.php';
 require_once __DIR__ . '/inc/promo.php';
 require_once __DIR__ . '/inc/placemap.php';
+require_once __DIR__ . '/inc/home-hero.php';
 if (is_admin()) {
     require_once __DIR__ . '/inc/setup.php';
 }

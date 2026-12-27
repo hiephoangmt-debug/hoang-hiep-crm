@@ -279,7 +279,7 @@
 
 /* Brand badge on every photo inside the page content */
 (function () {
-  var skip = '.brand, .site-header, .site-footer, .map, .promo, .pqt-chat, [class*="chat"], .stay__logo, svg';
+  var skip = '.hx-slides, .hx-cards, .brand, .site-header, .site-footer, .map, .promo, .pqt-chat, [class*="chat"], .stay__logo, svg';
   document.querySelectorAll('#main img').forEach(function (img) {
     if (img.closest(skip) || img.dataset.wm) return;
     var w = img.getAttribute('width'); if (w && +w < 160) return;
