@@ -209,4 +209,6 @@ T('Câu chuyện khác','More stories');T('Xem vị trí đang tuyển','See ope
 T('Ngày','On');T('Chia sẻ câu chuyện này','Share this story');T('Đã chép đường dẫn, bạn dán vào nơi muốn gửi','Link copied, paste it wherever you like');T('Nhiều người','Many people')
 from van_hoa_fb import them
 VH+=them(T,TD)
+from van_hoa_cu import them as them2
+VH+=them2(T,TD)
 VH.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True) # moi nhat truoc, bai khong ngay nam sau
