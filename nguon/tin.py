@@ -102,3 +102,7 @@ for x in TIN:
 
 from tin_chungnhan import gan
 gan(TIN)
+
+from tin_fb import MOIFB
+TIN+=MOIFB
+TIN.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True)

@@ -205,6 +205,8 @@ def _k(k):
         for a,ae,v,c,ce in k['cot']: _t((a,ae));_t((c,ce))
         return dict(cot=[(a,v,c) for a,ae,v,c,ce in k['cot']],n=_t(k['n']))
     if 'hinh' in k: return dict(hinh=k['hinh'],n=_t(k['n']))
+    if 'so' in k: return dict(so=[(a if isinstance(a,str) else _t(a),_t(b)) for a,b in k['so']])
+    raise ValueError(k)
 def ghep(x,en):
     """them doan moi vao bai x, doi H2, chen H3, anh; en: ban dich hien co"""
     s=x['s'];nb=len(x['b']);ra=[];moi=VIET.get(s,[])
