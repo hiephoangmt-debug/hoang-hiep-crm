@@ -215,3 +215,5 @@ VH.sort(key=lambda x:x['ng'][6:]+x['ng'][3:5]+x['ng'][:2],reverse=True) # moi nh
 
 T('Chọn năm','Choose a year');T('Chuyện thường ngày','Everyday stories')
 for _n in {x['ng'][6:] for x in VH if x['ng']}: T(f'Năm {_n}',_n)
+from van_hoa_dai import noi as _noi
+_noi(VH,T)
