@@ -1242,3 +1242,34 @@ body.menu-open .nav__sub a { width: auto !important; font-size: 14px !important;
   .hx-go { margin: 24px 0 10px; }
 }
 @media (max-width: 760px) { .hx-inner { padding-top: 128px; } }
+
+/* ===== Sunset palette (2.0.0): orange → gold, warm brown text ===== */
+:root {
+  --bronze: #e8590c; --bronze-2: #ff8a1f; --lantern: #d9480f;
+  --sea: #b8420a; --sea-2: #c2410c;
+  --ivory: #fff6ea; --paper: #fffaf3; --sand: #ffe9cf; --line: #f1d8bd;
+  --ink: #2b1609; --ink-2: #4a2a14; --muted: #7d5a43;
+  --sunset: radial-gradient(120% 120% at 100% 100%, #ffe08a 0%, #ffb347 22%, #ff8a1f 48%, #f25c05 76%, #e04a00 100%);
+}
+.section--dark, .facts-bar, .now, .stat { background: var(--sunset); color: #fff; }
+.section--dark :is(h1,h2,h3,p,a,li,small,span), .facts-bar *, .now :is(h2,h3,p,small,span) { color: #fff; }
+.stat { background: rgba(255,255,255,.14); }
+.now .stat { background: rgba(255,255,255,.16); backdrop-filter: blur(4px); }
+.hero, .article-hero, .concierge, .flight-hero { background: #e04a00; }
+.hx-slides, .hx-card__img { background: #e04a00; }
+.home .hero::after { background: radial-gradient(ellipse at 50% 38%, rgba(70,20,0,.12) 0%, rgba(90,28,0,.4) 62%, rgba(110,32,0,.66) 100%), linear-gradient(180deg, rgba(120,36,0,.45) 0%, rgba(120,36,0,0) 26%, rgba(120,36,0,0) 58%, rgba(226,78,0,.55) 100%); }
+.hx-title em { color: #ffe08a; }
+.hx-kicker { color: #fff3d6; border-color: rgba(255,243,214,.6); }
+.hx-btn--solid { background: linear-gradient(135deg, #ffb347, #f25c05); }
+.hx-btn--ghost:hover { color: #e04a00; }
+.site-footer, .home .site-footer { background: linear-gradient(180deg, #3a1806 0%, #5a2407 100%); color: rgba(255,240,224,.82); }
+.ds-wave--foot .ds-wave__b path { fill: #ff8a1f; opacity: .6; }
+.ds-wave--foot .ds-wave__f path { fill: #3a1806; }
+.stay__rating b, .gcard__img, .combo__img { background: #c2410c; }
+/* Real-estate section */
+.repm__body h3, .rehub__txt strong, .rehub__side h3, .repm .leaflet-tooltip { color: #4a1f05; }
+.repm__btn, .repm__list button span, .repm__pin span, .repm__areas button.is-on, .rehub__devs a.rehub__all { background: linear-gradient(135deg, #ff8a1f, #e04a00); border-color: #e04a00; color: #fff; }
+.repm__btn--ghost { background: #fff; color: #c2410c !important; border-color: #f1d8bd; }
+.repm__areas button, .rehub__devs a { color: #4a1f05; border-color: #f1d8bd; }
+.repm__list button, .rehub__types a { border-color: #f1d8bd; }
+.rehub-cta { background: var(--sunset); }

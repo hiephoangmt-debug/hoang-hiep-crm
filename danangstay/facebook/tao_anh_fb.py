@@ -29,6 +29,8 @@ def main():
         i = a.index("--anh"); anh = a[i + 1]; del a[i:i + 2]
     if "--credit" in a:
         i = a.index("--credit"); credit_rieng = a[i + 1]; del a[i:i + 2]
+    xem = "--xem" in a
+    if xem: a.remove("--xem")
     pid, tieude, cau, dong = a[0], a[1], a[2], a[3]
     p = get(f"{WP}/wp/v2/posts/{pid}?_fields=id,slug,featured_media")
     if not p.get("featured_media"):
@@ -43,20 +45,22 @@ def main():
     e = html.escape
     t = "<br>".join(e(x.strip()) for x in tieude.split("|"))
     page = f'''<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
-<style>html,body{{margin:0}}.c{{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Be Vietnam Pro',sans-serif;color:#fff}}
-.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
-.sh{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,50,.72) 0%,rgba(7,26,50,.25) 14%,rgba(7,26,50,0) 26%,rgba(7,26,50,0) 42%,rgba(7,26,50,.78) 66%,rgba(7,26,50,.96) 100%)}}
-.lg{{position:absolute;left:40px;top:40px;width:380px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}}
-.tag{{position:absolute;right:44px;top:52px;background:#E8590C;padding:12px 20px;border-radius:999px;font:700 22px/1 'Be Vietnam Pro';letter-spacing:.06em}}
-.tx{{position:absolute;left:64px;right:64px;bottom:210px}}
-h1{{margin:0;font:800 108px/1.1 'Be Vietnam Pro';text-shadow:0 4px 22px rgba(0,0,0,.35)}}
-h2{{margin:22px 0 0;font:italic 600 58px/1.12 'Cormorant Garamond',serif;color:#FFC93C}}
-p{{margin:22px 0 0;font:500 30px/1.4 'Be Vietnam Pro';color:#dfe8f3}}
-.ft{{position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;gap:22px;padding:0 64px;background:#fff;color:#0B2447}}
-.ft b{{background:#0068ff;color:#fff;border-radius:14px;padding:16px 22px;font:700 30px/1 'Be Vietnam Pro'}}.ft span{{font:700 30px/1 'Be Vietnam Pro'}}
-.cr{{position:absolute;right:20px;bottom:160px;font:400 16px/1 'Be Vietnam Pro';color:rgba(255,255,255,.7)}}</style>
-<div class="c"><img class="bg" src="file://{bg}"><div class="sh"></div><img class="lg" src="file://{os.path.abspath(LOGO)}"><div class="tag">{e(nhan)}</div>
-<div class="tx"><h1>{t}</h1><h2>{e(cau)}</h2><p>{e(dong)}</p></div><div class="cr">Ảnh: {e(credit)}</div>
+<style>html,body{{margin:0}}.c{{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:'Be Vietnam Pro',sans-serif;color:#fff;background:#f25c05}}
+.top{{position:absolute;left:0;right:0;top:0;height:640px;background:radial-gradient(120% 90% at 100% 100%,#ffe08a 0,#ffb347 22%,#ff8a1f 48%,#f25c05 76%,#e04a00 100%);overflow:hidden}}
+.top:before{{content:"";position:absolute;width:620px;height:620px;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,170,.55),rgba(255,236,170,0) 70%)}}
+.top:after{{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-300px;border-radius:50%;background:radial-gradient(circle,rgba(255,120,0,.6),rgba(255,120,0,0) 70%)}}
+.lg{{position:absolute;left:50%;top:44px;transform:translateX(-50%);height:74px;padding:12px 22px;background:rgba(255,255,255,.95);border-radius:20px;z-index:2}}
+.tag{{position:absolute;left:50%;top:162px;transform:translateX(-50%);border:2px solid rgba(255,255,255,.85);padding:10px 22px;border-radius:999px;font:700 22px/1 'Be Vietnam Pro';letter-spacing:.14em;z-index:2;white-space:nowrap}}
+.tx{{position:absolute;left:70px;right:70px;top:226px;height:400px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;z-index:2}}
+h1{{margin:0;font:800 78px/1.12 'Be Vietnam Pro';letter-spacing:.01em;text-transform:uppercase;text-shadow:0 3px 18px rgba(150,40,0,.25)}}
+h2{{margin:20px 0 0;font:600 36px/1.3 'Be Vietnam Pro';color:#fff3d6}}
+p{{margin:12px 0 0;font:500 27px/1.4 'Be Vietnam Pro';color:rgba(255,255,255,.88)}}
+.bg{{position:absolute;left:0;right:0;top:640px;width:100%;height:710px;object-fit:cover}}
+.ft{{position:absolute;left:40px;right:40px;bottom:36px;height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:rgba(255,255,255,.95);border-radius:24px;color:#4a1f05;box-shadow:0 10px 30px rgba(0,0,0,.25)}}
+.ft b{{background:linear-gradient(100deg,#e04a00,#ff8a1f);color:#fff;border-radius:14px;padding:14px 20px;font:700 27px/1 'Be Vietnam Pro'}}.ft span{{font:800 28px/1 'Be Vietnam Pro'}}
+.cr{{position:absolute;right:22px;top:654px;font:400 16px/1 'Be Vietnam Pro';color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.6)}}</style>
+<div class="c"><div class="top"></div><img class="lg" src="file://{os.path.abspath(LOGO)}"><div class="tag">{e(nhan)}</div>
+<div class="tx"><h1 style="font-size:{66 if tieude.count("|")>=2 or len(tieude)>34 else 78}px">{t}</h1><h2>{e(cau)}</h2><p>{e(dong)}</p></div><img class="bg" src="file://{bg}"><div class="cr">Ảnh: {e(credit)}</div>
 <div class="ft"><b>{e(lienhe)}</b><span>danangstay.com.vn</span></div></div>'''
     hp = os.path.join(d, "a.html"); open(hp, "w").write(page)
     out = os.path.join(d, "fb.jpg")
@@ -65,6 +69,8 @@ p{{margin:22px 0 0;font:500 30px/1.4 'Be Vietnam Pro';color:#dfe8f3}}
           f"await p.screenshot({{path:'{out}',type:'jpeg',quality:90}});await b.close();}})();")
     subprocess.run(["node", "-e", js], check=True)
     name = f"fb-{p['slug'][:60]}.jpg"
+    if xem:
+        keep = os.path.join(HERE, "anh-bai", "xem-" + name); os.replace(out, keep); print(keep); return
     r = urllib.request.Request(f"{WP}/wp/v2/media", data=open(out, "rb").read(), method="POST", headers={
         "Content-Type": "image/jpeg", "Content-Disposition": "attachment; filename=" + name, "User-Agent": "DanangStayBot"})
     j = json.load(urllib.request.urlopen(r, timeout=120))

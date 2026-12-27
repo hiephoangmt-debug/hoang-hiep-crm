@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DanangStay – Tùy chỉnh (màu, menu, SEO)
  * Description: Tông màu thương hiệu (navy + cam), sửa thanh menu bị ẩn trên máy tính, sửa SEO (og:locale, hreflang x-default), Việt hóa chữ còn sót trên bản tiếng Việt, ẩn tên đăng nhập quản trị.
- * * Version: 3.22.1
+ * * Version: 3.23.2
  * Requires PHP: 7.4
  * Author: DanangStay
  */
@@ -31,22 +31,25 @@ add_action('wp_head', function () {
 function dst_css()
 {
     return <<<'CSS'
-/* Tông màu hiephoangmt.com: navy #0b2447 + cam #ea580c, nền trắng */
+/* Tông màu hoàng hôn Đà Nẵng: cam #e8590c → vàng #ffb347, chữ nâu ấm, nền trắng kem */
 :root {
-  --ivory: #f3f6fa; --paper: #ffffff; --sand: #e2e7ef;
-  --ink: #14223a; --ink-2: #44526a; --muted: #7a869a; --line: #e2e7ef;
-  --bronze: #ea580c; --bronze-2: #ff8a3d; --lantern: #c2410c;
-  --sea: #0b2447; --sea-2: #133a6b;
+  --ivory: #fff6ec; --paper: #ffffff; --sand: #ffe9cf;
+  --ink: #2b1609; --ink-2: #5a3a24; --muted: #8a6a52; --line: #f3dcc4;
+  --bronze: #e8590c; --bronze-2: #ff8a1f; --lantern: #c2410c;
+  --sea: #c2410c; --sea-2: #e8590c;
+  --sunset: radial-gradient(120% 140% at 100% 100%, #ffe08a 0%, #ffb347 22%, #ff8a1f 48%, #f25c05 76%, #e04a00 100%);
   --serif: "Playfair Display", "Noto Serif JP", "Noto Serif KR", "Noto Serif SC", Georgia, "Times New Roman", serif;
   --sans: "Be Vietnam Pro", "Hiragino Sans", "Apple SD Gothic Neo", "Malgun Gothic", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 .brand__word { font-family: var(--serif); }
 
-/* Thanh menu khi cuộn / trang không có ảnh lớn: nền navy, chữ trắng */
+/* Thanh menu khi cuộn / trang không có ảnh lớn: nền cam hoàng hôn, chữ trắng */
 .site-header.is-solid, body:not(.has-hero) .site-header {
-  background: rgba(11, 36, 71, .97); color: #fff; box-shadow: 0 1px 0 rgba(255,255,255,.08);
+  background: linear-gradient(90deg, rgba(224,74,0,.97), rgba(255,138,31,.97)); color: #fff; box-shadow: 0 2px 14px rgba(150,45,0,.25);
 }
-.site-header .nav a[aria-current] { color: var(--bronze-2); }
+.site-header .nav a[aria-current] { color: #ffe08a; }
+.site-header.is-solid .header-cta, body:not(.has-hero) .header-cta { background: #fff; border-color: #fff; color: #e04a00; }
+.site-header.is-solid .header-cta:hover, body:not(.has-hero) .header-cta:hover { background: #fff3d6; border-color: #fff3d6; color: #c2410c; }
 
 /* Nút: cam như hiephoangmt.com */
 .header-cta, .site-header.is-solid .header-cta, body:not(.has-hero) .header-cta {
@@ -58,17 +61,17 @@ function dst_css()
 .btn--solid:hover { background: var(--lantern); border-color: var(--lantern); }
 .float-cta { background: var(--bronze); color: #fff; }
 .float-cta:hover { background: var(--lantern); }
-.hero__meta .kicker { color: #ffa04d; }
+.hero__meta .kicker { color: #ffe08a; }
 
-/* Chân trang navy đậm */
-.site-footer { background: #071a32; color: #9fb0c6; }
-.site-footer h4 { color: var(--bronze-2); }
-.footer-top { border-bottom-color: rgba(159,176,198,.18); }
-.footer-bottom { color: rgba(159,176,198,.7); }
+/* Chân trang nâu ấm */
+.site-footer, .home .site-footer { background: linear-gradient(180deg, #3a1806 0%, #5a2407 100%); color: #f3d9c4; }
+.site-footer h4 { color: #ffb347; }
+.footer-top { border-bottom-color: rgba(243,217,196,.18); }
+.footer-bottom { color: rgba(243,217,196,.7); }
 
-/* Các khối nền tối (ảnh lớn, khối "Để người địa phương tìm phòng", vé máy bay): navy */
-.hero, .article-hero, .concierge, .flight-hero { background: #0b2447; }
-.concierge { background: linear-gradient(135deg, #0b2447, #133a6b); }
+/* Các khối nền màu (ảnh lớn, khối "Để người địa phương tìm phòng", vé máy bay): cam hoàng hôn */
+.hero, .article-hero, .concierge, .flight-hero { background: #e04a00; }
+.concierge { background: var(--sunset); }
 
 /* Hộp "Trang này có bản tiếng…" trên điện thoại: không che nút đặt phòng */
 @media (max-width: 600px) {
@@ -1146,7 +1149,7 @@ add_action('wp_head', function () {
     ?>
 <style id="dst-service-css">
 /* Hero */
-body.ds-svcpage .page-head.ds-hero { padding: 150px 0 56px; background: linear-gradient(135deg, #0b2447 0%, #133a6b 60%, #1e4f8a 100%); color: #fff; position: relative; overflow: hidden; }
+body.ds-svcpage .page-head.ds-hero { padding: 150px 0 56px; background: linear-gradient(135deg, #e04a00 0%, #ff8a1f 60%, #ffb347 100%); color: #fff; position: relative; overflow: hidden; }
 body.ds-svcpage .page-head.ds-hero::after { content: ""; position: absolute; right: -120px; bottom: -160px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(255,138,61,.28), rgba(255,138,61,0) 70%); pointer-events: none; }
 body.ds-svcpage .ds-hero h1 { color: #fff; font-size: clamp(32px, 4.2vw, 56px); font-weight: 500; line-height: 1.12; max-width: 920px; margin: 14px 0 16px; }
 .ds-hero__kicker { display: inline-block; font: 700 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: #ffa04d; }
@@ -1430,7 +1433,7 @@ body.ds-hub .page-head.ds-hero { padding-bottom: 130px; }
 .hub-main { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .hub-card { position: relative; display: flex; flex-direction: column; padding: 26px 24px 24px; border-radius: 18px; color: #fff !important; text-decoration: none !important; overflow: hidden; min-height: 340px; box-shadow: 0 24px 48px -30px rgba(11,36,71,.8); transition: transform .25s, box-shadow .25s; text-align: left; }
 .hub-card:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -30px rgba(11,36,71,.85); }
-.hub-card--stay { background: linear-gradient(150deg, #0b2447, #1e4f8a); }
+.hub-card--stay { background: linear-gradient(150deg, #e04a00, #ffb347); }
 .hub-card--fly { background: linear-gradient(150deg, #0e3a5f, #0a7aa8); }
 .hub-card--ticket { background: linear-gradient(150deg, #c2410c, #ea580c 55%, #ff8a3d); }
 .hub-card::after { content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px; border-radius: 50%; background: rgba(255,255,255,.08); }
@@ -1645,7 +1648,7 @@ add_action('wp_head', function () {
 .dsw__zalo:hover, .dsw__open:hover { transform: translateY(-2px); }
 .dsw__panel { width: min(360px, calc(100vw - 32px)); background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(11,36,71,.55); border: 1px solid var(--line); }
 .dsw__panel[hidden] { display: none; }
-.dsw__head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: linear-gradient(135deg, #0b2447, #1e4f8a); color: #fff; }
+.dsw__head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: linear-gradient(135deg, #e04a00, #ff8a1f); color: #fff; }
 .dsw__head strong { display: block; font-size: 16px; }
 .dsw__head span { display: block; font-size: 12px; color: #c9d6e6; }
 .dsw__av { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; flex: none; background: var(--bronze); display: grid; place-items: center; font-weight: 700; }
@@ -1863,7 +1866,7 @@ add_filter('dst_html', function ($html) {
 add_action('wp_head', function () {
     ?>
 <style id="dst-stays-css">
-body.ds-stays .page-head.st-hero { padding: 140px 0 56px; background: linear-gradient(135deg, #0b2447 0%, #133a6b 60%, #1e4f8a 100%); color: #fff; }
+body.ds-stays .page-head.st-hero { padding: 140px 0 56px; background: linear-gradient(135deg, #e04a00 0%, #ff8a1f 60%, #ffb347 100%); color: #fff; }
 .st-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 48px; align-items: center; }
 body.ds-stays .st-hero h1 { color: #fff; font-size: clamp(40px, 5vw, 72px); margin: 12px 0 14px; }
 body.ds-stays .st-hero h1 em { color: #ffa04d; }
@@ -2584,6 +2587,9 @@ add_filter('dst_html', function ($html) {
 add_action('wp_head', function () {
     echo '<style id="dst-logo-css">
 .brand img.ds-logo{display:block;height:62px;width:auto;max-width:none}
+.site-header.is-solid .brand,body:not(.has-hero) .site-header .brand{background:rgba(255,255,255,.96);border-radius:14px;padding:4px 18px 4px 10px;box-shadow:0 4px 14px rgba(150,45,0,.2)}
+body.menu-open .site-header .brand{box-shadow:none}
+.site-header.is-solid .header-cta,body:not(.has-hero) .site-header .header-cta{background:#fff!important;border-color:#fff!important;color:#e04a00!important}
 footer .brand img.ds-logo,.site-footer .brand img.ds-logo{height:96px}
 @media (max-width:600px){.brand img.ds-logo{height:46px}}
 </style>';
@@ -2628,7 +2634,7 @@ add_action('wp_head', function () {
 .ds-social{margin-top:14px!important}
 .ds-social__fb{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#1877f2;color:#fff!important;font:600 14px/1 var(--sans);text-decoration:none!important}
 .ds-fbfollow{display:flex;align-items:center;gap:16px;margin:2em 0;padding:18px 20px;border-radius:12px;background:#eef4ff;border:1px solid #d6e4ff;font-family:var(--sans);text-align:left}
-.ds-fbfollow strong{color:#0b2447;font-size:17px}.ds-fbfollow span{color:#41557a;font-size:14px;line-height:1.5}
+.ds-fbfollow strong{color:#4a1f05;font-size:17px}.ds-fbfollow span{color:#7d5a43;font-size:14px;line-height:1.5}
 .ds-fbfollow__ic{flex:none;width:44px;height:44px;border-radius:50%;background:#1877f2;color:#fff!important;font:700 26px/44px Arial,sans-serif!important;text-align:center}
 .ds-fbfollow .ds-btn{margin-left:auto;flex:none}
 @media (max-width:600px){.ds-fbfollow{flex-wrap:wrap}.ds-fbfollow .ds-btn{margin-left:0}}
@@ -3007,9 +3013,9 @@ add_action('wp_head', function () {
 .dsl-card:hover{transform:translateY(-3px)}
 .dsl-img{display:block;aspect-ratio:4/3;overflow:hidden;background:#e7edf5}.dsl-img img{width:100%;height:100%;object-fit:cover;display:block}
 .dsl-b{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px}
-.dsl-b strong{font-size:16px;color:#0b2447}.dsl-b small{color:#6b7280;font-size:13px}.dsl-b em{font-style:normal;font-weight:700;color:#e8590c;font-size:14.5px}
+.dsl-b strong{font-size:16px;color:#4a1f05}.dsl-b small{color:#6b7280;font-size:13px}.dsl-b em{font-style:normal;font-weight:700;color:#e8590c;font-size:14.5px}
 .dsl-go{margin-top:6px;font-size:13px;font-weight:600;color:#1f6fb5}
-.dsl-cta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:18px 20px;border-radius:14px;background:#0b2447;color:#fff}
+.dsl-cta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:18px 20px;border-radius:14px;background:linear-gradient(120deg,#e04a00,#ff8a1f);color:#fff}
 .dsl-cta span{font-weight:700;font-size:17px;margin-right:auto}
 @media (max-width:760px){.ds-longstay>.wrap{width:calc(100% - 32px)!important}.dsl-grid{grid-template-columns:1fr 1fr;gap:12px}.dsl-b{padding:10px 11px 12px}.dsl-b strong{font-size:14px}.dsl-b small{font-size:12px}.dsl-b em{font-size:13px}.dsl-cta span{width:100%;text-align:center!important;margin:0 0 6px}.dsl-cta{justify-content:center}.ds-longstay .kicker,.ds-longstay h2,.ds-longstay h3{text-align:center}}
 </style>';
