@@ -105,6 +105,8 @@ def dv_khoi(d):
 def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
 iso=lambda n:f'{n[6:]}-{n[3:5]}-{n[:2]}'
 import tin_sau2 as TS
+import shutil
+for v in('/site','/site/en'): shutil.rmtree(G+v+'/tin-tuc/tatiland-dai-ly-phan-phoi-chinh-thuc-2026',ignore_errors=True)
 for x in TIN:
     lq=[y for y in TIN if y is not x and y['da'] and y['da']==x['da']];lq=(lq+[y for y in TIN if y is not x and y not in lq and not y['da']])[:3]
     u=f'{W}tin-tuc/{x["s"]}/';pj=P.get(x['da'])
@@ -188,3 +190,5 @@ open(f'{G}/site/{K}.txt','w').write(K)  # khoa IndexNow (Bing), cong khai theo q
 for f_ in glob.glob(G+'/site/**/index.html',recursive=True):
     if re.search('catalogue|xem-3d|tro-ly',f_): continue
     h=open(f_,encoding='utf8').read();open(f_,'w',encoding='utf8').write(TS.ktanh(h,os.path.dirname(f_),G+'/site'))
+from tin_chungnhan import bo_bai_gop
+bo_bai_gop(G)

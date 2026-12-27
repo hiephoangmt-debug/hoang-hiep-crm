@@ -1,72 +1,193 @@
+# Moi chung nhan, danh hieu mot bai rieng
 from tin_sau2 import EN,TK,_k,_t
-S='tatiland-dai-ly-phan-phoi-chinh-thuc-2026'
-TK[S]=('chứng nhận phân phối của Tatiland','Tatiland’s distribution certificates')
-EN['Câu hỏi thường gặp về chứng nhận phân phối của Tatiland']='Common questions about Tatiland’s distribution certificates'
-B=[
-(('Một câu hỏi khách hay ngại nói ra','The question clients are shy to ask'),[
- ('Có người ngồi nghe tư vấn gần hết buổi, hỏi hướng nhà, hỏi tiền từng đợt. Tới lúc đứng dậy mới nói nhỏ: bên em có được chủ đầu tư giao bán thật không?','Some people listen for almost the whole meeting, asking about direction and payments. Only as they stand up do they say quietly: has the developer really authorised you to sell this?'),
- ('Đó là câu nên hỏi đầu tiên, và không có gì phải ngại. Phía sau câu ấy là tiền dành dụm của nhiều năm. Chúng tôi treo ba tấm chứng nhận lên đây để bạn khỏi phải hỏi nhỏ.','It should be the first question, and there is nothing to be shy about. Behind it are years of savings. We have put three certificates here so that you never have to whisper it.')]),
-(('S-Light Tower: chứng nhận ngày 24/06/2026','S-Light Tower: certificate of 24/06/2026'),[
- dict(hinh='chung-nhan-s-light.jpg',v=1,n=('Chứng nhận đối tác phân phối chính thức dự án S-Light Tower','Certificate of official distribution partner for S-Light Tower')),
- ('Sun Property, thành viên Tập đoàn Sun Group, chứng nhận Công ty Cổ phần Đầu tư Địa ốc Tati là đối tác phân phối chính thức dự án S-Light Tower. Giấy ký tại Hà Nội ngày 24/06/2026, đúng tháng dự án ra mắt.','Sun Property, a member of Sun Group, certifies Tati Real Estate Investment JSC as an official distribution partner of S-Light Tower. It was signed in Hanoi on 24/06/2026, the month the project was launched.')]),
-(('Sun Saphia Residence: chứng nhận ngày 23/10/2026','Sun Saphia Residence: certificate of 23/10/2026'),[
- dict(hinh='chung-nhan-sun-saphia.jpg',v=1,n=('Chứng nhận đại lý phân phối chính thức dự án Sun Saphia Residence','Certificate of official distributor for Sun Saphia Residence')),
- ('Bốn tháng sau, Sun Property tiếp tục trao chứng nhận đại lý phân phối chính thức dự án Sun Saphia Residence, căn hộ bên biển Sơn Thủy. Giấy ký tại Đà Nẵng ngày 23/10/2026.','Four months later Sun Property awarded a further certificate, as official distributor of Sun Saphia Residence, the apartments by Sơn Thủy beach. It was signed in Da Nang on 23/10/2026.')]),
-(('Hoiana Beach Villas: đại lý phân phối chính thức','Hoiana Beach Villas: official distributor'),[
- dict(hinh='chung-nhan-hoiana.jpg',v=1,n=('Chứng nhận đại lý phân phối chính thức dự án Hoiana Beach Villas','Certificate of official distributor for Hoiana Beach Villas')),
- ('Tấm thứ ba đến từ phía Nam Hội An. Từ tháng 5/2026, Tatiland là đại lý phân phối chính thức dự án Hoiana Beach Villas, khu biệt thự biển nằm trong khu phức hợp nghỉ dưỡng Hoiana Resort & Golf.','The third comes from south of Hội An. Since May 2026, Tatiland has been an official distributor of Hoiana Beach Villas, the seaside villas within the Hoiana Resort & Golf complex.')]),
-(('FPT Plaza 4: Tatiland trao chứng nhận cho các đơn vị phân phối','FPT Plaza 4: Tatiland certifies the distributors'),[
- dict(hinh='chung-nhan-fpt-plaza-4.jpg',n=('Tatiland trao chứng nhận đơn vị phân phối căn hộ FPT Plaza 4','Tatiland presents distributor certificates for the FPT Plaza 4 apartments')),
- ('Có những hôm chúng tôi đứng ở phía bên kia tấm giấy. Trên sân khấu FPT Plaza 4, Tatiland là bên trao chứng nhận cho tám đơn vị cùng phân phối căn hộ của dự án.','On some days we stand on the other side of the paper. On the FPT Plaza 4 stage, Tatiland was the one presenting certificates to eight companies distributing the apartments together.'),
- ('Trao một tờ giấy như thế nghĩa là tin nhau, và cùng giữ một bảng hàng, một chính sách. Khách hỏi nơi nào cũng phải nghe cùng một câu trả lời.','Handing over such a paper means trusting one another and keeping to one listing and one policy. Wherever a client asks, the answer should be the same.')]),
-(('Mua nhà qua đại lý chính thức thì khác gì?','What changes when you buy through an official distributor?'),[
- [(('Thông tin','Information'),('Bảng hàng và chính sách nhận từ chủ đầu tư, có ngày áp dụng','Listings and policies come from the developer, with dates')),
-  (('Tiền','Money'),('Bạn nộp vào tài khoản ghi trong hợp đồng của chủ đầu tư','You pay into the account named in the developer’s contract')),
-  (('Hợp đồng','Contract'),('Bạn ký với chủ đầu tư, không ký với người tư vấn','You sign with the developer, not with the adviser'))],
- ('Tấm chứng nhận không làm căn nhà đẹp hơn. Nó chỉ nói rằng người đang ngồi trước mặt bạn có tên trong danh sách, và có nơi để bạn gọi hỏi lại.','A certificate does not make a home more beautiful. It only says that the person in front of you is on the list, and that there is somewhere to call and check.')]),
-(('Ba bước kiểm tra một đại lý bất động sản','Three steps to check a property distributor'),[
- [(('Bước 1','Step 1'),('Xem chứng nhận: đúng tên công ty, đúng tên dự án, có dấu hoặc chữ ký','Look at the certificate: the right company, the right project, a seal or signature')),
-  (('Bước 2','Step 2'),('Gọi số của chủ đầu tư, hỏi công ty đó còn phân phối không','Call the developer and ask whether the company is still a distributor')),
-  (('Bước 3','Step 3'),('Trước khi chuyển tiền, so tên tài khoản với tên trên hợp đồng','Before paying, compare the account name with the name on the contract'))],
- ('Hãy làm đủ ba bước với mọi nơi, kể cả với chúng tôi. Người làm thật không buồn khi bạn kiểm tra.','Do all three with everyone, including us. People who work honestly do not mind being checked.'),
- dict(trich=('Niềm tin không xin mà có. Nó lớn lên sau mỗi lần bạn kiểm tra và thấy đúng.','Trust cannot be asked for. It grows each time you check and find it true.'))]),
-]
-X=dict(s=S,ng='27/12/2026',dg='2026-12-27',dgv='27/12/2026',a='chung-nhan-phan-phoi',alt=_t(('Ba chứng nhận phân phối của Tatiland: S-Light Tower, Sun Saphia Residence, Hoiana Beach Villas','Three Tatiland distribution certificates: S-Light Tower, Sun Saphia Residence, Hoiana Beach Villas')),da='',
- t=_t(('Ba tấm chứng nhận và câu hỏi khách hay ngại nói ra','Three certificates and the question clients are shy to ask')),
- st=_t(('Tatiland, đại lý phân phối chính thức tại Đà Nẵng 2026','Tatiland, official property distributor in Da Nang 2026')),
- m=_t(('Tatiland là đại lý phân phối chính thức của S-Light Tower, Sun Saphia Residence và Hoiana Beach Villas. Xem chứng nhận và ba bước tự kiểm tra một đại lý.','Tatiland is an official distributor of S-Light Tower, Sun Saphia Residence and Hoiana Beach Villas. See the certificates and three steps to check any distributor.')),
- k=[_t(('S-Light Tower: chứng nhận ký ngày 24/06/2026','S-Light Tower: certificate signed on 24/06/2026')),_t(('Sun Saphia Residence: chứng nhận ký ngày 23/10/2026','Sun Saphia Residence: certificate signed on 23/10/2026')),_t(('Hoiana Beach Villas: đại lý phân phối chính thức của dự án','Hoiana Beach Villas: official distributor of the project')),_t(('Ba bước để tự kiểm tra một đại lý','Three steps to check a distributor yourself'))],
- b=[(_t(x),[_k(d) for d in ds]) for x,ds in B],
- q=[(_t(p),_t(q)) for p,q in [
- (('Tatiland phân phối chính thức những dự án nào?','Which projects does Tatiland officially distribute?'),('Bài này giới thiệu ba chứng nhận: S-Light Tower, Sun Saphia Residence và Hoiana Beach Villas. Các dự án khác bạn xem ở trang Bộ sưu tập.','This article covers three certificates: S-Light Tower, Sun Saphia Residence and Hoiana Beach Villas. See the Collection page for other projects.')),
- (('Chứng nhận do ai cấp?','Who issued the certificates?'),('Sun Property cấp cho S-Light Tower và Sun Saphia Residence. Chứng nhận Hoiana Beach Villas do phía dự án Hoiana cấp.','Sun Property issued those for S-Light Tower and Sun Saphia Residence. The Hoiana Beach Villas certificate was issued by the Hoiana project.')),
- (('Tôi xem bản gốc chứng nhận ở đâu?','Where can I see the originals?'),('Bạn hẹn trước qua số 0901 654 999, chúng tôi đưa bạn xem tại văn phòng 23 - 25 Nguyễn Phước Lan, Đà Nẵng.','Book ahead on 0901 654 999 and we will show you at our office, 23 - 25 Nguyễn Phước Lan, Da Nang.'))]],
- n='Chứng nhận do Sun Property cấp ngày 24/06/2026 và 23/10/2026, chứng nhận của Hoiana Beach Villas; hình ảnh lễ trao chứng nhận FPT Plaza 4.')
-EN[f"Nguồn: {X['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."]='Sources: certificates issued by Sun Property on 24/06/2026 and 23/10/2026, and by Hoiana Beach Villas; photo of the FPT Plaza 4 certificate ceremony. For reference at the date of posting and subject to change.'
-EN.update({'Chứng nhận phân phối chính thức':'Official distribution certificates','Bản gốc có tại văn phòng, bạn hẹn trước để xem.':'The originals are at our office; book ahead to view them.','S-Light Tower, ngày 24/06/2026':'S-Light Tower, 24/06/2026','Sun Saphia Residence, ngày 23/10/2026':'Sun Saphia Residence, 23/10/2026','Đọc bài về ba tấm chứng nhận':'Read about the three certificates'})
-EN.update({'Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
-GT='<div class="cnp"><h2>Chứng nhận phân phối chính thức</h2><p>Bản gốc có tại văn phòng, bạn hẹn trước để xem.</p><div>'+''.join(f'<figure><span class="im"><img src="img/chung-nhan-{a}.jpg" alt="Chứng nhận phân phối {b}" loading="lazy"></span><figcaption>{c}</figcaption></figure>' for a,b,c in [('s-light','S-Light Tower','S-Light Tower, ngày 24/06/2026'),('sun-saphia','Sun Saphia Residence','Sun Saphia Residence, ngày 23/10/2026'),('hoiana','Hoiana Beach Villas','Hoiana Beach Villas, từ tháng 5/2026')])+f'</div><a class="btn" href="/tin-tuc/{S}/">Đọc bài về ba tấm chứng nhận</a></div>'
-EN['Hoiana Beach Villas, từ tháng 5/2026']='Hoiana Beach Villas, since May 2026'
-EN.update({'Chứng nhận phân phối S-Light Tower':'S-Light Tower distribution certificate','Chứng nhận phân phối Sun Saphia Residence':'Sun Saphia Residence distribution certificate','Chứng nhận phân phối Hoiana Beach Villas':'Hoiana Beach Villas distribution certificate'})
-DA={'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
-EN['Tatiland là đại lý phân phối chính thức của S-Light Tower, Sun Saphia Residence và Hoiana Beach Villas.']='Tatiland is an official distributor of S-Light Tower, Sun Saphia Residence and Hoiana Beach Villas.'
+BO=[]
+def bai(s,tk,a,alt,t,st,m,k,B,q,n,da=''):
+    TK[s]=tk;EN['Câu hỏi thường gặp về '+tk[0]]='Common questions about '+tk[1]
+    EN[f"Nguồn: {n[0]} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."]=f"Sources: {n[1]} For reference at the date of posting and subject to change."
+    # cau dau cua phan mo ta hien rieng o the tin
+    EN[m[0].split('. ')[0].rstrip('.')+'.']=m[1].split('. ')[0].rstrip('.')+'.'
+    BO.append(dict(s=s,ng='27/12/2026',dg='2026-12-27',dgv='27/12/2026',a=a,alt=_t(alt),da=da,t=_t(t),st=_t(st),m=_t(m),k=[_t(z) for z in k],b=[(_t(x),[_k(d) for d in ds]) for x,ds in B],q=[(_t(x),_t(y)) for x,y in q],n=n[0]))
 
-# Anh cup that vao bai vinh danh san co
-_VD=[('vinh-danh-but-pha-2025-bang.jpg',('Bảng vinh danh Đại lý Bứt phá 2025, tại văn phòng Tatiland','The Breakthrough Agent 2025 plaque, at the Tatiland office')),('vinh-danh-but-pha-2025-cup.jpg',('Kỷ niệm chương pha lê Đại lý Bứt phá 2025','The Breakthrough Agent 2025 crystal trophy'))]
-VDM=(('Đại lý vượt trội Sun Symphony Residence, tháng 4/2025','Outperforming Agent, Sun Symphony Residence, April 2025'),[
- dict(hinh='vinh-danh-vuot-troi-symphony.jpg',v=1,n=('Bảng vinh danh Đại lý vượt trội, giai đoạn 01/03 đến 30/04/2025','Outperforming Agent plaque, 01/03 to 30/04/2025')),
- ('Trước hai danh hiệu ấy là một tấm bảng ngày 29/04/2025. Sun Property vinh danh Liên minh Đà Nẵng, gồm Việt Xanh Miền Trung, Tatiland và SCD Group, là Đại lý vượt trội của Sun Symphony Residence.','Before those two titles there was a plaque dated 29/04/2025. Sun Property honoured the Da Nang Alliance, made up of Việt Xanh Miền Trung, Tatiland and SCD Group, as Outperforming Agent for Sun Symphony Residence.'),
- ('Ba cái tên đứng chung một tấm bảng. Chúng tôi giữ nó cạnh hai tấm kia, để nhớ rằng có những đoạn đường đi cùng nhau mới tới.','Three names on one plaque. We keep it beside the other two to remember that some roads are only finished together.')])
+bai('tatiland-doi-tac-phan-phoi-s-light-tower',('đối tác phân phối S-Light Tower','S-Light Tower’s distribution partner'),'bia-chung-nhan-s-light',
+ ('Chứng nhận đối tác phân phối chính thức S-Light Tower của Tatiland','Tatiland’s certificate as official distribution partner of S-Light Tower'),
+ ('S-Light Tower: tấm giấy có trước cả bóng tòa nhà','S-Light Tower: the paper that came before the building'),
+ ('Tatiland, đối tác phân phối chính thức S-Light Tower','Tatiland, official distribution partner of S-Light Tower'),
+ ('Sun Property chứng nhận Tatiland là đối tác phân phối chính thức S-Light Tower, ký ngày 24/06/2026. Đọc chuyện mua một căn nhà khi tòa nhà còn dưới mặt đất.','Sun Property certified Tatiland as official distribution partner of S-Light Tower on 24/06/2026. Read about buying a home while the building is still below ground.'),
+ [('Chứng nhận S-Light Tower ký tại Hà Nội ngày 24/06/2026','The S-Light Tower certificate was signed in Hanoi on 24/06/2026'),('Bên cấp chứng nhận S-Light Tower là Sun Property, thành viên Sun Group','The S-Light Tower certificate was issued by Sun Property, a member of Sun Group'),('Tatiland theo dự án từ tháng ra mắt','Tatiland has been with the project since its launch month')],
+ [(('Đối tác phân phối S-Light Tower từ những ngày đầu','S-Light Tower partner from the first days'),[
+   ('Tháng 6/2026, S-Light Tower mới có phối cảnh, bản vẽ và một khu đất bên ngã ba sông Hòa Xuân. Tấm chứng nhận này được ký đúng tháng ấy.','In June 2026, S-Light Tower was renderings, drawings and a plot by the river junction in Hòa Xuân. This certificate was signed that very month.'),
+   dict(hinh='chung-nhan-s-light.jpg',n=('Chứng nhận đối tác phân phối chính thức dự án S-Light Tower','Certificate of official distribution partner for S-Light Tower')),
+   ('Trên giấy ghi rõ tên Tatiland, Công ty Cổ phần Đầu tư Địa ốc Tati. Người ký là Tổng Giám đốc Sun Property Nguyễn Cao Cường, có dấu đỏ của công ty.','It names Tatiland, Tati Real Estate Investment JSC. It is signed by Sun Property’s General Director Nguyễn Cao Cường and carries the company’s red seal.')]),
+  (('Mua căn hộ S-Light Tower khi tòa nhà còn dưới mặt đất','Buying at S-Light Tower while it is still below ground'),[
+   ('Tháng 11/2026, công trường vẫn đang làm phần ngầm. Người mua lúc này chưa có ban công để đứng thử, chưa có cánh cửa để mở. Thứ họ cầm được là bản vẽ, lịch thanh toán và lời của người ngồi đối diện.','In November 2026 the site was still working below ground. Buyers today have no balcony to stand on and no door to open. What they hold is a drawing, a payment schedule and the word of the person across the table.'),
+   dict(hinh='da/sl-song.jpg',n=('Phối cảnh hai tòa S-Light Tower nhìn từ sông','Rendering of the two S-Light Tower blocks from the river')),
+   ('Vì vậy lời ấy phải có chỗ dựa. Tấm chứng nhận là chỗ dựa đầu tiên.','So that word needs something to stand on. The certificate is the first thing.')]),
+  (('Tatiland làm gì cho khách mua S-Light Tower?','What does Tatiland do for S-Light Tower buyers?'),[
+   dict(h3=('Đi cùng khách tới Hòa Xuân','Going to Hòa Xuân with you')),
+   ('Đứng ở góc 29 Tháng 3 và Nguyễn Đình Thi, nhìn hướng sông, nghe thử tiếng máy bay buổi tối. Điều nào chưa hợp, chúng tôi nói luôn tại đó.','Stand at the corner of 29 Tháng 3 and Nguyễn Đình Thi, look towards the river, listen for planes in the evening. If something does not suit you, we say so on the spot.'),
+   dict(h3=('Đọc từng dòng trong lịch thanh toán','Reading every line of the payment schedule')),
+   ('Ngày nào nộp bao nhiêu, ngân hàng vào từ lúc nào, tới mốc nào thì nhận nhà. Bạn hiểu hết rồi mới ký.','How much is due on which day, when the bank steps in, which milestone brings the keys. You sign only once it is all clear.'),
+   dict(trich=('Nhà có thể chờ hai năm. Sự yên tâm thì cần có ngay hôm nay.','A home can wait two years. Peace of mind is needed today.'))])],
+ [(('S-Light Tower ở đâu tại Đà Nẵng?','Where in Da Nang is S-Light Tower?'),('Góc đường 29 Tháng 3 và Nguyễn Đình Thi, phường Hòa Xuân.','At the corner of 29 Tháng 3 and Nguyễn Đình Thi, Hòa Xuân ward.')),
+  (('Tatiland có phải đối tác chính thức của S-Light Tower không?','Is Tatiland an official partner of S-Light Tower?'),('Có. Chứng nhận do Sun Property cấp ngày 24/06/2026.','Yes. The certificate was issued by Sun Property on 24/06/2026.'))],
+ ('Chứng nhận do Sun Property cấp ngày 24/06/2026; tài liệu dự án S-Light Tower.','certificate issued by Sun Property on 24/06/2026; S-Light Tower project documents.'),'s-light-tower')
+
+bai('tatiland-dai-ly-phan-phoi-sun-saphia-residence',('đại lý phân phối Sun Saphia Residence','Sun Saphia Residence’s distributor'),'bia-chung-nhan-sun-saphia',
+ ('Chứng nhận đại lý phân phối chính thức Sun Saphia Residence của Tatiland','Tatiland’s certificate as official distributor of Sun Saphia Residence'),
+ ('Sun Saphia Residence: tấm chứng nhận ký ngày biển gọi tên','Sun Saphia Residence: a certificate signed the day the sea was introduced'),
+ ('Tatiland, đại lý phân phối chính thức Sun Saphia Residence','Tatiland, official distributor of Sun Saphia Residence'),
+ ('Tatiland là đại lý phân phối chính thức Sun Saphia Residence theo chứng nhận của Sun Property ngày 23/10/2026. Cũng ngày ấy, căn hộ bên biển Sơn Thủy được giới thiệu.','Tatiland is official distributor of Sun Saphia Residence under a Sun Property certificate of 23/10/2026. On the same day the apartments by Sơn Thủy beach were introduced.'),
+ [('Chứng nhận Sun Saphia Residence ký tại Đà Nẵng ngày 23/10/2026','The Sun Saphia Residence certificate was signed in Da Nang on 23/10/2026'),('Ngày ký trùng ngày chủ đầu tư giới thiệu Sun Saphia Residence','It was signed the day the developer introduced Sun Saphia Residence'),('Dự án cách bãi tắm Sơn Thủy khoảng 400 m','The project is about 400 m from Sơn Thủy beach')],
+ [(('Đại lý phân phối Sun Saphia Residence từ ngày đầu tiên','Sun Saphia Residence distributor from day one'),[
+   ('Ngày 23/10/2026, Sun Saphia Residence được giới thiệu tại Đà Nẵng. Trên tấm chứng nhận của Tatiland cũng là ngày ấy.','On 23/10/2026 Sun Saphia Residence was introduced in Da Nang. Tatiland’s certificate bears the same date.'),
+   dict(hinh='chung-nhan-sun-saphia.jpg',n=('Chứng nhận đại lý phân phối chính thức dự án Sun Saphia Residence','Certificate of official distributor for Sun Saphia Residence')),
+   ('Có mặt từ ngày đầu nghĩa là không được phép nói "để em hỏi lại" quá nhiều lần. Trước khi mời khách, đội ngũ phải thuộc mặt bằng từng tầng.','Being there from day one means you cannot say “let me check” too often. Before inviting a client, the team must know every floor plan.')]),
+  (('Người mua căn hộ biển Sơn Thủy thường mang theo điều gì?','What do buyers by Sơn Thủy beach bring with them?'),[
+   ('Ít ai mua một căn hộ biển chỉ vì những con số. Phía sau thường là một buổi sáng nào đó đứng trước sóng và nghĩ: giá mà mình được thức dậy ở đây.','Few people buy a seaside apartment for the numbers alone. Behind it there is often a morning in front of the waves and a thought: if only I could wake up here.'),
+   dict(hinh='da/sa-bien.jpg',n=('Phối cảnh Sun Saphia Residence bên bờ biển Sơn Thủy','Rendering of Sun Saphia Residence by Sơn Thủy beach')),
+   ('Việc của chúng tôi là giữ cho giấc mơ ấy đứng vững dưới ánh sáng ban ngày. Dự án có thời hạn 50 năm. Gió muối làm thiết bị mau cũ. Không phải căn nào cũng nhìn thẳng ra biển. Bạn cần nghe đủ những điều này trước, rồi hãy chọn.','Our job is to make sure that dream holds up in daylight. The project has a 50-year term. Salt wind ages equipment faster. Not every unit faces the sea. You should hear all of this first, and then choose.')]),
+  (('Chọn căn Sun Saphia Residence cùng Tatiland','Choosing a Sun Saphia Residence unit with Tatiland'),[
+   dict(h3=('Bắt đầu từ cách bạn sẽ ở','Start from how you will live')),
+   ('Về nghỉ vài lần mỗi năm, ở lâu dài hay cho thuê là ba câu trả lời khác nhau, dẫn tới ba căn khác nhau trên cùng một tầng.','A few visits a year, living there for good, or renting it out: three different answers that lead to three different units on the same floor.'),
+   dict(h3=('Đi bộ ra biển trước khi xem bảng giá','Walk to the beach before opening the price list')),
+   ('Từ dự án ra bãi tắm Sơn Thủy khoảng 400 m. Hãy đi thử một lần, bằng chính đôi chân của mình.','It is about 400 m from the project to Sơn Thủy beach. Try it once, on your own two feet.'),
+   dict(trich=('Biển thì ai cũng thấy đẹp. Người tư vấn tốt chỉ thêm cho bạn phần sự thật.','Everyone can see that the sea is beautiful. A good adviser simply adds the truth.'))])],
+ [(('Tatiland được Sun Property chứng nhận ở Sun Saphia khi nào?','When did Sun Property certify Tatiland for Sun Saphia?'),('Ngày 23/10/2026, tại Đà Nẵng.','On 23/10/2026, in Da Nang.')),
+  (('Từ Sun Saphia Residence ra biển bao xa?','How far is Sun Saphia Residence from the sea?'),('Khoảng 400 m tới bãi tắm Sơn Thủy, đi qua công viên ven biển.','About 400 m to Sơn Thủy beach, through the seaside park.'))],
+ ('Chứng nhận do Sun Property cấp ngày 23/10/2026; tài liệu dự án Sun Saphia Residence.','certificate issued by Sun Property on 23/10/2026; Sun Saphia Residence project documents.'),'sun-saphia')
+
+bai('tatiland-dai-ly-phan-phoi-hoiana-beach-villas',('đại lý phân phối Hoiana Beach Villas','the Hoiana Beach Villas distributor'),'bia-chung-nhan-hoiana',
+ ('Chứng nhận đại lý phân phối chính thức Hoiana Beach Villas của Tatiland','Tatiland’s certificate as official distributor of Hoiana Beach Villas'),
+ ('Hoiana Beach Villas: đi về phía Nam, nơi biển còn yên','Hoiana Beach Villas: heading south, where the sea is still quiet'),
+ ('Tatiland, đại lý phân phối chính thức Hoiana Beach Villas','Tatiland, official distributor of Hoiana Beach Villas'),
+ ('Tatiland là đại lý phân phối chính thức Hoiana Beach Villas, 198 biệt thự biển trong Hoiana Resort & Golf. Tấm chứng nhận mở ra một chặng đường mới về phía Nam.','Tatiland is official distributor of Hoiana Beach Villas, 198 seaside villas within Hoiana Resort & Golf. The certificate opens a new road south.'),
+ [('Tatiland phân phối Hoiana Beach Villas từ tháng 5/2026','Tatiland has distributed Hoiana Beach Villas since May 2026'),('Hoiana Beach Villas có 198 biệt thự trên khu đất 36,6 ha','Hoiana Beach Villas has 198 villas on 36.6 ha'),('Mật độ xây dựng 12%, bàn giao dự kiến quý I/2028','Building density of 12%, handover expected in the first quarter of 2028')],
+ [(('Đại lý phân phối chính thức Hoiana Beach Villas','Official distributor of Hoiana Beach Villas'),[
+   ('Từ Đà Nẵng đi về phía Nam, qua Hội An, phố thưa dần và tiếng sóng rõ hơn. Tháng 5/2026, tên Tatiland có mặt ở vùng biển ấy.','Heading south from Da Nang, past Hội An, the streets thin out and the waves grow clearer. In May 2026 the name Tatiland arrived on that coast.'),
+   dict(hinh='chung-nhan-hoiana.jpg',n=('Chứng nhận đại lý phân phối chính thức dự án Hoiana Beach Villas','Certificate of official distributor for Hoiana Beach Villas')),
+   ('Chứng nhận ghi Công ty Cổ phần Đầu tư Địa ốc Tati là đại lý phân phối chính thức dự án Hoiana Beach Villas, thuộc khu phức hợp nghỉ dưỡng Hoiana Resort & Golf. Người ký là Tổng Giám đốc điều hành Teo Aung Peng.','The certificate names Tati Real Estate Investment JSC as official distributor of Hoiana Beach Villas, within the Hoiana Resort & Golf complex. It is signed by Chief Executive Teo Aung Peng.')]),
+  (('Hoiana Beach Villas có gì?','What is Hoiana Beach Villas?'),[
+   [(('Nơi tọa lạc của khu biệt thự','Where the villas are'),('Xã Duy Nghĩa, thành phố Đà Nẵng, trong Hoiana Resort & Golf','Duy Nghĩa commune, Da Nang, within Hoiana Resort & Golf')),
+    (('Số biệt thự','Number of villas'),('198 biệt thự, bảy mẫu thiết kế','198 villas in seven designs')),
+    (('Khu đất biệt thự','Villa grounds'),('36,6 ha, mật độ xây dựng 12%','36.6 ha, building density of 12%')),
+    (('Lối ra biển','Way to the sea'),('Đi thẳng ra bãi biển riêng','Direct access to a private beach')),
+    (('Bàn giao biệt thự','Villa handover'),('Dự kiến quý I/2028, có đủ nội thất','Expected in the first quarter of 2028, fully furnished'))],
+   ('Những con số trên lấy từ trang chính thức của Hoiana. Mật độ 12% là con số đáng để ý nhất: phần lớn khu đất dành cho cây, cát và khoảng lặng.','These figures come from Hoiana’s official site. The 12% density is the one to notice: most of the land is left to trees, sand and quiet.')]),
+  (('Mua biệt thự biển Hội An, nên hỏi gì trước?','Buying a seaside villa near Hội An: what to ask first'),[
+   dict(h3=('Ai sẽ chăm ngôi nhà khi bạn đi vắng?','Who looks after the villa when you are away?')),
+   ('Một biệt thự biển cần người mở cửa mỗi ngày. Hãy hỏi kỹ phí quản lý, bảo trì và ai chịu trách nhiệm việc nào.','A seaside villa needs someone to open its doors every day. Ask about management fees, maintenance and who is responsible for what.'),
+   dict(h3=('Hình thức sở hữu và thời hạn ra sao?','What form of ownership, and for how long?')),
+   ('Đây là câu phải có câu trả lời bằng văn bản. Bạn xem hợp đồng mẫu của chủ đầu tư, chưa rõ dòng nào thì hỏi lại dòng đó.','This one needs an answer in writing. Read the developer’s sample contract and question any line that is unclear.'),
+   dict(trich=('Có những nơi người ta không tới để khoe, mà tới để được yên.','Some places are not for showing. They are for being at peace.'))])],
+ [(('Hoiana Beach Villas có bao nhiêu biệt thự?','How many villas are there at Hoiana Beach Villas?'),('198 biệt thự trên khu đất 36,6 ha, theo trang chính thức của Hoiana.','198 villas on 36.6 ha, according to Hoiana’s official site.')),
+  (('Hoiana Beach Villas bàn giao khi nào?','When will Hoiana Beach Villas be handed over?'),('Dự kiến quý I/2028, bàn giao kèm nội thất.','Expected in the first quarter of 2028, furnished.'))],
+ ('Chứng nhận của Hoiana Beach Villas; trang chính thức của Hoiana, xem ngày 27/12/2026; trang chính thức của Tatiland.','the Hoiana Beach Villas certificate; Hoiana’s official site, viewed on 27/12/2026; Tatiland’s official page.'))
+
+bai('tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4',('phân phối căn hộ FPT Plaza 4','FPT Plaza 4 apartment distribution'),'chung-nhan-fpt-plaza-4',
+ ('Tatiland trao chứng nhận đơn vị phân phối căn hộ FPT Plaza 4 tại Đà Nẵng','Tatiland presents FPT Plaza 4 distributor certificates in Da Nang'),
+ ('FPT Plaza 4: hôm chúng tôi là người trao tấm giấy','FPT Plaza 4: the day we were the ones handing over the paper'),
+ ('FPT Plaza 4: Tatiland trao chứng nhận phân phối','FPT Plaza 4: Tatiland presents distributor certificates'),
+ ('Trên sân khấu FPT Plaza 4 Đà Nẵng, Tatiland trao chứng nhận cho tám đơn vị cùng phân phối căn hộ. Chuyện về lòng tin giữa những người làm nghề.','On the FPT Plaza 4 stage in Da Nang, Tatiland presented certificates to eight fellow distributors. A story about trust within the trade.'),
+ [('Tatiland trao chứng nhận cho tám đơn vị phân phối FPT Plaza 4','Tatiland certified eight FPT Plaza 4 distributors'),('FPT Plaza 4 có 1.395 căn hộ, phường Ngũ Hành Sơn','FPT Plaza 4 has 1,395 apartments in Ngũ Hành Sơn ward'),('Tatiland phân phối chính thức cả FPT Plaza 3 và FPT Plaza 4','Tatiland is official distributor of both FPT Plaza 3 and FPT Plaza 4')],
+ [(('Lễ trao chứng nhận đơn vị phân phối FPT Plaza 4','The FPT Plaza 4 distributor ceremony'),[
+   ('Phần lớn những lần đứng trên sân khấu, chúng tôi là người nhận. Hôm ấy thì khác. Màn hình phía sau ghi tên Tatiland ở hàng đầu, bên dưới là tám đơn vị bạn.','Most times on a stage, we are the ones receiving. That day was different. The screen behind showed Tatiland’s name at the top, with eight fellow companies below.'),
+   ('Tám tấm chứng nhận lần lượt được trao. Từ hôm đó, tất cả cùng giới thiệu một tòa nhà tới người mua.','Eight certificates were handed over one by one. From that day, all of them have introduced the same building to buyers.')]),
+  (('Căn hộ FPT Plaza 4 Đà Nẵng: thông tin chính','FPT Plaza 4 Da Nang apartments: key facts'),[
+   [(('Nơi xây tòa nhà','Where it stands'),('Lô B5-3, đường Hoàng Minh Thắng, phường Ngũ Hành Sơn, Đà Nẵng','Lot B5-3, Hoàng Minh Thắng street, Ngũ Hành Sơn ward, Da Nang')),
+    (('Doanh nghiệp đầu tư','Developer company'),('Công ty Cổ phần Đô thị FPT Đà Nẵng','FPT Da Nang Urban JSC')),
+    (('Quy mô tòa nhà','Building size'),('20 tầng nổi, 3 tầng hầm, 1.395 căn hộ','20 floors, 3 basements, 1,395 apartments')),
+    (('Ngày khởi công FPT Plaza 4','FPT Plaza 4 groundbreaking'),('19/03/2025','19/03/2025')),
+    (('Đủ điều kiện mở bán','Cleared for sale'),('Công văn 9146/SXD-QLN của Sở Xây dựng Đà Nẵng, ngày 20/11/2025','Da Nang Department of Construction letter 9146/SXD-QLN of 20/11/2025')),
+    (('Đưa vào sử dụng','Expected opening'),('Dự kiến quý II/2027','Expected in the second quarter of 2027'))]]),
+  (('Nhiều đại lý cùng bán một dự án, người mua được gì?','Many distributors, one project: what does the buyer gain?'),[
+   ('Người mua thường sợ nhất cảnh hỏi ba nơi, nghe ba giá. Trao chứng nhận là cách để những người cùng bán nhận chung một trách nhiệm: đúng bảng hàng, đúng chính sách, đúng quy trình đặt cọc.','What buyers fear most is asking three places and hearing three prices. Certificates are how fellow sellers take on one shared duty: the right listing, the right policy, the right deposit process.'),
+   ('Bạn hỏi ở đâu cũng nên nhận cùng một câu trả lời. Nếu nghe hai câu khác nhau, hãy yêu cầu xem văn bản của chủ đầu tư.','Wherever you ask, the answer should be the same. If you hear two different ones, ask to see the developer’s document.'),
+   dict(trich=('Trong nghề này, có người để tin là một loại tài sản.','In this trade, having someone to trust is an asset in itself.'))])],
+ [(('FPT Plaza 4 có bao nhiêu căn hộ?','How many apartments does FPT Plaza 4 have?'),('1.395 căn hộ trong tòa nhà 20 tầng nổi và 3 tầng hầm.','1,395 apartments in a building of 20 floors and 3 basements.')),
+  (('Tatiland có phân phối FPT Plaza 4 không?','Does Tatiland distribute FPT Plaza 4?'),('Có. Tatiland là nhà phân phối chính thức FPT Plaza 3 và FPT Plaza 4, theo báo Thanh Niên.','Yes. Tatiland is official distributor of FPT Plaza 3 and FPT Plaza 4, according to Thanh Niên newspaper.'))],
+ ('Hình ảnh lễ trao chứng nhận; báo Thanh Niên; Nhà Đầu Tư ngày 19/3/2025; Thư Viện Nhà Đất.','ceremony photo; Thanh Niên newspaper; Nhà Đầu Tư, 19/3/2025; Thư Viện Nhà Đất.'))
+
+bai('tatiland-dai-ly-but-pha-2025-sun-property',('danh hiệu Đại lý Bứt phá 2025','the Breakthrough Agent 2025 title'),'tt-but-pha',
+ ('Đội ngũ Tatiland nhận danh hiệu Đại lý Bứt phá 2025 tại Phú Quốc','The Tatiland team receiving Breakthrough Agent 2025 in Phú Quốc'),
+ ('Đại lý Bứt phá 2025: chiếc cúp bên chậu lan vàng','Breakthrough Agent 2025: the trophy beside the yellow orchids'),
+ ('Tatiland, Đại lý Bứt phá 2025 của Sun Property','Tatiland, Sun Property’s Breakthrough Agent 2025'),
+ ('Ngày 12/1/2026 tại Phú Quốc, Sun Property vinh danh Tatiland là Đại lý Bứt phá 2025. Chiếc cúp nay đặt ở văn phòng, bên một chậu lan vàng.','On 12/1/2026 in Phú Quốc, Sun Property honoured Tatiland as Breakthrough Agent 2025. The trophy now stands in the office, beside yellow orchids.'),
+ [('Đại lý Bứt phá 2025 trao tại Phú Quốc ngày 12/1/2026','Breakthrough Agent 2025 was presented in Phú Quốc on 12/1/2026'),('Chương trình: Gặp mặt đại lý phân phối Sun Property 2026','Event: Sun Property 2026 distributor gathering'),('Danh hiệu gồm một kỷ niệm chương pha lê và một bảng vinh danh','The title came with a crystal trophy and a plaque')],
+ [(('Đại lý Bứt phá 2025, đêm Phú Quốc','Breakthrough Agent 2025, a night in Phú Quốc'),[
+   ('Ngày 12/1/2026, tám người của Tatiland đứng trên sân khấu Phú Quốc. Một người cầm cúp, một người ôm hoa, một người giữ tấm bảng, những người còn lại nắm chặt tay.','On 12/1/2026, eight people from Tatiland stood on a stage in Phú Quốc. One held the trophy, one the flowers, one the plaque, and the others clenched their fists.'),
+   ('Tấm ảnh chụp trong vài giây. Để có vài giây ấy là cả một năm gọi điện, đi xem nhà, bị từ chối rồi lại gọi.','The photo took a few seconds. Behind those seconds was a year of calls, viewings, refusals and calling again.')]),
+  (('Cúp và bảng vinh danh của Sun Property','The Sun Property trophy and plaque'),[
+   dict(hinh='vinh-danh-but-pha-2025-cup.jpg',n=('Kỷ niệm chương pha lê Đại lý Bứt phá 2025','The Breakthrough Agent 2025 crystal trophy')),
+   ('Chiếc cúp trong suốt, đặt đâu cũng mang màu của nơi đó. Đặt cạnh chậu lan, nó có màu vàng của hoa.','The trophy is clear and takes on the colour of wherever it stands. Beside the orchids, it turns the yellow of the flowers.'),
+   dict(hinh='vinh-danh-but-pha-2025-bang.jpg',n=('Bảng vinh danh Đại lý Bứt phá 2025 tại văn phòng Tatiland','The Breakthrough Agent 2025 plaque at the Tatiland office')),
+   ('Tấm bảng do Tổng Giám đốc Sun Property Nguyễn Cao Cường ký. Nếu bạn ghé và hỏi về nó, chúng tôi sẽ kể ngắn thôi, rồi quay lại chuyện căn nhà của bạn.','The plaque is signed by Sun Property’s General Director Nguyễn Cao Cường. If you drop by and ask about it, we will keep the story short, then return to your own home search.')]),
+  (('Bứt phá nghĩa là gì với một đại lý ở Đà Nẵng?','What does a breakthrough mean to a Da Nang agent?'),[
+   ('Không phải chạy nhanh hơn người khác. Là qua được chính mình của năm trước: gọi thêm một cuộc khi đã muốn nghỉ, học thêm một dự án khi tưởng đã đủ.','It is not running faster than others. It is getting past who you were last year: one more call when you wanted to stop, one more project learned when you thought you knew enough.'),
+   dict(trich=('Cúp để trên bàn. Còn việc thì sáng mai lại bắt đầu từ đầu.','The trophy stays on the table. The work starts over tomorrow morning.'))])],
+ [(('Đại lý Bứt phá 2025 do ai trao?','Who awarded Breakthrough Agent 2025?'),('Sun Property, thành viên Sun Group, trao tại Phú Quốc ngày 12/1/2026.','Sun Property, a member of Sun Group, in Phú Quốc on 12/1/2026.'))],
+ ('Bảng vinh danh và kỷ niệm chương của Sun Property; trang chính thức của Tatiland, 23/1/2026.','the Sun Property plaque and trophy; Tatiland’s official page, 23/1/2026.'))
+
+bai('dai-ly-vuot-troi-sun-symphony-residence-2025',('danh hiệu Đại lý vượt trội Sun Symphony Residence','the Sun Symphony Residence Outperforming Agent title'),'bia-chung-nhan-symphony',
+ ('Bảng vinh danh Đại lý vượt trội Sun Symphony Residence, tháng 4/2025','Outperforming Agent plaque, Sun Symphony Residence, April 2025'),
+ ('Sun Symphony Residence: ba cái tên trên một tấm bảng','Sun Symphony Residence: three names on one plaque'),
+ ('Đại lý vượt trội Sun Symphony Residence 2025','Sun Symphony Residence Outperforming Agent 2025'),
+ ('Tháng 4/2025, Sun Property vinh danh Liên minh Đà Nẵng là Đại lý vượt trội Sun Symphony Residence. Trên tấm bảng có ba cái tên, Tatiland đứng giữa.','In April 2025 Sun Property honoured the Da Nang Alliance as Sun Symphony Residence Outperforming Agent. The plaque carries three names, with Tatiland in the middle.'),
+ [('Đại lý vượt trội Sun Symphony Residence, giai đoạn 01/03 đến 30/04/2025','Sun Symphony Residence Outperforming Agent, 01/03 to 30/04/2025'),('Liên minh Đà Nẵng gồm Việt Xanh Miền Trung, Tatiland và SCD Group','The Da Nang Alliance: Việt Xanh Miền Trung, Tatiland and SCD Group'),('Bảng vinh danh ký tại Đà Nẵng ngày 29/04/2025','The plaque was signed in Da Nang on 29/04/2025')],
+ [(('Đại lý vượt trội Sun Symphony Residence và Liên minh Đà Nẵng','The Da Nang Alliance at Sun Symphony Residence'),[
+   ('Các sàn bất động sản thường được kể như những đối thủ. Tấm bảng này kể một chuyện khác: Việt Xanh Miền Trung, Tatiland và SCD Group cùng đứng dưới một cái tên, Liên minh Đà Nẵng.','Property agencies are usually described as rivals. This plaque tells another story: Việt Xanh Miền Trung, Tatiland and SCD Group under one name, the Da Nang Alliance.'),
+   dict(hinh='vinh-danh-vuot-troi-symphony.jpg',n=('Bảng vinh danh Đại lý vượt trội Sun Symphony Residence','Outperforming Agent plaque for Sun Symphony Residence')),
+   ('Sun Property ghi nhận kết quả của hai tháng, từ 01/03 đến 30/04/2025. Bảng ký ngày 29/04/2025.','Sun Property recognised two months of results, from 01/03 to 30/04/2025. The plaque is dated 29/04/2025.')]),
+  (('Hai tháng bán Sun Symphony Residence bên sông Hàn','Two months selling Sun Symphony Residence by the Hàn River'),[
+   ('Sun Symphony Residence nằm trên đường Trần Hưng Đạo và Lê Văn Duyệt, bờ đông sông Hàn. Ai từng đứng ở đó mùa pháo hoa đều hiểu vì sao người ta muốn có một ô cửa nhìn ra sông.','Sun Symphony Residence lies along Trần Hưng Đạo and Lê Văn Duyệt, on the east bank of the Hàn River. Anyone who has stood there in fireworks season understands why people want a window on the water.'),
+   dict(hinh='sym-dem.jpg',n=('Sun Symphony bên bờ đông sông Hàn, Đà Nẵng','Sun Symphony on the east bank of the Hàn River, Da Nang'))]),
+  (('Khi các đại lý bất động sản Đà Nẵng đi cùng nhau','When Da Nang agencies walk together'),[
+   ('Đi chung thì phải nhường nhau, phải nói cho rõ, phải giữ lời với cả người không cùng công ty. Khó hơn đi một mình, nhưng đi được xa hơn.','Working together means giving way, speaking plainly and keeping your word to people outside your own company. It is harder than going alone, but it takes you further.'),
+   ('Người mua là người được lợi sau cùng: cùng một thông tin, cùng một cách phục vụ, dù gặp ai trong ba bên.','In the end the buyer benefits: the same information and the same service, whichever of the three they meet.'),
+   dict(trich=('Có những tấm bảng đẹp hơn vì trên đó không chỉ có tên mình.','Some plaques are finer because yours is not the only name on them.'))])],
+ [(('Liên minh Đà Nẵng gồm những đơn vị nào?','Who is in the Da Nang Alliance?'),('Việt Xanh Miền Trung, Tatiland và SCD Group, theo bảng vinh danh ngày 29/04/2025.','Việt Xanh Miền Trung, Tatiland and SCD Group, as shown on the plaque of 29/04/2025.'))],
+ ('Bảng vinh danh của Sun Property ngày 29/04/2025.','Sun Property plaque of 29/04/2025.'))
+
+SG='sun-group-vinh-danh-tatiland-2025'
 def gan(T):
-    x=next(a for a in T if a['s']=='sun-group-vinh-danh-tatiland-2025');b=x['b']
-    i=next(i for i,z in enumerate(b) if 'Bứt phá 2025' in z[0] or z[0]=='Đêm ở Phú Quốc')
-    b[i][1].insert(1,dict(luoi=[(h,_t(c)) for h,c in _VD]))
-    j=next(i for i,z in enumerate(b) if 'xuất sắc 2025: hai' in z[0] or z[0].startswith('Hai tháng sau'))
-    b.insert(j+1,(_t(VDM[0]),[_k(d) for d in VDM[1]]))
+    """them 6 bai rieng; bai Sun Group chi con danh hieu Dai ly xuat sac 2025"""
+    for x in reversed(BO): T.insert(0,x)
+    x=next(a for a in T if a['s']==SG)
+    x['t']=_t(('Đại lý xuất sắc 2025: Sun Property vinh danh Tatiland tại Đà Nẵng','Outstanding Agent 2025: Sun Property honours Tatiland in Da Nang'))
+    x['st']=_t(('Tatiland, Đại lý xuất sắc 2025 của Sun Property','Tatiland, Sun Property’s Outstanding Agent 2025'))
+    x['m']=_t(('Ngày 16/3/2026, Tatiland nhận kỷ niệm chương Đại lý xuất sắc 2025 của Sun Property tại Ariyana, Đà Nẵng. Câu chuyện của những người không đứng trên sân khấu.','On 16/3/2026 Tatiland received Sun Property’s Outstanding Agent 2025 trophy at Ariyana, Da Nang. The story of those who were not on stage.'))
+    EN[x['m'].split('. ')[0]+'.']='On 16/3/2026 Tatiland received Sun Property’s Outstanding Agent 2025 trophy at Ariyana, Da Nang.'
+    x['a']='tt-xuat-sac';x['alt']='Lễ vinh danh đại lý, đối tác 2025 của Sun Property tại Ariyana, Đà Nẵng, ngày 16/3/2026'
+    x['k']=[z for z in x['k'] if 'Bứt phá' not in z]
+    b=[]
+    for h,ds in x['b']:
+        if 'Bứt phá 2025' in h: continue
+        if 'xuất sắc 2025: hai' in h: h=_t(('Đại lý xuất sắc 2025: một ngày ở Ariyana','Outstanding Agent 2025: the day at Ariyana'))
+        ds=[d for d in ds if not(isinstance(d,dict) and d.get('hinh')=='tt-xuat-sac.jpg')]
+        ds=[_t(('Chúng tôi treo tấm bảng ấy ở văn phòng để nhớ rằng năm sau phải làm tốt hơn.','We hang the plaque in the office to remember that next year must be better.')) if isinstance(d,str) and 'hai tấm bảng ấy' in d else d for d in ds]
+        b.append((h,ds))
+    x['b']=b
+    x['q']=[(a,_t(('Đại lý xuất sắc 2025, trao ngày 16/3/2026 tại Đà Nẵng. Trước đó là Đại lý Bứt phá 2025, trao ngày 12/1/2026 tại Phú Quốc.','Outstanding Agent 2025, awarded on 16/3/2026 in Da Nang. Before that, Breakthrough Agent 2025, awarded on 12/1/2026 in Phú Quốc.')) if 'danh hiệu nào' in a else c) for a,c in x['q']]
 
-_V3=[('vinh-danh-but-pha-2025-cup','Đại lý Bứt phá 2025, Sun Property','Breakthrough Agent 2025, Sun Property'),('vinh-danh-but-pha-2025-bang','Bảng vinh danh Đại lý Bứt phá 2025','Breakthrough Agent 2025 plaque'),('vinh-danh-vuot-troi-symphony','Đại lý vượt trội Sun Symphony Residence, 29/04/2025','Outperforming Agent, Sun Symphony Residence, 29/04/2025')]
-for _,v,e in _V3: EN[v]=e
-EN['Danh hiệu Sun Property trao cho Tatiland']='Honours from Sun Property'
-EN['Danh hiệu năm 2025 trao cùng Liên minh Đà Nẵng ở dự án Sun Symphony Residence, và trao riêng cho Tatiland ở hạng mục Đại lý Bứt phá.']='In 2025, one honour was shared with the Da Nang Alliance at Sun Symphony Residence, and one was given to Tatiland alone as Breakthrough Agent.'
-EN['Đọc câu chuyện phía sau danh hiệu']='Read the story behind the honours'
-GT+='<div class="cnp vd"><h2>Danh hiệu Sun Property trao cho Tatiland</h2><p>Danh hiệu năm 2025 trao cùng Liên minh Đà Nẵng ở dự án Sun Symphony Residence, và trao riêng cho Tatiland ở hạng mục Đại lý Bứt phá.</p><div>'+''.join(f'<figure><span class="im"><img src="img/{a}.jpg" alt="{v}" loading="lazy"></span><figcaption>{v}</figcaption></figure>' for a,v,_ in _V3)+'</div><a class="btn" href="/tin-tuc/sun-group-vinh-danh-tatiland-2025/">Đọc câu chuyện phía sau danh hiệu</a></div>'
+def _khoi(lop,h,g,L):
+    for v,e in (h,g): EN[v]=e
+    r=''
+    for a,s,v,e,alt,ae in L:
+        EN[v]=e;EN[alt]=ae
+        r+=f'<a href="/tin-tuc/{s}/"><span class="im"><img src="img/{a}.jpg" alt="{alt}" loading="lazy"></span><b>{v}</b></a>'
+    return f'<div class="cnp {lop}"><h2>{h[0]}</h2><p>{g[0]}</p><div>{r}</div></div>'
+GT=_khoi('',('Chứng nhận phân phối chính thức','Official distribution certificates'),('Bạn chọn từng tấm để đọc câu chuyện của tấm ấy.','Choose a certificate to read its story.'),[
+ ('chung-nhan-s-light','tatiland-doi-tac-phan-phoi-s-light-tower','S-Light Tower, ngày 24/06/2026','S-Light Tower, 24/06/2026','Chứng nhận phân phối S-Light Tower','S-Light Tower distribution certificate'),
+ ('chung-nhan-sun-saphia','tatiland-dai-ly-phan-phoi-sun-saphia-residence','Sun Saphia Residence, ngày 23/10/2026','Sun Saphia Residence, 23/10/2026','Chứng nhận phân phối Sun Saphia Residence','Sun Saphia Residence distribution certificate'),
+ ('chung-nhan-hoiana','tatiland-dai-ly-phan-phoi-hoiana-beach-villas','Hoiana Beach Villas, từ tháng 5/2026','Hoiana Beach Villas, since May 2026','Chứng nhận phân phối Hoiana Beach Villas','Hoiana Beach Villas distribution certificate')])
+GT+=_khoi('vd',('Danh hiệu Sun Property trao cho Tatiland','Honours from Sun Property'),('Mỗi danh hiệu là một chặng đường, có người đi cùng và có người vỗ tay phía dưới.','Each honour marks a stretch of road, with people alongside and people applauding below.'),[
+ ('vinh-danh-but-pha-2025-cup','tatiland-dai-ly-but-pha-2025-sun-property','Đại lý Bứt phá 2025','Breakthrough Agent 2025','Kỷ niệm chương Đại lý Bứt phá 2025','Breakthrough Agent 2025 trophy'),
+ ('tt-ky-niem',SG,'Đại lý xuất sắc 2025','Outstanding Agent 2025','Đại diện Tatiland nhận bảng Đại lý xuất sắc 2025','Tatiland’s representative with the Outstanding Agent 2025 plaque'),
+ ('vinh-danh-vuot-troi-symphony','dai-ly-vuot-troi-sun-symphony-residence-2025','Đại lý vượt trội Sun Symphony, tháng 4/2025','Sun Symphony Outperforming Agent, April 2025','Bảng Đại lý vượt trội Sun Symphony Residence','Sun Symphony Residence Outperforming Agent plaque')])
+EN.update({'Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
+DA={'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
+def bo_bai_gop(G):
+    """bai gop cu: hosting khong xoa tep, nen thay bang trang chuyen ve Gioi thieu"""
+    import os
+    for l,v in (('vi',''),('en','/en')):
+        d=f'{G}/site{v}/tin-tuc/tatiland-dai-ly-phan-phoi-chinh-thuc-2026';os.makedirs(d,exist_ok=True)
+        open(d+'/index.html','w').write(f'<!doctype html><html lang="{l}"><meta charset="utf-8"><meta name="robots" content="noindex"><title>TATI Collection</title><link rel="canonical" href="https://tati-collection.com{v}/gioi-thieu/"><meta http-equiv="refresh" content="0;url={v}/gioi-thieu/"><a href="{v}/gioi-thieu/">TATI Collection</a></html>')

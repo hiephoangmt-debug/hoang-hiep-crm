@@ -97,8 +97,6 @@ from tin_giai import X as GT
 TIN.insert(0,GT)
 from tin_ponte import X as PT
 TIN.insert(0,PT)
-from tin_chungnhan import X as CN
-TIN.insert(0,CN)
 for x in TIN:
     if x['s']=='casamia-balanca-park-home-m-village': x['dgv']='25/12/2026, cập nhật ngày 26/12/2026';x['sua']='2026-12-26'
 
