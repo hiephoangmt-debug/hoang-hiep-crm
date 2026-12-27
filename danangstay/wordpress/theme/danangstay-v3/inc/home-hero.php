@@ -56,7 +56,7 @@ function ds_wave_svg($cls)
 function ds_home_hero()
 {
     $pl = ds_home_places();
-    $slides = ['hero', 'dragon_dawn', 'mykhe', 'hoian_night'];
+    $slides = ['hero', 'mykhe', 'dragon_dawn', 'sontra_bay', 'hoian_night'];
     ob_start(); ?>
 <section class="hero">
   <div class="hx-slides" data-hx>
@@ -86,7 +86,7 @@ function ds_home_hero()
 </section>
 <script>
 (function(){var r=document.querySelector('[data-hx]');if(!r)return;var s=[].slice.call(r.children),i=0,t,hold=false;
-function show(k){s.forEach(function(e,j){var on=(typeof k==='number')?j===k:e.getAttribute('data-k')===k;e.classList.toggle('is-on',on);if(on)i=j;});}
+function show(k){if(typeof k!=='number'&&!s.some(function(e){return e.getAttribute('data-k')===k}))return;s.forEach(function(e,j){var on=(typeof k==='number')?j===k:e.getAttribute('data-k')===k;e.classList.toggle('is-on',on);if(on)i=j;});}
 function next(){if(!hold)show((i+1)%s.length);}
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){t=setInterval(next,6000);}
 [].forEach.call(document.querySelectorAll('.hx-card'),function(c){c.addEventListener('mouseenter',function(){hold=true;show(c.getAttribute('data-k'));});c.addEventListener('mouseleave',function(){hold=false;});});
