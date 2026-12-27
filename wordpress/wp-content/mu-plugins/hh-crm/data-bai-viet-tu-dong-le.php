@@ -7113,6 +7113,82 @@ HTML
 		),
 	);
 
+	/* ---------------- Sổ hồng Sun Ponte Residence: ảnh sổ đã cấp 10/12/2026 anh Hiệp gửi 27/12/2026 (đã che tên chủ sở hữu và số vào sổ).
+	 * Không đăng ảnh sổ, không ghi mã căn, tên chủ. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'sun-ponte-residence-co-so-hong',
+		'title'    => 'Sổ hồng Sun Ponte Residence đã được cấp: trên sổ ghi gì và chủ căn cần làm gì',
+		'excerpt'  => 'Sổ hồng Sun Ponte Residence đã được Văn phòng Đăng ký đất đai Đà Nẵng cấp từ ngày 10/12/2026. Hiệp tóm tắt thông tin trên sổ, ý nghĩa với người đang ở, cho thuê và người mua lại căn.',
+		'keyword'  => 'sổ hồng Sun Ponte Residence',
+		'keywords_extra' => array( 'Sun Ponte có sổ chưa', 'Giấy chứng nhận Sun Ponte Residence', 'pháp lý Sun Ponte Residence', 'mua lại căn Sun Ponte có sổ' ),
+		'project'  => 'sun-ponte-residence',
+		'schedule' => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sun Group', 'Sông Hàn', 'Pháp lý', 'Sun Ponte Residence' ),
+		'image'    => 'plugin:img/sun-ponte/sun-ponte-toan-canh-cau-rong.jpg',
+		'image_alt' => 'Sổ hồng Sun Ponte Residence: dự án bên sông Hàn, cạnh cầu Rồng (phối cảnh chủ đầu tư)',
+		'content'  => <<<HTML
+<p><strong>Sổ hồng Sun Ponte Residence</strong> đã bắt đầu được cấp. Hiệp vừa xem một Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cấp cho một căn hộ tại dự án, do Văn phòng Đăng ký đất đai thành phố Đà Nẵng ký ngày 10/12/2026. Đây là tin chủ căn và người định mua lại căn Sun Ponte chờ từ lúc nhận nhà.</p>
+<p>Bài này tóm tắt những gì ghi trên sổ hồng Sun Ponte Residence, ý nghĩa của từng mục và việc chủ căn nên làm tiếp. Hiệp không đăng ảnh sổ, tên chủ sở hữu hay số căn để bảo vệ thông tin của khách.</p>
+<!--hh-featured-->
+<h2>Sổ hồng Sun Ponte Residence ghi những gì?</h2>
+<table>
+<tr><th>Mục trên sổ</th><th>Nội dung</th></tr>
+<tr><td>Loại giấy</td><td>Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất, mẫu mới có mã QR tra cứu</td></tr>
+<tr><td>Cơ quan cấp, ngày cấp</td><td>Văn phòng Đăng ký đất đai thành phố Đà Nẵng, ngày 10/12/2026</td></tr>
+<tr><td>Thửa đất</td><td>Thửa chung 4.242,6 m², đất ở tại đô thị, thời hạn sử dụng lâu dài</td></tr>
+<tr><td>Hình thức sử dụng đất</td><td>Sử dụng chung của các chủ sở hữu căn hộ chung cư</td></tr>
+<tr><td>Địa chỉ ghi trên sổ</td><td>Khu đất HH3 thuộc dự án Khu đất sử dụng hỗn hợp phía Đông đường Trần Hưng Đạo, phường An Hải, Đà Nẵng</td></tr>
+<tr><td>Tài sản</td><td>Căn hộ chung cư, ghi rõ số căn, tầng, tòa và diện tích sử dụng (căn Hiệp xem rộng 92,5 m²)</td></tr>
+<tr><td>Thời hạn sở hữu căn hộ</td><td>Để trống (-/-), không ghi thời hạn</td></tr>
+</table>
+<p>Điểm đáng chú ý nhất: đất dưới tòa nhà là <strong>đất ở tại đô thị, sử dụng lâu dài</strong>, và mục thời hạn sở hữu căn hộ không ghi thời hạn. Điều này khớp với thông tin dự án Hiệp đã ghi trên trang <a href="/du-an/sun-ponte-residence/">Sun Ponte Residence</a>: căn hộ sở hữu lâu dài.</p>
+<!--hh-img:img/sun-ponte/sun-ponte-nhin-tu-song-han.jpg|Sổ hồng Sun Ponte Residence đã được cấp cho căn hộ tại dự án bên sông Hàn (phối cảnh chủ đầu tư)-->
+
+<h2>Nhận sổ hồng Sun Ponte Residence: chủ căn nên làm gì?</h2>
+<p>Không phải căn nào cũng nhận sổ hồng Sun Ponte Residence cùng lúc. Mỗi căn nhận theo thông báo riêng của chủ đầu tư, sau khi khách hoàn thành nghĩa vụ tài chính theo hợp đồng. Hiệp gợi ý anh chị làm theo thứ tự:</p>
+<ol>
+<li>Kiểm tra email, tin nhắn hoặc thư của chủ đầu tư xem căn mình đã có thông báo nhận Giấy chứng nhận chưa.</li>
+<li>Đối chiếu hợp đồng mua bán: đợt thanh toán cuối và các khoản phí làm sổ đã nộp đủ chưa.</li>
+<li>Chuẩn bị bản gốc giấy tờ tùy thân của người đứng tên hợp đồng; nếu đứng tên hai vợ chồng thì chuẩn bị giấy tờ của cả hai.</li>
+<li>Khi nhận sổ hồng Sun Ponte Residence, kiểm tra kỹ tên, số căn, tầng, diện tích sử dụng và sơ đồ căn hộ trên sổ trước khi ký nhận.</li>
+<li>Quét mã QR trên sổ để đối chiếu thông tin chi tiết; thủ tục đăng ký đất đai của thành phố công khai tại <a href="https://danang.gov.vn" target="_blank" rel="noopener">Cổng thông tin điện tử TP Đà Nẵng</a>.</li>
+</ol>
+<p>Căn Hiệp xem ghi hình thức sở hữu "sở hữu chung của vợ và chồng". Nếu thực tế khác với mong muốn của anh chị, cần trao đổi với chủ đầu tư trước khi hồ sơ được nộp đi, vì sửa sau khi cấp sổ sẽ mất thêm thủ tục.</p>
+
+<h2>Có sổ hồng Sun Ponte Residence, bán lại và cho thuê thay đổi gì?</h2>
+<p>Căn đã có sổ hồng Sun Ponte Residence bán lại bằng hợp đồng công chứng và sang tên tại cơ quan đăng ký đất đai như nhà đất thông thường, không còn phải chuyển nhượng hợp đồng qua chủ đầu tư. Người mua cũng dễ vay ngân hàng hơn vì có tài sản thế chấp rõ ràng.</p>
+<p>Với người cho thuê, căn có sổ giúp hợp đồng thuê và khai báo lưu trú cho khách, kể cả khách nước ngoài, rõ ràng hơn. Giá thuê tham khảo theo loại căn xem tại <a href="/thue-can-ho-sun-ponte-residence/">giá thuê căn hộ Sun Ponte Residence</a>; giá chuyển nhượng và cho thuê theo thời điểm xem thêm bài <a href="/sun-ponte-residence-gia-chuyen-nhuong-cho-thue/">Sun Ponte Residence: giá chuyển nhượng, cho thuê</a>.</p>
+
+<h2>Mua lại căn Sun Ponte: hỏi gì về sổ hồng Sun Ponte Residence?</h2>
+<table>
+<tr><th>Tình trạng căn</th><th>Người mua nên làm</th></tr>
+<tr><td>Đã có sổ hồng Sun Ponte Residence</td><td>Xem bản gốc sổ, quét mã QR, kiểm tra tên chủ, diện tích, tình trạng thế chấp; ký hợp đồng công chứng, sang tên</td></tr>
+<tr><td>Chưa nhận sổ</td><td>Hỏi căn đã có thông báo nhận sổ chưa, ai nộp các khoản còn lại, ai đứng tên nhận sổ; ghi rõ vào hợp đồng</td></tr>
+</table>
+
+<h2>Sổ hồng Sun Ponte Residence và các dự án Sun Group bên sông Hàn</h2>
+<p>Trước Sun Ponte, chủ đầu tư cũng đã gửi thông báo nhận sổ cho khách hàng dự án bên cạnh, xem bài <a href="/so-hong-sun-symphony-residence/">sổ hồng Sun Symphony Residence</a>. Với khách đang tìm căn hộ ven sông Hàn đã có sổ, đây là nhóm dự án nên cân nhắc trước, vì pháp lý đã xong và mua bán nhanh hơn. Ai quan tâm dòng căn tầng cao có thể xem thêm <a href="/penthouse-sun-ponte-residence/">penthouse Sun Ponte Residence</a>.</p>
+<p>Anh chị đang có căn Sun Ponte cần hỏi về sổ hồng Sun Ponte Residence, hoặc muốn mua lại căn đã có sổ, nhắn <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để Hiệp hỗ trợ kiểm tra giấy tờ.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Sổ hồng Sun Ponte Residence cấp từ 10/12/2026',
+			'desc'      => 'Sổ hồng Sun Ponte Residence cấp từ 10/12/2026: đất ở lâu dài, căn hộ không ghi thời hạn sở hữu. Việc chủ căn cần làm, mua lại căn có sổ tại Đà Nẵng.',
+			'points'    => array(
+				'Văn phòng Đăng ký đất đai Đà Nẵng cấp sổ từ ngày 10/12/2026',
+				'Đất ở tại đô thị, sử dụng lâu dài; căn hộ không ghi thời hạn sở hữu',
+				'Căn có sổ bán lại bằng hợp đồng công chứng và sang tên',
+			),
+			'faq'       => array(
+				array( 'Sun Ponte Residence đã có sổ hồng chưa?', 'Đã có. Văn phòng Đăng ký đất đai thành phố Đà Nẵng đã cấp Giấy chứng nhận cho căn hộ tại dự án từ ngày 10/12/2026; mỗi căn nhận theo thông báo riêng của chủ đầu tư.' ),
+				array( 'Sổ hồng Sun Ponte là sở hữu lâu dài hay có thời hạn?', 'Đất ghi đất ở tại đô thị, thời hạn sử dụng lâu dài; mục thời hạn sở hữu căn hộ để trống, không ghi thời hạn.' ),
+				array( 'Mua lại căn Sun Ponte đã có sổ làm thủ tục gì?', 'Ký hợp đồng mua bán công chứng và sang tên tại cơ quan đăng ký đất đai, không cần chuyển nhượng hợp đồng qua chủ đầu tư.' ),
+			),
+		),
+		'sources'  => array( 'https://danang.gov.vn' ),
+	);
+
 	return $posts;
 }
 
