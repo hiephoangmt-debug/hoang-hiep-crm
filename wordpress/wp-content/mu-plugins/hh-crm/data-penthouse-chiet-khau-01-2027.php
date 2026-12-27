@@ -27,7 +27,7 @@ function hh_penthouse_ck_01_2027() {
 					'Chính sách tháng 01/2027: thanh toán sớm 95% được chiết khấu 8,5%, thanh toán sớm 70% được chiết khấu 2%, áp dụng đến hết 25/01/2027. Mức chiết khấu thay đổi theo tháng, chi tiết tại',
 			),
 			'meta'    => array(
-				'hh_p_policy' => array( 'Thanh toán đủ 70% là nhận nhà' => "Thanh toán đủ 70% là nhận nhà\nThanh toán sớm 95%: chiết khấu 8,5%; 70%: 2% (CSBH 01/2027, đến 25/01/2027)" ),
+				'hh_p_policy' => array( 'Thanh toán đủ 70% là nhận nhà' => "Thanh toán đủ 70% là nhận nhà\nThanh toán sớm 70%: chiết khấu 2%; thanh toán sớm 95%: chiết khấu 8,5% (CSBH 01/2027, đến 25/01/2027)" ),
 			),
 			// Web đang thiếu mục "Chính sách và thanh toán": chèn mục này trước phần so sánh nếu chưa có.
 			'insert'  => array(
@@ -140,4 +140,28 @@ add_action(
 		update_option( 'hh_penthouse_ck_01_2027_insert_v3', 1, false );
 	},
 	130
+);
+
+// Khối "Chính sách bán hàng" hiện số % cuối dòng: đổi thứ tự để số to là 8,5% (thanh toán sớm 95%).
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'hh_penthouse_ck_01_2027_sl_line' ) ) {
+			return;
+		}
+		$found = get_posts( array( 'post_type' => 'du-an', 'name' => 'penthouse-s-light-tower', 'post_status' => 'any', 'numberposts' => 1 ) );
+		if ( $found ) {
+			$id  = $found[0]->ID;
+			$cur = (string) get_post_meta( $id, 'hh_p_policy', true );
+			$new = str_replace( 'Thanh toán sớm 95%: chiết khấu 8,5%; 70%: 2% (CSBH 01/2027, đến 25/01/2027)', 'Thanh toán sớm 70%: chiết khấu 2%; thanh toán sớm 95%: chiết khấu 8,5% (CSBH 01/2027, đến 25/01/2027)', $cur );
+			if ( $new !== $cur ) {
+				update_post_meta( $id, 'hh_p_policy', $new );
+				if ( function_exists( 'hh_cache_purge_ids' ) ) {
+					hh_cache_purge_ids( array( $id ), 'chiết khấu penthouse S-Light 01/2027' );
+				}
+			}
+		}
+		update_option( 'hh_penthouse_ck_01_2027_sl_line', 1, false );
+	},
+	131
 );
