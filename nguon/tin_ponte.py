@@ -8,10 +8,13 @@ B=[
 (('The Ponte đã ra sổ: ngày 10/12/2026','The Ponte: certificates issued on 10/12/2026'),[
  ('Có những thứ rất nhẹ mà giữ được cả một gia đình ngồi yên. Tờ giấy chứng nhận căn hộ là một thứ như vậy. Mỏng, vài dòng chữ, một con dấu đỏ. Vậy mà nhiều người cất nó cùng chỗ với giấy khai sinh của con.','Some very light things can settle a whole family. The certificate for an apartment is one of them: thin, a few lines of text and a red seal. Many people keep it beside their children’s birth certificates.'),
  ('Tháng 12/2026, tại phân khu The Ponte thuộc Sun Ponte Residence bên cầu Rồng, đã có căn hộ được Văn phòng Đăng ký đất đai thành phố Đà Nẵng cấp giấy. Giấy ký ngày 10/12/2026.','In December 2026, at The Ponte in Sun Ponte Residence beside the Dragon Bridge, apartments began to hold certificates from the Da Nang Land Registration Office. The one we have seen was signed on 10/12/2026.'),
+ dict(hinh='the-ponte-hai-thap.jpg',n=('Hai tòa The Ponte nối nhau trên cao, tháng 7/2025, ảnh đã chỉnh màu','The two linked Ponte towers in July 2025, colour-edited')),
  [(('Tháng 3/2026','March 2026'),('Căn hộ The Ponte bắt đầu bàn giao','Handover of The Ponte apartments begins')),
-  (('Ngày 10/12/2026','10/12/2026'),('Ngày ký trên giấy chứng nhận','The date signed on the certificate'))]]),
+  (('Ngày 10/12/2026','10/12/2026'),('Ngày ký trên giấy chứng nhận','The date signed on the certificate'))],
+ dict(hinh='the-ponte-ven-song.jpg',n=('The Ponte sau khi hoàn thiện bên ngoài','The Ponte with its exterior finished'))]),
 (('Trên giấy chứng nhận căn hộ The Ponte ghi gì?','What does the certificate say?'),[
- ('Chúng tôi không đăng thông tin của chủ căn. Phần chung của tòa nhà thì đáng đọc chậm, vì đây là những dòng người mua nào cũng nên tìm.','We do not publish the owner’s details. The part shared by the whole building is worth reading slowly, because every buyer should look for these lines.'),
+ ('Chúng tôi đã che hết thông tin của chủ căn trên ảnh. Phần chung của tòa nhà thì đáng đọc chậm, vì đây là những dòng người mua nào cũng nên tìm.','We have covered all of the owner’s details in the photo. The part shared by the whole building is worth reading slowly, because every buyer should look for these lines.'),
+ dict(hinh='the-ponte-giay-chung-nhan.jpg',n=('Giấy chứng nhận một căn hộ The Ponte, đã che thông tin riêng','A certificate for an apartment at The Ponte, private details covered')),
  [(('Loại đất','Land type'),('Đất ở tại đô thị','Urban residential land')),
   (('Thời hạn sử dụng đất','Land-use term'),('Sử dụng lâu dài','Long term')),
   (('Hình thức sử dụng đất','Form of land use'),('Sử dụng chung của các chủ sở hữu căn hộ chung cư','Shared by the owners of the apartments')),
@@ -37,7 +40,7 @@ B=[
 (('Vì sao không nên đăng ảnh sổ hồng lên mạng?','Why not post a photo of your certificate online?'),[
  ('Vui thì muốn khoe, điều đó dễ hiểu. Nhưng mẫu giấy hiện nay có mã QR dẫn tới thông tin chi tiết. Che tên mà để hở mã thì vẫn chưa kín. Nếu muốn chia sẻ, bạn hãy che tên, số căn, số vào sổ, số phát hành và cả mã QR.','Wanting to share good news is natural. But the current form carries a QR code leading to detailed information. Covering the name while leaving the code visible is not enough. Before sharing, cover the name, unit number, register number, serial number and the QR code.')]),
 ]
-X=dict(s=S,ng='27/12/2026',dg='2026-12-27',dgv='27/12/2026',a='da-nang-lon',alt=_t(('Thành phố Đà Nẵng nhìn từ trên cao','Da Nang seen from above')),da='',
+X=dict(s=S,ng='27/12/2026',dg='2026-12-27',dgv='27/12/2026',a='the-ponte-hoan-thien',alt=_t(('Hai tòa tháp The Ponte bên sông Hàn và cầu Rồng, Đà Nẵng','The Ponte towers by the Hàn River and Dragon Bridge, Da Nang')),da='',
  t=_t(('The Ponte đã ra sổ: tờ giấy mỏng khiến cả nhà ngủ ngon','The Ponte has its certificates: the thin paper that lets a family sleep')),
  st=_t(('The Ponte Đà Nẵng đã ra sổ hồng, tháng 12/2026','The Ponte Da Nang: title certificates issued, December 2026')),
  m=_t(('Căn hộ The Ponte, Sun Ponte Residence đã có giấy chứng nhận ký ngày 10/12/2026: đất ở đô thị, thời hạn lâu dài. Người mua nhà nên đọc sổ hồng thế nào?','An apartment at The Ponte, Sun Ponte Residence has a certificate signed on 10/12/2026: urban residential land, long term. How should buyers read it?')),
@@ -47,5 +50,5 @@ X=dict(s=S,ng='27/12/2026',dg='2026-12-27',dgv='27/12/2026',a='da-nang-lon',alt=
  (('The Ponte Đà Nẵng đã có sổ hồng chưa?','Does The Ponte Da Nang have title certificates?'),('Đã có căn hộ được cấp giấy chứng nhận, ký ngày 10/12/2026. Thời điểm nhận của từng căn có thể khác nhau, bạn nên hỏi chủ đầu tư về căn của mình.','Yes, an apartment has a certificate signed on 10/12/2026. Timing may differ by apartment, so ask the developer about yours.')),
  (('Căn hộ The Ponte sở hữu bao lâu?','How long is ownership at The Ponte?'),('Giấy chứng nhận ghi đất ở tại đô thị, thời hạn sử dụng lâu dài. Người nước ngoài áp dụng theo quy định riêng.','The certificate states urban residential land with a long-term use period. Separate rules apply to foreign buyers.')),
  (('Chủ đầu tư phải làm sổ trong bao lâu?','How soon must the developer apply?'),('Phải nộp hồ sơ trong 50 ngày kể từ ngày bàn giao, trừ khi người mua tự làm thủ tục.','They must file within 50 days of handover, unless the buyer files in person.'))]],
- n='Giấy chứng nhận do Văn phòng Đăng ký đất đai thành phố Đà Nẵng cấp ngày 10/12/2026, Báo Đại biểu Nhân dân (28/5/2026), LuatVietnam.')
-EN[f"Nguồn: {X['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."]='Sources: certificate issued by the Da Nang Land Registration Office on 10/12/2026, Báo Đại biểu Nhân dân (28/5/2026) and LuatVietnam. For reference at the date of posting and subject to change.'
+ n='Giấy chứng nhận do Văn phòng Đăng ký đất đai thành phố Đà Nẵng cấp ngày 10/12/2026, Báo Đại biểu Nhân dân (28/5/2026), LuatVietnam. Ảnh công trường tháng 7/2025: TATI Collection, đã chỉnh màu.')
+EN[f"Nguồn: {X['n']} Thông tin mang tính tham khảo tại ngày đăng, có thể thay đổi."]='Sources: certificate issued by the Da Nang Land Registration Office on 10/12/2026, Báo Đại biểu Nhân dân (28/5/2026) and LuatVietnam. Construction photo, July 2025: TATI Collection, colour-edited. For reference at the date of posting and subject to change.'

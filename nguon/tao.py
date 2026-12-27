@@ -97,6 +97,7 @@ def dv_khoi(d):
     if 'dong' in d: return '<figure class="dongb"><ol>'+''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in d['dong'])+'</ol>'+n+'</figure>'
     if 'h3' in d: return f'<h3>{d["h3"]}</h3>'
     if 'trich' in d: return f'<blockquote class="tri"><p>{d["trich"]}</p></blockquote>'
+    if 'luoi' in d: return '<div class="luoi">'+''.join(f'<figure class="hinhb"><img src="../../img/{h}" alt="{E(c)}" loading="lazy"><figcaption>{c}</figcaption></figure>' for h,c in d['luoi'])+'</div>'
     if 'hinh' in d: return f'<figure class="hinhb{" v" if d.get("v") else ""}"><img src="../../img/{d["hinh"]}" alt="{E(d["n"])}" loading="lazy">{n}</figure>'
     if 'map' in d: return f'<figure class="mapb"><div class="mapt" data-l="{d.get("l",0)}" data-d="{E(json.dumps(d["map"],ensure_ascii=False))}"><ul>'+''.join(f'<li>{x[0]}</li>' for x in d['map'])+'</ul></div>'+n+'</figure>'
 def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
