@@ -339,7 +339,7 @@ HTML
 		'keywords_extra' => array( 'đất Nam Việt Á', 'khu đô thị Nam Việt Á', 'biệt thự Nam Việt Á', 'Nam cầu Tuyên Sơn' ),
 		'project'  => 'khu-do-thi-nam-viet-a',
 		'schedule' => '2026-10-27 11:00',
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100.
+		'rev'      => 3, // 27/12: link sang giá đất cụ thể 12/2026. 15/11: chuẩn SEO 100/100.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Nam Việt Á', 'Đất nền Đà Nẵng', 'Ngũ Hành Sơn' ),
 		'image'    => 'plugin:img/tin-tuc/gia-dat-nam-viet-a-10-2026.jpg',
@@ -368,6 +368,7 @@ HTML
 <p>Chênh lệch này đến từ ba yếu tố chính: <strong>mặt tiền và lộ giới</strong> (đường 7,5 m khác đường 10,5 – 11,5 m), <strong>tầm nhìn</strong> (công viên, mặt sông dọc Chương Dương) và <strong>công năng</strong> (lô biệt thự được xây mật độ thấp, phù hợp ở hoặc làm villa cho thuê; lô ống phù hợp nhà phố kinh doanh nhỏ).</p>
 <h2>Giá đất Nam Việt Á 2026 so với bảng giá nhà nước</h2>
 <p>Giá chào bán trên thị trường khác với bảng giá đất do HĐND thành phố ban hành (xem <a href="https://luatvietnam.vn/dat-dai/nghi-quyet-28-2026-nq-hdnd-da-nang-quy-dinh-gia-dat-va-bang-gia-cac-loai-dat-437159-d2.html">Nghị quyết 28/2026/NQ-HĐND trên LuatVietnam</a>). Bảng giá nhà nước dùng để tính thuế, lệ phí trước bạ, tiền sử dụng đất và bồi thường, nên thường thấp hơn giá giao dịch. Khi đàm phán, anh chị nên dùng giá các lô cùng tuyến đã giao dịch gần nhất làm mốc, còn bảng giá nhà nước chỉ để ước tính chi phí thuế phí.</p>
+<p>Ngoài bảng giá đất, thành phố còn quyết định giá đất cụ thể cho từng khu đất khi tính tiền sử dụng đất của dự án, xem ví dụ mới nhất ở bài <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng tháng 12/2026</a>.</p>
 <h2>Đọc giá cho đúng</h2>
 <ul>
 <li>Đây là <strong>giá chào bán</strong>, giá chốt thường thấp hơn sau thương lượng; mặt bằng tin rao trên các sàn cùng thời điểm khoảng 93 – 138 triệu/m².</li>

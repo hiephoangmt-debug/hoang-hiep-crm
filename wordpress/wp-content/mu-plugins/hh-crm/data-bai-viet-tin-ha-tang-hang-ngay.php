@@ -1431,7 +1431,7 @@ HTML
 	/* ---------------- 21/11 – QĐ 5316/QĐ-UBND ngày 20/11/2026 phê duyệt giá đất cụ thể dự án Alphanam Luxury, phường An Hải (danang.gov.vn 21/11, anh Hiệp gửi) ---------------- */
 	$posts[] = array(
 		'slug'           => 'gia-dat-cu-the-alphanam-luxury-an-hai',
-		'rev'            => 2, // 22/11: giọng văn thương hiệu Hiệp.
+		'rev'            => 3, // 27/12: link sang giá đất cụ thể 12/2026. 22/11: giọng văn thương hiệu Hiệp.
 		'title'          => 'Giá đất cụ thể Alphanam Luxury: Đà Nẵng duyệt 96,7 triệu đồng/m² để thu nghĩa vụ tài chính do điều chỉnh quy hoạch',
 		'excerpt'        => 'Quyết định 5316/QĐ-UBND ngày 20/11/2026 phê duyệt giá đất cụ thể tại dự án Alphanam Luxury, phường An Hải, tại thời điểm 29/10/2018: 96.734.786 đồng/m² sau điều chỉnh quy hoạch, làm cơ sở thu nghĩa vụ tài chính phát sinh (nếu có).',
 		'keyword'        => 'giá đất cụ thể Alphanam Luxury',
@@ -1460,6 +1460,7 @@ HTML
 <h2>Giá đất cụ thể dùng để làm gì?</h2>
 <p>Giá đất cụ thể là mức giá do UBND thành phố quyết định cho từng trường hợp, dùng để tính các khoản nghĩa vụ tài chính về đất như tiền sử dụng đất, tiền thuê đất. Ở trường hợp này, việc điều chỉnh quy hoạch chi tiết làm thay đổi cơ cấu sử dụng đất (từ các lô biệt thự và đất thương mại dịch vụ sang đất ở xây căn hộ, đất thương mại dịch vụ xây khách sạn), nên phát sinh phần chênh lệch nghĩa vụ tài chính mà doanh nghiệp có thể phải nộp thêm.</p>
 <p>Theo quyết định, Văn phòng Đăng ký đất đai thành phố chuyển hồ sơ sang Thuế thành phố Đà Nẵng; cơ quan thuế căn cứ giá đất cụ thể Alphanam Luxury để thông báo nghĩa vụ tài chính cho doanh nghiệp. Thông tin công bố chưa nêu tổng số tiền phải nộp.</p>
+<p>Tháng 12/2026, thành phố tiếp tục ban hành giá đất cụ thể cho ba khu đất ở Hòa Cường, Như Nguyệt và Nam Ô, xem bài <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng tháng 12/2026</a>.</p>
 <h2>Điều kiện để quyết định có hiệu lực</h2>
 <p>Đáng chú ý, Quyết định 5316/QĐ-UBND chỉ có hiệu lực áp dụng khi được Cơ quan Kiểm toán Nhà nước xem xét, thống nhất bằng văn bản. Như vậy, giá đất cụ thể Alphanam Luxury chưa phải con số cuối cùng cho tới khi Kiểm toán Nhà nước có ý kiến.</p>
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
@@ -3310,7 +3311,7 @@ HTML
 		'keyword'        => 'giá đất cụ thể Đà Nẵng',
 		'keywords_extra' => array( 'Quyết định 5986/QĐ-UBND', 'Quyết định 5987/QĐ-UBND', 'Quyết định 5988/QĐ-UBND', 'giá đất Hòa Cường', 'giá đất Như Nguyệt', 'khu du lịch sinh thái Nam Ô' ),
 		'project'        => 'da-nang-downtown',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2026-12-27 19:30', // anh Hiệp duyệt "đăng" 27/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Giá đất', 'Pháp lý dự án' ),
 		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
