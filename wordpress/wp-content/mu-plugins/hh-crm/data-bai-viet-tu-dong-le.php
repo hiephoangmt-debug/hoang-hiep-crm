@@ -6575,6 +6575,544 @@ HTML
 		),
 		'sources'  => array( $dantri ),
 	);
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: fpt-city-da-nang (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Sống ở FPT City Đà Nẵng: trường học, tiện ích, kết nối, ai hợp (số liệu: data-du-an.php, data-du-an-chi-tiet.php, bài FPT Plaza đã đăng; VnExpress 23/4/2026). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'song-o-fpt-city-da-nang-hop-ai',
+		'title'    => 'Sống ở FPT City Đà Nẵng: trường học, tiện ích, kết nối và ai hợp an cư trong khu đô thị 181 ha',
+		'excerpt'  => 'Sống ở FPT City Đà Nẵng ra sao: khu đô thị hơn 181 ha bên sông Cổ Cò, hơn 100 ha cây xanh, mặt nước, trường FPT từ mầm non đến đại học, cách biển khoảng 800 m. Chọn căn hộ hay đất nền, ai hợp ở đây.',
+		'keyword'  => 'sống ở FPT City Đà Nẵng',
+		'keywords_extra' => array( 'khu đô thị FPT City', 'trường FPT Đà Nẵng', 'căn hộ FPT Plaza', 'an cư Ngũ Hành Sơn' ),
+		'project'  => 'fpt-city-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 28/12/2026 11:30
+		'category' => 'Vị trí – tiện ích',
+		'tags'     => array( 'FPT City', 'Ngũ Hành Sơn', 'Tiện ích', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/fpt-city/fpt-city-quy-hoach-phan-khu-chuc-nang.jpg',
+		'image_alt' => 'Sống ở FPT City Đà Nẵng: quy hoạch phân khu chức năng với khu trung tâm, trường học, campus và biệt thự ven sông Cổ Cò (tài liệu chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p>Sống ở FPT City Đà Nẵng là câu hỏi Hiệp hay nhận từ các gia đình trẻ, giảng viên và kỹ sư đang tìm chỗ an cư phía Nam thành phố. Khu đô thị rộng khoảng 181,6 ha trên đường Võ Chí Công, Ngũ Hành Sơn, có hơn 3 km mặt sông Cổ Cò và hơn 100 ha dành cho công viên, cây xanh, mặt nước.</p>
+<p>Bài này không bàn giá từng tòa mà trả lời chuyện ở thật: trường học, tiện ích, đi lại, loại sản phẩm nào đang có, và ai hợp sống ở FPT City Đà Nẵng. Số liệu lấy từ tài liệu chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng và báo chí đã công bố.</p>
+<!--hh-featured-->
+<h2>Sống ở FPT City Đà Nẵng: bức tranh tổng quan</h2>
+<p>FPT City nằm ở phường Hòa Hải (cũ), quận Ngũ Hành Sơn, giáp ranh Quảng Nam (cũ), kết nối các trục Lê Văn Hiến, Trần Đại Nghĩa, Nam Kỳ Khởi Nghĩa và Võ Chí Công. Chủ đầu tư định hướng đây là khu đô thị xanh thông minh, kết hợp nơi ở, nơi học và nơi làm việc trong cùng một khu.</p>
+<table>
+<tr><th>Hạng mục</th><th>Thông tin (theo chủ đầu tư)</th></tr>
+<tr><td>Quy mô</td><td>Khoảng 181,6 ha</td></tr>
+<tr><td>Cây xanh, mặt nước</td><td>Hơn 100 ha công viên, kênh đào, hồ nhân tạo</td></tr>
+<tr><td>Mặt sông</td><td>Hơn 3 km ven sông Cổ Cò</td></tr>
+<tr><td>Loại sản phẩm</td><td>Đất nền, shophouse, căn hộ, biệt thự</td></tr>
+<tr><td>Giáo dục</td><td>Hệ thống trường FPT từ mầm non đến đại học</td></tr>
+</table>
+<p>Điểm khác của sống ở FPT City Đà Nẵng so với nhiều khu đô thị khác là mật độ cây xanh lớn và cộng đồng gắn với giáo dục, công nghệ. Phần lớn cư dân là người làm việc ở FPT, giảng viên, chuyên gia và gia đình có con đi học trong khu.</p>
+<!--hh-img:img/fpt-city/fpt-city-quy-hoach-phan-khu-chuc-nang.jpg|Sống ở FPT City Đà Nẵng: các phân khu trung tâm, trường học, campus, khu thể thao, làng ở và biệt thự ven sông (tài liệu chủ đầu tư)-->
+
+<h2>Trường học từ mầm non đến đại học trong khu</h2>
+<p>Với gia đình có con nhỏ, lợi thế lớn nhất khi sống ở FPT City Đà Nẵng là trường học nằm ngay trong khu đô thị. Hệ thống trường FPT có đủ cấp từ mầm non, tiểu học, THCS, THPT đến Đại học FPT, nên con có thể học liên tục mà không phải đưa đón vào trung tâm.</p>
+<p>Theo <a href="https://vnexpress.net/fpt-mo-rong-quy-mo-dao-tao-tai-da-nang-len-7-000-hoc-sinh-5066277.html" target="_blank" rel="noopener">VnExpress</a>, ngày 23/4/2026 FPT khánh thành tòa Zeta, cơ sở thứ 3 của trường liên cấp FPT tại Đà Nẵng, đặt trong Khu đô thị công nghệ FPT City. Tòa nhà có tổng diện tích sàn hơn 8.472 m² với 106 phòng học và phòng chức năng, nâng quy mô đào tạo của FPT tại Đà Nẵng lên 7.000 học sinh.</p>
+<p>Ngoài trường, khu đô thị còn có FPT Complex, nơi làm việc của nhiều kỹ sư công nghệ. Người đi làm ở đây có thể đi bộ hoặc đi xe vài phút từ nhà tới văn phòng, một điểm cộng rõ khi sống ở FPT City Đà Nẵng.</p>
+
+<h2>Tiện ích sống hằng ngày trong FPT City</h2>
+<p>Không gian xanh là thứ cư dân dùng nhiều nhất: công viên, quảng trường trung tâm, kênh đào, hồ nhân tạo và đường dạo ven sông Cổ Cò. Buổi chiều, trẻ con chơi ở quảng trường, người lớn đi bộ hoặc chạy bộ ven sông mà không phải ra khỏi khu.</p>
+<p>Các tòa căn hộ FPT Plaza có hồ bơi, phòng gym và thương mại khối đế với siêu thị, nhà hàng, cà phê. Dự án mới như FPT Plaza 4 còn có công viên nội khu, hồ bơi tầng thượng và trường mầm non riêng; chi tiết xem bài <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a>.</p>
+<!--hh-img:img/fpt-city/fpt-city-anh-thuc-te-can-ho-phong-khach.jpg|Phòng khách và bàn ăn một căn hộ đã hoàn thiện nội thất – không gian thường gặp khi sống ở FPT City Đà Nẵng (ảnh thực tế)-->
+<p>Bên ngoài khu đô thị là sân golf The Dunes, Montgomerie Links, các resort ven biển, trường quốc tế và bệnh viện đa khoa. Nhờ vậy, sống ở FPT City Đà Nẵng vẫn có đủ dịch vụ dù cách xa lõi trung tâm Hải Châu.</p>
+
+<h2>Kết nối: biển, sân bay, trung tâm và Hội An</h2>
+<p>Theo sơ đồ chủ đầu tư, từ FPT City ra biển Non Nước khoảng 800 m (khoảng 3 phút), tới sân bay quốc tế Đà Nẵng khoảng 10 phút và tới phố cổ Hội An khoảng 20 phút. Khu đô thị nằm trên trục Đà Nẵng – Hội An, nên đi về hai đầu đều thuận.</p>
+<table>
+<tr><th>Điểm đến</th><th>Thời gian tham khảo</th></tr>
+<tr><td>Biển Non Nước</td><td>Khoảng 3 phút (800 m)</td></tr>
+<tr><td>Sân bay quốc tế Đà Nẵng</td><td>Khoảng 10 phút</td></tr>
+<tr><td>Phố cổ Hội An</td><td>Khoảng 20 phút</td></tr>
+</table>
+<p>Điểm cần cân nhắc: người làm việc ở Hải Châu hay Sơn Trà sẽ đi xa hơn so với ở trung tâm, nhất là giờ cao điểm. Ai sống ở FPT City Đà Nẵng nhưng làm việc trong khu hoặc ở phía Nam thì gần như không gặp vấn đề này.</p>
+
+<h2>Chọn loại sản phẩm nào khi sống ở FPT City Đà Nẵng?</h2>
+<p>Khu đô thị có cả căn hộ, đất nền, shophouse và biệt thự, nên mỗi nhóm khách có lựa chọn khác nhau.</p>
+<ul>
+<li><strong>Căn hộ FPT Plaza:</strong> <a href="/du-an/fpt-plaza-1/">FPT Plaza 1</a> (15 tầng, 586 căn, bàn giao 3/2022), FPT Plaza 2 (25 tầng, 700 căn, bàn giao 6/2023) và <a href="/du-an/fpt-plaza-3/">FPT Plaza 3</a> (837 căn, bàn giao từ 17/4/2026) đã có người ở. <a href="/du-an/fpt-plaza-4/">FPT Plaza 4</a> (1.395 căn) đang thi công, còn <a href="/du-an/fpt-plaza-5/">FPT Plaza 5</a> sắp mở bán.</li>
+<li><strong>Đất nền, nhà phố:</strong> hợp gia đình muốn tự xây nhà theo ý, có sân, có chỗ để ô tô.</li>
+<li><strong>Shophouse:</strong> vừa ở vừa kinh doanh, phục vụ cư dân, học sinh, sinh viên trong khu.</li>
+<li><strong>Biệt thự:</strong> các phân khu ven sông, ven hồ cho người cần không gian rộng và yên tĩnh.</li>
+</ul>
+<!--hh-img:img/fpt-city/fpt-city-anh-thuc-te-can-ho-bep.jpg|Khu bếp căn hộ hoàn thiện – lựa chọn căn hộ khi sống ở FPT City Đà Nẵng (ảnh thực tế)-->
+<p>Căn hộ là cách vào khu với vốn thấp nhất: giá mở bán FPT Plaza 4 giai đoạn đầu chỉ từ khoảng 2,1 tỷ đồng cho căn 1PN (tham khảo, theo đợt bán 12/2025). Nếu muốn ở thử trước khi mua, anh chị có thể thuê; giá thuê 1PN từ khoảng 6,5 triệu/tháng, xem bài <a href="/thue-can-ho-fpt-plaza-da-nang/">thuê căn hộ FPT Plaza Đà Nẵng</a>.</p>
+
+<h2>Ai hợp sống ở FPT City Đà Nẵng?</h2>
+<p>Hiệp chia khách quan tâm thành bốn nhóm, mỗi nhóm có lý do riêng để chọn khu này:</p>
+<ul>
+<li><strong>Gia đình có con đi học:</strong> trường FPT từ mầm non đến THPT ngay trong khu, công viên rộng cho trẻ chơi.</li>
+<li><strong>Người làm việc ở FPT, giảng viên, kỹ sư:</strong> nhà gần nơi làm, ít phải đi xa.</li>
+<li><strong>Người lớn tuổi, người thích yên tĩnh:</strong> hơn 100 ha cây xanh, mặt nước, gần biển, ít ồn hơn trung tâm.</li>
+<li><strong>Người mua cho thuê:</strong> nhu cầu thuê từ giảng viên, chuyên gia và gia đình học sinh khá ổn định.</li>
+</ul>
+<p>Ngược lại, ai cần đi lại hằng ngày vào trung tâm Hải Châu, hoặc thích nhịp sống sôi động ven sông Hàn, có thể thấy sống ở FPT City Đà Nẵng hơi xa và yên. Khi đó nên so sánh thêm các khu khác trong bài <a href="/bat-dong-san-ngu-hanh-son-2026/">bất động sản Ngũ Hành Sơn 2026</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khách có con chuẩn bị vào lớp 1 thường hỏi Hiệp: ở FPT City thì con học trường nào, đi bao xa. Với tòa Zeta mới khánh thành cùng hệ thống trường liên cấp trong khu, câu trả lời khá gọn: con đi bộ hoặc đi xe vài phút là tới lớp. Đây là lý do lớn nhất khiến nhiều gia đình chọn sống ở FPT City Đà Nẵng thay vì khu trung tâm.</p>
+<p>Lưu ý: tiến độ, giá và pháp lý của từng tòa khác nhau. Các tòa đã bàn giao hợp người cần ở ngay; tòa đang thi công hợp người có thời gian chờ. Anh chị nên xem bản đồ phân khu để biết căn hay lô mình chọn gần trường, công viên hay trục đường lớn. Tổng quan khu đô thị có tại trang <a href="/du-an/fpt-city-da-nang/">FPT City Đà Nẵng</a>.</p>
+<p class="src">Nguồn: tài liệu chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng (quy hoạch, sơ đồ vị trí); <a href="https://vnexpress.net/fpt-mo-rong-quy-mo-dao-tao-tai-da-nang-len-7-000-hoc-sinh-5066277.html" target="_blank" rel="noopener">VnExpress</a> (23/4/2026). Giá là số tham khảo, có thể thay đổi.</p>
+<p>Anh chị đang cân nhắc sống ở FPT City Đà Nẵng và muốn xem căn hộ, lô đất gần trường, gần công viên, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận mặt bằng và danh sách căn đang có.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Sống ở FPT City Đà Nẵng: 181 ha xanh, trường FPT, ai hợp?',
+			'desc'      => 'Sống ở FPT City Đà Nẵng, Ngũ Hành Sơn: hơn 100 ha cây xanh, trường FPT từ mầm non tới đại học, biển 800 m. Xem tiện ích, kết nối và ai hợp an cư.',
+			'points'    => array(
+				'Sống ở FPT City Đà Nẵng: khu đô thị khoảng 181,6 ha, hơn 100 ha cây xanh, mặt nước, hơn 3 km ven sông Cổ Cò',
+				'Trường FPT từ mầm non đến đại học trong khu; tòa Zeta khánh thành 23/4/2026 nâng quy mô lên 7.000 học sinh',
+				'Biển Non Nước khoảng 800 m, sân bay khoảng 10 phút, Hội An khoảng 20 phút (theo chủ đầu tư)',
+			),
+			'faq'       => array(
+				array( 'Sống ở FPT City Đà Nẵng có tiện cho con đi học không?', 'Có. Trong khu có hệ thống trường FPT từ mầm non, tiểu học, THCS, THPT đến Đại học FPT; tòa Zeta khánh thành tháng 4/2026 có 106 phòng học và phòng chức năng.' ),
+				array( 'Từ FPT City ra biển và sân bay mất bao lâu?', 'Theo chủ đầu tư, ra biển Non Nước khoảng 800 m (khoảng 3 phút), tới sân bay quốc tế Đà Nẵng khoảng 10 phút, tới phố cổ Hội An khoảng 20 phút.' ),
+				array( 'Muốn sống ở FPT City Đà Nẵng nên chọn căn hộ hay đất nền?', 'Căn hộ FPT Plaza hợp vốn thấp, cần ở ngay hoặc cho thuê; đất nền, biệt thự hợp gia đình muốn tự xây nhà, có sân và chỗ để ô tô.' ),
+			),
+		),
+		'sources'  => array(
+			'https://vnexpress.net/fpt-mo-rong-quy-mo-dao-tao-tai-da-nang-len-7-000-hoc-sinh-5066277.html',
+			'https://fptcity.vn/vi-tri/',
+		),
+	);
+
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: grand-marina-da-nang (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Chọn căn hộ Grand Marina Đà Nẵng: 7 layout 1PN – 3PN, view vịnh hay sông Cu Đê. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'chon-can-ho-grand-marina-da-nang',
+		'title'    => 'Chọn căn hộ Grand Marina Đà Nẵng: 1PN, 2PN hay 3PN, view vịnh Đà Nẵng hay sông Cu Đê trên trục Nguyễn Tất Thành',
+		'excerpt'  => 'Chọn căn hộ Grand Marina Đà Nẵng thế nào: 7 mặt bằng căn 1PN 41,29 m², 2PN 64,93 – 79,9 m², 3PN 84,07 m² trong tòa 34 tầng trên đường Nguyễn Tất Thành. So sánh diện tích, hướng nhìn vịnh hay sông Cu Đê và nhu cầu ở, cho thuê.',
+		'keyword'  => 'chọn căn hộ Grand Marina Đà Nẵng',
+		'keywords_extra' => array( 'mặt bằng căn hộ Grand Marina', 'căn 2PN Grand Marina', 'căn hộ view vịnh Đà Nẵng', 'căn hộ Nguyễn Tất Thành' ),
+		'project'  => 'grand-marina-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 28/12/2026 17:30
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Liên Chiểu', 'Căn hộ ven biển', 'Mặt bằng căn hộ', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-toa-thap-va-vinh-da-nang.jpg',
+		'image_alt' => 'Chọn căn hộ Grand Marina Đà Nẵng: tòa tháp 34 tầng bên vịnh Đà Nẵng (phối cảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p>Chọn căn hộ Grand Marina Đà Nẵng nên bắt đầu từ hai câu hỏi: anh chị cần bao nhiêu phòng ngủ, và muốn mở cửa ra là thấy biển vịnh Đà Nẵng hay dòng sông Cu Đê. Tòa căn hộ 34 tầng nổi, 3 tầng hầm của Công ty Cổ phần BNC Land nằm trên đường ven biển Nguyễn Tất Thành, khu dân cư Hòa Hiệp 2 (nay thuộc phường Hải Vân, Liên Chiểu cũ), có 379 căn được Sở Xây dựng xác nhận đủ điều kiện bán.</p>
+<p>Bài này đặt 7 mặt bằng căn hộ điển hình cạnh nhau theo diện tích thông thủy, hướng nhìn và nhóm khách phù hợp, để việc chọn căn hộ Grand Marina Đà Nẵng nhanh và đúng nhu cầu hơn. Số liệu lấy từ hồ sơ dự án đã công bố; dự án chưa có bảng giá công khai nên bài không nêu giá.</p>
+<!--hh-featured-->
+<h2>7 mặt bằng khi chọn căn hộ Grand Marina Đà Nẵng</h2>
+<p>Để chọn căn hộ Grand Marina Đà Nẵng đúng hướng, cần hiểu cách bố trí tầng. Mỗi tầng căn hộ điển hình chia hai cánh, hành lang rộng khoảng 1,8 m. Căn phía trước nhìn ra biển Nguyễn Tất Thành, căn phía sau nhìn sông Cu Đê, hai đầu hồi hướng đèo Hải Vân – Nam Ô và phía thành phố.</p>
+<table>
+<tr><th>Loại căn</th><th>Diện tích thông thủy</th><th>Ghi chú trên mặt bằng</th><th>Hợp với</th></tr>
+<tr><td>1PN</td><td>41,29 m²</td><td>Căn gọn, một phòng ngủ</td><td>Người độc thân, cặp đôi, khách mua cho thuê</td></tr>
+<tr><td>2PN</td><td>64,93 m²</td><td>View sông Cu Đê</td><td>Gia đình trẻ, ưu tiên yên tĩnh</td></tr>
+<tr><td>2PN</td><td>69,48 m²</td><td>Hai phòng ngủ tiêu chuẩn</td><td>Gia đình 3 – 4 người</td></tr>
+<tr><td>2PN</td><td>73,1 m²</td><td>View biển</td><td>Gia đình muốn nhìn vịnh, khách thuê du lịch</td></tr>
+<tr><td>2PN</td><td>73,8 m²</td><td>View biển</td><td>Gia đình muốn nhìn vịnh, khách thuê du lịch</td></tr>
+<tr><td>2PN góc</td><td>79,9 m²</td><td>Căn góc, hai mặt thoáng</td><td>Người cần căn 2PN rộng nhất</td></tr>
+<tr><td>3PN</td><td>84,07 m²</td><td>Ba phòng ngủ</td><td>Gia đình nhiều thế hệ, có hai con</td></tr>
+</table>
+<p>Nhìn vào bảng, căn 2PN có nhiều lựa chọn nhất với 5 mặt bằng từ 64,93 đến 79,9 m², trong khi 1PN và 3PN mỗi loại chỉ có một mặt bằng điển hình. Vì vậy khi chọn căn hộ Grand Marina Đà Nẵng, nhóm 2PN là nơi anh chị có nhiều cách cân đối giữa diện tích và hướng nhìn hơn cả.</p>
+
+<h2>Căn 1PN 41,29 m²: vốn gọn, dễ cho thuê</h2>
+<p>Căn 1 phòng ngủ 41,29 m² là loại nhỏ nhất khi chọn căn hộ Grand Marina Đà Nẵng. Mặt bằng cho thấy phòng khách, bếp và phòng ngủ xếp liền nhau, đủ cho một hoặc hai người ở. Khu vực phía Bắc Đà Nẵng đang có cảng Liên Chiểu, Khu công nghệ cao và các vị trí Khu thương mại tự do, nên nhóm khách thuê là kỹ sư, chuyên gia, người đi làm dài hạn có thể quan tâm loại căn này.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-layout-can-1pn-41-29m2.jpg|Chọn căn hộ Grand Marina Đà Nẵng: mặt bằng căn 1 phòng ngủ 41,29 m² thông thủy-->
+<p>Nếu mua để cho thuê, chọn căn hộ Grand Marina Đà Nẵng loại 1PN giúp vốn ban đầu thấp hơn các loại khác. Anh chị nên so mặt bằng giá thuê khu vực trước khi quyết, tham khảo bài <a href="/gia-thue-can-ho-da-nang-moi-thang/">giá thuê căn hộ Đà Nẵng mỗi tháng</a>.</p>
+
+<h2>Căn 2PN Grand Marina: chọn view biển hay view sông</h2>
+<p>Đây là nhóm Hiệp thấy khách hỏi nhiều nhất ở dự án, vì cùng hai phòng ngủ nhưng có tới 5 mặt bằng. Căn 73,1 m² và 73,8 m² nằm phía trước, nhìn ra biển vịnh Đà Nẵng; căn 64,93 m² nằm phía sau, nhìn sông Cu Đê; căn góc 79,9 m² rộng nhất nhóm.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-layout-can-2pn-73-1m2.jpg|Chọn căn hộ Grand Marina Đà Nẵng: mặt bằng căn 2 phòng ngủ 73,1 m² view biển-->
+<p>Căn view biển hợp với người muốn nhìn vịnh mỗi sáng và khách mua cho thuê du lịch. Căn view sông Cu Đê thường yên tĩnh hơn, ít gió biển trực diện, hợp gia đình có trẻ nhỏ hoặc người lớn tuổi. Khi chọn căn hộ Grand Marina Đà Nẵng loại 2PN, anh chị nên xem tận nơi hướng nắng chiều và tiếng ồn từ đường Nguyễn Tất Thành ở tầng mình nhắm.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-layout-can-2pn-64-93m2.jpg|Mặt bằng căn 2 phòng ngủ 64,93 m² nhìn sông Cu Đê, Grand Marina Đà Nẵng-->
+<p>Căn góc 79,9 m² có thêm mặt thoáng ở đầu hồi, là phương án đáng xem khi chọn căn hộ Grand Marina Đà Nẵng cho gia đình cần không gian. Theo hồ sơ thiết kế, hai đầu hồi tòa tháp hướng về đèo Hải Vân – Nam Ô và phía thành phố, nên căn góc có góc nhìn rộng hơn căn giữa.</p>
+
+<h2>Căn 3PN 84,07 m² cho gia đình đông người</h2>
+<p>Căn 3 phòng ngủ 84,07 m² là loại lớn nhất trong các mặt bằng điển hình. Nếu chọn căn hộ Grand Marina Đà Nẵng cho gia đình có ông bà ở cùng hoặc có hai con, đây là loại nên xem trước. Diện tích chỉ hơn căn 2PN góc khoảng 4 m² nhưng có thêm một phòng ngủ, nên phòng khách và bếp sẽ gọn hơn.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-layout-can-3pn-84-07m2.jpg|Chọn căn hộ Grand Marina Đà Nẵng: mặt bằng căn 3 phòng ngủ 84,07 m² thông thủy-->
+<p>Khi chọn căn hộ Grand Marina Đà Nẵng, gia đình ưu tiên phòng khách rộng có thể cân nhắc căn 2PN góc 79,9 m² thay cho 3PN. Gia đình cần đủ phòng riêng cho mỗi thành viên thì 3PN vẫn là lựa chọn hợp lý hơn.</p>
+
+<h2>Sống trên trục ven vịnh Nguyễn Tất Thành</h2>
+<p>Khác với dải biển Mỹ Khê, đoạn Nguyễn Tất Thành chạy dọc vịnh Đà Nẵng ở phía Bắc thành phố nhìn về hướng dãy Hải Vân. Chiều chiều, mặt trời lặn sau rặng núi đổ xuống biển, đây là điểm ngắm hoàng hôn quen thuộc của người Đà Nẵng. Theo cẩm nang <a href="https://danangstay.com.vn/vi/diem-ngam-hoang-hon-da-nang/" target="_blank" rel="noopener">điểm ngắm hoàng hôn Đà Nẵng</a>, vào tháng 11 – 12 mặt trời lặn khoảng 17 giờ 10 – 17 giờ 20; dọc đường có công viên ven biển, gần đó là các quán hải sản khu Xuân Thiều – Nam Ô.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-nhin-ra-bien-nguyen-tat-thanh.jpg|Grand Marina Đà Nẵng nhìn ra biển Nguyễn Tất Thành (phối cảnh chủ đầu tư)-->
+<p>Trong tòa nhà, tầng 1 có sảnh đón, mini mart, cơ sở giáo dục mầm non và sân vườn; tầng 5 có hồ bơi và khu tắm nắng; 3 tầng hầm để xe. Mọi loại căn dùng chung các tiện ích này, nên khi chọn căn hộ Grand Marina Đà Nẵng, tiện ích không phải yếu tố phân biệt giữa các loại căn.</p>
+<p>Về hạ tầng, theo <a href="https://tuoitre.vn/da-nang-nghien-cuu-mo-rong-tuyen-duong-bien-nguyen-tat-thanh-vo-nguyen-giap-20260313110801128.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>, thành phố giao Sở Xây dựng nghiên cứu tổng thể tuyến Nguyễn Tất Thành, xác định lại quy mô, vai trò kết nối, mặt cắt ngang và cảnh quan, gắn với dự án đô thị lấn biển quy mô khoảng 1.500 ha ở vịnh Đà Nẵng. Đây mới là bước nghiên cứu, anh chị nên theo dõi thêm trước khi tính vào kỳ vọng. Tác động của khu thương mại tự do lên căn hộ ven biển có ở bài <a href="/ftz-da-nang-tac-dong-can-ho-ven-bien-2026/">FTZ Đà Nẵng tác động căn hộ ven biển 2026</a>, còn cảng nước sâu gần dự án xem ở bài <a href="/cang-lien-chieu-45268-ty-tau-18000-teu/">cảng Liên Chiểu</a>.</p>
+<p class="src">Nguồn: Tuổi Trẻ – Đà Nẵng nghiên cứu mở rộng tuyến đường biển Nguyễn Tất Thành, Võ Nguyên Giáp (13/3/2026); dữ liệu mặt bằng, pháp lý: hồ sơ dự án Grand Marina Da Nang.</p>
+
+<h2>Pháp lý và lưu ý trước khi đặt chỗ</h2>
+<p>Pháp lý không phải yếu tố phân biệt khi chọn căn hộ Grand Marina Đà Nẵng vì giống nhau cho mọi loại căn: Sở Xây dựng xác nhận 379 căn đủ điều kiện bán nhà ở hình thành trong tương lai (Công văn 17683/SXD-QLN); quy hoạch tổng mặt bằng duyệt theo Quyết định 151/QĐ-UBND ngày 15/01/2025; ngày 08/7/2026 thành phố ban hành Quyết định 3023/QĐ-UBND phê duyệt giá đất cụ thể. Căn hộ là chung cư thương mại sở hữu lâu dài. Dự án nhận đặt chỗ từ 26/10/2026.</p>
+<p>Trước khi chọn căn hộ Grand Marina Đà Nẵng, anh chị nên xin mặt bằng tầng cụ thể, vì các tầng điển hình chia thành hai nhóm bố trí khác nhau (tầng 7, 9, 11… và tầng 8, 10, 12…); tầng 12B là tầng lánh nạn, không bố trí căn hộ.</p>
+
+<h2>Nhận định của Hoàng Hiệp khi chọn căn</h2>
+<p>Khi khách nhờ Hiệp so hai căn 2PN 73,1 m² view biển và 64,93 m² view sông, Hiệp thường hỏi lại: anh chị ở hằng ngày hay chủ yếu cho thuê? Chọn căn hộ Grand Marina Đà Nẵng để ở lâu dài, cần yên tĩnh thì phía sông Cu Đê đáng cân nhắc; cho thuê khách du lịch thì căn nhìn vịnh dễ giới thiệu hơn.</p>
+<p>Các dự án khác trong khu vực xem tại trang <a href="/khu-vuc/lien-chieu/">dự án Liên Chiểu</a>. Mặt bằng tầng, layout từng loại căn và thông tin pháp lý đầy đủ xem tại trang <a href="/du-an/grand-marina-da-nang/">Grand Marina Da Nang</a>. Anh chị cần hỗ trợ chọn căn hộ Grand Marina Đà Nẵng theo ngân sách, gọi hoặc nhắn Zalo <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận bảng giá từng căn và chính sách bán hàng mới nhất.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Chọn căn hộ Grand Marina Đà Nẵng: 7 layout 1PN – 3PN',
+			'desc'      => 'Chọn căn hộ Grand Marina Đà Nẵng trên biển Nguyễn Tất Thành, Liên Chiểu: so 7 layout 1PN – 3PN 41 – 84 m², view vịnh hay sông Cu Đê trước khi đặt chỗ.',
+			'points'    => array(
+				'Chọn căn hộ Grand Marina Đà Nẵng trong 7 mặt bằng điển hình: 1PN 41,29 m², 2PN 64,93 – 79,9 m², 3PN 84,07 m² thông thủy',
+				'Căn phía trước nhìn biển vịnh Đà Nẵng, căn phía sau nhìn sông Cu Đê, đầu hồi hướng Hải Vân – Nam Ô',
+				'379 căn được Sở Xây dựng xác nhận đủ điều kiện bán; nhận đặt chỗ từ 26/10/2026',
+			),
+			'faq'       => array(
+				array( 'Chọn căn hộ Grand Marina Đà Nẵng loại nào để cho thuê?', 'Căn 1PN 41,29 m² vốn gọn, hợp khách thuê đi làm dài hạn; căn 2PN view biển 73,1 – 73,8 m² hợp khách gia đình, khách du lịch.' ),
+				array( 'Grand Marina Đà Nẵng có căn nào nhìn sông Cu Đê?', 'Có. Căn phía sau tòa tháp nhìn sông Cu Đê, ví dụ mặt bằng căn 2PN 64,93 m² thông thủy.' ),
+				array( 'Giá căn hộ Grand Marina Đà Nẵng bao nhiêu?', 'Dự án chưa có bảng giá công khai. Liên hệ Hoàng Hiệp – 0904 567 009 để nhận giá từng căn và chính sách bán hàng.' ),
+			),
+		),
+		'sources'  => array( 'https://tuoitre.vn/da-nang-nghien-cuu-mo-rong-tuyen-duong-bien-nguyen-tat-thanh-vo-nguyen-giap-20260313110801128.htm' ),
+	);
+
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: mia-center-point-da-nang (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Mặt bằng căn hộ MIA Center Point: căn A, B, C, Dual Key D, duplex E/G (số liệu theo data-mia-center-point-11-2026.php – tài liệu chủ đầu tư, giỏ hàng 1/2026). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'mat-bang-can-ho-mia-center-point',
+		'title'    => 'Mặt bằng căn hộ MIA Center Point: căn A, B, C 2PN, Dual Key 97,7 m² và duplex – loại nào hợp anh chị?',
+		'excerpt'  => 'Mặt bằng căn hộ MIA Center Point (Hòa Khánh Bắc, Liên Chiểu): căn 2PN A, B, C 63,3 – 67,2 m², căn D Dual Key 97,7 m², duplex E, G tầng 24 – 25. Bố trí từng tầng và loại căn hợp từng nhu cầu.',
+		'keyword'  => 'mặt bằng căn hộ MIA Center Point',
+		'keywords_extra' => array( 'căn Dual Key MIA Center Point', 'căn duplex MIA Center Point', 'căn 2PN MIA Center Point', 'layout căn hộ Liên Chiểu' ),
+		'project'  => 'mia-center-point-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 29/12/2026 11:30 – chờ anh Hiệp trả lời "đăng"
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Mặt bằng căn hộ', 'Liên Chiểu', 'Căn hộ Đà Nẵng', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/mia-center-point/mia-center-point-layout-can-d-dual-key-97-7m2.jpg',
+		'image_alt' => 'Mặt bằng căn hộ MIA Center Point: layout 3D căn D 3PN Dual Key 97,7 m² (phối cảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p>Mặt bằng căn hộ MIA Center Point là thứ khách hỏi đầu tiên khi xem tòa 25 tầng ở 61 Ngô Thì Nhậm, phường Hòa Khánh Bắc, Liên Chiểu. Dự án có 335 căn, sở hữu lâu dài, nhưng không phải căn nào cũng giống nhau: có căn 2 phòng ngủ tiêu chuẩn, căn Dual Key tách đôi và căn duplex hai tầng trên đỉnh tòa nhà.</p>
+<p>Bài này đi qua từng loại căn theo layout 3D của chủ đầu tư, cách chia căn theo tầng và nhóm khách hợp với mỗi loại. Diện tích và giá lấy từ tài liệu chủ đầu tư và giỏ hàng tháng 1/2026, giá chỉ để tham khảo.</p>
+<!--hh-featured-->
+<h2>Tổng quan mặt bằng căn hộ MIA Center Point theo tầng</h2>
+<p>Tòa nhà cao 89,9 m, gồm 1 tầng hầm và 25 tầng nổi. Từ tầng hầm đến tầng 4 là khối đế: ô tô để ở hầm và tầng 4, xe máy ở tầng 2 – 3; tầng 1 có sảnh đón, khu sinh hoạt cộng đồng, nhà trẻ và sân chơi. Căn hộ bắt đầu từ tầng 5, tức cao từ khoảng 18 m trở lên.</p>
+<table>
+<tr><th>Tầng</th><th>Số căn mỗi tầng</th><th>Ghi chú</th></tr>
+<tr><td>Tầng 5 – 20</td><td>17 căn</td><td>Tầng căn hộ điển hình, chủ yếu căn 2PN</td></tr>
+<tr><td>Tầng 21 – 23</td><td>16 căn</td><td>Có căn D Dual Key</td></tr>
+<tr><td>Tầng 24 – 25</td><td>15 căn</td><td>Căn duplex, penthouse; hồ bơi ở tầng 25</td></tr>
+</table>
+<p>Theo chủ đầu tư, khoảng 95% sản phẩm là căn 2PN tiêu chuẩn 63,3 – 67,2 m²; phần còn lại là 8 căn Dual Key 97,7 m² và các căn duplex, penthouse. Điểm chung của mặt bằng căn hộ MIA Center Point là 100% căn có 2 mặt thoáng, từ 2 lô gia trở lên, phòng khách và bếp đều thông ra lô gia.</p>
+<table>
+<tr><th>Loại căn</th><th>Phòng ngủ</th><th>Diện tích</th><th>Giá tham khảo (giỏ hàng 1/2026)</th></tr>
+<tr><td>Căn A (căn góc)</td><td>2PN 2WC</td><td>67,2 m²</td><td>Liên hệ</td></tr>
+<tr><td>Căn B</td><td>2PN 2WC</td><td>63,3 m²</td><td>Khoảng 3,02 – 3,36 tỷ</td></tr>
+<tr><td>Căn C</td><td>2PN 2WC</td><td>64,9 m²</td><td>Khoảng 3,46 tỷ (tầng 24)</td></tr>
+<tr><td>Căn D Dual Key</td><td>3PN</td><td>97,7 m²</td><td>Khoảng 5,04 tỷ (tầng 21 – 22)</td></tr>
+<tr><td>Duplex E, G</td><td>3PN</td><td>138 – 138,9 m²</td><td>Khoảng 7,93 tỷ (tầng 24 – 25)</td></tr>
+<tr><td>Duplex F, penthouse P</td><td>–</td><td>215,2 – 259,5 m²</td><td>Liên hệ</td></tr>
+</table>
+<p>Giá đã gồm VAT, chưa gồm 2% phí bảo trì; đơn giá chung khoảng 47,7 – 57,1 triệu/m² thông thủy. Giỏ hàng thay đổi theo thời điểm; bảng trên chỉ tóm tắt mặt bằng căn hộ MIA Center Point theo loại căn để anh chị dễ so sánh.</p>
+
+<h2>Căn A, B, C: ba kiểu 2PN 2WC</h2>
+<p>Ba loại căn này chiếm gần trọn mặt bằng căn hộ MIA Center Point, cùng là 2 phòng ngủ 2 WC nhưng khác nhau về diện tích và vị trí trên tầng. Căn A rộng nhất (67,2 m²) và là căn góc; căn B nhỏ nhất (63,3 m²) nên tổng tiền thấp nhất; căn C ở giữa với 64,9 m².</p>
+<!--hh-img:img/mia-center-point/mia-center-point-layout-can-a-67-2m2.jpg|Mặt bằng căn hộ MIA Center Point: layout 3D căn A góc 2PN 2WC 67,2 m² (chủ đầu tư)-->
+<p>Căn A hợp gia đình 3 – 4 người muốn thêm chút không gian và thích căn góc. Căn B là mức vào cửa của dự án, giá tham khảo chỉ từ khoảng 3,02 tỷ, hợp người mua nhà lần đầu, giảng viên, kỹ sư làm việc ở khu Hòa Khánh hoặc nhà đầu tư cho thuê cần tổng vốn thấp.</p>
+<!--hh-img:img/mia-center-point/mia-center-point-layout-can-b-63-3m2.jpg|Layout 3D căn B 2PN 2WC 63,3 m² – căn có tổng tiền thấp nhất dự án (chủ đầu tư)-->
+<p>Căn C 64,9 m² là lựa chọn ở giữa: rộng hơn căn B khoảng 1,6 m², giá tham khảo khoảng 3,46 tỷ ở tầng 24. Khi so ba căn trên mặt bằng căn hộ MIA Center Point, anh chị nên đặt cạnh nhau hướng lô gia và vị trí trên tầng, vì chênh diện tích chỉ vài mét vuông nhưng view có thể khác nhiều.</p>
+<!--hh-img:img/mia-center-point/mia-center-point-layout-can-c-64-9m2.jpg|Layout 3D căn C 2PN 2WC 64,9 m², phòng khách và bếp thông lô gia (chủ đầu tư)-->
+
+<h2>Căn D Dual Key 97,7 m² trong mặt bằng căn hộ MIA Center Point</h2>
+<p>Căn D là loại hiếm nhất trong mặt bằng căn hộ MIA Center Point: chỉ 8 căn, rộng 97,7 m², 3 phòng ngủ. Điểm khác là thiết kế Dual Key – một căn lớn có thể tách thành hai căn có cửa riêng, gồm căn chính và căn nhỏ.</p>
+<p>Layout 3D cho thấy căn chính có phòng khách, bàn ăn, bếp và các phòng ngủ thông ra lô gia rộng; phần căn nhỏ có phòng ngủ và khu vệ sinh riêng. Cách chia này hợp gia đình nhiều thế hệ muốn ở gần nhưng vẫn riêng tư, hoặc người mua vừa ở vừa cho thuê phần căn nhỏ. Giá tham khảo khoảng 5,04 tỷ ở tầng 21 – 22.</p>
+<p>Hiệp hay gợi ý căn D cho khách có bố mẹ lớn tuổi ở cùng: hai cửa riêng nhưng chung một sổ, khi con cái ra ở riêng thì cho thuê căn nhỏ mà không phải sửa lại tường.</p>
+
+<h2>Duplex E và G ở tầng 24 – 25</h2>
+<p>Hai tầng trên cùng là phần đặc biệt của mặt bằng căn hộ MIA Center Point. Căn duplex E và G rộng khoảng 138 – 138,9 m², 3 phòng ngủ, trải trên hai tầng nối bằng cầu thang trong căn. Giá tham khảo căn duplex 138,9 m² khoảng 7,93 tỷ.</p>
+<!--hh-img:img/mia-center-point/mia-center-point-layout-duplex-e-tang-duoi.jpg|Mặt bằng căn hộ MIA Center Point: tầng dưới căn duplex E với phòng khách, bếp, phòng ngủ và cầu thang (chủ đầu tư)-->
+<p>Theo layout 3D, tầng dưới căn duplex E bố trí phòng khách, bếp – bàn ăn, một phòng ngủ có phòng tắm và cầu thang lên tầng trên. Tầng trên dành cho các phòng ngủ còn lại, tách hẳn khu sinh hoạt chung với khu nghỉ ngơi. Căn duplex G có cách chia tương tự, khác hình dáng mặt bằng.</p>
+<!--hh-img:img/mia-center-point/mia-center-point-layout-duplex-g-tang-tren.jpg|Layout 3D tầng trên căn duplex G MIA Center Point (chủ đầu tư)-->
+<p>Trong mặt bằng căn hộ MIA Center Point, duplex hợp gia đình đông người, người muốn ở tầng cao gần hồ bơi tầng 25, hoặc người tìm căn có trần thoáng và nhiều phòng mà không phải mua nhà phố. Duplex F và penthouse P lớn hơn (215,2 – 259,5 m²), giá cần liên hệ.</p>
+
+<h2>Chọn loại căn nào trong mặt bằng căn hộ MIA Center Point?</h2>
+<ul>
+<li><strong>Vốn khoảng 3 tỷ, mua để ở hoặc cho thuê:</strong> căn B 63,3 m² hoặc căn C 64,9 m².</li>
+<li><strong>Gia đình 4 người, thích căn góc:</strong> căn A 67,2 m².</li>
+<li><strong>Nhà nhiều thế hệ hoặc vừa ở vừa cho thuê:</strong> căn D Dual Key 97,7 m².</li>
+<li><strong>Gia đình đông người, thích tầng cao:</strong> duplex E, G tầng 24 – 25.</li>
+</ul>
+<p>Dù chọn loại nào, anh chị nên xem mặt bằng căn hộ MIA Center Point cùng mặt bằng tầng để biết căn nằm ở góc nào, nhìn ra núi hay vịnh Đà Nẵng, và cách bao xa thang máy. Tòa nhà có 6 thang máy (4 thang cư dân, 2 thang hàng).</p>
+
+<h2>Pháp lý và tiến độ cần biết trước khi chọn căn</h2>
+<p>Trước khi chốt căn trên mặt bằng căn hộ MIA Center Point, anh chị nên nắm vài điểm pháp lý. Dự án có giấy phép xây dựng số 11/GPXD ngày 12/6/2024 của Sở Xây dựng Đà Nẵng, Nam A Bank bảo lãnh nghĩa vụ tài chính của chủ đầu tư. Tháng 10/2025, Sở Xây dựng công bố 167 căn đủ điều kiện bán nhà ở hình thành trong tương lai, theo <a href="https://tienphong.vn/cong-bo-bang-danh-sach-10-du-an-du-dieu-kien-ban-nha-o-tai-da-nang-post1786144.html" target="_blank" rel="noopener">báo Tiền Phong</a>.</p>
+<p>Tài liệu chủ đầu tư ghi bàn giao dự kiến quý 2/2026; anh chị nên hỏi tình trạng bàn giao thực tế của căn mình chọn và kiểm tra việc giải chấp (nếu có) trước khi ký hợp đồng mua bán. Căn hộ bàn giao nội thất: sàn gỗ, tủ bếp, bếp từ, máy hút mùi, thiết bị vệ sinh, khóa vân tay.</p>
+<p>Xem đầy đủ giá, chính sách và thư viện ảnh tại trang <a href="/du-an/mia-center-point-da-nang/">MIA Center Point Đà Nẵng</a>. Muốn so với các dự án khác cùng tầm giá, xem bài <a href="/mat-bang-gia-can-ho-da-nang-11-2026/">mặt bằng giá căn hộ Đà Nẵng 11/2026</a>; còn bức tranh chung của khu vực có ở bài <a href="/bat-dong-san-lien-chieu-cang-lien-chieu/">bất động sản Liên Chiểu</a>.</p>
+<p class="src">Nguồn: tài liệu chủ đầu tư Công ty CP Đầu tư MIA (brochure, layout 3D, mặt bằng tầng, giỏ hàng 1/2026); <a href="https://tienphong.vn/cong-bo-bang-danh-sach-10-du-an-du-dieu-kien-ban-nha-o-tai-da-nang-post1786144.html" target="_blank" rel="noopener">Tiền Phong</a>. Giá là số tham khảo, có thể thay đổi.</p>
+<p>Anh chị cần bản mặt bằng căn hộ MIA Center Point từng tầng, giỏ hàng còn lại và chính sách mới nhất, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Mặt bằng căn hộ MIA Center Point: 2PN, Dual Key 97,7 m²',
+			'desc'      => 'Mặt bằng căn hộ MIA Center Point ở Liên Chiểu, Đà Nẵng: căn 2PN A, B, C, Dual Key 97,7 m², duplex E, G. Xem loại căn nào hợp nhu cầu, giá tham khảo.',
+			'points'    => array(
+				'Mặt bằng căn hộ MIA Center Point: 335 căn, khoảng 95% là căn 2PN A, B, C 63,3 – 67,2 m²',
+				'8 căn D Dual Key 97,7 m² tách được hai căn; duplex E, G 138 – 138,9 m² ở tầng 24 – 25',
+				'Giá tham khảo chỉ từ khoảng 3,02 tỷ (giỏ hàng 1/2026, gồm VAT, chưa gồm 2% phí bảo trì)',
+			),
+			'faq'       => array(
+				array( 'Mặt bằng căn hộ MIA Center Point có những loại căn nào?', 'Gồm căn 2PN 2WC A (67,2 m²), B (63,3 m²), C (64,9 m²), căn D 3PN Dual Key 97,7 m², duplex E, G 138 – 138,9 m² và duplex F, penthouse P 215,2 – 259,5 m².' ),
+				array( 'Căn Dual Key MIA Center Point là gì?', 'Căn D 97,7 m² có thể tách thành hai căn có cửa riêng (căn chính và căn nhỏ); dự án có 8 căn loại này, giá tham khảo khoảng 5,04 tỷ.' ),
+				array( 'Mỗi tầng MIA Center Point có bao nhiêu căn?', 'Theo mặt bằng căn hộ MIA Center Point, tầng 5 – 20 có 17 căn/tầng, tầng 21 – 23 có 16 căn/tầng, tầng 24 – 25 có 15 căn/tầng.' ),
+			),
+		),
+		'sources'  => array(
+			'https://tienphong.vn/cong-bo-bang-danh-sach-10-du-an-du-dieu-kien-ban-nha-o-tai-da-nang-post1786144.html',
+		),
+	);
+
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: dat-nen-dam-sen-sun-riverpolis (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Dự kiến 29/12/2026 17:30 – Công viên Đầm Sen Sun Riverpolis (NHÁP, chờ anh Hiệp trả lời "đăng") ---------------- */
+	// Nguồn: dữ liệu dự án (data-sun-group-da-nang.php, data-dam-sen-anh.php – mặt bằng, tiện ích CĐT anh Hiệp gửi 13/10/2026);
+	// VnExpress (công viên ven sông 50 ha, ba dòng sông). Không ghi mã lô, không nêu đơn vị phân phối.
+	$posts[] = array(
+		'slug'     => 'cong-vien-dam-sen-sun-riverpolis',
+		'title'    => 'Công viên Đầm Sen Sun Riverpolis: sống cạnh đường chạy bộ ven sông, đọc mặt bằng block trước khi chọn lô',
+		'excerpt'  => 'Công viên Đầm Sen Sun Riverpolis (Hòa Quý, Đà Nẵng): đường chạy bộ, sân tập, đường dạo ven sông đã hoàn thiện; cách đọc mặt bằng các block 100 – 150 m² và những điều nên kiểm tra trước khi mua đất nền cạnh công viên.',
+		'keyword'  => 'công viên Đầm Sen Sun Riverpolis',
+		'keywords_extra' => array( 'đất nền cạnh công viên Đầm Sen', 'đường chạy bộ ven sông Sun Riverpolis', 'mặt bằng block Đầm Sen' ),
+		'project'  => 'dat-nen-dam-sen-sun-riverpolis',
+		'schedule' => '2099-01-01 00:00', // dự kiến 29/12/2026 17:30
+		'category' => 'Vị trí – tiện ích',
+		'tags'     => array( 'Sun Riverpolis', 'Đất nền', 'Hòa Quý' ),
+		'image'    => 'plugin:img/dam-sen/dam-sen-duong-chay-bo-ven-cong-vien.jpg',
+		'image_alt' => 'Công viên Đầm Sen Sun Riverpolis – đường chạy bộ cạnh công viên, hàng dừa (ảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p>Công viên Đầm Sen Sun Riverpolis là dải công viên, đường dạo và đường chạy bộ ven sông bao quanh phân khu <a href="/du-an/dat-nen-dam-sen-sun-riverpolis/">đất nền Đầm Sen</a> ở phường Hòa Quý (cũ), Ngũ Hành Sơn, Đà Nẵng. Bài này không bàn giá hay pháp lý mà trả lời câu khác: sống cạnh công viên ở đây thực tế ra sao, đọc mặt bằng block thế nào để biết lô mình gần công viên đến đâu, và cần kiểm tra gì trước khi xuống tiền.</p>
+<!--hh-featured-->
+<h2>Công viên Đầm Sen Sun Riverpolis gồm những gì?</h2>
+<p>Đầm Sen là một phân khu của khu đô thị <a href="/du-an/sun-riverpolis/">Sun Riverpolis</a> do Sun Group phát triển ở Nam Hòa Xuân. Theo <a href="https://vnexpress.net/sun-riverpolis-khu-do-thi-ven-song-tai-da-nang-4504158.html" target="_blank" rel="noopener">VnExpress</a>, khu đô thị được bao quanh bởi sông Hàn, sông Đô Tỏa và sông Cổ Cò, cách biển chưa đầy 2 km, và có hệ thống công viên ven sông quy mô 50 ha chia thành nhiều công viên chủ đề.</p>
+<p>Theo danh mục tiện ích nội khu của chủ đầu tư, quanh công viên Đầm Sen Sun Riverpolis có:</p>
+<ul>
+<li>Công viên ven sông, công viên bến du thuyền, công viên nghệ thuật, công viên cảnh quan và công viên Cổ Cò.</li>
+<li>Đồi ánh sáng, đồi hoa, đồi biển tên.</li>
+<li>Đường dạo bộ, đường chạy bộ, sân tập thể dục ngoài trời.</li>
+<li>Sân bóng đá 11 người, sân bóng đá mini, nhà hàng ven sông và hồ sinh thái.</li>
+<li>Khu phát triển giáo dục với trường mầm non, tiểu học, cấp 2, THPT theo quy hoạch.</li>
+</ul>
+<p>Phần trường học vẫn là quy hoạch; phần đường nội khu, đường dạo và công viên ven sông thì ảnh chủ đầu tư cho thấy đã làm xong. Anh chị nên phân biệt hai nhóm này khi nghe giới thiệu.</p>
+
+<h2>Đường chạy bộ và đường dạo ven sông</h2>
+<p>Điểm khiến nhiều gia đình để ý đến công viên Đầm Sen Sun Riverpolis là tuyến đường chạy bộ chạy dọc công viên, hai bên trồng dừa, nối với đường dạo sát mép sông. Buổi sáng và chiều mát, đây là chỗ chạy bộ, đạp xe, dắt trẻ con đi dạo mà không phải ra tận bờ biển.</p>
+<!--hh-img:img/dam-sen/dam-sen-duong-chay-bo-ven-cong-vien.jpg|Đường chạy bộ công viên Đầm Sen Sun Riverpolis, hai bên hàng dừa (ảnh chủ đầu tư)-->
+<p>Đường dạo ven sông lát gạch, hai bên bồn cây bụi, chạy sát mép nước nên đứng tập buổi sáng nhìn được cả bờ sông bên kia. Xen giữa là đường dạo bộ dưới hàng cây xanh, hợp người lớn tuổi đi bộ buổi chiều.</p>
+<!--hh-img:img/dam-sen/dam-sen-duong-dao-ven-song.jpg|Đường dạo ven sông thuộc công viên Đầm Sen Sun Riverpolis-->
+<!--hh-img:img/dam-sen/dam-sen-duong-dao-bo-cay-xanh.jpg|Đường dạo bộ giữa hàng cây xanh khu Đầm Sen-->
+
+<h2>Sân tập, giàn hoa và chỗ cho trẻ con</h2>
+<p>Dọc sông, công viên Đầm Sen Sun Riverpolis có sân tập thể dục ngoài trời với máy tập đơn giản, hợp người lớn tuổi tập buổi sáng. Trong công viên cảnh quan có giàn hoa và ghế nghỉ, đủ chỗ để gia đình ngồi chơi cuối tuần. Hai sân bóng (11 người và mini) theo danh mục tiện ích là điểm hẹn của thanh niên và các đội bóng phong trào.</p>
+<!--hh-img:img/dam-sen/dam-sen-san-tap-the-duc-ven-song.jpg|Sân tập thể dục ngoài trời ven sông khu Đầm Sen-->
+<!--hh-img:img/dam-sen/dam-sen-cong-vien-gian-hoa.jpg|Giàn hoa, ghế nghỉ trong công viên cảnh quan Đầm Sen-->
+<p>Khác với công viên trong khu đô thị đã đông dân, công viên Đầm Sen Sun Riverpolis hiện còn vắng. Với người mua để ở, đó là lợi thế yên tĩnh; với người mua để kinh doanh, cần tính thời gian chờ cư dân về ở.</p>
+
+<h2>Đọc mặt bằng block: lô nào gần công viên Đầm Sen Sun Riverpolis?</h2>
+<p>Mặt bằng các block mở bán quanh công viên Đầm Sen Sun Riverpolis của chủ đầu tư chia quỹ đất nền theo diện tích. Nhìn bản vẽ, anh chị nên dò theo ba lớp:</p>
+<ol>
+<li><strong>Diện tích phân khu:</strong> phân khu 100 m² chiếm nhiều block nhất (169 lô theo bảng quỹ lô); phân khu 125 m² có 101 lô, nằm dọc đường Nguyễn Phước Lan; phân khu 150 m² chỉ có 9 lô, nằm gần sân bóng.</li>
+<li><strong>Mặt đường:</strong> lô mặt tiền Nguyễn Phước Lan, Minh Mạng khoảng 200 m²; lô nội khu nằm trên đường 7,5 m.</li>
+<li><strong>Mép công viên và mép sông:</strong> các dãy biệt thự ven sông Đô Tỏa nằm trên các tuyến Đầm Sen, Đông Khoa, Thượng Đức; cầu Đông Khoa nối sang bờ Tây.</li>
+</ol>
+<!--hh-img:img/dam-sen/dam-sen-mat-bang-block-mo-ban.jpg|Mặt bằng các block mở bán công viên Đầm Sen Sun Riverpolis: phân khu 100 m², 125 m², 150 m² (bản vẽ chủ đầu tư)-->
+<p>Bản vẽ chỉ mang tính minh họa. Vị trí, kích thước từng lô chính thức theo hồ sơ và hợp đồng của chủ đầu tư, nên anh chị cần đối chiếu số lô trên hợp đồng với bản đồ phân lô được duyệt chứ không chỉ nhìn ảnh phối cảnh.</p>
+
+<h2>Sống cạnh công viên Đầm Sen Sun Riverpolis: được gì, đánh đổi gì</h2>
+<p><strong>Được:</strong> không gian xanh ngay trước nhà, chỗ tập thể dục miễn phí, không khí mát nhờ mặt nước của ba dòng sông, và tầm nhìn ít bị che vì phía công viên không xây nhà cao.</p>
+<p><strong>Đánh đổi:</strong> lô sát công viên có người qua lại nhiều hơn, nhất là chiều tối và cuối tuần; lô gần sân bóng có tiếng ồn giờ đá bóng. Gió sông mùa mưa bão cũng mạnh hơn lô nằm sâu trong khu.</p>
+<p>Khi khách nhờ Hiệp xem lô quanh công viên Đầm Sen Sun Riverpolis, câu Hiệp hỏi lại đầu tiên là cả nhà có hay đi bộ buổi tối không. Gia đình có ông bà và trẻ nhỏ thường chọn lô cách công viên một dãy: vẫn đi bộ vài phút là tới đường chạy bộ, nhưng trước cửa yên hơn. Người làm kinh doanh nhỏ lại thích lô nhìn thẳng ra công viên vì có khách đi dạo.</p>
+
+<h2>Kiểm tra gì trước khi mua đất nền cạnh công viên?</h2>
+<ul>
+<li><strong>Quy hoạch phần công viên:</strong> hỏi rõ đoạn công viên Đầm Sen Sun Riverpolis trước lô đã hoàn thiện hay còn trên bản vẽ, có hạng mục nào (nhà hàng, bến thuyền) sẽ xây ngay trước mặt không.</li>
+<li><strong>Chỉ giới xây dựng:</strong> lô góc, lô giáp công viên có thể có khoảng lùi khác lô thường. Xem quy định xây dựng của phân khu trước khi vẽ nhà.</li>
+<li><strong>Cao độ nền và thoát nước:</strong> lô ven sông nên xem cao độ thiết kế so với đường dạo, đặc biệt mùa mưa.</li>
+<li><strong>Pháp lý:</strong> đọc thêm bài <a href="/dat-nen-dam-sen-sun-riverpolis-gia-phap-ly/">pháp lý đất nền Đầm Sen</a> để biết cần xem giấy tờ gì.</li>
+</ul>
+<p>Muốn hiểu bức tranh lớn của cả khu, anh chị xem bài <a href="/sun-riverpolis-khu-do-thi-ven-song-hoa-quy/">khu đô thị Sun Riverpolis ven sông Hòa Quý</a>; dự án đảo <a href="/du-an/sunneva-island/">Sunneva Island</a> nằm ngay bờ đối diện các dãy biệt thự ven sông.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Công viên Đầm Sen Sun Riverpolis là phần hạ tầng đã có hình hài thật, không còn là phối cảnh, và đó là lý do nên đi xem tận nơi trước khi chọn lô. Quỹ lô có khoảng 900 lô 100 – 150 m², giá tham khảo khi mở bán chỉ từ khoảng 4,8 tỷ/lô; giá từng lô thay đổi theo vị trí so với công viên, hướng và đợt bán. Lô đang chào xem thêm tại <a href="/mua-ban/dat-nen/">mua bán đất nền Đà Nẵng</a>.</p>
+<p>Anh chị muốn đi xem công viên Đầm Sen Sun Riverpolis và nhận danh sách lô còn trống, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: mặt bằng các block mở bán và danh mục tiện ích khu Đầm Sen của chủ đầu tư; <a href="https://vnexpress.net/sun-riverpolis-khu-do-thi-ven-song-tai-da-nang-4504158.html" target="_blank" rel="noopener">VnExpress – Sun Riverpolis, khu đô thị ven sông tại Đà Nẵng</a>; <a href="https://dantri.com.vn/kinh-doanh/sun-riverpolis-khu-do-thi-ven-song-co-vi-tri-dac-dia-o-da-nang-20220907113809563.htm" target="_blank" rel="noopener">Dân trí</a>. Giá tham khảo, chính thức theo chính sách từng đợt bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Công viên Đầm Sen Sun Riverpolis: sống ven sông 2026',
+			'desc'      => 'Công viên Đầm Sen Sun Riverpolis ở Hòa Quý, Đà Nẵng: đường chạy bộ, sân tập ven sông, cách đọc mặt bằng block 100 – 150 m². Xem ảnh trước khi chọn lô.',
+			'points'    => array(
+				'Công viên Đầm Sen Sun Riverpolis: đường chạy bộ hàng dừa, đường dạo ven sông, sân tập, giàn hoa đã hoàn thiện',
+				'Mặt bằng block: phân khu 100 m² (169 lô), 125 m² dọc Nguyễn Phước Lan (101 lô), 150 m² gần sân bóng (9 lô)',
+				'Trường học trong khu vẫn theo quy hoạch; kiểm tra công viên trước lô, chỉ giới, cao độ nền trước khi mua',
+			),
+			'faq'       => array(
+				array( 'Công viên Đầm Sen Sun Riverpolis có những tiện ích gì?', 'Công viên Đầm Sen Sun Riverpolis có đường chạy bộ, đường dạo ven sông, sân tập thể dục ngoài trời, giàn hoa, sân bóng 11 người và mini; xa hơn có công viên bến du thuyền, công viên nghệ thuật và hồ sinh thái.' ),
+				array( 'Lô đất nào gần công viên Đầm Sen nhất?', 'Theo mặt bằng chủ đầu tư, các dãy biệt thự ven sông Đô Tỏa và các lô giáp mép công viên gần nhất; phân khu 150 m² nằm gần sân bóng. Vị trí chính thức theo bản đồ phân lô và hợp đồng.' ),
+				array( 'Đất nền Đầm Sen giá bao nhiêu?', 'Giá tham khảo khi mở bán chỉ từ khoảng 4,8 tỷ/lô 100 m², thay đổi theo vị trí, hướng và đợt bán. Liên hệ Hoàng Hiệp 0904 567 009 để nhận danh sách lô.' ),
+			),
+		),
+		'sources'  => array( 'https://vnexpress.net/sun-riverpolis-khu-do-thi-ven-song-tai-da-nang-4504158.html', 'https://dantri.com.vn/kinh-doanh/sun-riverpolis-khu-do-thi-ven-song-co-vi-tri-dac-dia-o-da-nang-20220907113809563.htm' ),
+	);
+
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: futa-kim-an-da-nang (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Dự kiến 30/12/2026 11:30 – FUTA Kim An gần biển Mỹ Khê (vị trí Võ Văn Kiệt, An Thượng, cầu Rồng, cho thuê). Chờ anh Hiệp trả lời "đăng". */
+	// Số liệu dự án theo data-futa-kim-an.php (Tạp chí Công Thương, Phước Thành). Không ghi giá, không mã căn.
+	$posts[] = array(
+		'slug'     => 'futa-kim-an-gan-bien-my-khe',
+		'title'    => 'FUTA Kim An gần biển Mỹ Khê: sống trên trục Võ Văn Kiệt, giữa bãi biển và cầu Rồng',
+		'excerpt'  => 'FUTA Kim An gần biển Mỹ Khê khoảng 300 m, mặt tiền Võ Văn Kiệt, phường An Hải: quanh dự án có gì – bãi biển, phố du lịch An Thượng, cầu Rồng, sông Hàn – và vị trí này hợp mua ở hay mua cho thuê.',
+		'keyword'  => 'FUTA Kim An gần biển Mỹ Khê',
+		'keywords_extra' => array( 'vị trí FUTA Kim An', 'H&A Residence Võ Văn Kiệt', 'căn hộ gần biển Mỹ Khê' ),
+		'project'  => 'futa-kim-an-da-nang',
+		'schedule' => '2099-01-01 00:00', // dự kiến 30/12/2026 11:30
+		'category' => 'Vị trí – tiện ích',
+		'tags'     => array( 'Căn hộ ven biển', 'Sơn Trà', 'Cho thuê căn hộ' ),
+		'image'    => 'plugin:img/futa-kim-an/futa-kim-an-da-nang-phoi-canh-vo-van-kiet-bien-my-khe.jpg',
+		'image_alt' => 'FUTA Kim An gần biển Mỹ Khê – tòa tháp 25 tầng trên đường Võ Văn Kiệt, phía sau là biển và bán đảo Sơn Trà (phối cảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p><strong>FUTA Kim An gần biển Mỹ Khê</strong> là lợi thế được khách hỏi nhiều nhất về dự án này: tòa tháp 25 tầng nằm ở lô 05 – A19 đường Võ Văn Kiệt, phường An Hải, cách biển khoảng 300 m theo thông tin dự án. Trục đường này nối cầu Rồng với bãi biển, nên từ căn hộ có thể ra biển buổi sáng và qua sông Hàn vào trung tâm Hải Châu chỉ trong vài phút.</p>
+<p>Bài này đi lần lượt từng điểm quanh FUTA Kim An gần biển Mỹ Khê – bãi biển, khu phố An Thượng, cầu Rồng – và nhìn vị trí từ góc độ người mua để ở lẫn người mua cho thuê. Số liệu lấy từ thông tin dự án và báo chí; giá bán chưa có công bố chính thức.</p>
+<!--hh-featured-->
+
+<h2>FUTA Kim An gần biển Mỹ Khê: vị trí trên trục Võ Văn Kiệt</h2>
+<p>Dự án có tên H&amp;A Residence, do Công ty CP Đầu tư Bất động sản H&amp;A làm chủ đầu tư, FUTA Land phát triển và Công ty CP Xây dựng Phước Thành thi công. Khu đất khoảng 1.200 m², tổng diện tích sàn khoảng 17.000 m², gồm 25 tầng nổi và 2 tầng hầm. Dự án khởi công ngày 06/09/2025.</p>
+<p>Điểm đáng chú ý của FUTA Kim An gần biển Mỹ Khê là mặt tiền Võ Văn Kiệt – đoạn đường nối cầu Rồng với bãi biển, thuộc phường An Hải (trước là quận Sơn Trà). Khu đất nhỏ nên dự án chỉ có một tòa tháp, khoảng 133 căn hộ từ 1 đến 3 phòng ngủ (theo thông tin bán hàng).</p>
+<!--hh-img:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg|FUTA Kim An gần biển Mỹ Khê: bãi biển Mỹ Khê và dải cao tầng ven đường Võ Nguyên Giáp nhìn từ trên cao (ảnh minh họa khu vực)-->
+
+<h2>Ra biển Mỹ Khê khoảng 300 m</h2>
+<p>Theo thông tin dự án, quãng đường từ FUTA Kim An gần biển Mỹ Khê ra bãi tắm khoảng 300 m. Với người ở, khoảng cách này đủ để đi bộ ra biển tắm sáng hay dạo chiều mà không cần lấy xe. Với khách du lịch, "đi bộ ra biển được không" thường là câu hỏi đầu tiên khi tìm chỗ ở.</p>
+<p>Bãi biển Mỹ Khê cũng đang được thành phố tính chuyện khai thác thêm về đêm. <a href="https://tuoitre.vn/mbland-da-nang-de-xuat-lam-to-hop-kinh-te-dem-5000-ti-dong-mo-loi-tu-an-thuong-ra-bien-my-khe-100261019184042721.htm" target="_blank" rel="noopener">Tuổi Trẻ (19/10/2026)</a> đưa tin một doanh nghiệp đề xuất tổ hợp kinh tế đêm khoảng 5.000 tỉ đồng tại khu đất 268 Võ Nguyên Giáp, đối diện biển Mỹ Khê và phố du lịch An Thượng, kèm tuyến đường mở lối từ An Thượng ra biển. Đề xuất đang được lãnh đạo thành phố xem xét. Nếu được triển khai, cư dân FUTA Kim An gần biển Mỹ Khê có thêm một lựa chọn vui chơi buổi tối trên cùng dải biển.</p>
+
+<h2>Phố An Thượng: quán ăn, cà phê và khách quốc tế</h2>
+<p>Phía sau dải khách sạn trên đường Võ Nguyên Giáp là khu phố An Thượng – những con đường bàn cờ dày quán cà phê, tiệm bánh, spa và nhà hàng đủ nền ẩm thực. Trong bài <a href="https://danangstay.com.vn/vi/o-dau-khi-den-da-nang-so-sanh-cac-khu-vuc-vi/" target="_blank" rel="noopener">so sánh các khu vực lưu trú ở Đà Nẵng</a>, DanangStay xếp cụm Mỹ Khê – An Thượng là lựa chọn hợp nhất cho người lần đầu tới thành phố, vì biển, chỗ ăn và chỗ uống đều trong tầm đi bộ.</p>
+<p>Cư dân FUTA Kim An gần biển Mỹ Khê vì thế có sẵn một khu dịch vụ du lịch sôi động cùng dải biển, không phải chờ tiện ích xung quanh hình thành. Đây cũng là nguồn khách thuê tiềm năng: người nước ngoài ở dài ngày thường tìm căn hộ gần biển và gần các quán quen ở An Thượng.</p>
+
+<h2>Cầu Rồng và sông Hàn chỉ vài phút</h2>
+<p>Đầu kia của trục Võ Văn Kiệt là cầu Rồng. Theo thông tin dự án, từ FUTA Kim An gần biển Mỹ Khê qua cầu Rồng vào trung tâm Hải Châu chỉ mất vài phút. Bờ tây sông Hàn có phố đi bộ Bạch Đằng, chợ Hàn và các tuyến du thuyền đêm – những điểm hầu như khách du lịch nào cũng ghé.</p>
+<!--hh-img:img/da-nang/song-han-du-thuyen-cau-rong-ve-dem.jpg|Du thuyền trên sông Hàn và cầu Rồng về đêm – đầu kia trục Võ Văn Kiệt (ảnh minh họa khu vực)-->
+<p>Dịp cuối năm, khu vực này càng đông. Theo kế hoạch Lễ hội Chào năm mới Đà Nẵng 2027 được <a href="https://tuoitre.vn/cau-rong-da-nang-se-phun-lua-thoi-khac-don-nam-moi-2027-100261111113510925.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> đưa tin, chuỗi hoạt động kéo dài từ 30/12/2026 đến 3/1/2027; đúng 0h ngày 1/1/2027 cầu Rồng phun lửa, phun nước, còn phố đi bộ Bạch Đằng là địa điểm chính. Ở FUTA Kim An gần biển Mỹ Khê, những dịp lễ hội như vậy chỉ cách vài phút di chuyển.</p>
+
+<h2>Tiềm năng cho thuê của FUTA Kim An gần biển Mỹ Khê</h2>
+<p>Căn hộ cho thuê ở Đà Nẵng thường được khách cân nhắc qua ba yếu tố: gần biển, gần trung tâm và dễ đi lại. FUTA Kim An gần biển Mỹ Khê có cả ba nhờ nằm giữa bãi biển và cầu Rồng. Căn 1 phòng ngủ hợp khách du lịch ngắn ngày và người đi làm độc thân; căn 2 – 3 phòng ngủ hợp gia đình hoặc nhóm khách thuê theo tháng.</p>
+<p>Quy mô khoảng 133 căn của FUTA Kim An gần biển Mỹ Khê cũng là điểm cần tính. Ít căn thì ít cạnh tranh cho thuê trong cùng tòa, thang máy và tiện ích đỡ quá tải mùa cao điểm. Đổi lại, phí quản lý và quy định cho thuê ngắn ngày cần hỏi kỹ khi dự án hoàn thiện. Giá thuê tham khảo các dự án ven biển, anh chị xem bài <a href="/thue-can-ho-bien-my-khe-gia-theo-du-an/">thuê căn hộ biển Mỹ Khê theo dự án</a>.</p>
+<p>Về đơn vị phát triển, FUTA Land từng phát triển FUTA Residence (tòa CT3 và CT7 thuộc <a href="/du-an/times-square-da-nang/">Times Square Đà Nẵng</a>) trên đường Võ Nguyên Giáp, đối diện biển Mỹ Khê. Theo <a href="https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>, ngày 12/5/2026 dự án này nhận thông báo kết quả kiểm tra công tác nghiệm thu hoàn thành từ Bộ Xây dựng và bước vào giai đoạn bàn giao; quy mô 560 căn hộ và 15 shophouse khối đế.</p>
+
+<h2>Những điều nên hỏi trước khi đặt chỗ</h2>
+<p>Trước khi giữ chỗ ở FUTA Kim An gần biển Mỹ Khê, anh chị nên hỏi rõ năm điều sau:</p>
+<ul>
+<li><strong>Giá và thanh toán:</strong> chủ đầu tư chưa công bố giá chính thức; chỉ nên xuống tiền khi có chính sách bán hàng bằng văn bản.</li>
+<li><strong>Pháp lý mở bán:</strong> hỏi giấy phép xây dựng, điều kiện huy động vốn và mẫu hợp đồng mua bán.</li>
+<li><strong>Tầm nhìn từng căn:</strong> dự án cách biển khoảng 300 m, nên căn nào nhìn được biển phải đối chiếu mặt bằng và hướng thực tế.</li>
+<li><strong>Thời gian bàn giao:</strong> dự án khởi công 06/09/2025; mốc bàn giao cần ghi rõ trong hợp đồng.</li>
+<li><strong>Nội quy cho thuê:</strong> tòa nhà có cho phép cho thuê ngắn ngày hay không, phí dịch vụ tính thế nào.</li>
+</ul>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Câu khách hỏi Hiệp nhiều nhất về dự án này là: cách biển 300 m thì có thấy biển không? Với một tòa 25 tầng, Hiệp nghĩ các tầng cao có lợi thế tầm nhìn, nhưng hướng nhìn từng căn vẫn phải đối chiếu mặt bằng chính thức trước khi chọn. FUTA Kim An gần biển Mỹ Khê hợp người muốn một căn vừa phải, sống được cả nhịp biển lẫn nhịp phố, và có thể cho thuê khi chưa dùng tới.</p>
+<p>Thông tin tổng quan dự án xem tại trang <a href="/du-an/futa-kim-an-da-nang/">FUTA Kim An Đà Nẵng</a>; muốn so sánh với các dự án khác dọc bờ biển, xem danh sách <a href="/can-ho-view-bien-da-nang-my-khe/">căn hộ view biển Đà Nẵng</a>.</p>
+<p>Anh chị muốn nhận mặt bằng, giá và chính sách FUTA Kim An khi chủ đầu tư công bố, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p class="src">Nguồn: thông tin dự án H&amp;A Residence (chủ đầu tư, nhà thầu Phước Thành, Tạp chí Công Thương); Tuổi Trẻ 14/5/2026, 19/10/2026 và 11/11/2026. Giá và chính sách chính thức theo chủ đầu tư.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'FUTA Kim An gần biển Mỹ Khê: cách biển 300 m, 25 tầng',
+			'desc'      => 'FUTA Kim An gần biển Mỹ Khê, mặt tiền Võ Văn Kiệt, phường An Hải, Đà Nẵng: cách biển khoảng 300 m, gần An Thượng, cầu Rồng. Xem tiềm năng cho thuê.',
+			'points'    => array(
+				'FUTA Kim An gần biển Mỹ Khê: mặt tiền Võ Văn Kiệt, phường An Hải, cách biển khoảng 300 m',
+				'1 tòa 25 tầng nổi, 2 tầng hầm, khoảng 133 căn hộ 1 – 3 phòng ngủ trên khu đất khoảng 1.200 m²',
+				'Gần phố du lịch An Thượng; qua cầu Rồng vào trung tâm Hải Châu chỉ vài phút',
+			),
+			'faq'       => array(
+				array( 'FUTA Kim An gần biển Mỹ Khê bao xa?', 'Theo thông tin dự án, khoảng 300 m tính từ lô 05 – A19 đường Võ Văn Kiệt, phường An Hải ra biển Mỹ Khê.' ),
+				array( 'FUTA Kim An có bao nhiêu căn hộ?', 'Khoảng 133 căn từ 1 đến 3 phòng ngủ (theo thông tin bán hàng), trong 1 tòa 25 tầng nổi và 2 tầng hầm.' ),
+				array( 'Giá FUTA Kim An bao nhiêu?', 'Chủ đầu tư chưa công bố giá chính thức. Liên hệ Hoàng Hiệp 0904 567 009 để nhận giá và chính sách khi có.' ),
+			),
+		),
+		'sources'  => array(
+			'https://tuoitre.vn/futa-residence-hoan-tat-nghiem-thu-chinh-thuc-ban-giao-can-ho-tai-tam-diem-bien-da-nang-20260514132041285.htm',
+			'https://tuoitre.vn/mbland-da-nang-de-xuat-lam-to-hop-kinh-te-dem-5000-ti-dong-mo-loi-tu-an-thuong-ra-bien-my-khe-100261019184042721.htm',
+			'https://tuoitre.vn/cau-rong-da-nang-se-phun-lua-thoi-khac-don-nam-moi-2027-100261111113510925.htm',
+		),
+	);
+
+	/* ---------------- 27/12 – loạt bài dự án đang mở bán: sunneva-island (NHÁP chờ anh Hiệp "đăng") ---------------- */
+	/* ---------------- Các loại biệt thự Sunneva Island: đơn lập, song lập, townhouse – chọn loại nào. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
+	$posts[] = array(
+		'slug'     => 'cac-loai-biet-thu-sunneva-island',
+		'title'    => 'Các loại biệt thự Sunneva Island: đơn lập, song lập hay townhouse – khác nhau ở đâu, hợp với ai?',
+		'excerpt'  => 'Sunneva Island trên đảo Đồng Nò có khoảng 390 sản phẩm chia 3 phân khu Habora, Centria, Rivera. So sánh biệt thự đơn lập, song lập và townhouse: vị trí trên đảo, giá tham khảo và nhu cầu phù hợp.',
+		'keyword'  => 'các loại biệt thự Sunneva Island',
+		'keywords_extra' => array( 'biệt thự đơn lập Sunneva Island', 'biệt thự song lập Sunneva Island', 'townhouse Sunneva Island', 'phân khu Habora Centria Rivera' ),
+		'project'  => 'sunneva-island',
+		'schedule' => '2099-01-01 00:00', // dự kiến 30/12/2026 17:30 – chờ anh Hiệp trả lời "đăng"
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Biệt thự Đà Nẵng', 'Sun Group', 'Ngũ Hành Sơn', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/sunneva-island/sunneva-island-phoi-canh-biet-thu-goc.jpg',
+		'image_alt' => 'Các loại biệt thự Sunneva Island: phối cảnh biệt thự góc ven sông (chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p><strong>Các loại biệt thự Sunneva Island</strong> gồm ba dòng chính: biệt thự đơn lập, biệt thự song lập và townhouse, cùng nằm trên đảo Đồng Nò, phường Hòa Quý (cũ), quận Ngũ Hành Sơn, Đà Nẵng. Dự án do Công ty Cổ phần Địa Cầu, thành viên Sun Group, làm chủ đầu tư; tên trong văn bản của thành phố là Khu đô thị ven sông Hòa Quý – Đồng Nò.</p>
+<p>Ba dòng sản phẩm dùng chung một hòn đảo bốn mặt giáp sông, nhưng khác nhau về vị trí, cách ở và mức tiền. Bài này đặt các loại biệt thự Sunneva Island cạnh nhau để anh chị biết nên hỏi kỹ dòng nào trước khi đi xem thực tế.</p>
+<!--hh-featured-->
+<h2>Các loại biệt thự Sunneva Island gồm những gì?</h2>
+<p>Theo các nguồn công khai, dự án rộng khoảng 26 ha (có nguồn ghi 22 ha), gồm khoảng 390 sản phẩm: khoảng 335 biệt thự đơn lập, song lập và 55 townhouse, kiến trúc Indochine. Các nguồn ghi tổng số căn từ 387 đến 390, nên con số chính xác anh chị cần đối chiếu với chủ đầu tư. Theo <a href="https://cafeland.vn/du-an/sunneva-island-khu-do-thi-sinh-thai-ven-song-tai-da-nang-3409.html" target="_blank" rel="noopener">CafeLand</a>, trong các loại biệt thự Sunneva Island, căn song lập có diện tích khoảng 240 – 250 m², căn đơn lập trên 300 m².</p>
+<table>
+<tr><th>Dòng sản phẩm</th><th>Nằm ở phân khu</th><th>Vị trí trên đảo</th><th>Giá tham khảo các đợt trước</th></tr>
+<tr><td>Biệt thự đơn lập</td><td>Habora, Rivera</td><td>Dãy ven sông, mũi đảo phía Đông quanh công viên</td><td>Chỉ từ khoảng 35 tỷ</td></tr>
+<tr><td>Biệt thự song lập</td><td>Habora, Centria, Rivera</td><td>Ven sông và nội khu</td><td>Chỉ từ khoảng 32 tỷ</td></tr>
+<tr><td>Townhouse</td><td>Centria</td><td>Hai dãy dọc trục giữa đảo</td><td>Chỉ từ khoảng 31 tỷ</td></tr>
+</table>
+<p>Giá các loại biệt thự Sunneva Island trong bảng là mặt bằng chào bán các đợt trước, chỉ để tham khảo. Giá chuyển nhượng hiện tại thay đổi theo vị trí, view sông và diện tích đất của từng căn. Tổng quan dự án, mặt bằng và tiện ích xem tại trang <a href="/du-an/sunneva-island/">Sunneva Island Đà Nẵng</a>.</p>
+
+<h2>Biệt thự đơn lập: riêng tư nhất, nhiều mặt thoáng</h2>
+<p>Trong các loại biệt thự Sunneva Island, đơn lập là dòng đứng riêng trên lô đất, không chung tường với căn bên cạnh. Theo mặt bằng phân khu, biệt thự đơn lập tập trung ở Habora (phía Tây – Bắc đảo, có dãy ven sông phía Bắc) và Rivera (phía Đông). Đặc biệt, mũi đảo phía Đông là một vòng biệt thự đơn lập bao quanh công viên nội khu.</p>
+<p>Căn đơn lập hợp gia đình nhiều thế hệ cần không gian riêng cho từng người, hoặc khách muốn một căn nhà thứ hai yên tĩnh bên sông. Đây cũng là dòng có giá vào cao nhất trong các loại biệt thự Sunneva Island, mức chào bán các đợt trước chỉ từ khoảng 35 tỷ (tham khảo), tùy căn giáp sông hay nằm trong nội khu.</p>
+<!--hh-img:img/sunneva-island/sunneva-island-phoi-canh-biet-thu-xanh.jpg|Các loại biệt thự Sunneva Island mang kiến trúc Indochine: phối cảnh mặt tiền biệt thự (chủ đầu tư)-->
+
+<h2>Biệt thự song lập: phổ biến nhất trên đảo</h2>
+<p>Song lập là hai căn ghép chung một bức tường, mỗi căn vẫn có lối vào và sân riêng. Dòng này có mặt ở cả ba phân khu Habora, Centria và Rivera, cả ở dãy ven sông lẫn nội khu, nên anh chị có nhiều lựa chọn vị trí nhất khi so các loại biệt thự Sunneva Island với nhau.</p>
+<p>Trong các loại biệt thự Sunneva Island, mức chào bán các đợt trước của song lập chỉ từ khoảng 32 tỷ (tham khảo), thấp hơn đơn lập. Song lập hợp gia đình muốn ở biệt thự ven sông nhưng cân đối ngân sách, hoặc hai gia đình thân quen muốn mua cạnh nhau. Khi xem căn, anh chị nên để ý căn bên kia bức tường chung đã có chủ hay chưa và hướng mặt tiền của từng căn.</p>
+
+<h2>Townhouse trục Centria: vào tiền thấp nhất</h2>
+<p>Townhouse là nhà phố liền kề, theo dữ liệu dự án có khoảng 55 căn, xếp thành hai dãy dọc các trục Ánh Dương 1 – 5 ở phân khu Centria, giữa đảo. Đây là dòng có mức vào thấp nhất trong các loại biệt thự Sunneva Island, chào bán các đợt trước chỉ từ khoảng 31 tỷ (tham khảo).</p>
+<p>Vì nằm trên trục giữa đảo, townhouse gần các tiện ích chung hơn các căn ở mũi đảo. Dòng này hợp người cần một căn nhà ở ổn định trong khu đô thị có cảnh quan, chưa cần sân vườn rộng như biệt thự. Công năng cụ thể từng tầng anh chị nên xin bản vẽ từ chủ đầu tư để xem trước.</p>
+
+<h2>Ba phân khu Habora, Centria, Rivera nằm ở đâu?</h2>
+<p>Các loại biệt thự Sunneva Island phân bố trên ba phân khu. Habora ở phía Tây – Bắc, gồm song lập và đơn lập dọc các trục Ánh Dương 3 – 17, có công viên giữa phân khu. Centria là trục giữa đảo với hai dãy townhouse và song lập. Rivera ở phía Đông, gồm song lập và đơn lập, mũi đảo là công viên nội khu. Vành ngoài đảo là công viên ven sông và đường dạo bộ, chung cho mọi căn.</p>
+<p>Chủ nhà các loại biệt thự Sunneva Island đi lại qua hai cầu: phía Bắc sang đường Chương D, phía Nam sang KĐT Nam Hòa Xuân. Tiện ích nội khu gồm khu thể thao, khu phát triển giáo dục, nhà sinh hoạt cộng đồng và hồ bơi. Sunneva Island liền kề <a href="/du-an/sun-riverpolis/">Sun Riverpolis</a> và đối diện <a href="/du-an/sun-neo-city/">Sun NeO City</a> Hòa Xuân, cùng cụm đô thị ven sông của Sun Group phía Nam Đà Nẵng.</p>
+
+<h2>Chọn loại nào theo nhu cầu?</h2>
+<p>Các loại biệt thự Sunneva Island khác nhau ở cách ở nhiều hơn ở vị trí chung. Bảng dưới tóm tắt cách chọn các loại biệt thự Sunneva Island theo những nhu cầu khách hay đặt ra:</p>
+<table>
+<tr><th>Nhu cầu</th><th>Nên xem</th><th>Lý do</th></tr>
+<tr><td>Riêng tư, nhiều thế hệ, nhà nghỉ bên sông</td><td>Biệt thự đơn lập Habora hoặc Rivera</td><td>Không chung tường, có dãy ven sông và vòng mũi đảo</td></tr>
+<tr><td>Ở biệt thự ven sông, cân đối ngân sách</td><td>Biệt thự song lập</td><td>Có ở cả ba phân khu, giá vào thấp hơn đơn lập</td></tr>
+<tr><td>Nhà ở ổn định, gần tiện ích chung</td><td>Townhouse Centria</td><td>Trục giữa đảo, mức vào thấp nhất dự án</td></tr>
+</table>
+
+<h2>Người nước ngoài mua được những căn nào?</h2>
+<p>Tháng 11/2024, Đà Nẵng công bố đợt 4 danh sách dự án cho phép tổ chức, cá nhân nước ngoài sở hữu nhà ở; Khu đô thị ven sông Hòa Quý – Đồng Nò được sở hữu tối đa 250 trên 390 biệt thự. Đây là hạn mức tối đa cho các loại biệt thự Sunneva Island, không phải số căn còn trống. Người Việt Nam sở hữu lâu dài; người nước ngoài sở hữu có thời hạn theo Luật Nhà ở. Danh sách đầy đủ xem tại bài <a href="/du-an-nguoi-nuoc-ngoai-duoc-mua-da-nang-2026/">dự án người nước ngoài được mua tại Đà Nẵng</a>.</p>
+<p>Về điều kiện mở bán, tháng 8/2022 Sở Xây dựng Đà Nẵng thống nhất cho chủ đầu tư mở bán 70 căn biệt thự hình thành trong tương lai tại dự án, theo tin của <a href="https://baodanang.vn/70-biet-thu-tai-du-an-khu-do-thi-ven-song-hoa-quy-dong-no-duoc-phep-mo-ban-3182458.html" target="_blank" rel="noopener">Báo Đà Nẵng</a>. Văn bản cũng yêu cầu chủ đầu tư có ngân hàng bảo lãnh nghĩa vụ tài chính trước khi bán nhà hình thành trong tương lai.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Câu khách hỏi Hiệp nhiều nhất khi xem các loại biệt thự Sunneva Island là chênh vài tỷ giữa song lập và đơn lập có đáng không. Hiệp thường mở mặt bằng ra trước: cùng là đơn lập, căn trong vòng mũi đảo Rivera quanh công viên và căn nội khu Habora cho cảm giác ở rất khác, nên so từng vị trí cụ thể sẽ rõ hơn so theo tên dòng sản phẩm.</p>
+<p>Dù chọn dòng nào trong các loại biệt thự Sunneva Island, trước khi đặt cọc anh chị nên hỏi rõ:</p>
+<ul>
+<li>Căn đang xem mua từ chủ đầu tư hay nhận chuyển nhượng; giấy tờ hiện có của căn đó.</li>
+<li>Diện tích đất, diện tích sàn và bản vẽ công năng từng tầng.</li>
+<li>Tình trạng xây dựng, bàn giao thực tế của căn – các nguồn ghi mốc bàn giao khác nhau.</li>
+<li>Với khách nước ngoài: hạn mức còn lại trong 250 căn được phép sở hữu.</li>
+</ul>
+<p>Anh chị cần giỏ hàng các loại biệt thự Sunneva Island đang có, bản vẽ từng dòng hay lịch xem đảo thực tế, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Các loại biệt thự Sunneva Island: 3 dòng, chọn loại nào',
+			'desc'      => 'Các loại biệt thự Sunneva Island trên đảo Đồng Nò, Ngũ Hành Sơn, Đà Nẵng: đơn lập, song lập, townhouse ở phân khu nào, giá tham khảo và hợp với ai.',
+			'points'    => array(
+				'Các loại biệt thự Sunneva Island: khoảng 390 sản phẩm gồm biệt thự đơn lập, song lập và khoảng 55 townhouse, kiến trúc Indochine',
+				'Đảo chia 3 phân khu: Habora (Tây – Bắc), Centria (trục giữa, có townhouse), Rivera (phía Đông, vòng đơn lập quanh công viên mũi đảo)',
+				'Giá chào bán các đợt trước tham khảo: townhouse chỉ từ khoảng 31 tỷ, song lập từ khoảng 32 tỷ, đơn lập từ khoảng 35 tỷ',
+			),
+			'faq'       => array(
+				array( 'Các loại biệt thự Sunneva Island gồm những dòng nào?', 'Dự án có biệt thự đơn lập, biệt thự song lập và townhouse, tổng khoảng 390 sản phẩm trên đảo Đồng Nò, chia 3 phân khu Habora, Centria, Rivera.' ),
+				array( 'Biệt thự Sunneva Island giá bao nhiêu?', 'Theo mặt bằng chào bán các đợt trước (tham khảo): townhouse chỉ từ khoảng 31 tỷ, song lập từ khoảng 32 tỷ, đơn lập từ khoảng 35 tỷ; giá chuyển nhượng hiện tại tùy vị trí và view sông.' ),
+				array( 'Người nước ngoài có mua được biệt thự Sunneva Island không?', 'Có. Dự án nằm trong đợt 4 (11/2024) danh sách cho phép người nước ngoài sở hữu, tối đa 250 trên 390 biệt thự; cần hỏi chủ đầu tư hạn mức còn lại.' ),
+			),
+		),
+		'sources'  => array(
+			'https://baodanang.vn/70-biet-thu-tai-du-an-khu-do-thi-ven-song-hoa-quy-dong-no-duoc-phep-mo-ban-3182458.html',
+			'https://cafeland.vn/du-an/sunneva-island-khu-do-thi-sinh-thai-ven-song-tai-da-nang-3409.html',
+		),
+	);
+
 	return $posts;
 }
 

@@ -2355,6 +2355,42 @@
             "title": "Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m²",
             "publish": "2099-01-01 00:00",
             "file": "bai/gia-dat-cu-the-da-nang-12-2026.txt"
+        },
+        {
+            "slug": "song-o-fpt-city-da-nang-hop-ai",
+            "title": "Sống ở FPT City Đà Nẵng: trường học, tiện ích, kết nối và ai hợp an cư trong khu đô thị 181 ha",
+            "publish": "2099-01-01 02:00",
+            "file": "bai/song-o-fpt-city-da-nang-hop-ai.txt"
+        },
+        {
+            "slug": "chon-can-ho-grand-marina-da-nang",
+            "title": "Chọn căn hộ Grand Marina Đà Nẵng: 1PN, 2PN hay 3PN, view vịnh Đà Nẵng hay sông Cu Đê trên trục Nguyễn Tất Thành",
+            "publish": "2099-01-01 04:00",
+            "file": "bai/chon-can-ho-grand-marina-da-nang.txt"
+        },
+        {
+            "slug": "mat-bang-can-ho-mia-center-point",
+            "title": "Mặt bằng căn hộ MIA Center Point: căn A, B, C 2PN, Dual Key 97,7 m² và duplex – loại nào hợp anh chị?",
+            "publish": "2099-01-01 06:00",
+            "file": "bai/mat-bang-can-ho-mia-center-point.txt"
+        },
+        {
+            "slug": "cong-vien-dam-sen-sun-riverpolis",
+            "title": "Công viên Đầm Sen Sun Riverpolis: sống cạnh đường chạy bộ ven sông, đọc mặt bằng block trước khi chọn lô",
+            "publish": "2099-01-01 08:00",
+            "file": "bai/cong-vien-dam-sen-sun-riverpolis.txt"
+        },
+        {
+            "slug": "futa-kim-an-gan-bien-my-khe",
+            "title": "FUTA Kim An gần biển Mỹ Khê: sống trên trục Võ Văn Kiệt, giữa bãi biển và cầu Rồng",
+            "publish": "2099-01-01 10:00",
+            "file": "bai/futa-kim-an-gan-bien-my-khe.txt"
+        },
+        {
+            "slug": "cac-loai-biet-thu-sunneva-island",
+            "title": "Các loại biệt thự Sunneva Island: đơn lập, song lập hay townhouse – khác nhau ở đâu, hợp với ai?",
+            "publish": "2099-01-01 12:00",
+            "file": "bai/cac-loai-biet-thu-sunneva-island.txt"
         }
     ]
 }
