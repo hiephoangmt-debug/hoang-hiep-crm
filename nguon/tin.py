@@ -109,5 +109,6 @@ for x in TIN:
     if x['s']=='penthouse-spana-tower-tang-22': x['sua']='2026-12-28'
 from tin_nghi_le import gan as _nl;_nl(TIN)
 from tin_spana05 import gan as _s5;_s5(TIN)
+from tin_downtown import gan as _dt;_dt(TIN)
 from tin_chungnhan import khoa
 TIN.sort(key=khoa,reverse=True)
