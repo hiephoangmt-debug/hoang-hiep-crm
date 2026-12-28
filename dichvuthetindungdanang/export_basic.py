@@ -269,6 +269,10 @@ MONEY_CARDS = (
     + '<ul><li>Tiểu thương nộp tiền cuối ngày</li><li>Cần tiền mặt khi ATM xa, hết tiền</li><li>Phí báo trước khi làm</li></ul>'
     + '<a href="https://www.dichvuthetindungdanang.com/dich-vu-nop-tien-chuyen-tien-tai-da-nang/" class="more">Xem chi tiết nộp, chuyển tiền →</a>\n      </article>')
 
+# Thẻ xác minh Google Search Console của www.the-tin-dung-da-nang.com – không xoá, Google kiểm tra lại định kỳ
+GSC_TAG = '<meta name="google-site-verification" content="niab1SzGggrGcyes6Zl039iIvBbj1AKueAwvAeBoJYI"/>'
+
+
 def main():
     out = os.path.join(HERE, "basic"); os.makedirs(out, exist_ok=True)
     srcs = [(os.path.join(HERE, "ladipage", f), f) for f in sorted(os.listdir(os.path.join(HERE, "ladipage")))]
@@ -278,6 +282,7 @@ def main():
         s = s.replace("<option>Rút tiền ví trả sau</option>", "<option>Rút tiền ví trả sau</option><option>Nộp, chuyển tiền</option>")
         if name == "index.html":
             s = s.replace(VI_CARD_END, VI_CARD_END + MONEY_CARDS, 1)
+            s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + GSC_TAG, 1)
         s = s.replace("</aside>", SIDE_GO + "</aside>", 1) if '<aside class="side"' in s else s
         s = re.sub(r'(<section class="phero">\s*<div class="container">)', lambda m: m.group(1) + hero_side(name), s, count=1)
         if name != "old-home.html" and '<p class="disclaimer">' in s:
