@@ -106,3 +106,4 @@
 .cnd .im:has(img[src*=fpt-plaza-4]){aspect-ratio:1280/854!important}.cnd button:has(img[src*=fpt-plaza-4]){flex-basis:min(420px,56%)}@media(max-width:620px){.cnd button:has(img[src*=fpt-plaza-4]){flex:none;width:100%}}
 @media(max-width:600px){.ha figure:last-child:nth-child(odd){grid-column:1/-1}}
 #vi-tri .doc+.ts.kc{margin-top:22px!important}
+body:has(img[src*="mau-sp-4"]) .cm.c4:has(img[src*="mau-sp-4"]){grid-template-columns:1fr 1fr!important}.cm.c4:has(img[src*="mau-sp-4"]) .im,.cm.c4:has(img[src*="mau-sp-4"]) .im img{aspect-ratio:16/9!important;height:auto!important}@media(max-width:600px){body:has(img[src*="mau-sp-4"]) .cm.c4:has(img[src*="mau-sp-4"]){grid-template-columns:1fr!important}}
