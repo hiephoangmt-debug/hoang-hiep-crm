@@ -4,7 +4,7 @@
 #   lh   : "TATI Collection – Nhấp Zalo/Gọi" (7966046368)
 #   hs   : "Tuyển dụng – Gửi hồ sơ ứng tuyển" (7926082695)
 import glob,re
-NHAN={'lead':'','lh':'','hs':''}
+NHAN={'lead':'eEsWCMGNuNYdEJO0haAD','lh':'MV9XCKDxwNYdEJO0haAD','hs':'QgUACIfZucMdEJO0haAD'}
 def ma():
     n=','.join(f"{k}:'{v}'" for k,v in NHAN.items())
     return ('<!-- gads -->\n<script async src="https://www.googletagmanager.com/gtag/js?id=AW-872503827"></script>\n<script>'
