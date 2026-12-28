@@ -217,3 +217,5 @@ T('Chọn năm','Choose a year');T('Chuyện thường ngày','Everyday stories'
 for _n in {x['ng'][6:] for x in VH if x['ng']}: T(f'Năm {_n}',_n)
 from van_hoa_dai import noi as _noi
 _noi(VH,T)
+from van_hoa_live import gan as _live
+_live(VH,T)
