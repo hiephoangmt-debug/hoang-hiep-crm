@@ -2,7 +2,7 @@
 /**
  * Penthouse Spana Tower: thêm 1 ảnh "không gian trần cao 7 m" từ poster Sun Property anh Hiệp gửi 28/12/2026
  * (đã cắt bỏ logo và chữ quảng cáo). Không ghi "ảnh thực tế": công trường 16/12/2026 mới lên khoảng tầng 17, penthouse ở tầng 22.
- * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 28/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -3,7 +3,7 @@
  * Penthouse Spana Tower – CSƯĐ 05/Spana Tower/SPG/12-2026 (áp dụng từ 28/12/2026, anh Hiệp gửi 28/12/2026):
  * giữ nguyên chiết khấu (quà an cư 3%, không vay 5%, TTS 95% 5% đến 25/01/2027, HTLS 22 tháng, Sun Early Key 70-30);
  * điểm mới: tiền cọc penthouse khi ký HĐTHNV là 300 triệu. Không đăng mã căn, không đăng giá mẫu trong phiếu tính giá.
- * NHÁP: chưa require trong hh-crm.php / packaging cho tới khi anh Hiệp trả lời "đăng".
+ * Anh Hiệp duyệt "đăng" 28/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
