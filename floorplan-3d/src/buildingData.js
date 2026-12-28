@@ -31,6 +31,7 @@ const ORIENT_LEFT = { 24: [3, 0], 25: [0, 1], 26: [1, 0], 27: [1, 0], 28: [1, 0]
 export const SLOT_ORIENT = {
   ...Object.fromEntries(Object.entries(ORIENT_LEFT).flatMap(([k, [r, m]]) => [[k, { k: r, m: !!m }], [MIRROR[k], { k: (4 - r) % 4, m: !m }]])),
   29: { k: 0, m: false }, 30: { k: 0, m: false }, 31: { k: 0, m: true }, 32: { k: 0, m: true },
+  12: { k: 3, m: false }, 17: { k: 1, m: true },
   16: { k: 2, m: false }, 15: { k: 2, m: true }, '12B': { k: 2, m: false }, '12A': { k: 2, m: true },
 };
 /** Góc bo của tòa trùng góc căn (bán kính m) */
@@ -134,9 +135,16 @@ export const DEFAULT_UNIT = {
   27: 'studio', '02': 'studio', 28: '1pn', '01': '1pn',
   25: 'studio', '03A': 'studio', 18: 'studio', 11: 'studio', 20: 'studio-b', '09': 'studio-b',
   23: '1pn-plus-b', 22: '1pn-plus-b', 21: '1pn-plus-b', '06': '1pn-plus-b', '07': '1pn-plus-b', '08': '1pn-plus-b',
-  17: '1pn-plus-c', 12: '1pn-plus-c',
+  17: '1pn-plus', 12: '1pn-plus', // góc kính cong + lô gia (bản vẽ CĐT 9,63 × 6,545 m); tầng 2–6 xem unitOf
   29: '2pn-c', 32: '2pn-c', 30: '2pn-1wc', 31: '2pn-1wc', 16: '2pn-1wc', 15: '2pn-1wc', '12B': '2pn-1wc', '12A': '2pn-1wc',
 };
+/** Căn 12, 17 tầng 2–6: mặt ngoài phẳng, máy giặt ngoài sân (mặt bằng tầng 3, 3A, 5, 6); tầng 7 trở lên có góc kính cong + lô gia */
+const FLAT = new Set(['02', '03', '03A', '05', '06']);
+export const isFlat = (code, floor) => (code === '12' || code === '17') && FLAT.has(floor);
+export const unitOf = (code, floor) => (isFlat(code, floor) ? '1pn-plus-c' : DEFAULT_UNIT[code]);
+export const orientOf = (code, floor) => (isFlat(code, floor) ? { k: 0, m: code === '17' } : SLOT_ORIENT[code]);
+/** Dáng sân theo tầng của căn 12, 17: tầng 3, 3A mép thẳng; tầng 5 bo góc */
+export const gardenShapeOf = (code, floor) => (isFlat(code, floor) && (floor === '03' || floor === '03A') ? { round: null } : {});
 /** Vị trí đang ghép tạm (mặt bằng chưa đúng căn thật) */
 export const PROVISIONAL = new Set();
 
@@ -173,7 +181,7 @@ export function gardenOf(floor, slot) { const a = GARDEN_AREA[floor]?.[slot]; re
  */
 export const GARDEN_SHAPE = { '05': { wrap: null, round: 'start' }, 27: { bevel: 'endIn', fixDepth: 1.4 }, '02': { bevel: 'endIn', fixDepth: 1.4 }, 28: { span: [0, 2.4], bevel: 'start' }, '01': { span: [0, 2.4], bevel: 'start' } };
 /** Căn mẫu sân vườn tương ứng với căn gốc */
-export const GARDEN_UNIT = { '1pn-plus-b': 'sv-1pn-plus', '2pn-1wc': 'sv-2pn-1wc', '2pn-b': 'sv-2pn-2wc', '3pn': 'sv-3pn', studio: 'sv-studio', 'studio-b': 'sv-studio-b', '1pn': 'sv-1pn', '1pn-plus-c': 'sv-1pn-plus-l', '2pn-c': 'sv-2pn-c', '2pn-a': 'sv-2pn-a' };
+export const GARDEN_UNIT = { '1pn-plus-b': 'sv-1pn-plus', '2pn-1wc': 'sv-2pn-1wc', '2pn-b': 'sv-2pn-2wc', '3pn': 'sv-3pn', studio: 'sv-studio', 'studio-b': 'sv-studio-b', '1pn': 'sv-1pn', '1pn-plus-c': 'sv-1pn-plus-l', '1pn-plus': 'sv-1pn-plus-goc', '2pn-c': 'sv-2pn-c', '2pn-a': 'sv-2pn-a' };
 
 export function residentialFloors(top) {
   const out = [];

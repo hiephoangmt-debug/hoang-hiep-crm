@@ -147,6 +147,7 @@ export function gardenUnit(base, spec) {
   else if (!(wrap && !cornerAtStart)) wall([L, roundEnd ? D - RR : D], [L, 0]);
   const aS = roundStart && !cw ? arcPts(true) : null, aE = roundEnd ? arcPts(false) : null;
   for (const a of [aS, aE]) if (a) for (let i = 0; i < NA; i++) wall(a[i], a[i + 1]);
+  const near2 = (w) => Math.hypot((w.a.x + w.b.x) / 2 - (side === 'left' ? bb.x0 : bb.x1), (w.a.y + w.b.y) / 2 - bb.y0) < 2.4;
   const gp = [[0, 0], [L, 0], ...(aE ? aE.slice().reverse() : [[bevE ? L - D : L, D]]), ...(aS ? aS.slice().reverse().map((q) => q).reverse() : [[bevS ? -D : 0, D]])];
   if (notch) {
     // ô khuyết: nền cỏ + lan can kính phía ngoài, vài chậu cây
@@ -162,6 +163,26 @@ export function gardenUnit(base, spec) {
     const inner = []; for (let i = 0; i <= 16; i++) { const a = (i / 16) * Math.PI / 2; inner.push([Rc - Rc * Math.sin(a), -Rc + Rc * Math.cos(a)]); }
     plan.rooms.push({ id: uid(), name: 'Ban công sân vườn', floor: 'grass', points: [[L, 0], [L, D], ...cwArc, ...inner.reverse()].map((q) => P(...q)) });
   } else plan.rooms.push({ id: uid(), name: 'Ban công sân vườn', floor: 'grass', points: (aS ? [[0, 0], [L, 0], ...(aE ? aE.slice().reverse() : [[L, D]]), ...aS] : gp).map((q) => P(...q)) });
+  // fillCorner: phần nằm giữa kính cong của căn và góc khung căn cũng là sân
+  if (spec.garden.fillCorner) {
+    const gl = plan.openings.filter((q) => q.glass && q.height > 2).map((q) => plan.walls.find((w) => w.id === q.wallId)).filter((w) => w && wallLength(w) < 0.6 && near2(w));
+    const pts = []; for (const w of gl) for (const q of [w.a, w.b]) if (!pts.some((r) => Math.hypot(r.x - q.x, r.y - q.y) < 0.02)) pts.push({ ...q });
+    if (pts.length > 2) {
+      const cx = side === 'left' ? bb.x0 : bb.x1; pts.sort((a, b) => a.y - b.y);
+      const e = pts[pts.length - 1], lo = Math.min(...lgPoly.map((q) => q.y));
+      const old = plan.rooms.find((r) => r.name === 'Ban công sân vườn');
+      // gộp thành một nền cỏ liền: dải sân ngoài + phần góc sát kính cong + dải sát tường phòng ngủ
+      const outer = aS.map((q) => P(...q)), end = [P(L, D), P(L, 0)];
+      old.points = [{ x: cx, y: pts[0].y }, ...pts, { x: e.x, y: lo }, { x: cx, y: lo }, end[1], end[0], ...outer];
+      const w = { id: uid(), a: { x: cx, y: pts[0].y }, b: { ...pts[0] }, thickness: 0.12, height: 1.1 };
+      plan.walls.push(w);
+    }
+  }
+  // bedDoor: cửa phòng ngủ ra sân
+  if (spec.garden.bedDoor) {
+    const w = plan.walls.find((x) => onEdge(x.a) && onEdge(x.b) && Math.abs(wallLength(x) - 1.644) < 0.05);
+    if (w) plan.openings.push({ id: uid(), wallId: w.id, type: 'door', t: 0.68, width: 0.8, height: 2.1, sill: 0 });
+  }
   const rotOut = { top: 0, bottom: 180, left: 270, right: 90 }[side];
   const add = (type, u, v, rot = 0, extra = {}) => { const p = P(u, v); plan.furniture.push({ id: uid(), type, x: +p.x.toFixed(3), y: +p.y.toFixed(3), rot, ...extra }); };
   const rotU = side === 'top' || side === 'bottom' ? 0 : 90; // xoay để cạnh dài của đồ chạy dọc mép sân
