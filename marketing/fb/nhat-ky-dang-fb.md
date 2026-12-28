@@ -631,3 +631,7 @@
 | 27/12/2026 | Casamia | 19:30 | Hỏi đáp 14: không vay – lãi suất 11% tiền trả sớm, CK 5% / 2–4%, thân thiết +1%; Threads 19:35 (487575469), TikTok 19:45 (487575507) | 487574580 |
 | 27/12/2026 | Hoàng Hiệp | 11:00 | VIDEO (anh Hiệp gửi) Khu thương mại tự do 1.881 ha – "biến Đà Nẵng thành Dubai?", bìa chữ to 2 giây đầu; Reel, link /khu-thuong-mai-tu-do-da-nang/ ở bình luận (thay lượt 11:00) | 487645419 |
 | 27/12/2026 | Hoàng Hiệp | 12:25 | VIDEO khu thương mại tự do – BẢN LÀM NÉT (phóng 1080×1920 + làm nét) đăng lại vì anh Hiệp báo bản 11:00 mờ (file gốc 540×960); bản 11:00 (487645419) anh xoá tay | 487737211 |
+| 28/12/2026 | Sun | 09:00 (bài web 27/12 18:30) Sổ hồng Sun Ponte Residence – thẻ -fb của web (489109320) + Threads 09:05 (489109854), TikTok 09:15 (489117114) | /sun-ponte-residence-co-so-hong/ |
+| 28/12/2026 | Casamia | 09:30 Hỏi đáp 15 – thô hay nội thất, thẻ casamia-hoi-dap-15-2812-x + 3 ảnh thật 18/12 (489109719) + Threads 09:35 (489117661), TikTok 09:45 (489117742) | /du-an/casamia-balanca-hoi-an/ |
+| 28/12/2026 | Sun | 19:00 Sun Solar – tiện ích tầng 5 & bể bơi bốn mùa tầng 20, thẻ sun-solar-tien-ich-2812-x (489117802) + Threads 19:05 (489143436), TikTok 19:15 (489144615) | /du-an/sun-solar-residence/ |
+| 28/12/2026 | Casamia | 19:30 Hỏi đáp 16 – CĐT thuê lại, thẻ casamia-hoi-dap-16-2812-x + 3 phối cảnh (489117886) + Threads 19:35 (489148798), TikTok 19:45 (489148994) | /du-an/casamia-balanca-hoi-an/ |
