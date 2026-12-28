@@ -1,4 +1,4 @@
-# Da Nang Downtown. Nguon: VnEconomy, Tuoi Tre, PLO 8/2025; danangsundowntown.vn (cap nhat 12/2026). Phoi canh: Sun Group, lay tu danangfantasticity.com 19/8/2025. Anh sa ban: anh Hiep chup, Drive 1.Downtown, tai len 21/01/2026.
+# Da Nang Downtown. Nguon: VnEconomy, Tuoi Tre, PLO 8/2025; danangsundowntown.vn (cap nhat 12/2026). Phoi canh: Sun Group, lay tu danangfantasticity.com 19/8/2025. Khong dung anh chup sa ban (anh Hiep dan 28/12/2026).
 from tin_sau2 import EN,TK,_k,_t
 def gan(T):
     s='da-nang-downtown-thap-408-m-ben-song-han'
@@ -18,8 +18,7 @@ def gan(T):
       dict(h3=('Nhà hát 4.000 chỗ','A 4,000-seat theatre')),('Nhà hát rộng hơn 9.000 m², có khán phòng opera và phòng đa năng. Bên cạnh là bảo tàng và trung tâm triển lãm.','The theatre covers more than 9,000 m², with an opera hall and a multi-purpose hall. A museum and exhibition centre sit beside it.'),
       dict(hinh='downtown-nha-hat.jpg',n=('Nhà hát Da Nang Downtown nhìn từ sông Hàn. Phối cảnh: Sun Group','The Da Nang Downtown theatre seen from the Han River. Artist’s impression: Sun Group')),
       dict(h3=('Phố thương mại ven sông','Riverside shopping streets')),('Những dãy nhà thấp tầng nằm dọc kênh nước và bờ sông. Đây là phần đang lên khung trước.','Low-rise rows line the canals and the riverbank. This is the part rising first.'),
-      dict(h3=('Công viên và mặt nước','Parks and water')),('Giữa khu là công viên có đầm và kênh nước. Trên sa bàn còn thấy bến tàu, khu trẻ em và sân thể thao.','A park with a lagoon and canals lies at the centre. The scale model also shows a pier, a children’s area and sports courts.'),
-      dict(hinh='downtown-sa-ban.jpg',n=('Sa bàn Da Nang Downtown bên sông Hàn, ảnh tháng 1/2026, đã chỉnh sáng','The Da Nang Downtown scale model by the Han River, photo of January 2026, brightened'))]),
+      dict(h3=('Công viên và mặt nước','Parks and water')),('Giữa khu là công viên có đầm và kênh nước. Thiết kế còn có bến tàu, khu trẻ em và sân thể thao.','A park with a lagoon and canals lies at the centre. The design also includes a pier, a children’s area and sports courts.')]),
      (('Tiến độ Da Nang Downtown tháng 12/2026','Progress at Da Nang Downtown, December 2026'),[
       dict(dong=[(('19/08/2025','19/08/2025'),('Khởi công','Groundbreaking')),(('03/09/2025','03/09/2025'),('Khu vui chơi cũ dừng đón khách','The old amusement park closes to visitors')),(('18/10/2026','18/10/2026'),('Một số khối nhà thấp tầng đã lên khung bê tông','Some low-rise blocks have their concrete frames')),(('01/12/2026','01/12/2026'),('Khu thấp tầng tiếp tục thi công, cẩu tháp đang chạy','Low-rise work continues with tower cranes running'))]),
       ('Trong các ảnh hiện trường tới tháng 12/2026, tòa tháp chưa lên khỏi mặt đất. Muốn đứng trên đài quan sát ấy, mình còn phải chờ nhiều năm.','In site photos up to December 2026, the tower had not yet risen above ground. Standing on that observation deck is still years away.')]),
