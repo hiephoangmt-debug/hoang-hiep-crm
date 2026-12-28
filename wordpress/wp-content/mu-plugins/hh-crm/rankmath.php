@@ -287,16 +287,6 @@ function hh_rm_sync_project_title( $post ) {
 add_action( 'admin_init', 'hh_rm_fill_keywords' );
 // Sau mỗi lần tự cập nhật: áp tiêu đề / từ khoá mới ngay (không chờ anh vào trang quản trị), xoá đệm đúng trang đổi.
 add_action( 'hh_su_after', static fn() => hh_rm_fill_keywords( true ), 20 );
-// Lần tự cập nhật chạy bằng code cũ nên có thể bỏ lỡ tiêu đề mới: lượt tải trang đầu tiên của phiên bản mới cũng đồng bộ (mỗi phiên bản một lần).
-add_action(
-	'init',
-	static function () {
-		if ( get_option( 'hh_rm_kw_done' ) !== HH_CRM_VERSION && ! wp_doing_ajax() ) {
-			hh_rm_fill_keywords( true );
-		}
-	},
-	99
-);
 function hh_rm_fill_keywords( $force = false ) {
 	if ( get_option( 'hh_rm_kw_done' ) === HH_CRM_VERSION || ( ! $force && ! current_user_can( 'edit_posts' ) ) ) {
 		return;
