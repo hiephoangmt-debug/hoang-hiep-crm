@@ -219,3 +219,6 @@ bo_bai_gop(G)
 for _d in ('tin-tuc','van-hoa','du-an','en')+tuple(d for _,d,_,_ in MT if d):
     _p=f'{G}/site/{_d}'
     if os.path.isdir(_p): open(_p+'/.htaccess','w').write('<IfModule mod_headers.c>\n<FilesMatch "\\.html$">\nHeader set Cache-Control "no-cache"\n</FilesMatch>\n</IfModule>\n')
+
+# ma Google Ads cho moi trang (xem nguon/gads.py)
+import gads;gads.gan(G)
