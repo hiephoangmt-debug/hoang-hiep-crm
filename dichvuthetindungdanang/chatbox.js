@@ -5,11 +5,12 @@
   var CRM = 'https://script.google.com/macros/s/AKfycbzJxDXzFGBt0fZi-18p5ZIYFtMJtRSSidJWFyIL0AHC1RezxptJ2ZbAxfgFb_DColkX/exec';
   var SITE = 'https://www.the-tin-dung-da-nang.com/';
   var FEES = '<b>Rút tiền:</b> Visa 1,8% · JCB/Mastercard 1,9% · thẻ Sacombank, VPBank 1,9%<br><b>Đáo hạn:</b> Visa 1,9% · JCB/Mastercard 2,0% · thẻ Sacombank, VPBank 2,1%';
-  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Hỏi phí / tư vấn', '💬 Nhắn Zalo'];
+  var SERVICES = ['Rút tiền thẻ tín dụng', 'Đáo hạn thẻ tín dụng', 'Rút tiền ví trả sau', 'Nộp, chuyển tiền', 'Hỏi phí / tư vấn', '💬 Nhắn Zalo'];
   var ZALO = 'https://zalo.me/0909669325';
 
   /* Câu hỏi thường gặp – trả lời tự động theo từ khoá */
   var FAQ = [
+    [/nộp tiền|nop tien|chuyển tiền|chuyen tien|vào tài khoản|vao tai khoan|từ tài khoản|tu tai khoan/i, 'Bên em <b>nộp tiền, chuyển tiền tận nơi</b> tại Đà Nẵng: nộp tiền trả nợ thẻ tín dụng, nộp tiền mặt vào tài khoản, hoặc giao tiền mặt khi anh/chị chuyển khoản. Đếm tiền trước mặt, báo phí trước. <a href="https://www.dichvuthetindungdanang.com/dich-vu-nop-tien-chuyen-tien-tai-da-nang/" target="_blank">Xem chi tiết</a>.'],
     [/phí|bao nhiêu %|bao nhieu %|mấy %|may %|giá|gia bao/i, 'Phí hiện tại:<br>' + FEES + '<br>Báo phí trước, đồng ý mới làm, có hoá đơn.'],
     [/bao lâu|mấy phút|may phut|nhanh không|lâu không/i, 'Mỗi giao dịch xong khoảng <b>15 phút</b>. Đặt lịch tận nơi thì nhân viên có mặt sau khoảng 20–30 phút.'],
     [/tận nơi|tan noi|đến nhà|den nha|ở đâu|o dau|địa chỉ|dia chi|cửa hàng|quận|huyện/i, 'Bên em hỗ trợ <b>tận nơi khắp Đà Nẵng</b> (Hải Châu, Thanh Khê, Sơn Trà, Ngũ Hành Sơn, Liên Chiểu, Cẩm Lệ, Hòa Vang, Điện Bàn) và có cửa hàng ở đường Nguyễn Thị Minh Khai & Lê Hữu Trác.'],
@@ -114,17 +115,18 @@
         if (window.__ttdZalo) window.__ttdZalo('chatbox'); else window.open(ZALO, '_blank');
         bot('Đang mở Zalo để anh/chị nhắn trực tiếp ạ. Nếu chưa mở được, bấm <a href="' + ZALO + '" target="_blank" rel="noopener">vào đây</a>.');
         bot('Hoặc để lại <b>số điện thoại</b> ở đây, nhân viên gọi lại báo phí trong 5 phút.');
-        choices(SERVICES.slice(0, 3), pickService);
+        choices(SERVICES.slice(0, 4), pickService);
         return;
       }
       if (t === 'Hỏi phí / tư vấn') {
         bot('Phí hiện tại:<br>' + FEES);
         bot('Anh/chị cần làm dịch vụ nào ạ?');
-        choices(SERVICES.slice(0, 3), pickService);
+        choices(SERVICES.slice(0, 4), pickService);
         return;
       }
       lead.service = t;
       bot(t === 'Đáo hạn thẻ tín dụng' ? 'Dạ, đáo hạn xong khoảng 15 phút, phí từ 1,9%. Anh/chị cần đáo hạn khoảng <b>bao nhiêu tiền</b> ạ?'
+        : t === 'Nộp, chuyển tiền' ? 'Dạ, bên em nộp tiền trả nợ thẻ, nộp tiền mặt vào tài khoản hoặc giao tiền mặt tận nơi, phí báo trước. Anh/chị cần khoảng <b>bao nhiêu tiền</b> ạ?'
         : t === 'Rút tiền ví trả sau' ? 'Dạ, bên em rút được MoMo Ví Trả Sau, SPayLater, Kredivo, Home PayLater. Anh/chị cần rút khoảng <b>bao nhiêu tiền</b> ạ?'
         : 'Dạ, rút tiền thẻ tín dụng phí từ 1,8%, nhận tiền khoảng 15 phút. Anh/chị cần rút khoảng <b>bao nhiêu tiền</b> ạ?');
       step = 'amount'; setInput('VD: 20 triệu', 'text', 'decimal');
@@ -168,7 +170,7 @@
       var a = answer(v);
       bot(a || 'Dạ em ghi nhận câu hỏi của anh/chị, nhân viên tư vấn sẽ giải đáp chi tiết khi gọi lại ạ.');
       if (!lead.phone) {
-        if (!lead.service) { bot('Anh/chị cần làm dịch vụ nào ạ?'); choices(SERVICES.slice(0, 3), pickService); }
+        if (!lead.service) { bot('Anh/chị cần làm dịch vụ nào ạ?'); choices(SERVICES.slice(0, 4), pickService); }
         else askPhone();
       }
     });

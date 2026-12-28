@@ -230,7 +230,8 @@ LINKBOX_GROUPS = [
     ("Theo khu vực & dịch vụ", [("Đáo hạn thẻ tín dụng Hải Châu", "dao-han-the-tin-dung-hai-chau"), ("Đáo hạn thẻ tín dụng Thanh Khê", "dao-han-the-tin-dung-thanh-khe"),
         ("Đáo hạn thẻ tín dụng Sơn Trà", "dao-han-the-tin-dung-son-tra"), ("Rút tiền thẻ tín dụng tận nơi Đà Nẵng", "rut-tien-the-tin-dung-tan-noi-da-nang"),
         ("Rút tiền thẻ tín dụng phí thấp", "rut-tien-the-tin-dung-phi-thap"), ("Rút tiền ví trả sau Đà Nẵng", "rut-tien-vi-tra-sau-da-nang"),
-        ("Đáo hạn thẻ tín dụng Đà Nẵng", "dao-han-the-tin-dung-da-nang"), ("Rút tiền thẻ tín dụng Đà Nẵng", "rut-tien-the-tin-dung-da-nang"), ("Bảng phí dịch vụ", "bang-phi")]),
+        ("Đáo hạn thẻ tín dụng Đà Nẵng", "dao-han-the-tin-dung-da-nang"), ("Rút tiền thẻ tín dụng Đà Nẵng", "rut-tien-the-tin-dung-da-nang"), ("Bảng phí dịch vụ", "bang-phi"),
+        ("Nộp, chuyển tiền tận nơi Đà Nẵng", D2 + "dich-vu-nop-tien-chuyen-tien-tai-da-nang/"), ("Nộp tiền trả nợ thẻ tín dụng hộ", D2 + "nop-tien-tra-no-the-tin-dung-ho-da-nang/")]),
     ("Cẩm nang thẻ tín dụng", [("Đáo hạn thẻ tín dụng là gì", "dao-han-the-tin-dung-la-gi"), ("Trả chậm thẻ tín dụng bị phạt bao nhiêu", "tra-cham-the-tin-dung-bi-phat-bao-nhieu"),
         ("Ngày sao kê và ngày đến hạn", "ngay-sao-ke-va-ngay-den-han"),
         ("Mở thẻ tín dụng tại Đà Nẵng cần giấy tờ gì", D2 + "mo-the-tin-dung-tai-da-nang-can-gi/"),
@@ -253,12 +254,30 @@ def linkbox(name):
     return '<nav class="lbx" aria-label="Tìm nhanh dịch vụ thẻ tín dụng"><p class="lbx-h">Tìm nhanh dịch vụ thẻ tín dụng tại Đà Nẵng</p><div class="lbx-g">' + "".join(cols) + '</div></nav>'
 
 
+
+VI_CARD_END = 'class="more">Xem chi tiết rút ví trả sau →</a>\n      </article>'
+_ICO = '<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">%s</svg></div>'
+MONEY_CARDS = (
+    '\n      <article class="card">' + _ICO % '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/>'
+    + '<h3><a href="https://www.dichvuthetindungdanang.com/nop-tien-tra-no-the-tin-dung-ho-da-nang/">Nộp tiền trả nợ thẻ tín dụng hộ</a></h3>'
+    + '<p>Bận không kịp ra ngân hàng ngày đến hạn? Bạn đưa tiền mặt, bên mình nộp vào thẻ ngay tại chỗ, bạn kiểm tra trên app rồi mới xong.</p>'
+    + '<ul><li>Không cần mã PIN, CVV, OTP</li><li>Đếm tiền trước mặt, có biên nhận</li><li>Phí báo trước khi làm</li></ul>'
+    + '<a href="https://www.dichvuthetindungdanang.com/nop-tien-tra-no-the-tin-dung-ho-da-nang/" class="more">Xem chi tiết nộp tiền thẻ →</a>\n      </article>'
+    + '\n      <article class="card">' + _ICO % '<path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/>'
+    + '<h3><a href="https://www.dichvuthetindungdanang.com/dich-vu-nop-tien-chuyen-tien-tai-da-nang/">Nộp, chuyển tiền tận nơi Đà Nẵng</a></h3>'
+    + '<p>Nộp tiền mặt vào tài khoản hoặc nhận tiền mặt giao tận nơi khi bạn chuyển khoản. Làm 7h30 – 21h00 tất cả các ngày.</p>'
+    + '<ul><li>Tiểu thương nộp tiền cuối ngày</li><li>Cần tiền mặt khi ATM xa, hết tiền</li><li>Phí báo trước khi làm</li></ul>'
+    + '<a href="https://www.dichvuthetindungdanang.com/dich-vu-nop-tien-chuyen-tien-tai-da-nang/" class="more">Xem chi tiết nộp, chuyển tiền →</a>\n      </article>')
+
 def main():
     out = os.path.join(HERE, "basic"); os.makedirs(out, exist_ok=True)
     srcs = [(os.path.join(HERE, "ladipage", f), f) for f in sorted(os.listdir(os.path.join(HERE, "ladipage")))]
     srcs.append((os.path.join(HERE, "lp-extra", "old-home.html"), "old-home.html"))
     for path, name in srcs:
         s = set_seo(convert(open(path, encoding="utf-8").read()), name)
+        s = s.replace("<option>Rút tiền ví trả sau</option>", "<option>Rút tiền ví trả sau</option><option>Nộp, chuyển tiền</option>")
+        if name == "index.html":
+            s = s.replace(VI_CARD_END, VI_CARD_END + MONEY_CARDS, 1)
         s = s.replace("</aside>", SIDE_GO + "</aside>", 1) if '<aside class="side"' in s else s
         s = re.sub(r'(<section class="phero">\s*<div class="container">)', lambda m: m.group(1) + hero_side(name), s, count=1)
         if name != "old-home.html" and '<p class="disclaimer">' in s:
