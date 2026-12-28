@@ -5,7 +5,7 @@ import { polygonArea } from './geom.js';
 import { toast, READONLY, linkTo, download, isStaleChunkError, reloadForUpdate } from './ui.js';
 import UNITS from './units/units.json';
 import { AD_FOOTER } from './adcopy.js';
-import { DEFAULT_UNIT, GARDEN_UNIT, GARDEN_SHAPE, gardenOf, SLOT_LIST, SLOT_ORIENT, SHOPS, PROVISIONAL, areaOf, residentialFloors } from './buildingData.js';
+import { DEFAULT_UNIT, GARDEN_UNIT, GARDEN_SHAPE, gardenOf, SLOT_LIST, unitOf, orientOf, gardenShapeOf, SHOPS, PROVISIONAL, areaOf, residentialFloors } from './buildingData.js';
 import { orientPlan } from './unitPlacement.js';
 import { gardenUnit } from './gardenUnit.js';
 import { TIERS, furniturePackage, packageText, fmtM } from './furniturePackage.js';
@@ -29,7 +29,7 @@ function codesOf(id) {
 
 // Diện tích pháp lý theo bảng chủ đầu tư (căn đại diện của từng loại): [tim, thông thủy, sân vườn tim, sân vườn thông thủy]
 const OFFICIAL = {
-  '3pn': [94.3, 87.0], '2pn-a': [70.1, 64.0], '2pn-b': [65.5, 59.6], '1pn-plus': [65.5, 59.6], '1pn-plus-c': [55.4, 51.0], '2pn-c': [61.6, 55.8], 'sv-2pn-c': [54.4, 50.1, 30.3, 27.3], '1pn-plus-b': [58.1, 53.5],
+  '3pn': [94.3, 87.0], '2pn-a': [70.1, 64.0], '2pn-b': [65.5, 59.6], '1pn-plus': [55.4, 51.0], '1pn-plus-c': [55.4, 51.0], '2pn-c': [61.6, 55.8], 'sv-2pn-c': [54.4, 50.1, 30.3, 27.3], '1pn-plus-b': [58.1, 53.5],
   '2pn-1wc': [66.3, 61.6], '1pn': [46.5, 41.8], studio: [33.7, 30.4], 'studio-b': [37.8, 33.7],
   'sv-3pn': [94.3, 87.0, 56.9, 47.6], 'sv-2pn-a': [70.1, 63.7, 24.7, 20.0], 'sv-2pn-2wc': [65.5, 59.6, 12.4, 9.3],
   'sv-1pn-plus-l': [55.4, 51.0, 19.2, 15.9], 'sv-1pn-plus': [58.1, 53.5, 13.5, 10.3], 'sv-2pn-1wc': [66.3, 61.6, 21.5, 18.2],
@@ -50,22 +50,24 @@ function floorGroups(code) {
     .map(([f, a]) => ({ f, a, g: gardenOf(f, code) }));
   const out = [];
   for (const r of rows) {
-    const key = JSON.stringify([r.a, r.g]), last = out[out.length - 1];
+    const key = JSON.stringify([r.a, r.g, unitOf(code, r.f), gardenShapeOf(code, r.f)]), last = out[out.length - 1];
     if (last?.key === key) last.floors.push(r.f); else out.push({ key, floors: [r.f], a: r.a, g: r.g });
   }
   for (const g of out) g.label = 'Tầng ' + (g.floors.length > 1 ? `${fl(g.floors[0])}–${fl(g.floors[g.floors.length - 1])}` : fl(g.floors[0]));
   return out;
 }
+// Căn 12, 17 tầng 7: góc kính cong giữ nguyên, sân chạy trước lô gia + phòng ngủ, có cửa phòng ngủ ra sân (theo bản vẽ sân vườn của CĐT)
+const SV_GOC = { id: 'sv-1pn-plus-goc', name: 'Sân vườn · 1 PN+ góc (căn 12, 17 tầng 7)', type: '1PN+', gardenSpec: { side: 'left', round: 'start', radius: 0.8, fillCorner: true, bedDoor: true } };
 const codeCache = new Map();
 /** Căn theo mã + nhóm tầng (dựng sân vườn đúng diện tích, quay/lật theo vị trí) */
 function codeUnit(code, gi) {
   const groups = floorGroups(code), grp = groups[gi] || groups[0];
   const key = code + '@' + grp.floors[0];
   if (codeCache.has(key)) return codeCache.get(key);
-  const base = UNITS.find((u) => u.id === DEFAULT_UNIT[code]);
-  const sv = grp.g && UNITS.find((u) => u.id === GARDEN_UNIT[base.id]);
-  const src = sv?.gardenSpec ? gardenUnit(base, { id: sv.id, name: sv.name, type: sv.type, garden: { ...sv.gardenSpec, ...GARDEN_SHAPE[code], area: grp.g.tt } }) : base;
-  const o = SLOT_ORIENT[code] || { k: 0, m: false };
+  const base = UNITS.find((u) => u.id === unitOf(code, grp.floors[0]));
+  const sv = grp.g && (GARDEN_UNIT[base.id] === 'sv-1pn-plus-goc' ? SV_GOC : UNITS.find((u) => u.id === GARDEN_UNIT[base.id]));
+  const src = sv?.gardenSpec ? gardenUnit(base, { id: sv.id, name: sv.name, type: sv.type, garden: { ...sv.gardenSpec, ...GARDEN_SHAPE[code], ...gardenShapeOf(code, grp.floors[0]), area: grp.g.tt } }) : base;
+  const o = orientOf(code, grp.floors[0]) || { k: 0, m: false };
   const dims = o.k % 2 ? [src.dims[1], src.dims[0]] : src.dims;
   const u = {
     ...src, id: `can-${code}@${grp.floors[0]}`, code, group: grp, groups, tpl: base.id, mirrored: o.m,
