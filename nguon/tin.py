@@ -105,5 +105,6 @@ gan(TIN)
 
 from tin_fb import MOIFB
 TIN+=MOIFB
+from tin_nghi_le import gan as _nl;_nl(TIN)
 from tin_chungnhan import khoa
 TIN.sort(key=khoa,reverse=True)
