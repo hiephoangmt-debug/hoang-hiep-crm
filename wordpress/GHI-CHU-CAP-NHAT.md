@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.613 (28/12/2026)
+- SEO theo Search Console tuần 20–26/12: tiêu đề, mô tả mới cho trang chủ đầu tư Kim Long Nam (FUTA), Nam Việt Á; trang dự án The Monarchy, Khu đô thị Nam Việt Á (kèm bản dịch EN/KO trang chủ đầu tư).
+
 ## 2.20.612 (28/12/2026)
 - FourS Tower, Tòa F2: bản dịch tiếng Anh, tiếng Hàn cho các câu chiết khấu tháng 01/2027.
 

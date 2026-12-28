@@ -25,8 +25,14 @@ function hh_rm_project_overrides() {
 		// GSC 21/12/2026: 83 lượt hiển thị/tuần, 0 click, vị trí ~12 ("bán căn hộ the monarchy"). Dự án đã bàn giao – bỏ "bảng giá, chính sách" (anh Hiệp duyệt "đăng" 21/12).
 		'the-monarchy-da-nang' => array(
 			'kw'    => 'The Monarchy Đà Nẵng,The Monarchy,bán căn hộ The Monarchy',
-			'title' => 'The Monarchy Đà Nẵng: căn hộ 781 căn gần cầu Rồng',
-			'lead'  => 'The Monarchy Đà Nẵng: 781 căn hộ hai block trên Trần Hưng Đạo, gần cầu Rồng và sông Hàn. Xem pháp lý, tình trạng cư dân và căn mua bán, cho thuê.',
+			// GSC 28/12/2026: khách gõ "chung cư monarchy" – thêm "chung cư" (anh Hiệp duyệt "đăng" 28/12).
+			'title' => 'Chung cư The Monarchy Đà Nẵng: 781 căn cạnh cầu Rồng',
+			'lead'  => 'Chung cư The Monarchy Đà Nẵng: 781 căn, 2 block trên Trần Hưng Đạo cạnh cầu Rồng, sông Hàn. Pháp lý, giá căn mua bán, cho thuê cập nhật.',
+		),
+		// GSC 28/12/2026: "khu đô thị nam việt á" – trang chủ đầu tư đứng vị trí ~12, trang dự án ~73. Đưa đủ cụm từ lên đầu (anh Hiệp duyệt "đăng" 28/12).
+		'khu-do-thi-nam-viet-a' => array(
+			'kw'    => 'Khu đô thị Nam Việt Á,khu đô thị Nam Việt Á Đà Nẵng,Nam Việt Á Ngũ Hành Sơn', // "giá đất Nam Việt Á 2026" để cho bài giá đất.
+			'title' => 'Khu đô thị Nam Việt Á Đà Nẵng: giá đất 2026, sổ đỏ',
 		),
 		// GSC 21/12/2026: đứng số 1 với "ariyana đà nẵng" nhưng 0 click; condotel mở bán 2016 – 2017, không còn "bảng giá 12/2026".
 		'ariyana-beach-resort-suites-da-nang' => array(
