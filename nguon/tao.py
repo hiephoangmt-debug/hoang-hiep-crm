@@ -214,3 +214,8 @@ for f_ in glob.glob(G+'/site/**/index.html',recursive=True):
     h=open(f_,encoding='utf8').read();open(f_,'w',encoding='utf8').write(TS.ktanh(h,os.path.dirname(f_),G+'/site'))
 from tin_chungnhan import bo_bai_gop
 bo_bai_gop(G)
+
+# moi thu muc trang: trinh duyet luon hoi lai ban moi (khong dat o goc site vi may chu co the da co .htaccess rieng)
+for _d in ('tin-tuc','van-hoa','du-an','en')+tuple(d for _,d,_,_ in MT if d):
+    _p=f'{G}/site/{_d}'
+    if os.path.isdir(_p): open(_p+'/.htaccess','w').write('<IfModule mod_headers.c>\n<FilesMatch "\\.html$">\nHeader set Cache-Control "no-cache"\n</FilesMatch>\n</IfModule>\n')
