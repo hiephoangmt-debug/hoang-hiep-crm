@@ -90,21 +90,23 @@ export const galaxy=(L,G)=>{const VT=[],K=(m)=>{const k=new Khoi;VT.push([k,m]);
  for(let z=ZD+3.5,j=0;z<VG+1;z+=10.5,j++){const w=u=>VF+.5-1.1*(1+Math.sin(u*.115+j*1.25)),zz=Math.min(z,VG-.2);for(let u=-Lf;u<Lf-.1;u+=3){const p=u,q=Math.min(Lf,u+3),c=x=>Math.abs(x)<RL+1&&Math.abs(zz-TM)<Math.sqrt((RL+1)**2-x*x);if(c((p+q)/2))continue;const T1=[...G(w(p),p)],T2=[...G(w(q),q)],I1=[...G(VF+1.7,p)],I2=[...G(VF+1.7,q)],h=.95;D.tu([...T1,zz],[...T2,zz],[...T2,zz+h],[...T1,zz+h],U0,TRANG.map(x=>x*Math.min(1,gT+.22)));D.tu([...T1,zz+h],[...T2,zz+h],[...I2,zz+h],[...I1,zz+h],U0,TRANG);D.tu([...T1,zz],[...T2,zz],[...I2,zz],[...I1,zz],U0,TRANG.map(x=>x*.5))}}
  /* luoi vang phia sau mang kinh, dinh mai */
  const va=u=>179+6*Math.pow(Math.abs(u)/Lf,1.7);for(let i=0;i<136;i++){const a=-Lf+1.5*i,b=a+1.5,m=mau(i%2?'#ecd59d':'#bf9f62');for(const [v,l] of [[-13,1],[-11.6,.82]])D.tu([...G(v,a),din(0)-4],[...G(v,b),din(0)-4],[...G(v,b),va(b)],[...G(v,a),va(a)],U0,m.map(q=>q*l));D.tu([...G(-13.3,a),va(a)],[...G(-13.3,b),va(b)],[...G(-11.3,b),va(b)],[...G(-11.3,a),va(a)],U0,mau('#fff0c4'))}
- /* ---- hai khoi sau, khe giua rong 36 m ---- */
- const VB=20,UK=18,HM=177;D.mat([[-11.6,-Lf],[VB,-Lf],[VB,Lf],[-11.6,Lf]].map(q=>G(...q)),HM,KEM);
- mang(GU,-2,-UK,UK,HM-14,HM,gS);mang(GU,VB-3,-UK,UK,HM-14,HM,gS);D.mat([[-2,-UK],[VB-3,-UK],[VB-3,UK],[-2,UK]].map(q=>G(...q)),HM-14,mau('#5b6670'));
- mang(S,-2,-UK,UK,ZS,HM-14,gS*.9,{r:R});
- for(const s of [-1,1]){const a=Math.min(s*UK,s*Lf),b=Math.max(s*UK,s*Lf);mang(S,VB,a,b,ZS,HM-7,gS);mang(GU,VB-1,a,b,HM-7,HM,gS*.8);
-  for(const f of [.36,.66]){const u=a+(b-a)*f;hop(VB,VB+.25,u-.8,u+.8,ZS,HM-7,TOI)}
-  /* tru kim loai hai mep */for(const [u,w] of [[s*UK+s*2.6,2.6],[s*(Lf-2.6),2.6]])hop(VB-2,VB+1.5,u-w,u+w,ZS-1,HM+1,THEP);hop(VB-.3,VB+.8,a,b,HM-8,HM-6.6,THEP);
-  /* thanh trong cua khe */ngang(GU,s*UK,-2,VB,ZS,HM-14,sg(0,-s))}
- /* tuong ben va ruot phia trong vong */for(const s of [-1,1]){ngang(C,s*Lf,VF+3,VB,ZD,HM,sg(0,s))}
+ /* ---- mat sau theo phoi canh tu tren cao: than giua thut vao, hai canh nho ra, vong vang xuyen suot ---- */
+ const VM=5,VB=33,UC=58,HM=177,HC=166,ZB=15;
+ D.mat([[-11.6,-Lf],[VM,-Lf],[VM,Lf],[-11.6,Lf]].map(q=>G(...q)),HM,KEM);
+ mang(A,VM,-UC,UC,ZB,HM-9,gS,{r:R+1.4});mang(GU,VM+.1,-UC,UC,HM-9,HM,gS);
+ /* dai ngang vuon giua than, hai ben vong */for(const s of [-1,1]){const a=s>0?R+3:-UC,b=s>0?UC:-R-3;hop(VM,VM+.5,a,b,VG-1,VT0-1,TOI);for(let u=a+3;u<b;u+=3.4)hop(VM+.4,VM+1.3,u-.9,u+.9,VG-1,VG+1.8,mau('#6f9a48'))}
+ /* hai dai vay vang canh vong, vien kim loai trang */for(const s of [-1,1]){const a=Math.min(s*39,s*48),b=Math.max(s*39,s*48),q=rnd(23+s);hop(VM,VM+1,a,b,ZB,HM+3,mau('#51647a'));for(let z=ZB+2;z<HM;z+=6.6)for(let u=a+.7;u<b-.6;u+=1.6)if(q()<.62)hop(VM+1,VM+1.7,u,u+.75,z,z+6.1,mau(q()<.5?'#d9b264':'#b48a45'));for(const u of [a,b])hop(VM-1,VM+2.2,u-.8,u+.8,ZB,HM+5,TRANG)}
+ for(let u=-UC+3;u<UC;u+=5.5)if(Math.abs(u)>R+15||Math.abs(u)<6)hop(VM,VM+.7,u-.2,u+.2,Math.abs(u)<6?TM+R+3:ZB,HM+1,TRANG);
+ /* hai canh */for(const s of [-1,1]){const a=Math.min(s*UC,s*Lf),b=Math.max(s*UC,s*Lf);mang(C,VB,a,b,ZB,HC,gS);mang(A,VM,a,b,HC,HM,gS);ngang(C,s*UC,VM,VB,ZB,HC,sg(0,-s));ngang(C,s*Lf,VM,VB,ZB,HC,sg(0,s));D.mat([[VM,a],[VB,a],[VB,b],[VM,b]].map(q=>G(...q)),HC,mau('#8fa568'));
+  for(let u=a;u<=b+.1;u+=(b-a)/8)hop(VB,VB+.7,u-.28,u+.28,ZB,HC+1.4,TRANG);for(let z=ZB+10.5;z<HC;z+=10.5){hop(VB,VB+.9,a,b,z-.35,z+.35,TRANG);hop(VM,VB+.9,s*UC-.6*(s>0),s*UC+.6*(s<0),z-.35,z+.35,TRANG)}
+  for(const v of [VM+9,VM+18])hop(v-.28,v+.28,s*UC-.5,s*UC+.5,ZB,HC+1.4,TRANG);hop(VB-.2,VB+.8,a,b,HC-.4,HC+1.4,TRANG)}
+ /* tuong hai dau than chinh */for(const s of [-1,1])ngang(C,s*Lf,VF+3,VM,ZD,HM,sg(0,s));
  /* ---- vong Moon Gate: ong vang tu v -23 toi -2, vien toi, hai dai den ---- */
  const N=96,p=(r,t,v)=>[...G(v,Math.cos(t)*r),TM+Math.sin(t)*r];for(let i=0;i<N;i++){const a=i/N*6.2832,b=(i+1)/N*6.2832,m=(a+b)/2,l=.66+.42*Math.max(0,Math.cos(m-1.2)*-.4+.6)+.12*Math.sin(m);
-  for(const [v0,v1,c,k] of [[-23,-20.4,'#f4d488',1.02],[-20.4,-17.2,'#c9953f',.92],[-17.2,-15.4,'#fff0bf',1.12],[-15.4,-10.6,'#c28d39',.88],[-10.6,-8.8,'#fff0bf',1.12],[-8.8,-1.8,'#d8a64c',.86]])D.tu(p(R,a,v0),p(R,b,v0),p(R,b,v1),p(R,a,v1),U0,mau(c).map(q=>Math.min(1,q*l*k)));
-  D.tu(p(R,a,-23),p(R,b,-23),p(R+1.1,b,-23),p(R+1.1,a,-23),U0,mau('#ffe3a0'));D.tu(p(R+1.1,a,-22.8),p(R+1.1,b,-22.8),p(R+2.9,b,-22),p(R+2.9,a,-22),U0,mau('#4a4038').map(q=>q*(.9+.5*Math.sin(m))));D.tu(p(R+2.9,a,-22),p(R+2.9,b,-22),p(R+2.9,b,-17),p(R+2.9,a,-17),U0,mau('#2e2b2a'));D.tu(p(R,a,-1.8),p(R,b,-1.8),p(R+1.4,b,-1.8),p(R+1.4,a,-1.8),U0,mau('#e3b860'))}
- /* lam vang va ho boi o day vong */const ZH=TM-14.5;for(let u=-31;u<31;u+=1.35){const z=u=>TM-Math.sqrt(Math.max(0,R*R-u*u)),a=u,b=u+1.35,m=mau((Math.round((u+31)/1.35))%2?'#f6dd9f':'#d5ab58');if(ZH-Math.min(z(a),z(b))>.2)for(const v of [-21,-3])D.tu([...G(v,a),Math.min(ZH,z(a))],[...G(v,b),Math.min(ZH,z(b))],[...G(v,b),ZH],[...G(v,a),ZH],U0,m)}
- D.mat([[-21,-31.2],[-3,-31.2],[-3,31.2],[-21,31.2]].map(q=>G(...q)),ZH,mau('#c9b48c'));D.mat([[-20.4,-27],[-13,-27],[-13,27],[-20.4,27]].map(q=>G(...q)),ZH+.15,mau('#49b9d3'));
+  for(const [v0,v1,c,k] of [[-23,-20.4,'#f4d488',1.02],[-20.4,-17.2,'#c9953f',.92],[-17.2,-15.4,'#fff0bf',1.12],[-15.4,-10.6,'#c28d39',.88],[-10.6,-8.8,'#fff0bf',1.12],[-8.8,-1.8,'#d8a64c',.86],[-1.8,1.2,'#fff0bf',1.05],[1.2,8.4,'#e0b057',.98]])D.tu(p(R,a,v0),p(R,b,v0),p(R,b,v1),p(R,a,v1),U0,mau(c).map(q=>Math.min(1,q*l*k)));
+  D.tu(p(R,a,-23),p(R,b,-23),p(R+1.1,b,-23),p(R+1.1,a,-23),U0,mau('#ffe3a0'));D.tu(p(R+1.1,a,-22.8),p(R+1.1,b,-22.8),p(R+2.9,b,-22),p(R+2.9,a,-22),U0,mau('#4a4038').map(q=>q*(.9+.5*Math.sin(m))));D.tu(p(R+2.9,a,-22),p(R+2.9,b,-22),p(R+2.9,b,-17),p(R+2.9,a,-17),U0,mau('#2e2b2a'));D.tu(p(R,a,8.4),p(R,b,8.4),p(R+1.6,b,8.4),p(R+1.6,a,8.4),U0,mau('#f0cd84'));D.tu(p(R+1.6,a,8.4),p(R+1.6,b,8.4),p(R+1.6,b,4.6),p(R+1.6,a,4.6),U0,mau('#a37b38').map(q=>q*(.8+.3*Math.sin(m))))}
+ /* lam vang va ho boi o day vong */const ZH=TM-14.5;for(let u=-31;u<31;u+=1.35){const z=u=>TM-Math.sqrt(Math.max(0,R*R-u*u)),a=u,b=u+1.35,m=mau((Math.round((u+31)/1.35))%2?'#f6dd9f':'#d5ab58');if(ZH-Math.min(z(a),z(b))>.2)for(const v of [-21,7.6])D.tu([...G(v,a),Math.min(ZH,z(a))],[...G(v,b),Math.min(ZH,z(b))],[...G(v,b),ZH],[...G(v,a),ZH],U0,m)}
+ D.mat([[-21,-31.2],[7.6,-31.2],[7.6,31.2],[-21,31.2]].map(q=>G(...q)),ZH,mau('#c9b48c'));D.mat([[-20.4,-27],[-13,-27],[-13,27],[-20.4,27]].map(q=>G(...q)),ZH+.15,mau('#49b9d3'));
  /* ---- hai dau: khoi ban cong bo goc, thap hon ---- */
  const goc=(v0,v1,u0,u1,r,s)=>{const P=[];const cung=(cv,cu,t0)=>{for(let i=0;i<=7;i++){const t=(t0+i/7)*Math.PI/2;P.push([cv+Math.cos(t)*r,cu+Math.sin(t)*r])}};if(s>0){P.push([v0,u0],[v1,u0]);cung(v1-r,u1-r,0);cung(v0+r,u1-r,1)}else{cung(v0+r,u0+r,2);cung(v1-r,u0+r,3);P.push([v1,u1],[v0,u1])}return P.map(q=>G(...q))};
  const HW=168;for(const s of [-1,1]){const u0=s>0?Lf-3:-Lf-9,u1=s>0?Lf+9:-Lf+3,Pn=goc(-15,15,u0,u1,5.5,s);C.tuong(Pn,ZD+3,HW,3.7);for(let z=ZD+3,i=0;z<HW+.5;z+=3.5,i++){const d=i%3==0,Q=no(Pn,d?1.1:.55);D.tuong(Q,z-.1,z+(d?.75:.42),1,TRANG);if(d)D.mat(Q,z+.75,TRANG.map(q=>q*.96));D.mat(Q,z-.1,TRANG.map(q=>q*.55))}
@@ -112,7 +114,8 @@ export const galaxy=(L,G)=>{const VT=[],K=(m)=>{const k=new Khoi;VT.push([k,m]);
   /* chan dau hoi: vo bac luon song */X.tuong(no(Pn,2.2),6.5,ZD+3,1);F.tuong(no(Pn,.6),0,6.5,2);D.mat(no(Pn,2.2),ZD+3,mau('#b8c1c8'))}
  /* ---- khoi de ---- */
  const bo=(a,b,c,d,r)=>{const P=[];for(const [x,y,t] of [[c-r,d-r,0],[a+r,d-r,1],[a+r,b+r,2],[c-r,b+r,3]])for(let i=0;i<=6;i++){const g=(t+i/6)*Math.PI/2;P.push(G(x+Math.cos(g)*r,y+Math.sin(g)*r))}return P};
- {const P=[[-2,-Lf],[VB+2.4,-Lf],[VB+2.4,Lf],[-2,Lf]].map(q=>G(...q));E.tuong(P,0,ZS,5);D.mat(P,ZS,mau('#cfc9bd'));for(let z=6;z<=ZS;z+=7)hop(VB+2.4,VB+3.1,-Lf,Lf,z-.5,z+.2,mau('#ddd7cb'))}
+ {const P=bo(-2,-Lf-3,43,Lf+3,8);F.tuong(P,0,8,3);X.tuong(no(P,1.8),8,ZB-1,1);D.mat(no(P,1.8),ZB-1,mau('#dfe3e4'));D.khoi(no(P,3.2),7.4,8.3,TRANG);D.khoi(no(P,2.6),ZB-1.6,ZB-.7,TRANG);
+  D.mat([[VM,-UC],[27,-UC],[27,UC],[VM,UC]].map(q=>G(...q)),ZB-.5,mau('#86a857'));D.mat([[27,-UC],[41,-UC],[41,UC],[27,UC]].map(q=>G(...q)),ZB-.5,mau('#d9c7a6'));D.mat([[31,-52],[39,-52],[39,44],[31,44]].map(q=>G(...q)),ZB-.25,mau('#f3f6f6'));D.mat([[31.7,-51.3],[38.3,-51.3],[38.3,43.3],[31.7,43.3]].map(q=>G(...q)),ZB-.1,mau('#3fb7d0'));for(let u=-48;u<42;u+=4)hop(28.4,30.2,u,u+1.1,ZB-.4,ZB,mau('#ffffff'))}
  {const P=bo(-32,-98,-1,98,9);F.tuong(P,0,ZD-1.5,3);const Q=bo(-34.5,-100,-1,100,11);D.khoi(Q,ZD-1.8,ZD-.6,TRANG);D.khoi(bo(-33.8,-99.4,-1,99.4,10.4),10.4,11.1,TRANG);D.mat(bo(-33.6,-99,-1,99,10),ZD-.5,mau('#93ad66'))}
  /* ---- san vuot duong ra song, mep uon, bac khan dai ---- */
  {const me=(u,k)=>-69-4.5*Math.sin(u*.034+.6)-1.6*Math.sin(u*.083)+k,ZQ=7.2,n=48,U=i=>-88+176*i/n;for(let i=0;i<n;i++){const a=U(i),b=U(i+1);D.tu([...G(-30,a),ZQ],[...G(-30,b),ZQ],[...G(me(b,9),b),ZQ],[...G(me(a,9),a),ZQ],U0,mau(i%2?'#e7e0d2':'#e3dbcc'));
@@ -123,10 +126,10 @@ export const galaxy=(L,G)=>{const VT=[],K=(m)=>{const k=new Khoi;VT.push([k,m]);
  VT.forEach(([k,m])=>{if(k.p.length)L.S.add(k.luoi(vl(m)))});
  /* ---- san dat va cay ---- */
  L.S.add(san(-1,-1,1,1,g=>{},8));
- const c=[],cz=[];for(let u=-94;u<=94;u+=7.5){c.push([...G(28.5,u),1.15,1])}for(const s of [-1,1])for(let v=-24;v<=24;v+=8)c.push([...G(v,s*119),1.2,Math.abs(v)%16==0?1:0]);
+ const c=[],cz=[];for(let u=-94;u<=94;u+=7.5){c.push([...G(51,u),1.15,1])}for(const s of [-1,1])for(let v=-24;v<=24;v+=8)c.push([...G(v,s*119),1.2,Math.abs(v)%16==0?1:0]);
  const len=(ds,z)=>{const m=cay(ds);m.position.z=z;L.S.add(m)};len(c,0);
  for(const u of [-62,-20,24,66])for(const d of [-6,0,6])cz.push([...G(-41,u+d),.95]);len(cz,7.2);
  const vu=[];for(const [a,b] of [[-Lf,-RL-1],[RL+1,Lf]])for(let u=a+2;u<b;u+=3.1)vu.push([...G(VF+1.6,u),.85]);len(vu,VG+.2);
  const de=[];for(let u=-92;u<=92;u+=7)if(Math.abs(u)>4)de.push([...G(-28.5,u),.8]);len(de,ZD-.6);
- const ma=[];for(const s of [-1,1])for(const [v,u] of [[-11,3],[-6,6],[0,3.5],[6,6],[11,3]])ma.push([...G(v,s*(Lf+u-1)),.95]);len(ma,HW);
+ const vs=[],hr=rnd(41);for(let u=-54;u<=54;u+=5)for(const v of [9,16,23])if(hr()<.8)vs.push([...G(v+hr()*3,u+hr()*3),.7+hr()*.4]);len(vs,ZB-.5);const mc=[];for(const s of [-1,1])for(let u=UC+4;u<Lf;u+=6)for(const v of [11,20,29])mc.push([...G(v,s*u),.9+hr()*.35]);len(mc,HC);const ma=[];for(const s of [-1,1])for(const [v,u] of [[-11,3],[-6,6],[0,3.5],[6,6],[11,3]])ma.push([...G(v,s*(Lf+u-1)),.95]);len(ma,HW);
  for(let u=2.5;u<Lf-1;u+=5.2)if(!KHE.some(k=>Math.abs(u-Math.abs(k))<2.6))len([[...G(-16.5,u),.62],[...G(-16.5,-u),.62]],din(u)-1.2)};

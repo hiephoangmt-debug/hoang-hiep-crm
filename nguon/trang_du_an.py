@@ -12,7 +12,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
     def luoi(a,l=''):
         n=len(a);R={1:[12],2:[6]*2,3:[4]*3,4:[6]*4 if l=='cs' else [3]*4,5:[4]*3+[6]*2 if l!='cs' else [6]*2+[4]*3,6:[4]*6,7:[4]*3+[3]*4,8:[3]*8}.get(n,[4]*n)
         return f'<dl class="ts {l}">'+''.join(f'<div class="c{s}"><dt>{x}</dt><dd>{y}</dd></div>' for s,(x,y) in zip(R,a))+'</dl>'
-    ATQ={'casamia-balanca':('ca/phong-khach','Phòng khách nhìn ra sông'),'sun-solar':('da/so-ngay','Tòa tháp ban ngày'),'sun-galaxy':('da/ga-tower','Tòa tháp nhìn từ phía nam'),'s-light-tower':('da/sl-td2','Khu đất nhìn từ trên cao'),'sun-saphia':'da/sa-hb1'}
+    ATQ={'casamia-balanca':('ca/phong-khach','Phòng khách nhìn ra sông'),'sun-solar':('da/so-ngay','Tòa tháp ban ngày'),'sun-galaxy':('da/gx-tren-cao','Toàn cảnh nhìn từ trên cao'),'s-light-tower':('da/sl-td2','Khu đất nhìn từ trên cao'),'sun-saphia':'da/sa-hb1'}
     def mui(t,a):
         # lich thanh toan: ba mui ten tom tat, duoi la tung lan dong tien mot dong
         R=[];tong=0;m_tr=0;m_t='';HA=lambda s:s[:1].upper()+s[1:]
@@ -66,7 +66,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
      'symphony-5':('3d/sym2','mb3d/?p=symphony-5','Mặt bằng 3D trên ảnh vệ tinh','Tòa nhà dựng 3D đúng chỗ trên ảnh vệ tinh thật. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
      'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên ảnh vệ tinh','Đủ 363 lô đặt khớp với khu đất trên ảnh vệ tinh thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
      'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên ảnh vệ tinh','Tòa tháp dựng 3D trên đúng lô đất số 9 Lê Duẩn, nhìn từ ảnh vệ tinh thật. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
-     'sun-galaxy':('3d/galaxy2','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa, đặt đúng khu đất trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông.')}
+     'sun-galaxy':('3d/galaxy3','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa, đặt đúng khu đất trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông.')}
     KU='https://kuula.co/share/%s&fs=0&vr=0&sd=1&thumbs=%d&chromeless=1&logo=0&info=0'
     VR={'cora-tower':[('Flycam 360 dự án',KU%('h21k4?',0)),('Flycam 360 khu vực',KU%('hwxDZ?',0))],'spana-tower':[('Flycam 360 dự án',KU%('hVKVY?',0))],'s-light-tower':[('Flycam 360 dự án',KU%('collection/7TqX8?',1))]}
     vr=lambda k,u3:'' if k not in VR else '<div class="loc" id="b3t" role="group" aria-label="Chọn kiểu xem"><button type="button" data-u="../../xem-3d/'+u3+'" aria-pressed="true">Chọn căn 3D</button>'+''.join(f'<button type="button" data-u="{E(y)}" aria-pressed="false">{x}</button>' for x,y in VR[k])+'</div>'
