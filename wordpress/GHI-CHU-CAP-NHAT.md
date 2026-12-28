@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.614 (28/12/2026)
+- Tiêu đề SEO dự án: tự đồng bộ ở lượt tải trang đầu tiên của phiên bản mới (lần tự cập nhật chạy code cũ có thể bỏ lỡ). Áp tiêu đề mới The Monarchy, Khu đô thị Nam Việt Á.
+
 ## 2.20.613 (28/12/2026)
 - SEO theo Search Console tuần 20–26/12: tiêu đề, mô tả mới cho trang chủ đầu tư Kim Long Nam (FUTA), Nam Việt Á; trang dự án The Monarchy, Khu đô thị Nam Việt Á (kèm bản dịch EN/KO trang chủ đầu tư).
 
