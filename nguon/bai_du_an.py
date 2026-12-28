@@ -226,3 +226,4 @@ BAI['sun-solar']=dict(
 import tts;tts.gan(BAI)
 import du_an_fpt;du_an_fpt.gan(BAI)
 import du_an_hoiana;du_an_hoiana.gan(BAI)
+import du_an_filmore;du_an_filmore.gan(BAI)

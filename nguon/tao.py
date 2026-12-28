@@ -13,7 +13,8 @@ import sys;sys.path.insert(0,G+'/nguon')
 from du_an_fpt import P as PFPT
 P={k:v for k0,v0 in P.items() for k,v in ([(k0,v0)]+(list(PFPT.items()) if k0=='sun-solar' else []))}
 from du_an_hoiana import P as PHOI,sap,rm
-P=sap({**P,**PHOI})  # moi ra mat dung truoc
+from du_an_filmore import P as PFM
+P=sap({**P,**PHOI,**PFM})  # moi ra mat dung truoc
 ZL='https://zalo.me/0904567009'
 nav=[('gioi-thieu','Giới thiệu'),('bo-suu-tap','Bộ sưu tập'),('ban-do','Bản đồ'),('su-kien','Tin tức'),('tuyen-dung','Tuyển dụng'),('van-hoa','Văn hóa'),('lien-he','Liên hệ')]
 nv=''.join(f'<a href="#{a}">{b}</a>' for a,b in nav)
@@ -30,7 +31,7 @@ so={k:n+1 for n,k in enumerate(P)}
 ln=''.join(f'<path d="M{x} {Y[n]}L{D[k][0]} {D[k][1]}"/>' for A,x in((L,262),(R,878)) for n,k in enumerate(A))
 pin=''.join(f'<a class="ch" href="#{k}" aria-label="{P[k]["n"]}" style="--x:{D[k][0]/11.4:.2f}%;--y:{D[k][1]/6.2:.2f}%;--a:{Mb[k][0]}%;--b:{Mb[k][1]}%"><i>{so[k]}</i></a>' for k in P if k in D)
 def cd(k,s,n): p=P[k];return f'<a class="bc {s}" href="#{k}" style="--t:{Y[n]/6.2:.2f}%;order:{so[k]}"><i>{so[k]}</i><img src="img/{p["h"]}.jpg" alt="" loading="lazy"><b>{p["n"]}</b><small>{p["m"]}</small></a>'
-KV=[('Bên sông Hàn',['sun-galaxy','symphony-5','sun-solar']),('Hòa Xuân',['s-light-tower','fours-tower','cora-tower','spana-tower']),('Khu FPT City',['fpt-plaza-4','fpt-plaza-3']),('Ven biển',['sun-saphia','hoiana-beach-villas','casamia-balanca'])]
+KV=[('Bên sông Hàn',['sun-galaxy','symphony-5','sun-solar','the-filmore-da-nang']),('Hòa Xuân',['s-light-tower','fours-tower','cora-tower','spana-tower']),('Khu FPT City',['fpt-plaza-4','fpt-plaza-3']),('Ven biển',['sun-saphia','hoiana-beach-villas','casamia-balanca'])]
 bd='<div class="mpk"><div class="mps"><button type="button" data-b="dn" aria-pressed="true">Toàn cảnh</button>'+''.join(f'<h3>{t}</h3>'+''.join(f'<button type="button" data-b="{k}" aria-pressed="false">{P[k]["n"]}</button>' for k in ks) for t,ks in KV)+'</div><label class="mpc">Chọn dự án<select><option value="dn">Toàn cảnh</option>'+''.join(f'<optgroup label="{t}">'+''.join(f'<option value="{k}">{P[k]["n"]}</option>' for k in ks)+'</optgroup>' for t,ks in KV)+'</select></label><div class="mpm"><div id="bando"></div><div id="bdt" hidden></div></div></div><p class="nt">Vị trí Sun Galaxy Complex và Hoiana Beach Villas là tương đối.</p>'
 import sys;sys.path.insert(0,G+'/nguon')
 from tin import TIN,DANG
@@ -73,7 +74,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/logo-ngan
 <section class="hero" id="trang-chu"><img class="nen" src="img/da-nang-lon.jpg" alt="Sông Hàn, Cầu Rồng và thành phố Đà Nẵng nhìn từ trên cao" fetchpriority="high"><div class="ht"><h1 class="td3"><span class="t1">Sống trọn</span> <span class="t2">Đà Nẵng</span> <span class="t3">bên sông, bên biển và giữa phố</span></h1><p>Bộ sưu tập nhà ở tuyển chọn tại Đà Nẵng và Hội An.</p><a class="btn f" href="#bo-suu-tap">Xem bộ sưu tập</a></div>
 <div class="o3"><a href="#bo-suu-tap"><img src="img/o-song.jpg" alt="Sông Hàn và cầu Trần Thị Lý"><b>Bên sông</b></a><a href="#bo-suu-tap"><img src="img/cat-bien.jpg" alt="Bãi biển và rừng Sơn Trà nhìn từ trên cao"><b>Bên biển</b></a><a href="#bo-suu-tap"><img src="img/pho-song.jpg" alt="Phố ven sông Hàn" style="object-position:82% 50%"><b>Giữa phố</b></a></div></section>
 <section class="band ab mo"><h2>Từ Đà Nẵng, chúng tôi đi chinh phục những đỉnh cao mới</h2><p class="ld">Chín năm, hơn một trăm con người, một lá cờ. TATI Collection gom về một mối những công trình xứng tầm nhất bên sông, bên biển và giữa lòng thành phố.</p><div class="row"><a class="btn" href="#gioi-thieu">Câu chuyện của chúng tôi</a></div></section>
-<section class="band nb8"><h2>Dự án nổi bật</h2><p class="sp">Bên biển, giữa phố, ngã ba sông và rừng dừa Hội An: bốn cách sống khác nhau để bạn bắt đầu.</p><div class="lt">{noi}</div><div class="row"><a class="btn f" href="#bo-suu-tap">Xem cả mười hai dự án</a><a class="btn" href="#ban-do">Xem trên bản đồ</a></div></section>
+<section class="band nb8"><h2>Dự án nổi bật</h2><p class="sp">Bên biển, giữa phố, ngã ba sông và rừng dừa Hội An: bốn cách sống khác nhau để bạn bắt đầu.</p><div class="lt">{noi}</div><div class="row"><a class="btn f" href="#bo-suu-tap">Xem cả mười ba dự án</a><a class="btn" href="#ban-do">Xem trên bản đồ</a></div></section>
 <section class="hu"><h2>Cách chúng tôi đồng hành</h2><ol class="bc3"><li><b>Nghe trước</b><span>Bạn mua để ở, nghỉ dưỡng hay cho thuê, ngân sách bao nhiêu, có cần vay không.</span></li><li><b>Đặt cạnh nhau</b><span>Những căn hợp nhất nằm trên cùng một bảng: vị trí, diện tích, tiến độ, giá, điều khoản.</span></li><li><b>Đi xem thật</b><span>Hẹn ngày ra công trường hoặc nhà mẫu, xem tận mắt rồi mới quyết định.</span></li></ol></section>
 <section class="band"><h2>Tin mới</h2><div class="tin">{tn2}</div><div class="row"><a class="btn" href="#su-kien">Xem tất cả tin</a></div></section>
 <section class="dv"><img src="img/vh3-co-vang.jpg" alt="Đội ngũ Tatiland ngày ra quân" loading="lazy"><div><h2>Đi cùng những người dám đi xa</h2><div class="row"><a class="btn w" href="#van-hoa">Văn hóa và con người</a><a class="btn f" href="#tuyen-dung">Tuyển dụng tháng 12</a></div></div></section>
