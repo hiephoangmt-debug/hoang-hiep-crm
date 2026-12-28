@@ -131,8 +131,8 @@ export const SLOT_LIST = SLOTS_RAW.map(([slot, x0, y0, x1, y1, tim, tt]) => ({ s
 export const DEFAULT_UNIT = {
   // Theo bản vẽ từng loại căn (ô đỏ trên sơ đồ định vị của mỗi bản vẽ)
   24: '3pn', '05': '3pn', 26: '2pn-b', '03': '2pn-b', 19: '2pn-a', 10: '2pn-a',
-  // căn 27 / 02: Studio 5,315 × 6,82 m; căn 28 / 01: 1PN 4,65 × 8,08 m (ô đỏ trên sơ đồ bản vẽ 1PN)
-  27: 'studio', '02': 'studio', 28: '1pn', '01': '1pn',
+  // căn 27 / 02: Studio 4,65 × 8,08 m; căn 28 / 01: 1PN 6,15 × 8,08 m, đo trên mặt bằng tầng CĐT (ô đỏ trên sơ đồ bản vẽ 1PN)
+  27: 'studio-c', '02': 'studio-c', 28: '1pn', '01': '1pn',
   25: 'studio', '03A': 'studio', 18: 'studio', 11: 'studio', 20: 'studio-b', '09': 'studio-b',
   23: '1pn-plus-b', 22: '1pn-plus-b', 21: '1pn-plus-b', '06': '1pn-plus-b', '07': '1pn-plus-b', '08': '1pn-plus-b',
   17: '1pn-plus', 12: '1pn-plus', // góc kính cong + lô gia (bản vẽ CĐT 9,63 × 6,545 m); tầng 2–6 xem unitOf
@@ -179,9 +179,9 @@ export function gardenOf(floor, slot) { const a = GARDEN_AREA[floor]?.[slot]; re
  * Chỉnh dáng sân vườn riêng theo vị trí khi khác căn mẫu (đối chiếu bản vẽ tầng):
  * căn 05 chỉ có 1 dải BC phía trước bo góc tòa (không ôm chữ L như căn 24).
  */
-export const GARDEN_SHAPE = { '05': { wrap: null, round: 'start' }, 27: { bevel: 'endIn', fixDepth: 1.4 }, '02': { bevel: 'endIn', fixDepth: 1.4 }, 28: { span: [0, 2.4], bevel: 'start' }, '01': { span: [0, 2.4], bevel: 'start' } };
+export const GARDEN_SHAPE = { '05': { wrap: null, round: 'start' }, 27: { bevel: 'endIn', fixDepth: 1.4 }, '02': { bevel: 'endIn', fixDepth: 1.4 }, 28: { span: [0, 4], bevel: 'start' }, '01': { span: [0, 4], bevel: 'start' } };
 /** Căn mẫu sân vườn tương ứng với căn gốc */
-export const GARDEN_UNIT = { '1pn-plus-b': 'sv-1pn-plus', '2pn-1wc': 'sv-2pn-1wc', '2pn-b': 'sv-2pn-2wc', '3pn': 'sv-3pn', studio: 'sv-studio', 'studio-b': 'sv-studio-b', '1pn': 'sv-1pn', '1pn-plus-c': 'sv-1pn-plus-l', '1pn-plus': 'sv-1pn-plus-goc', '2pn-c': 'sv-2pn-c', '2pn-a': 'sv-2pn-a' };
+export const GARDEN_UNIT = { '1pn-plus-b': 'sv-1pn-plus', '2pn-1wc': 'sv-2pn-1wc', '2pn-b': 'sv-2pn-2wc', '3pn': 'sv-3pn', studio: 'sv-studio', 'studio-c': 'sv-studio', 'studio-b': 'sv-studio-b', '1pn': 'sv-1pn', '1pn-plus-c': 'sv-1pn-plus-l', '1pn-plus': 'sv-1pn-plus-goc', '2pn-c': 'sv-2pn-c', '2pn-a': 'sv-2pn-a' };
 
 export function residentialFloors(top) {
   const out = [];
