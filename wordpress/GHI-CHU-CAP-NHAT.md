@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.612 (28/12/2026)
+- FourS Tower, Tòa F2: bản dịch tiếng Anh, tiếng Hàn cho các câu chiết khấu tháng 01/2027.
+
 ## 2.20.611 (28/12/2026) · giao diện 2.16.98
 - FourS Tower (6 trang): chiết khấu thanh toán sớm tháng 01/2027 – F2 95%: 10%, 70%: 3,5%, 50%: 1% cho mọi căn đến 25/01/2027 (tổng tới 13,6%); bảng F1/F5 (giữ chỗ trước/từ 08/8/2026); bảng tính dòng tiền F2 theo mức mới.
 - Penthouse Spana Tower: CSƯĐ 05 (từ 28/12/2026) – cọc penthouse 300 triệu; thêm ảnh không gian trần 7 m.
