@@ -66,7 +66,7 @@ def tao(G,W,ZL,P,TIN,BAI,fonts,css2,footer,DANG,kchat):
      'symphony-5':('3d/sym2','mb3d/?p=symphony-5','Mặt bằng 3D trên ảnh vệ tinh','Tòa nhà dựng 3D đúng chỗ trên ảnh vệ tinh thật. Bạn xoay đủ 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
      'casamia-balanca':('3d/casamia','ban-do/?p=casamia','Toàn khu 3D trên ảnh vệ tinh','Đủ 363 lô đặt khớp với khu đất trên ảnh vệ tinh thật. Bạn xoay 360 độ, phóng to rồi bấm vào từng căn để xem mã lô, dòng nhà và diện tích.'),
      'sun-solar':('3d/solar','ban-do/?p=solar','Mặt bằng 3D trên ảnh vệ tinh','Tòa tháp dựng 3D trên đúng lô đất số 9 Lê Duẩn, nhìn từ ảnh vệ tinh thật. Bạn xoay 360 độ, đổi tầng rồi bấm vào từng căn để xem loại căn và diện tích.'),
-     'sun-galaxy':('3d/galaxy2','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông. Vị trí là tương đối.')}
+     'sun-galaxy':('3d/galaxy2','ban-do/?p=galaxy','Vị trí 3D bên sông Hàn','Khối tháp dựng minh họa, đặt đúng khu đất trên ảnh vệ tinh thật để bạn hình dung tầm nhìn ra sông.')}
     KU='https://kuula.co/share/%s&fs=0&vr=0&sd=1&thumbs=%d&chromeless=1&logo=0&info=0'
     VR={'cora-tower':[('Flycam 360 dự án',KU%('h21k4?',0)),('Flycam 360 khu vực',KU%('hwxDZ?',0))],'spana-tower':[('Flycam 360 dự án',KU%('hVKVY?',0))],'s-light-tower':[('Flycam 360 dự án',KU%('collection/7TqX8?',1))]}
     vr=lambda k,u3:'' if k not in VR else '<div class="loc" id="b3t" role="group" aria-label="Chọn kiểu xem"><button type="button" data-u="../../xem-3d/'+u3+'" aria-pressed="true">Chọn căn 3D</button>'+''.join(f'<button type="button" data-u="{E(y)}" aria-pressed="false">{x}</button>' for x,y in VR[k])+'</div>'
