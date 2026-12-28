@@ -95,7 +95,7 @@ BAI['sun-saphia']=dict(
 BAI['symphony-5']=dict(
  tt='Sun Symphony 5 Đà Nẵng: mặt bằng, giá, lịch thanh toán',
  mo='Sun Symphony 5 cao 31 tầng, 1.228 căn hộ bên bờ đông sông Hàn, phường Sơn Trà. Xem mặt bằng từng tầng, giá theo loại căn, lịch thanh toán và ngày bàn giao.',
- anh='da/sy-bia',cau='Tòa căn hộ 31 tầng bên bờ đông sông Hàn, trên đường Lê Văn Duyệt',
+ anh='da/sy-hoang-hon',cau='Tòa căn hộ 31 tầng bên bờ đông sông Hàn, trên đường Lê Văn Duyệt',
  so=[('1.228','căn hộ'),('31','tầng'),('11.371 m²','diện tích đất'),('50 năm','thời hạn sở hữu')],
  tq=['Sun Symphony 5 là tòa căn hộ nghỉ dưỡng nằm bên bờ đông sông Hàn, giữa Lê Văn Duyệt, Bùi Dương Lịch và Hồ Hán Thương. Tòa nhà uốn thành hai cánh để nhiều căn cùng nhìn được ra sông.','Phần lớn là studio và căn một phòng ngủ cộng, hợp với người cần một chỗ ở gọn ngay khu trung tâm hoặc mua để cho thuê.'],
  bang=[('Vị trí','Lê Văn Duyệt, phường Sơn Trà, Đà Nẵng'),('Chủ đầu tư','Công ty TNHH Mặt Trời Sông Hàn'),('Quy mô','31 tầng, 1.228 căn hộ'),('Diện tích đất','11.371 m²'),('Tổng vốn','Hơn 3.716 tỷ đồng'),('Bàn giao','Nhà thô bên trong, có gói hoàn thiện tùy chọn'),('Bàn giao dự kiến','30/06/2030')],
@@ -104,7 +104,7 @@ BAI['symphony-5']=dict(
  anh_vt=('da/sy-song','Phối cảnh Sun Symphony 5 nhìn từ sông Hàn'),
  noi=[('Hồ bơi','Hồ ngoài trời giữa hàng dừa.'),('Yoga tầng 27','Sàn tập trên cao nhìn về phía biển.'),('Phòng tập, spa','Phòng tập và khu xông hơi trong tòa.'),('Khu trẻ em','Không gian chơi trong nhà.'),('Công viên ven sông','Khoảng 4.000 m² dọc bờ sông.'),('Công viên thể thao','Khoảng 10.000 m² trong tổ hợp.')],
  ngoai=['Bến du thuyền','Đường ven sông Lê Văn Duyệt','Bán đảo Sơn Trà','Biển Mỹ Khê'],
- hinh=[('da/sy-bc','Ban công tầng 10 nhìn ra sông Hàn','Phối cảnh'),('da/sy-hb','Hồ bơi ngoài trời','Phối cảnh'),('da/sy-sv','Sân vườn tầng 3','Phối cảnh'),('da/sy-yoga','Sàn yoga tầng 27','Phối cảnh'),('da/sy-song','Tổ hợp bên sông','Phối cảnh'),('da/sy-td','Công trường tháng 12/2026','Ảnh thực tế')],
+ hinh=[('da/sy-bc','Ban công tầng 10 nhìn ra sông Hàn','Phối cảnh'),('da/sy-hb','Hồ bơi ngoài trời','Phối cảnh'),('da/sy-sv','Sân vườn tầng 3','Phối cảnh'),('da/sy-yoga','Sàn yoga tầng 27','Phối cảnh'),('da/sy-bia','Tổ hợp nhìn từ trên cao','Phối cảnh'),('da/sy-td','Công trường tháng 12/2026','Ảnh thực tế')],
  mb=[('Tầng 3A đến 18','da/mb/sy-3a-18','Tầng điển hình'),('Tầng 3','da/mb/sy-3','Có căn sân vườn'),('Tầng 19 đến 21','da/mb/sy-19-21',''),('Tầng 27 đến 30','da/mb/sy-27-30','Tầng cao, có vườn và sàn yoga')],
  loai=[('Studio','725 căn','30 đến 33 m²','Một không gian mở, có ban công.'),('Một phòng ngủ cộng','331 căn','44 đến 53 m²','Một phòng ngủ và một phòng nhỏ.'),('Hai phòng ngủ','160 căn','63 đến 70 m²','Căn góc nhìn được hai hướng.'),('Penthouse','12 căn','Tầng cao nhất','Số lượng ít, báo giá theo căn.')],
  gia=[('Studio','2,50 đến 3,30 tỷ'),('Một phòng ngủ, 46 đến 48 m²','3,09 đến 3,30 tỷ'),('Một phòng ngủ cộng','3,45 đến 4,54 tỷ')],
