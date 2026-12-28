@@ -219,3 +219,5 @@ from van_hoa_dai import noi as _noi
 _noi(VH,T)
 from van_hoa_live import gan as _live
 _live(VH,T)
+from van_hoa_sinh_nhat import gan as _sn
+_sn(VH,T)
