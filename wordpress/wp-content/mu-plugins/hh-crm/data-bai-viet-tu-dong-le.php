@@ -2482,13 +2482,14 @@ HTML
 	/* ---------------- 28/11 – Bài nhận định: Đà Nẵng – thị trường BĐS có triển vọng hàng đầu 10 năm tới (anh Hiệp viết) ---------------- */
 	$posts[] = array(
 		'slug'           => 'trien-vong-bat-dong-san-da-nang-10-nam-toi',
+		'image_replace' => true, // Nền thẻ ảnh đại diện đổi sang ảnh biển Mỹ Khê đã chỉnh màu (28/12/2026).
 		'title'          => 'Triển vọng bất động sản Đà Nẵng 10 năm tới: 8 luận điểm để tin đây là thị trường hàng đầu Việt Nam',
 		'excerpt'        => 'Vì sao Hoàng Hiệp nghiêng về Đà Nẵng khi chọn một thị trường bất động sản cho 10 năm tới: hội tụ nhiều ngành kinh tế, dân số tăng nhờ mở rộng không gian, hạ tầng và cực đô thị mới, chất lượng sống, công nghệ – và 3 nhóm bất động sản đáng quan tâm.',
 		'keyword'        => 'triển vọng bất động sản Đà Nẵng',
 		'keywords_extra' => array( 'đầu tư bất động sản Đà Nẵng 10 năm tới', 'thị trường bất động sản Đà Nẵng sau hợp nhất', 'Đà Nẵng trung tâm tài chính quốc tế' ),
 		'project'        => 'sun-saphia-residence',
 		'schedule'       => '2026-11-28 16:30',
-		'rev'            => 2, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'            => 3, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Thị trường', 'Đầu tư', 'Quy hoạch', 'Đà Nẵng' ),
 		'image'          => 'plugin:img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg',

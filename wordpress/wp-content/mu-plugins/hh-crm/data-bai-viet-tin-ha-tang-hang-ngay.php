@@ -2184,6 +2184,8 @@ HTML
 	/* ---------------- 09/12 06:45 – Kỳ họp HĐND cuối năm 2026: đề xuất bổ sung 30.000 tỷ đầu tư công (Báo Xây dựng 8/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'dau-tu-cong-da-nang-2027',
+		'rev'            => 2,
+		'image_replace' => true, // Nền thẻ ảnh đại diện đổi sang ảnh biển Mỹ Khê đã chỉnh màu (28/12/2026).
 		'title'          => 'Đầu tư công Đà Nẵng 2027: đề xuất bổ sung 30.000 tỷ đồng, HĐND bàn quy hoạch TOD và quốc lộ Đông – Tây',
 		'excerpt'        => 'Kỳ họp HĐND TP Đà Nẵng cuối năm 2026 khai mạc 8/12: UBND đề xuất bổ sung 30.000 tỷ đồng vốn đầu tư công trung hạn 2026 – 2030 (lên gần 169.000 tỷ), năm 2027 hơn 26.500 tỷ; HĐND xem xét quy định quy hoạch TOD, quốc lộ Đông – Tây, tái định cư tuyến Chu Lai.',
 		'keyword'        => 'đầu tư công Đà Nẵng 2027',
@@ -2748,7 +2750,8 @@ HTML
 	/* ---------------- 15/12 08:15 – Mở rộng đường ven biển Đà Nẵng – Hội An lên tối thiểu 6 làn (NN&MT 14/12/2026) ---------------- */
 	$posts[] = array(
 		'slug'           => 'mo-rong-duong-ven-bien-da-nang-hoi-an',
-		'rev'            => 6, // 15/12: hình navy, nét mảnh, đoạn Quảng Nam cũ ghi ĐT603B. Trước: 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
+		'image_replace' => true, // Nền thẻ ảnh đại diện đổi sang ảnh biển Mỹ Khê đã chỉnh màu (28/12/2026).
+		'rev'            => 7, // 15/12: hình navy, nét mảnh, đoạn Quảng Nam cũ ghi ĐT603B. Trước: 15/12: thêm sơ đồ tuyến (nền OSM) và hình mặt cắt / hầm chui Hoàng Hiệp vẽ lại.
 		'title'          => 'Mở rộng đường ven biển Đà Nẵng – Hội An: tối thiểu 6 làn xe, hơn 28 km, vốn dự kiến 2.885 tỷ, có hầm chui',
 		'excerpt'        => 'Tuyến ven biển Hoàng Sa – Võ Nguyên Giáp – Trường Sa – Hội An dự kiến mở rộng lên tối thiểu 6 làn xe, dài hơn 28 km, tổng mức đầu tư dự kiến 2.885 tỷ đồng, thực hiện giai đoạn 2027 – 2030, có hầm chui tại nút giao. Hiệp tóm tắt phương án từng đoạn và tác động tới căn hộ ven biển.',
 		'keyword'        => 'mở rộng đường ven biển Đà Nẵng Hội An',
@@ -3140,7 +3143,8 @@ HTML
 	/* ---------------- 18/12 – Tổng kết du lịch Đà Nẵng 2026, mục tiêu 2027 (tin Báo Đà Nẵng 18/12/2026 anh Hiệp gửi). Ảnh anh gửi có logo DNRT → không dùng, dùng ảnh thật trong kho. Chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'           => 'du-lich-da-nang-2026-19-8-trieu-luot-khach',
-		'rev'            => 3, // 18/12: thêm biểu đồ lượt khách, doanh thu 2023 – 2027 (anh Hiệp yêu cầu).
+		'image_replace' => true, // Nền thẻ ảnh đại diện đổi sang ảnh biển Mỹ Khê đã chỉnh màu (28/12/2026).
+		'rev'            => 4, // 18/12: thêm biểu đồ lượt khách, doanh thu 2023 – 2027 (anh Hiệp yêu cầu).
 		'title'          => 'Du lịch Đà Nẵng 2026 đón 19,8 triệu lượt khách, doanh thu hơn 74.000 tỷ; năm 2027 đặt mục tiêu 21,5 triệu lượt',
 		'excerpt'        => 'Chiều 18/12/2026, Sở Văn hóa, Thể thao và Du lịch Đà Nẵng tổng kết năm: cơ sở lưu trú phục vụ ước 19,8 triệu lượt khách (tăng 24%), khoảng 9,7 triệu lượt quốc tế, doanh thu hơn 74.000 tỷ đồng. Năm 2027 thành phố đặt mục tiêu 21,5 triệu lượt khách và 83.000 tỷ đồng.',
 		'keyword'        => 'du lịch Đà Nẵng 2026',
