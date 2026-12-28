@@ -1,5 +1,6 @@
 # Da Nang Downtown. Nguon: VnEconomy, Tuoi Tre, PLO 8/2025; danangsundowntown.vn (cap nhat 12/2026). Phoi canh: Sun Group, lay tu danangfantasticity.com 19/8/2025. Khong dung anh chup sa ban (anh Hiep dan 28/12/2026).
 from tin_sau2 import EN,TK,_k,_t
+def _d(k): return dict(luoi=[(h,_t(c)) for h,c in k['luoi']]) if isinstance(k,dict) and 'luoi' in k else _k(k)
 def gan(T):
     s='da-nang-downtown-thap-408-m-ben-song-han'
     TK[s]=('Da Nang Downtown','Da Nang Downtown');EN['Câu hỏi thường gặp về '+TK[s][0]]='Common questions about '+TK[s][1]
@@ -18,9 +19,15 @@ def gan(T):
       dict(h3=('Nhà hát 4.000 chỗ','A 4,000-seat theatre')),('Nhà hát rộng hơn 9.000 m², có khán phòng opera và phòng đa năng. Bên cạnh là bảo tàng và trung tâm triển lãm.','The theatre covers more than 9,000 m², with an opera hall and a multi-purpose hall. A museum and exhibition centre sit beside it.'),
       dict(hinh='downtown-nha-hat.jpg',n=('Nhà hát Da Nang Downtown nhìn từ sông Hàn. Phối cảnh: Sun Group','The Da Nang Downtown theatre seen from the Han River. Artist’s impression: Sun Group')),
       dict(h3=('Phố thương mại ven sông','Riverside shopping streets')),('Những dãy nhà thấp tầng nằm dọc kênh nước và bờ sông. Đây là phần đang lên khung trước.','Low-rise rows line the canals and the riverbank. This is the part rising first.'),
+      dict(hinh='downtown-ct-ven-song.jpg',n=('Dãy nhà thấp tầng ven sông đang lên khung. Ảnh thực tế, đăng ngày 28/12/2026','The riverside low-rise row going up. Actual photo, posted on 28/12/2026')),
       dict(h3=('Công viên và mặt nước','Parks and water')),('Giữa khu là công viên có đầm và kênh nước. Thiết kế còn có bến tàu, khu trẻ em và sân thể thao.','A park with a lagoon and canals lies at the centre. The design also includes a pier, a children’s area and sports courts.')]),
      (('Tiến độ Da Nang Downtown tháng 12/2026','Progress at Da Nang Downtown, December 2026'),[
       dict(dong=[(('19/08/2025','19/08/2025'),('Khởi công','Groundbreaking')),(('03/09/2025','03/09/2025'),('Khu vui chơi cũ dừng đón khách','The old amusement park closes to visitors')),(('18/10/2026','18/10/2026'),('Một số khối nhà thấp tầng đã lên khung bê tông','Some low-rise blocks have their concrete frames')),(('01/12/2026','01/12/2026'),('Khu thấp tầng tiếp tục thi công, cẩu tháp đang chạy','Low-rise work continues with tower cranes running'))]),
+      dict(h3=('Hạ tầng Da Nang Downtown đang làm gì?','What infrastructure work is under way at Da Nang Downtown?')),
+      ('Nhìn từ trên cao, công trường Da Nang Downtown đã thành hình từng phần. Nhiều khối nhà thấp tầng đã có cột, sàn và lưới bao. Cẩu tháp đứng ở hai phía khu đất. Ở giữa, kênh và hồ đang được đào, có đoạn đã lên tường chắn.','Seen from above, the Da Nang Downtown site is taking shape piece by piece. Many low-rise blocks have columns, floor slabs and safety netting. Tower cranes stand on two sides of the land. In the middle, canals and lakes are being dug, and some stretches already have retaining walls.'),
+      dict(hinh='downtown-ct-toan-canh.jpg',n=('Toàn cảnh công trường Da Nang Downtown. Ảnh thực tế, đăng ngày 28/12/2026','The whole Da Nang Downtown site. Actual photo, posted on 28/12/2026')),
+      dict(luoi=[('downtown-ct-hai-khoi.jpg',('Hai khối nhà thấp tầng và cẩu tháp','Two low-rise blocks and a tower crane')),('downtown-ct-kenh.jpg',('Kênh nước đang đào, có tường chắn','Canals being dug, with retaining walls')),('downtown-ct-ho.jpg',('Các khối nhà cạnh hồ và tàu lượn cũ','Blocks by the lake and the old roller coaster')),('downtown-ct-ven-ho.jpg',('Khu nhà ven hồ, phía sau là cầu Rồng','Lakeside blocks, with the Dragon Bridge behind'))]),
+      ('Đường tàu lượn của Công viên Châu Á cũ vẫn còn đó. Ai từng hét khản giọng trên ấy, đi ngang chắc sẽ chậm lại một chút.','The old Asia Park roller coaster is still standing. Anyone who once screamed themselves hoarse on it will probably slow down when passing.'),
       ('Trong các ảnh hiện trường tới tháng 12/2026, tòa tháp chưa lên khỏi mặt đất. Muốn đứng trên đài quan sát ấy, mình còn phải chờ nhiều năm.','In site photos up to December 2026, the tower had not yet risen above ground. Standing on that observation deck is still years away.')]),
      (('Da Nang Downtown đã mở bán chưa?','Is Da Nang Downtown on sale yet?'),[
       ('Tới ngày 28/12/2026, chúng tôi chưa thấy bảng giá hay chính sách bán hàng chính thức nào từ chủ đầu tư. Ai mời bạn đặt cọc lúc này, hãy hỏi họ ba điều.','As of 28/12/2026 we have seen no official price list or sales policy from the developer. If anyone asks you for a deposit now, ask them three things.'),
@@ -36,4 +43,4 @@ def gan(T):
        (('Khi nào có giá Da Nang Downtown?','When will Da Nang Downtown prices be announced?'),('Chưa có ngày chính thức. Bạn để lại số Zalo, khi chủ đầu tư công bố chúng tôi sẽ báo.','There is no official date. Leave your Zalo number and we will tell you when the developer announces.'))]
     T.insert(0,dict(s=s,ng='28/12/2026',dg='2026-12-28',dgv='28/12/2026',a='downtown-toan-canh',alt=_t(('Toàn cảnh Da Nang Downtown với tòa tháp 69 tầng và vòng quay Sun Wheel. Phối cảnh: Sun Group','Da Nang Downtown with the 69-floor tower and the Sun Wheel. Artist’s impression: Sun Group')),da='',
      t=_t(('Da Nang Downtown bên sông Hàn: tháp 408 m đã xây tới đâu?','Da Nang Downtown: how far has the 408 m tower by the Han River gone?')),st=_t(('Da Nang Downtown: tháp 408 m, tiến độ tháng 12/2026','Da Nang Downtown: 408 m tower, progress in December 2026')),m=_t(m),
-     k=[_t(z) for z in k],b=[(_t(x),[_k(d) for d in ds]) for x,ds in B],q=[(_t(x),_t(y)) for x,y in q],n=n[0]))
+     k=[_t(z) for z in k],b=[(_t(x),[_d(d) for d in ds]) for x,ds in B],q=[(_t(x),_t(y)) for x,y in q],n=n[0]))
