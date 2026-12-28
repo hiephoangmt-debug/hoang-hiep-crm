@@ -23,7 +23,7 @@ B=[
   dict(trich=('Có một nơi nhớ ngày mình sinh ra, đi làm cũng thấy ấm hơn.','When a place remembers the day you were born, going to work feels warmer.'))])]
 Q=[(('Tháng 1/2027 Tatiland có những ai sinh nhật?','Who at Tatiland has a birthday in January 2027?'),('Trong bài này có bốn người: chị Nguyễn Hoài Thu và anh Nguyễn Huy Lĩnh ngày 01/01, chị Đặng Thị Dương ngày 03/01, chị Trần Thị Mỹ Hạnh ngày 17/01.','Four people appear in this story: Nguyễn Hoài Thu and Nguyễn Huy Lĩnh on 1 January, Đặng Thị Dương on 3 January, and Trần Thị Mỹ Hạnh on 17 January.'))]
 def gan(VH,T):
-    VH.insert(0,dict(s='sinh-nhat-thang-1-2027',ng='28/12/2026',dgv='28/12/2026',a='vh3-sinh-nhat-thang-1',alt=T('Thiệp chúc mừng sinh nhật tháng 1/2027 của bốn thành viên Tatiland','Birthday cards for four Tatiland members, January 2027'),
+    VH.insert(0,dict(s='sinh-nhat-thang-1-2027',ng='28/12/2026',dgv='28/12/2026',a='vh3-sinh-nhat-thang-1b',alt=T('Thiệp chúc mừng sinh nhật tháng 1/2027 của bốn thành viên Tatiland','Birthday cards for four Tatiland members, January 2027'),
      t=T('Tháng 1, có bốn người thêm một tuổi','In January, four of us turn a year older'),
      m=T('Chúc mừng sinh nhật tháng 1 của bốn thành viên Tatiland. Năm mới bắt đầu bằng tên của họ, và bằng câu cảm ơn mà ngày thường ít ai nói.','Happy January birthdays to four Tatiland members. The new year begins with their names, and with a thank you that is rarely said on ordinary days.'),
      b=[(T(*h),[_d(T,k) for k in ds]) for h,ds in B],q=[(T(*a),T(*b)) for a,b in Q]))
