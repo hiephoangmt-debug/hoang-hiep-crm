@@ -635,3 +635,5 @@
 | 28/12/2026 | Casamia | 09:30 Hỏi đáp 15 – thô hay nội thất, thẻ casamia-hoi-dap-15-2812-x + 3 ảnh thật 18/12 (489109719) + Threads 09:35 (489117661), TikTok 09:45 (489117742) | /du-an/casamia-balanca-hoi-an/ |
 | 28/12/2026 | Sun | 19:00 Sun Solar – tiện ích tầng 5 & bể bơi bốn mùa tầng 20, thẻ sun-solar-tien-ich-2812-x (489117802) + Threads 19:05 (489143436), TikTok 19:15 (489144615) | /du-an/sun-solar-residence/ |
 | 28/12/2026 | Casamia | 19:30 Hỏi đáp 16 – CĐT thuê lại, thẻ casamia-hoi-dap-16-2812-x + 3 phối cảnh (489117886) + Threads 19:35 (489148798), TikTok 19:45 (489148994) | /du-an/casamia-balanca-hoi-an/ |
+| 28/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (bài web 27/12 19:30, thay dòng lịch "Nhìn lại 5 dự án hạ tầng 2026" → CHỜ): Giá đất cụ thể Đà Nẵng 12/2026 (QĐ 5986–5988) – hook: "343 triệu/m² đất ở Hòa Cường, 18,1 triệu/m² ở Nam Ô – cùng một đợt duyệt giá đất cụ thể, chênh nhau gần 19 lần." (489252825) | /gia-dat-cu-the-da-nang-12-2026/ |
+| CHỜ | Hoàng Hiệp | 29/12+ | Lịch 28/12 11:00 "Nhìn lại hạ tầng Đà Nẵng 2026: 5 dự án đã được thông qua" bị tin mới thay | — |

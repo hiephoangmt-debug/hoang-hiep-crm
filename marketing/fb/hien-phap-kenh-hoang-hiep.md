@@ -258,6 +258,21 @@ Rải trong tháng: thẻ chữ 17/12 · bài đầy đủ 22/12 · thăm dò 02
 
 **Thay đổi cách viết rút ra:** bài chính ngắn lại 3–5 dòng, chi tiết xuống bình luận đầu; tên dự án và giá không nằm ở dòng 1 của trang Hoàng Hiệp.
 
+**Tuần 21–27/12/2026 (số Metricool lấy 28/12, 7 bài ảnh; 2 video khu thương mại tự do 27/12 là Reel nên không nằm trong số này):**
+| Bài | Người xem | Bình luận | Chia sẻ |
+|---|---|---|---|
+| 21/12 17:00 Sổ đỏ chưa đủ – 4 loại giấy tờ quy hoạch | 48 | 1 | 0 |
+| 22/12 17:00 Đêm Giáng sinh ở Đà Nẵng đi đâu | 34 | 1 | 0 |
+| 22/12 11:00 Vay 0% 36 tháng, tháng 25 đã trả lãi | 30 | 1 | 0 |
+| 26/12 17:00 Nút giao cầu Rồng – Nguyễn Văn Linh | 24 | 1 | 0 |
+| 25/12 17:00 M Riverside studio/1PN/2PN | 15 | 1 | 0 |
+| 25/12 11:00 Có 2–3 tỷ chọn căn hộ nào | 13 | 1 | 0 |
+| 26/12 11:00 Hoiana Shores biệt thự sân golf | 9 | 1 | 0 |
+Trung bình ~25 người xem/bài (mốc 30/11–13/12: ~6), cao nhất 48 (mốc cũ 25). Chia sẻ vẫn 0; bình luận 1/bài nhiều khả năng chỉ là bình luận đầu của trang. Số còn nhỏ, chưa kết luận chắc.
+- Top 3 chung: kinh nghiệm/bẫy người mua hay gặp (sổ đỏ, vay 0%) và chủ đề đời sống ai cũng quan tâm (Giáng sinh); hook nêu điều "tưởng đủ mà chưa đủ".
+- 3 thấp nhất: bài nói về 1 dự án cụ thể hoặc tầm giá (Hoiana, 2–3 tỷ, M Riverside) – chỉ người đang tìm mua mới dừng lại.
+- Nhân bản: (1) "Mua căn hộ đã có sổ: 5 thứ trên sổ cần kiểm tra"; (2) "Phí bảo trì 2%, phí quản lý – những khoản ngoài giá căn"; (3) "Giá đất cụ thể khác giá bán thế nào" (đăng 28/12 11:00, theo dõi kết quả).
+
 **Báo cáo tuần:** mỗi sáng thứ Hai Hiệp kéo số Metricool tuần trước, cập nhật bảng này (người xem, bình luận, chia sẻ, lượt theo dõi mới).
 
 ---
