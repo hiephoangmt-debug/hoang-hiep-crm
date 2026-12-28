@@ -66,9 +66,9 @@ dict(s='penthouse-spana-tower-tang-22',ng='17/12/2026',a='spana-cau',alt='Phối
  b=[('Spana Tower ở đâu?',['Hai tòa tháp đứng ở cửa ngõ Hòa Xuân, ven sông Cẩm Lệ. Cả dự án có 1.187 căn hộ, trong đó chỉ 52 căn nằm trên tầng 22, tầng trên cùng.']),
  ('Diện tích từng tòa',[[('Tòa S1, một phòng ngủ','52,3 đến 65,3 m²'),('Tòa S1, hai phòng ngủ','61,5 đến 96,5 m²'),('Tòa S2, studio và một phòng ngủ','33,7 đến 74,7 m²'),('Tòa S2, hai phòng ngủ','74,4 đến 90,1 m²')]]),
  ('Làm thêm tầng lửng được không?',['Được, vì trần cao khoảng 7 m. Theo gợi ý của chủ đầu tư, căn một phòng ngủ có thêm một phòng nhỏ, căn góc hai phòng ngủ có thể thành ba phòng.','Giá tính theo căn, không cộng thêm cho phần lửng. Người mua tự làm phần này, phải nộp bản vẽ cho ban quản lý duyệt và không được đụng tới kết cấu tòa nhà.']),
- ('Giá và chính sách tháng 01/2027',['Giá từ khoảng 3,7 tỷ đồng, tính theo phương án đóng sớm 95% giá trị căn. Căn góc hai phòng ngủ trên 93 m² khoảng 7,43 đến 8,81 tỷ đồng theo bảng giá tháng 12/2026.','Penthouse có ba mức giảm. Người vay ngân hàng nhận mức thứ nhất và gói hỗ trợ lãi suất. Người không vay nhận hai mức đầu, đóng sớm thì nhận cả ba. Các mức trừ lần lượt trên phần giá còn lại.',[('Quà tặng an cư', 'Giảm 3%, áp dụng cho mọi khách'), ('Không vay ngân hàng', 'Giảm thêm 5%'), ('Đóng sớm 95%', 'Giảm thêm 5%, hạn cuối 25/01/2027'), ('Vay ngân hàng', 'Hỗ trợ lãi suất 22 tháng')],dict(dong=[('Khi đặt chỗ', '100 triệu đồng cho mỗi vị trí'), ('25/01/2027', 'Hạn cuối đóng 95% để nhận mức giảm đóng sớm'), ('30/06/2027', 'Dự kiến nhận nhà khi đã đóng 70%')]),'Cùng một diện tích, căn nhìn sông có thể chênh hơn một tỷ so với căn phía sau. Bạn nên đi xem vào buổi chiều để biết hướng nắng, và cộng chi phí làm tầng lửng trước khi quyết định.'])],
+ ('Giá và chính sách tháng 01/2027',['Giá từ khoảng 3,7 tỷ đồng, tính theo phương án đóng sớm 95% giá trị căn. Căn góc hai phòng ngủ trên 93 m² khoảng 7,43 đến 8,81 tỷ đồng theo bảng giá tháng 12/2026.','Penthouse có ba mức giảm. Người vay ngân hàng nhận mức thứ nhất và gói hỗ trợ lãi suất. Người không vay nhận hai mức đầu, đóng sớm thì nhận cả ba. Các mức trừ lần lượt trên phần giá còn lại.',[('Quà tặng an cư', 'Giảm 3%, áp dụng cho mọi khách'), ('Không vay ngân hàng', 'Giảm thêm 5%'), ('Đóng sớm 95%', 'Giảm thêm 5%, hạn cuối 25/01/2027'), ('Vay ngân hàng', 'Hỗ trợ lãi suất tối đa 22 tháng')],dict(dong=[('Khi đặt cọc', '300 triệu đồng mỗi căn penthouse, theo chính sách từ 28/12/2026'), ('25/01/2027', 'Hạn cuối đóng 95% để nhận mức giảm đóng sớm'), ('30/06/2027', 'Dự kiến nhận nhà khi đã đóng 70%')]),'Cùng một diện tích, căn nhìn sông có thể chênh hơn một tỷ so với căn phía sau. Bạn nên đi xem vào buổi chiều để biết hướng nắng, và cộng chi phí làm tầng lửng trước khi quyết định.'])],
  q=[('Spana Tower có bao nhiêu căn penthouse?','52 căn trên tầng 22, gồm 27 căn ở tòa S1 và 25 căn ở tòa S2.'),('Spana Tower dự kiến bàn giao khi nào?','Dự kiến 30/6/2027 với người mua đã thanh toán 70% giá trị căn hộ.')],
- n='Tài liệu và mặt bằng tầng 22 của chủ đầu tư; chính sách bán hàng penthouse tháng 01/2027, cập nhật ngày 26/12/2026.'),
+ n='Tài liệu và mặt bằng tầng 22 của chủ đầu tư; chính sách bán hàng 05 áp dụng từ 28/12/2026.'),
 dict(s='truong-thpt-hoa-xuan-da-nang',ng='14/12/2026',a='cora-tong',alt='Khu đô thị Hòa Xuân, Đà Nẵng nhìn từ trên cao',da='',
  t='Hòa Xuân sắp có trường THPT mới: 50 lớp, khoảng 2.250 học sinh',st='Trường THPT Hòa Xuân: 50 lớp, 2.250 học sinh',
  m='Đà Nẵng duyệt chủ trương xây trường THPT tại phường Hòa Xuân trên khu đất 34.000 m², vốn khoảng 190,74 tỷ đồng. Quy mô, tiến độ và ý nghĩa với gia đình có con.',
@@ -105,6 +105,9 @@ gan(TIN)
 
 from tin_fb import MOIFB
 TIN+=MOIFB
+for x in TIN:
+    if x['s']=='penthouse-spana-tower-tang-22': x['sua']='2026-12-28'
 from tin_nghi_le import gan as _nl;_nl(TIN)
+from tin_spana05 import gan as _s5;_s5(TIN)
 from tin_chungnhan import khoa
 TIN.sort(key=khoa,reverse=True)
