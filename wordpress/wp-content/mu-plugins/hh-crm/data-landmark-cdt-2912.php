@@ -2,7 +2,7 @@
 /**
  * Danang Landmark – thông tin chủ đầu tư anh Hiệp gửi 29/12/2026: tên đầy đủ Công ty Cổ phần Cosmos Housing
  * (Cosmos Housing JSC), trụ sở 153 Võ Văn Kiệt (phường An Hải), vị trí dự án theo lô đất (B1-1-1, B1-1-2, B1-1-3)
- * và địa chỉ nhà mẫu (Lô A11-6 Võ Văn Kiệt); tiêu chuẩn bàn giao theo danh mục bàn giao căn A – H của chủ đầu tư. NHÁP – chỉ require khi anh Hiệp trả lời "đăng".
+ * và địa chỉ nhà mẫu (Lô A11-6 Võ Văn Kiệt); tiêu chuẩn bàn giao theo danh mục bàn giao căn A – H của chủ đầu tư. Anh Hiệp duyệt "đăng" 29/12/2026.
  */
 
 defined( 'ABSPATH' ) || exit;
