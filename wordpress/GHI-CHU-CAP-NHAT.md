@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.621
+- 8 ảnh layout duplex penthouse Spana Tower: đổi nền đen quanh mặt bằng 3D sang nền trắng (cùng tên file).
+
 ## 2.20.620 (giao diện 2.17.0)
 - Penthouse Spana Tower: mặt bằng tiện ích đặt cạnh danh sách tiện ích; ảnh layout duplex hiện khổ đứng lớn hơn, nền trắng.
 
