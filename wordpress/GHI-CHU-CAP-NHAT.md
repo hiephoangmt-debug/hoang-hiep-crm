@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.617
+- Thêm 3 ảnh thật sông Hàn – cầu Rồng (ban ngày, hoàng hôn, về đêm; Unsplash, đã chỉnh màu) vào kho ảnh img/da-nang/ để dùng cho bài viết.
+
 ## 2.20.616
 - Chỉnh màu ảnh biển Mỹ Khê – Võ Nguyên Giáp (img/da-nang/bien-my-khe-vo-nguyen-giap-toan-canh-tren-cao.jpg): trời xanh, biển xanh ngọc, cát sáng, bớt mờ sương. Cùng tên file nên các bài chèn ảnh này tự nhận ảnh mới.
 
