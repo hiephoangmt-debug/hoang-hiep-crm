@@ -104,10 +104,10 @@ footer{background:var(--deep);color:#fff;text-align:center;padding:36px var(--g)
 
 /* Kieu chu: tieu de hoa net thanh, so dam ban rong, diem chu viet tay */
 body h1,body h2,.vhd,.ld2,.gk p{font-family:Quest,Mont,sans-serif!important;font-weight:400!important}body h1,body h2,.vhd{text-transform:uppercase;letter-spacing:-.005em!important;line-height:1.24!important}.bai h1,.bai h2,.cau h3{text-transform:none;font-family:Quest,Mont,sans-serif!important}.ld2{font-size:clamp(20px,1.8vw,25px)!important}
-.tay{display:block;font:400 clamp(35px,4.1vw,60px)/1.05 Tay,cursive;text-transform:none;letter-spacing:0;margin:0 0 .1em;color:inherit}
+.tay{display:block;font:400 clamp(26px,3.2vw,46px)/1.15 Tay,cursive;text-transform:none;letter-spacing:0;margin:0 0 .28em;color:inherit;text-wrap:balance}
 .so b,.tel,.ma,#tb li em,.dc1 b{font-family:Rong,Mont,sans-serif!important;font-weight:800!important;font-stretch:112%}.so b{font-size:clamp(23px,2.7vw,40px)!important;letter-spacing:-.01em}.so span{font-family:Quest,sans-serif;font-size:16px!important}.tel{font-weight:700!important;letter-spacing:-.01em}
 #tuyen-dung .tdb :is(h1,h2){font-family:Rong,Mont,sans-serif!important;font-weight:700!important;font-stretch:112%;font-size:clamp(23px,3.1vw,46px)}#tb li b{font:700 16.5px/1.3 Rong,Mont,sans-serif!important;font-stretch:108%!important}
-.so>div{min-width:0}@media(max-width:760px){.tay{font-size:46px}.so b{font-size:25px!important}}
+.so>div{min-width:0}@media(max-width:760px){.tay{font-size:29px}.so b{font-size:25px!important}}
 
 /* Khoi minh hoa trong bai tin */
 .bai section{margin-top:clamp(38px,4.4vw,56px)}.bai figure{margin:24px 0}.bai figcaption{font-size:14px;line-height:1.6;color:var(--soft);padding-top:11px;text-align:center;text-wrap:balance}
@@ -141,10 +141,10 @@ body h1,body h2,.vhd,.ld2,.gk p{font-family:Quest,Mont,sans-serif!important;font
 /* Tieu de trang chu: manh, dam rong, viet tay */
 .hero h1.td3{text-transform:none;margin:0 0 clamp(8px,1vw,14px);line-height:1}.td3 span{display:block}.td3 .t1{font:400 clamp(17px,1.75vw,27px)/1 Quest,Mont,sans-serif;text-transform:uppercase;letter-spacing:.52em;margin-right:-.52em;color:#0d5a55}
 .td3 .t2{font:800 clamp(56px,8.6vw,138px)/1.16 Rong,Mont,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;background:linear-gradient(180deg,#2CA095,#0f6a62 78%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:.05em}
-.td3 .t3{font:400 clamp(31px,3.7vw,57px)/1.05 Tay,cursive;color:#d9560b;margin-top:-.16em}
-@media(max-width:760px){.td3 .t2{font-size:15.4vw}.td3 .t3{font-size:9.6vw}.td3 .t1{font-size:16px}}
-.td3 .t2{font-weight:650;font-size:clamp(50px,7vw,112px);line-height:1;padding:.3em .05em .06em;margin-top:-.02em;letter-spacing:-.012em}.td3 .t3{margin-top:.02em}.hero .ht{padding-top:clamp(82px,11svh,112px)}.hero::before{background:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,255,255,.74) 34%,rgba(255,255,255,0) 56%)}
-@media(max-width:760px){.td3 .t2{font-size:14vw}.td3 .t3{font-size:10vw;margin-top:.06em}.hero .ht{padding-top:92px}}
+.td3 .t3{font:400 clamp(22px,2.7vw,40px)/1.15 Tay,cursive;color:#d9560b;margin-top:.12em}
+@media(max-width:760px){.td3 .t2{font-size:15.4vw}.td3 .t3{font-size:5.3vw;white-space:nowrap}.td3 .t1{font-size:16px}}
+.td3 .t2{font-weight:650;font-size:clamp(50px,7vw,112px);line-height:1;padding:.3em .05em .06em;margin-top:-.12em;letter-spacing:-.012em}.td3 .t3{margin-top:.02em}.hero .ht{padding-top:clamp(82px,11svh,112px)}.hero::before{background:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,255,255,.74) 34%,rgba(255,255,255,0) 56%)}
+@media(max-width:760px){.td3 .t2{font-size:14vw}.td3 .t3{font-size:5.3vw;margin-top:.14em}.hero .ht{padding-top:92px}}
 
 /* bai viet: canh trai, doc nhu tap chi */
 .bai section h2,.bai section h3{text-align:left}.bai section h2{padding-top:18px;position:relative}.bai section h2:before{content:"";position:absolute;left:0;top:0;width:56px;height:3px;background:#d9560b}.bai section p,.bai .mo1,.bai .nt{text-align:justify!important;text-align-last:left!important}
