@@ -49,5 +49,5 @@ details{border-top:1px solid var(--l)}summary{padding:15px 34px 15px 0;cursor:po
 .nk{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:26px;color:var(--d);font-weight:600}.nk input{font:16px B,sans-serif;color:var(--i);border:1px solid #9fc9c4;background:#fff;height:44px;padding:0 12px}
 /* logo TATI Collection tren moi hinh */
 figure,.bia,.k360,.lx{position:relative}figure::before,.bia::before,.k360::after,.lx::before{content:"";position:absolute;z-index:2;left:clamp(12px,2.6%,24px);top:clamp(12px,2.6%,22px);width:clamp(92px,17%,150px);aspect-ratio:2000/241;background:url(../img/logo-trang.svg) 0 0/contain no-repeat;filter:drop-shadow(0 1px 3px rgba(6,48,58,.6));pointer-events:none}.k360:has(iframe)::after{display:none}
-figure:has(img[src*="ve-tay"])::before,.ng::before,.mbf::before,.lx::before,figure:has(svg)::before{background-image:url(../img/logo-ngang.svg);filter:none}.lx::before{width:clamp(84px,10%,120px)}.mbf::before{top:auto;bottom:44px;left:1%;width:clamp(56px,9.5%,112px)}
+figure:has(img[src*="ve-tay"])::before,.ng::before,.mbf::before,.lx::before,figure:has(svg)::before{background-image:url(../img/tati-ngang.svg);filter:none}.lx::before{width:clamp(84px,10%,120px)}.mbf::before{top:auto;bottom:44px;left:1%;width:clamp(56px,9.5%,112px)}
 @media(max-width:820px){.mbf::before{bottom:34px}}
