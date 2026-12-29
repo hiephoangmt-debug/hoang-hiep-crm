@@ -131,6 +131,7 @@ ngay=lambda n:f'Tin {"tháng" if len(n)==7 else "ngày"} <time datetime="{iso(n)
 import tin_sau2 as TS
 import shutil
 for v in('/site','/site/en'): shutil.rmtree(G+v+'/tin-tuc/tatiland-dai-ly-phan-phoi-chinh-thuc-2026',ignore_errors=True)
+for v in('/site','/site/en'): shutil.rmtree(G+v+'/van-hoa/chuc-mung-tran-van-vu-penthouse-spana-tower',ignore_errors=True)
 for x in TIN:
     lq=[y for y in TIN if y is not x and y['da'] and y['da']==x['da']];lq=(lq+[y for y in TIN if y is not x and y not in lq and not y['da']])[:3]
     u=f'{W}tin-tuc/{x["s"]}/';pj=P.get(x['da'])
