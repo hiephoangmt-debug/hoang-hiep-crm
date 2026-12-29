@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.620 (giao diện 2.17.0)
+- Penthouse Spana Tower: mặt bằng tiện ích đặt cạnh danh sách tiện ích; ảnh layout duplex hiện khổ đứng lớn hơn, nền trắng.
+
 ## 2.20.619 (giao diện 2.16.99)
 - Trang Penthouse Spana Tower dựng lại kiểu landing (landing/penthouse-spana-tower.html) theo thứ tự anh Hiệp yêu cầu: ảnh đại diện, con số nổi bật, giới thiệu, tổng quan, vị trí, tiện ích, mặt bằng 360 chọn căn tầng 22, layout căn, loại căn & giá, chính sách 01/2027, hạ tầng, liên hệ.
 

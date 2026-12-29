@@ -215,8 +215,11 @@ section{padding:52px 0}
 .m360 iframe{display:block;width:100%;height:min(78vh,720px);border:0}
 .twbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.duo .card-img{aspect-ratio:4/3;background:#f3ede3}
-.duo .card-img img{object-fit:contain}
+.duo .card-img{aspect-ratio:3/4;background:#fff;border:1px solid var(--line)}
+.duo .card-img img{object-fit:contain;padding:6px}
+.tiw{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start;margin-top:22px}
+.tiw .plan{margin:0}
+.tiw .list-ok{grid-template-columns:1fr;margin-top:6px}
 .lay{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
 .lay h3{margin:0;font-size:18px}
 .lay p{margin:0;color:var(--muted);font-size:14.5px}
@@ -231,7 +234,7 @@ section{padding:52px 0}
 .off{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px}
 .off b{display:block;font-family:'Playfair Display',serif;font-size:30px;color:var(--gold)}
 .off span{font-size:14px;color:var(--muted)}
-@media (max-width:980px){.infra,.offer{grid-template-columns:repeat(2,1fr)}.lays{grid-template-columns:1fr}}
+@media (max-width:980px){.infra,.offer{grid-template-columns:repeat(2,1fr)}.lays,.tiw{grid-template-columns:1fr}}
 @media (max-width:600px){.infra{grid-template-columns:1fr}.offer{grid-template-columns:1fr 1fr}.m360 iframe{height:72vh}}
 </style>
 <!--HH-LANDING-BODY-->
@@ -353,11 +356,11 @@ section{padding:52px 0}
     <span class="eyebrow">Tiện ích</span>
     <h2 class="title" id="h-ti">Tiện ích Spana Tower – <em>tầng 2 cho cư dân</em></h2>
     <p class="lead">Tầng 2 mỗi tòa là khu tiện ích chung của cư dân; tầng 1 là shophouse khối đế. Chủ nhà penthouse dùng chung toàn bộ tiện ích của dự án.</p>
-    <a class="plan rv" href="{{HH_CRM_URL}}img/spana-tower/spana-tower-mat-bang-s1-tang-2-tien-ich.jpg" style="margin-top:22px"><img src="{{HH_CRM_URL}}img/spana-tower/spana-tower-mat-bang-s1-tang-2-tien-ich.jpg" alt="Mặt bằng tầng 2 tiện ích tòa S1 Spana Tower – bể bơi, gym, khu trẻ em" loading="lazy" decoding="async"></a>
-    <p class="plan-cap">Mặt bằng tầng 2 tiện ích tòa S1 (bản vẽ chủ đầu tư). Bấm để phóng to.</p>
-    <ul class="list-ok rv">
+    <div class="tiw rv"><div><a class="plan" href="{{HH_CRM_URL}}img/spana-tower/spana-tower-mat-bang-s1-tang-2-tien-ich.jpg"><img src="{{HH_CRM_URL}}img/spana-tower/spana-tower-mat-bang-s1-tang-2-tien-ich.jpg" alt="Mặt bằng tầng 2 tiện ích tòa S1 Spana Tower – bể bơi, gym, khu trẻ em" loading="lazy" decoding="async"></a>
+    <p class="plan-cap" style="margin:8px 0 0">Mặt bằng tầng 2 tiện ích tòa S1 (bản vẽ chủ đầu tư). Bấm để phóng to.</p></div>
+    <ul class="list-ok">
       <li>Bể bơi tầng 2</li><li>Gym &amp; spa</li><li>Khu vui chơi trẻ em</li><li>Phòng sinh hoạt cộng đồng</li><li>Co-working</li><li>Café</li><li>Shophouse khối đế tầng 1</li><li>Miễn phí quản lý 1 năm từ ngày bàn giao chính thức</li>
-    </ul>
+    </ul></div>
     <div class="grid3 rv" style="margin-top:22px">
       <a class="card-img" href="{{HH_CRM_URL}}img/spana-tower/spana-tower-hoang-hon-khoi-de-thuong-mai.jpg"><img src="{{HH_CRM_URL}}img/spana-tower/spana-tower-hoang-hon-khoi-de-thuong-mai.jpg" alt="Khối đế thương mại Spana Tower lúc hoàng hôn" loading="lazy" decoding="async"><span>Khối đế thương mại</span></a>
       <a class="card-img" href="{{HH_CRM_URL}}img/spana-tower/spana-tower-truc-duong-chinh-2-toa.jpg"><img src="{{HH_CRM_URL}}img/spana-tower/spana-tower-truc-duong-chinh-2-toa.jpg" alt="Trục đường chính giữa hai tòa Spana Tower" loading="lazy" decoding="async"><span>Trục đường giữa 2 tòa</span></a>
