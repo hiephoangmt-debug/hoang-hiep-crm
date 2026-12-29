@@ -643,3 +643,4 @@
 | 29/12/2026 | Casamia | 09:30 Hỏi đáp 17 – ủy thác vận hành khác thuê lại, thẻ casamia-hoi-dap-17-2912-x + 3 ảnh (491191813) + Threads 09:35 (491203924), TikTok 09:45 (491205391) | /du-an/casamia-balanca-hoi-an/ |
 | 29/12/2026 | Sun | 19:00 (bài web 29/12 17:30) Công viên Đầm Sen Sun Riverpolis – album 4 ảnh chủ đầu tư (491215151) + Threads 19:05 (491219058), TikTok 19:15 (491219119); link /du-an/sun-riverpolis/ vì bài web lên 17:30 (lúc hẹn còn 404) | /cong-vien-dam-sen-sun-riverpolis/ |
 | 29/12/2026 | Casamia | 19:30 Hỏi đáp 18 – ủy thác còn được về ở (10 đêm/năm), thẻ casamia-hoi-dap-18-2912-x + 3 ảnh (491218887) + Threads 19:35 (491221519), TikTok 19:45 (491221651) | /du-an/casamia-balanca-hoi-an/ |
+| 29/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "Luật KD BĐS 2026"): chọn căn hộ Grand Marina 1PN–3PN, view vịnh hay sông Cu Đê – hook: "Cùng là căn 2 phòng ngủ… 5 mặt bằng khác nhau, 64,93–79,9 m²" (491360031) | /chon-can-ho-grand-marina-da-nang/ |
