@@ -644,3 +644,6 @@
 | 29/12/2026 | Sun | 19:00 (bài web 29/12 17:30) Công viên Đầm Sen Sun Riverpolis – album 4 ảnh chủ đầu tư (491215151) + Threads 19:05 (491219058), TikTok 19:15 (491219119); link /du-an/sun-riverpolis/ vì bài web lên 17:30 (lúc hẹn còn 404) | /cong-vien-dam-sen-sun-riverpolis/ |
 | 29/12/2026 | Casamia | 19:30 Hỏi đáp 18 – ủy thác còn được về ở (10 đêm/năm), thẻ casamia-hoi-dap-18-2912-x + 3 ảnh (491218887) + Threads 19:35 (491221519), TikTok 19:45 (491221651) | /du-an/casamia-balanca-hoi-an/ |
 | 29/12/2026 | Hoàng Hiệp | 11:00 | Tin mới (thay dòng lịch "Luật KD BĐS 2026"): chọn căn hộ Grand Marina 1PN–3PN, view vịnh hay sông Cu Đê – hook: "Cùng là căn 2 phòng ngủ… 5 mặt bằng khác nhau, 64,93–79,9 m²" (491360031) | /chon-can-ho-grand-marina-da-nang/ |
+| 29/12/2026 | Hoàng Hiệp | 17:00 | Tin mới (bài web 29/12 15:00): Hệ số điều chỉnh giá đất 2027 Đà Nẵng (QĐ 193/2026) – hook: "Còn 3 ngày nữa, Đà Nẵng đổi bộ hệ số dùng để tính tiền sử dụng đất, tiền thuê đất." – thẻ -fb web, không link (491727585) | /he-so-dieu-chinh-gia-dat-2027-da-nang/ |
+| CHỜ | Hoàng Hiệp | 30/12+ | Bài web 29/12 11:30 "Mặt bằng căn hộ Mia Center Point" chưa đăng FB (đã nhắc 1 câu trong bình luận bài 17:00 29/12) | /mat-bang-can-ho-mia-center-point/ |
+| CHỜ | Hoàng Hiệp | 30/12+ | Lịch 29/12 11:00 "Luật Kinh doanh BĐS 2026 hiệu lực 1/7/2027" bị tin mới Grand Marina thay | — |
