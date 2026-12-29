@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.619 (giao diện 2.16.99)
+- Trang Penthouse Spana Tower dựng lại kiểu landing (landing/penthouse-spana-tower.html) theo thứ tự anh Hiệp yêu cầu: ảnh đại diện, con số nổi bật, giới thiệu, tổng quan, vị trí, tiện ích, mặt bằng 360 chọn căn tầng 22, layout căn, loại căn & giá, chính sách 01/2027, hạ tầng, liên hệ.
+
 ## 2.20.618
 - Danang Landmark: cập nhật chủ đầu tư (Công ty Cổ phần Cosmos Housing, trụ sở 153 Võ Văn Kiệt), vị trí theo lô B1-1-1, B1-1-2, B1-1-3, địa chỉ nhà mẫu (Lô A11-6 Võ Văn Kiệt) và tiêu chuẩn bàn giao căn A – H (data-landmark-cdt-2912.php).
 
