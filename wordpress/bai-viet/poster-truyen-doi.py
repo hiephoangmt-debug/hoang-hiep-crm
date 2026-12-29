@@ -180,7 +180,7 @@ def main_anh_tran(s, img_dir, out):
             cx = 44 * k + cw * (i + 0.5)
             # Số dùng Cormorant; chữ có dấu (Liên hệ, tỷ, tháng) dùng Be Vietnam Pro vì Cormorant đặt dấu lệch.
             import re as _re
-            serif = bool(_re.fullmatch(r'[~0-9.,% ]+', val))
+            serif = bool(_re.fullmatch(r'[~0-9.,% ]+', val)) and not of.get('sans')  # 'sans': true – mọi ô cùng kiểu chữ không chân
             fn, sz, var = ('CormorantGaramond[wght].ttf', of.get('value_size', 64), 'Bold') if serif else ('BeVietnamPro-SemiBold.ttf', round(of.get('value_size', 64) * 0.72), None)
             vf = font(fn, round(sz * k), var)
             while d.textlength(val, font=vf) > cw - 24 * k and vf.size > 20:
