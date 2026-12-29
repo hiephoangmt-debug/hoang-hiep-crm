@@ -3387,5 +3387,110 @@ HTML
 		),
 	);
 
+	/* ---------------- 29/12 – Hệ số điều chỉnh giá đất 2027 Đà Nẵng (QĐ 193/2026/QĐ-UBND, anh Hiệp gửi văn bản) – NHÁP chờ anh Hiệp "đăng". */
+	$posts[] = array(
+		'slug'           => 'he-so-dieu-chinh-gia-dat-2027-da-nang',
+		'title'          => 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng: K1 phổ biến 1,5 – 2,5, cao nhất gần 4,9 lần, áp dụng từ 01/01/2027',
+		'excerpt'        => 'Quyết định 193/2026/QĐ-UBND quy định hệ số điều chỉnh giá đất năm 2027 tại Đà Nẵng, hiệu lực từ 01/01/2027: hệ số K1 hầu hết từ 1,5 đến 2,5, nhóm đường Bàu Nghè 4,89 – 4,91.',
+		'keyword'        => 'hệ số điều chỉnh giá đất 2027 Đà Nẵng',
+		'keywords_extra' => array( 'Quyết định 193/2026/QĐ-UBND', 'hệ số điều chỉnh giá đất năm 2027', 'Quyết định 101/2026/QĐ-UBND', 'Quyết định 192/2026/QĐ-UBND', 'bảng giá đất Đà Nẵng' ),
+		'project'        => 'dat-nen-dam-sen-sun-riverpolis',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Giá đất', 'Pháp lý dự án' ),
+		'image'          => 'plugin:img/da-nang/cau-rong-song-han-ban-ngay.jpg',
+		'image_alt'      => 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng áp dụng từ 01/01/2027 – khu trung tâm hai bờ sông Hàn',
+		'content'        => <<<'HTML'
+<p><strong>Hệ số điều chỉnh giá đất 2027 Đà Nẵng</strong> đã được UBND thành phố ban hành tại Quyết định số 193/2026/QĐ-UBND ngày 21/12/2026 và áp dụng từ ngày 01/01/2027. Văn bản do Phó Chủ tịch UBND thành phố Hồ Kỳ Minh ký, thay cho bộ hệ số năm 2026 đang dùng.</p>
+<p>Theo <a href="https://tuoitre.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-100261229080543369.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> ngày 29/12/2026, hầu hết tuyến đường có hệ số K1 từ 1,5 đến 2,5; cao nhất là nhóm đường Bàu Nghè với K1 vị trí 1 từ 4,89 đến 4,91. Bài này tóm tắt những điểm chính về hệ số điều chỉnh giá đất 2027 Đà Nẵng theo văn bản quyết định và báo chí, giải thích hệ số điều chỉnh giá đất dùng vào việc gì và người mua bán nhà đất ở Đà Nẵng nên lưu ý gì trước ngày 01/01/2027.</p>
+<!--hh-featured-->
+<h2>Hệ số điều chỉnh giá đất 2027 Đà Nẵng: những điểm chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Chi tiết</th></tr></thead>
+<tbody>
+<tr><td>Văn bản</td><td>Quyết định 193/2026/QĐ-UBND ngày 21/12/2026 của UBND TP Đà Nẵng</td></tr>
+<tr><td>Nội dung</td><td>Ban hành Quy định hệ số điều chỉnh giá đất năm 2027 trên địa bàn thành phố</td></tr>
+<tr><td>Hiệu lực</td><td>Từ ngày 01/01/2027</td></tr>
+<tr><td>Văn bản hết hiệu lực</td><td>Quyết định 101/2026/QĐ-UBND ngày 30/6/2026 (hệ số năm 2026) và Quyết định 192/2026/QĐ-UBND ngày 21/12/2026 (sửa đổi, bổ sung Quyết định 101)</td></tr>
+<tr><td>Cơ quan chủ trì</td><td>Sở Nông nghiệp và Môi trường</td></tr>
+<tr><td>Người ký</td><td>KT. Chủ tịch, Phó Chủ tịch UBND thành phố Hồ Kỳ Minh</td></tr>
+</tbody>
+</table>
+<p>Quyết định được ban hành theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình 1433/TTr-SNNMT ngày 11/12/2026, sau ý kiến của Thường trực Thành ủy (Công văn 2697-CV/TU ngày 19/12/2026) và Ban Kinh tế – Ngân sách HĐND thành phố (Công văn 376/HĐND-KTNS ngày 18/12/2026).</p>
+
+<h2>Hệ số K1 năm 2027: phổ biến 1,5 – 2,5, cao nhất gần 4,9</h2>
+<p>Phụ lục hệ số điều chỉnh giá đất 2027 Đà Nẵng là bảng hệ số điều chỉnh mức biến động thị trường (K1) cho đất ở, đất thương mại dịch vụ và đất cơ sở sản xuất phi nông nghiệp tại đô thị. Hệ số được lập theo từng đơn vị hành chính, tên đường, đoạn đường và vị trí đất; đường dài chia nhiều đoạn, mỗi đường tối đa 5 vị trí (theo <a href="https://tuoitre.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-100261229080543369.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>).</p>
+<table>
+<thead><tr><th>Tuyến đường</th><th>Hệ số K1</th></tr></thead>
+<tbody>
+<tr><td>Hầu hết tuyến đường</td><td>1,5 – 2,5</td></tr>
+<tr><td>Bàu Nghè 5 (vị trí 1)</td><td>4,91</td></tr>
+<tr><td>Bàu Nghè 1, 2, 3, 4, 6, 7, 8, 9 (vị trí 1)</td><td>4,89</td></tr>
+<tr><td>Đường 2 Tháng 9, đoạn Bảo tàng Chăm – Phan Thành Tài (vị trí 1 – 5)</td><td>1,14; 1,20; 1,20; 1,20; 1,19</td></tr>
+<tr><td>Đường 2 Tháng 9, đoạn Xô Viết Nghệ Tĩnh – Cách Mạng Tháng 8 (vị trí 1 – 5)</td><td>1,52; 1,21; 1,22; 1,21; 1,21</td></tr>
+</tbody>
+</table>
+<p>Bảng hệ số điều chỉnh giá đất 2027 Đà Nẵng cũng bổ sung, điều chỉnh các tuyến đường đã đầu tư hạ tầng nhưng chưa có trong bảng giá đất, trong đó có nhiều tuyến đường thuộc tỉnh Quảng Nam trước đây. Hiệp chưa có toàn bộ phụ lục nên chỉ ghi các con số đã được báo chí công bố.</p>
+
+<h2>Dự thảo: hơn 6.500 vị trí được đề xuất giảm K1</h2>
+<p>Theo <a href="https://cafeland.vn/tin-tuc/da-nang-sap-dieu-chinh-he-so-gia-dat-nam-2027-hang-nghin-vi-tri-duoc-de-xuat-giam-157068.html" target="_blank" rel="noopener">CafeLand</a> ngày 24/11/2026, dự thảo hệ số điều chỉnh giá đất 2027 Đà Nẵng do Sở Nông nghiệp và Môi trường lấy ý kiến cho biết hệ số K bằng tích của ba hệ số: K1 (biến động thị trường), K2 (điều chỉnh theo quy hoạch) và K3 (yếu tố khác ảnh hưởng giá đất). Sở đã rà soát 15.857 vị trí, tuyến đường, đoạn đường; đề xuất giảm K1 ở 6.558 trường hợp, giữ nguyên 8.972 và tăng 327.</p>
+<p>Ở khu vực Đà Nẵng cũ, 6.523 trên 7.560 vị trí được đề xuất giảm, phần lớn giảm dưới 10%; 17 vị trí giảm trên 30%, gồm An Cư 1, An Cư 2, An Cư 3 (phường An Hải) và Bích Khê (phường Hòa Xuân). Khu vực Quảng Nam cũ hầu như giữ nguyên, K1 phổ biến 1,0. Đây là số liệu dự thảo; hệ số điều chỉnh giá đất 2027 Đà Nẵng chính thức có thể khác.</p>
+
+<h2>Căn cứ pháp lý của quyết định</h2>
+<p>Hệ số điều chỉnh giá đất 2027 Đà Nẵng dựa trên Luật Đất đai 2024 (Luật số 31/2024/QH15 và các luật sửa đổi), Nghị quyết 254/2025/QH15 của Quốc hội về cơ chế tháo gỡ vướng mắc trong thi hành Luật Đất đai, và Nghị định 49/2026/NĐ-CP hướng dẫn nghị quyết này.</p>
+<p>Ở cấp thành phố, quyết định căn cứ Nghị quyết 28/2026/NQ-HĐND ban hành quy định về giá đất và bảng giá các loại đất trên địa bàn Đà Nẵng, cùng Nghị quyết 112/2026/NQ-HĐND sửa đổi, bổ sung nghị quyết này. Nói cách khác, hệ số điều chỉnh giá đất 2027 Đà Nẵng đi kèm bảng giá đất hiện hành của thành phố.</p>
+<!--hh-img:img/da-nang/cau-rong-song-han-ban-ngay.jpg|Hệ số điều chỉnh giá đất 2027 Đà Nẵng áp dụng cho toàn thành phố, gồm khu trung tâm hai bờ sông Hàn (ảnh thật, Unsplash – Vincent Yap)-->
+
+<h2>Hệ số điều chỉnh giá đất dùng để làm gì?</h2>
+<p>Hệ số điều chỉnh giá đất được dùng cùng bảng giá đất để xác định giá đất trong một số trường hợp Nhà nước tính tiền sử dụng đất, tiền thuê đất, theo cơ chế của Nghị quyết 254/2025/QH15 và Nghị định 49/2026/NĐ-CP. Phạm vi áp dụng cụ thể và hệ số từng loại đất, từng khu vực nằm trong Quy định ban hành kèm theo quyết định.</p>
+<p>Theo Sở Nông nghiệp và Môi trường (trong dự thảo), hệ số điều chỉnh giá đất 2027 Đà Nẵng ảnh hưởng tới tiền sử dụng đất, tiền thuê đất, tiền bồi thường, tiền tái định cư và thuế, trong các trường hợp áp dụng theo quy định. Hệ số điều chỉnh giá đất không phải là giá mua bán trên thị trường.</p>
+
+<h2>So với hệ số năm 2026</h2>
+<p>Năm 2026, Đà Nẵng áp dụng hệ số theo Quyết định 101/2026/QĐ-UBND ngày 30/6/2026 (xem tóm tắt tại <a href="https://luatvietnam.vn/dat-dai/quyet-dinh-101-2026-qd-ubnd-da-nang-quy-dinh-he-so-dieu-chinh-gia-dat-2026-440265-d2.html" target="_blank" rel="noopener">Luật Việt Nam</a>). Ngày 21/12/2026, thành phố sửa đổi, bổ sung một số điều của quy định này tại Quyết định 192/2026/QĐ-UBND. Cả hai văn bản hết hiệu lực từ 01/01/2027, khi hệ số điều chỉnh giá đất 2027 Đà Nẵng có hiệu lực.</p>
+<p>Hiệp chưa có toàn bộ phụ lục hệ số điều chỉnh giá đất 2027 Đà Nẵng kèm theo Quyết định 193 nên chưa so sánh được từng tuyến đường với năm 2026. Khi có phụ lục đầy đủ, Hiệp sẽ cập nhật bài này. Các văn bản chính sách đất đai khác của thành phố, anh chị xem thêm bài <a href="/chinh-sach-bat-dong-san-da-nang-11-2026/">chính sách bất động sản Đà Nẵng 11/2026</a>.</p>
+
+<h2>Thành phố sẽ tiếp tục rà soát hệ số</h2>
+<p>Để triển khai hệ số điều chỉnh giá đất 2027 Đà Nẵng, quyết định giao Sở Nông nghiệp và Môi trường chủ trì hướng dẫn, đôn đốc thực hiện. Sở cũng theo dõi, kiểm tra và báo cáo UBND thành phố điều chỉnh, sửa đổi hệ số tại các vị trí, tuyến đường chưa phù hợp. Như vậy hệ số điều chỉnh giá đất 2027 Đà Nẵng vẫn có thể được điều chỉnh trong năm nếu phát sinh bất cập, giống như năm 2026 đã sửa đổi bằng Quyết định 192.</p>
+<p>Để áp dụng hệ số điều chỉnh giá đất 2027 Đà Nẵng, các sở Tài chính, Xây dựng, Thuế thành phố và UBND các xã, phường, đặc khu cùng chịu trách nhiệm thi hành.</p>
+<!--hh-img:img/nam-hoa-xuan/nam-hoa-xuan-flycam-8-2025-phan-lo-ven-song-ngu-hanh-son-web.jpg|Hệ số điều chỉnh giá đất 2027 Đà Nẵng liên quan tới tiền sử dụng đất của các khu đất ở mới phía Nam thành phố (ảnh flycam thực tế 8/2025)-->
+
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Thứ nhất, việc ban hành sớm hệ số điều chỉnh giá đất 2027 Đà Nẵng (trước 10 ngày so với ngày áp dụng) giúp người dân và chủ đầu tư biết trước căn cứ tính tiền đất năm tới, tránh khoảng trống giữa hai năm.</p>
+<p>Thứ hai, với hồ sơ chuyển mục đích sử dụng đất hoặc giao đất, thuê đất đang làm dở, anh chị nên hỏi cơ quan tiếp nhận hồ sơ sẽ áp dụng hệ số năm 2026 hay hệ số điều chỉnh giá đất 2027 Đà Nẵng, vì số tiền phải nộp có thể khác nhau. Thời điểm áp dụng do quy định chi tiết của văn bản quyết định.</p>
+<p>Thứ ba, với người mua đất nền, căn hộ dự án, tiền sử dụng đất là một phần chi phí của chủ đầu tư. Dự án đã hoàn thành nghĩa vụ tài chính thì không chịu ảnh hưởng; dự án chưa nộp tiền đất có thể phải tính theo căn cứ mới. Ngoài hệ số điều chỉnh giá đất 2027 Đà Nẵng, mặt bằng giá hiện tại anh chị tham khảo tại <a href="/bang-gia-nha-dat-da-nang-thang-12-2026/">bảng giá nhà đất Đà Nẵng tháng 12/2026</a> và bài <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng 12/2026</a>.</p>
+
+<h2>Dự án chịu ảnh hưởng</h2>
+<p>Hệ số điều chỉnh giá đất 2027 Đà Nẵng áp dụng trên toàn thành phố. Các dự án đất nền, khu đô thị Hiệp đang tư vấn nên theo dõi văn bản này:</p>
+<ul>
+<li><a href="/du-an/dat-nen-dam-sen-sun-riverpolis/">Đất nền Đầm Sen – Sun Riverpolis</a>: dự án đất nền của Sun Group, giá trị lô đất gắn trực tiếp với chính sách tiền sử dụng đất.</li>
+<li><a href="/du-an/dat-nen-con-dau-hoa-xuan/">Đất nền Cồn Dầu – Hòa Xuân</a>: khu đất ở mới phía Nam, cùng nhóm sản phẩm đất nền chịu ảnh hưởng của bảng giá và hệ số.</li>
+<li><a href="/du-an/sun-riverpolis/">Sun Riverpolis</a>: khu đô thị ven sông, nơi người mua quan tâm tới nghĩa vụ tài chính và tiến độ cấp sổ.</li>
+</ul>
+<p>Anh chị cần kiểm tra tình trạng nghĩa vụ tài chính, sổ đỏ của một lô đất hay dự án cụ thể, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ.</p>
+<p class="src">Nguồn: Quyết định 193/2026/QĐ-UBND ngày 21/12/2026 của UBND TP Đà Nẵng (văn bản gốc); <a href="https://tuoitre.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-100261229080543369.htm" target="_blank" rel="noopener">Tuổi Trẻ – Đà Nẵng ban hành hệ số điều chỉnh giá đất năm 2027 (29/12/2026)</a>; <a href="https://cafeland.vn/tin-tuc/da-nang-sap-dieu-chinh-he-so-gia-dat-nam-2027-hang-nghin-vi-tri-duoc-de-xuat-giam-157068.html" target="_blank" rel="noopener">CafeLand – dự thảo (24/11/2026)</a>; <a href="https://luatvietnam.vn/dat-dai/quyet-dinh-101-2026-qd-ubnd-da-nang-quy-dinh-he-so-dieu-chinh-gia-dat-2026-440265-d2.html" target="_blank" rel="noopener">Luật Việt Nam – Quyết định 101/2026/QĐ-UBND</a>.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng: K1 phổ biến 1,5–2,5',
+			'desc'      => 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng áp dụng từ 01/01/2027: K1 phổ biến 1,5 – 2,5, Bàu Nghè gần 4,9. Xem bảng tuyến đường và lưu ý khi mua bán đất.',
+			'points'    => array(
+				'Quyết định 193/2026/QĐ-UBND ngày 21/12/2026 quy định hệ số điều chỉnh giá đất năm 2027 trên địa bàn Đà Nẵng',
+				'Hiệu lực từ 01/01/2027; Quyết định 101/2026 và 192/2026 (hệ số năm 2026) hết hiệu lực cùng ngày',
+				'Hầu hết tuyến đường có K1 từ 1,5 đến 2,5; nhóm đường Bàu Nghè vị trí 1 từ 4,89 đến 4,91 (Tuổi Trẻ 29/12/2026)',
+			),
+			'faq'       => array(
+				array( 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng áp dụng từ khi nào?', 'Từ ngày 01/01/2027, theo Quyết định 193/2026/QĐ-UBND ngày 21/12/2026 của UBND TP Đà Nẵng.' ),
+				array( 'Quyết định 193/2026 thay thế văn bản nào?', 'Quyết định 101/2026/QĐ-UBND ngày 30/6/2026 (hệ số năm 2026) và Quyết định 192/2026/QĐ-UBND ngày 21/12/2026 sửa đổi, bổ sung Quyết định 101 hết hiệu lực từ 01/01/2027.' ),
+				array( 'Hệ số K1 năm 2027 ở Đà Nẵng phổ biến bao nhiêu?', 'Theo Tuổi Trẻ, hầu hết tuyến đường có K1 từ 1,5 đến 2,5; cao nhất là nhóm đường Bàu Nghè với K1 vị trí 1 từ 4,89 đến 4,91.' ),
+				array( 'Hệ số điều chỉnh giá đất có phải giá mua bán không?', 'Không. Hệ số dùng cùng bảng giá đất để xác định giá đất trong một số trường hợp tính tiền sử dụng đất, tiền thuê đất; không phải giá thị trường.' ),
+			),
+		),
+		'sources'        => array(
+			'https://tuoitre.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-100261229080543369.htm',
+			'https://cafeland.vn/tin-tuc/da-nang-sap-dieu-chinh-he-so-gia-dat-nam-2027-hang-nghin-vi-tri-duoc-de-xuat-giam-157068.html',
+			'https://luatvietnam.vn/dat-dai/quyet-dinh-101-2026-qd-ubnd-da-nang-quy-dinh-he-so-dieu-chinh-gia-dat-2026-440265-d2.html',
+		),
+	);
+
 	return $posts;
 }
