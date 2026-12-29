@@ -1431,7 +1431,7 @@ HTML
 	/* ---------------- 21/11 – QĐ 5316/QĐ-UBND ngày 20/11/2026 phê duyệt giá đất cụ thể dự án Alphanam Luxury, phường An Hải (danang.gov.vn 21/11, anh Hiệp gửi) ---------------- */
 	$posts[] = array(
 		'slug'           => 'gia-dat-cu-the-alphanam-luxury-an-hai',
-		'rev'            => 3, // 27/12: link sang giá đất cụ thể 12/2026. 22/11: giọng văn thương hiệu Hiệp.
+		'rev'            => 4, // 29/12: link sang hệ số điều chỉnh giá đất 2027. 27/12: link sang giá đất cụ thể 12/2026. 22/11: giọng văn thương hiệu Hiệp.
 		'title'          => 'Giá đất cụ thể Alphanam Luxury: Đà Nẵng duyệt 96,7 triệu đồng/m² để thu nghĩa vụ tài chính do điều chỉnh quy hoạch',
 		'excerpt'        => 'Quyết định 5316/QĐ-UBND ngày 20/11/2026 phê duyệt giá đất cụ thể tại dự án Alphanam Luxury, phường An Hải, tại thời điểm 29/10/2018: 96.734.786 đồng/m² sau điều chỉnh quy hoạch, làm cơ sở thu nghĩa vụ tài chính phát sinh (nếu có).',
 		'keyword'        => 'giá đất cụ thể Alphanam Luxury',
@@ -1460,7 +1460,7 @@ HTML
 <h2>Giá đất cụ thể dùng để làm gì?</h2>
 <p>Giá đất cụ thể là mức giá do UBND thành phố quyết định cho từng trường hợp, dùng để tính các khoản nghĩa vụ tài chính về đất như tiền sử dụng đất, tiền thuê đất. Ở trường hợp này, việc điều chỉnh quy hoạch chi tiết làm thay đổi cơ cấu sử dụng đất (từ các lô biệt thự và đất thương mại dịch vụ sang đất ở xây căn hộ, đất thương mại dịch vụ xây khách sạn), nên phát sinh phần chênh lệch nghĩa vụ tài chính mà doanh nghiệp có thể phải nộp thêm.</p>
 <p>Theo quyết định, Văn phòng Đăng ký đất đai thành phố chuyển hồ sơ sang Thuế thành phố Đà Nẵng; cơ quan thuế căn cứ giá đất cụ thể Alphanam Luxury để thông báo nghĩa vụ tài chính cho doanh nghiệp. Thông tin công bố chưa nêu tổng số tiền phải nộp.</p>
-<p>Tháng 12/2026, thành phố tiếp tục ban hành giá đất cụ thể cho ba khu đất ở Hòa Cường, Như Nguyệt và Nam Ô, xem bài <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng tháng 12/2026</a>.</p>
+<p>Tháng 12/2026, thành phố tiếp tục ban hành giá đất cụ thể cho ba khu đất ở Hòa Cường, Như Nguyệt và Nam Ô, xem bài <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng tháng 12/2026</a>. Từ 01/01/2027, Đà Nẵng áp dụng <a href="/he-so-dieu-chinh-gia-dat-2027-da-nang/">hệ số điều chỉnh giá đất 2027 Đà Nẵng</a> theo Quyết định 193/2026/QĐ-UBND.</p>
 <h2>Điều kiện để quyết định có hiệu lực</h2>
 <p>Đáng chú ý, Quyết định 5316/QĐ-UBND chỉ có hiệu lực áp dụng khi được Cơ quan Kiểm toán Nhà nước xem xét, thống nhất bằng văn bản. Như vậy, giá đất cụ thể Alphanam Luxury chưa phải con số cuối cùng cho tới khi Kiểm toán Nhà nước có ý kiến.</p>
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
@@ -3310,6 +3310,7 @@ HTML
 	/* ---------------- 27/12 – Giá đất cụ thể 3 khu tại Đà Nẵng (QĐ 5986, 5987, 5988/QĐ-UBND) – NHÁP chờ anh Hiệp "đăng". */
 	$posts[] = array(
 		'slug'           => 'gia-dat-cu-the-da-nang-12-2026',
+		'rev'            => 2, // 29/12: link sang hệ số điều chỉnh giá đất 2027.
 		'title'          => 'Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m²',
 		'excerpt'        => 'UBND TP Đà Nẵng duyệt giá đất cụ thể cho 3 khu: tòa phức hợp căn hộ – khách sạn ở Hòa Cường 343.090.661 đồng/m² đất ở, lô A1-12 – A1-14 đường Như Nguyệt 88.406.042 đồng/m², khu du lịch sinh thái Nam Ô 18.123.563 đồng/m².',
 		'keyword'        => 'giá đất cụ thể Đà Nẵng',
@@ -3349,7 +3350,7 @@ HTML
 <p>Mức giá thấp hơn nhiều so với hai khu trung tâm vì Nam Ô nằm ở phía Tây Bắc thành phố, cạnh đèo Hải Vân, chủ yếu là đất du lịch quy mô lớn, mật độ xây dựng thấp.</p>
 
 <h2>Giá đất cụ thể Đà Nẵng khác gì giá bán căn hộ?</h2>
-<p>Giá đất cụ thể là con số Nhà nước dùng để tính tiền sử dụng đất, tiền thuê đất hoặc phần chênh lệch chủ đầu tư phải nộp khi quy hoạch thay đổi (ví dụ tăng tầng cao, đổi công năng). Giá này tính tại một thời điểm định giá cụ thể, thường là lúc có quyết định điều chỉnh, nên có thể lùi về trước cả năm như trường hợp Hòa Cường (21/11/2025) hay Nam Ô (30/6/2025).</p>
+<p>Giá đất cụ thể là con số Nhà nước dùng để tính tiền sử dụng đất, tiền thuê đất hoặc phần chênh lệch chủ đầu tư phải nộp khi quy hoạch thay đổi (ví dụ tăng tầng cao, đổi công năng). Giá này tính tại một thời điểm định giá cụ thể, thường là lúc có quyết định điều chỉnh, nên có thể lùi về trước cả năm như trường hợp Hòa Cường (21/11/2025) hay Nam Ô (30/6/2025). Ngoài giá đất cụ thể từng khu, thành phố còn ban hành <a href="/he-so-dieu-chinh-gia-dat-2027-da-nang/">hệ số điều chỉnh giá đất 2027 Đà Nẵng</a> áp dụng từ 01/01/2027.</p>
 <p>Vì vậy giá đất cụ thể Đà Nẵng không phải giá thị trường. Giá bán căn hộ còn gồm chi phí xây dựng, hạ tầng, thuế, lãi vay và lợi nhuận, nên không so trực tiếp được với giá đất cụ thể. Muốn so mặt bằng giá căn hộ, anh chị xem <a href="/bang-gia-nha-dat-da-nang-thang-12-2026/">bảng giá nhà đất Đà Nẵng tháng 12/2026</a>.</p>
 
 <h2>Tác động / nhận định của Hoàng Hiệp</h2>
@@ -3395,7 +3396,7 @@ HTML
 		'keyword'        => 'hệ số điều chỉnh giá đất 2027 Đà Nẵng',
 		'keywords_extra' => array( 'Quyết định 193/2026/QĐ-UBND', 'hệ số điều chỉnh giá đất năm 2027', 'Quyết định 101/2026/QĐ-UBND', 'Quyết định 192/2026/QĐ-UBND', 'bảng giá đất Đà Nẵng' ),
 		'project'        => 'dat-nen-dam-sen-sun-riverpolis',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2026-12-29 15:00', // anh Hiệp duyệt "đăng" 29/12/2026.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Giá đất', 'Pháp lý dự án' ),
 		'image'          => 'plugin:img/da-nang/cau-rong-song-han-ban-ngay.jpg',
