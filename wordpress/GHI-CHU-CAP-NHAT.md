@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.622 (giao diện 2.17.1)
+- Penthouse Spana Tower: ảnh đầu trang mới – phối cảnh Spana Tower nhìn về trung tâm, sông Hàn và Sơn Trà lúc hoàng hôn (anh Hiệp gửi 29/12/2026).
+
 ## 2.20.621
 - 8 ảnh layout duplex penthouse Spana Tower: đổi nền đen quanh mặt bằng 3D sang nền trắng (cùng tên file).
 
