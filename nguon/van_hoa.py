@@ -223,3 +223,5 @@ from van_hoa_sinh_nhat import gan as _sn
 _sn(VH,T)
 from van_hoa_hanh import gan as _hh
 _hh(VH,T)
+from van_hoa_vu import gan as _vu
+_vu(VH,T)
