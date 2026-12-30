@@ -39,7 +39,18 @@ ON_THI = [
     ('on-thi-quy-trinh-moi-gioi-dao-duc', 'Quy trình môi giới và đạo đức nghề'),
     ('on-thi-ky-nang-tu-van-dam-phan', 'Kỹ năng tư vấn và đàm phán'),
 ]
+VIEC_LAM = [
+    ('phong-van-sale-bat-dong-san-hoi-gi', 'Phỏng vấn sale BĐS hỏi gì'),
+    ('cach-viet-cv-nhan-vien-kinh-doanh-chua-co-kinh-nghiem', 'Viết CV nhân viên kinh doanh khi chưa có kinh nghiệm'),
+    ('nhan-vien-kinh-doanh-bat-dong-san-lam-gi', 'Nhân viên kinh doanh BĐS làm gì'),
+    ('sinh-vien-moi-ra-truong-nen-lam-gi-o-da-nang', 'Mới ra trường nên làm gì ở Đà Nẵng'),
+    ('nu-co-nen-lam-sale-bat-dong-san', 'Nữ có nên làm sale BĐS'),
+    ('tim-viec-lam-da-nang-tranh-lua-dao', 'Tìm việc Đà Nẵng, tránh lừa đảo'),
+]
 SERIES = {
+    'viec-lam': dict(items=VIEC_LAM, name='Cẩm nang tìm việc', crumb='Cẩm nang tìm việc',
+                     lead='6 bài cho người đang tìm việc ở Đà Nẵng: chọn việc, viết CV, phỏng vấn và tránh lừa đảo. Muốn hiểu nghề sâu hơn, đọc <a href="https://www.tuyendungsaledanang.com/sale-bat-dong-san-la-gi">chuỗi Nhập môn Sale BĐS</a>.',
+                     date=('2026-12-30', '30/12/2026'), mid=('Đang tìm việc ở Đà Nẵng?', 'Không cần kinh nghiệm · đào tạo từ đầu · HĐLĐ, BHYT, BHXH · xét lương 03 tháng')),
     'nhap-mon': dict(items=ORDER, name='Nhập môn Sale BĐS', crumb='Cẩm nang',
                      lead='11 bài từ cơ bản đến kỹ năng và pháp lý, viết cho người mới. Đọc xong chuỗi này, tiếp tục với <a href="https://www.tuyendungsaledanang.com/lo-trinh-sale-moi-60-ngay-dau">lộ trình 60 ngày đầu</a> và <a href="https://www.tuyendungsaledanang.com/on-thi-chung-chi-moi-gioi-bat-dong-san">chuỗi ôn thi chứng chỉ</a>.',
                      mid=('Muốn có người kèm từ ngày đầu?', 'Data phân bổ mỗi ngày · hỗ trợ 50–100% quảng cáo · 03 tháng xét lương')),
@@ -122,6 +133,7 @@ def build(slug):
     url = f'{S}/{slug}'
     og = f'{IMG}og-{slug}.jpg'
     SR = series_of(slug)
+    TODAY, TODAY_VN = SR.get('date', (globals()['TODAY'], globals()['TODAY_VN']))
 
     # Mục lục từ các section
     secs = re.findall(r'<section class="card[^"]*" id="([^"]+)">\s*<h2>(.*?)</h2>', body, re.S)
