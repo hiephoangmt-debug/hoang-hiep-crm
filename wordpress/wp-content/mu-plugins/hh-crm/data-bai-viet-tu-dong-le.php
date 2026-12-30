@@ -7200,7 +7200,7 @@ HTML
 		'keyword'  => 'các loại căn hộ Danang Landmark',
 		'keywords_extra' => array( 'căn 2PN Danang Landmark', 'mặt bằng Danang Landmark', 'penthouse Danang Landmark', 'duplex Danang Landmark' ),
 		'project'  => 'danang-landmark',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 2026-12-31 11:30.
+		'schedule' => '2026-12-31 11:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Mặt bằng căn hộ', 'Sông Hàn', 'Căn hộ Đà Nẵng', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-cau-rong.jpg',
@@ -7305,7 +7305,7 @@ HTML
 		'keyword'  => 'hướng view penthouse Spana Tower',
 		'keywords_extra' => array( 'view sông Cẩm Lệ Spana Tower', 'penthouse tầng 22 Spana Tower' ),
 		'project'  => 'penthouse-spana-tower',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 31/12/2026 17:30.
+		'schedule' => '2026-12-31 17:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Spana Tower', 'Penthouse', 'Sun NeO City', 'Kinh nghiệm chọn căn' ),
 		'image'    => 'plugin:img/spana-tower/penthouse-spana-tower-toan-canh-hoang-hon-son-tra.jpg',
@@ -7401,7 +7401,7 @@ HTML
 		'keyword'  => 'vị trí HIYORI Aqua Tower',
 		'keywords_extra' => array( 'HIYORI Aqua Tower Sơn Trà', 'căn hộ chân bán đảo Sơn Trà', 'tiện ích quanh HIYORI Aqua Tower' ),
 		'project'  => 'hiyori-aqua-tower',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 2027-01-01 11:30.
+		'schedule' => '2027-01-01 11:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sơn Trà', 'Vị trí', 'Căn hộ Đà Nẵng', 'Du lịch Đà Nẵng' ),
 		'image'    => 'plugin:img/du-an-bia/hiyori-aqua-tower.jpg',
@@ -7492,7 +7492,7 @@ HTML
 		'keyword'  => 'tiện ích quanh đất nền Cồn Dầu',
 		'keywords_extra' => array( 'đất nền Cồn Dầu Hòa Xuân', 'trường học gần đất nền Cồn Dầu', 'đất nền gần Aeon Mall Hòa Xuân', 'hạ tầng Hòa Xuân Cẩm Lệ' ),
 		'project'  => 'dat-nen-con-dau-hoa-xuan',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 01/01/2027 17:30.
+		'schedule' => '2027-01-01 17:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Hòa Xuân', 'Hạ tầng Đà Nẵng', 'Tiện ích', 'Trường học' ),
 		'image'    => 'plugin:img/mat-bang-3d/ban-do-lo-neo-city-con-dau.jpg',
@@ -7591,7 +7591,7 @@ HTML
 		'keyword'  => 'tiện ích quanh The Meridian',
 		'keywords_extra' => array( 'tiện ích The Meridian Đà Nẵng', 'vị trí The Meridian Đà Nẵng', 'căn hộ gần Asia Park Đà Nẵng' ),
 		'project'  => 'the-meridian-da-nang',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 02/01/2027 11:30.
+		'schedule' => '2027-01-02 11:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Sông Hàn', 'Hải Châu', 'Tiện ích', 'Vị trí' ),
 		'image'    => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
@@ -7683,7 +7683,7 @@ HTML
 		'keyword'  => 'penthouse Cora Tower A1 hay A2',
 		'keywords_extra' => array( 'penthouse tòa A1 Cora Tower', 'penthouse tòa A2 Cora Tower', 'tầng lửng penthouse Cora Tower' ),
 		'project'  => 'penthouse-cora-tower',
-		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 02/01/2027 17:30.
+		'schedule' => '2027-01-02 17:30', // anh Hiệp duyệt "đăng" 30/12/2026.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Cora Tower', 'Penthouse', 'Sun NeO City', 'Kinh nghiệm mua nhà' ),
 		'image'    => 'plugin:img/sun-neo-city/sun-neo-city-cora-tower-ban-ngay.jpg',
