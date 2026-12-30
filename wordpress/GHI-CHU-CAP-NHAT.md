@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.627 (giao diện 2.17.3)
+- Bảng tính F2: bỏ mã căn – chọn căn theo loại căn, diện tích, tầng; bỏ ảnh vị trí theo mã căn và danh sách stock.js.
+- Trang FourS F2: bảng giá đổi cột Mã căn → Tầng; link Tính chi tiết theo căn mới; bỏ mã căn ở ví dụ sân vườn, Hỏi đáp, ô form, lời chào chat.
+
 ## 2.20.626
 - Che mã căn trên 8 ảnh mặt bằng FourS Tower F2 (tầng 1, 2, 3, 3A, 5, 6, 7, 8–19); ảnh về ≤1920 px, <300 KB.
 
