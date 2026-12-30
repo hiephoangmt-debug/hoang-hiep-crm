@@ -13,7 +13,7 @@ if ( defined( 'HH_CRM_VERSION' ) ) {
 	return;
 }
 
-define( 'HH_CRM_VERSION', '2.20.630' );
+define( 'HH_CRM_VERSION', '2.20.631' );
 // Đổi giá trị này khi một bản đổi cách hiển thị chung của web → xoá toàn bộ bộ nhớ đệm một lần.
 define( 'HH_CACHE_FLUSH', '2026-12-14c' ); // 14/12c: dịch phần còn sót bản en/ko (các trang dự án).
 define( 'HH_CRM_DIR', __DIR__ . '/hh-crm/' );
@@ -250,6 +250,7 @@ require HH_CRM_DIR . 'cap-nhat-nhanh.php';
 require HH_CRM_DIR . 'tu-cap-nhat.php';
 require HH_CRM_DIR . 'ngon-ngu.php';
 require HH_CRM_DIR . 'ngon-ngu-trang.php';
+require HH_CRM_DIR . 'anh-thay-upload.php';
 require HH_CRM_DIR . 'nhap-du-an-nhanh.php';
 require HH_CRM_DIR . 'nhap-bai-nhanh.php';
 require HH_CRM_DIR . 'data-bai-viet-casamia-dong-tien.php';
