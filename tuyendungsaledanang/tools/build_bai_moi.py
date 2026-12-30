@@ -55,7 +55,18 @@ HOI_DAP = [
     ('ky-nang-giao-tiep-cho-nguoi-moi-lam-sale', 'Kỹ năng giao tiếp cho sale mới'),
     ('lo-trinh-thang-tien-sale-bat-dong-san', 'Lộ trình thăng tiến sale BĐS'),
 ]
+KY_NANG = [
+    ('chuan-bi-truoc-khi-di-lam-sale-bat-dong-san', 'Đi làm sale BĐS cần chuẩn bị gì'),
+    ('cach-xu-ly-tu-choi-khach-hang-bat-dong-san', 'Xử lý từ chối của khách'),
+    ('gio-lam-viec-cua-sale-bat-dong-san', 'Giờ làm việc của sale BĐS'),
+    ('cach-dan-khach-di-xem-du-an', 'Cách dẫn khách đi xem dự án'),
+    ('cach-hen-lich-khach-hang-bat-dong-san', 'Cách hẹn lịch gặp khách'),
+    ('sale-bat-dong-san-can-hoc-nhung-gi', 'Sale BĐS mới cần học gì'),
+]
 SERIES = {
+    'ky-nang': dict(items=KY_NANG, name='Kỹ năng nghề Sale', crumb='Kỹ năng nghề Sale',
+                    lead='6 bài kỹ năng thực hành cho người mới: chuẩn bị, hẹn lịch, dẫn khách, xử lý từ chối. Xem thêm chuỗi <a href="https://www.tuyendungsaledanang.com/lam-sale-bat-dong-san-bao-lau-co-giao-dich-dau-tien">Hỏi đáp nghề Sale</a>.',
+                    date=('2026-12-30', '30/12/2026'), mid=('Muốn luyện kỹ năng có người kèm?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
     'hoi-dap': dict(items=HOI_DAP, name='Hỏi đáp nghề Sale', crumb='Hỏi đáp nghề Sale',
                     lead='6 câu hỏi người mới hay thắc mắc nhất trước khi vào nghề. Đang tìm việc? Đọc tiếp <a href="https://www.tuyendungsaledanang.com/phong-van-sale-bat-dong-san-hoi-gi">Cẩm nang tìm việc</a>.',
                     date=('2026-12-30', '30/12/2026'), mid=('Muốn hỏi trực tiếp người làm nghề?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
