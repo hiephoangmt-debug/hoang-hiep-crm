@@ -99,6 +99,8 @@ dict(s='tu-nhan-vien-len-truong-phong-kinh-doanh-bat-dong-san',a='vh3-tong-ket',
   (T('Lương trưởng phòng kinh doanh bất động sản Đà Nẵng bao nhiêu?','How much does a real estate sales manager earn in Da Nang?'),T('Tatiland trả lương 10 - 20 triệu đồng mỗi tháng, chưa gồm thưởng. Bảng tham khảo của Muaban.net tháng 12/2026 ghi quản lý kinh doanh tại Đà Nẵng ở mức 12 - 25 triệu đồng.','Tatiland pays 10 - 20 million dong a month before bonuses. The December 2026 reference table on Muaban.net shows 12 - 25 million dong for sales managers in Da Nang.'))],
  n=T('Thông tin tuyển dụng của Tatiland; Muaban.net, bảng lương tham khảo Đà Nẵng tháng 12/2026; Luật Kinh doanh bất động sản 2023.','Tatiland recruitment information; Muaban.net, Da Nang reference salaries, December 2026; Law on Real Estate Business 2023.')),
 ]
+from cam_nang2 import them as _them
+CN+=_them(P,H,L,B)
 def _b(k):
     a,b=k
     if a=='p': return f'<p>{b}</p>'
@@ -107,7 +109,7 @@ def _b(k):
     return '<dl class="vlt">'+''.join(f'<div><dt>{x}</dt><dd>{y}</dd></div>' for x,y in b)+'</dl>'
 def muc():
     "khoi tren trang tuyen dung"
-    return f'<section class="lq"><h2>{T("Cẩm nang nghề sale bất động sản tại Đà Nẵng","A guide to real estate sales in Da Nang")}</h2><p>{T("Bốn câu hỏi người sắp vào nghề hay băn khoăn, trả lời kèm số liệu và nguồn.","Four questions people often have before joining the trade, answered with figures and sources.")}</p><ul>'+''.join(f'<li><a href="tuyen-dung/{x["s"]}/">{x["t"]}</a></li>' for x in CN)+'</ul></section>'
+    return f'<section class="lq"><h2>{T("Cẩm nang nghề sale bất động sản tại Đà Nẵng","A guide to real estate sales in Da Nang")}</h2><p>{T("Những câu hỏi người sắp vào nghề hay băn khoăn, trả lời kèm số liệu và nguồn.","Questions people often have before joining the trade, answered with figures and sources.")}</p><ul>'+''.join(f'<li><a href="tuyen-dung/{x["s"]}/">{x["t"]}</a></li>' for x in CN)+'</ul></section>'
 def tao(G,W,trang):
     ra=[]
     for x in CN:
@@ -121,7 +123,7 @@ def tao(G,W,trang):
 <section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if k==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for k,(a,b) in enumerate(x['q']))}</div></section>
 <p class="nt"><span>{T('Nguồn:','Sources:')}</span> <span>{x['n']}</span></p>
 {V.dan('../../')}
-<section class="lq"><h2>{T('Đọc thêm trong cẩm nang nghề','More from the guide')}</h2><ul>{''.join(f'<li><a href="../{y["s"]}/">{y["t"]}</a></li>' for y in CN if y is not x)}</ul></section>
+<section class="lq"><h2>{T('Đọc thêm trong cẩm nang nghề','More from the guide')}</h2><ul>{''.join(f'<li><a href="../{y["s"]}/">{y["t"]}</a></li>' for y in (CN[CN.index(x)+1:]+CN[:CN.index(x)])[:4])}</ul></section>
 <div class="row"><a class="btn f" href="../?vt=0">{T('Để lại số, chúng tôi gọi','Leave your number, we will call')}</a><a class="btn" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhắn Zalo</a></div></main>'''
         d=f'{G}/site/tuyen-dung/{x["s"]}';os.makedirs(d,exist_ok=True)
         open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],u,x['a'],ld,h,muc='tuyen-dung').replace('<a href="../../tin-tuc/">Tin tức</a>','<a href="../../tuyen-dung/">Tuyển dụng</a>',1))
