@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.624
+- Che mã căn trên 4 ảnh mặt bằng Penthouse Cora Tower (tầng 25 và tầng lửng 25, tháp A1/A2).
+
 ## 2.20.623 (giao diện 2.17.2)
 - Trang Penthouse Cora Tower làm lại theo mẫu Penthouse Spana: ảnh đầu trang, số nổi bật, giới thiệu, tổng quan, vị trí, tiện ích, mặt bằng 360 tầng 25 (A1/A2), layout, loại căn, chính sách 01/2027, hạ tầng, liên hệ.
 
