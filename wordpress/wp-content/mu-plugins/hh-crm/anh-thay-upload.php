@@ -12,6 +12,16 @@ function hh_anh_thay_upload_map() {
 	return array(
 		'mat-bang-tang-dien-hinh-toa-a1-cora-tower-20' => 'img/sun-neo-city/cora-tower-mat-bang-tang-3a-24-toa-a1.jpg',
 		'mat-bang-tang-3a-24-toa-a2-cora-tower-24'     => 'img/sun-neo-city/cora-tower-mat-bang-tang-3a-24-toa-a2.jpg',
+		'goi-y-duplex-penthouse-tang-25-toa-a1-cora-tower-tang-chinh-ban-ve-chu-dau-tu-tham-khao-2' => 'img/sun-neo-city/cora-tower-goi-y-duplex-tang-25-toa-a1-tang-chinh.jpg',
+		'goi-y-duplex-penthouse-tang-25-toa-a1-cora-tower-tang-lung-ban-ve-chu-dau-tu-tham-khao-3' => 'img/sun-neo-city/cora-tower-goi-y-duplex-tang-25-toa-a1-tang-lung.jpg',
+		'goi-y-duplex-penthouse-tang-25-toa-a2-cora-tower-tang-chinh-ban-ve-chu-dau-tu-tham-khao-5-1' => 'img/sun-neo-city/cora-tower-goi-y-duplex-tang-25-toa-a2-tang-chinh.jpg',
+		'goi-y-duplex-penthouse-tang-25-toa-a2-cora-tower-tang-lung-ban-ve-chu-dau-tu-tham-khao-6' => 'img/sun-neo-city/cora-tower-goi-y-duplex-tang-25-toa-a2-tang-lung.jpg',
+		'mat-bang-tang-1-shophouse-khoi-de-toa-a1-cora-tower-17' => 'img/sun-neo-city/cora-tower-mat-bang-tang-1-shophouse-toa-a1.jpg',
+		'mat-bang-tang-1-shophouse-khoi-de-toa-a2-cora-tower-21' => 'img/sun-neo-city/cora-tower-mat-bang-tang-1-shophouse-toa-a2.jpg',
+		'mat-bang-tang-25-penthouse-toa-a1-cora-tower-ban-ve-chu-dau-tu-tham-khao-1' => 'img/sun-neo-city/cora-tower-mat-bang-tang-25-toa-a1.jpg',
+		'mat-bang-tang-25-penthouse-toa-a2-cora-tower-ban-ve-chu-dau-tu-tham-khao-4' => 'img/sun-neo-city/cora-tower-mat-bang-tang-25-toa-a2.jpg',
+		'mat-bang-tang-3-toa-a1-cora-tower-19' => 'img/sun-neo-city/cora-tower-mat-bang-tang-3-toa-a1.jpg',
+		'mat-bang-tang-3-toa-a2-cora-tower-can-ho-san-vuon-23' => 'img/sun-neo-city/cora-tower-mat-bang-tang-3-toa-a2-san-vuon.jpg',
 	);
 }
 

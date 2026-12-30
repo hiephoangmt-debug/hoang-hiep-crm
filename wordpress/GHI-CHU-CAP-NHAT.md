@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.632
+- Che mã căn 10 ảnh mặt bằng Cora Tower còn lại (tầng 1 shophouse, tầng 3, tầng 25, gợi ý duplex tầng 25; tòa A1/A2), thay qua anh-thay-upload.php.
+
 ## 2.20.631
 - Che mã căn ảnh mặt bằng Cora Tower tầng điển hình 3A–24 (tòa A1, A2). Module mới anh-thay-upload.php: thay ảnh thư viện bằng bản đã sửa trong plugin khi xuất trang.
 
