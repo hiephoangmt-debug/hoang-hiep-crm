@@ -47,7 +47,18 @@ VIEC_LAM = [
     ('nu-co-nen-lam-sale-bat-dong-san', 'Nữ có nên làm sale BĐS'),
     ('tim-viec-lam-da-nang-tranh-lua-dao', 'Tìm việc Đà Nẵng, tránh lừa đảo'),
 ]
+HOI_DAP = [
+    ('lam-sale-bat-dong-san-bao-lau-co-giao-dich-dau-tien', 'Bao lâu có giao dịch đầu tiên'),
+    ('sale-du-an-va-sale-tho-cu-khac-nhau-the-nao', 'Sale dự án và sale thổ cư'),
+    ('lam-sale-bat-dong-san-co-mat-tien-khong', 'Làm sale BĐS có mất tiền không'),
+    ('ap-luc-sale-bat-dong-san-va-cach-vuot-qua', 'Áp lực sale BĐS và cách vượt qua'),
+    ('ky-nang-giao-tiep-cho-nguoi-moi-lam-sale', 'Kỹ năng giao tiếp cho sale mới'),
+    ('lo-trinh-thang-tien-sale-bat-dong-san', 'Lộ trình thăng tiến sale BĐS'),
+]
 SERIES = {
+    'hoi-dap': dict(items=HOI_DAP, name='Hỏi đáp nghề Sale', crumb='Hỏi đáp nghề Sale',
+                    lead='6 câu hỏi người mới hay thắc mắc nhất trước khi vào nghề. Đang tìm việc? Đọc tiếp <a href="https://www.tuyendungsaledanang.com/phong-van-sale-bat-dong-san-hoi-gi">Cẩm nang tìm việc</a>.',
+                    date=('2026-12-30', '30/12/2026'), mid=('Muốn hỏi trực tiếp người làm nghề?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
     'viec-lam': dict(items=VIEC_LAM, name='Cẩm nang tìm việc', crumb='Cẩm nang tìm việc',
                      lead='6 bài cho người đang tìm việc ở Đà Nẵng: chọn việc, viết CV, phỏng vấn và tránh lừa đảo. Muốn hiểu nghề sâu hơn, đọc <a href="https://www.tuyendungsaledanang.com/sale-bat-dong-san-la-gi">chuỗi Nhập môn Sale BĐS</a>.',
                      date=('2026-12-30', '30/12/2026'), mid=('Đang tìm việc ở Đà Nẵng?', 'Không cần kinh nghiệm · đào tạo từ đầu · HĐLĐ, BHYT, BHXH · xét lương 03 tháng')),
