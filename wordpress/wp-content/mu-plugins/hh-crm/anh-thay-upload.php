@@ -22,6 +22,9 @@ function hh_anh_thay_upload_map() {
 		'mat-bang-tang-25-penthouse-toa-a2-cora-tower-ban-ve-chu-dau-tu-tham-khao-4' => 'img/sun-neo-city/cora-tower-mat-bang-tang-25-toa-a2.jpg',
 		'mat-bang-tang-3-toa-a1-cora-tower-19' => 'img/sun-neo-city/cora-tower-mat-bang-tang-3-toa-a1.jpg',
 		'mat-bang-tang-3-toa-a2-cora-tower-can-ho-san-vuon-23' => 'img/sun-neo-city/cora-tower-mat-bang-tang-3-toa-a2-san-vuon.jpg',
+		'mat-bang-s1-tang-3a-21-spana-tower-9' => 'img/spana-tower/spana-tower-mat-bang-s1-tang-3a-21.jpg',
+		'mat-bang-s2-tang-3-7-spana-tower-12' => 'img/spana-tower/spana-tower-mat-bang-s2-tang-3-7.jpg',
+		'mat-bang-s2-tang-8-21-spana-tower-13' => 'img/spana-tower/spana-tower-mat-bang-s2-tang-8-21.jpg',
 	);
 }
 
