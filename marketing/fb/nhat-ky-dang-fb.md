@@ -647,3 +647,8 @@
 | 29/12/2026 | Hoàng Hiệp | 17:00 | Tin mới (bài web 29/12 15:00): Hệ số điều chỉnh giá đất 2027 Đà Nẵng (QĐ 193/2026) – hook: "Còn 3 ngày nữa, Đà Nẵng đổi bộ hệ số dùng để tính tiền sử dụng đất, tiền thuê đất." – thẻ -fb web, không link (491727585) | /he-so-dieu-chinh-gia-dat-2027-da-nang/ |
 | CHỜ | Hoàng Hiệp | 30/12+ | Bài web 29/12 11:30 "Mặt bằng căn hộ Mia Center Point" chưa đăng FB (đã nhắc 1 câu trong bình luận bài 17:00 29/12) | /mat-bang-can-ho-mia-center-point/ |
 | CHỜ | Hoàng Hiệp | 30/12+ | Lịch 29/12 11:00 "Luật Kinh doanh BĐS 2026 hiệu lực 1/7/2027" bị tin mới Grand Marina thay | — |
+| 30/12/2026 | Sun | 09:00 Spana Tower – tiến độ 12/2026, album 4 ảnh thực tế công trường (493260899) + Threads 09:05 (493263547), TikTok 09:15 sun-spana-tien-do-3012 (493263611) | /du-an/spana-tower/ |
+| 30/12/2026 | Casamia | 09:30 Hỏi đáp 19 – giá Park Home full nội thất (CSBH 09/09/2026), thẻ casamia-hoi-dap-19-3012-x + 3 ảnh nội thất (493263387; sửa ảnh bếp có chữ → noi-that-bep-an) + Threads 09:35 (493265092), TikTok 09:45 (493270189) | /du-an/casamia-balanca-hoi-an/ |
+| 30/12/2026 | Sun | 19:00 (bài web 30/12 17:30) Các loại biệt thự Sunneva Island – album 3 phối cảnh (493270948) + Threads 19:05 (493271228, link /du-an/sunneva-island/), TikTok 19:15 sunneva-loai-biet-thu-3012 (493271319); hẹn kiểm tra link web 17:45 | /cac-loai-biet-thu-sunneva-island/ |
+| 30/12/2026 | Casamia | 19:30 Hỏi đáp 20 – Cẩm Thanh Top 50 Forbes, rừng dừa Bảy Mẫu, thẻ casamia-hoi-dap-20-3012-x + 3 ảnh (493271033) + Threads 19:35 (493271399), TikTok 19:45 (493271493) | /du-an/casamia-balanca-hoi-an/ |
+| CHỜ | Hoàng Hiệp | 30/12+ | Bài web 30/12 11:30 FUTA Kim An gần biển Mỹ Khê (dự án ngoài Sun) – để lịch tổng hợp HH | /futa-kim-an-gan-bien-my-khe/ |

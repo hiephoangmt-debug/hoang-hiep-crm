@@ -38,7 +38,7 @@ Cách viết mỗi bài:
 | 16 | Chủ đầu tư thuê lại thế nào? | Theo chính sách CĐT, không phải lợi nhuận đảm bảo: Park Home thô – CĐT thuê lại 50 triệu/tháng, HĐ 3 năm; Forestside thô – 60 triệu/tháng, HĐ 3 năm. | CSBH | || 28/12 19:30 |
 | 17 | Ủy thác vận hành khác thuê lại ra sao? | Theo chính sách CĐT, không phải lợi nhuận đảm bảo: gói nội thất – ủy thác CĐT vận hành, 45% doanh thu thuần, tối thiểu 50 triệu/tháng (Park Home, quỹ 50 căn) hoặc 60 triệu/tháng (Forestside đủ điều kiện), 5 năm. | CSBH | || 29/12 09:30 |
 | 18 | Ủy thác rồi chủ nhà còn được về ở không? | Gói ủy thác: 10 đêm lưu trú miễn phí/năm (theo CSBH). | CSBH | phòng ngủ, hồ bơi | 29/12 19:30 |
-| 19 | Giá Park Home full nội thất bao nhiêu? | Không vay: 13,861–14,014 tỷ (đã VAT, đất 178 m², sàn 316,09 m²). Có vay: 14,018–15,226 tỷ tùy thời gian hỗ trợ lãi suất 12/18/24 tháng. Không nêu mã căn. | CSBH | Park Home | |
-| 20 | Cẩm Thanh có gì đặc biệt? | Làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20); rừng dừa Bảy Mẫu gần 100 ha. | QA/Web | rừng dừa, sông Cổ Cò | |
+| 19 | Giá Park Home full nội thất bao nhiêu? | Không vay: 13,861–14,014 tỷ (đã VAT, đất 178 m², sàn 316,09 m²). Có vay: 14,018–15,226 tỷ tùy thời gian hỗ trợ lãi suất 12/18/24 tháng. Không nêu mã căn. | CSBH | Park Home || 30/12 09:30 |
+| 20 | Cẩm Thanh có gì đặc biệt? | Làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20); rừng dừa Bảy Mẫu gần 100 ha. | QA/Web | rừng dừa, sông Cổ Cò || 30/12 19:30 |
 | 21 | Đi biển, đi phố cổ bằng đường nào? | Lối vào chính từ đường Võ Chí Công (cổng chào hoa giấy); phía Đông Nam là vịnh Cửa Đại – sông Cổ Cò, có lối vào du thuyền ra Cửa Đại, An Bàng; trục ven biển về Đà Nẵng và sân bay Chu Lai. Không nêu số km nếu nguồn không có. | QA | cổng hoa giấy, sông | |
 | 22 | Trong dự án có nhà ở xã hội không? | Theo QĐ 553: đất ở 119.564,86 m² (38,4%), trong đó 23.934,36 m² đất nhà ở xã hội. | 553 | | |
