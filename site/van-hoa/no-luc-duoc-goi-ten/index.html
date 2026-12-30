@@ -261,6 +261,9 @@ body h2.vhn{display:flex;align-items:center;gap:22px;margin:clamp(40px,4.4vw,60p
 .vlm .vll+p{margin-top:18px!important}.vlm .vlt div:last-child:nth-child(odd){grid-column:1/-1}
 /* anh nen lan sang toi: logo tach nen, quang sang mem quanh chu */
 .hinhb:has(img[src*="sinh-nhat-lai"])::before,.im:has(img[src*="sinh-nhat-lai"])::after{filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 7px rgba(255,255,255,.8))!important}
+/* bang thong tin trong tin viec lam, cam nang: nhe hon, dien thoai gon mot hang */
+.vlm .vlt dd{font-weight:500;color:var(--ink,#16353a)}.vlm .vlt dt{color:var(--deep)}
+@media(max-width:600px){.vlm .vlt{border-top-width:1px}.vlm .vlt div{display:grid;grid-template-columns:36% 1fr;gap:0 14px;padding:11px 0;align-items:baseline}.vlm .vlt dt{line-height:1.5}.vlm .vlt dd{margin:0;line-height:1.6}}
 </style><!-- gads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-872503827"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-872503827');(function(){var N={lead:'eEsWCMGNuNYdEJO0haAD',lh:'MV9XCKDxwNYdEJO0haAD',hs:'QgUACIfZucMdEJO0haAD'},X={};function cv(k){if(X[k])return;X[k]=1;try{gtag('event',k=='lh'?'contact':k=='hs'?'sign_up':'generate_lead',{event_label:location.pathname});if(N[k])gtag('event','conversion',{send_to:'AW-872503827/'+N[k]})}catch(e){}}window.tatiCv=cv;var F=window.fetch;if(F)window.fetch=function(u,o){var p=F.apply(this,arguments);try{var b=o&&o.body;if(/tro-ly\/?$/.test(String(u))&&typeof b=='string'&&/"dk":1/.test(b)){var k=/"hs":1/.test(b)?'hs':'lead';p.then(function(r){if(r.ok)cv(k)})}}catch(e){}return p};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="zalo.me"]');if(a)cv('lh')},true)})()</script>
