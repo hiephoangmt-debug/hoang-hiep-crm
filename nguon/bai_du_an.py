@@ -119,9 +119,9 @@ BAI['symphony-5']=dict(
 BAI['s-light-tower']=dict(
  tt='S-Light Tower Hòa Xuân: giá, chính sách, tiến độ 2026',
  mo='S-Light Tower gồm hai tòa 22 tầng, 830 căn hộ bên ngã ba sông Hòa Xuân, Đà Nẵng. Xem vị trí, loại căn, giá tham khảo, chính sách vay và ngày nhận nhà.',
- anh='light-tong',cau='Hai tòa tháp đôi bên ngã ba sông Hòa Xuân, nhìn thẳng về trung tâm thành phố',
+ anh='light-tong',cau='Hai tòa tháp bên ngã ba sông Hòa Xuân, nhìn thẳng về trung tâm thành phố',
  so=[('830','căn hộ'),('2','tòa, mỗi tòa 22 tầng'),('5.112 m²','diện tích đất'),('10 phút','tới sân bay')],
- tq=['S-Light Tower là cặp tháp đôi SL1 và SL2 ở góc đường 29 Tháng 3 và Nguyễn Đình Thi, phường Hòa Xuân. Mỗi tòa có 415 căn hộ, từ studio tới ba phòng ngủ.','Vị trí ngã ba sông cho dự án hai hướng nước: một bên là sông Cẩm Lệ, một bên là sông Đô Tỏa, phía trước mở ra sông Hàn.'],
+ tq=['S-Light Tower là hai tòa tháp SL1 và SL2 ở góc đường 29 Tháng 3 và Nguyễn Đình Thi, phường Hòa Xuân. Mỗi tòa có 415 căn hộ, từ studio tới ba phòng ngủ.','Vị trí ngã ba sông cho dự án hai hướng nước: một bên là sông Cẩm Lệ, một bên là sông Đô Tỏa, phía trước mở ra sông Hàn.'],
  bang=[('Vị trí','Đường 29 Tháng 3, Nguyễn Đình Thi, phường Hòa Xuân, Đà Nẵng'),('Đơn vị phát triển','Sun Group'),('Quy mô','2 tòa SL1, SL2, tổng 830 căn'),('Chiều cao','22 tầng'),('Diện tích căn','33,3 đến 95,1 m²'),('Nhận nhà dự kiến','30/06/2028 khi đã trả 70%')],
  vt=['Hòa Xuân là khu đô thị đã đông dân cư, đường rộng, nhiều hàng quán. Từ dự án lái xe khoảng 10 phút tới sân bay và 15 phút tới trung tâm.','Thành phố vừa duyệt chủ trương xây trường THPT tại phường Hòa Xuân, và một trung tâm thương mại lớn đang được chuẩn bị trong khu.'],
  gan=[('Khoảng 10 phút','Sân bay quốc tế Đà Nẵng'),('Khoảng 15 phút','Trung tâm thành phố'),('Khoảng 20 phút','Biển Mỹ Khê'),('Khoảng 40 phút','Phố cổ Hội An')],
