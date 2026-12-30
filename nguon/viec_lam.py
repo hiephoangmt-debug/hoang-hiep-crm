@@ -6,6 +6,7 @@ NGAY='2026-12-30'
 CTY=T('Công ty Cổ phần Đầu tư Địa ốc Tati (Tatiland)','Tati Real Estate Investment JSC (Tatiland)')
 CH=dict(dc=T('Văn phòng Tatiland, 23 - 25 Nguyễn Phước Lan, Đà Nẵng','Tatiland office, 23 - 25 Nguyễn Phước Lan, Da Nang'),hd=T('Hợp đồng lao động, bảo hiểm xã hội','Employment contract and social insurance'),
  qn=(T('Tôi ở Quảng Nam cũ, Hội An hay Điện Bàn thì ứng tuyển được không?','I live in Hội An, Điện Bàn or elsewhere in former Quảng Nam. Can I apply?'),T('Được. Quảng Nam nay đã nhập vào thành phố Đà Nẵng, và một số dự án chúng tôi giới thiệu nằm ở phía Hội An. Bạn chỉ cần sắp xếp được việc tới văn phòng ở đường Nguyễn Phước Lan và đi dự án cùng đội.','Yes. Quảng Nam is now part of Da Nang city, and some of the projects we present are on the Hội An side. You only need to be able to reach the office on Nguyễn Phước Lan street and travel to the sites with the team.')),
+ cc=(T('Có cần chứng chỉ hành nghề môi giới không?','Do I need a broker certificate?'),T('Luật yêu cầu người hành nghề môi giới bất động sản có chứng chỉ. Nếu chưa có, bạn trao đổi với quản lý trong buổi gặp đầu để biết phần việc của mình trong thời gian học và chờ thi.','The law requires real estate brokers to hold a certificate. If you do not have one yet, talk with the manager at the first meeting about your duties while you study and wait for the exam.')),
  cv=(T('Ứng tuyển thế nào, có cần CV không?','How do I apply, and do I need a CV?'),T('Bạn để lại họ tên và số Zalo trên trang tuyển dụng là đủ. Quản lý sẽ gọi lại, nói chuyện khoảng 15 phút rồi hai bên hẹn gặp nếu thấy hợp.','Leave your name and Zalo number on the careers page. That is enough. A manager will call back, talk for about 15 minutes, and arrange to meet if it feels right for both sides.')))
 VL=[
 dict(s='nhan-vien-kinh-doanh-da-nang',i=0,a='vh-dao-tao',alt=T('Buổi đào tạo nhân viên kinh doanh bất động sản tại Tatiland, Đà Nẵng','Training for new sales associates at Tatiland, Da Nang'),luong=None,
@@ -42,7 +43,7 @@ def bac(): return '<ol>'+''.join(f'<li style="--n:{i}"><b>'+(f'<a href="tuyen-du
 def tao(G,W,trang):
     ra=[]
     for x in VL:
-        u=f'{W}tuyen-dung/{x["s"]}/';ra.append(u);q=x['q']+[CH['qn'],CH['cv']]
+        u=f'{W}tuyen-dung/{x["s"]}/';ra.append(u);q=x['q']+[CH['cc'],CH['qn'],CH['cv']]
         mt=x['m']+' '+' '.join(p for _,b in x['b'] for p in b);me=T(mt,' '.join([_e(x['m'])]+[_e(p) for _,b in x['b'] for p in b]))
         job={'@context':'https://schema.org','@type':'JobPosting','title':x['ten'],'description':me,'datePosted':NGAY,'employmentType':'FULL_TIME','url':u,'identifier':{'@type':'PropertyValue','name':'Tatiland','value':x['s']},
          'hiringOrganization':{'@type':'Organization','name':CTY,'sameAs':W,'logo':W+'apple-touch-icon.png?v=2'},
