@@ -63,7 +63,18 @@ KY_NANG = [
     ('cach-hen-lich-khach-hang-bat-dong-san', 'Cách hẹn lịch gặp khách'),
     ('sale-bat-dong-san-can-hoc-nhung-gi', 'Sale BĐS mới cần học gì'),
 ]
+MOI_NGAY = [
+    ('cach-gioi-thieu-du-an-cho-khach-hang', 'Cách giới thiệu dự án'),
+    ('cham-soc-khach-hang-sau-ban-bat-dong-san', 'Chăm sóc khách sau bán'),
+    ('quan-ly-khach-hang-crm-cho-sale-bat-dong-san', 'Quản lý khách bằng CRM'),
+    ('xay-dung-thuong-hieu-ca-nhan-cho-sale-bat-dong-san', 'Thương hiệu cá nhân cho sale'),
+    ('muc-tieu-hang-ngay-cua-sale-bat-dong-san', 'Đặt mục tiêu hằng ngày'),
+    ('sai-lam-cua-sale-bat-dong-san-moi', '10 sai lầm của sale mới'),
+]
 SERIES = {
+    'moi-ngay': dict(items=MOI_NGAY, name='Làm nghề Sale mỗi ngày', crumb='Làm nghề Sale mỗi ngày',
+                    lead='6 bài về việc làm hằng ngày của sale: giới thiệu dự án, quản lý khách, chăm sóc sau bán. Xem thêm chuỗi <a href="https://www.tuyendungsaledanang.com/chuan-bi-truoc-khi-di-lam-sale-bat-dong-san">Kỹ năng nghề Sale</a>.',
+                    date=('2026-12-30', '30/12/2026'), mid=('Muốn làm nghề có quy trình, có người kèm?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
     'ky-nang': dict(items=KY_NANG, name='Kỹ năng nghề Sale', crumb='Kỹ năng nghề Sale',
                     lead='6 bài kỹ năng thực hành cho người mới: chuẩn bị, hẹn lịch, dẫn khách, xử lý từ chối. Xem thêm chuỗi <a href="https://www.tuyendungsaledanang.com/lam-sale-bat-dong-san-bao-lau-co-giao-dich-dau-tien">Hỏi đáp nghề Sale</a>.',
                     date=('2026-12-30', '30/12/2026'), mid=('Muốn luyện kỹ năng có người kèm?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
