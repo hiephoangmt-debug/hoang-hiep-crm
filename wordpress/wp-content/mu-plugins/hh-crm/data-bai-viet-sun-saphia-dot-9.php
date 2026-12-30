@@ -20,7 +20,7 @@ function hh_posts_sun_saphia_dot_9( $posts ) {
 	$posts[] = array(
 		'slug'     => 'ftz-da-nang-tac-dong-can-ho-ven-bien-2026',
 		'old_slug' => array( 'khu-thuong-mai-tu-do-da-nang-sun-saphia-residence' ),
-		'rev'      => 2, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
+		'rev'      => 3, // 15/11: chuẩn SEO 100/100, đổi slug theo từ khoá.
 		'title'    => 'Khu thương mại tự do Đà Nẵng tiến tới đâu và tác động gì tới căn hộ ven biển như Sun Saphia Residence',
 		'excerpt'  => 'Khu thương mại tự do Đà Nẵng đã có quy hoạch khoảng 1.881 ha, các vị trí số 2, 3 và mới nhất là số 7 đã có nhà đầu tư. Tóm tắt tiến độ năm 2026 và nhu cầu lưu trú, thuê ở mà dòng chuyên gia, doanh nhân có thể tạo ra cho căn hộ ven biển.',
 		'keyword'  => 'FTZ Đà Nẵng',
@@ -68,6 +68,7 @@ function hh_posts_sun_saphia_dot_9( $posts ) {
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>FTZ Đà Nẵng là câu chuyện 5 – 10 năm của thành phố. Người mua căn hộ ven biển để cho thuê có thể hưởng lợi gián tiếp qua nhóm khách công tác, nhưng nên tính dòng tiền bằng khách du lịch trước. Tổng quan dự án xem bài {$review}.</p>
 {$cta}
+<p>Xem thêm: <a href="/chon-can-ho-grand-marina-da-nang/">chọn căn hộ Grand Marina Đà Nẵng: 1PN, 2PN hay 3PN</a>.</p>
 <p class="src">Nguồn: Nhân Dân, VnEconomy, Báo Đầu tư, Báo Pháp luật, Nhà Đầu tư (6 – 8/2026) về quy hoạch, nhà đầu tư và vốn đăng ký các vị trí FTZ Đà Nẵng; Quyết định 2578/QĐ-UBND ngày 11/6/2026, Quyết định 5202/QĐ-UBND ngày 12/11/2026. Số liệu báo chí, tham khảo.</p>
 HTML
 		,

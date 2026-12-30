@@ -490,7 +490,7 @@
             "title": "Mặt bằng giá căn hộ Đà Nẵng 11/2026: từ 21 đến gần 190 triệu/m² – bảng giá 30 dự án",
             "publish": "2026-11-09 14:00",
             "file": "bai/mat-bang-gia-can-ho-da-nang-11-2026.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "chon-can-sun-saphia-residence-day-mat-bien",
@@ -819,7 +819,7 @@
             "title": "Khu thương mại tự do Đà Nẵng tiến tới đâu và tác động gì tới căn hộ ven biển như Sun Saphia Residence",
             "publish": "2026-11-16 18:30",
             "file": "bai/ftz-da-nang-tac-dong-can-ho-ven-bien-2026.txt",
-            "rev": 2,
+            "rev": 3,
             "old_slug": [
                 "khu-thuong-mai-tu-do-da-nang-sun-saphia-residence"
             ]
@@ -1547,7 +1547,7 @@
             "title": "Thuê căn hộ FPT Plaza Đà Nẵng 2026: giá thuê 1PN – 3PN, so sánh FPT Plaza 1, 2, 3 và ai nên thuê",
             "publish": "2026-11-28 17:45",
             "file": "bai/thue-can-ho-fpt-plaza-da-nang.txt",
-            "rev": 5
+            "rev": 6
         },
         {
             "slug": "thue-can-ho-sun-ponte-residence",
@@ -2288,7 +2288,8 @@
             "slug": "tien-ich-noi-khu-fpt-plaza-4",
             "title": "Tiện ích nội khu FPT Plaza 4: công viên 5.400 m², hồ bơi tầng 1 và tầng 20, vườn thượng uyển tầng 17",
             "publish": "2026-12-24 11:30",
-            "file": "bai/tien-ich-noi-khu-fpt-plaza-4.txt"
+            "file": "bai/tien-ich-noi-khu-fpt-plaza-4.txt",
+            "rev": 2
         },
         {
             "slug": "nha-pho-the-rio-sun-ponte",
@@ -2343,7 +2344,8 @@
             "slug": "cang-lien-chieu-45268-ty-tau-18000-teu",
             "title": "Cảng Liên Chiểu 45.268 tỷ: Đà Nẵng đã có Tiên Sa, vì sao vẫn xây cảng tàu 18.000 TEU?",
             "publish": "2026-12-24 14:00",
-            "file": "bai/cang-lien-chieu-45268-ty-tau-18000-teu.txt"
+            "file": "bai/cang-lien-chieu-45268-ty-tau-18000-teu.txt",
+            "rev": 2
         },
         {
             "slug": "shop-khoi-de-s-light-tower",

@@ -581,7 +581,7 @@ HTML
 		'keyword'  => 'mặt bằng giá căn hộ Đà Nẵng',
 		'keywords_extra' => array( 'giá căn hộ Đà Nẵng 2026', 'giá căn hộ Đà Nẵng theo m2', 'bảng giá chung cư Đà Nẵng', 'căn hộ ven sông Hàn giá bao nhiêu' ),
 		'schedule' => '2026-11-09 14:00',
-		'rev'      => 3, // 16/12: thêm link về bài cất nóc nhà đỗ xe Times Square.
+		'rev'      => 4, // 16/12: thêm link về bài cất nóc nhà đỗ xe Times Square.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Giá căn hộ', 'Thị trường Đà Nẵng' ),
 		'image'    => 'plugin:img/tin-tuc/mat-bang-gia-can-ho-da-nang-11-2026.jpg',
@@ -648,6 +648,7 @@ HTML
 <li><strong>Kiểm tra dự án trước khi xuống tiền:</strong> dù mặt bằng giá căn hộ Đà Nẵng hấp dẫn đến đâu, anh chị nên tra cứu dự án trên <a href="https://thongtinbds.moc.gov.vn/">Hệ thống thông tin nhà ở và thị trường bất động sản của Bộ Xây dựng</a> và xem văn bản đủ điều kiện bán (xem <a href="/tra-cuu-ma-dinh-danh-bat-dong-san/">cách tra cứu</a>).</li>
 </ul>
 <p>Hoàng Hiệp cập nhật mặt bằng giá căn hộ Đà Nẵng định kỳ khi có bảng hàng mới. Anh chị cần bảng hàng chi tiết đúng tầm giá, hoặc so sánh 2 – 3 dự án cụ thể, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Xem thêm: <a href="/mat-bang-can-ho-mia-center-point/">mặt bằng căn hộ MIA Center Point: căn 2PN, Dual Key và duplex</a>.</p>
 <p class="src">Nguồn: bảng hàng chủ đầu tư The Legend, Capital Square, Newtown Diamond (cập nhật 09/2026), bảng hàng / bảng giá các dự án Sun Group, The Poet, Times Square, Peninsula, MIA Center Point mà Hoàng Hiệp đang theo dõi; giá rao thứ cấp trên Batdongsan, Guland, Muaban, Cafeland, Thư viện Pháp luật (7 – 10/2026); bản đồ mặt bằng giá căn hộ Đà Nẵng của Biggee.vn (nhận 09/11/2026). Biểu đồ do Hoàng Hiệp vẽ.</p>
 <p>Tin liên quan: <a href="/cat-noc-nha-do-xe-times-square/">cất nóc nhà đỗ xe Times Square</a> ngày 16/12/2026.</p>
 HTML
@@ -2171,7 +2172,7 @@ HTML
 		'keywords_extra' => array( 'cho thuê căn hộ FPT City Đà Nẵng', 'giá thuê FPT Plaza 3', 'thuê căn hộ Ngũ Hành Sơn' ),
 		'project'        => 'fpt-plaza-3',
 		'schedule'       => '2026-11-28 17:45',
-		'rev'            => 5, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
+		'rev'      => 6, // 1/12/2026: chuẩn SEO 100/100 (mật độ từ khoá, nguồn uy tín).
 		'category'       => 'Thị trường',
 		'tags'           => array( 'Cho thuê', 'FPT City', 'Ngũ Hành Sơn', 'FPT Plaza' ),
 		'image'          => 'plugin:img/fpt-plaza-3/fpt-plaza-3-flycam-cac-toa-fpt-plaza.jpg',
@@ -2228,6 +2229,7 @@ HTML
 <p>Hiệp đang nhận căn cho thuê ở cả ba tòa FPT Plaza từ chủ nhà. Anh chị nhắn ngân sách, số phòng ngủ và ngày dọn vào, Hiệp gửi danh sách căn phù hợp kèm ảnh thật, hẹn xem trong ngày: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo), hoặc bấm "Nhận căn cho thuê" ở <a href="/du-an/fpt-plaza-3/#giao-dich">mục Thuê · Mua bán FPT Plaza 3</a>. Chủ nhà muốn gửi cho thuê cũng liên hệ cùng số.</p>
 <p>Khu FPT City vẫn đang mở rộng: báo <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a> đã đưa tin khởi công tòa chung cư FPT Plaza 4, nghĩa là nguồn căn để thuê căn hộ FPT Plaza sẽ còn tăng trong vài năm tới.</p>
 <p>Với tòa mới FPT Plaza 4, xem chi tiết <a href="/tien-ich-noi-khu-fpt-plaza-4/">tiện ích nội khu FPT Plaza 4</a>: công viên 5.400 m², hồ bơi tầng 1 và tầng 20.</p>
+<p>Xem thêm: <a href="/song-o-fpt-city-da-nang-hop-ai/">sống ở FPT City Đà Nẵng: trường học, tiện ích và ai hợp an cư</a>.</p>
 <p class="src">Nguồn: giá thuê tổng hợp từ tin cho thuê công khai căn hộ FPT Plaza (11/2026); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm">Thanh Niên</a>; thông tin tòa nhà theo chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng. Giá tham khảo, thay đổi theo từng căn.</p>
 HTML
 		,
@@ -6074,6 +6076,7 @@ HTML
 	/* ---------------- Tiện ích nội khu FPT Plaza 4 (số liệu theo data-fpt-plaza-4-11-2026.php – bảng hỏi đáp chủ đầu tư 04/12/2025; Thanh Niên 21/3/2025). NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'tien-ich-noi-khu-fpt-plaza-4',
+		'rev'      => 2, // 30/12/2026: thêm link về bài mới.
 		'title'    => 'Tiện ích nội khu FPT Plaza 4: công viên 5.400 m², hồ bơi tầng 1 và tầng 20, vườn thượng uyển tầng 17',
 		'excerpt'  => 'Tiện ích nội khu FPT Plaza 4 tại FPT City Đà Nẵng: công viên 5.400 m² với hồ bơi 335 m², hồ bơi tầng thượng 128 m², vườn thượng uyển tầng 17, 808 chỗ ô tô. Tiện ích nào miễn phí, phí quản lý dự kiến bao nhiêu.',
 		'keyword'  => 'tiện ích nội khu FPT Plaza 4',
@@ -6146,6 +6149,7 @@ HTML
 <h2>Giá và thông tin dự án</h2>
 <p>Giá mở bán giai đoạn 1 (12/2025) chỉ từ khoảng 2,1 tỷ đồng cho căn 1PN, đã gồm hoàn thiện nội thất liền tường; giá tham khảo, thay đổi theo tầng, hướng và đợt bán. Mặt bằng, loại căn, tiến độ thanh toán và ngân hàng hỗ trợ xem tại trang <a href="/du-an/fpt-plaza-4/">FPT Plaza 4</a>. Dự án kế tiếp trong khu là <a href="/du-an/fpt-plaza-5/">FPT Plaza 5</a>.</p>
 <p>Anh chị muốn xem kỹ tiện ích nội khu FPT Plaza 4 trên mặt bằng tầng, chọn căn hướng công viên hoặc nhận bảng giá từng căn, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Xem thêm: <a href="/song-o-fpt-city-da-nang-hop-ai/">sống ở FPT City Đà Nẵng: trường học, tiện ích và ai hợp an cư</a>.</p>
 <p class="src">Nguồn: tài liệu chủ đầu tư Công ty CP Đô thị FPT Đà Nẵng (bảng hỏi đáp 04/12/2025, phối cảnh, sơ đồ vị trí); <a href="https://thanhnien.vn/khoi-cong-du-an-toa-nha-chung-cu-fpt-plaza-4-185250321084843137.htm" target="_blank" rel="noopener">Thanh Niên</a> (21/3/2025). Giá, phí là số tham khảo, có thể thay đổi.</p>
 HTML
 		,

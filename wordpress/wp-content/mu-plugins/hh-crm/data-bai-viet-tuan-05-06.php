@@ -214,7 +214,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'can-ho-view-bien-da-nang-my-khe',
-		'rev'      => 'thoi-han-1226', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
+		'rev'      => '2026-12-30-lv', // 08/12/2026: thời hạn Nobu 2060 / Soleil 2067.
 		'title'    => 'Căn hộ view biển Đà Nẵng: dự án ven biển Mỹ Khê và giá tham khảo',
 		'excerpt'  => 'Căn hộ view biển Đà Nẵng dọc Mỹ Khê, Trường Sa: Times Square, Nobu, Wyndham Soleil, Newtown, HIYORI Aqua – giá tham khảo, cập nhật 10/2026.',
 		'keyword'  => 'căn hộ view biển Đà Nẵng',
@@ -270,7 +270,7 @@ HTML
 <p>Căn hộ ven biển hướng tới khách du lịch, chuyên gia nước ngoài nên giá thuê thường cao hơn mặt bằng chung. Theo tin cho thuê công khai, Times Square cho thuê dài hạn khoảng 25 – 40 triệu/tháng.</p>
 <p>Wyndham Soleil có studio cho thuê khoảng 20 triệu/tháng, căn lớn view biển khoảng 25 – 45 triệu/tháng. Với căn hộ khách sạn, chủ căn có thể ủy thác cho đơn vị vận hành thay vì tự cho thuê.</p>
 <p>Khi tính hiệu quả, hãy trừ mùa thấp điểm, phí quản lý và chi phí thay mới nội thất do môi trường biển. Một căn view biển trực diện có giá thuê tốt nhưng giá mua cũng cao, nên tỷ suất chưa chắc vượt căn gần biển giá mềm hơn.</p>
-
+<p>Xem thêm: <a href="/futa-kim-an-gan-bien-my-khe/">FUTA Kim An gần biển Mỹ Khê: sống trên trục Võ Văn Kiệt</a>.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận danh sách căn hộ view biển Đà Nẵng có view trực diện và bảng giá theo từng tầng.</p>
 HTML
 		,

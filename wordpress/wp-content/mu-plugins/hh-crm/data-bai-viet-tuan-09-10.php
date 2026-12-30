@@ -787,6 +787,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'bat-dong-san-lien-chieu-cang-lien-chieu',
+		'rev'      => '2026-12-30-lv', // 30/12/2026: thêm link về bài mới.
 		'title'    => 'Bất động sản Liên Chiểu: cảng Liên Chiểu và cơ hội 2026',
 		'excerpt'  => 'Bất động sản Liên Chiểu 2026: cảng Liên Chiểu, khu thương mại tự do, Vinhomes Hải Vân Bay, The Ori Garden, Dragon Smart City – giá và lưu ý đầu tư.',
 		'keyword'  => 'bất động sản Liên Chiểu',
@@ -833,7 +834,7 @@ HTML
 <li>Tránh mua đất xa khu dân cư chỉ dựa vào tin quy hoạch.</li>
 <li>Tính dòng tiền theo kịch bản thận trọng, không kỳ vọng tăng giá ngắn hạn.</li>
 </ul>
-
+<p>Xem thêm: <a href="/mat-bang-can-ho-mia-center-point/">mặt bằng căn hộ MIA Center Point: căn 2PN, Dual Key và duplex</a>.</p>
 <p>Xem toàn bộ dự án tại trang <a href="/khu-vuc/lien-chieu/">bất động sản Liên Chiểu</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để được tư vấn chọn bất động sản Liên Chiểu phù hợp và nhận bảng giá mới nhất.</p>
 HTML
 		,

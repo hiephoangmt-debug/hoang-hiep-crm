@@ -197,7 +197,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'sun-riverpolis-khu-do-thi-ven-song-hoa-quy',
-		'rev'      => '2026-11-11a', // Số căn FourS Tower 2.394 theo Văn bản 17239/SXD-QLN.
+		'rev'      => '2026-12-30-lv', // Số căn FourS Tower 2.394 theo Văn bản 17239/SXD-QLN.
 		'title'    => 'Sun Riverpolis: khu đô thị ven sông Hòa Quý của Sun Group tại Đà Nẵng',
 		'excerpt'  => 'Sun Riverpolis là khu đô thị ven sông của Sun Group tại Hòa Quý, Nam Đà Nẵng: vị trí, quy mô, các phân khu FourS Tower, đất nền Đầm Sen.',
 		'keyword'  => 'khu đô thị Sun Riverpolis',
@@ -277,7 +277,7 @@ HTML
 </tbody>
 </table>
 <p>Hai khu đô thị bổ trợ nhau: Sun NeO City thuận tiện về trung tâm, Sun Riverpolis yên tĩnh và gần biển hơn. Nếu đang phân vân giữa các tòa căn hộ, xem bài <a href="/so-sanh-fours-tower-spana-tower-s-light-tower/">so sánh FourS Tower, Spana Tower, S-Light Tower</a>.</p>
-
+<p>Xem thêm: <a href="/cong-vien-dam-sen-sun-riverpolis/">công viên Đầm Sen Sun Riverpolis và cách đọc mặt bằng block</a>; <a href="/cac-loai-biet-thu-sunneva-island/">các loại biệt thự Sunneva Island: đơn lập, song lập hay townhouse</a>.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận sơ đồ phân khu, bảng giá căn hộ FourS Tower và quỹ lô đất nền Đầm Sen đang có tại khu đô thị Sun Riverpolis.</p>
 HTML
 		,
@@ -300,6 +300,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'dat-nen-dam-sen-sun-riverpolis-gia-phap-ly',
+		'rev'      => '2026-12-30-lv', // 30/12/2026: thêm link về bài mới.
 		'title'    => 'Pháp lý đất nền Đầm Sen Sun Riverpolis: sổ đỏ, giá bán và cách chọn lô',
 		'excerpt'  => 'Đất nền Đầm Sen thuộc Sun Riverpolis: khoảng 900 lô 100 – 150 m², giá tham khảo từ khoảng 4,8 tỷ/lô, sổ đỏ lâu dài. Cập nhật 10/2026.',
 		'keyword'  => 'pháp lý đất nền Đầm Sen',
@@ -363,7 +364,7 @@ HTML
 <li><strong>Sang tên:</strong> nộp hồ sơ đăng ký biến động tại cơ quan đất đai và nhận sổ mang tên mình.</li>
 </ol>
 <p>Với lô mua từ chủ đầu tư, quy trình có thể khác (hợp đồng mua bán, tiến độ thanh toán), cần đọc kỹ chính sách từng đợt và hỏi rõ thời điểm sổ được sang tên – đây là điểm mấu chốt của pháp lý đất nền Đầm Sen khi mua sơ cấp.</p>
-
+<p>Xem thêm: <a href="/cong-vien-dam-sen-sun-riverpolis/">công viên Đầm Sen Sun Riverpolis và cách đọc mặt bằng block</a>; <a href="/cac-loai-biet-thu-sunneva-island/">các loại biệt thự Sunneva Island: đơn lập, song lập hay townhouse</a>.</p>
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận bảng hàng đất nền Đầm Sen theo block, kiểm tra pháp lý đất nền Đầm Sen từng lô và tư vấn chọn lô theo ngân sách.</p>
 HTML
 		,
