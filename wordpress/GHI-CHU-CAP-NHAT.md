@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.630 (giao diện 2.17.5)
+- Trang FourS: bỏ "Mã căn minh họa F5-…" ở 7 loại căn và bản dịch.
+
 ## 2.20.629 (giao diện 2.17.4)
 - Giỏ hàng FourS: bỏ mã căn – hiện Tòa · tầng; dữ liệu giỏ hàng (không mã căn) đặt ngay trong trang thay cho stock.js; tìm theo tầng/view; nút Bảng tính gửi giá + loại căn.
 
