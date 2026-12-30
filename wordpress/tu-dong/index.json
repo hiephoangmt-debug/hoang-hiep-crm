@@ -2405,6 +2405,42 @@
             "title": "Hệ số điều chỉnh giá đất 2027 Đà Nẵng: K1 phổ biến 1,5 – 2,5, cao nhất gần 4,9 lần, áp dụng từ 01/01/2027",
             "publish": "2026-12-29 15:00",
             "file": "bai/he-so-dieu-chinh-gia-dat-2027-da-nang.txt"
+        },
+        {
+            "slug": "cac-loai-can-ho-danang-landmark",
+            "title": "Các loại căn hộ Danang Landmark: 2PN 56 – 69 m², căn lớn, penthouse và duplex – chọn loại nào?",
+            "publish": "2099-01-01 00:00",
+            "file": "bai/cac-loai-can-ho-danang-landmark.txt"
+        },
+        {
+            "slug": "huong-view-penthouse-spana-tower",
+            "title": "Hướng view penthouse Spana Tower: 4 mặt nhìn từ tầng 22, nên chọn tòa S1 hay S2?",
+            "publish": "2099-01-01 02:00",
+            "file": "bai/huong-view-penthouse-spana-tower.txt"
+        },
+        {
+            "slug": "vi-tri-hiyori-aqua-tower",
+            "title": "Vị trí HIYORI Aqua Tower: chân bán đảo Sơn Trà, đi bộ ra biển, cách cầu Rồng khoảng 5,6 km",
+            "publish": "2099-01-01 04:00",
+            "file": "bai/vi-tri-hiyori-aqua-tower.txt"
+        },
+        {
+            "slug": "tien-ich-quanh-dat-nen-con-dau",
+            "title": "Tiện ích quanh đất nền Cồn Dầu Hòa Xuân: trường tiểu học ngay trong khu, THPT, Aeon Mall và cụm nút giao cầu Hòa Xuân",
+            "publish": "2099-01-01 06:00",
+            "file": "bai/tien-ich-quanh-dat-nen-con-dau.txt"
+        },
+        {
+            "slug": "tien-ich-quanh-the-meridian-da-nang",
+            "title": "Tiện ích quanh The Meridian Đà Nẵng: sông Hàn, Asia Park, Lotte Mart và 8 điểm đến gần dự án",
+            "publish": "2099-01-01 08:00",
+            "file": "bai/tien-ich-quanh-the-meridian-da-nang.txt"
+        },
+        {
+            "slug": "penthouse-cora-tower-a1-hay-a2",
+            "title": "Penthouse Cora Tower A1 hay A2: so 24 căn mỗi tòa, số phòng sau tầng lửng và chính sách 01/2027",
+            "publish": "2099-01-01 10:00",
+            "file": "bai/penthouse-cora-tower-a1-hay-a2.txt"
         }
     ]
 }

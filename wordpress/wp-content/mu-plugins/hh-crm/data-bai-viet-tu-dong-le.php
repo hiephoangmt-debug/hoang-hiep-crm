@@ -7192,6 +7192,588 @@ HTML
 		'sources'  => array( 'https://danang.gov.vn' ),
 	);
 
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: danang-landmark (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 31/12/2026 11:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'cac-loai-can-ho-danang-landmark',
+		'title'    => 'Các loại căn hộ Danang Landmark: 2PN 56 – 69 m², căn lớn, penthouse và duplex – chọn loại nào?',
+		'excerpt'  => 'Danang Landmark cạnh công viên APEC có 454 căn, phần lớn là căn 2PN khoảng 55,85 – 68,7 m² chia 3 nhóm loại A – H; thêm căn lớn tầng 10, 16, 2 penthouse và 3 duplex. So sánh diện tích, giá chỉ từ và nhu cầu phù hợp.',
+		'keyword'  => 'các loại căn hộ Danang Landmark',
+		'keywords_extra' => array( 'căn 2PN Danang Landmark', 'mặt bằng Danang Landmark', 'penthouse Danang Landmark', 'duplex Danang Landmark' ),
+		'project'  => 'danang-landmark',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 2026-12-31 11:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Mặt bằng căn hộ', 'Sông Hàn', 'Căn hộ Đà Nẵng', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/danang-landmark/danang-landmark-thap-doi-ben-cau-rong.jpg',
+		'image_alt' => 'Các loại căn hộ Danang Landmark: phối cảnh tháp đôi Dragon – Phoenix bên cầu Rồng (chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p><strong>Các loại căn hộ Danang Landmark</strong> gồm căn 2 phòng ngủ (2PN) tầng điển hình, căn diện tích lớn ở tầng 10 và 16 tòa Dragon, 2 penthouse tầng 31 tòa Phoenix và 3 duplex tầng 38 – 39 tòa Dragon. Dự án nằm trên đường Bạch Đằng nối dài, cạnh công viên APEC, phường Hòa Cường (Hải Châu cũ), Đà Nẵng, do Công ty Cổ phần Cosmos Housing làm chủ đầu tư.</p>
+<p>Với 454 căn trên hai tòa tháp, phần lớn là căn 2PN nhỏ gọn, nhưng giá và tầm nhìn giữa các nhóm chênh nhau khá nhiều. Bài này đặt các loại căn hộ Danang Landmark cạnh nhau để anh chị biết nên hỏi kỹ nhóm nào trước khi xem nhà mẫu.</p>
+<!--hh-featured-->
+<h2>Các loại căn hộ Danang Landmark gồm những nhóm nào?</h2>
+<p>Theo <a href="https://tuoitre.vn/nld/da-nang-hai-toa-thap-ben-song-han-duoc-mo-ban-hon-450-can-ho-196260304164928532.htm" target="_blank" rel="noopener">Người Lao Động (Tuổi Trẻ)</a>, dự án gồm tháp Dragon 39 tầng và tháp Phoenix 31 tầng, tổng cộng 454 căn, trong đó 446 căn hộ ở và 8 căn hộ ở kết hợp kinh doanh. Sở Xây dựng Đà Nẵng đã có văn bản xác nhận nhà ở hình thành trong tương lai tại dự án đủ điều kiện đưa vào kinh doanh.</p>
+<p>Trên trang dự án, các loại căn hộ Danang Landmark được chia thành 6 nhóm. Giá trong bảng là mức "chỉ từ" theo bảng giá đợt 4 ngày 15/12/2026, chưa gồm VAT và 2% kinh phí bảo trì, chỉ để tham khảo:</p>
+<table>
+<tr><th>Nhóm căn</th><th>Diện tích (khoảng)</th><th>Phòng ngủ</th><th>Giá tham khảo</th></tr>
+<tr><td>Căn 2PN loại A, B</td><td>61,34 – 64,47 m²</td><td>2</td><td>Chỉ từ khoảng 6,17 tỷ</td></tr>
+<tr><td>Căn 2PN loại C, D, E</td><td>55,85 – 56,65 m²</td><td>2</td><td>Chỉ từ khoảng 7,2 tỷ</td></tr>
+<tr><td>Căn 2PN loại F, G, H</td><td>64,36 – 68,7 m²</td><td>2</td><td>Chỉ từ khoảng 8,53 tỷ</td></tr>
+<tr><td>Căn diện tích lớn tầng 10, 16 tòa Dragon</td><td>129,68 – 248 m²</td><td>–</td><td>Liên hệ</td></tr>
+<tr><td>Penthouse tầng 31 tòa Phoenix</td><td>145,72 – 167,40 m²</td><td>2 – 3</td><td>Liên hệ</td></tr>
+<tr><td>Duplex tầng 38 – 39 tòa Dragon</td><td>217 – 390,47 m²</td><td>2 – 3</td><td>Liên hệ</td></tr>
+</table>
+<p>Mặt bằng giá chung khoảng 100 – 168 triệu/m², tùy tầng, tòa và hướng view. Tổng quan pháp lý, tiện ích và tiến độ xem tại trang <a href="/du-an/danang-landmark/">Danang Landmark</a>.</p>
+
+<h2>Căn 2PN tầng điển hình: 3 nhóm loại A – H</h2>
+<p>Tầng điển hình từ 6 đến 29 (trừ tầng 10, 14, 16, 20) có 8 căn mỗi tầng ở mỗi tòa, ký hiệu loại A đến H, tất cả đều 2 phòng ngủ. Đây là nhóm chiếm số lượng lớn nhất trong các loại căn hộ Danang Landmark, phù hợp người cần căn trung tâm vừa đủ cho gia đình 3 – 4 người.</p>
+<!--hh-img:img/danang-landmark/danang-landmark-mb-dung-tang-6-29.jpg|Các loại căn hộ Danang Landmark tầng điển hình 6 – 29: mỗi tháp 8 căn 2PN loại A – H và hướng view (vẽ lại theo mặt bằng chủ đầu tư)-->
+<h3>Loại A, B: giá vào thấp nhất</h3>
+<p>Nhóm A, B rộng khoảng 61,34 – 64,47 m², được ghi hướng nhìn sông Hàn, núi và cầu Rồng. Theo bảng giá đợt 4, đây là nhóm có mức chỉ từ thấp nhất, khoảng 6,17 tỷ. Với người lần đầu mua căn ven sông Hàn, đây thường là nhóm nên xem trước khi so các loại căn hộ Danang Landmark còn lại.</p>
+<h3>Loại C, D, E: nhỏ nhất nhưng chưa chắc rẻ nhất</h3>
+<p>Nhóm C, D, E chỉ khoảng 55,85 – 56,65 m², nhỏ nhất dự án, nhưng mức chỉ từ lại khoảng 7,2 tỷ, cao hơn nhóm A, B. Điều này cho thấy giá các loại căn hộ Danang Landmark không đi theo diện tích mà phụ thuộc tầng, tòa và hướng view của căn đang còn. Anh chị nên hỏi giá đúng căn, đúng tầng thay vì chỉ so mét vuông.</p>
+<h3>Loại F, G, H: 2PN rộng nhất</h3>
+<p>Nhóm F, G, H rộng khoảng 64,36 – 68,7 m², là căn 2PN thoáng nhất ở tầng điển hình, giá chỉ từ khoảng 8,53 tỷ. Trong các loại căn hộ Danang Landmark, nhóm này hợp gia đình muốn phòng khách, bếp rộng hơn mà chưa cần lên căn diện tích lớn.</p>
+
+<h2>Căn diện tích lớn tầng 10 và 16 tòa Dragon</h2>
+<p>Tầng 10 và 16 tòa Dragon có mặt bằng riêng, gồm các căn khoảng 129,68 – 248 m². Đây là lựa chọn ít người biết trong các loại căn hộ Danang Landmark: rộng gấp đôi căn 2PN nhưng không nằm ở tầng đỉnh. Giá bán chưa công bố, cần liên hệ để nhận theo từng căn.</p>
+<p>Tầng 14 và 20 là tầng lánh nạn kết hợp đài quan sát; tầng 30 tòa Phoenix và tầng 32 – 37 tòa Dragon cũng có mặt bằng riêng. Sơ đồ từng tầng và layout các loại căn hộ Danang Landmark có trên trang dự án, bấm vào từng căn để xem.</p>
+
+<h2>Penthouse và duplex: nhóm căn hiếm của dự án</h2>
+<p>Tầng 31 tòa Phoenix có 2 căn penthouse: một căn 167,40 m² 3 phòng ngủ và một căn 145,72 m² 2 phòng ngủ, nhìn sông Hàn và công viên APEC. Tầng 38 – 39 tòa Dragon có 3 căn duplex thông tầng, thông thủy khoảng 217 – 390,47 m², 2 – 3 phòng ngủ, là nhóm lớn nhất trong các loại căn hộ Danang Landmark.</p>
+<p>Trong 454 căn, các loại căn hộ Danang Landmark hạng cao này chỉ có 5 căn, giá bán liên hệ. Layout từng căn penthouse, duplex xem ở trang <a href="/du-an/penthouse-danang-landmark/">penthouse Danang Landmark</a>.</p>
+<!--hh-img:img/danang-landmark/danang-landmark-can-mau-phong-khach-view-song.jpg|Phòng khách căn hộ mẫu nhìn ra sông Hàn – tham khảo khi chọn các loại căn hộ Danang Landmark (ảnh căn hộ mẫu chủ đầu tư)-->
+
+<h2>Tiêu chuẩn bàn giao căn loại A – H</h2>
+<p>Theo danh mục bàn giao của chủ đầu tư đăng trên trang dự án, căn loại A – H được bàn giao hoàn thiện nội thất liền tường. Phòng khách lát gạch ceramic, sơn 2 lớp, trần thạch cao, điều hòa âm trần cassette; phòng ngủ có tủ quần áo gỗ, điều hòa treo tường; bếp có tủ bếp gỗ, mặt đá nhân tạo, bếp từ và máy hút mùi; ban công kính cường lực dày 11,52 mm.</p>
+<p>Phòng tắm ốp đá, có vách kính cường lực, bình nóng lạnh; một phòng tắm chính có bồn tắm nằm. Thiết bị ghi "hoặc tương đương", nên anh chị cần đối chiếu danh mục trong hợp đồng mua bán từng căn. Với các loại căn hộ Danang Landmark diện tích lớn, penthouse và duplex, tiêu chuẩn bàn giao nên hỏi riêng.</p>
+
+<h2>Chọn loại căn hộ Danang Landmark theo nhu cầu</h2>
+<p>Bảng dưới tóm tắt cách chọn các loại căn hộ Danang Landmark theo những nhu cầu khách hay đặt ra:</p>
+<table>
+<tr><th>Nhu cầu</th><th>Nên xem</th><th>Lý do</th></tr>
+<tr><td>Mua căn đầu tiên ven sông Hàn, tối ưu tiền vào</td><td>2PN loại A, B</td><td>Mức chỉ từ thấp nhất, khoảng 6,17 tỷ</td></tr>
+<tr><td>Cho thuê, cần căn gọn dễ vận hành</td><td>2PN loại C, D, E</td><td>Diện tích khoảng 56 m², chi phí nội thất, quản lý thấp hơn</td></tr>
+<tr><td>Gia đình 4 người ở lâu dài</td><td>2PN loại F, G, H</td><td>2PN rộng nhất tầng điển hình, khoảng 64 – 69 m²</td></tr>
+<tr><td>Cần không gian lớn, chưa cần tầng đỉnh</td><td>Căn lớn tầng 10, 16 tòa Dragon</td><td>Khoảng 129,68 – 248 m²</td></tr>
+<tr><td>Căn hiếm, tầm nhìn cao nhất</td><td>Penthouse, duplex</td><td>Chỉ 5 căn, tầng 31 và 38 – 39</td></tr>
+</table>
+<p>Nếu muốn so với các dự án cùng trục sông Hàn, xem bài <a href="/can-ho-view-song-han-du-an-va-gia/">căn hộ view sông Hàn</a>. Thông tin vị trí cạnh cầu Rồng, pháp lý và quy mô tháp đôi tổng hợp ở bài <a href="/danang-landmark-can-ho-canh-cau-rong/">Danang Landmark cạnh cầu Rồng</a>.</p>
+
+<h2>Thanh toán và tiến độ</h2>
+<p>Theo Luật Kinh doanh bất động sản 2023, với nhà ở hình thành trong tương lai, tiền cọc không quá 5% giá bán, thanh toán lần đầu không quá 30% giá trị hợp đồng (gồm tiền cọc) và tổng thanh toán trước bàn giao không quá 70%. Quy định này áp dụng chung cho mọi loại căn hộ Danang Landmark.</p>
+<p>Dự án khởi công ngày 14/9/2024; tháng 12/2026 đã hoàn thành đổ bê tông sàn tầng 9, dự kiến bàn giao khoảng giữa năm 2027 cho tất cả các loại căn hộ Danang Landmark. Danh sách các dự án nhận nhà cùng giai đoạn xem ở bài <a href="/can-ho-da-nang-sap-ban-giao-2026-2027/">căn hộ Đà Nẵng sắp bàn giao 2026 – 2027</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khách xem bảng giá các loại căn hộ Danang Landmark lần đầu hay ngạc nhiên vì căn C, D, E chỉ khoảng 56 m² mà mức chỉ từ lại cao hơn căn A, B rộng hơn. Hiệp thường mở mặt bằng tầng ra cùng khách: hướng nhìn và tầng còn hàng quyết định giá nhiều hơn diện tích, nên cùng một ngân sách khoảng 7 tỷ có thể chọn căn A, B tầng cao hoặc căn C, D, E tầng thấp hơn.</p>
+<p>Trước khi đặt cọc bất kỳ loại căn nào, anh chị nên hỏi rõ:</p>
+<ul>
+<li>Giá đúng căn đã gồm VAT và 2% kinh phí bảo trì chưa.</li>
+<li>Hướng view thực tế của căn: sông Hàn, cầu Rồng, cầu Trần Thị Lý hay núi.</li>
+<li>Danh mục bàn giao ghi trong hợp đồng mua bán.</li>
+<li>Văn bản giải chấp của chủ đầu tư trước khi ký hợp đồng.</li>
+</ul>
+<p>Anh chị cần mặt bằng, layout và giá tham khảo các loại căn hộ Danang Landmark theo đúng ngân sách, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Các loại căn hộ Danang Landmark: 6 nhóm căn, chọn loại nào',
+			'desc'      => 'Các loại căn hộ Danang Landmark cạnh công viên APEC, Hòa Cường, Đà Nẵng: 2PN loại A – H, căn lớn, penthouse, duplex – diện tích, giá chỉ từ, hợp với ai.',
+			'points'    => array(
+				'Các loại căn hộ Danang Landmark: 454 căn trên tháp Dragon 39 tầng và Phoenix 31 tầng, chia 6 nhóm sản phẩm',
+				'Căn 2PN tầng điển hình 6 – 29 chia 3 nhóm loại A – H, khoảng 55,85 – 68,7 m², giá chỉ từ khoảng 6,17 tỷ (đợt 4, 15/12/2026, chưa VAT)',
+				'Căn lớn tầng 10, 16 tòa Dragon khoảng 129,68 – 248 m²; 2 penthouse tầng 31 và 3 duplex tầng 38 – 39',
+				'Căn loại A – H bàn giao hoàn thiện nội thất liền tường theo danh mục chủ đầu tư',
+			),
+			'faq'       => array(
+				array( 'Các loại căn hộ Danang Landmark gồm những gì?', 'Gồm căn 2PN tầng điển hình loại A – H (khoảng 55,85 – 68,7 m²), căn diện tích lớn tầng 10, 16 tòa Dragon (khoảng 129,68 – 248 m²), 2 penthouse tầng 31 tòa Phoenix và 3 duplex tầng 38 – 39 tòa Dragon.' ),
+				array( 'Căn 2PN Danang Landmark giá bao nhiêu?', 'Theo bảng giá đợt 4 ngày 15/12/2026 (chưa gồm VAT và 2% kinh phí bảo trì, tham khảo): loại A, B chỉ từ khoảng 6,17 tỷ; loại C, D, E từ khoảng 7,2 tỷ; loại F, G, H từ khoảng 8,53 tỷ.' ),
+				array( 'Căn hộ Danang Landmark bàn giao nội thất gì?', 'Căn loại A – H bàn giao hoàn thiện nội thất liền tường: sàn gạch, trần thạch cao, điều hòa, tủ bếp, bếp từ, máy hút mùi, tủ quần áo, thiết bị vệ sinh; chi tiết theo danh mục trong hợp đồng mua bán.' ),
+				array( 'Các loại căn hộ Danang Landmark nào hợp để cho thuê?', 'Căn 2PN loại C, D, E khoảng 56 m² gọn, dễ vận hành; căn loại A, B có mức vào thấp nhất. Lợi suất còn phụ thuộc giá mua thực tế và hướng view của từng căn.' ),
+				array( 'Danang Landmark có căn 3 phòng ngủ không?', 'Có ở nhóm căn hiếm: penthouse 167,40 m² tầng 31 tòa Phoenix có 3 phòng ngủ, một số duplex tầng 38 – 39 tòa Dragon có 2 – 3 phòng ngủ; giá bán liên hệ.' ),
+			),
+		),
+		'sources'  => array(
+			'https://tuoitre.vn/nld/da-nang-hai-toa-thap-ben-song-han-duoc-mo-ban-hon-450-can-ho-196260304164928532.htm',
+			'https://hiephoangmt.com/du-an/danang-landmark/',
+		),
+	);
+
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: penthouse-spana-tower (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 31/12/2026 17:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'huong-view-penthouse-spana-tower',
+		'title'    => 'Hướng view penthouse Spana Tower: 4 mặt nhìn từ tầng 22, nên chọn tòa S1 hay S2?',
+		'excerpt'  => 'Penthouse Spana Tower nằm trên tầng 22 hai tòa S1, S2 chân cầu Hòa Xuân. Mỗi mặt nhìn một cảnh khác: sông Cẩm Lệ thượng nguồn, ngã ba sông và Ngũ Hành Sơn, trung tâm thành phố hay khu Hòa Xuân. Hiệp so từng hướng, nắng gió và cách chọn tòa.',
+		'keyword'  => 'hướng view penthouse Spana Tower',
+		'keywords_extra' => array( 'view sông Cẩm Lệ Spana Tower', 'penthouse tầng 22 Spana Tower' ),
+		'project'  => 'penthouse-spana-tower',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 31/12/2026 17:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Spana Tower', 'Penthouse', 'Sun NeO City', 'Kinh nghiệm chọn căn' ),
+		'image'    => 'plugin:img/spana-tower/penthouse-spana-tower-toan-canh-hoang-hon-son-tra.jpg',
+		'image_alt' => 'Hướng view penthouse Spana Tower: nhìn về sông Cẩm Lệ, trung tâm Đà Nẵng và Sơn Trà (phối cảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p><strong>Hướng view penthouse Spana Tower</strong> là điều đầu tiên nên xem khi chọn một trong 52 căn trên tầng 22 – tầng cao nhất của hai tòa S1 (27 căn) và S2 (25 căn) chân cầu Hòa Xuân, ven sông Cẩm Lệ, Đà Nẵng. Cùng một tầng, cùng trần 7 m, nhưng mỗi mặt tòa nhìn ra một cảnh khác hẳn: sông thượng nguồn, ngã ba sông và Ngũ Hành Sơn, trung tâm thành phố hoặc khu dân cư Hòa Xuân.</p>
+<p>Bài này đi lần lượt từng mặt của hai tòa, kèm ảnh flycam thực tế ngày 16/12/2026, để anh chị biết căn mình định chọn sẽ nhìn ra đâu, nắng vào lúc nào và vì sao giá giữa các dãy chênh nhau. Thông tin chung về loại căn, layout duplex và chính sách xem tại trang <a href="/du-an/penthouse-spana-tower/">penthouse duplex Spana Tower</a>.</p>
+<!--hh-featured-->
+<h2>Vì sao hướng view penthouse Spana Tower quan trọng hơn căn tầng thấp?</h2>
+<p>Penthouse nằm ở tầng trên cùng, không có căn nào phía trên, nên tầm nhìn gần như không bị che. Trần cao 7 m (thông thủy khoảng 6,5 m) cho phép làm mảng kính thông hai tầng ở phòng khách: cảnh bên ngoài chiếm trọn một bức tường cao gấp đôi căn tầng 3 – 21. Vì vậy hướng view penthouse Spana Tower quyết định phần lớn cảm giác sống trong căn, nhiều hơn so với căn hộ tầng thấp.</p>
+<p>Hai tòa Spana Tower nằm hai bên đường dẫn lên cầu Hòa Xuân, đường Nguyễn Phước Lan. Tòa này không che tòa kia ở mặt ngoài, nhưng mặt quay vào trục đường giữa sẽ nhìn sang tòa đối diện. Khi xem mặt bằng tầng 22, anh chị nên đánh dấu căn nằm ở mặt ngoài, mặt đầu hồi hay mặt trong trước rồi mới so diện tích.</p>
+
+<h2>Bốn mặt nhìn từ tầng 22 – bảng tóm tắt</h2>
+<p>Bảng dưới tóm tắt hướng view penthouse Spana Tower theo từng mặt tòa.</p>
+<table>
+<tr><th>Mặt nhìn</th><th>Căn thuộc phần nào</th><th>Nhìn thấy gì</th><th>Nắng</th></tr>
+<tr><td>Tây Bắc, Bắc</td><td>Các căn góc đầu sông</td><td>Sông Cẩm Lệ, trung tâm thành phố, Đà Nẵng Downtown</td><td>Nắng chiều nhẹ ở mặt Tây Bắc</td></tr>
+<tr><td>Đông Bắc, Đông</td><td>Phần lớn mặt dài tòa S2</td><td>Ngã ba sông, biển Mỹ Khê, Ngũ Hành Sơn</td><td>Nắng sáng</td></tr>
+<tr><td>Tây Nam</td><td>Mặt dài tòa S1</td><td>Sông Cẩm Lệ phía thượng nguồn, cầu Cẩm Lệ, hướng sân bay</td><td>Nắng chiều, nên dùng kính và rèm cách nhiệt</td></tr>
+<tr><td>Đông Nam</td><td>Căn đầu hồi</td><td>Đường Nguyễn Phước Lan, khu đô thị Hòa Xuân</td><td>Nắng sáng</td></tr>
+</table>
+<p>Hướng ghi theo la bàn trên mặt bằng tầng 22 của chủ đầu tư. Với hướng view penthouse Spana Tower, căn góc có thể nhìn hai mặt, nên khi nhận mặt bằng anh chị hỏi rõ mặt chính (phòng khách, ban công) quay hướng nào.</p>
+
+<h2>Mặt Tây Nam tòa S1: view sông Cẩm Lệ thượng nguồn</h2>
+<!--hh-img:img/spana-tower/penthouse-spana-tower-huong-tay-nam-song-cam-le.jpg|Hướng view penthouse Spana Tower mặt Tây Nam: sông Cẩm Lệ thượng nguồn, cầu Cẩm Lệ (flycam thực tế 16/12/2026)-->
+<p>Ở mặt Tây Nam, hướng view penthouse Spana Tower đẹp nhất là cảnh sông. Mặt dài tòa S1 quay về Tây Nam, nhìn dọc dòng sông Cẩm Lệ về phía thượng nguồn, thấy cầu Cẩm Lệ và xa hơn là hướng sân bay. Đây là cảnh sông rộng, ít công trình cao chắn trước, buổi chiều có hoàng hôn trên mặt nước. Đổi lại, mặt Tây Nam nhận nắng chiều trực tiếp, nhất là mùa hè; nên dự trù kính hộp hoặc phim cách nhiệt, rèm hai lớp cho mảng kính cao 6 – 7 m.</p>
+<p>Theo bảng giá tầng 22 tòa S1 tháng 12/2026 mà Hiệp đã phân tích trong bài <a href="/gia-penthouse-spana-tower-tang-22/">giá penthouse Spana Tower tầng 22</a>, cùng căn 1PN 53,3 m² thông thủy, dãy Tây Nam có giá cao hơn dãy Đông Bắc trên 1 tỷ đồng. Bảng giá không ghi lý do, nhưng hướng view penthouse Spana Tower ra sông là yếu tố dễ thấy nhất.</p>
+
+<h2>Mặt Đông Bắc tòa S2: ngã ba sông, Ngũ Hành Sơn và biển</h2>
+<!--hh-img:img/spana-tower/penthouse-spana-tower-ban-cong-huong-dong-bac.jpg|Ban công hướng Đông Bắc: view sông, Ngũ Hành Sơn và biển từ penthouse tầng 22 Spana Tower (phối cảnh)-->
+<p>Mặt Đông Bắc là hướng view penthouse Spana Tower nhìn xa nhất về phía biển. Phần lớn mặt dài tòa S2 quay về Đông Bắc và Đông, nhìn ra ngã ba sông, các ngọn Ngũ Hành Sơn và dải biển Mỹ Khê phía xa (khoảng 4 km đường chim bay). Hướng này đón nắng sáng, chiều mát, hợp người ở thật muốn mở cửa ban công nhiều. Mẫu 1PN+ phổ biến nhất (52,3 m² tầng dưới, làm lửng thêm 36 m²) có nhiều căn nằm ở mặt này.</p>
+<p>Nếu anh chị cần cả view lẫn nắng dễ chịu, mặt Đông Bắc thường là lựa chọn cân bằng nhất trong các hướng view penthouse Spana Tower.</p>
+
+<h2>Căn góc đầu sông và căn đầu hồi Đông Nam</h2>
+<p><strong>Căn góc đầu sông</strong> (Tây Bắc, Bắc) có hướng view penthouse Spana Tower thoáng nhất: hai mặt, nhìn sông Cẩm Lệ về phía trung tâm thành phố và cụm cao ốc Đà Nẵng Downtown. Mẫu 3PN góc (74,7 m² tầng dưới, lửng gợi ý 50,5 m²) thuộc nhóm này, nhìn được cả sông, Downtown, biển và hướng sân bay. Số căn 3PN cả tầng 22 chỉ 5 căn, nên căn góc thường được giữ chỗ sớm.</p>
+<!--hh-img:img/spana-tower/penthouse-spana-tower-huong-dong-nam-hoa-xuan.jpg|Hướng Đông Nam từ Spana Tower: hai tòa S1, S2 hai bên đường dẫn cầu Hòa Xuân, khu Hòa Xuân phía sau (flycam thực tế 16/12/2026)-->
+<p><strong>Căn đầu hồi Đông Nam</strong> là hướng view penthouse Spana Tower kín đáo hơn, nhìn về đường Nguyễn Phước Lan và khu đô thị Hòa Xuân, không phải cảnh sông nhưng tránh được nắng chiều. Mẫu 2PN đầu hồi (75,6 m² tầng dưới, làm lửng thành khoảng 127,9 m²) nhìn Đông Bắc và Đông Nam, hợp gia đình có con nhỏ cần phòng ngủ yên tĩnh.</p>
+
+<h2>Chọn penthouse tòa S1 hay S2?</h2>
+<p>Mỗi tòa có hướng view penthouse Spana Tower riêng, nên câu hỏi chọn tòa thực chất là chọn hướng.</p>
+<ul>
+<li><strong>Tòa S1 (27 căn):</strong> nhiều căn 1PN cùng cỡ khoảng 53 m² chạy dọc hai dãy, căn 2PN ở đầu hồi. Dãy Tây Nam nhìn sông thượng nguồn; dãy còn lại giá mềm hơn. Hợp người muốn chọn đúng view sông và chấp nhận xử lý nắng chiều.</li>
+<li><strong>Tòa S2 (25 căn):</strong> đa dạng hơn, có studio 33,7 m², 1PN+ và căn 2PN, 3PN góc đến khoảng 90 m². Mặt dài nhìn Đông Bắc ra ngã ba sông, Ngũ Hành Sơn. Hợp người ở thật cần nắng sáng, gia đình đông người cần căn lớn.</li>
+</ul>
+<p>Cả hai tòa dùng chung tiện ích tầng 2 (bể bơi, gym, khu trẻ em, co-working) và shophouse khối đế. Chi tiết loại căn từng tòa có trong bài <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>; cách làm tầng lửng xem bài <a href="/can-duplex-spana-tower/">căn duplex Spana Tower</a>.</p>
+
+<h2>View sẽ thay đổi thế nào khi cầu Hòa Xuân mở rộng?</h2>
+<p>Ngày 25/8/2026, Đà Nẵng khởi công cụm nút giao cầu Hòa Xuân: thêm một cầu mới dài 303,5 m, rộng 14 m phía hạ lưu cầu hiện hữu và hầm chui ở các nút Cách Mạng Tháng Tám, Thăng Long, thời gian thi công khoảng 730 ngày, theo <a href="https://viettimes.vn/da-nang-khoi-cong-cum-nut-giao-thong-cau-hoa-xuan-gan-1400-ty-dong-post204959.html" target="_blank" rel="noopener">VietTimes</a>. Với hướng view penthouse Spana Tower về phía cầu, anh chị sẽ thấy công trường trong giai đoạn thi công, sau đó là hai cây cầu song song. Khi so hướng view penthouse Spana Tower, nên tính cả thay đổi này.</p>
+<p>Dòng penthouse tầng đỉnh của Spana, Cora, S-Light được Sun Property mở bán giới hạn từ tháng 8/2026, theo <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm" target="_blank" rel="noopener">Dân trí</a>. Giá tham khảo chỉ từ khoảng 3,72 tỷ (phiếu tính giá 12/2026), chênh theo dãy và hướng view penthouse Spana Tower.</p>
+
+<h2>Cần hỏi gì về hướng view penthouse Spana Tower trước khi đặt chỗ?</h2>
+<ul>
+<li>Mặt chính của căn (phòng khách, ban công) quay hướng nào theo la bàn trên mặt bằng tầng 22.</li>
+<li>Căn nằm mặt ngoài hay mặt trong trục đường giữa hai tòa; có nhìn thẳng sang tòa đối diện không.</li>
+<li>Vị trí mảng kính thông tầng và ban công sau khi làm tầng lửng; phần lửng có che bớt view phòng khách không.</li>
+<li>Chênh lệch giá giữa căn view sông và căn cùng diện tích ở dãy khác.</li>
+</ul>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Với hướng view penthouse Spana Tower, Hiệp thường khuyên chọn hướng trước, diện tích sau, vì diện tích có thể bù bằng tầng lửng còn hướng thì không đổi được. Người ở thật nên ưu tiên mặt Đông Bắc tòa S2 hoặc căn đầu hồi Đông Nam để tránh nắng chiều; người thích view sông rộng và hoàng hôn thì chọn mặt Tây Nam tòa S1, nhưng tính thêm chi phí kính cách nhiệt. Căn góc đầu sông ít và thoáng nhất, nên quyết sớm nếu đã ưng.</p>
+<p>Hướng view penthouse Spana Tower chỉ thật sự rõ khi đặt mặt bằng tầng 22 cạnh ảnh flycam từng hướng. Thông tin chung của dự án xem tại trang <a href="/du-an/spana-tower/">Spana Tower</a>.</p>
+<p>Anh chị cần mặt bằng tầng 22 có ghi hướng từng căn, ảnh flycam từng mặt và căn còn trống trong ngày, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+<p class="src">Nguồn: mặt bằng tầng 22, layout duplex gợi ý và phiếu tính giá 12/2026 của chủ đầu tư; ảnh flycam thực tế 16/12/2026; VietTimes, Dân trí. Thông tin tham khảo, số chính thức theo hợp đồng mua bán.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Hướng view penthouse Spana Tower: 4 mặt tầng 22',
+			'desc'      => 'Hướng view penthouse Spana Tower tầng 22 chân cầu Hòa Xuân, Đà Nẵng: 4 mặt nhìn sông Cẩm Lệ, Ngũ Hành Sơn, nắng gió và nên chọn S1 hay S2.',
+			'points'    => array(
+				'Hướng view penthouse Spana Tower: 52 căn tầng 22, tòa S1 27 căn, tòa S2 25 căn, không có căn nào phía trên',
+				'Mặt Tây Nam tòa S1 nhìn sông Cẩm Lệ thượng nguồn nhưng nắng chiều; mặt Đông Bắc tòa S2 nhìn ngã ba sông, Ngũ Hành Sơn, nắng sáng',
+				'Hướng view penthouse Spana Tower ở căn góc đầu sông nhìn trung tâm và Downtown; căn đầu hồi Đông Nam nhìn khu Hòa Xuân',
+				'Giá tham khảo chỉ từ khoảng 3,72 tỷ (12/2026), chênh theo dãy và hướng',
+			),
+			'faq'       => array(
+				array( 'Hướng view penthouse Spana Tower nào nhìn sông Cẩm Lệ?', 'Mặt Tây Nam tòa S1 nhìn sông Cẩm Lệ phía thượng nguồn; các căn góc đầu sông nhìn sông về phía trung tâm thành phố và Đà Nẵng Downtown.' ),
+				array( 'Hướng view penthouse Spana Tower nào ít nắng?', 'Mặt Đông Bắc tòa S2 và căn đầu hồi Đông Nam đón nắng sáng, chiều mát. Mặt Tây Nam nhận nắng chiều nên cần kính và rèm cách nhiệt.' ),
+				array( 'Nên chọn penthouse tòa S1 hay S2?', 'Tòa S1 nhiều căn 1PN khoảng 53 m², dãy Tây Nam view sông. Tòa S2 đa dạng hơn, có studio đến căn góc khoảng 90 m², mặt dài nhìn Đông Bắc. Chọn theo hướng trước, diện tích sau.' ),
+				array( 'Hướng view có làm giá penthouse Spana Tower chênh nhau không?', 'Có. Theo bảng giá tầng 22 tòa S1 tháng 12/2026, cùng căn 1PN 53,3 m² dãy Tây Nam cao hơn dãy Đông Bắc trên 1 tỷ. Liên hệ Hoàng Hiệp 0904 567 009 để nhận giá từng căn.' ),
+			),
+		),
+		'sources'  => array(
+			'https://viettimes.vn/da-nang-khoi-cong-cum-nut-giao-thong-cau-hoa-xuan-gan-1400-ty-dong-post204959.html',
+			'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm',
+		),
+	);
+
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: hiyori-aqua-tower (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 01/01/2027 11:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'vi-tri-hiyori-aqua-tower',
+		'title'    => 'Vị trí HIYORI Aqua Tower: chân bán đảo Sơn Trà, đi bộ ra biển, cách cầu Rồng khoảng 5,6 km',
+		'excerpt'  => 'HIYORI Aqua Tower nằm ở góc Lê Đức Thọ – Ngô Cao Lãng, Thọ Quang, ngay cửa ngõ lên bán đảo Sơn Trà: đi bộ khoảng 5 phút ra biển, cách cầu Rồng khoảng 5,6 km, sân bay khoảng 8 km (đường chim bay, tham khảo).',
+		'keyword'  => 'vị trí HIYORI Aqua Tower',
+		'keywords_extra' => array( 'HIYORI Aqua Tower Sơn Trà', 'căn hộ chân bán đảo Sơn Trà', 'tiện ích quanh HIYORI Aqua Tower' ),
+		'project'  => 'hiyori-aqua-tower',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 2027-01-01 11:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sơn Trà', 'Vị trí', 'Căn hộ Đà Nẵng', 'Du lịch Đà Nẵng' ),
+		'image'    => 'plugin:img/du-an-bia/hiyori-aqua-tower.jpg',
+		'image_alt' => 'Vị trí HIYORI Aqua Tower ở góc Lê Đức Thọ – Ngô Cao Lãng, chân bán đảo Sơn Trà, Đà Nẵng',
+		'content'  => <<<'HTML'
+<p><strong>Vị trí HIYORI Aqua Tower</strong> là lô 03 khu A2-1, góc đường Lê Đức Thọ – Ngô Cao Lãng, phường Thọ Quang (cũ), quận Sơn Trà, Đà Nẵng – ngay chân bán đảo Sơn Trà, đi bộ khoảng 5 phút ra biển. Đây là dự án căn hộ chuẩn Nhật thứ hai của Sun Frontier tại Sơn Trà, cao 25 tầng, 2 tầng hầm với 202 căn hộ sở hữu lâu dài, cất nóc tháng 9/2026 và dự kiến bàn giao quý 2/2027.</p>
+<p>Nhiều khách hỏi căn hộ ở Thọ Quang có xa trung tâm không, đi chợ, đi học, đi bệnh viện thế nào. Bài này đặt vị trí HIYORI Aqua Tower lên bản đồ: khoảng cách tới các điểm quen thuộc, lợi thế sát bán đảo, và những điều cần biết nếu sống hoặc cho thuê ở đây.</p>
+<!--hh-featured-->
+<h2>Vị trí HIYORI Aqua Tower nằm ở đâu trên bản đồ Đà Nẵng?</h2>
+<p>Khu Mân Thái – Thọ Quang là phần nối bán đảo Sơn Trà với đất liền, nằm ở phía đông bắc thành phố. Vị trí HIYORI Aqua Tower vì thế nằm ở đúng điểm chuyển giữa khu dân cư Sơn Trà và vùng rừng – biển của bán đảo: phía sau là núi, phía trước là vịnh và trục biển.</p>
+<p>Theo bài giới thiệu dự án trên <a href="https://thanhnien.vn/hiyori-aqua-tower-can-ho-phong-cach-nhat-ban-tai-ban-dao-son-tra-185260214160905684.htm" target="_blank" rel="noopener">Báo Thanh Niên</a>, tòa nhà tọa lạc chân bán đảo Sơn Trà, gần 80% căn hộ hướng biển và hướng núi, mỗi tầng chỉ bố trí 8 căn. Dự án kết nối tới trục biển Võ Nguyên Giáp, trung tâm thành phố và các điểm du lịch. Trang dự án ghi thêm hướng nhìn biển Mỹ Khê, cầu Rồng và khu vực bắn pháo hoa quốc tế trên sông Hàn.</p>
+<!--hh-img:img/du-an-bia/hiyori-aqua-tower.jpg|Vị trí HIYORI Aqua Tower: tòa 25 tầng ở góc Lê Đức Thọ – Ngô Cao Lãng, chân bán đảo Sơn Trà-->
+
+<h2>Khoảng cách từ HIYORI Aqua Tower tới các tiện ích quanh</h2>
+<p>Bảng dưới lấy theo bản đồ trên trang <a href="/du-an/hiyori-aqua-tower/">HIYORI Aqua Tower</a>. Khoảng cách tính theo đường chim bay, thời gian theo tài liệu dự án, nên chỉ để tham khảo; đường đi thực tế sẽ dài hơn tùy tuyến.</p>
+<table>
+<tr><th>Điểm đến</th><th>Nhóm</th><th>Khoảng cách / thời gian (tham khảo)</th></tr>
+<tr><td>Bãi biển gần nhất</td><td>Biển</td><td>Khoảng 5 phút đi bộ</td></tr>
+<tr><td>Vincom Ngô Quyền</td><td>Mua sắm</td><td>Khoảng 4,6 km</td></tr>
+<tr><td>Biển Mỹ Khê</td><td>Biển</td><td>Khoảng 5 km</td></tr>
+<tr><td>THPT Phan Châu Trinh</td><td>Giáo dục</td><td>Khoảng 5,2 km</td></tr>
+<tr><td>Bệnh viện C Đà Nẵng</td><td>Y tế</td><td>Khoảng 5,5 km</td></tr>
+<tr><td>Cầu Rồng</td><td>Trung tâm</td><td>Khoảng 5,6 km</td></tr>
+<tr><td>Sân bay quốc tế Đà Nẵng</td><td>Sân bay</td><td>Khoảng 8 km, khoảng 15 phút</td></tr>
+<tr><td>Bán đảo Sơn Trà, chùa Linh Ứng</td><td>Điểm đến</td><td>Khoảng 20 phút</td></tr>
+</table>
+<p>Nhìn bảng, vị trí HIYORI Aqua Tower mạnh nhất ở biển và bán đảo, còn trung tâm hành chính, trường lớn, bệnh viện lớn đều cách khoảng 5 km. Người đi làm hằng ngày ở Hải Châu nên tính quãng qua sông, còn người làm ở Sơn Trà hoặc làm việc từ xa sẽ thấy khoảng cách này nhẹ nhàng.</p>
+
+<h2>Sống sát bán đảo Sơn Trà: được gì mỗi ngày?</h2>
+<p>Lợi thế khác biệt nhất của vị trí HIYORI Aqua Tower là bán đảo Sơn Trà gần như ở sau nhà. Bán đảo là rừng đặc dụng được bảo tồn, có chùa Linh Ứng Bãi Bụt với tượng Quan Âm cao 67 m, đỉnh Bàn Cờ cao khoảng 700 m và đàn voọc chà vá chân nâu. Cư dân có thể đi dạo, đạp xe hay chạy bộ buổi sáng mà không phải băng qua thành phố.</p>
+<p>Theo kinh nghiệm người địa phương trong bài <a href="https://danangstay.com.vn/vi/son-tra-ban-dao-hoang-so-cach-pho-muoi-phut-vi/" target="_blank" rel="noopener">bán đảo Sơn Trà và cách đi</a> của DanangStay, khung đẹp nhất để lên bán đảo là sáng sớm, khoảng 6 – 9 giờ, khi trời mát và voọc hoạt động nhiều. Cung đường Hoàng Sa ven biển phía nam dễ đi nhất, hợp gia đình và người lớn tuổi; mùa mưa bão các tuyến lên núi có thể tạm đóng, nên xem thông báo trước khi đi.</p>
+<p>Ngay dưới chân bán đảo là khu Mân Thái, làng chài cũ với thuyền thúng và dãy quán hải sản – nơi người Đà Nẵng hay kết thúc một vòng Sơn Trà. Với cư dân HIYORI Aqua Tower, đây là chỗ đi bộ hoặc đi xe vài phút để ăn tối, đón khách hay ngắm ghe về lúc bình minh. Hành trình chi tiết lên chùa Linh Ứng, Bàn Cờ xem thêm bài <a href="/sun-saphia-residence-di-son-tra/">lịch trình nửa ngày đi bán đảo Sơn Trà</a>.</p>
+
+<h2>Vị trí HIYORI Aqua Tower và quy hoạch giữ rừng Sơn Trà</h2>
+<p>Bài Thanh Niên nêu quỹ đất trên bán đảo Sơn Trà bị giới hạn bởi các tiêu chí môi trường nghiêm ngặt, mỗi dự án phải đáp ứng yêu cầu khắt khe về chỉ tiêu xây dựng. Năm 2026, Đà Nẵng còn hủy quy hoạch khu biệt thự Sơn Trà 25,6 ha để giữ nguyên rừng (xem bài <a href="/huy-quy-hoach-khu-biet-thu-son-tra/">Đà Nẵng hủy quy hoạch khu biệt thự Sơn Trà</a>).</p>
+<p>Với người mua, điều này có hai mặt. Mặt được: rừng và cảnh quan sau lưng vị trí HIYORI Aqua Tower khó bị thay bằng công trình lớn. Mặt cần biết: nguồn căn hộ mới quanh chân bán đảo ít, chủ yếu đến từ vài dự án như HIYORI Aqua Tower và <a href="/du-an/hiyori-garden-tower/">Hiyori Garden Tower</a> cùng nhà phát triển. Anh chị muốn xem các sản phẩm khác trong quận có thể tham khảo mục <a href="/mua-ban/son-tra/">mua bán nhà đất Sơn Trà</a>.</p>
+
+<h2>Vị trí HIYORI Aqua Tower hợp với ai?</h2>
+<table>
+<tr><th>Nhu cầu</th><th>Mức hợp</th><th>Lý do</th></tr>
+<tr><td>Gia đình thích biển, núi, không khí yên tĩnh</td><td>Rất hợp</td><td>Đi bộ ra biển, sát bán đảo, mỗi tầng chỉ 8 căn</td></tr>
+<tr><td>Người làm việc từ xa, người nước ngoài sống dài hạn</td><td>Hợp</td><td>Cảnh quan, hải sản Mân Thái, cách sân bay khoảng 8 km</td></tr>
+<tr><td>Đi làm hằng ngày ở trung tâm Hải Châu</td><td>Cân nhắc</td><td>Cầu Rồng, bệnh viện, trường lớn cách khoảng 5 – 5,6 km đường chim bay</td></tr>
+<tr><td>Mua để cho thuê</td><td>Cần tính kỹ</td><td>Chưa bàn giao nên chưa có giá thuê thực tế của dự án</td></tr>
+</table>
+<p>Về cho thuê, tòa cùng nhà phát triển là Hiyori Garden Tower đã vận hành nhiều năm và có mặt bằng giá thuê tham khảo; so sánh hai tòa xem tại bài <a href="/hiyori-garden-tower-hiyori-aqua-tower-da-nang/">Hiyori Garden Tower và Hiyori Aqua Tower</a>. Hiyori Garden Tower cách biển Mỹ Khê khoảng 1 km, còn vị trí HIYORI Aqua Tower nghiêng về bán đảo và vùng biển phía bắc, nên tệp khách thuê của hai tòa có thể khác nhau.</p>
+
+<h2>Tiến độ và pháp lý đi kèm vị trí HIYORI Aqua Tower</h2>
+<p>Dự án khởi công ngày 10/9/2024, thi công tới tầng 25 và cất nóc tháng 9/2026, dự kiến bàn giao quý 2/2027 với nội thất liền tường. Thanh Niên cho biết nhà ở hình thành trong tương lai tại HIYORI Aqua Tower đã đủ điều kiện được bán. Người Việt Nam được sở hữu lâu dài, cấp sổ hồng từng căn. Chủ đầu tư là Công ty TNHH Aqua Tower, Sun Frontier Đà Nẵng phát triển dự án, DINCO thi công.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khi đưa khách ra góc Lê Đức Thọ – Ngô Cao Lãng, Hiệp thường đi thêm một vòng Mân Thái và chân đường Hoàng Sa trước khi xem bản vẽ. Vị trí HIYORI Aqua Tower đáng giá nhất ở cảm giác sống: mở cửa là thấy núi Sơn Trà, đi bộ là ra biển. Đổi lại, ai cần đưa con đi học hay đi làm ở Hải Châu mỗi ngày nên chạy thử quãng đường vào giờ cao điểm.</p>
+<p>Trước khi chọn căn, anh chị nên hỏi rõ:</p>
+<ul>
+<li>Căn nằm hướng biển hay hướng núi – gần 80% căn có một trong hai hướng, phần còn lại nhìn về đâu.</li>
+<li>Tầng và hướng nào nhìn được cầu Rồng, sông Hàn hay bán đảo.</li>
+<li>Mốc bàn giao, tiêu chuẩn nội thất liền tường và lịch thanh toán của đợt đang bán.</li>
+</ul>
+<p>Anh chị cần mặt bằng tầng, bảng giá hay hẹn xem thực tế vị trí HIYORI Aqua Tower, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Vị trí HIYORI Aqua Tower: 5 phút đi bộ ra biển Sơn Trà',
+			'desc'      => 'Vị trí HIYORI Aqua Tower ở Thọ Quang, chân bán đảo Sơn Trà, Đà Nẵng: đi bộ ra biển, cách cầu Rồng 5,6 km, sân bay 8 km. Xem khoảng cách và hợp với ai.',
+			'points'    => array(
+				'Vị trí HIYORI Aqua Tower: lô 03 khu A2-1, góc Lê Đức Thọ – Ngô Cao Lãng, Thọ Quang (cũ), Sơn Trà – chân bán đảo Sơn Trà',
+				'Đi bộ khoảng 5 phút ra biển; cách Vincom Ngô Quyền khoảng 4,6 km, cầu Rồng khoảng 5,6 km, sân bay khoảng 8 km (đường chim bay, tham khảo)',
+				'Gần 80% căn hướng biển hoặc núi, mỗi tầng 8 căn; cất nóc 9/2026, dự kiến bàn giao quý 2/2027',
+			),
+			'faq'       => array(
+				array( 'Vị trí HIYORI Aqua Tower ở đâu?', 'Dự án nằm tại lô 03 khu A2-1, góc đường Lê Đức Thọ – Ngô Cao Lãng, phường Thọ Quang (cũ), quận Sơn Trà, Đà Nẵng, ngay chân bán đảo Sơn Trà.' ),
+				array( 'Từ HIYORI Aqua Tower ra biển bao xa?', 'Theo tài liệu dự án, đi bộ khoảng 5 phút ra bãi biển gần nhất; biển Mỹ Khê cách khoảng 5 km đường chim bay (tham khảo).' ),
+				array( 'Vị trí HIYORI Aqua Tower có xa trung tâm không?', 'Cầu Rồng cách khoảng 5,6 km, Vincom Ngô Quyền khoảng 4,6 km, Bệnh viện C khoảng 5,5 km và sân bay khoảng 8 km theo đường chim bay; đường thực tế dài hơn tùy tuyến.' ),
+			),
+		),
+		'sources'  => array(
+			'https://thanhnien.vn/hiyori-aqua-tower-can-ho-phong-cach-nhat-ban-tai-ban-dao-son-tra-185260214160905684.htm',
+			'https://cafef.vn/hoan-thanh-cat-noc-chung-cu-thap-dai-duong-aqua-tower-188260930152446816.chn',
+			'https://hiephoangmt.com/du-an/hiyori-aqua-tower/',
+		),
+	);
+
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: dat-nen-con-dau-hoa-xuan (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 01/01/2027 17:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'tien-ich-quanh-dat-nen-con-dau',
+		'title'    => 'Tiện ích quanh đất nền Cồn Dầu Hòa Xuân: trường tiểu học ngay trong khu, THPT, Aeon Mall và cụm nút giao cầu Hòa Xuân',
+		'excerpt'  => 'Đất nền Cồn Dầu (Hòa Xuân, Cẩm Lệ) có gì xung quanh: trường tiểu học công lập 13.655 m² ngay trong khu, THPT 50 lớp, Aeon Mall Hòa Xuân gần 127.000 m² sàn, cụm nút giao cầu Hòa Xuân hơn 1.378 tỷ. Tiện ích nào đã có, tiện ích nào còn chờ.',
+		'keyword'  => 'tiện ích quanh đất nền Cồn Dầu',
+		'keywords_extra' => array( 'đất nền Cồn Dầu Hòa Xuân', 'trường học gần đất nền Cồn Dầu', 'đất nền gần Aeon Mall Hòa Xuân', 'hạ tầng Hòa Xuân Cẩm Lệ' ),
+		'project'  => 'dat-nen-con-dau-hoa-xuan',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 01/01/2027 17:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Hòa Xuân', 'Hạ tầng Đà Nẵng', 'Tiện ích', 'Trường học' ),
+		'image'    => 'plugin:img/mat-bang-3d/ban-do-lo-neo-city-con-dau.jpg',
+		'image_alt' => 'Tiện ích quanh đất nền Cồn Dầu: sơ đồ các khối lô trên ảnh vệ tinh khu Hòa Xuân ven sông Cẩm Lệ',
+		'content'  => <<<'HTML'
+<p><strong>Tiện ích quanh đất nền Cồn Dầu</strong> là câu hỏi đầu tiên của nhiều gia đình khi xem lô ở phân khu này: con học ở đâu, đi chợ, siêu thị ở đâu, ra trung tâm mất bao lâu. Đất nền Cồn Dầu thuộc Khu đô thị sinh thái Hòa Xuân (Sun NeO City) của Sun Group, ở khu Cồn Dầu, phường Hòa Xuân (cũ), Cẩm Lệ, Đà Nẵng, quy mô khoảng 600 lô, diện tích từ 100 m²/lô.</p>
+<p>Bài này gom các tiện ích quanh đất nền Cồn Dầu đã có thông tin chính thức, chia rõ cái nào đang dùng được, cái nào mới ở bước chủ trương, để anh chị không trả giá cho một tiện ích còn trên giấy.</p>
+<!--hh-featured-->
+<h2>Tiện ích quanh đất nền Cồn Dầu: tóm tắt nhanh</h2>
+<table>
+<tr><th>Tiện ích</th><th>Vị trí so với khu Cồn Dầu</th><th>Tình trạng (12/2026)</th></tr>
+<tr><td>Trường Tiểu học Hòa Xuân (công lập)</td><td>Ngay trong lõi khu, giáp Lê Sỹ – Cồn Dầu 18 – Đỗ Quỳ</td><td>Có chủ trương đầu tư (9/2026, theo thông tin đang chia sẻ)</td></tr>
+<tr><td>Trường mầm non</td><td>Khu đất phía sau trường tiểu học</td><td>Dự kiến, chưa có quyết định đầu tư</td></tr>
+<tr><td>Trường THPT Hòa Xuân</td><td>Cùng phường Hòa Xuân</td><td>Có quyết định chủ trương đầu tư 14/12/2026</td></tr>
+<tr><td>Aeon Mall Hòa Xuân</td><td>Cùng phường Hòa Xuân</td><td>Đã dựng cổng công trường, đang san nền</td></tr>
+<tr><td>Cụm nút giao cầu Hòa Xuân</td><td>Đầu cầu phía trung tâm, cửa ngõ của khu</td><td>Khởi công 25/8/2026, thi công dự kiến 730 ngày</td></tr>
+<tr><td>Công viên, sông Cẩm Lệ</td><td>Công viên ngay cạnh trường; sông cách vài phút</td><td>Đang sử dụng</td></tr>
+</table>
+<p>Thông tin chung về phân khu, mặt bằng và giá tham khảo xem tại trang <a href="/du-an/dat-nen-con-dau-hoa-xuan/">đất nền Cồn Dầu Hòa Xuân</a>. Phần dưới đi qua từng nhóm tiện ích quanh đất nền Cồn Dầu theo thứ tự gia đình hay hỏi.</p>
+
+<h2>Trường học: tiểu học ngay trong khu, THPT cùng phường</h2>
+<p>Điểm đáng chú ý nhất trong các tiện ích quanh đất nền Cồn Dầu là trường tiểu học công lập nằm ngay trong lõi khu dân cư. Khu đất trường rộng 13.655 m², ba mặt giáp các đường Lê Sỹ, Cồn Dầu 18 và Đỗ Quỳ; xung quanh là các đường Cồn Dầu 12, 16, 17, 19 và Lê Quang Chi. Phương án kiến trúc đang được giới thiệu có khối lớp học, bể bơi trong nhà thi đấu và sân chào cờ trung tâm. Chi tiết xem bài <a href="/truong-tieu-hoc-cong-lap-hoa-xuan/">trường tiểu học công lập Hòa Xuân</a>.</p>
+<!--hh-img:img/tin-tuc/truong-tieu-hoc-hoa-xuan-vi-tri-ban-do.jpg|Tiện ích quanh đất nền Cồn Dầu: vị trí Trường Tiểu học Hòa Xuân và khu đất dự kiến trường mầm non (nền bản đồ OpenStreetMap)-->
+<p>Khu đất phía sau trường tiểu học dự kiến làm trường mầm non (theo thông tin đang chia sẻ, chưa có quyết định đầu tư). Trường học ở đây nằm trong đề án trường lớp công lập giai đoạn 2026 – 2030 với tổng kinh phí gần 28.500 tỷ đồng mà HĐND thành phố đã thông qua, theo <a href="https://vov.vn/xa-hoi/da-nang-dau-tu-gan-28500-ty-dong-xay-dung-nang-cap-truong-hoc-thiet-bi-day-hoc-post1320232.vov" target="_blank" rel="noopener">VOV</a>.</p>
+<p>Ở bậc THPT, tiện ích quanh đất nền Cồn Dầu có thêm một trường mới: ngày 14/12/2026, UBND TP Đà Nẵng ban hành quyết định chủ trương đầu tư một trường THPT tại phường Hòa Xuân, quy mô 50 lớp, khoảng 2.250 học sinh, khu đất 34.000 m², tổng mức đầu tư khoảng 190,74 tỷ đồng. Quyết định chưa nêu mốc khởi công. Xem thêm bài <a href="/truong-thpt-hoa-xuan/">trường THPT Hòa Xuân</a>.</p>
+
+<h2>Mua sắm: Aeon Mall Hòa Xuân đang san nền</h2>
+<p>Tiện ích thương mại lớn nhất trong danh sách tiện ích quanh đất nền Cồn Dầu là Aeon Mall Hòa Xuân, cùng phường. Theo thiết kế giới thiệu, công trình có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m² trên khu đất khoảng 101.800 m², vốn hơn 4.300 tỷ đồng. Theo <a href="https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html" target="_blank" rel="noopener">CafeLand</a>, thành phố yêu cầu chủ đầu tư hoàn tất thủ tục để khởi công trong tháng 11/2026.</p>
+<p>Đến giữa tháng 12/2026, khu đất đã rào, dựng cổng công trường và đang san nền, chưa có thông tin chính thức về lễ khởi công. Từ khởi công đến khai trương một trung tâm cỡ này thường mất vài năm, nên hiện tại, nhóm tiện ích quanh đất nền Cồn Dầu về mua sắm vẫn là chợ, siêu thị ở các khu dân cư hiện hữu quanh Hòa Xuân. Thông số đầy đủ xem bài <a href="/aeon-mall-hoa-xuan/">Aeon Mall Hòa Xuân</a>.</p>
+
+<h2>Đi lại: cầu Hòa Xuân, cụm nút giao mới và các trục lớn</h2>
+<p>Khu đô thị sinh thái Hòa Xuân kết nối trung tâm qua cầu Hòa Xuân, cầu Nguyễn Tri Phương và trục đường 29/3, Võ Chí Công. Kết nối là nhóm tiện ích quanh đất nền Cồn Dầu ảnh hưởng nhiều nhất tới việc đi làm hằng ngày. Trang dự án ghi thời gian di chuyển tham khảo từ khu Cồn Dầu như sau:</p>
+<table>
+<tr><th>Điểm đến</th><th>Thời gian tham khảo</th></tr>
+<tr><td>Sân bay quốc tế Đà Nẵng</td><td>Khoảng 10 phút</td></tr>
+<tr><td>Trung tâm thành phố</td><td>Khoảng 15 phút</td></tr>
+<tr><td>Biển Mỹ Khê</td><td>Khoảng 20 phút</td></tr>
+<tr><td>Phố cổ Hội An</td><td>Khoảng 40 phút</td></tr>
+</table>
+<p>Hạ tầng giao thông đáng theo dõi nhất là cụm nút giao cầu Hòa Xuân: tổng vốn hơn 1.378 tỷ đồng, khởi công ngày 25/8/2026, thi công dự kiến 730 ngày, bổ sung cầu mới phía hạ lưu và 2 hầm chui. Từ 31/10/2026, giao thông quanh chân cầu được phân luồng, xe tải trên 2,5 tấn bị cấm trong khu vực hạn chế, theo <a href="https://tuoitre.vn/da-nang-phan-luong-giao-thong-khu-vuc-cau-hoa-xuan-tu-31-10-nhung-tuyen-nao-bi-cam-100261028105103169.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>. Tác động dài hạn xem bài <a href="/cum-nut-giao-cau-hoa-xuan-bat-dong-san-nam-da-nang/">cụm nút giao cầu Hòa Xuân</a>.</p>
+<p>Trong thời gian thi công, người ở Cồn Dầu đi qua cầu giờ cao điểm nên tính thêm thời gian. Khi nút giao xong, đây là tiện ích quanh đất nền Cồn Dầu có tác động rõ nhất tới việc đi lại hằng ngày.</p>
+
+<h2>Công viên, sông Cẩm Lệ và khu thể thao</h2>
+<p>Phía Bắc khu trường tiểu học là công viên cây xanh có lối dạo vòng tròn, nằm giữa các khối lô. Từ khu trường ra đường Hoàng Thế Thiện và sông Cẩm Lệ chỉ vài phút. Cùng khu vực, thành phố đã phê duyệt chủ trương đầu tư hạ tầng Khu liên hợp thể dục thể thao Hòa Xuân, tổng mức hơn 233,7 tỷ đồng, thực hiện giai đoạn 2025 – 2029.</p>
+<p>Công viên và mặt sông là nhóm tiện ích quanh đất nền Cồn Dầu đã dùng được ngay. Lô nhìn ra công viên thường được khách hỏi nhiều, nhưng anh chị nên đứng tại lô vào buổi chiều để xem hướng nắng và mức ồn thực tế.</p>
+<!--hh-img:img/mat-bang-3d/ban-do-lo-neo-city-con-dau.jpg|Tiện ích quanh đất nền Cồn Dầu: các khối lô bao quanh công viên trung tâm, sát sông Cẩm Lệ (sơ đồ trên ảnh vệ tinh, tham khảo)-->
+
+<h2>So với các khu đất nền lân cận ở Hòa Xuân</h2>
+<p>Cùng khu đô thị sinh thái Hòa Xuân, đất nền Cồn Dầu có giá tham khảo khoảng 42 – 55 triệu/m² tùy vị trí, trong khi đất biệt thự <a href="/du-an/euro-village-2/">Euro Village 2</a> ven sông ở khoảng 80 – 105 triệu/m² (tham khảo cuối 2026). Hai khu dùng chung phần lớn tiện ích quanh đất nền Cồn Dầu như trường học, Aeon Mall và cầu Hòa Xuân, nhưng khác nhau ở quy mô lô và cảnh quan.</p>
+<p>Nếu ưu tiên con đi học gần với mức vốn vừa phải, tiện ích quanh đất nền Cồn Dầu là điểm cộng đáng xem. Bảng giá theo từng khu ở Hòa Xuân có tại bài <a href="/dat-nen-hoa-xuan-2026-gia-theo-khu/">đất nền Hòa Xuân 2026 giá theo khu</a>.</p>
+
+<h2>Kiểm tra gì về tiện ích trước khi chọn lô?</h2>
+<p>Tiện ích quanh đất nền Cồn Dầu chỉ có giá trị khi khớp với lô anh chị chọn. Một số việc nên làm trước khi đặt cọc:</p>
+<ul>
+<li>Đo khoảng cách thật từ lô tới cổng trường (cổng chính dự kiến ở phía đường Lê Sỹ), không dựa vào lời rao "sát trường".</li>
+<li>Lô sát cổng trường thuận kinh doanh dịch vụ nhưng có thể ồn và kẹt xe giờ đưa đón.</li>
+<li>Xem quy hoạch chi tiết quanh lô: đất trường, đất công viên hay đất ở; cách tra cứu xem bài <a href="/kiem-tra-phap-ly-quy-hoach-nha-dat-da-nang/">kiểm tra pháp lý, quy hoạch nhà đất Đà Nẵng</a>.</li>
+<li>Với trường học – tiện ích quanh đất nền Cồn Dầu được hỏi nhiều nhất – hỏi tuyến tuyển sinh tại Phòng Giáo dục hoặc UBND phường khi trường đi vào hoạt động.</li>
+<li>Khi đã chọn lô và chuẩn bị xây, tham khảo bài <a href="/thu-tuc-nhan-moc-xay-dung-dat-nen-hoa-xuan/">thủ tục nhận mốc xây dựng đất nền Hòa Xuân</a>.</li>
+</ul>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khi khách nhờ Hiệp so lô ở Cồn Dầu, Hiệp mở bản đồ trường tiểu học 13.655 m² ra trước: cùng diện tích 100 m², lô cách cổng trường một khối nhà và lô ở rìa khu cho cảm giác ở rất khác với gia đình có con nhỏ. Trong các tiện ích quanh đất nền Cồn Dầu, công viên và sông Cẩm Lệ đã có thật; trường học, Aeon Mall và nút giao còn đang chạy thủ tục hoặc thi công.</p>
+<p>Vì vậy, người mua để ở nên chọn lô theo nhu cầu hiện tại, xem tiện ích quanh đất nền Cồn Dầu đang dùng được là chính, xem các công trình đang chờ là phần cộng thêm về sau. Người mua dài hạn nên theo dõi mốc khởi công Aeon Mall và tiến độ cụm nút giao cầu Hòa Xuân trong năm 2027.</p>
+<p>Anh chị cần sơ đồ lô, so khoảng cách một lô cụ thể tới trường, công viên hoặc lịch đi xem đất nền Cồn Dầu, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Tiện ích quanh đất nền Cồn Dầu: 2 trường, Aeon Mall',
+			'desc'      => 'Tiện ích quanh đất nền Cồn Dầu, Hòa Xuân, Đà Nẵng: trường tiểu học ngay trong khu, THPT 50 lớp, Aeon Mall, nút giao cầu Hòa Xuân. Cái nào đã có?',
+			'points'    => array(
+				'Tiện ích quanh đất nền Cồn Dầu: trường tiểu học công lập 13.655 m² ngay trong lõi khu, giáp Lê Sỹ – Cồn Dầu 18 – Đỗ Quỳ',
+				'Trường THPT Hòa Xuân 50 lớp, 2.250 học sinh có chủ trương đầu tư 14/12/2026; Aeon Mall Hòa Xuân gần 127.000 m² sàn đang san nền',
+				'Cụm nút giao cầu Hòa Xuân hơn 1.378 tỷ khởi công 25/8/2026, thi công dự kiến 730 ngày',
+			),
+			'faq'       => array(
+				array( 'Tiện ích quanh đất nền Cồn Dầu gồm những gì?', 'Trường tiểu học công lập ngay trong khu (dự kiến thêm trường mầm non), trường THPT Hòa Xuân, Aeon Mall Hòa Xuân, công viên cây xanh, sông Cẩm Lệ và cụm nút giao cầu Hòa Xuân đang thi công.' ),
+				array( 'Gần đất nền Cồn Dầu có trường học không?', 'Có. Trường Tiểu học Hòa Xuân công lập trên khu đất 13.655 m² giáp đường Lê Sỹ, Cồn Dầu 18, Đỗ Quỳ, nằm ngay trong lõi khu dân cư Cồn Dầu; trường THPT Hòa Xuân 50 lớp cùng phường đã có chủ trương đầu tư.' ),
+				array( 'Từ đất nền Cồn Dầu ra sân bay, trung tâm mất bao lâu?', 'Theo trang dự án, từ khu Cồn Dầu đi khoảng 10 phút ra sân bay, 15 phút vào trung tâm, 20 phút ra biển Mỹ Khê và 40 phút tới Hội An (tham khảo). Đây là nhóm tiện ích quanh đất nền Cồn Dầu về kết nối.' ),
+				array( 'Aeon Mall Hòa Xuân khi nào hoạt động?', 'Aeon Mall Hòa Xuân là tiện ích quanh đất nền Cồn Dầu còn chờ: chưa có mốc khai trương. Đến giữa tháng 12/2026, khu đất đã dựng cổng công trường và đang san nền, chưa có thông tin chính thức về lễ khởi công.' ),
+			),
+		),
+		'sources'  => array(
+			'https://vov.vn/xa-hoi/da-nang-dau-tu-gan-28500-ty-dong-xay-dung-nang-cap-truong-hoc-thiet-bi-day-hoc-post1320232.vov',
+			'https://cafeland.vn/tin-tuc/he-lo-moc-khoi-cong-aeon-mall-hon-4300-ty-tai-da-nang-155717.html',
+			'https://tuoitre.vn/da-nang-phan-luong-giao-thong-khu-vuc-cau-hoa-xuan-tu-31-10-nhung-tuyen-nao-bi-cam-100261028105103169.htm',
+			'https://tuoitre.vn/thieu-truong-lop-da-nang-tinh-xay-them-truong-cai-tao-tru-so-doi-du-20260514230604856.htm',
+		),
+	);
+
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: the-meridian-da-nang (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 02/01/2027 11:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'tien-ich-quanh-the-meridian-da-nang',
+		'title'    => 'Tiện ích quanh The Meridian Đà Nẵng: sông Hàn, Asia Park, Lotte Mart và 8 điểm đến gần dự án',
+		'excerpt'  => 'The Meridian Đà Nẵng trên đường Quy Mỹ (Hải Châu), cạnh cầu Tiên Sơn bên sông Hàn. Tổng hợp tiện ích quanh dự án: Asia Park, Lotte Mart, Helio Center, cầu Rồng, sân bay, biển Mỹ Khê, trường đại học và tiện ích nội khu.',
+		'keyword'  => 'tiện ích quanh The Meridian',
+		'keywords_extra' => array( 'tiện ích The Meridian Đà Nẵng', 'vị trí The Meridian Đà Nẵng', 'căn hộ gần Asia Park Đà Nẵng' ),
+		'project'  => 'the-meridian-da-nang',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 02/01/2027 11:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Sông Hàn', 'Hải Châu', 'Tiện ích', 'Vị trí' ),
+		'image'    => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt' => 'Tiện ích quanh The Meridian gắn với sông Hàn: toàn cảnh hai bờ Hải Châu – Sơn Trà (ảnh tư liệu)',
+		'content'  => <<<'HTML'
+<p><strong>Tiện ích quanh The Meridian</strong> xoay quanh một trục chính là sông Hàn: dự án nằm trên đường Quy Mỹ, khu Hòa Cường Nam (Hải Châu), thuộc khu đô thị Elysia Complex City, ngay bờ Tây sông Hàn. Chủ đầu tư là Công ty CP Đầu tư Landcom; dự án gồm 2 tháp 25 tầng với 518 căn hộ sở hữu lâu dài, bàn giao dự kiến năm 2027.</p>
+<p>Với người mua để ở hay cho thuê, điều cần biết trước khi xem căn là quanh dự án có gì, đi bao lâu thì tới. Bài này gom các điểm đến mà nguồn báo và trang dự án đã nêu, chia theo nhu cầu sinh hoạt hằng ngày.</p>
+<!--hh-featured-->
+<h2>Tiện ích quanh The Meridian: vị trí bên sông Hàn</h2>
+<p>Báo <a href="https://thanhnien.vn/the-meridian-ra-mat-tai-da-nang-sieu-du-thuyen-kien-truc-chinh-thuc-ha-thuy-song-han-185260112084502674.htm" target="_blank" rel="noopener">Thanh Niên</a> mô tả The Meridian nằm ven sông Hàn, ở "tâm điểm cầu Tiên Sơn". Theo <a href="https://cafeland.vn/du-an/the-meridian-da-nang-phan-khu-can-ho-thuoc-elysia-complex-5345.html" target="_blank" rel="noopener">CafeLand</a>, cư dân chỉ mất vài phút để tới cầu Rồng, sân bay quốc tế Đà Nẵng, biển Mỹ Khê, công viên Châu Á (Asia Park), Helio Center, Vincom Plaza, Đại học Kinh tế và Đại học Duy Tân.</p>
+<p>Nói gọn, tiện ích quanh The Meridian chia làm ba nhóm: vui chơi – mua sắm ở cụm đường 2/9, kết nối qua các cầu sông Hàn, và trường học, bệnh viện của khu Hải Châu. Thông tin tổng quan dự án xem tại trang <a href="/du-an/the-meridian-da-nang/">The Meridian Đà Nẵng</a>.</p>
+<!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Tiện ích quanh The Meridian gắn với sông Hàn: toàn cảnh hai bờ Hải Châu – Sơn Trà nhìn từ trên cao (ảnh tư liệu)-->
+
+<h2>8 điểm đến gần dự án</h2>
+<p>Bảng dưới tóm tắt tiện ích quanh The Meridian theo các nguồn công khai. Thời gian đi lại là mức ước lượng của nguồn, thực tế tùy giờ và phương tiện.</p>
+<table>
+<tr><th>Điểm đến</th><th>Nhóm</th><th>Thời gian (theo nguồn)</th></tr>
+<tr><td>Sông Hàn, khu bắn pháo hoa DIFF</td><td>Cảnh quan, sự kiện</td><td>Ngay trước dự án</td></tr>
+<tr><td>Cầu Tiên Sơn, đường 2/9</td><td>Kết nối</td><td>Vài phút</td></tr>
+<tr><td>Asia Park (công viên Châu Á)</td><td>Vui chơi</td><td>Vài phút</td></tr>
+<tr><td>Lotte Mart</td><td>Mua sắm</td><td>Vài phút</td></tr>
+<tr><td>Helio Center, Vincom Plaza</td><td>Mua sắm, giải trí</td><td>Vài phút</td></tr>
+<tr><td>Đại học Kinh tế, Đại học Duy Tân</td><td>Giáo dục</td><td>Vài phút</td></tr>
+<tr><td>Cầu Rồng, trung tâm Hải Châu, sân bay</td><td>Hành chính, đi lại</td><td>Khoảng 10 phút</td></tr>
+<tr><td>Biển Mỹ Khê</td><td>Biển</td><td>Vài phút (CafeLand)</td></tr>
+</table>
+
+<h3>1. Sông Hàn và khu bắn pháo hoa</h3>
+<p>Điểm khác biệt nhất trong tiện ích quanh The Meridian là hướng nhìn: theo trang dự án, ban công hướng về khu vực bắn pháo hoa quốc tế Đà Nẵng (DIFF). Hai bờ sông Hàn còn là nơi thành phố tổ chức nhiều hoạt động quanh năm. Trang DanangStay có bài tổng hợp <a href="https://danangstay.com.vn/vi/song-han-su-kien-2027/" target="_blank" rel="noopener">lịch sự kiện bên sông Hàn 2027</a>: ngoài các đêm DIFF dự kiến vào tháng 6 – 7, còn có các chương trình nghệ thuật đường phố định kỳ, chiếu phim ngoài trời và hoạt động đón Tết.</p>
+
+<h3>2. Cầu Tiên Sơn và đường 2/9</h3>
+<p>Cầu Tiên Sơn nối Hải Châu với bờ Đông, là lối sang khu Ngũ Hành Sơn và hướng ra biển. Đường 2/9 chạy dọc bờ Tây sông Hàn, nối các tiện ích quanh The Meridian và đưa cư dân về trung tâm thành phố mà không phải đi vào các tuyến phố nhỏ.</p>
+
+<h3>3. Asia Park</h3>
+<p>Asia Park nằm trong nhóm tiện ích quanh The Meridian mà CafeLand và trang dự án cùng nhắc tới. Đây là khu vui chơi hợp gia đình có trẻ nhỏ vào cuối tuần.</p>
+
+<h3>4. Lotte Mart và các trung tâm mua sắm</h3>
+<p>Lotte Mart là siêu thị lớn trong tiện ích quanh The Meridian theo trang dự án. Helio Center và Vincom Plaza bổ sung lựa chọn ăn uống, giải trí. Nhờ vậy, nhu cầu đi chợ, mua sắm hằng tuần giải quyết được trong bán kính ngắn.</p>
+
+<h3>5. Trường học và bệnh viện</h3>
+<p>CafeLand nêu Đại học Kinh tế và Đại học Duy Tân trong danh sách điểm gần dự án. Trường phổ thông, bệnh viện của khu Hải Châu cũng nằm trong vùng kết nối; anh chị có con nhỏ nên hỏi trước trường đúng tuyến theo địa chỉ thường trú.</p>
+
+<h3>6 – 8. Cầu Rồng, sân bay và biển Mỹ Khê</h3>
+<p>Theo trang dự án, từ The Meridian đi cầu Rồng, trung tâm Hải Châu và sân bay quốc tế Đà Nẵng mất khoảng 10 phút. Biển Mỹ Khê ở bờ Đông, CafeLand ghi là vài phút đi qua các cầu sông Hàn. Đây là lợi thế của vị trí trung tâm: không sát biển nhưng ra biển và ra sân bay đều nhanh.</p>
+
+<h2>Tiện ích nội khu bổ sung cho tiện ích quanh The Meridian</h2>
+<p>Bên trong dự án, trang dự án ghi hơn 30 tiện ích nội khu, gồm hồ bơi vô cực nhìn sông Hàn, phòng gym, spa, khu vui chơi trẻ em và shophouse khối đế. Thanh Niên cho biết khu vực được quy hoạch thành hệ sinh thái mở với công viên, quảng trường, khu thể thao và dải cây xanh ven sông.</p>
+<p>Kết hợp lại, tiện ích quanh The Meridian lo phần mua sắm, vui chơi, trường học; nội khu lo phần tập luyện, thư giãn hằng ngày. Thời điểm hoàn thiện từng hạng mục nội khu anh chị nên hỏi lại khi dự án gần bàn giao.</p>
+
+<h2>Tiện ích quanh The Meridian hợp với ai?</h2>
+<ul>
+<li><strong>Gia đình trẻ:</strong> gần Asia Park, siêu thị, trường học; nội khu có khu vui chơi trẻ em.</li>
+<li><strong>Người làm việc ở trung tâm:</strong> về cầu Rồng, khu hành chính khoảng 10 phút.</li>
+<li><strong>Người mua cho thuê:</strong> view sông và pháo hoa, gần sân bay, hợp khách công tác và khách du lịch theo mùa lễ hội.</li>
+</ul>
+<p>Cùng khu Hòa Cường có <a href="/du-an/vista-residence-da-nang/">Vista Residence</a>, nên anh chị có thể so tiện ích hai dự án trên cùng một tuyến. Xem thêm bức tranh chung trong bài <a href="/bat-dong-san-hai-chau-2026/">bất động sản Hải Châu 2026</a> và <a href="/so-sanh-can-ho-ven-song-han/">so sánh căn hộ ven sông Hàn</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khi dẫn khách đi xem khu Quy Mỹ, Hiệp hay đề nghị đi thử một vòng: từ dự án qua cầu Tiên Sơn, ghé Lotte Mart rồi về đường 2/9, để tự cảm nhận tiện ích quanh The Meridian thay vì chỉ đọc chữ "vài phút". Căn studio, 1PN hợp người cần chỗ ở gần trung tâm; căn 2PN, 3PN hợp gia đình muốn ở cạnh khu vui chơi và trường học.</p>
+<p>Điều Hiệp lưu ý là dự án vẫn đang thi công, bàn giao dự kiến năm 2027, nên các đánh giá về tiện ích quanh The Meridian là theo hiện trạng khu vực. Ưu điểm và rủi ro khi xuống tiền anh chị đọc thêm ở bài <a href="/the-meridian-da-nang-co-nen-mua/">có nên mua The Meridian Đà Nẵng</a>.</p>
+<p>Anh chị cần mặt bằng, chính sách bán hàng hoặc lịch xem căn hộ mẫu, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Tiện ích quanh The Meridian: 8 điểm đến gần dự án',
+			'desc'      => 'Tiện ích quanh The Meridian ở Quy Mỹ, Hải Châu, Đà Nẵng: sông Hàn, Asia Park, Lotte Mart, cầu Rồng, sân bay đi bao lâu, hợp với ai. Xem ngay.',
+			'points'    => array(
+				'Tiện ích quanh The Meridian: dự án ở đường Quy Mỹ, Hải Châu, cạnh cầu Tiên Sơn bên sông Hàn, ban công hướng khu bắn pháo hoa DIFF',
+				'Vài phút tới Asia Park, Lotte Mart, Helio Center, Vincom Plaza, Đại học Kinh tế, Đại học Duy Tân; khoảng 10 phút tới cầu Rồng và sân bay',
+				'Nội khu hơn 30 tiện ích: hồ bơi vô cực view sông, gym, spa, khu vui chơi trẻ em, shophouse khối đế; bàn giao dự kiến 2027',
+			),
+			'faq'       => array(
+				array( 'Tiện ích quanh The Meridian gồm những gì?', 'Sông Hàn và khu bắn pháo hoa DIFF, cầu Tiên Sơn, Asia Park, Lotte Mart, Helio Center, Vincom Plaza, Đại học Kinh tế, Đại học Duy Tân, cầu Rồng, sân bay và biển Mỹ Khê.' ),
+				array( 'Từ The Meridian ra sân bay Đà Nẵng mất bao lâu?', 'Theo trang dự án khoảng 10 phút; thời gian thực tế tùy giờ cao điểm và phương tiện.' ),
+				array( 'The Meridian có tiện ích nội khu gì?', 'Hơn 30 tiện ích nội khu, gồm hồ bơi vô cực view sông Hàn, phòng gym, spa, khu vui chơi trẻ em và shophouse khối đế.' ),
+			),
+		),
+		'sources'  => array(
+			'https://thanhnien.vn/the-meridian-ra-mat-tai-da-nang-sieu-du-thuyen-kien-truc-chinh-thuc-ha-thuy-song-han-185260112084502674.htm',
+			'https://cafeland.vn/du-an/the-meridian-da-nang-phan-khu-can-ho-thuoc-elysia-complex-5345.html',
+		),
+	);
+
+	/* ---------------- 30/12 – loạt bài dự án đang mở bán: penthouse-cora-tower (NHÁP chờ anh Hiệp "đăng", giờ dự kiến 02/01/2027 17:30) ---------------- */
+	$posts[] = array(
+		'slug'     => 'penthouse-cora-tower-a1-hay-a2',
+		'title'    => 'Penthouse Cora Tower A1 hay A2: so 24 căn mỗi tòa, số phòng sau tầng lửng và chính sách 01/2027',
+		'excerpt'  => 'Penthouse Cora Tower A1 hay A2: mỗi tòa 24 căn tầng 25 nhưng cơ cấu khác nhau. A1 có 3 căn 1PN+1, A2 có 18 căn 1PN; theo bản vẽ tầng lửng gợi ý, A2 có 7 căn lên 3PN, A1 có 3 căn lên 3PN+1. Kèm chính sách 01/2027.',
+		'keyword'  => 'penthouse Cora Tower A1 hay A2',
+		'keywords_extra' => array( 'penthouse tòa A1 Cora Tower', 'penthouse tòa A2 Cora Tower', 'tầng lửng penthouse Cora Tower' ),
+		'project'  => 'penthouse-cora-tower',
+		'schedule' => '2099-01-01 00:00', // NHÁP chờ anh Hiệp "đăng" – giờ dự kiến 02/01/2027 17:30.
+		'category' => 'Tin dự án',
+		'tags'     => array( 'Cora Tower', 'Penthouse', 'Sun NeO City', 'Kinh nghiệm mua nhà' ),
+		'image'    => 'plugin:img/sun-neo-city/sun-neo-city-cora-tower-ban-ngay.jpg',
+		'image_alt' => 'Penthouse Cora Tower A1 hay A2: hai tòa Cora Tower tại giao lộ Nguyễn Phước Lan – 29/3, Sun NeO City (phối cảnh chủ đầu tư)',
+		'content'  => <<<'HTML'
+<p>Chọn <strong>penthouse Cora Tower A1 hay A2</strong> là câu hỏi đầu tiên khi anh chị xem 48 căn tầng 25 của Cora Tower, dự án căn hộ Sun Group tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân, Đà Nẵng). Mỗi tòa có đúng 24 căn penthouse, nhưng cơ cấu loại căn và số phòng ngủ khi làm tầng lửng theo bản vẽ gợi ý của chủ đầu tư lại khác nhau.</p>
+<p>Bài này đặt hai tòa cạnh nhau theo bộ mặt bằng tầng 25 và tầng lửng gợi ý của chủ đầu tư, để anh chị biết tòa nào hợp nhu cầu trước khi hỏi giá từng căn. Thông tin chung của dòng sản phẩm xem tại trang <a href="/du-an/penthouse-cora-tower/">Penthouse Cora Tower</a>.</p>
+<!--hh-featured-->
+<h2>Penthouse Cora Tower A1 hay A2: hai tòa giống và khác ở đâu?</h2>
+<p>Hai tòa A1, A2 của <a href="/du-an/cora-tower/">Cora Tower</a> nằm hai bên đường 29/3, cùng cao 25 tầng, cùng dùng chung tiện ích hồ bơi, gym, khu vui chơi trẻ em và cảnh quan nội khu Sun NeO City. Tầng 25 của mỗi tòa có 24 căn, hành lang giữa, căn hộ xếp hai bên. Chủ nhà hai tòa nhận cùng chính sách bán hàng và cùng mốc bàn giao dự kiến 30/07/2027.</p>
+<p>Điểm khác khi so penthouse Cora Tower A1 hay A2 nằm ở cơ cấu căn trên tầng chính (theo mặt bằng tầng 25 của chủ đầu tư, diện tích thông thủy):</p>
+<table>
+<tr><th>Loại căn tầng chính</th><th>Tòa A1</th><th>Tòa A2</th><th>Diện tích thông thủy</th></tr>
+<tr><td>1PN</td><td>16 căn</td><td>18 căn</td><td>51,9 – 88,6 m²</td></tr>
+<tr><td>1PN+1</td><td>3 căn</td><td>1 căn</td><td>52,5 – 67,1 m²</td></tr>
+<tr><td>2PN</td><td>4 căn</td><td>4 căn</td><td>59,3 – 71,3 m²</td></tr>
+<tr><td>2PN+1</td><td>1 căn</td><td>1 căn</td><td>81,8 m²</td></tr>
+<tr><td><strong>Tổng</strong></td><td><strong>24 căn</strong></td><td><strong>24 căn</strong></td><td></td></tr>
+</table>
+<p>Như vậy tòa A2 có nhiều căn 1PN hơn (18 so với 16), còn tòa A1 có nhiều căn 1PN+1 hơn (3 so với 1). Số căn 2PN và 2PN+1 ở hai tòa bằng nhau. Diện tích ghi trên bản vẽ là số tham khảo; số chính thức theo văn bản ký kết giữa chủ đầu tư và khách hàng.</p>
+<!--hh-img:img/sun-neo-city/sun-neo-city-cora-tower-hoang-hon.jpg|Penthouse Cora Tower A1 hay A2 đều nằm ở tầng 25 – tầng trên cùng của hai tòa (phối cảnh chủ đầu tư)-->
+
+<h2>Sau khi làm tầng lửng: tòa nào nhiều căn 3 phòng ngủ hơn?</h2>
+<p>Chủ đầu tư có mặt bằng tầng lửng gợi ý riêng cho từng tòa. Đếm theo hai bản vẽ này, số phòng ngủ của penthouse Cora Tower A1 hay A2 sau khi làm tầng lửng như sau:</p>
+<table>
+<tr><th>Sau khi làm tầng lửng gợi ý</th><th>Tòa A1</th><th>Tòa A2</th></tr>
+<tr><td>2PN</td><td>1 căn</td><td>1 căn</td></tr>
+<tr><td>2PN+1</td><td>15 căn</td><td>15 căn</td></tr>
+<tr><td>3PN</td><td>5 căn</td><td>7 căn</td></tr>
+<tr><td>3PN+1</td><td>3 căn</td><td>1 căn</td></tr>
+</table>
+<p>Xét penthouse Cora Tower A1 hay A2 theo số phòng, cả hai tòa đều có 8 căn đạt từ 3 phòng ngủ trở lên. Khác biệt nằm ở ba căn rộng nhất mỗi tòa, khoảng 81,8 – 88,6 m²: ở tòa A1, cả ba căn được bản vẽ gợi ý thành 3PN+1; ở tòa A2, chỉ căn khoảng 88,6 m² ghi 3PN+1, hai căn còn lại ghi 3PN. Vì vậy tòa A2 nhiều căn 3PN hơn, tòa A1 nhiều căn 3PN+1 hơn.</p>
+<p>Phần lớn căn ở cả hai tòa (15 căn mỗi tòa) là căn khoảng 53 – 54 m² lên 2PN+1. Đây là nhóm căn có tổng tiền gọn nhất của penthouse Cora Tower, dù chọn A1 hay A2.</p>
+
+<h2>Chọn penthouse Cora Tower A1 hay A2 theo nhu cầu</h2>
+<table>
+<tr><th>Nhu cầu</th><th>Nên xem trước</th><th>Lý do</th></tr>
+<tr><td>Muốn nhiều lựa chọn căn 1PN tổng tiền gọn</td><td>Tòa A2</td><td>18 căn 1PN trên tầng chính, nhiều hơn A1 hai căn</td></tr>
+<tr><td>Cần căn 1PN+1 có sẵn phòng đa năng</td><td>Tòa A1</td><td>3 căn 1PN+1, A2 chỉ có 1 căn</td></tr>
+<tr><td>Gia đình đông người, cần 3PN+1</td><td>Tòa A1</td><td>3 căn được gợi ý thành 3PN+1, A2 có 1 căn</td></tr>
+<tr><td>Cần 3PN, diện tích vừa phải</td><td>Tòa A2</td><td>7 căn gợi ý thành 3PN, A1 có 5 căn</td></tr>
+</table>
+<p>Bảng chọn penthouse Cora Tower A1 hay A2 ở trên chỉ giúp khoanh vùng. Khi đã chọn penthouse Cora Tower A1 hay A2, anh chị vẫn cần xem từng căn cụ thể: căn ở đầu tòa hay giữa hành lang, nhìn về hướng nào, mặt thoáng ra đường 29/3 hay vào nội khu. Theo mặt bằng, căn 2PN và 2PN+1 ở cả hai tòa nằm ở đầu tòa, thoáng hai mặt.</p>
+
+<h2>Tầng lửng penthouse: những điều cần hỏi trước khi ký</h2>
+<p>Theo <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm" target="_blank" rel="noopener">Dân trí</a> (8/2026), dòng penthouse giới hạn của Sun Property gồm 132 căn ở ba tổ hợp Spana Tower, Cora Tower và S-Light Tower, đặt ở vị trí cao nhất mỗi tòa, bàn giao thô để chủ nhà linh hoạt làm loft hoặc duplex. Với penthouse Cora Tower A1 hay A2, tầng lửng do chủ nhà tự làm sau khi nhận căn, theo phương án được ban quản lý duyệt.</p>
+<ul>
+<li>Chiều cao thông thủy chính thức của căn tầng 25 tòa mình chọn.</li>
+<li>Diện tích tầng lửng có được ghi trên hợp đồng, giấy chứng nhận hay không.</li>
+<li>Quy trình xin duyệt, thời hạn và chi phí thi công tầng lửng.</li>
+<li>Căn đang xem được bản vẽ gợi ý thành mấy phòng ngủ, cầu thang đặt ở đâu.</li>
+</ul>
+<!--hh-img:img/sun-neo-city/sun-neo-city-vuon-canh-quan-noi-khu.jpg|Chủ nhà penthouse Cora Tower A1 hay A2 dùng chung vườn cảnh quan nội khu Sun NeO City (phối cảnh chủ đầu tư)-->
+
+<h2>Chính sách 01/2027 áp dụng cho cả hai tòa</h2>
+<p>Theo chính sách đang đăng trên trang dự án, chọn penthouse Cora Tower A1 hay A2 đều nhận cùng các phương án thanh toán:</p>
+<ul>
+<li><strong>Đặt cọc:</strong> 300 triệu với căn penthouse.</li>
+<li><strong>Thanh toán sớm 95%:</strong> chiết khấu 6,5%, áp dụng đến hết 25/01/2027.</li>
+<li><strong>Vay ngân hàng:</strong> tối đa 70%, hỗ trợ lãi suất 24 tháng (không muộn hơn 30/9/2028), ân hạn gốc, miễn phí trả nợ trước hạn trong thời gian hỗ trợ.</li>
+<li><strong>Không vay:</strong> chiết khấu thêm theo chính sách từng đợt.</li>
+</ul>
+<p>Giá penthouse Cora Tower tính theo từng căn và từng đợt ra hàng, liên hệ để nhận giá đúng căn. Cách tính khoản vay và lãi hỗ trợ xem thêm bài <a href="/vay-mua-cora-tower-ho-tro-lai-suat/">vay mua Cora Tower</a>; cơ cấu 48 căn tầng đỉnh xem bài <a href="/can-tang-25-cora-tower/">căn tầng 25 Cora Tower</a>.</p>
+
+<h2>Nhận định của Hoàng Hiệp</h2>
+<p>Khi khách phân vân penthouse Cora Tower A1 hay A2, Hiệp thường hỏi lại một câu: sau khi làm tầng lửng, nhà mình cần mấy phòng ngủ? Nếu cần 3PN+1 cho gia đình ba thế hệ, tòa A1 có nhiều căn hơn; nếu chỉ cần 3PN hoặc muốn căn 1PN tổng tiền gọn để tự làm thành 2PN+1, tòa A2 có nhiều lựa chọn hơn.</p>
+<p>Với chiết khấu 6,5% cho thanh toán sớm 95% chỉ áp dụng đến 25/01/2027, anh chị nên chốt tòa và nhóm căn sớm để kịp so phương án thanh toán sớm với phương án vay 70%. Muốn so thêm với dòng penthouse cùng khu, xem bài <a href="/penthouse-spana-cora-s-light-sun-neo-city/">penthouse Spana, Cora, S-Light Sun NeO City</a> hoặc trang <a href="/du-an/penthouse-spana-tower/">Penthouse Spana Tower</a>.</p>
+<p>Cần so penthouse Cora Tower A1 hay A2 trên bản vẽ thật, nhận mặt bằng tầng 25 và tầng lửng gợi ý của từng tòa, giá đúng căn và căn còn trống, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi hoặc Zalo).</p>
+<p class="src">Nguồn: mặt bằng tầng 25 và tầng lửng gợi ý tòa A1, A2 Cora Tower của chủ đầu tư; chính sách bán hàng đang đăng trên trang Penthouse Cora Tower (01/2027); Dân trí 11/8/2026. Thông tin tham khảo, thông số chính thức theo văn bản ký kết.</p>
+HTML
+		,
+		'seo'      => array(
+			'seo_title' => 'Penthouse Cora Tower A1 hay A2: so 24 căn mỗi tòa',
+			'desc'      => 'Penthouse Cora Tower A1 hay A2 tại Sun NeO City, Hòa Xuân Đà Nẵng: so cơ cấu 24 căn mỗi tòa, số phòng sau tầng lửng, chiết khấu 6,5% đến 25/01.',
+			'points'    => array(
+				'Penthouse Cora Tower A1 hay A2: mỗi tòa 24 căn tầng 25; A1 có 16 căn 1PN, 3 căn 1PN+1; A2 có 18 căn 1PN, 1 căn 1PN+1; mỗi tòa 4 căn 2PN, 1 căn 2PN+1',
+				'Theo tầng lửng gợi ý: A1 có 5 căn 3PN và 3 căn 3PN+1; A2 có 7 căn 3PN và 1 căn 3PN+1; mỗi tòa 15 căn 2PN+1',
+				'Chính sách 01/2027: cọc 300 triệu, thanh toán sớm 95% chiết khấu 6,5% đến 25/01/2027, vay 70% hỗ trợ lãi 24 tháng',
+			),
+			'faq'       => array(
+				array( 'Penthouse Cora Tower A1 hay A2 có nhiều căn hơn?', 'Bằng nhau: mỗi tòa có 24 căn penthouse ở tầng 25, tổng 48 căn. Khác nhau ở cơ cấu: A2 có 18 căn 1PN, A1 có 16 căn 1PN và 3 căn 1PN+1.' ),
+				array( 'Tòa nào có nhiều căn 3PN+1 sau khi làm tầng lửng?', 'So penthouse Cora Tower A1 hay A2 theo bản vẽ tầng lửng gợi ý của chủ đầu tư, tòa A1 có 3 căn thành 3PN+1, tòa A2 có 1 căn; bù lại A2 có 7 căn 3PN so với 5 căn ở A1.' ),
+				array( 'Chọn penthouse Cora Tower A1 hay A2 thì chính sách có khác không?', 'Không. Hai tòa cùng chính sách 01/2027: cọc 300 triệu, thanh toán sớm 95% chiết khấu 6,5% đến 25/01/2027, vay tối đa 70% hỗ trợ lãi 24 tháng. Giá theo từng căn, liên hệ.' ),
+			),
+		),
+		'sources'  => array(
+			'https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm',
+		),
+	);
+
 	return $posts;
 }
 
