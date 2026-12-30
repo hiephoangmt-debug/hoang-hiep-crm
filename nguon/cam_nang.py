@@ -103,6 +103,8 @@ from cam_nang2 import them as _them
 CN+=_them(P,H,L,B)
 from cam_nang3 import them as _them3
 CN[1:1]=_them3(P,H,L,B)
+from cam_nang4 import them as _them4
+CN[1:1]=_them4(P,H,L,B)
 def _b(k):
     a,b=k
     if a=='p': return f'<p>{b}</p>'
