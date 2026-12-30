@@ -38,8 +38,8 @@ from tin import TIN,DANG
 def the_tin(x,c='',l=1): return f'<a class="tn {c}" href="tin-tuc/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx">{"<time>"+x["ng"]+"</time>" if x["ng"] else ""}<b>{x["t"]}</b><span>{x["m"].split(". ")[0].rstrip(".")}.</span><i>Đọc bài</i></span></a>'
 tn=the_tin(TIN[0],'to',0)+''.join(the_tin(x) for x in TIN[1:10])+''.join(the_tin(x,'to ng' if i%2 else 'to') for i,x in enumerate(TIN[10:],1))
 from tin_chungnhan import GT as CNGT
-from van_hoa import VH,EN as VHEN
 import viec_lam as VLM
+from van_hoa import VH,EN as VHEN
 import tuyen_dung as TDg
 def the_vh(x,c='',l=1): return f'<a class="tn {c}" href="van-hoa/{x["s"]}/">{im(x["a"],x["alt"],"",l)}<span class="tx"><time>{x["ng"] or x["lo"]}</time><b>{x["t"]}</b><span>{x["m"]}</span><i>Đọc câu chuyện</i></span></a>'
 def vh_nam():
@@ -174,6 +174,7 @@ for i,x in enumerate(VH):
 {''.join(f'<section><h2>{a}</h2>'+''.join(map(doan,b))+'</section>' for a,b in x['b'])}
 <section><h2>Câu hỏi thường gặp</h2><div class="hd">{''.join(f'<details{" open" if k==0 else ""}><summary>{a}</summary><p>{b}</p></details>' for k,(a,b) in enumerate(x['q']))}</div></section>
 <p class="nt">Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}. Các chi tiết đời thường trong bài được viết lại từ nhịp sống chung của đội ngũ, không nói về riêng một ai.</p>
+{VLM.dan("../../")}
 <div class="row"><button class="btn f" type="button" id="cse">Chia sẻ câu chuyện này</button><a class="btn" href="../../tuyen-dung/">Xem vị trí đang tuyển</a></div><p class="ngay" id="csb" role="status" hidden>Đã chép đường dẫn, bạn dán vào nơi muốn gửi</p><script>document.getElementById("cse").onclick=async()=>{{const u=location.origin+location.pathname;try{{if(navigator.share){{await navigator.share({{title:document.querySelector("h1").textContent,url:u}});return}}await navigator.clipboard.writeText(u);document.getElementById("csb").hidden=false}}catch(e){{}}}}</script></main>
 <section class="band kha"><h2>Câu chuyện khác</h2><div class="tin">{''.join(the_vh(y) for y in kh).replace('src="img/','src="../../img/').replace('href="van-hoa/','href="../')}</div></section>'''
     d=f'{G}/site/van-hoa/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['t'],x['m'],u,x['a'],ld,h,muc='bai-vh').replace('<a href="../../tin-tuc/">Tin tức</a>','<a href="../../van-hoa/">Văn hóa</a>',1))
