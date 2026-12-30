@@ -111,5 +111,6 @@ from tin_nghi_le import gan as _nl;_nl(TIN)
 from tin_spana05 import gan as _s5;_s5(TIN)
 from tin_downtown import gan as _dt;_dt(TIN)
 from tin_gia_dat import gan as _gd;_gd(TIN)
+from tin_tu_khoa import gan as _tk;_tk(TIN)
 from tin_chungnhan import khoa
 TIN.sort(key=khoa,reverse=True)
