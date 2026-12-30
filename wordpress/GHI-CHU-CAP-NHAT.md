@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.626
+- Che mã căn trên 8 ảnh mặt bằng FourS Tower F2 (tầng 1, 2, 3, 3A, 5, 6, 7, 8–19); ảnh về ≤1920 px, <300 KB.
+
 ## 2.20.625
 - Che mã căn trên 3 ảnh mặt bằng Penthouse S-Light Tower tầng 22 (mặt bằng chung, tòa SL1, tòa SL2).
 
