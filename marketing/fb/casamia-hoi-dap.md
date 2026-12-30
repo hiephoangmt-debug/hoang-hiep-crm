@@ -1,5 +1,6 @@
 # Casamia Balanca – bộ HỎI ĐÁP đăng từng mục (anh Hiệp 20/12/2026)
 
+Bổ sung câu 23–30 ngày 30/12/2026 (anh Hiệp: "bổ sung câu hỏi đáp Casamia mới").
 Anh Hiệp 20/12/2026: "Bên Casa ko có gì mới, hình như lặp lại miết, tìm hiểu Q&A để đăng từng mục".
 → Mỗi bài Casamia (09:30, 19:30) = MỘT câu hỏi dưới đây, đăng lần lượt theo số thứ tự (câu chưa có ngày đăng, số nhỏ nhất trước).
 Đăng xong ghi ngày + giờ vào cột "Đã đăng". Hết bộ thì báo anh để bổ sung câu mới (không quay vòng lại ngay).
@@ -35,10 +36,18 @@ Cách viết mỗi bài:
 | 13 | Vay ngân hàng được bao nhiêu, ân hạn thế nào? | Hỗ trợ vay 70%, hỗ trợ lãi suất 0% 24 tháng, ân hạn nợ gốc 24 tháng (phương án vay). | CSBH | phòng khách, bếp | 27/12 09:30 |
 | 14 | Không vay thì có lợi gì? | Phương án không vay: hưởng lãi suất 11% cho số tiền thanh toán sớm; chiết khấu thanh toán sớm 95%: Park Home 5%, Forestside 2% (thô) / 4% (nội thất); khách thân thiết Forestside +1%. | CSBH | | 27/12 19:30 |
 | 15 | Nhận nhà thô hay nội thất – chênh nhau bao nhiêu? | Park Home: chiết khấu 3,5 tỷ khi nhận thô (quỹ căn quy định), giao T12/2026; nội thất giao T3/2027. Forestside: chiết khấu 4 tỷ khi nhận thô, giao T12/2026; nội thất giao T6/2027 (phương án không vay). | CSBH | nhà mẫu hoàn thiện vs nhà vườn || 28/12 09:30 |
-| 16 | Chủ đầu tư thuê lại thế nào? | Theo chính sách CĐT, không phải lợi nhuận đảm bảo: Park Home thô – CĐT thuê lại 50 triệu/tháng, HĐ 3 năm; Forestside thô – 60 triệu/tháng, HĐ 3 năm. | CSBH | || 28/12 19:30 |
+| 16 | Chủ đầu tư thuê lại thế nào? | Theo chính sách CĐT, không phải lợi nhuận đảm bảo: Park Home thô – CĐT thuê lại 50 triệu/tháng, HĐ 3 năm; Forestside thô – 60 triệu/tháng, HĐ 3 năm. | CSBH | | 28/12 19:30 |
 | 17 | Ủy thác vận hành khác thuê lại ra sao? | Theo chính sách CĐT, không phải lợi nhuận đảm bảo: gói nội thất – ủy thác CĐT vận hành, 45% doanh thu thuần, tối thiểu 50 triệu/tháng (Park Home, quỹ 50 căn) hoặc 60 triệu/tháng (Forestside đủ điều kiện), 5 năm. | CSBH | || 29/12 09:30 |
 | 18 | Ủy thác rồi chủ nhà còn được về ở không? | Gói ủy thác: 10 đêm lưu trú miễn phí/năm (theo CSBH). | CSBH | phòng ngủ, hồ bơi | 29/12 19:30 |
 | 19 | Giá Park Home full nội thất bao nhiêu? | Không vay: 13,861–14,014 tỷ (đã VAT, đất 178 m², sàn 316,09 m²). Có vay: 14,018–15,226 tỷ tùy thời gian hỗ trợ lãi suất 12/18/24 tháng. Không nêu mã căn. | CSBH | Park Home || 30/12 09:30 |
-| 20 | Cẩm Thanh có gì đặc biệt? | Làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20); rừng dừa Bảy Mẫu gần 100 ha. | QA/Web | rừng dừa, sông Cổ Cò || 30/12 19:30 |
+| 20 | Cẩm Thanh có gì đặc biệt? | Làng du lịch duy nhất của Việt Nam trong Top 50 làng đẹp nhất thế giới 2025 (Forbes, hạng 20); rừng dừa Bảy Mẫu gần 100 ha. | QA/Web | rừng dừa, sông Cổ Cò | 30/12 19:30 |
 | 21 | Đi biển, đi phố cổ bằng đường nào? | Lối vào chính từ đường Võ Chí Công (cổng chào hoa giấy); phía Đông Nam là vịnh Cửa Đại – sông Cổ Cò, có lối vào du thuyền ra Cửa Đại, An Bàng; trục ven biển về Đà Nẵng và sân bay Chu Lai. Không nêu số km nếu nguồn không có. | QA | cổng hoa giấy, sông | |
 | 22 | Trong dự án có nhà ở xã hội không? | Theo QĐ 553: đất ở 119.564,86 m² (38,4%), trong đó 23.934,36 m² đất nhà ở xã hội. | 553 | | |
+| 23 | Dự án rộng bao nhiêu, tổng cộng bao nhiêu căn? | Tổng diện tích 311.073,73 m² (~31,1 ha) theo QĐ 553/QĐ-UBND ngày 04/3/2019. 363 sản phẩm thấp tầng, 5 dòng: Park Home 97, The Boutique 46, Park Villa 47, Forestside Villa 106, Waterside Villa 67. | 553, QA | flycam toàn cảnh | |
+| 24 | Clubhouse có những gì? | Theo CĐT: nhà hàng, bể bơi vô cực, gym, game zone, co-working. Ảnh thực tế 18/12/2026: đang lắp đặt, hoàn thiện (quầy bar, nhà hàng, sân thượng xanh). Không nêu mốc khai trương đã qua. | QA, ảnh 18/12 | clubhouse 18/12 (toàn khối, mặt tiền hồ bơi, nhà hàng) | |
+| 25 | Sau này khu có khách sạn, trung tâm thương mại không? | Theo CĐT (Q&A 4/2026): trung tâm hội nghị và khách sạn 5* dự kiến 2027; trung tâm thương mại CĐT đang đàm phán đối tác. Quy hoạch 553: đất thương mại – dịch vụ 28.009,34 m² (9,0%). Ghi rõ "dự kiến". | QA, 553 | toàn cảnh, nhà vườn phố đêm | |
+| 26 | Mua nhà rồi được miễn phí những gì? | CSBH 09/09/2026: miễn 2 năm phí quản lý khu đô thị; 1 năm Fitness & Pool tại clubhouse Casamia. Áp dụng đến khi có chính sách thay thế. | CSBH | hồ bơi, gym ngoài trời | |
+| 27 | Đất trong dự án chia ra những phần nào? | QĐ 553: đất ở 38,4%; cây xanh 15,4% (dừa nước 37.193,47 m², cây xanh 10.742,42 m²); mặt nước 13,6%; thương mại – dịch vụ 9,0%; nhà trẻ 1,1%; hạ tầng kỹ thuật 17,1% (bãi đỗ xe 3.119,38 m²). | 553 | ảnh cơ cấu sử dụng đất (co-cau-su-dung-dat-quy-hoach-1-500) hoặc flycam | |
+| 28 | Từ Casamia đi các điểm du lịch ven biển nào? | Nằm trên hành lang du lịch ven biển: Mỹ Khê – Ngũ Hành Sơn – phố cổ Hội An (di sản UNESCO) – Hoiana (Duy Xuyên) – Vinpearl Nam Hội An (Thăng Bình) – biển Tam Thanh (Tam Kỳ); hai đầu trục Võ Chí Công là sân bay Đà Nẵng và sân bay Chu Lai. Không nêu số km. | QA/data | sông Cổ Cò hoàng hôn, biệt thự ven sông | |
+| 29 | Nipa Park là công viên gì? | Một trong 5 công viên chủ đề đã hoàn thành: đường dạo rừng dừa nước, cầu cảng, lầu vọng cảnh; quy hoạch bảo tồn toàn bộ dừa nước hiện trạng (3,72 ha). | QA, 553 | dừa nước, đường dạo | |
+| 30 | Trong khu chơi thể thao gì được? | Sport Park: sân bóng rổ, cụm 7 sân pickleball (5/2026); gym ngoài trời, đường chạy bộ; theo CĐT đã hoàn thành. | QA | sân pickleball, đường chạy bộ, tập thể dục ven hồ | |
