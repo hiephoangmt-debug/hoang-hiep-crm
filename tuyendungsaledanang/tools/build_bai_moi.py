@@ -71,7 +71,18 @@ MOI_NGAY = [
     ('muc-tieu-hang-ngay-cua-sale-bat-dong-san', 'Đặt mục tiêu hằng ngày'),
     ('sai-lam-cua-sale-bat-dong-san-moi', '10 sai lầm của sale mới'),
 ]
+BAN_KHOAN = [
+    ('nguoi-huong-noi-co-lam-sale-duoc-khong', 'Hướng nội làm sale được không'),
+    ('so-goi-dien-thoai-cho-khach-phai-lam-sao', 'Sợ gọi điện cho khách'),
+    ('lam-sale-bat-dong-san-can-bang-cap-gi', 'Làm sale BĐS cần bằng cấp gì'),
+    ('ky-nang-dam-phan-trong-ban-bat-dong-san', 'Kỹ năng đàm phán'),
+    ('hop-dong-lao-dong-sale-bat-dong-san-can-luu-y-gi', 'Ký hợp đồng cần lưu ý gì'),
+    ('lam-viec-nhom-trong-doi-sale-bat-dong-san', 'Làm việc nhóm trong đội sale'),
+]
 SERIES = {
+    'ban-khoan': dict(items=BAN_KHOAN, name='Băn khoăn trước khi vào nghề', crumb='Băn khoăn trước khi vào nghề',
+                    lead='6 câu hỏi hay gặp trước khi quyết định làm sale: tính cách, bằng cấp, hợp đồng, làm việc nhóm. Xem thêm chuỗi <a href="https://www.tuyendungsaledanang.com/cach-gioi-thieu-du-an-cho-khach-hang">Làm nghề Sale mỗi ngày</a>.',
+                    date=('2026-12-30', '30/12/2026'), mid=('Còn băn khoăn? Hỏi trực tiếp người làm nghề', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
     'moi-ngay': dict(items=MOI_NGAY, name='Làm nghề Sale mỗi ngày', crumb='Làm nghề Sale mỗi ngày',
                     lead='6 bài về việc làm hằng ngày của sale: giới thiệu dự án, quản lý khách, chăm sóc sau bán. Xem thêm chuỗi <a href="https://www.tuyendungsaledanang.com/chuan-bi-truoc-khi-di-lam-sale-bat-dong-san">Kỹ năng nghề Sale</a>.',
                     date=('2026-12-30', '30/12/2026'), mid=('Muốn làm nghề có quy trình, có người kèm?', 'Đào tạo từ đầu · data chia mỗi ngày · lương cứng + hoa hồng · HĐLĐ, BHXH')),
