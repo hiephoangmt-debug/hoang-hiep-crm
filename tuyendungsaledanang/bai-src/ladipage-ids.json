@@ -27,5 +27,11 @@
  "nhan-vien-kinh-doanh-bat-dong-san-lam-gi": "6b34653eeb7220b16fbad4a6",
  "sinh-vien-moi-ra-truong-nen-lam-gi-o-da-nang": "6b346540eb7220b16fbad546",
  "nu-co-nen-lam-sale-bat-dong-san": "6b346542eb7220b16fbad582",
- "tim-viec-lam-da-nang-tranh-lua-dao": "6b346544ccae52ec2e6b8919"
+ "tim-viec-lam-da-nang-tranh-lua-dao": "6b346544ccae52ec2e6b8919",
+ "lam-sale-bat-dong-san-bao-lau-co-giao-dich-dau-tien": "6b346768eb7220b16fbb7b03",
+ "sale-du-an-va-sale-tho-cu-khac-nhau-the-nao": "6b34676accae52ec2e6bf237",
+ "lam-sale-bat-dong-san-co-mat-tien-khong": "6b34676ceb7220b16fbb7be4",
+ "ap-luc-sale-bat-dong-san-va-cach-vuot-qua": "6b34676eccae52ec2e6bf2eb",
+ "ky-nang-giao-tiep-cho-nguoi-moi-lam-sale": "6b346770eb7220b16fbb7c9f",
+ "lo-trinh-thang-tien-sale-bat-dong-san": "6b346772ccae52ec2e6bf37d"
 }
