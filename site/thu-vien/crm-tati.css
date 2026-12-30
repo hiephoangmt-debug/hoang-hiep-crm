@@ -13,12 +13,12 @@ html .btn.gold:hover{background:#b8440a!important}
 html :is(select,input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea){border-radius:0!important}
 /* dang nhap */
 html .gbox{background:#fff!important;border-radius:0!important;border:1px solid var(--tl)!important;box-shadow:none!important}
-html .gbox::before{content:"";display:block;height:30px;margin:4px 0 22px;background:url(https://tati-collection.com/img/tati-ngang.svg) center/contain no-repeat}
+html .gbox::before{content:"";display:block;height:30px;margin:4px 0 22px;background:url(https://tati-collection.com/img/tc-mau.svg) center/contain no-repeat}
 /* trang dau */
 html:has(.hp-hero),html:has(.hp-hero) body{background-color:#fff!important}
 html .hp-hero{border-bottom:0!important;box-shadow:none!important}
 html .hp-nav{background:#fff;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax);border:0!important}
-html .hp-tati{font-size:0!important;width:190px;height:23px;background:url(https://tati-collection.com/img/tati-ngang.svg) left center/contain no-repeat}
+html .hp-tati{font-size:0!important;width:190px;height:23px;background:url(https://tati-collection.com/img/tc-mau.svg) left center/contain no-repeat}
 html .hp-crm{color:var(--td)!important;background:none!important;border:1px solid #9fc9c4!important;border-radius:0!important;padding:9px 20px!important}
 html .hp-crm:hover{background:var(--tt)!important;color:#fff!important}
 html .hp-in{text-align:center}
@@ -48,7 +48,7 @@ html header:has(>.top) select{border:1px solid #9fc9c4!important;color:var(--ti)
 html header:has(>.top) .tabs :is(button,a){color:var(--ts)!important;background:none!important;border-radius:0!important;text-shadow:none!important;box-shadow:none!important}
 html header:has(>.top) .tabs .on{color:var(--td)!important;box-shadow:inset 0 -2px #f37125!important}
 html header:has(>.top) .tabs :not(button):not(a){color:var(--ts)!important}
-@media(min-width:1000px){html header>.top::before{content:"";flex:none;width:150px;height:19px;margin-right:12px;background:url(https://tati-collection.com/img/tati-ngang.svg) left center/contain no-repeat}}
+@media(min-width:1000px){html header>.top::before{content:"";flex:none;width:150px;height:19px;margin-right:12px;background:url(https://tati-collection.com/img/tc-mau.svg) left center/contain no-repeat}}
 html :is(.panel,.soldnews){border-radius:0!important;box-shadow:none!important}
 html .ai-fab{border-radius:25px!important;background:var(--tc)!important}
 html #homeDa{background:#fff!important;overflow-x:hidden}
@@ -67,7 +67,7 @@ html .rail :is(a,div,span,b,small,h1,h2,p){color:inherit}
 html .rail a{color:var(--ts)!important;border-radius:0!important;background:none!important;box-shadow:none!important}
 html .rail a:hover{color:var(--td)!important}
 html .rail a.on{color:var(--td)!important;box-shadow:inset 3px 0 #f37125!important;background:#f2f9f8!important}
-@media(min-width:900px){html .rail::before{content:"";flex:none;display:block;height:24px;margin:8px 8px 18px;background:url(https://tati-collection.com/img/tati-ngang.svg) left center/contain no-repeat}}
+@media(min-width:900px){html .rail::before{content:"";flex:none;display:block;height:24px;margin:8px 8px 18px;background:url(https://tati-collection.com/img/tc-mau.svg) left center/contain no-repeat}}
 @media(max-width:899px){html .rail{border-right:0!important;border-bottom:1px solid var(--tl)!important}html .rail a.on{box-shadow:inset 0 -2px #f37125!important}html .ai-fab{font-size:14px!important;padding:10px 15px!important}}
 html .rail :not(.cnt){color:var(--ts)!important}html .rail a.on,html .rail a.on :not(.cnt){color:var(--td)!important}html .rail .cnt{color:#fff!important}
 html .ps *{border-radius:0!important}

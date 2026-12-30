@@ -46,7 +46,7 @@ def tao(G,W,trang):
         u=f'{W}tuyen-dung/{x["s"]}/';ra.append(u);q=x['q']+[CH['cc'],CH['qn'],CH['cv']]
         mt=x['m']+' '+' '.join(p for _,b in x['b'] for p in b);me=T(mt,' '.join([_e(x['m'])]+[_e(p) for _,b in x['b'] for p in b]))
         job={'@context':'https://schema.org','@type':'JobPosting','title':x['ten'],'description':me,'datePosted':NGAY,'employmentType':'FULL_TIME','url':u,'identifier':{'@type':'PropertyValue','name':'Tatiland','value':x['s']},
-         'hiringOrganization':{'@type':'Organization','name':CTY,'sameAs':W,'logo':W+'apple-touch-icon.png?v=2'},
+         'hiringOrganization':{'@type':'Organization','name':CTY,'sameAs':W,'logo':W+'apple-touch-icon.png?v=3'},
          'jobLocation':{'@type':'Place','address':{'@type':'PostalAddress','streetAddress':'23 - 25 Nguyễn Phước Lan','addressLocality':'Đà Nẵng','addressRegion':'Đà Nẵng','addressCountry':'VN'}}}
         if x['luong']: job['baseSalary']={'@type':'MonetaryAmount','currency':'VND','value':{'@type':'QuantitativeValue','minValue':x['luong'][0],'maxValue':x['luong'][1],'unitText':'MONTH'}}
         ld=[job,{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tuyển dụng','item':W+'tuyen-dung/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]}]

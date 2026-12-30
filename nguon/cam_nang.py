@@ -116,7 +116,7 @@ def tao(G,W,trang):
     ra=[]
     for x in CN:
         u=f'{W}tuyen-dung/{x["s"]}/';ra.append(u)
-        ld=[{'@context':'https://schema.org','@type':'Article','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':NG[1],'dateModified':NG[1],'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png?v=2'}}},
+        ld=[{'@context':'https://schema.org','@type':'Article','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':NG[1],'dateModified':NG[1],'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png?v=3'}}},
          {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tuyển dụng','item':W+'tuyen-dung/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]},
          {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':b}} for a,b in x['q']]}]
         h=f'''<main class="bai vlm"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tuyển dụng</a></nav><h1>{x['t']}</h1><p class="ngay"><span>{T('Ngày đăng','Posted')}</span> <time datetime="{NG[1]}">{NG[0]}</time></p>
