@@ -8,7 +8,7 @@ h=f'''<meta charset=utf8><style>*{{margin:0;box-sizing:border-box}}body{{width:1
 .l{{position:absolute;left:470px;top:172px;width:700px}}h1{{position:absolute;left:0;right:0;top:258px;text-align:center;font:italic 500 36px Montserrat;color:#00573a}}
 .r{{position:absolute;left:84px;right:84px;top:322px;display:flex;gap:18px}}.k{{flex:1;background:#fff;border-radius:12px;padding:6px 6px 0;height:174px;text-align:center;box-shadow:0 10px 26px #0b3b4a40;border-bottom:5px solid #00743F}}.k:nth-child(3n+1){{border-color:#CC1F30}}.k:nth-child(3n+2){{border-color:#FCB248}}
 .k i{{display:block;height:125px;border-radius:8px;background-size:cover}}.k b{{display:block;font:600 17.5px/38px Montserrat;color:#00573a;white-space:nowrap}}</style>
-<img class="n" src="{I}pho-song.jpg"><div class="m"></div><img class="l" src="{I}tc-mau.svg"><h1>Mỗi mái nhà, một miền an yên</h1><div class="r">{k}</div>'''
+<img class="n" src="{I}pho-song.jpg"><div class="m"></div><img class="l" src="{I}tc-mau.svg"><h1>Bộ sưu tập những địa chỉ để đời</h1><div class="r">{k}</div>'''
 open('g4.html','w').write(h)
 with P() as p:
     q=p.chromium.launch();g=q.new_page(viewport={'width':1640,'height':924},device_scale_factor=2);g.goto('file:///tmp/w/q7/g4.html');g.wait_for_timeout(900);g.screenshot(path='o4.png')
