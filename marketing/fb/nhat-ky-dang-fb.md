@@ -658,3 +658,4 @@
 | 31/12/2026 | Casamia | 19:30 Hỏi đáp 22 – đất nhà ở xã hội theo QĐ 553 (495311678) + Threads 19:35 (495312386), TikTok 19:45 (495312545) | /du-an/casamia-balanca-hoi-an/ |
 | CHỜ | Sun | 02/01+ | (bài web 31/12 17:30) Hướng view penthouse Spana Tower – Spana đã đăng 30/12, chờ đủ 3 ngày | /huong-view-penthouse-spana-tower/ |
 | CHỜ | Hoàng Hiệp | 31/12 | (bài web 31/12 11:30) Các loại căn hộ Danang Landmark – dự án ngoài Sun | /cac-loai-can-ho-danang-landmark/ |
+| 31/12/2026 | Hoàng Hiệp | 11:00 | Giá trị (dòng lịch 31/12, không có tin mới ≤ 10:32): 5 việc nên làm với căn nhà trước năm mới – thẻ hh-5-viec-cuoi-nam-3112-x (495475495), link /tin-tuc/ – hook: "Ngày cuối năm, 5 việc nên làm với căn nhà của mình – lưu lại để làm dần." | /tin-tuc/ |
