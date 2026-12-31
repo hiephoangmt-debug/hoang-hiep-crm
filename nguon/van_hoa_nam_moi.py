@@ -33,11 +33,17 @@ B2=[
 def gan(VH,T):
     def them(s,a,alt,t,m,B,Q):
         VH.insert(0,dict(s=s,ng='31/12/2026',dgv='31/12/2026',a=a,alt=T(*alt),t=T(*t),m=T(*m),b=[(T(*x),[_e(T,k) for k in ds]) for x,ds in B],q=[(T(*a),T(*b)) for a,b in Q]))
-    them('loi-chuc-nam-moi-2027-gui-doi-tac','bia-nam-moi-2027-doi-tac-ngoc',('Thiệp chúc mừng năm mới 2027 của TATI Collection gửi đối tác','TATI Collection’s 2027 New Year card to partners'),
-     ('Lời chúc năm mới 2027 gửi Quý Đối tác của TATI Collection','A 2027 New Year message to the partners of TATI Collection'),
-     ('Bước sang năm 2027, TATI Collection gửi Quý Đối tác lời chúc an khang, thịnh vượng và lời cảm ơn cho một năm đã cùng nhau đi qua.','As 2027 begins, TATI Collection sends its partners wishes of peace and prosperity, and thanks for a year walked together.'),B2,
-     [(('Muốn hợp tác với TATI Collection thì liên hệ ở đâu?','How can I work with TATI Collection?'),('Quý vị gọi 0901 654 999, hoặc ghé văn phòng tại 23 - 25 Nguyễn Phước Lan, phường Hòa Xuân, Đà Nẵng.','Call 0901 654 999, or visit our office at 23 - 25 Nguyễn Phước Lan, Hòa Xuân ward, Da Nang.'))])
     them('chuc-mung-nam-moi-2027-gui-nguoi-trong-nha','bia-nam-moi-2027-nha-ngoc',('Thiệp chúc mừng năm mới 2027 của TATI Collection gửi nhân viên','TATI Collection’s 2027 New Year card to its team'),
      ('Chúc mừng năm mới 2027, gửi người trong nhà TATI Collection','Happy New Year 2027 to the people of TATI Collection'),
      ('Tối cuối năm 2026, Ban Lãnh đạo TATI Collection gửi lời chúc năm mới tới từng anh chị em cùng gia đình, và lời cảm ơn cho mười hai tháng đã đi cùng nhau.','On the last evening of 2026, the leaders of TATI Collection send New Year wishes to every colleague and family, and thanks for twelve months together.'),B1,
      [(('Năm 2027 là năm con gì?','Which animal does 2027 belong to?'),('Năm Đinh Mùi, năm con dê. Tết Nguyên đán rơi vào ngày 06/02/2027.','The year of the goat. Lunar New Year falls on 06/02/2027.'))])
+
+def gan_tin(TIN):
+    # Loi chuc doi tac nam o Tin tuc (anh Hiep dan 01/01/2027); link cu /van-hoa/ tu chuyen huong.
+    from tin_3112 import _bai
+    _bai(TIN,'loi-chuc-nam-moi-2027-gui-doi-tac',('hợp tác cùng TATI Collection','working with TATI Collection'),'bia-nam-moi-2027-doi-tac-ngoc',('Thiệp chúc mừng năm mới 2027 của TATI Collection gửi đối tác','TATI Collection’s 2027 New Year card to partners'),'',
+     ('Lời chúc năm mới 2027 gửi Quý Đối tác của TATI Collection','A 2027 New Year message to the partners of TATI Collection'),('Lời chúc năm mới 2027 gửi Quý Đối tác','A 2027 New Year message to our partners'),
+     ('Bước sang năm 2027, TATI Collection gửi Quý Đối tác lời chúc an khang, thịnh vượng và lời cảm ơn cho một năm đã cùng nhau đi qua.','As 2027 begins, TATI Collection sends its partners wishes of peace and prosperity, and thanks for a year walked together.'),
+     ('Thiệp chúc mừng năm mới 2027 của Ban Lãnh đạo TATI Collection.','The 2027 New Year card from the leaders of TATI Collection.'),B2,
+     [('Cảm ơn Quý Đối tác đã tin tưởng và đồng hành suốt năm 2026','Thank you to our partners for their trust through 2026'),('Kính chúc an khang, thịnh vượng, vạn sự hanh thông','Wishing you peace, prosperity and smooth roads ahead'),('Năm 2027, tiếp tục đi cùng nhau những chặng đường dài hơn','In 2027, travelling further together')],
+     [(('Muốn hợp tác với TATI Collection thì liên hệ ở đâu?','How can I work with TATI Collection?'),('Quý vị gọi 0901 654 999, hoặc ghé văn phòng tại 23 - 25 Nguyễn Phước Lan, phường Hòa Xuân, Đà Nẵng.','Call 0901 654 999, or visit our office at 23 - 25 Nguyễn Phước Lan, Hòa Xuân ward, Da Nang.'))])

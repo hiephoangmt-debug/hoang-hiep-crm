@@ -216,6 +216,9 @@ def bo_bai_gop(G):
     for l,v in (('vi',''),('en','/en')):
         d=f'{G}/site{v}/tin-tuc/tatiland-dai-ly-phan-phoi-chinh-thuc-2026';os.makedirs(d,exist_ok=True)
         open(d+'/index.html','w').write(f'<!doctype html><html lang="{l}"><meta charset="utf-8"><meta name="robots" content="noindex"><title>TATI Collection</title><link rel="canonical" href="https://tati-collection.com{v}/gioi-thieu/"><meta http-equiv="refresh" content="0;url={v}/gioi-thieu/"><a href="{v}/gioi-thieu/">TATI Collection</a></html>')
+        # bai chuyen tu Van hoa sang Tin tuc (01/01/2027)
+        s='loi-chuc-nam-moi-2027-gui-doi-tac';d=f'{G}/site{v}/van-hoa/{s}';u=f'{v}/tin-tuc/{s}/';os.makedirs(d,exist_ok=True)
+        open(d+'/index.html','w').write(f'<!doctype html><html lang="{l}"><meta charset="utf-8"><title>TATI Collection</title><link rel="canonical" href="https://tati-collection.com{u}"><meta http-equiv="refresh" content="0;url={u}"><a href="{u}">TATI Collection</a></html>')
         # AN: bai van hoa tam an
         d=f'{G}/site{v}/van-hoa/chuc-mung-tran-van-vu-penthouse-spana-tower';os.makedirs(d,exist_ok=True)
         open(d+'/index.html','w').write(f'<!doctype html><html lang="{l}"><meta charset="utf-8"><meta name="robots" content="noindex"><title>TATI Collection</title><link rel="canonical" href="https://tati-collection.com{v}/van-hoa/"><meta http-equiv="refresh" content="0;url={v}/van-hoa/"><a href="{v}/van-hoa/">TATI Collection</a></html>')
