@@ -10,3 +10,7 @@
    - Hoc duoc: mot con so lon lam tam; quanh no la cac manh anh hinh quat, moi manh mot con so + 2 dong chu; nen mot mau dam, chi mot mau vang nhan; vien sang manh tach anh khoi nen.
    - Ban TATI: quat mo nhu mat troi moc, 5 manh cao dan vao giua, vien vang #FCB248, nen xanh ngoc van nuoc, chu Montserrat 800/600; so nam o tam; anh ca doi trai ngang phia duoi, khong cat nguoi.
    - Chu nam TRONG manh, phia gan tam, tren lop phu xanh dam. So lieu phai co that va khop trang Gioi thieu.
+5. Gioi thieu du an bang cuoc song (nghien cuu tu quang cao mot khu nghi duong, anh Hiep gui 31/12/2026), kho 4:5.
+   - Hoc duoc: mot canh lon lam nen, ba khung nho xep so le ben phai, moi khung mot loi ich 2-4 chu; tieu de goc trai tren; mot tong mau bao trum.
+   - Ban TATI: ba khung thanh cau chuyen Sang, Trua, Toi; toa nha dung tron ven ben trai; nen xanh ngoc van nuoc cat bang duong cong vien vang, khong lam mo; chu nam trong dai duoi khung, khong de len anh.
+   - Ghi "Hinh phoi canh" khi dung anh phoi canh. File: nguon/poster/mot_ngay_saphia.py.
