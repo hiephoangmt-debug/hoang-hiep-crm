@@ -4,9 +4,9 @@ I='file:///home/claude/tati/site/img/'
 cx,cy=600,960
 def p(r,a): return f'{cx+r*cos(R(a)):.1f} {cy-r*sin(R(a)):.1f}'
 W=[('13','dự án','tuyển chọn','cora-tong.jpg',560,.69,.5,345,14,-26),
-('03','danh hiệu','được trao tặng','vinh-danh-but-pha-2025-cup.jpg',595,.47,.5,490,-10,-20),
+('06','danh hiệu','được trao tặng','vinh-danh-but-pha-2025-cup.jpg',595,.47,.5,490,-10,-20),
 ('2017','khởi đầu','tại Đà Nẵng','pho-song.jpg',630,.66,.5,370,0,-40),
-('04','chứng nhận','phân phối','chung-nhan-sun-saphia.jpg',595,.5,.5,315,2,-28),
+('08','chứng nhận','phân phối','chung-nhan-sun-saphia.jpg',595,.5,.5,315,2,-28),
 ('01','người theo bạn','tới khi nhận nhà','casamia-pho.jpg',560,.4,.42,430,20,-40)]
 ASP={'cora-tong.jpg':16/9,'vinh-danh-but-pha-2025-cup.jpg':1,'pho-song.jpg':2200/1238,'chung-nhan-sun-saphia.jpg':1200/1240,'casamia-pho.jpg':1049/589}
 s='';ri=212

@@ -181,18 +181,32 @@ def gan(T):
 def _khoi(lop,h,g,L):
     for v,e in (h,g): EN[v]=e
     r=''
-    for a,s,v,e,alt,ae in L:
-        EN[v]=e;EN[alt]=ae
-        r+=f'<a href="/tin-tuc/{s}/"><span class="im"><img src="img/{a}.jpg" alt="{alt}" loading="lazy"></span><b>{v}</b></a>'
+    for a,s,v,e in L:
+        (x,y),(x2,y2)=v.rsplit(', ',1),e.rsplit(', ',1);y=y[0].upper()+y[1:];y2=y2[0].upper()+y2[1:];EN[v]=e;EN[x]=x2;EN[y]=y2
+        w=f'<span class="im"><img src="img/{a}.jpg" alt="{v}" loading="lazy"></span><b>{x}</b><small>{y}</small>'
+        r+=f'<a href="/tin-tuc/{s}/">{w}</a>' if s else f'<div>{w}</div>'
     return f'<div class="cnp {lop}"><h2>{h[0]}</h2><p>{g[0]}</p><div>{r}</div></div>'
-GT=_khoi('',('Chứng nhận phân phối chính thức','Official distribution certificates'),('Bạn chọn từng tấm để đọc câu chuyện của tấm ấy.','Choose a certificate to read its story.'),[
- ('chung-nhan-sun-saphia','tatiland-dai-ly-phan-phoi-sun-saphia-residence','Sun Saphia Residence, ngày 23/10/2026','Sun Saphia Residence, 23/10/2026','Chứng nhận phân phối Sun Saphia Residence','Sun Saphia Residence distribution certificate'),
- ('chung-nhan-s-light','tatiland-doi-tac-phan-phoi-s-light-tower','S-Light Tower, ngày 24/06/2026','S-Light Tower, 24/06/2026','Chứng nhận phân phối S-Light Tower','S-Light Tower distribution certificate'),
- ('chung-nhan-hoiana','tatiland-dai-ly-phan-phoi-hoiana-beach-villas','Hoiana Beach Villas, từ tháng 5/2026','Hoiana Beach Villas, since May 2026','Chứng nhận phân phối Hoiana Beach Villas','Hoiana Beach Villas distribution certificate')])
-GT+=_khoi('vd',('Danh hiệu Sun Property trao cho Tatiland','Honours from Sun Property'),('Mỗi danh hiệu là một chặng đường, có người đi cùng và có người vỗ tay phía dưới.','Each honour marks a stretch of road, with people alongside and people applauding below.'),[
- ('tt-ky-niem',SG,'Đại lý xuất sắc 2025, ngày 16/03/2026','Outstanding Agent 2025, 16/03/2026','Đại diện Tatiland nhận bảng Đại lý xuất sắc 2025','Tatiland’s representative with the Outstanding Agent 2025 plaque'),
- ('vinh-danh-but-pha-2025-cup','tatiland-dai-ly-but-pha-2025-sun-property','Đại lý Bứt phá 2025, ngày 12/01/2026','Breakthrough Agent 2025, 12/01/2026','Kỷ niệm chương Đại lý Bứt phá 2025','Breakthrough Agent 2025 trophy'),
- ('vinh-danh-vuot-troi-symphony','dai-ly-vuot-troi-sun-symphony-residence-2025','Đại lý vượt trội Sun Symphony, ngày 29/04/2025','Sun Symphony Outperforming Agent, 29/04/2025','Bảng Đại lý vượt trội Sun Symphony Residence','Sun Symphony Residence Outperforming Agent plaque')])
+GT=_khoi('vd',('Danh hiệu của Tatiland','Honours received by Tatiland'),('Mỗi danh hiệu là một chặng đường, có người đi cùng và có người vỗ tay phía dưới.','Each honour marks a stretch of road, with people alongside and people applauding below.'),[
+ ('dh-megalive-saphia','','Top 1 đại lý Megalive Sun Saphia, ngày 02/12/2026','Top agent, Sun Saphia Megalive, 02/12/2026'),
+ ('dh-xuat-sac-2025',SG,'Đại lý xuất sắc 2025, ngày 16/03/2026','Outstanding Agent 2025, 16/03/2026'),
+ ('vinh-danh-but-pha-2025-cup','tatiland-dai-ly-but-pha-2025-sun-property','Đại lý Bứt phá 2025, ngày 12/01/2026','Breakthrough Agent 2025, 12/01/2026'),
+ ('dh-cora-top-1','','Top 1 đại lý Cora Tower, tháng 10/2025','Top agent, Cora Tower, October 2025'),
+ ('vinh-danh-vuot-troi-symphony','dai-ly-vuot-troi-sun-symphony-residence-2025','Đại lý vượt trội Sun Symphony, ngày 29/04/2025','Sun Symphony Outperforming Agent, 29/04/2025'),
+ ('dh-top-10-san','tatiland-top-10-san-giao-dich-bat-dong-san-tieu-bieu-viet-nam','Top 10 sàn giao dịch tiêu biểu Việt Nam 2019, ngày 27/06/2020','Top 10 outstanding property exchanges 2019, 27/06/2020')])
+GT+=_khoi('bon',('Chứng nhận và lễ ký phân phối chính thức','Distribution certificates and signings'),('Những dự án chúng tôi được chủ đầu tư chọn làm đại lý, xếp từ mới tới cũ.','Projects for which developers have chosen us as an agent, newest first.'),[
+ ('chung-nhan-sun-saphia','tatiland-dai-ly-phan-phoi-sun-saphia-residence','Sun Saphia Residence, ngày 23/10/2026','Sun Saphia Residence, 23/10/2026'),
+ ('chung-nhan-s-light','tatiland-doi-tac-phan-phoi-s-light-tower','S-Light Tower, ngày 24/06/2026','S-Light Tower, 24/06/2026'),
+ ('chung-nhan-hoiana','tatiland-dai-ly-phan-phoi-hoiana-beach-villas','Hoiana Beach Villas, từ tháng 5/2026','Hoiana Beach Villas, since May 2026'),
+ ('cn-casamia','casamia-balanca-tong-dai-ly-tati-invest','Casamia Balanca, Tổng đại lý, ngày 03/04/2026','Casamia Balanca, master agency, 03/04/2026'),
+ ('cn-fpt4','tatiland-trao-chung-nhan-phan-phoi-fpt-plaza-4','FPT Plaza 4, tháng 12/2025','FPT Plaza 4, December 2025'),
+ ('cn-fpt3','','FPT Plaza 3, ngày 27/09/2024','FPT Plaza 3, 27/09/2024'),
+ ('cn-filmore','','The Filmore Đà Nẵng, ngày 30/07/2024','The Filmore Da Nang, 30/07/2024'),
+ ('cn-symphony','','Sun Symphony Residence, ngày 04/05/2024','Sun Symphony Residence, 04/05/2024')])
+GT+=_khoi('bon cuoi',('Những dự án đã đi cùng','Projects along the way'),('Từ những năm đầu, khi logo còn là mái nhà và lá cờ còn hai màu.','From the early years, when our logo was a roof and the flags had two colours.'),[
+ ('qua-tumys','','Tumys Phú Mỹ, ngày 09/10/2023','Tumys Phú Mỹ, 09/10/2023'),
+ ('qua-vinh-an-hoa','','Vịnh An Hòa City, tháng 2/2021','Vịnh An Hòa City, February 2021'),
+ ('qua-nam-hoi-an','','Nam Hội An City, độc quyền, ngày 07/01/2021','Nam Hội An City, exclusive, 07/01/2021'),
+ ('qua-shantira','','Shantira Beach Resort, ngày 22/10/2019','Shantira Beach Resort, 22/10/2019')])
 
 EN.update({'Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.':'Tatiland presented certificates to eight fellow distributors of FPT Plaza 4 on 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4':'FPT Plaza 4 distributor certificate ceremony','Tin tháng':'News of','Đăng bởi TATI Collection ngày 27/12/2026.':'Published by TATI Collection on 27/12/2026.','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.':'Tatiland is an official distribution partner of S-Light Tower, certified by Sun Property on 24/06/2026.','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.':'Tatiland is an official distributor of Sun Saphia Residence, certified by Sun Property on 23/10/2026.'})
 DA={'hoiana-beach-villas':('hoiana','Tatiland là đại lý phân phối chính thức dự án Hoiana Beach Villas từ tháng 5/2026, theo chứng nhận của chủ đầu tư.','Chứng nhận phân phối Hoiana Beach Villas'),'fpt-plaza-4':('fpt-plaza-4','Tatiland trao chứng nhận cho tám đơn vị cùng phân phối FPT Plaza 4, ngày 04/12/2025.','Lễ trao chứng nhận phân phối FPT Plaza 4'),'s-light-tower':('s-light','Tatiland là đối tác phân phối chính thức dự án S-Light Tower, theo chứng nhận của Sun Property ngày 24/06/2026.','Chứng nhận phân phối S-Light Tower'),'sun-saphia':('sun-saphia','Tatiland là đại lý phân phối chính thức dự án Sun Saphia Residence, theo chứng nhận của Sun Property ngày 23/10/2026.','Chứng nhận phân phối Sun Saphia Residence')}
@@ -205,3 +219,5 @@ def bo_bai_gop(G):
         # AN: bai van hoa tam an
         d=f'{G}/site{v}/van-hoa/chuc-mung-tran-van-vu-penthouse-spana-tower';os.makedirs(d,exist_ok=True)
         open(d+'/index.html','w').write(f'<!doctype html><html lang="{l}"><meta charset="utf-8"><meta name="robots" content="noindex"><title>TATI Collection</title><link rel="canonical" href="https://tati-collection.com{v}/van-hoa/"><meta http-equiv="refresh" content="0;url={v}/van-hoa/"><a href="{v}/van-hoa/">TATI Collection</a></html>')
+
+for _v,_e in (('Hoiana Beach Villas','Hoiana Beach Villas'),('S-Light Tower','S-Light Tower'),('Sun Saphia Residence','Sun Saphia Residence')): EN['Chứng nhận phân phối '+_v]=_e+' distribution certificate'
