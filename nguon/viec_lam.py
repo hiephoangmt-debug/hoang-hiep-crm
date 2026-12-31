@@ -68,3 +68,4 @@ def _e(v):
 def dan(goc):
     "dong dan sang ba trang viec lam, dat cuoi bai van hoa"
     return f'<section class="lq"><h2>{T("Việc làm đang tuyển tại Tatiland Đà Nẵng","Jobs open at Tatiland Da Nang")}</h2><ul>'+''.join(f'<li><a href="{goc}tuyen-dung/{y["s"]}/">{y["t"]}</a></li>' for y in VL)+'</ul></section>'
+T('23 - 25 Nguyễn Phước Lan, phường Hòa Xuân','23 - 25 Nguyễn Phước Lan, Hòa Xuân ward')
