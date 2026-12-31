@@ -27,7 +27,7 @@ B2=[
   ('Những điều nhỏ ấy cộng lại thành chữ tín. Nó lớn chậm, và đáng để giữ.','Small things like these add up to trust. It grows slowly, and is worth keeping.'),
   ('Năm mới, chúng tôi muốn giữ những thói quen ấy và làm kỹ hơn nữa: báo sớm, nói rõ, và luôn có người nghe máy khi Quý Đối tác cần.','In the new year we want to keep those habits and take even more care with them: tell people early, speak plainly, and always have someone to answer when our partners call.')]),
  (('2027, chung tay kiến tạo, hợp tác vươn xa','2027: building together, reaching further'),[
-  ('Đó là điều chúng tôi mong cho năm mới. Nói ra thì thật đơn giản: làm cho đàng hoàng việc trước mặt, để năm sau vẫn muốn ngồi cùng một bàn.','That is our hope for the new year. Put simply: do the work in front of us properly, so that next year we still want to share a table.'),
+  ('Năm 2027, chúng tôi mong được cùng Quý Đối tác đi tiếp những chặng đường dài hơn. Sẽ có thêm những công trình đẹp để cùng tự hào, thêm những gia đình mở cửa ngôi nhà mới trong tiếng cười, và thêm nhiều dịp để chúng ta ngồi lại bên nhau.','In 2027 we hope to travel further with our partners. May there be more fine buildings to be proud of together, more families opening the door of a new home with laughter, and more occasions for us to sit down side by side.'),
   dict(trich=('Đường xa không ngại, chỉ mong có người cùng đi.','A long road is no trouble when there is someone to share it.')),
   ('Chúc Quý Đối tác năm mới an khang, thịnh vượng, vạn sự hanh thông. Hẹn gặp lại trong một buổi sáng tháng Giêng, bên ly trà còn nóng.','We wish our partners peace, prosperity and smooth roads in the new year. See you one January morning, over tea that is still hot.')])]
 def gan(VH,T):
