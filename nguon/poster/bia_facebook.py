@@ -12,7 +12,7 @@ for i,(a,n,x,y,p) in enumerate(K):
 h=f'''<meta charset=utf8><style>{ff}*{{margin:0;box-sizing:border-box}}body{{width:1640px;height:924px;position:relative;overflow:hidden;background:#fff;font-family:Montserrat;text-align:center}}
 .n{{position:absolute;left:0;top:140px;width:1640px}}.m{{position:absolute;inset:0;background:linear-gradient(#fff 0 17%,#ffffffd9 34%,#ffffff8c 50%,#fff0 64%)}}svg{{position:absolute;inset:0}}
 .t>*{{position:absolute;left:0;right:0}}.l{{width:400px;top:168px;left:620px!important;right:auto!important}}
-.a{{top:219px;font:400 27px Montserrat;letter-spacing:.42em;text-indent:.42em;color:#00573a}}.b{{top:244px;padding-top:44px;font:800 128px/1.22 Rong;font-stretch:125%;letter-spacing:-.01em;background:linear-gradient(#009653,#005a31);-webkit-background-clip:text;color:transparent}}
+.a{{top:229px;font:400 27px Montserrat;letter-spacing:.42em;text-indent:.42em;color:#00573a}}.b{{top:244px;padding-top:44px;font:800 128px/1.22 Rong;font-stretch:125%;letter-spacing:-.01em;background:linear-gradient(#009653,#005a31);-webkit-background-clip:text;color:transparent}}
 .c{{top:442px;font:italic 600 41px Montserrat;color:#CC1F30}}.d{{top:503px;font:500 22px Montserrat;color:#0d3b2c}}</style>
 <img class="n" src="{I}da-nang-lon.jpg"><div class="m"></div>
 <svg viewBox="0 0 1640 924"><defs><linearGradient id="t" x2="0" y2="1"><stop offset="0" stop-color="#004527" stop-opacity="0"/><stop offset="1" stop-color="#004527" stop-opacity=".85"/></linearGradient><filter id="b" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#0b3b4a" flood-opacity=".28"/></filter></defs>{s}</svg>
