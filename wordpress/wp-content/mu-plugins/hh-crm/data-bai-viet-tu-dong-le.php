@@ -1397,7 +1397,7 @@ HTML
 		'keywords_extra' => array( 'dự án bàn giao 2026 Đà Nẵng', 'dự án bàn giao 2027 Đà Nẵng', 'căn hộ nhận nhà sớm Đà Nẵng', 'căn hộ có sổ Đà Nẵng' ),
 		'project'  => 'sun-solar-residence',
 		'schedule' => '2026-11-19 09:15',
-		'rev'      => 4, // 19/11: Newtown, Vinhomes Hải Vân Bay chưa bàn giao; Sun Symphony, Sun Ponte đang bàn giao; cập nhật nhóm 2027, thêm nhóm 2028 (anh Hiệp sửa).
+		'rev'      => 5, // 19/11: Newtown, Vinhomes Hải Vân Bay chưa bàn giao; Sun Symphony, Sun Ponte đang bàn giao; cập nhật nhóm 2027, thêm nhóm 2028 (anh Hiệp sửa).
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Bàn giao', 'Căn hộ Đà Nẵng', 'Thị trường' ),
 		'image'    => 'plugin:img/sun-ponte/sun-ponte-thuc-te-11-2026-flycam-cau-rong.jpg',
@@ -1480,6 +1480,7 @@ HTML
 <h2>7. Nhận định của Hoàng Hiệp</h2>
 <p>Năm 2026 là năm Đà Nẵng nhận nguồn cung căn hộ đã hoàn thiện lớn nhất nhiều năm qua, tập trung ven sông Hàn (Sun Ponte, Sun Symphony) và khu FPT City. Sang 2027, các tháp hàng hiệu và dự án ven biển (Nobu, Peninsula, Sun Solar, Spana, Cora, The Poet, Capital Square) lần lượt bàn giao; từ 2028 là lượt của FourS, Symphony 5, Sun Saphia và The Camellia. Nguồn căn hộ Đà Nẵng sắp bàn giao và đã hoàn thiện tăng giúp người mua dễ so sánh, dễ đàm phán giá chuyển nhượng; nhưng căn đẹp – view sông, view biển, tầng cao – vẫn ít và giữ giá tốt.</p>
 <p>Mốc của các căn hộ Đà Nẵng sắp bàn giao có thể thay đổi theo thông báo của chủ đầu tư. Để nhận lịch bàn giao từng tòa, giỏ hàng căn còn lại hoặc căn chuyển nhượng giá tốt của các dự án căn hộ Đà Nẵng sắp bàn giao, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo). Xem thêm toàn bộ <a href="/du-an/">dự án Đà Nẵng</a>.</p>
+<p>Xem thêm: <a href="/cac-loai-can-ho-danang-landmark/">các loại căn hộ Danang Landmark: 2PN, căn lớn, penthouse và duplex</a>.</p>
 <p class="src">Nguồn: tài liệu, thông báo của các chủ đầu tư; <a href="https://daibieunhandan.vn/to-hop-can-ho-sun-ponte-residence-noi-bat-ben-song-han-10418448.html">Đại biểu Nhân dân</a>; <a href="https://tuoitre.vn/da-nang-du-an-capital-square-2-duoc-mo-ban-hang-ngan-can-ho-so-do-the-chap-xu-ly-sao-20260514151105868.htm">Tuổi Trẻ</a>; <a href="https://nguoiquansat.vn/vinhomes-cap-nhat-tien-do-trien-khai-loat-du-an-quy-mo-lon-320505.html">Người Quan Sát</a>. Mốc bàn giao là dự kiến, cập nhật 19/11/2026.</p>
 HTML
 		,
@@ -4110,7 +4111,7 @@ HTML
 	$sp = '/du-an/spana-tower/';
 	$posts[] = array(
 		'slug'     => 'can-duplex-spana-tower',
-		'rev'      => 2, // 17/12: thêm link về trang Penthouse Spana Tower.
+		'rev'      => 3, // 17/12: thêm link về trang Penthouse Spana Tower.
 		'title'    => 'Căn duplex Spana Tower tầng 22: thêm tầng lửng, 1PN+ thành khoảng 90 m², 3PN đến 173 m²',
 		'excerpt'  => 'Căn duplex Spana Tower là gợi ý thiết kế của chủ đầu tư cho tầng 22 – tầng trên cùng tòa S1: làm thêm tầng lửng 36 – 69 m² trong căn. Diện tích từng loại, cách bố trí và những điều cần hỏi trước khi chọn.',
 		'keyword'  => 'căn duplex Spana Tower',
@@ -4155,6 +4156,7 @@ HTML
 <p>Giá căn duplex Spana Tower từng căn: liên hệ. Chính sách hiện hành của Spana Tower (CSƯĐ 03) có quà an cư 3% và chiết khấu thêm khi không vay ngân hàng; dự án đủ điều kiện bán nhà hình thành trong tương lai từ 05/5/2026, có bảo lãnh ngân hàng, bàn giao dự kiến 30/6/2027. Tầng 22 thuộc đợt mở bán penthouse – shophouse giới hạn của Sun Property được <a href="https://dantri.com.vn/bat-dong-san/sun-property-ra-mat-dong-penthouse-shophouse-khoi-de-gioi-han-tai-nam-trung-tam-da-nang-20260811094649419.htm">Dân trí</a> đưa tin từ tháng 8/2026.</p>
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Căn duplex Spana Tower hợp người muốn diện tích lớn ở Sun NeO City mà vẫn mua theo tổng giá của căn hộ thường cộng phần chênh tầng đỉnh. So sánh với Cora và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a> và bài <a href="{$chon}">nên chọn tòa nào ở Sun NeO City</a>. Nhận mặt bằng tầng chính và tầng lửng từng căn: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Xem thêm: <a href="/huong-view-penthouse-spana-tower/">hướng view penthouse Spana Tower: chọn tòa S1 hay S2</a>.</p>
 <p class="src">Nguồn: bộ layout penthouse và gợi ý duplex tòa S1 Spana Tower của chủ đầu tư (11/2026); dữ liệu dự án Spana Tower. Thông số chính thức theo hợp đồng mua bán.</p>
 <p>Số căn, loại căn và giá từng tòa xem trang tổng hợp <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>.</p>
 HTML
@@ -4925,7 +4927,7 @@ HTML
 	/* ---------------- 14/12 21:45 – Giá penthouse Spana Tower tầng 22 tòa S1 (bảng giá CĐT 12/2026; không ghi mã căn) ---------------- */
 	$posts[] = array(
 		'slug'     => 'gia-penthouse-spana-tower-tang-22',
-		'rev'      => 3, // 26/12: hạn thanh toán sớm tháng 01/2027. // 17/12: thêm link về trang Penthouse Spana Tower.
+		'rev'      => 4, // 26/12: hạn thanh toán sớm tháng 01/2027. // 17/12: thêm link về trang Penthouse Spana Tower.
 		'title'    => 'Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ',
 		'excerpt'  => 'Bảng giá tầng 22 (tầng penthouse) tòa S1 Spana Tower tháng 12/2026 có 3 mức theo cách thanh toán: vay, thanh toán theo tiến độ và thanh toán sớm. Căn 1PN 53,3 m² thông thủy chỉ từ khoảng 3,72 tỷ (thanh toán sớm); căn 2PN lớn nhất 96,5 m² khoảng 7,43 – 8,40 tỷ. Hiệp tổng hợp theo loại căn, không ghi mã căn.',
 		'keyword'  => 'giá penthouse Spana Tower',
@@ -4981,6 +4983,8 @@ HTML
 <p>Giá penthouse Spana Tower tầng 22 cho thấy chênh lệch theo dãy rất lớn: cùng diện tích, dãy rẻ hơn có thể tiết kiệm hơn 1 tỷ. Người mua ở thật nên ưu tiên căn hợp hướng nắng, gió; người mua cho thuê nên so tiền chênh với mức giá thuê có thể tăng thêm nhờ view.</p>
 <p>Nếu có sẵn tiền, thanh toán sớm 95% trước 25/01/2027 vẫn giảm khoảng 10,5 – 11,5% so với giá vay (chiết khấu tháng 01/2027 thấp hơn tháng 12 0,5%). Khi so giá penthouse Spana Tower với các tầng thấp hơn, nên so cùng cách thanh toán. Hợp đồng mua bán căn hộ hình thành trong tương lai thực hiện theo <a href="https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-29-2023-QH15-530116.aspx" target="_blank" rel="noopener">Luật Kinh doanh bất động sản</a>; nên đối chiếu phiếu tính giá và tiến độ thanh toán từng căn trước khi ký.</p>
 <p>Tổng quan 52 căn, loại căn từng tòa và mặt bằng tầng 22 xem trang <a href="/penthouse-spana-tower/">penthouse Spana Tower</a>.</p>
+<p>Xem thêm: <a href="/huong-view-penthouse-spana-tower/">hướng view penthouse Spana Tower: chọn tòa S1 hay S2</a>.</p>
+
 HTML
 		,
 		'seo'      => array(
@@ -6002,6 +6006,7 @@ HTML
 	/* ---------------- Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN theo nhu cầu ở / cho thuê. NHÁP chờ anh Hiệp trả lời "đăng". ---------------- */
 	$posts[] = array(
 		'slug'     => 'chon-can-ho-m-riverside-da-nang',
+		'rev'      => 2, // 31/12/2026: thêm link về bài mới.
 		'title'    => 'Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN hợp nhu cầu ở và cho thuê ven sông Hàn',
 		'excerpt'  => 'Chọn căn hộ M Riverside Đà Nẵng thế nào: 89 căn studio, 129 căn 1PN, 89 căn 2PN ven sông Hàn tại số 6 đường 2/9. So sánh diện tích, đơn giá tham khảo, view và nhu cầu ở hay cho thuê.',
 		'keyword'  => 'chọn căn hộ M Riverside Đà Nẵng',
@@ -6050,6 +6055,7 @@ HTML
 <p>Hiệp chia khách thành ba nhóm. Vốn khoảng 3,5 – 5 tỷ, mục tiêu cho thuê ngắn hạn: ưu tiên studio hoặc 1PN nhỏ, hướng sông. Vừa ở vừa cho thuê dài hạn chuyên gia: 1PN diện tích lớn. Mua để gia đình ở: 2PN tầng cao.</p>
 <p>Có ba điểm anh chị cần kiểm tra trước khi chọn căn hộ M Riverside Đà Nẵng. Thứ nhất, đây là căn hộ dịch vụ thương mại; chủ đầu tư công bố đất sử dụng lâu dài và cấp giấy chứng nhận khi đủ điều kiện, nhưng cần đối chiếu kỹ điều khoản sở hữu trong hợp đồng. Thứ hai, dự án có giấy phép xây dựng số 18/GPXD (8/2024) và dự kiến thi công phần thân từ quý IV/2026, nên cần tính thời gian chờ nhận nhà. Thứ ba, giá và chiết khấu áp dụng theo từng thời điểm.</p>
 <p>Chi tiết chiết khấu, phương án thanh toán xem ở bài <a href="/m-riverside-da-nang-gia-chinh-sach/">chính sách M Riverside Đà Nẵng</a>. Nếu muốn so sánh với căn hộ chung cư ven sông cùng khu, anh chị có thể xem <a href="/danang-landmark-can-ho-canh-cau-rong/">Danang Landmark cạnh cầu Rồng</a>. Thông tin đầy đủ về dự án có tại trang <a href="/du-an/m-riverside-da-nang/">M Riverside Đà Nẵng</a>.</p>
+<p>Xem thêm: <a href="/cac-loai-can-ho-danang-landmark/">các loại căn hộ Danang Landmark: 2PN, căn lớn, penthouse và duplex</a>.</p>
 <p class="src">Nguồn: thông tin dự án do chủ đầu tư công bố; <a href="https://dantri.com.vn/bat-dong-san/m-riverside-danang-tien-phong-ung-dung-mo-hinh-urban-resort-20260622090058293.htm" target="_blank" rel="noopener">Dân trí</a>.</p>
 <p>Anh chị cần tư vấn chọn căn hộ M Riverside Đà Nẵng theo đúng ngân sách, view và mục đích, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để nhận mặt bằng, giá tham khảo từng loại căn và chính sách mới nhất.</p>
 HTML

@@ -965,7 +965,7 @@
             "title": "Căn hộ Đà Nẵng sắp bàn giao 2026 – 2027: hơn 20 dự án, mốc nhận nhà từng dự án",
             "publish": "2026-11-19 09:15",
             "file": "bai/can-ho-da-nang-sap-ban-giao-2026-2027.txt",
-            "rev": 4
+            "rev": 5
         },
         {
             "slug": "sun-saphia-residence-co-phai-condotel",
@@ -1888,7 +1888,7 @@
             "title": "Căn duplex Spana Tower tầng 22: thêm tầng lửng, 1PN+ thành khoảng 90 m², 3PN đến 173 m²",
             "publish": "2026-12-08 20:30",
             "file": "bai/can-duplex-spana-tower.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "nguoi-nuoc-ngoai-mua-can-ho-the-filmore",
@@ -2158,7 +2158,7 @@
             "title": "Giá penthouse Spana Tower tầng 22 tòa S1: 1PN chỉ từ khoảng 3,72 tỷ, 2PN gần 97 m² khoảng 7,43 – 8,81 tỷ",
             "publish": "2026-12-14 21:45",
             "file": "bai/gia-penthouse-spana-tower-tang-22.txt",
-            "rev": 3
+            "rev": 4
         },
         {
             "slug": "quy-hoach-khong-gian-ngam-da-nang",
@@ -2313,7 +2313,8 @@
             "slug": "chon-can-ho-m-riverside-da-nang",
             "title": "Chọn căn hộ M Riverside Đà Nẵng: studio, 1PN hay 2PN hợp nhu cầu ở và cho thuê ven sông Hàn",
             "publish": "2026-12-23 17:30",
-            "file": "bai/chon-can-ho-m-riverside-da-nang.txt"
+            "file": "bai/chon-can-ho-m-riverside-da-nang.txt",
+            "rev": 2
         },
         {
             "slug": "2-3-ty-nen-mua-can-ho-nao-da-nang",
