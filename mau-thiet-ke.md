@@ -6,3 +6,7 @@
    - Chu: Montserrat Italic 800 viet hoa cho tieu de (gan giong ban mau), Montserrat 400/500 cho chu nho. Mot dong nho + hai dong lon + mot nhan mau bo goc.
    - Bo cuc tu tren xuong: logo giua 5-8%; tieu de 10-27%; 5 dai doc 27-65%, mep tren cong lom, moi dai mot mau + bieu tuong trang + 2 dong chu + anh tan dan xuong; canh chinh 62-92% de len chan cac dai; thanh lien he bo tron 94-97%.
    - Giu: anh that, khong cat nguoi va toa nha, chu tren nen dam du tuong phan, chu nho nhat 26px o kho 1200.
+4. Nang luc, cot moc, ky niem (nghien cuu tu poster ky niem 22 nam cua mot hang thiet bi bep, anh Hiep gui 31/12/2026), kho 4:5.
+   - Hoc duoc: mot con so lon lam tam; quanh no la cac manh anh hinh quat, moi manh mot con so + 2 dong chu; nen mot mau dam, chi mot mau vang nhan; vien sang manh tach anh khoi nen.
+   - Ban TATI: quat mo nhu mat troi moc, 5 manh cao dan vao giua, vien vang #FCB248, nen xanh ngoc van nuoc, chu Montserrat 800/600; so nam o tam; anh ca doi trai ngang phia duoi, khong cat nguoi.
+   - Chu nam TRONG manh, phia gan tam, tren lop phu xanh dam. So lieu phai co that va khop trang Gioi thieu.
