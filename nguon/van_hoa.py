@@ -227,6 +227,8 @@ from van_hoa_lai import gan as _la
 _la(VH,T)
 from van_hoa_ve_dich import gan as _vd
 _vd(VH,T)
+from van_hoa_nam_moi import gan as _nm
+_nm(VH,T)
 # bai anh Vu: anh Hiep dan an ngay 29/12/2026. Hien lai: bo dau # hai dong duoi, xoa AN o tin_chungnhan.py, lay lai anh tu lich su git
 # from van_hoa_vu import gan as _vu
 # _vu(VH,T)
