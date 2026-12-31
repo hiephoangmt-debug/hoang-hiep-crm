@@ -267,3 +267,4 @@ body h2.vhn{display:flex;align-items:center;gap:22px;margin:clamp(40px,4.4vw,60p
 @media(max-width:760px){.cnp>div,.cnp.bon>div{grid-template-columns:1fr 1fr!important;gap:22px 14px!important;max-width:none!important}.cnp>div b{font-size:14px;line-height:1.45;padding-top:9px}}
 .cnp small{display:block;font-size:14px;padding-top:3px;color:#4b6663}
 .hinhb:has(img[src*="thiep-nam-moi"])::before{display:none}
+.hinhb:has(img[src*="giay-chung-nhan-da-che"])::before{display:none}
