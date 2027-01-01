@@ -96,5 +96,8 @@ $t = preg_replace('/\[([^\]]+)\]\((?:https?:)?[^)]*\)/u', '$1', $t);
 $t = preg_replace('~(?:https?://|www\.)\S+|hiephoangmt\.com\S*~iu', '', $t);
 $t = preg_replace(['/\bem Hiệp\b/u', '/\b(?:anh )?(?:Hoàng )?Hiệp\b(?! (?:hội|hòa|định))/u'], ['em', 'đội TATI'], $t);
 $t = preg_replace(['/giá rẻ/u','/(?<!\p{L})rẻ nhất/u','/(?<!\p{L})rẻ hơn/u','/(?<!\p{L})rẻ(?!\p{L})/u','/(?<!\p{L})đắt nhất/u','/(?<!\p{L})đắt hơn/u','/(?<!\p{L})đắt(?!\p{L})/u'], ['giá tốt','giá thấp nhất','giá thấp hơn','giá tốt','giá cao nhất','giá cao hơn','giá cao'], $t);
+/* mot cach xung ho cho ca khung chat: minh - ban */
+function xungho($t) { return preg_replace(['/(?<!\p{L})(?:Dạ|Vâng)(?: vâng)?(?: ạ)?,? +(?=\p{L})/u', '/\s+ạ(?=[\s.,!?]|$)/u', '/Anh\/chị|Anh chị/u', '/anh\/chị|anh chị/u', '/(?<!\p{L})(?<!trẻ )(?<!anh )(?<!chị )(?<!các )em(?!\p{L}| bé| nhỏ)/u', '/(?<!\p{L})Em(?!\p{L}| bé)/u'], ['', '', 'Bạn', 'bạn', 'mình', 'Mình'], $t); }
+if (!$en) { $t = xungho($t); $t = mb_strtoupper(mb_substr($t, 0, 1)) . mb_substr($t, 1); }
 if ($en) $t = preg_replace('/\b(?:Mr\.? )?(?:Hoang )?(?:Hiep|Hiệp)\b/u', 'the TATI team', $t);
 ra(['ok'=>true, 't'=>trim(preg_replace('/[ \t]{2,}/', ' ', $t)), 'ai'=>$che === 'ai', 'so'=>!empty($d['data']['lead'])]);
