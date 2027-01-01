@@ -2359,7 +2359,7 @@
             "title": "Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m²",
             "publish": "2026-12-27 19:30",
             "file": "bai/gia-dat-cu-the-da-nang-12-2026.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "song-o-fpt-city-da-nang-hop-ai",
@@ -2407,7 +2407,8 @@
             "slug": "he-so-dieu-chinh-gia-dat-2027-da-nang",
             "title": "Hệ số điều chỉnh giá đất 2027 Đà Nẵng: K1 phổ biến 1,5 – 2,5, cao nhất gần 4,9 lần, áp dụng từ 01/01/2027",
             "publish": "2026-12-29 15:00",
-            "file": "bai/he-so-dieu-chinh-gia-dat-2027-da-nang.txt"
+            "file": "bai/he-so-dieu-chinh-gia-dat-2027-da-nang.txt",
+            "rev": 2
         },
         {
             "slug": "cac-loai-can-ho-danang-landmark",
@@ -2448,7 +2449,7 @@
         {
             "slug": "dau-gia-52-khu-dat-da-nang",
             "title": "Đấu giá 52 khu đất Đà Nẵng năm 2027: thêm 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng",
-            "publish": "2099-01-01 00:00",
+            "publish": "2027-01-01 14:00",
             "file": "bai/dau-gia-52-khu-dat-da-nang.txt"
         }
     ]

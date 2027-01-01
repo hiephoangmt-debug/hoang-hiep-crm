@@ -3310,7 +3310,7 @@ HTML
 	/* ---------------- 27/12 – Giá đất cụ thể 3 khu tại Đà Nẵng (QĐ 5986, 5987, 5988/QĐ-UBND) – NHÁP chờ anh Hiệp "đăng". */
 	$posts[] = array(
 		'slug'           => 'gia-dat-cu-the-da-nang-12-2026',
-		'rev'            => 2, // 29/12: link sang hệ số điều chỉnh giá đất 2027.
+		'rev'            => 3, // 01/01/2027: thêm link về bài đấu giá 52 khu đất.
 		'title'          => 'Giá đất cụ thể Đà Nẵng 12/2026: Hòa Cường 343 triệu/m², Như Nguyệt 88,4 triệu/m², Nam Ô 18,1 triệu/m²',
 		'excerpt'        => 'UBND TP Đà Nẵng duyệt giá đất cụ thể cho 3 khu: tòa phức hợp căn hộ – khách sạn ở Hòa Cường 343.090.661 đồng/m² đất ở, lô A1-12 – A1-14 đường Như Nguyệt 88.406.042 đồng/m², khu du lịch sinh thái Nam Ô 18.123.563 đồng/m².',
 		'keyword'        => 'giá đất cụ thể Đà Nẵng',
@@ -3366,6 +3366,7 @@ HTML
 <li><a href="/du-an/the-sunrise-bay-da-phuoc/">The Sunrise Bay</a> (đường Nguyễn Tất Thành, cửa sông Hàn): gần đường Như Nguyệt và cầu Thuận Phước, nơi có ba lô đất thương mại dịch vụ 88,4 triệu/m².</li>
 </ul>
 <p>Anh chị cần so sánh giá căn hộ khu trung tâm, nhắn Zalo 0904 567 009 để Hiệp gửi bảng giá và tình trạng pháp lý từng dự án.</p>
+<p>Xem thêm: <a href="/dau-gia-52-khu-dat-da-nang/">đấu giá 52 khu đất Đà Nẵng năm 2027: 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng</a>.</p>
 <p class="src">Nguồn: <a href="https://baodanang.vn/phe-duyet-gia-dat-tai-mot-so-khu-phuc-hop-khu-du-lich-tren-dia-ban-3362597.html" target="_blank" rel="noopener">Báo Đà Nẵng – Phê duyệt giá đất tại một số khu phức hợp, khu du lịch trên địa bàn (24/12/2026)</a>.</p>
 HTML
 		,
@@ -3391,6 +3392,7 @@ HTML
 	/* ---------------- 29/12 – Hệ số điều chỉnh giá đất 2027 Đà Nẵng (QĐ 193/2026/QĐ-UBND, anh Hiệp gửi văn bản) – NHÁP chờ anh Hiệp "đăng". */
 	$posts[] = array(
 		'slug'           => 'he-so-dieu-chinh-gia-dat-2027-da-nang',
+		'rev'            => 2, // 01/01/2027: thêm link về bài đấu giá 52 khu đất.
 		'title'          => 'Hệ số điều chỉnh giá đất 2027 Đà Nẵng: K1 phổ biến 1,5 – 2,5, cao nhất gần 4,9 lần, áp dụng từ 01/01/2027',
 		'excerpt'        => 'Quyết định 193/2026/QĐ-UBND quy định hệ số điều chỉnh giá đất năm 2027 tại Đà Nẵng, hiệu lực từ 01/01/2027: hệ số K1 hầu hết từ 1,5 đến 2,5, nhóm đường Bàu Nghè 4,89 – 4,91.',
 		'keyword'        => 'hệ số điều chỉnh giá đất 2027 Đà Nẵng',
@@ -3468,6 +3470,7 @@ HTML
 <li><a href="/du-an/sun-riverpolis/">Sun Riverpolis</a>: khu đô thị ven sông, nơi người mua quan tâm tới nghĩa vụ tài chính và tiến độ cấp sổ.</li>
 </ul>
 <p>Anh chị cần kiểm tra tình trạng nghĩa vụ tài chính, sổ đỏ của một lô đất hay dự án cụ thể, nhắn Zalo 0904 567 009 để Hiệp hỗ trợ.</p>
+<p>Xem thêm: <a href="/dau-gia-52-khu-dat-da-nang/">đấu giá 52 khu đất Đà Nẵng năm 2027: 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng</a>.</p>
 <p class="src">Nguồn: Quyết định 193/2026/QĐ-UBND ngày 21/12/2026 của UBND TP Đà Nẵng (văn bản gốc); <a href="https://tuoitre.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-100261229080543369.htm" target="_blank" rel="noopener">Tuổi Trẻ – Đà Nẵng ban hành hệ số điều chỉnh giá đất năm 2027 (29/12/2026)</a>; <a href="https://cafeland.vn/tin-tuc/da-nang-sap-dieu-chinh-he-so-gia-dat-nam-2027-hang-nghin-vi-tri-duoc-de-xuat-giam-157068.html" target="_blank" rel="noopener">CafeLand – dự thảo (24/11/2026)</a>; <a href="https://luatvietnam.vn/dat-dai/quyet-dinh-101-2026-qd-ubnd-da-nang-quy-dinh-he-so-dieu-chinh-gia-dat-2026-440265-d2.html" target="_blank" rel="noopener">Luật Việt Nam – Quyết định 101/2026/QĐ-UBND</a>.</p>
 HTML
 		,
@@ -3501,7 +3504,7 @@ HTML
 		'keyword'        => 'đấu giá 52 khu đất Đà Nẵng',
 		'keywords_extra' => array( 'Trung tâm Phát triển quỹ đất Đà Nẵng', 'đấu giá quyền sử dụng đất Đà Nẵng 2027', '614 lô đất ở', 'tái định cư Chu Lai' ),
 		'project'        => 'dat-nen-dam-sen-sun-riverpolis',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2027-01-01 14:00', // anh Hiệp duyệt "đăng" 01/01/2027.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Giá đất', 'Tái định cư' ),
 		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
