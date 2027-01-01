@@ -63,7 +63,7 @@ function tra_k1($ls, $muc, $en) {
 		elseif ($so && $so <= $tong) $d = [$d[$so - 1]];
 		$goi = preg_match('/^Đường /u', $ten) ? $ten : ($en ? "$ten Street" : "Đường $ten"); $dong = [];
 		$ngo = function ($v) use ($S, $en, $kiet) { $g = array_filter(array_slice($v, 1)); if (!$g) return $kiet ? ($en ? ' (frontage only)' : ' (chỉ có số cho mặt tiền)') : '';
-			if ($kiet) { $p = []; foreach ($g as $i => $x) $p[] = ($en ? 'position ' : 'vị trí ') . ($i + 2) . ' ' . $S($x); return ($en ? '; alleys: ' : '; trong kiệt: ') . implode(', ', $p); }
+			if ($kiet) { $p = []; foreach ($g as $i => $x) $p[] = ($en ? 'position ' : 'vị trí ') . ($i + 2) . ($en ? ' is ' : ' là ') . $S($x); return ($en ? '; alleys: ' : '; trong kiệt: ') . implode(', ', $p); }
 			$a = min($g); $b = max($g); return ($en ? ', alley homes ' : ', nhà trong kiệt ') . ($a === $b ? $S($a) : $S($a) . ($en ? ' to ' : ' đến ') . $S($b)); };
 		$mot = count(array_unique(array_map(fn($s) => implode('|', $s[1]), $d))) === 1;
 		if ($mot) { $o[] = "**$goi**" . ($tong > 1 && count($d) === 1 && $d[0][0] !== '' ? ', ' . ($en ? str_replace(' đến ', ' to ', $d[0][0]) : 'đoạn ' . preg_replace('/^Đoạn /u', '', $d[0][0])) : '') . ($en ? ': the 2027 K coefficient is **' : ': hệ số K năm 2027 là **') . $S($d[0][1][0]) . '**' . ($en ? ' on the street front' : ' với nhà mặt tiền') . $ngo($d[0][1]) . '.'; continue; }
