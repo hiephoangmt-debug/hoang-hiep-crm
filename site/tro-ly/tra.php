@@ -31,7 +31,7 @@ function tra_k1($ls, $muc, $en) {
 	if (preg_match('/(?<!\d)(?:\+?84|0)[ .\-]?[35789](?:[ .\-]?\d){8}(?!\d)/', $q)) return null;
 	foreach (array_reverse(array_slice($ls, 0, -1)) as $m) if ($m['role'] === 'assistant') { $truoc = $m['text']; break; }
 	$hoi = (bool) preg_match('/ (he so|k1|he k|k nam|k 2027|k duong|coefficient|k factor|phu luc iia|bang gia dat|gia dat nha nuoc|land price table) /', $b);
-	$mach = $muc === 'he-so-k' || preg_match('/Phụ lục IIA|Appendix IIA/u', $truoc);
+	$mach = $muc === 'he-so-k' || preg_match('/Phụ lục IIA|Appendix IIA|Quyết định 193|Decision 193|hệ số K/u', $truoc);
 	if (!$hoi && !$mach) return null;
 	if (preg_match('/ (la gi|nghia la|cach tinh|tinh the nao|tinh sao|de lam gi|what is|how is|meaning) /', $b) && !preg_match('/ duong /', $b)) return null;
 	if (!$hoi && preg_match('/ (can ho|du an|chinh sach|mua nha|booking|dat coc|apartment|project) /', $b)) return null;
