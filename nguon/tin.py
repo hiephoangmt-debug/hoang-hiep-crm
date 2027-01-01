@@ -116,5 +116,6 @@ from tin_tu_khoa2 import gan as _tk2;_tk2(TIN)
 from tin_3112 import gan as _cn3;_cn3(TIN)
 from tin_symphony_so import gan as _sy;_sy(TIN)
 from van_hoa_nam_moi import gan_tin as _dt;_dt(TIN)
+from tin_dong_no import gan as _dn2;_dn2(TIN)
 from tin_chungnhan import khoa
 TIN.sort(key=khoa,reverse=True)
