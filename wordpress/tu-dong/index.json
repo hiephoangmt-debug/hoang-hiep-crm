@@ -2444,6 +2444,12 @@
             "title": "Penthouse Cora Tower A1 hay A2: so 24 căn mỗi tòa, số phòng sau tầng lửng và chính sách 01/2027",
             "publish": "2027-01-02 17:30",
             "file": "bai/penthouse-cora-tower-a1-hay-a2.txt"
+        },
+        {
+            "slug": "dau-gia-52-khu-dat-da-nang",
+            "title": "Đấu giá 52 khu đất Đà Nẵng năm 2027: thêm 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng",
+            "publish": "2099-01-01 00:00",
+            "file": "bai/dau-gia-52-khu-dat-da-nang.txt"
         }
     ]
 }

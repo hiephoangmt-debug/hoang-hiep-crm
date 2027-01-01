@@ -3493,5 +3493,111 @@ HTML
 		),
 	);
 
+	/* ---------------- 01/01/2027 – Đấu giá 52 khu đất Đà Nẵng năm 2027 (Trung tâm Phát triển quỹ đất, TTXVN 24/12/2026) – NHÁP chờ anh Hiệp "đăng". */
+	$posts[] = array(
+		'slug'           => 'dau-gia-52-khu-dat-da-nang',
+		'title'          => 'Đấu giá 52 khu đất Đà Nẵng năm 2027: thêm 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng',
+		'excerpt'        => 'Năm 2027, Trung tâm Phát triển quỹ đất TP Đà Nẵng dự kiến đấu giá 52 khu đất lớn và 614 lô đất ở chia lô, phấn đấu thu khoảng 3.500 tỷ đồng, đồng thời tạo lập 1.352 lô tái định cư.',
+		'keyword'        => 'đấu giá 52 khu đất Đà Nẵng',
+		'keywords_extra' => array( 'Trung tâm Phát triển quỹ đất Đà Nẵng', 'đấu giá quyền sử dụng đất Đà Nẵng 2027', '614 lô đất ở', 'tái định cư Chu Lai' ),
+		'project'        => 'dat-nen-dam-sen-sun-riverpolis',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Giá đất', 'Tái định cư' ),
+		'image'          => 'plugin:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg',
+		'image_alt'      => 'Đấu giá 52 khu đất Đà Nẵng năm 2027 – toàn cảnh hai bờ sông Hàn',
+		'content'        => <<<'HTML'
+<p><strong>Đấu giá 52 khu đất Đà Nẵng</strong> là một trong những nhiệm vụ chính năm 2027 của Trung tâm Phát triển quỹ đất thành phố. Bên cạnh 52 khu đất lớn, trung tâm dự kiến đưa ra đấu giá 614 lô đất ở chia lô và phấn đấu thu ngân sách khoảng 3.500 tỷ đồng từ đấu giá quyền sử dụng đất.</p>
+<p>Thông tin được Quyền Giám đốc Trung tâm Phát triển quỹ đất thành phố Nguyễn Minh Nam nêu tại buổi làm việc với Chủ tịch UBND thành phố Nguyễn Mạnh Hùng, theo <a href="https://baotintuc.vn/da-nang-du-kien-dau-gia-52-khu-dat-lon-post1413645.html" target="_blank" rel="noopener">Báo Tin tức – TTXVN</a> ngày 24/12/2026. Bài này tóm tắt kế hoạch đấu giá 52 khu đất Đà Nẵng, kết quả năm 2026 và những điều người mua đất nền nên theo dõi.</p>
+<!--hh-featured-->
+<h2>Đấu giá 52 khu đất Đà Nẵng năm 2027: các con số chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Kế hoạch năm 2027</th></tr></thead>
+<tbody>
+<tr><td>Khu đất lớn dự kiến đấu giá</td><td>52 khu</td></tr>
+<tr><td>Lô đất ở chia lô dự kiến đấu giá</td><td>614 lô</td></tr>
+<tr><td>Mục tiêu thu từ đấu giá quyền sử dụng đất</td><td>Khoảng 3.500 tỷ đồng</td></tr>
+<tr><td>Hồ sơ giải phóng mặt bằng cần triển khai</td><td>23.858 hồ sơ</td></tr>
+<tr><td>Lô đất tái định cư dự kiến tạo lập</td><td>1.352 lô</td></tr>
+</tbody>
+</table>
+<p>Kế hoạch đấu giá 52 khu đất Đà Nẵng nhằm cụ thể hóa nhiệm vụ năm 2027 của thành phố, góp phần vào mục tiêu tăng trưởng GRDP từ 11,5% đến 12%. Đây là số liệu dự kiến; danh mục từng khu đất, vị trí, diện tích và thời gian đấu giá sẽ được công bố trong các thông báo đấu giá riêng.</p>
+
+<h2>Thu ngân sách từ đấu giá 52 khu đất Đà Nẵng so với năm 2026</h2>
+<p>Năm 2026, đấu giá quyền sử dụng đất của trung tâm đạt khoảng 2.788,8 tỷ đồng. Như vậy, mục tiêu khoảng 3.500 tỷ đồng khi đấu giá 52 khu đất Đà Nẵng và 614 lô đất ở năm 2027 cao hơn kết quả năm 2026 khoảng 25%.</p>
+<p>Ngoài đấu giá 52 khu đất Đà Nẵng, trung tâm tiếp tục cho thuê đất ngắn hạn, khai thác các khu đất và cơ sở nhà, đất công đủ điều kiện, phấn đấu 100% cơ sở nhà, đất đang quản lý có phương án xử lý. Năm 2026, trung tâm đã đưa 106 khu đất trống đủ điều kiện vào cho thuê ngắn hạn.</p>
+<!--hh-img:img/da-nang/song-han-toan-canh-flycam-hai-bo-hai-chau-son-tra.jpg|Đấu giá 52 khu đất Đà Nẵng năm 2027 do Trung tâm Phát triển quỹ đất thành phố thực hiện – toàn cảnh hai bờ sông Hàn (ảnh flycam thực tế)-->
+
+<h2>Giải phóng mặt bằng 23.858 hồ sơ cho dự án trọng điểm</h2>
+<p>Song song với đấu giá 52 khu đất Đà Nẵng, nhiệm vụ trọng tâm năm 2027 là đẩy nhanh bồi thường, giải phóng mặt bằng các dự án động lực, trọng điểm, với khoảng 23.858 hồ sơ. Các dự án được ưu tiên gồm:</p>
+<ul>
+<li>Đường sắt tốc độ cao trên trục Bắc – Nam qua Đà Nẵng.</li>
+<li>Đường cao tốc đô thị Đà Nẵng – Chu Lai.</li>
+<li>Khu thương mại tự do Đà Nẵng.</li>
+<li>Luồng Cửa Lở và các quỹ đất thanh toán đối ứng.</li>
+</ul>
+<p>Về tuyến đường nối Đà Nẵng – Chu Lai, anh chị xem thêm bài <a href="/duong-138m-da-nang-chu-lai-6-lan-khoi-cong-2027/">đường 138 m Đà Nẵng – Chu Lai</a>; về khu thương mại tự do, xem bài <a href="/ftz-da-nang-tac-dong-can-ho-ven-bien-2026/">FTZ Đà Nẵng và căn hộ ven biển</a>.</p>
+
+<h2>1.352 lô tái định cư ở Tam Hòa, Tam Anh Bắc, Chu Lai, Bình Hải</h2>
+<p>Trung tâm sẽ tạo lập quỹ đất tái định cư, nghĩa trang phục vụ các dự án trọng điểm. Các khu tái định cư được nêu gồm Tam Hòa, Tam Anh Bắc, Tây Bắc sân bay Chu Lai và ven sông Bình Hải, dự kiến tạo lập 1.352 lô đất tái định cư.</p>
+<p>Đây là quỹ đất bố trí cho người dân có đất bị thu hồi, không thuộc nhóm đấu giá 52 khu đất Đà Nẵng. Các khu tái định cư trước đây phục vụ tuyến cao tốc đô thị, anh chị xem bài <a href="/tai-dinh-cu-cao-toc-noi-thi-da-nang/">tái định cư cao tốc nội thị Đà Nẵng</a>.</p>
+
+<h2>Kết quả năm 2026 của Trung tâm Phát triển quỹ đất</h2>
+<p>Năm 2026 là năm đầu trung tâm hoạt động theo mô hình chính quyền địa phương 2 cấp, sau khi hợp nhất Trung tâm Phát triển quỹ đất thành phố Đà Nẵng (cũ) và Trung tâm Phát triển quỹ đất Quảng Nam (cũ). Kết quả này là nền để trung tâm triển khai đấu giá 52 khu đất Đà Nẵng năm 2027. Đến cuối tháng 12/2026:</p>
+<table>
+<thead><tr><th>Chỉ tiêu</th><th>Kết quả</th></tr></thead>
+<tbody>
+<tr><td>Hồ sơ đã bàn giao mặt bằng</td><td>10.183/11.568 hồ sơ</td></tr>
+<tr><td>Dự án hoàn thành giải phóng mặt bằng</td><td>107/307 dự án</td></tr>
+<tr><td>Mộ đã di dời</td><td>4.722/18.459 ngôi mộ</td></tr>
+<tr><td>Thu từ đấu giá quyền sử dụng đất</td><td>Khoảng 2.788,8 tỷ đồng</td></tr>
+<tr><td>Giải ngân vốn đầu tư công trung tâm làm chủ đầu tư</td><td>99,8% kế hoạch năm</td></tr>
+</tbody>
+</table>
+<p>Chủ tịch UBND thành phố Nguyễn Mạnh Hùng yêu cầu công tác đấu giá quyền sử dụng đất phải triển khai đúng quy định, góp phần tăng thu ngân sách; đồng thời rà soát toàn diện nhà, đất công, tránh để bỏ trống, xuống cấp. Như vậy kế hoạch đấu giá 52 khu đất Đà Nẵng đi cùng yêu cầu minh bạch và đúng quy trình.</p>
+
+<h2>Người mua đất nền nên theo dõi đấu giá 52 khu đất Đà Nẵng thế nào?</h2>
+<p>Các phiên thuộc đợt đấu giá 52 khu đất Đà Nẵng sẽ được đăng trên cổng thông tin đấu giá của thành phố và báo đấu thầu, như các phiên đấu giá đất hiện nay. Ví dụ, ngày 08/01/2027 có một phiên đấu giá quyền sử dụng đất và tài sản gắn liền trên đất tại phường An Hải (theo <a href="https://baodauthau.vn/ngay-08012027-dau-gia-quyen-su-dung-dat-va-tai-san-khac-gan-lien-tren-dat-tai-phuong-an-hai-thanh-pho-da-nang-post215346.html" target="_blank" rel="noopener">Báo Đấu thầu</a>). Mỗi thông báo ghi rõ giá khởi điểm, tiền đặt trước và hạn nộp hồ sơ.</p>
+<p>Trước khi đăng ký đấu giá, anh chị nên đọc kỹ quy hoạch chi tiết của lô đất, mục đích sử dụng và thời hạn nộp tiền. Giá trúng đấu giá là giá do thị trường quyết định, khác với bảng giá đất và <a href="/he-so-dieu-chinh-gia-dat-2027-da-nang/">hệ số điều chỉnh giá đất 2027 Đà Nẵng</a>.</p>
+<!--hh-img:img/nam-hoa-xuan/nam-hoa-xuan-flycam-8-2025-phan-lo-ven-song-ngu-hanh-son-web.jpg|Lô đất ở chia lô phía Nam thành phố – người mua theo dõi đấu giá 52 khu đất Đà Nẵng và 614 lô đất ở năm 2027 (ảnh flycam thực tế 8/2025)-->
+
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Thứ nhất, kế hoạch đấu giá 52 khu đất Đà Nẵng cùng 614 lô đất ở cho thấy nguồn cung đất mới từ Nhà nước sẽ tăng trong năm 2027. Khi danh mục được công bố, anh chị sẽ có thêm lựa chọn ngoài đất nền dự án, nhưng đất đấu giá thường phải nộp tiền nhanh theo thời hạn ghi trong thông báo.</p>
+<p>Thứ hai, phần lớn nguồn lực năm 2027 dồn cho giải phóng mặt bằng đường sắt tốc độ cao, cao tốc Đà Nẵng – Chu Lai và khu thương mại tự do. Khu vực có hạ tầng được bàn giao mặt bằng sớm thường được người mua chú ý trước, nên các khu gần đó trong đợt đấu giá 52 khu đất Đà Nẵng có thể được quan tâm nhiều hơn.</p>
+<p>Thứ ba, kết quả các phiên đấu giá là dữ liệu tham khảo tốt cho giá đất khu vực. Khi khách nhờ Hiệp so sánh một lô đất nền dự án, Hiệp thường đặt cạnh giá trúng đấu giá gần đó và <a href="/gia-dat-cu-the-da-nang-12-2026/">giá đất cụ thể Đà Nẵng 12/2026</a> để xem mức chênh.</p>
+
+<h2>Dự án chịu ảnh hưởng</h2>
+<p>Đấu giá 52 khu đất Đà Nẵng là nguồn cung đất từ Nhà nước, cạnh tranh trực tiếp với đất nền dự án. Các dự án Hiệp đang tư vấn nên theo dõi:</p>
+<ul>
+<li><a href="/du-an/dat-nen-dam-sen-sun-riverpolis/">Đất nền Đầm Sen – Sun Riverpolis</a>: đất nền của Sun Group, người mua thường so sánh với giá đất đấu giá cùng khu vực.</li>
+<li><a href="/du-an/dat-nen-con-dau-hoa-xuan/">Đất nền Cồn Dầu – Hòa Xuân</a>: khu đất ở phía Nam, nơi các phiên đấu giá lô lẻ là mốc tham khảo giá.</li>
+<li><a href="/du-an/sun-riverpolis/">Sun Riverpolis</a>: khu đô thị ven sông Hòa Quý, được hưởng lợi khi hạ tầng phía Nam được giải phóng mặt bằng nhanh.</li>
+</ul>
+<p>Anh chị cần Hiệp theo dõi danh mục đấu giá 52 khu đất Đà Nẵng khi thành phố công bố, nhắn Zalo 0904 567 009.</p>
+<p class="src">Nguồn: <a href="https://baotintuc.vn/da-nang-du-kien-dau-gia-52-khu-dat-lon-post1413645.html" target="_blank" rel="noopener">Báo Tin tức – TTXVN: Đà Nẵng dự kiến đấu giá 52 khu đất lớn (24/12/2026)</a>; <a href="https://www.vietnamplus.vn/thanh-pho-da-nang-du-kien-dau-gia-52-khu-dat-lon-va-614-lo-dat-o-post1156515.vnp" target="_blank" rel="noopener">VietnamPlus</a>; <a href="https://baodauthau.vn/ngay-08012027-dau-gia-quyen-su-dung-dat-va-tai-san-khac-gan-lien-tren-dat-tai-phuong-an-hai-thanh-pho-da-nang-post215346.html" target="_blank" rel="noopener">Báo Đấu thầu – phiên đấu giá 08/01/2027 tại An Hải</a>.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Đấu giá 52 khu đất Đà Nẵng 2027: mục tiêu thu 3.500 tỷ',
+			'desc'      => 'Đấu giá 52 khu đất Đà Nẵng năm 2027 cùng 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng. Xem khu vực ưu tiên, tái định cư và điều người mua đất nền cần biết.',
+			'points'    => array(
+				'Năm 2027, Trung tâm Phát triển quỹ đất TP Đà Nẵng dự kiến đấu giá 52 khu đất lớn và 614 lô đất ở chia lô',
+				'Mục tiêu thu khoảng 3.500 tỷ đồng, cao hơn khoảng 25% so với 2.788,8 tỷ đồng năm 2026',
+				'Giải phóng mặt bằng 23.858 hồ sơ, tạo lập 1.352 lô tái định cư ở Tam Hòa, Tam Anh Bắc, Tây Bắc sân bay Chu Lai, ven sông Bình Hải',
+			),
+			'faq'       => array(
+				array( 'Đấu giá 52 khu đất Đà Nẵng diễn ra khi nào?', 'Trong năm 2027, theo kế hoạch của Trung tâm Phát triển quỹ đất thành phố. Thời gian từng phiên sẽ có trong thông báo đấu giá riêng.' ),
+				array( 'Đà Nẵng đặt mục tiêu thu bao nhiêu từ đấu giá đất năm 2027?', 'Khoảng 3.500 tỷ đồng từ đấu giá 52 khu đất lớn và 614 lô đất ở chia lô; năm 2026 đạt khoảng 2.788,8 tỷ đồng.' ),
+				array( 'Đã có danh sách 52 khu đất chưa?', 'Chưa. Báo chí mới nêu số lượng dự kiến; vị trí, diện tích, giá khởi điểm từng khu sẽ được công bố khi tổ chức đấu giá.' ),
+				array( 'Xem thông báo đấu giá đất Đà Nẵng ở đâu?', 'Trên cổng thông tin đấu giá của thành phố và Báo Đấu thầu; mỗi thông báo ghi giá khởi điểm, tiền đặt trước và hạn nộp hồ sơ.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baotintuc.vn/da-nang-du-kien-dau-gia-52-khu-dat-lon-post1413645.html',
+			'https://www.vietnamplus.vn/thanh-pho-da-nang-du-kien-dau-gia-52-khu-dat-lon-va-614-lo-dat-o-post1156515.vnp',
+			'https://baodauthau.vn/ngay-08012027-dau-gia-quyen-su-dung-dat-va-tai-san-khac-gan-lien-tren-dat-tai-phuong-an-hai-thanh-pho-da-nang-post215346.html',
+		),
+	);
+
 	return $posts;
 }
