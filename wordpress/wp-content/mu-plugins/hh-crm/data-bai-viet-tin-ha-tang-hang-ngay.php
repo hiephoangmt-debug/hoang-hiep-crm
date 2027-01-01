@@ -3612,7 +3612,7 @@ HTML
 		'keyword'        => 'hạ tầng dùng chung cảng Liên Chiểu',
 		'keywords_extra' => array( 'Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên Đà Nẵng', 'khởi công 2027 Đà Nẵng', 'đường ven sông Cu Đê', 'tái định cư Khu thương mại tự do' ),
 		'project'        => 'grand-marina-da-nang',
-		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'schedule'       => '2027-01-02 06:45', // anh Hiệp duyệt "đăng" 02/01/2027.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Cảng Liên Chiểu', 'Liên Chiểu', 'Khu thương mại tự do' ),
 		'image'          => 'plugin:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-toa-thap-va-vinh-da-nang.jpg',
