@@ -205,7 +205,8 @@ def _k(k):
     if 'cot' in k:
         for a,ae,v,c,ce in k['cot']: _t((a,ae));_t((c,ce))
         return dict(cot=[(a,v,c) for a,ae,v,c,ce in k['cot']],n=_t(k['n']))
-    if 'hinh' in k: return dict(hinh=k['hinh'],n=_t(k['n']))
+    if 'vid' in k: return dict(vid=k['vid'],b=k['b'],n=_t(k['n']))
+    if 'hinh' in k: return dict(hinh=k['hinh'],n=_t(k['n']),**({'v':1} if k.get('v') else {}))
     if 'so' in k: return dict(so=[(a if isinstance(a,str) else _t(a),_t(b)) for a,b in k['so']])
     raise ValueError(k)
 def ghep(x,en):

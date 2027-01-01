@@ -268,3 +268,5 @@ body h2.vhn{display:flex;align-items:center;gap:22px;margin:clamp(40px,4.4vw,60p
 .cnp small{display:block;font-size:14px;padding-top:3px;color:#4b6663}
 .hinhb:has(img[src*="thiep-nam-moi"])::before{display:none}
 .hinhb:has(img[src*="giay-chung-nhan-da-che"])::before{display:none}
+
+.vidb{max-width:420px;margin-inline:auto}.vidb video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#06303a;border-radius:6px}

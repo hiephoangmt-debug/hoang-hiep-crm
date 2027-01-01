@@ -125,6 +125,7 @@ def dv_khoi(d):
     if 'h3' in d: return f'<h3>{d["h3"]}</h3>'
     if 'trich' in d: return f'<blockquote class="tri"><p>{d["trich"]}</p></blockquote>'
     if 'luoi' in d: return '<div class="luoi">'+''.join(f'<figure class="hinhb"><img src="../../img/{h}" alt="{E(c)}" loading="lazy"><figcaption>{c}</figcaption></figure>' for h,c in d['luoi'])+'</div>'
+    if 'vid' in d: return f'<figure class="vidb"><video controls preload="none" playsinline width="720" height="1280" poster="/video/{d["b"]}" src="/video/{d["vid"]}" aria-label="{E(d["n"])}"></video>{n}</figure>'
     if 'hinh' in d: return f'<figure class="hinhb{" v" if d.get("v") else ""}"><img src="../../img/{d["hinh"]}" alt="{E(d["n"])}" loading="lazy">{n}</figure>'
     if 'map' in d: return f'<figure class="mapb"><div class="mapt" data-l="{d.get("l",0)}" data-d="{E(json.dumps(d["map"],ensure_ascii=False))}"><ul>'+''.join(f'<li>{x[0]}</li>' for x in d['map'])+'</ul></div>'+n+'</figure>'
 def doan(d): return dv_khoi(d) if isinstance(d,dict) else '<dl class="bg">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in d)+'</dl>' if isinstance(d,list) else f'<p>{d}</p>'
@@ -140,6 +141,7 @@ for x in TIN:
     ld=[{'@context':'https://schema.org','@type':'NewsArticle','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':x.get('dg',DANG),'dateModified':x.get('sua',x.get('dg',DANG)),'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png?v=3'}}},
      {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tin tức','item':W+'tin-tuc/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]},
      {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':b}} for a,b in x['q']]}]
+    if x.get('vid'): ld.append({'@context':'https://schema.org','@type':'VideoObject','name':x['t'],'description':x['m'],'thumbnailUrl':[W+'video/'+x['vid'][1]],'uploadDate':'2027-01-01T08:40:00+07:00','duration':x['vid'][2],'contentUrl':W+'video/'+x['vid'][0]})
     x['h']=f'''<main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>{x['t']}</h1><p class="ngay">{ngay(x['ng'])}Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}.</p>
 <span class="im"><img src="../../img/{x['a']}.jpg" alt="{E(x['alt'])}"></span>
 <p class="mo1">{x['m']}</p><div class="dc1"><h2>Điểm chính</h2><ul>{''.join(f'<li>{k}</li>' for k in x['k'])}</ul></div>
