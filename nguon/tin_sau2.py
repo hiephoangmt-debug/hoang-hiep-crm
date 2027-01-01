@@ -191,7 +191,7 @@ ANH={'fours-tower-toa-f2-thap-mai':('Chọn căn hộ FourS','fours-2pn.jpg','C�
 'truong-thpt-hoa-xuan-da-nang':('Hòa Xuân đang lớn','fours-pho.jpg','Phối cảnh một góc phố ở Hòa Xuân','Artist’s view of a street in Hòa Xuân'),
 'thi-truong-can-ho-da-nang-quy-3-2026':('Mua căn hộ Đà Nẵng lúc này','light-tong.jpg','Phối cảnh dự án căn hộ tại Hòa Xuân, Đà Nẵng','Artist’s view of an apartment project in Hòa Xuân, Da Nang'),
 }
-EN={'Theo dõi trên Facebook':'Follow us on Facebook','Trang Facebook':'Facebook Page'}
+EN={'Theo dõi Facebook TATI Collection':'Follow the TATI Collection Facebook Page','Theo dõi trên Facebook':'Follow us on Facebook','Trang Facebook':'Facebook Page'}
 def _t(p):
     v,e=p
     for a,b in SUA: v=v.replace(a,b);e=e.replace(a,b)

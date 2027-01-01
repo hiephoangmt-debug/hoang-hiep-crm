@@ -142,7 +142,7 @@ for x in TIN:
      {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Trang chủ','item':W},{'@type':'ListItem','position':2,'name':'Tin tức','item':W+'tin-tuc/'},{'@type':'ListItem','position':3,'name':x['t'],'item':u}]},
      {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':b}} for a,b in x['q']]}]
     if x.get('vid'): ld.append({'@context':'https://schema.org','@type':'VideoObject','name':x['t'],'description':x['m'],'thumbnailUrl':[W+'video/'+x['vid'][1]],'uploadDate':'2027-01-01T08:40:00+07:00','duration':x['vid'][2],'contentUrl':W+'video/'+x['vid'][0]})
-    x['h']=f'''<main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>{x['t']}</h1><p class="ngay">{ngay(x['ng'])}Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}.</p>
+    x['h']=f'''<main class="bai"><nav class="ddn" aria-label="Đường dẫn"><a href="../../">Trang chủ</a> / <a href="../">Tin tức</a></nav><h1>{x['t']}</h1><p class="ngay">{ngay(x['ng'])}Đăng bởi TATI Collection ngày {x.get('dgv','25/12/2026')}.</p><p class="tdfb"><a href="https://www.facebook.com/profile.php?id=61598431494652" target="_blank" rel="noopener">Theo dõi Facebook TATI Collection</a></p>
 <span class="im"><img src="../../img/{x['a']}.jpg" alt="{E(x['alt'])}"></span>
 <p class="mo1">{x['m']}</p><div class="dc1"><h2>Điểm chính</h2><ul>{''.join(f'<li>{k}</li>' for k in x['k'])}</ul></div>
 {''.join(f'<section><h2>{h}</h2>'+''.join(map(doan,ds))+'</section>' for h,ds in x['b'])}
