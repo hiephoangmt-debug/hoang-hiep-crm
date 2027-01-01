@@ -106,7 +106,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/tc-mau.sv
 const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))},TV="";
 {js}
 </script>
-<script>const CHAT={{da:"",ten:"",muc:TV||"trang-chu"}}</script><script src="/thu-vien/tro-ly.js?v=2" defer></script><script src="thu-vien/luot.js" defer></script></body>
+<script>const CHAT={{da:"",ten:"",muc:TV||"trang-chu"}}</script><script src="/thu-vien/tro-ly.js?v=3" defer></script><script src="thu-vien/luot.js" defer></script></body>
 </html>'''
 DGG={'gioi-thieu':'gioi-thieu/','bo-suu-tap':'bo-suu-tap/','ban-do':'ban-do/','su-kien':'tin-tuc/','tuyen-dung':'tuyen-dung/','van-hoa':'van-hoa/','lien-he':'lien-he/','trang-chu':'./'}
 body=re.sub(r'href="#([a-z-]+)"',lambda m:f'href="{DGG[m[1]]}"' if m[1] in DGG else m[0],body)
@@ -152,7 +152,7 @@ for x in TIN:
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a><a class="btn" href="https://www.facebook.com/profile.php?id=61598431494652" target="_blank" rel="noopener">Theo dõi trên Facebook</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
 KC=body[body.index('<button id="cb"'):body.index('<script>',body.index('<button id="cb"'))]
-def kchat(da,muc=''): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}",muc:"{muc}"}}</script><script src="/thu-vien/tro-ly.js?v=2" defer></script>'
+def kchat(da,muc=''): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}",muc:"{muc}"}}</script><script src="/thu-vien/tro-ly.js?v=3" defer></script>'
 def trang(tt,mo,u,anh,ld,noi_,sau='../../',da='',muc='bai-tin'):
     f=fonts if sau=='../../' else fonts.replace('../../','../');c=css2 if sau=='../../' else css2.replace('../../','../')
     ft=body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/',f'src="{sau}img/')

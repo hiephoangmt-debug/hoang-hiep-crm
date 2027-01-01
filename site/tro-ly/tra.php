@@ -42,9 +42,9 @@ function tra_k1($ls, $muc, $en) {
 	$S = fn($v) => $en ? str_replace(',', '.', $v) : $v;
 	if (!$n) {
 		$duong = preg_match('/ (duong|street|road) \S+/', $b) && !preg_match('/ duong (nao|nay|do|gi|song|lon|nho|ven|pho) /', $b); $ten = preg_match('/^\s*(?:\p{Lu}[\p{L}]*\s+){1,4}(?:\p{Lu}[\p{L}]*|\d+)\s*\??$/u', $q);
-		if ($duong || ($mach && $ten)) return $en ? 'I could not find that street in Appendix IIA, which lists the K1 coefficient for 12 central wards of Da Nang. Could you check the spelling, or give me the full name with its number? If the house is outside these wards, message us on Zalo 0904 567 009 and we will look it up for you.'
-				: 'Mình chưa tìm thấy tên đường này trong Phụ lục IIA, là phần ghi hệ số K1 của 12 phường trung tâm Đà Nẵng. Bạn xem lại giúp tên đường, ghi đủ cả số phía sau nếu có nhé. Nếu nhà ở ngoài 12 phường này, bạn nhắn Zalo 0904 567 009, bên mình tra giúp.';
-		if ($hoi) return $en ? 'Happy to look it up. Which street is the house on? Add the nearest cross streets if it is a long one, and I will give you the 2027 K1 coefficient.' : 'Mình tra được cho bạn. Nhà mình ở đường nào? Nếu là đường dài, bạn ghi thêm đoạn gần ngã tư nào, mình báo đúng hệ số K1 năm 2027.';
+		if ($duong || ($mach && $ten)) return $en ? 'I could not find that street in the list of 12 central wards. Could you check the full name and number? If the home is in another ward, leave your Zalo number and I will look it up.'
+				: 'Mình chưa thấy tên đường này trong danh sách 12 phường trung tâm. Bạn ghi lại đủ tên và số phía sau giúp mình nhé. Nhà ở phường khác thì để lại số Zalo, mình tìm rồi gửi bạn.';
+		if ($hoi) return $en ? 'I can look it up now. Which street is the home on, and near which crossing?' : 'Mình tra ngay cho bạn. Nhà mình ở đường nào, gần ngã tư nào?';
 		return null;
 	}
 	$con = $b; /* phan con lai cua cau, bo ten duong chinh */
@@ -57,21 +57,21 @@ function tra_k1($ls, $muc, $en) {
 	/* nhieu cau hoi hai duong: "A va B", "A voi B" */
 	$chon = [$n[0]]; if (!$cu && count($n) > 1 && preg_match('/ (doan|tu|den|toi|from|to|gan|between) /', $con) !== 1) { $chon = array_slice($n, 0, 3); $moc = []; }
 	foreach ($chon as $c) foreach ($c['x'] as $x) {
-		if ($x[1] < 0) { $o[] = $en ? "**{$x[2]}**: I do not have this line of the appendix yet. Message Zalo 0904 567 009 and we will check the original page for you." : "**{$x[2]}**: dòng này mình chưa có bản gốc để đối chiếu nên chưa dám báo số. Bạn nhắn Zalo 0904 567 009, bên mình xem lại trang gốc rồi gửi bạn."; continue; }
+		if ($x[1] < 0) { $o[] = $en ? "**{$x[2]}**: we are still checking this street against the original page. I will send you the figure once it is confirmed." : "**{$x[2]}**: đường này mình đang đối chiếu với trang gốc, chưa báo vội để bạn khỏi tính nhầm. Có số chính xác mình gửi bạn ngay."; continue; }
 		[$ten, $trang, $ph, $d] = $K['L'][$x[1]]; $tong = count($d); $tr[$trang] = 1;
 		if ($tong > 1 && $moc) { $diem = array_map(function ($s) use ($moc) { $z = k_khong(k_thuong($s[0])); $p = 0; foreach ($moc as $v) if (strpos($z, " $v ") !== false) $p++; return $p; }, $d); $max = max($diem); if ($max > 0) $d = array_values(array_filter($d, fn($_, $i) => $diem[$i] === $max, ARRAY_FILTER_USE_BOTH)); }
 		elseif ($so && $so <= $tong) $d = [$d[$so - 1]];
-		$dau = "**" . ($en ? (preg_match('/^Đường /u', $ten) ? $ten : "$ten Street") : (preg_match('/^Đường /u', $ten) ? $ten : "Đường $ten")) . '**' . ($ph ? ($en ? ' (ward: ' : ' (phường ') . implode(', ', $ph) . ')' : '');
-		$dong = []; foreach ($d as $s) {
-			$doan = $s[0] === '' ? ($en ? 'Whole street' : 'Cả tuyến') : ($en ? ucfirst(str_replace([' đến ', 'Đoạn ', 'cuối đường', 'cầu '], [' to ', 'Section ', 'the end', 'bridge '], $s[0])) : mb_strtoupper(mb_substr($s[0], 0, 1)) . mb_substr($s[0], 1));
-			$a = '- ' . $doan . ': **' . $S($s[1][0]) . '**';
-			if ($kiet || count($d) <= 1) { $p = []; foreach (array_slice($s[1], 1) as $i => $g) if ($g !== '') $p[] = ($en ? 'position ' : 'vị trí ') . ($i + 2) . ': ' . $S($g); if ($p) $a .= ($en ? '. In the alleys, ' : '. Trong kiệt, ') . implode('; ', $p); elseif ($kiet) $a .= $en ? '. The appendix gives position 1 only' : '. Phụ lục chỉ ghi vị trí 1'; }
-			$dong[] = $a;
-		}
-		$o[] = $dau . ($en ? ', 2027 K1 coefficient, street frontage:' : ', hệ số K1 năm 2027, nhà mặt tiền:') . "\n" . implode("\n", $dong);
+		$goi = preg_match('/^Đường /u', $ten) ? $ten : ($en ? "$ten Street" : "Đường $ten"); $dong = [];
+		$ngo = function ($v) use ($S, $en, $kiet) { $g = array_filter(array_slice($v, 1)); if (!$g) return $kiet ? ($en ? ' (frontage only)' : ' (chỉ có số cho mặt tiền)') : '';
+			if ($kiet) { $p = []; foreach ($g as $i => $x) $p[] = ($en ? 'position ' : 'vị trí ') . ($i + 2) . ' ' . $S($x); return ($en ? '; alleys: ' : '; trong kiệt: ') . implode(', ', $p); }
+			$a = min($g); $b = max($g); return ($en ? ', alley homes ' : ', nhà trong kiệt ') . ($a === $b ? $S($a) : $S($a) . ($en ? ' to ' : ' đến ') . $S($b)); };
+		$mot = count(array_unique(array_map(fn($s) => implode('|', $s[1]), $d))) === 1;
+		if ($mot) { $o[] = "**$goi**" . ($tong > 1 && count($d) === 1 && $d[0][0] !== '' ? ', ' . ($en ? str_replace(' đến ', ' to ', $d[0][0]) : 'đoạn ' . preg_replace('/^Đoạn /u', '', $d[0][0])) : '') . ($en ? ': the 2027 K coefficient is **' : ': hệ số K năm 2027 là **') . $S($d[0][1][0]) . '**' . ($en ? ' on the street front' : ' với nhà mặt tiền') . $ngo($d[0][1]) . '.'; continue; }
+		foreach ($d as $s) $dong[] = '- ' . ($en ? ucfirst(str_replace([' đến ', 'Đoạn ', 'cuối đường', 'cầu '], [' to ', 'Section ', 'the end', 'bridge '], $s[0])) : mb_strtoupper(mb_substr($s[0], 0, 1)) . mb_substr($s[0], 1)) . ': **' . $S($s[1][0]) . '**' . ($kiet ? $ngo($s[1]) : '');
+		$o[] = "**$goi**" . ($en ? ', 2027 K coefficient on the street front:' : ', hệ số K năm 2027 nhà mặt tiền:') . "\n" . implode("\n", $dong);
 	}
-	$tr = array_keys($tr); sort($tr); $t = ($gan ? ($en ? "The closest name I found is this one:\n\n" : "Mình tìm thấy tên gần giống nhất là:\n\n") : '') . implode("\n\n", $o);
-	if ($tr) $t .= "\n\n" . ($en ? 'Source: Decision 193/2026/QĐ-UBND, Appendix IIA, page ' . implode(', ', $tr) . ', in force from 01/01/2027. This is the coefficient the State applies to the land price table, not a selling price.' : 'Nguồn: Quyết định 193/2026/QĐ-UBND, Phụ lục IIA, trang ' . implode(', ', $tr) . ', áp dụng từ 01/01/2027. Đây là hệ số Nhà nước nhân với bảng giá đất, không phải giá mua bán.');
-	if (preg_match('/ (bang gia dat|gia dat|land price) /', $b)) $t .= $en ? ' For the land price table itself, message Zalo 0904 567 009 and we will send the figure for your section.' : ' Còn mức trong bảng giá đất của đoạn này, bạn nhắn Zalo 0904 567 009, bên mình gửi đúng số.';
-	return $t . ($tr ? ($en ? ' Would you like me to check another street?' : ' Bạn cần tra thêm đường nào nữa không?') : '');
+	$tr = array_keys($tr); sort($tr);
+	$t = ($gan ? ($en ? "The closest name I found:\n\n" : "Mình thấy tên gần giống nhất là:\n\n") : '') . implode("\n\n", $o);
+	if ($tr) $t .= "\n\n" . ($en ? 'It is used for land charges, not as a selling price. Source: Decision 193/2026, page ' . implode(', ', $tr) . '.' : 'Số này dùng khi tính tiền đất với Nhà nước, không phải giá mua bán. Nguồn: Quyết định 193/2026, trang ' . implode(', ', $tr) . '.');
+	return $t;
 }
