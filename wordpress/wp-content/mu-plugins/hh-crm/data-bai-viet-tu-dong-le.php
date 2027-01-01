@@ -260,7 +260,7 @@ HTML
 		'keywords_extra' => array( 'khu đô thị sinh thái Hòa Xuân', 'đất nền Hòa Xuân', 'trường học Cẩm Lệ', 'Cồn Dầu Hòa Xuân' ),
 		'project'  => 'sun-neo-city',
 		'schedule' => '2026-10-22 17:00',
-		'rev'      => 7, // 17/12: thêm bản đồ vị trí khu đất trên nền OpenStreetMap.
+		'rev'      => 8, // 01/01/2027: thêm link về bài mới.
 		'category' => 'Thị trường',
 		'tags'     => array( 'Hạ tầng Đà Nẵng', 'Hòa Xuân', 'Trường học' ),
 		'image'    => 'plugin:img/tin-tuc/truong-tieu-hoc-hoa-xuan.jpg',
@@ -305,6 +305,7 @@ HTML
 </ul>
 <h2>Dự án quanh khu vực</h2>
 <p>Xem thông tin <a href="/du-an/sun-neo-city/">Sun NeO City (Khu đô thị sinh thái Hòa Xuân)</a>, phân khu <a href="/du-an/dat-nen-con-dau-hoa-xuan/">đất nền Cồn Dầu Hòa Xuân</a> và <a href="/du-an/euro-village-2/">Euro Village 2</a> ven sông.</p>
+<p>Xem thêm: <a href="/tien-ich-quanh-dat-nen-con-dau/">tiện ích quanh đất nền Cồn Dầu, Hòa Xuân</a>.</p>
 <p>Cần tìm lô đất, nhà phố gần trường tiểu học Hòa Xuân hoặc kiểm tra quy hoạch một lô ở Hòa Xuân, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p>Cập nhật 16/12/2026: thành phố đã duyệt chủ trương đầu tư <a href="/truong-thpt-hoa-xuan/">trường THPT Hòa Xuân</a> quy mô 50 lớp, 2.250 học sinh.</p>
 HTML

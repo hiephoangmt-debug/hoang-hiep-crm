@@ -1140,7 +1140,7 @@ HTML
 		'keywords_extra' => array( 'bán đảo Sơn Trà', 'quy hoạch 1/500 Sơn Trà', 'biệt thự Sơn Trà', 'bất động sản Sơn Trà' ),
 		'project'        => 'the-camellia-son-tra',
 		'schedule'       => '2026-11-20 06:45',
-		'rev'            => 3, // 20/11: ảnh The Camellia chưa có trên web → đổi ảnh có sẵn; rev 3: ảnh đại diện là ảnh thực tế anh Hiệp gửi (tu-dong/bia-bai).
+		'rev'            => 4, // 01/01/2027: thêm link về bài mới.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Sơn Trà', 'Quy hoạch Đà Nẵng', 'Biệt thự' ),
 		'image'          => 'plugin:img/peninsula/peninsula-da-nang-tien-do-6-2026-ben-song-han-ban-dao-son-tra.jpg',
@@ -1177,6 +1177,7 @@ HTML
 <li><a href="/du-an/peninsula-da-nang/">Peninsula Đà Nẵng</a>: bên bờ Đông sông Hàn, view trực diện núi Sơn Trà.</li>
 </ul>
 <p>Xem thêm tổng quan <a href="/bat-dong-san-son-tra-2026/">bất động sản Sơn Trà 2026</a> và bài <a href="/cong-bo-quy-hoach-chung-2050-aeon-mall-hoa-xuan/">công bố Quy hoạch chung Đà Nẵng 2050</a>. Cần tư vấn căn hộ, nhà phố quanh chân bán đảo sau khi hủy quy hoạch khu biệt thự Sơn Trà, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Xem thêm: <a href="/vi-tri-hiyori-aqua-tower/">vị trí HIYORI Aqua Tower ở Sơn Trà</a>.</p>
 <p class="src">Nguồn: <a href="https://tuoitre.vn/da-nang-chinh-thuc-huy-quy-hoach-du-an-khu-biet-thu-tai-ban-dao-son-tra-10026111916590273.htm">Tuổi Trẻ</a>; <a href="https://vnexpress.net/da-nang-huy-quy-hoach-khu-biet-thu-25-6-ha-tren-ban-dao-son-tra-5146783.html">VnExpress</a>; <a href="https://tuoitre.vn/se-xoa-so-quy-hoach-khu-biet-thu-tren-ban-dao-son-tra-nguoi-dan-duoc-lay-y-kien-2026050810221295.htm">Tuổi Trẻ (5/2026)</a>. Nội dung theo báo chí đưa tin về quyết định của UBND TP Đà Nẵng ngày 19/11/2026.</p>
 HTML
 		,
@@ -2591,7 +2592,7 @@ HTML
 	/* ---------------- 14/12 10:30 – Aeon Mall Hòa Xuân: quy mô theo thiết kế ---------------- */
 	$posts[] = array(
 		'slug'           => 'aeon-mall-hoa-xuan',
-		'rev'            => 4, // 16/12: thêm link về bài trường THPT Hòa Xuân.
+		'rev'            => 5, // 01/01/2027: thêm link về bài mới.
 		'title'          => 'Aeon Mall Hòa Xuân: 1 hầm, 5 tầng, gần 127.000 m² sàn – trung tâm thương mại lớn nhất Đà Nẵng và tác động tới Hòa Xuân',
 		'excerpt'        => 'Aeon Mall Hòa Xuân theo thiết kế có 1 tầng hầm, 5 tầng cao, tổng sàn gần 127.000 m², khu đất 101.800 m², vốn hơn 4.300 tỷ đồng; lớn gấp khoảng 3,5 lần Aeon Mall Thanh Khê. Phối cảnh mới và tác động tới bất động sản Hòa Xuân, Cẩm Lệ.',
 		'keyword'        => 'Aeon Mall Hòa Xuân',
@@ -2641,6 +2642,7 @@ HTML
 <li><a href="/du-an/fours-tower/">Sun FourS Tower</a> – cụm căn hộ Sun Group khu Nam Hòa Xuân, cách khu Hòa Xuân qua sông.</li>
 </ul>
 <p>Cần bảng giá căn hộ Sun Group tại Hòa Xuân hoặc so khoảng cách một căn cụ thể tới khu đất Aeon Mall Hòa Xuân, liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>Xem thêm: <a href="/tien-ich-quanh-dat-nen-con-dau/">tiện ích quanh đất nền Cồn Dầu, Hòa Xuân</a>.</p>
 <p class="src">Nguồn về Aeon Mall Hòa Xuân: thông số thiết kế (1 hầm, 5 tầng, gần 127.000 m² sàn, khoảng 59.000 m² cho thuê) theo tài liệu giới thiệu dự án anh Hiệp nhận ngày 14/12/2026; The Leader (diện tích đất, sàn, vốn, hợp tác BIM Group); CafeLand (kế hoạch khởi công tháng 11/2026, hạ tầng quanh khu đất, AEON MALL Thanh Khê); Báo Đại biểu Nhân dân (quy mô gấp 3,5 lần Thanh Khê). Ảnh: phối cảnh Aeon Mall Hòa Xuân; ảnh thật tiến độ Spana Tower 11/2026.</p>
 <p>Cũng tại Hòa Xuân: <a href="/truong-thpt-hoa-xuan/">trường THPT Hòa Xuân</a> vừa được duyệt chủ trương đầu tư ngày 14/12/2026.</p>
 HTML

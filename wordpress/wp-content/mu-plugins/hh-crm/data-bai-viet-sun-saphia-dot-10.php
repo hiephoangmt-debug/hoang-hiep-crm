@@ -690,6 +690,7 @@ HTML
 	/* ---------------- 22/11 16:30 – Đi Sơn Trà ---------------- */
 	$posts[] = array(
 		'slug'     => 'sun-saphia-residence-di-son-tra',
+		'rev'            => 2, // 01/01/2027: thêm link về bài mới.
 		'title'    => 'Từ Sun Saphia Residence đi bán đảo Sơn Trà: chùa Linh Ứng, voọc chà vá chân nâu và lịch trình nửa ngày',
 		'excerpt'  => 'Bán đảo Sơn Trà là điểm đến gần nhất để khách ở biển Sơn Thủy ngắm toàn cảnh Đà Nẵng. Hướng dẫn đi từ Sun Saphia Residence lên Sơn Trà: khoảng cách ước tính, chùa Linh Ứng Bãi Bụt, quy định bảo tồn và lịch trình gợi ý.',
 		'keyword'  => 'Sun Saphia Residence đi Sơn Trà',
@@ -738,6 +739,7 @@ HTML
 <h2>Nhận định của Hoàng Hiệp</h2>
 <p>Sun Saphia Residence đi Sơn Trà chưa tới 40 phút theo cung đường ven biển đẹp nhất thành phố. Đây là điểm cộng nhỏ nhưng thực tế cho căn hộ ven biển phía Nam. Xem thêm bài {$review}.</p>
 {$cta}
+<p>Xem thêm: <a href="/vi-tri-hiyori-aqua-tower/">vị trí HIYORI Aqua Tower ở Sơn Trà</a>.</p>
 <p class="src">Nguồn: thông tin voọc chà vá chân nâu theo Báo Văn hóa; cảnh quan Sơn Trà theo VnExpress; tượng Quan Thế Âm 67 m, khoảng cách tới trung tâm theo các trang du lịch; khoảng cách từ dự án là ước tính theo bản đồ. Bài tham khảo.</p>
 HTML
 		,
