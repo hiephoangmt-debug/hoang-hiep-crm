@@ -2452,6 +2452,12 @@
             "title": "Đấu giá 52 khu đất Đà Nẵng năm 2027: thêm 614 lô đất ở, mục tiêu thu 3.500 tỷ đồng",
             "publish": "2027-01-01 14:00",
             "file": "bai/dau-gia-52-khu-dat-da-nang.txt"
+        },
+        {
+            "slug": "ha-tang-dung-chung-cang-lien-chieu",
+            "title": "Hạ tầng dùng chung cảng Liên Chiểu: phần còn lại 6.209 tỷ đồng dự kiến khởi công tháng 5/2027",
+            "publish": "2099-01-01 00:00",
+            "file": "bai/ha-tang-dung-chung-cang-lien-chieu.txt"
         }
     ]
 }

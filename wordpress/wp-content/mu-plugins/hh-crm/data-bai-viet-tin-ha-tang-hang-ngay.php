@@ -3604,5 +3604,104 @@ HTML
 		),
 	);
 
+	/* ---------------- 02/01/2027 – Hạ tầng dùng chung còn lại cảng Liên Chiểu 6.209 tỷ, khởi công 5/2027 (Báo Đầu tư 31/12/2026) – NHÁP chờ anh Hiệp "đăng". */
+	$posts[] = array(
+		'slug'           => 'ha-tang-dung-chung-cang-lien-chieu',
+		'title'          => 'Hạ tầng dùng chung cảng Liên Chiểu: phần còn lại 6.209 tỷ đồng dự kiến khởi công tháng 5/2027',
+		'excerpt'        => 'Phần cơ sở hạ tầng dùng chung còn lại của cảng Liên Chiểu có tổng mức đầu tư 6.209,5 tỷ đồng, dự kiến phê duyệt dự án tháng 1/2027 và khởi công tháng 5/2027, cùng nhiều dự án tái định cư, giao thông khác.',
+		'keyword'        => 'hạ tầng dùng chung cảng Liên Chiểu',
+		'keywords_extra' => array( 'Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên Đà Nẵng', 'khởi công 2027 Đà Nẵng', 'đường ven sông Cu Đê', 'tái định cư Khu thương mại tự do' ),
+		'project'        => 'grand-marina-da-nang',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Cảng Liên Chiểu', 'Liên Chiểu', 'Khu thương mại tự do' ),
+		'image'          => 'plugin:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-toa-thap-va-vinh-da-nang.jpg',
+		'image_alt'      => 'Hạ tầng dùng chung cảng Liên Chiểu khởi công 2027 – khu vực vịnh Đà Nẵng phía Liên Chiểu',
+		'content'        => <<<'HTML'
+<p><strong>Hạ tầng dùng chung cảng Liên Chiểu</strong> – phần còn lại – sẽ được Đà Nẵng khởi công trong tháng 5/2027, với tổng mức đầu tư hơn 6.209 tỷ đồng. Đây là một trong 23 dự án Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố dự kiến khởi công trong năm 2027.</p>
+<p>Thông tin được <a href="https://baodautu.vn/da-nang-se-khoi-cong-ben-cang-lien-chieu-phan-ha-tang-dung-chung-con-lai-trong-nam-2027-d770384.html" target="_blank" rel="noopener">Báo Đầu tư</a> đăng ngày 31/12/2026. Bài này tóm tắt tiến độ phần hạ tầng dùng chung cảng Liên Chiểu còn lại, lịch khởi công các dự án khác trong năm 2027 và điều người mua nhà đất khu Liên Chiểu nên theo dõi.</p>
+<!--hh-featured-->
+<h2>Hạ tầng dùng chung cảng Liên Chiểu còn lại: các mốc chính</h2>
+<table>
+<thead><tr><th>Nội dung</th><th>Chi tiết</th></tr></thead>
+<tbody>
+<tr><td>Tên dự án</td><td>Đầu tư xây dựng Bến cảng Liên Chiểu, thành phố Đà Nẵng – Phần cơ sở hạ tầng dùng chung còn lại</td></tr>
+<tr><td>Tổng mức đầu tư</td><td>6.209,508 tỷ đồng</td></tr>
+<tr><td>Vốn trung hạn ngân sách Trung ương 2026 – 2030 (đề xuất)</td><td>5.000 tỷ đồng</td></tr>
+<tr><td>Chủ đầu tư</td><td>Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên TP Đà Nẵng</td></tr>
+<tr><td>Hồ sơ</td><td>Báo cáo nghiên cứu khả thi đã trình Bộ Xây dựng thẩm định</td></tr>
+<tr><td>Phê duyệt dự án</td><td>Dự kiến tháng 1/2027</td></tr>
+<tr><td>Khởi công</td><td>Dự kiến tháng 5/2027</td></tr>
+</tbody>
+</table>
+<p>Năm 2026, ban quản lý đã trình HĐND thành phố quyết định chủ trương đầu tư dự án với tổng mức 6.209,508 tỷ đồng, làm cơ sở để Bộ Tài chính tổng hợp, trình Thủ tướng giao kế hoạch vốn trung hạn nguồn ngân sách Trung ương giai đoạn 2026 – 2030 là 5.000 tỷ đồng cho phần hạ tầng dùng chung cảng Liên Chiểu còn lại.</p>
+
+<h2>Hạ tầng dùng chung cảng Liên Chiểu khác gì bến container?</h2>
+<p>Cảng Liên Chiểu gồm nhiều hạng mục. Giai đoạn 1 của hạ tầng dùng chung cảng Liên Chiểu đã hoàn thành trong năm 2026. Phần hạ tầng dùng chung cảng Liên Chiểu còn lại là hạng mục vốn ngân sách, tiếp nối giai đoạn này.</p>
+<p>Bến cảng container là dự án riêng do liên danh nhà đầu tư triển khai, tổng vốn khoảng 45.268 tỷ đồng, đón tàu 18.000 TEU. Anh chị xem chi tiết ở bài <a href="/cang-lien-chieu-45268-ty-tau-18000-teu/">cảng Liên Chiểu 45.268 tỷ, tàu 18.000 TEU</a>. Hai phần đi cùng nhau: hạ tầng dùng chung càng sớm xong thì bến container càng sớm khai thác.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-toa-thap-va-vinh-da-nang.jpg|Khu vực ven vịnh Đà Nẵng phía Liên Chiểu, nơi hạ tầng dùng chung cảng Liên Chiểu dự kiến khởi công tháng 5/2027 (phối cảnh dự án Grand Marina, chủ đầu tư)-->
+
+<h2>Lịch khởi công năm 2027 của Ban Quản lý dự án ưu tiên</h2>
+<p>Ban đang quản lý 90 dự án, gồm 50 dự án chuyển tiếp đang thi công và 40 dự án chuẩn bị đầu tư. Năm 2027, ban dự kiến khởi công 23/29 dự án. Ngoài hạ tầng dùng chung cảng Liên Chiểu, các mốc đã được nêu gồm:</p>
+<table>
+<thead><tr><th>Thời gian</th><th>Dự án dự kiến khởi công</th></tr></thead>
+<tbody>
+<tr><td>Tháng 1/2027</td><td>Khu tái định cư phục vụ giải tỏa các khu chức năng thuộc Khu thương mại tự do</td></tr>
+<tr><td>Tháng 1/2027</td><td>Khu tái định cư số 2 thuộc tiểu dự án bồi thường, tái định cư đường cao tốc đoạn Hòa Liên – Túy Loan</td></tr>
+<tr><td>Tháng 4/2027</td><td>Cải tạo đường Nguyễn Phước Chu – Tạ Quang Bửu nối đường tránh Nam Hải Vân</td></tr>
+<tr><td>Tháng 4/2027</td><td>Khu tái định cư số 5 phục vụ giải tỏa đường cao tốc nội thị trung tâm – Chu Lai (xã Thăng Bình)</td></tr>
+<tr><td>Tháng 5/2027</td><td>Phần cơ sở hạ tầng dùng chung còn lại của bến cảng Liên Chiểu</td></tr>
+<tr><td>Tháng 5/2027</td><td>Tuyến đường ven sông Cu Đê kết nối Khu thương mại tự do</td></tr>
+<tr><td>Tháng 5/2027</td><td>Khu tái định cư số 2 phục vụ giải tỏa đường cao tốc nội thị trung tâm – Chu Lai (phường Điện Bàn Đông)</td></tr>
+</tbody>
+</table>
+<p>Năm 2027, ban được giao dự toán chi đầu tư công hơn 3.812 tỷ đồng, trong đó có hạ tầng dùng chung cảng Liên Chiểu, và đặt mục tiêu giải ngân 100%. Các khu tái định cư cho tuyến cao tốc Hòa Liên – Túy Loan, anh chị xem bài <a href="/tai-dinh-cu-huong-tra-hoa-lien-tuy-loan/">tái định cư Hòa Liên – Túy Loan</a>.</p>
+
+<h2>Kết quả năm 2026: giải ngân 100% kế hoạch</h2>
+<p>Tính đến ngày 18/12/2026, ban đã giải ngân hơn 1.811 tỷ đồng, đạt 100% kế hoạch vốn năm 2026. Ban cũng hoàn thành đấu thầu, ký hợp đồng 240 gói thầu với tổng giá trị 3.107 tỷ đồng, tiết kiệm sau đấu thầu 36,7 tỷ đồng.</p>
+<p>Trước khi chuyển sang hạ tầng dùng chung cảng Liên Chiểu còn lại, trong năm 2026 ban đã triển khai 11 dự án trọng điểm, trong đó có bến cảng container Liên Chiểu, nâng cấp mở rộng đường tránh Nam hầm Hải Vân, tuyến đường ven sông Cu Đê nối cảng Liên Chiểu đến nút giao cao tốc Bắc – Nam và khu tái định cư phục vụ Khu thương mại tự do. Về đường tránh Nam Hải Vân, xem bài <a href="/duong-tranh-nam-hai-van-6-lan-lien-chieu/">đường tránh Nam Hải Vân 6 làn</a>.</p>
+
+<h2>Hạ tầng dùng chung cảng Liên Chiểu tác động gì tới nhà đất Liên Chiểu?</h2>
+<p>Cảng Liên Chiểu, Khu thương mại tự do và đường ven sông Cu Đê nằm cùng một trục phía Tây Bắc thành phố. Khi hạ tầng dùng chung cảng Liên Chiểu khởi công cùng đường ven sông Cu Đê (cùng tháng 5/2027), khu vực Hòa Hiệp, Hòa Khánh có thêm việc làm logistics và nhu cầu nhà ở cho người lao động.</p>
+<p>Tổng quan cơ hội nhà đất quanh cảng, anh chị xem bài <a href="/bat-dong-san-lien-chieu-cang-lien-chieu/">bất động sản Liên Chiểu và cảng Liên Chiểu</a>; quy hoạch Khu thương mại tự do xem bài <a href="/ha-tang-khu-thuong-mai-tu-do-da-nang-2045/">hạ tầng Khu thương mại tự do Đà Nẵng</a>.</p>
+<!--hh-img:img/grand-marina-da-nang/grand-marina-da-nang-phoi-canh-nhin-ra-bien-nguyen-tat-thanh.jpg|Tuyến biển Nguyễn Tất Thành, Liên Chiểu – khu vực hưởng lợi khi hạ tầng dùng chung cảng Liên Chiểu được đầu tư (phối cảnh dự án Grand Marina, chủ đầu tư)-->
+
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<p>Thứ nhất, hạ tầng dùng chung cảng Liên Chiểu mới ở bước trình thẩm định báo cáo nghiên cứu khả thi, dự kiến phê duyệt tháng 1/2027. Mốc khởi công tháng 5/2027 là kế hoạch; anh chị nên theo dõi quyết định phê duyệt dự án trước khi coi đây là việc chắc chắn.</p>
+<p>Thứ hai, nhóm khởi công tháng 1 và tháng 4/2027 chủ yếu là khu tái định cư. Đây là bước mở đường cho giải phóng mặt bằng Khu thương mại tự do và cao tốc nội thị trung tâm – Chu Lai, nên tác động tới giá đất sẽ đến sau, khi đường và cảng hình thành.</p>
+<p>Thứ ba, với người mua căn hộ ven biển Liên Chiểu, khi khách hỏi Hiệp nên chờ cảng xong rồi mới mua hay không, Hiệp thường khuyên xem tiến độ đường ven sông Cu Đê và đường tránh Nam Hải Vân, vì đó là hai tuyến đi lại hằng ngày của cư dân, quan trọng không kém hạ tầng dùng chung cảng Liên Chiểu.</p>
+
+<h2>Dự án chịu ảnh hưởng</h2>
+<p>Các dự án gần hạ tầng dùng chung cảng Liên Chiểu mà Hiệp đang theo dõi:</p>
+<ul>
+<li><a href="/du-an/grand-marina-da-nang/">Grand Marina Đà Nẵng</a>: căn hộ trên biển Nguyễn Tất Thành, Liên Chiểu, cùng khu vực vịnh với cảng và Khu thương mại tự do.</li>
+<li><a href="/du-an/futa-kim-phat-c5b-lien-chieu/">FUTA Kim Phát C5B</a>: dự án nhà ở tại Liên Chiểu, gần trục kết nối cảng, Khu thương mại tự do và khu công nghiệp.</li>
+<li><a href="/du-an/vinhomes-hai-van-bay/">Vinhomes Hải Vân Bay</a>: khu đô thị phía Bắc vịnh Đà Nẵng, hưởng lợi từ đường tránh Nam Hải Vân và hạ tầng phía Tây Bắc.</li>
+</ul>
+<p>Anh chị cần Hiệp cập nhật tiến độ hạ tầng dùng chung cảng Liên Chiểu và hạ tầng phía Tây Bắc khi chọn căn hộ Liên Chiểu, nhắn Zalo 0904 567 009.</p>
+<p class="src">Nguồn: <a href="https://baodautu.vn/da-nang-se-khoi-cong-ben-cang-lien-chieu-phan-ha-tang-dung-chung-con-lai-trong-nam-2027-d770384.html" target="_blank" rel="noopener">Báo Đầu tư – Đà Nẵng sẽ khởi công Bến cảng Liên Chiểu, phần hạ tầng dùng chung còn lại trong năm 2027 (31/12/2026)</a>; <a href="https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html" target="_blank" rel="noopener">VnExpress – Đà Nẵng thúc đẩy mở rộng sân bay, bến cảng trong năm 2027 (08/12/2026)</a>.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'Hạ tầng dùng chung cảng Liên Chiểu 6.209 tỷ khởi công 5/2027',
+			'desc'      => 'Hạ tầng dùng chung cảng Liên Chiểu còn lại vốn 6.209 tỷ đồng, dự kiến khởi công tháng 5/2027. Xem lịch khởi công 2027 và tác động tới nhà đất Liên Chiểu.',
+			'points'    => array(
+				'Phần cơ sở hạ tầng dùng chung còn lại của cảng Liên Chiểu có tổng mức đầu tư 6.209,508 tỷ đồng',
+				'Báo cáo nghiên cứu khả thi đã trình Bộ Xây dựng; dự kiến phê duyệt tháng 1/2027, khởi công tháng 5/2027',
+				'Ban QLDA ưu tiên Đà Nẵng dự kiến khởi công 23/29 dự án năm 2027, gồm tái định cư Khu thương mại tự do và đường ven sông Cu Đê',
+			),
+			'faq'       => array(
+				array( 'Hạ tầng dùng chung cảng Liên Chiểu còn lại khi nào khởi công?', 'Dự kiến tháng 5/2027, sau khi dự án được phê duyệt (dự kiến tháng 1/2027), theo Báo Đầu tư ngày 31/12/2026.' ),
+				array( 'Tổng mức đầu tư phần hạ tầng dùng chung còn lại là bao nhiêu?', '6.209,508 tỷ đồng; đề xuất vốn trung hạn ngân sách Trung ương 2026 – 2030 là 5.000 tỷ đồng.' ),
+				array( 'Phần này khác gì bến container Liên Chiểu?', 'Hạ tầng dùng chung là hạng mục vốn ngân sách do Ban QLDA ưu tiên làm chủ đầu tư; bến container là dự án riêng của nhà đầu tư, vốn khoảng 45.268 tỷ đồng.' ),
+				array( 'Tháng 1/2027 Đà Nẵng khởi công dự án nào?', 'Khu tái định cư phục vụ Khu thương mại tự do và Khu tái định cư số 2 cho cao tốc đoạn Hòa Liên – Túy Loan.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodautu.vn/da-nang-se-khoi-cong-ben-cang-lien-chieu-phan-ha-tang-dung-chung-con-lai-trong-nam-2027-d770384.html',
+			'https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html',
+		),
+	);
+
 	return $posts;
 }
