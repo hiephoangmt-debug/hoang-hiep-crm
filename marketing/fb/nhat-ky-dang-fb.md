@@ -412,7 +412,7 @@
 | 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 19:35 | Tham quan Casamia cuối tuần | id 463239835 |
 | 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 19:45 | Tham quan Casamia cuối tuần (3 slide) | id 463239871 |
 | 11/12/2026 | Hoàng Hiệp | 11:00 | TỔNG HỢP: Quốc lộ Đông Tây Đà Nẵng – HĐND thông qua 11.251 tỷ nâng cấp QL14B, QL14G, QL40B (+0 tin nhắc trong bài; thẻ -fb của web; 1 link ở bình luận) | id 463375540 /quoc-lo-dong-tay-da-nang-11251-ty/ |
-| CHỜ | Sun | 12/12 | (bài web 11/12 09:30) Căn tầng 22 S-Light Tower | can-tang-22-s-light-tower (200) |
+| ĐÃ ĐĂNG 01/01/2027 19:00 | Sun | 12/12 | (bài web 11/12 09:30) Căn tầng 22 S-Light Tower | can-tang-22-s-light-tower (200) |
 | 11/12/2026 | Hoàng Hiệp | 11:10 | VIDEO (anh Hiệp gửi, "lên luôn"; thay bài tổng hợp 17:00): Trung tâm tài chính quốc tế Đà Nẵng – vì sao không dồn hết về TP.HCM (3:31, dọc; không link) | id 463389745 |
 | 11/12/2026 | Threads (@hiephoangmt, brand Sun) | 11:12 | Video TTTC Đà Nẵng | id 463389777 |
 | 11/12/2026 | TikTok (@hiephoangmt, brand Sun) | 11:15 | Video TTTC Đà Nẵng | id 463389800 |
@@ -659,3 +659,7 @@
 | CHỜ | Sun | 02/01+ | (bài web 31/12 17:30) Hướng view penthouse Spana Tower – Spana đã đăng 30/12, chờ đủ 3 ngày | /huong-view-penthouse-spana-tower/ |
 | 31/12/2026 | Hoàng Hiệp | 11:00 | Giá trị (dòng lịch 31/12, không có tin mới ≤ 10:32): 5 việc nên làm với căn nhà trước năm mới – thẻ hh-5-viec-cuoi-nam-3112-x (495475495), link /tin-tuc/ – hook: "Ngày cuối năm, 5 việc nên làm với căn nhà của mình – lưu lại để làm dần." | /tin-tuc/ |
 | 31/12/2026 | Hoàng Hiệp | 17:00 | Tin mới (bài web 31/12 11:30, dự án ngoài Sun): Các loại căn hộ Danang Landmark – thẻ bia-bai sẵn có, không link (495846455) – hook: "Căn nhỏ nhất chưa chắc là căn rẻ nhất." | /cac-loai-can-ho-danang-landmark/ |
+| 01/01/2027 | Sun | 09:00 | (bài web co-nen-mua-can-ho-fours-tower, chưa lên page) Có nên mua FourS Tower – ưu điểm & điều cân nhắc, thẻ sun-fours-co-nen-mua-0101-x (497074902) + Threads 09:05 (497117627), TikTok 09:15 (497117666) | /co-nen-mua-can-ho-fours-tower/ |
+| 01/01/2027 | Casamia | 09:30 | Hỏi đáp 23 – quy mô 31,1 ha, 363 căn, 5 dòng; thẻ + flycam, nhà vườn ven sông, biệt thự hồ bơi (497075393) + Threads 09:35 (497117714), TikTok 09:45 (497117768) | /du-an/casamia-balanca-hoi-an/ |
+| 01/01/2027 | Sun | 19:00 | (bài web 11/12, CHỜ từ 12/12) Căn tầng 22 S-Light Tower – 32 căn, 3 hướng sông, thẻ can-tang-22-s-light-tower-x (497117078) + Threads 19:05 (497117856), TikTok 19:15 (497118969) | /can-tang-22-s-light-tower/ |
+| 01/01/2027 | Casamia | 19:30 | Hỏi đáp 24 – clubhouse, ảnh thực tế 18/12; thẻ + mặt tiền hồ bơi, nhà hàng, sân thượng xanh (497117446) + Threads 19:35 (497119630), TikTok 19:45 (497119672) | /du-an/casamia-balanca-hoi-an/ |
