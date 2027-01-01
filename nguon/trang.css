@@ -270,3 +270,5 @@ body h2.vhn{display:flex;align-items:center;gap:22px;margin:clamp(40px,4.4vw,60p
 .hinhb:has(img[src*="giay-chung-nhan-da-che"])::before{display:none}
 
 .vidb{max-width:420px;margin-inline:auto}.vidb video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#06303a;border-radius:6px}
+footer dl:has(div:nth-child(4)){grid-template-columns:repeat(4,1fr)}@media(max-width:760px){footer dl:has(div:nth-child(4)){grid-template-columns:1fr 1fr}}.fbk{text-align:center;margin:10px 0 0}.fbk a{display:inline-block;padding:11px 20px;background:var(--deep);color:#fff;text-decoration:none;border-radius:4px;font-weight:600;font-size:15px}
+.vidb p.fbk{margin:16px 0 0!important;text-align:center!important}
