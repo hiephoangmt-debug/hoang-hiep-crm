@@ -106,7 +106,7 @@ body=f'''<header id="hd"><a class="lk" href="#trang-chu"><img src="img/tc-mau.sv
 const P={json.dumps(P,ensure_ascii=False)},TR={json.dumps(list(BD))},TV="";
 {js}
 </script>
-<script>const CHAT={{da:"",ten:"",muc:TV||"trang-chu"}}</script><script src="/thu-vien/tro-ly.js?v=1" defer></script><script src="thu-vien/luot.js" defer></script></body>
+<script>const CHAT={{da:"",ten:"",muc:TV||"trang-chu"}}</script><script src="/thu-vien/tro-ly.js?v=2" defer></script><script src="thu-vien/luot.js" defer></script></body>
 </html>'''
 DGG={'gioi-thieu':'gioi-thieu/','bo-suu-tap':'bo-suu-tap/','ban-do':'ban-do/','su-kien':'tin-tuc/','tuyen-dung':'tuyen-dung/','van-hoa':'van-hoa/','lien-he':'lien-he/','trang-chu':'./'}
 body=re.sub(r'href="#([a-z-]+)"',lambda m:f'href="{DGG[m[1]]}"' if m[1] in DGG else m[0],body)
@@ -152,7 +152,7 @@ for x in TIN:
 <div class="row"><a class="btn f" href="tel:0901654999">Gọi 0901 654 999</a><a class="btn" href="{ZL}" target="_blank" rel="noopener">Nhắn Zalo</a><a class="btn" href="https://www.facebook.com/profile.php?id=61598431494652" target="_blank" rel="noopener">Theo dõi trên Facebook</a>{f'<a class="btn" href="../../{lkd(x["da"])}">Xem trang {pj["n"]}</a>' if pj else ''}</div></main>'''
     x['ld']=ld;x['u']=u
 KC=body[body.index('<button id="cb"'):body.index('<script>',body.index('<button id="cb"'))]
-def kchat(da,muc=''): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}",muc:"{muc}"}}</script><script src="/thu-vien/tro-ly.js?v=1" defer></script>'
+def kchat(da,muc=''): return KC+f'<script>const CHAT={{da:"{da}",ten:"{P[da]["n"] if da else ""}",muc:"{muc}"}}</script><script src="/thu-vien/tro-ly.js?v=2" defer></script>'
 def trang(tt,mo,u,anh,ld,noi_,sau='../../',da='',muc='bai-tin'):
     f=fonts if sau=='../../' else fonts.replace('../../','../');c=css2 if sau=='../../' else css2.replace('../../','../')
     ft=body[body.index('<footer>'):body.index('<button id="cb"')].replace('src="img/',f'src="{sau}img/')
@@ -163,7 +163,7 @@ def trang(tt,mo,u,anh,ld,noi_,sau='../../',da='',muc='bai-tin'):
 {noi_}
 {ft}{kchat('',muc)}<script src="{sau}thu-vien/ban-do-tin.js?v=2" defer></script><script src="{sau}thu-vien/luot.js" defer></script></body></html>'''
 for x in TIN:
-    d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da']))
+    d=f'{G}/site/tin-tuc/{x["s"]}';os.makedirs(d,exist_ok=True);open(d+'/index.html','w',encoding='utf8').write(trang(x['st'],x['m'],x['u'],x['a'],x['ld'],x['h'],da=x['da'],muc='he-so-k' if x['s']=='he-so-dieu-chinh-gia-dat-da-nang-2027' else 'bai-tin'))
 for i,x in enumerate(VH):
     u=f'{W}van-hoa/{x["s"]}/';x['u']=u
     ld=[{'@context':'https://schema.org','@type':'Article','headline':x['t'],'description':x['m'],'image':[f'{W}img/{x["a"]}.jpg'],'datePublished':DANG,'dateModified':DANG,'inLanguage':'vi','mainEntityOfPage':u,'author':{'@type':'Organization','name':'TATI Collection','url':W},'publisher':{'@type':'Organization','name':'TATI Collection','logo':{'@type':'ImageObject','url':W+'apple-touch-icon.png?v=3'}}},
