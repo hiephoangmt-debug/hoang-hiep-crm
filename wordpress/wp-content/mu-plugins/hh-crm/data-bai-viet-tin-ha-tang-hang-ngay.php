@@ -979,7 +979,7 @@ HTML
 		'keywords_extra' => array( 'nhà ở xã hội Ngũ Hành Sơn', 'nhà ở xã hội Đà Nẵng 2026', 'khu đất A2-4 đường Ngũ Hành Sơn', 'A&T Peninsula nhà ở xã hội' ),
 		'project'        => 'peninsula-da-nang',
 		'schedule'       => '2026-11-18 19:15', // Tin tức lên sớm nhất (anh Hiệp 18/11/2026).
-		'rev'            => 3, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
+		'rev'            => 4, // 02/01/2027: link về trang An Trung 2.
 		'category'       => 'Hạ tầng & quy hoạch',
 		'tags'           => array( 'Nhà ở xã hội', 'Ngũ Hành Sơn', 'Cầu Tiên Sơn' ),
 		'image'          => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-song-cam-le-nhin-ve-trung-tam.jpg',
@@ -1032,6 +1032,7 @@ HTML
 <li><a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a>: nằm phía đầu cầu Tiên Sơn bên Hải Châu (cạnh Cung thể thao Tiên Sơn); khu vực hai đầu cầu sẽ đông dân cư hơn khi nhà ở xã hội cầu Tiên Sơn hoàn thành.</li>
 </ul>
 <p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội; thông tin nhà ở xã hội cầu Tiên Sơn trong bài chỉ để anh chị tham khảo. Hồ sơ đăng ký nhà ở xã hội cầu Tiên Sơn nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
+<p>Xem thêm: <a href="/du-an/nha-o-xa-hoi-an-trung-2/">nhà ở xã hội An Trung 2: lịch bàn giao 633 căn cuối tháng 1/2027</a>.</p>
 <p class="src">Nguồn: hồ sơ quy hoạch tổng mặt bằng dự án do trang Danang 35K Feet đăng tải (11/2026); <a href="https://cafeland.vn/tin-tuc/doanh-nghiep-nao-thuc-hien-du-an-nha-o-xa-hoi-hon-1225-ty-dong-tai-thanh-pho-da-nang-153347.html">CafeLand</a> (17/7/2026); <a href="https://tuoitre.vn/du-an-nha-o-xa-hoi-hon-1225-ti-dong-vua-duoc-da-nang-giao-chu-dau-tu-thuc-hien-100260716175913488.htm">Tuổi Trẻ</a>. Số liệu theo hồ sơ đang lập, có thể thay đổi khi được phê duyệt.</p>
 HTML
 		,
@@ -1658,7 +1659,7 @@ HTML
 	/* ---------------- 23/11 – Nhà ở xã hội An Hòa Sun Home nhận hồ sơ 104 căn từ 2/12 ---------------- */
 	$posts[] = array(
 		'slug'           => 'nha-o-xa-hoi-sun-home-son-tra-104-can',
-		'rev'            => 2, // 24/12: nhà ở xã hội chỉ để tham khảo, bỏ liên hệ.
+		'rev'            => 3, // 02/01/2027: link về trang An Trung 2.
 		'title'          => 'Nhà ở xã hội Sun Home Sơn Trà nhận hồ sơ 104 căn từ 2/12/2026: giá khoảng 6,38 triệu/m², chỉ dành cho hộ di dời 3 chung cư cũ',
 		'excerpt'        => 'Sun Group mở nhận hồ sơ mua 104 căn nhà ở xã hội tòa SH2, Khu dân cư An Hòa (Sun Home) trên đường Vân Đồn, phường Sơn Trà từ 2/12/2026 đến 5/1/2027. Giá khoảng 6,38 triệu đồng/m², đối tượng là hộ giải tỏa chung cư Thuận Phước, Lâm đặc sản Hòa Cường, Hòa Minh.',
 		'keyword'        => 'nhà ở xã hội Sun Home Sơn Trà',
@@ -1698,6 +1699,7 @@ HTML
 <li><a href="/du-an/sun-cosmo-residence/">Sun Cosmo Residence</a> – căn hộ Sun Group ven sông Hàn, cùng nhóm dự án đô thị bờ sông của chủ đầu tư.</li>
 </ul>
 <p>Lưu ý: Hoàng Hiệp không phân phối nhà ở xã hội, bài viết chỉ để anh chị tham khảo. Hồ sơ mua, thuê nộp trực tiếp cho chủ đầu tư theo thông báo của Sở Xây dựng TP Đà Nẵng.</p>
+<p>Xem thêm: <a href="/du-an/nha-o-xa-hoi-an-trung-2/">nhà ở xã hội An Trung 2: lịch bàn giao 633 căn cuối tháng 1/2027</a>.</p>
 <p class="src">Nguồn: VnExpress (Sun Group mở bán nhà xã hội cho cư dân tái định cư); CafeF, Người Quan Sát, Tiền Phong (104 căn tòa SH2, giá khoảng 6,38 triệu đồng/m², thời gian nhận hồ sơ); CafeLand (Sở Xây dựng đồng ý đưa 347 căn vào kinh doanh). Giá và thủ tục theo thông báo chính thức của chủ đầu tư và Sở Xây dựng.</p>
 HTML
 		,

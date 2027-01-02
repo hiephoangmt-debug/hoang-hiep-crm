@@ -201,6 +201,7 @@ require HH_CRM_DIR . 'data-anh-bo-sung-12-2026.php';
 require HH_CRM_DIR . 'data-nobu-csbh-1812.php';
 require HH_CRM_DIR . 'data-du-an-the-sang-m-landmark.php';
 require HH_CRM_DIR . 'data-landmark-gia-1812.php';
+require HH_CRM_DIR . 'data-an-trung-2-ban-giao.php';
 require HH_CRM_DIR . 'data-landmark-anh-1812.php';
 require HH_CRM_DIR . 'data-filmore-penthouse-1812.php';
 require HH_CRM_DIR . 'data-soleil-1812.php';
