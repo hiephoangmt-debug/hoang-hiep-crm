@@ -1711,7 +1711,8 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 .lang-switch__item { color: #e3f4f6; }
 @media (max-width: 1000px) { .primary-nav { background: #0a6f7a; } .primary-nav .sub-menu a { color: #dff3f5; } }
 
-/* Trang chủ 2027 – kiểu web chủ đầu tư, tông màu 1989 (anh Hiệp duyệt 02/01/2027): xanh trời nhạt, trắng polaroid, be cát, chữ xanh denim.
+/* Trang chủ 2027 – kiểu web chủ đầu tư (anh Hiệp duyệt bố cục 02/01/2027). Màu hợp mệnh Mộc (Đại Lâm Mộc): xanh lá rừng #14463a, xanh ngọc #0c6e67 / #0b5a55, kem #f7f5ec;
+   nút liên hệ xanh dương #1d5fd0 (Thủy sinh Mộc). Hạn chế nền trắng, xám (Kim khắc Mộc).
    Chỉ áp dụng khi hh_home_2027() (body.hh27, khối .home-2027). Font Playfair 400/500 và Patrick Hand chỉ tải khi trang dùng tới. */
 @font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-400-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
 @font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/playfair-display-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
@@ -1719,27 +1720,27 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 @font-face{font-family:'Patrick Hand';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/patrick-hand-400-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
 @font-face{font-family:'Patrick Hand';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/patrick-hand-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Patrick Hand';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/patrick-hand-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-.hh27, .home-2027 { --h27-ink: #1f3a52; --h27-ink2: #2a4a66; --h27-paper: #fbfaf6; --h27-sand: #f1e9dc; --h27-sky: #e7f0f8; --h27-head: #b3d0e9; --h27-accent: #5b84aa; --h27-accent-l: #cfe2f2; --h27-text: #22313d; --h27-muted: #5f6f7c; --h27-line: rgba(31, 58, 82, .14); --h27-act: #c9502b; --h27-act2: #ad4222; --h27-serif: 'Playfair Display', Georgia, serif; --h27-hand: 'Patrick Hand', 'Comic Sans MS', cursive; }
-/* Đầu trang xanh trời, chữ denim */
-.hh27 .topbar { background: #dbe8f4; color: var(--h27-ink); }
-.hh27 .topbar__slogan, .hh27 .topbar__contact li, .hh27 .topbar__contact a { color: var(--h27-ink); }
-.hh27 .site-header { background: var(--h27-head); box-shadow: 0 1px 0 rgba(31, 58, 82, .12); }
-.hh27 .brand__name { color: var(--h27-ink); }
-.hh27 .brand__tag { color: #3c5a75; }
-.hh27 .primary-nav > ul > li > a, .hh27 .primary-nav > ul > li > a:hover, .hh27 .primary-nav > ul > .current-menu-item > a { color: var(--h27-ink); }
-.hh27 .header-hotline { color: var(--h27-ink); }
-.hh27 .header-hotline small { color: #3c5a75; }
-.hh27 .header-hotline strong { color: var(--h27-ink); }
-.hh27 .header-hotline__icon { background: var(--h27-ink); color: #fff; }
-.hh27 .nav-toggle { color: var(--h27-ink); }
-.hh27 .primary-nav a::after { background: var(--h27-ink); }
-.hh27 .lang-switch__item { color: #3c5a75; }
-.hh27 .lang-switch__item:hover { color: var(--h27-ink); background: rgba(31, 58, 82, .08); }
-.hh27 .lang-switch__item.is-active { background: var(--h27-ink); color: #fff; }
-@media (max-width: 1000px) { .hh27 .primary-nav { background: #dbe8f4; } .hh27 .primary-nav a, .hh27 .primary-nav .sub-menu a { color: var(--h27-ink); } }
+.hh27, .home-2027 { --h27-ink: #14463a; --h27-ink2: #0f3a30; --h27-paper: #f7f5ec; --h27-sand: #efeadb; --h27-sky: #e7f1ea; --h27-head: #14463a; --h27-accent: #0c6e67; --h27-accent-l: #9ee0cf; --h27-text: #1f2a26; --h27-muted: #56655f; --h27-line: rgba(20, 70, 58, .16); --h27-act: #1d5fd0; --h27-act2: #174cab; --h27-card: #fffdf7; --h27-deep: #0b5a55; --h27-serif: 'Playfair Display', Georgia, serif; --h27-hand: 'Patrick Hand', 'Comic Sans MS', cursive; }
+/* Đầu trang xanh lá rừng đậm, chữ trắng (mệnh Mộc) */
+.hh27 .topbar { background: #0f3a30; color: #d8f3e6; }
+.hh27 .topbar__slogan, .hh27 .topbar__contact li, .hh27 .topbar__contact a { color: #e6f6ee; }
+.hh27 .site-header { background: var(--h27-head); box-shadow: 0 1px 0 rgba(0, 0, 0, .12); }
+.hh27 .brand__name { color: #fff; }
+.hh27 .brand__tag { color: #c9e8dc; }
+.hh27 .primary-nav > ul > li > a, .hh27 .primary-nav > ul > li > a:hover, .hh27 .primary-nav > ul > .current-menu-item > a { color: #fff; }
+.hh27 .header-hotline { color: #fff; }
+.hh27 .header-hotline small { color: #c9e8dc; }
+.hh27 .header-hotline strong { color: #fff; }
+.hh27 .header-hotline__icon { background: var(--h27-act); color: #fff; }
+.hh27 .nav-toggle { color: #fff; }
+.hh27 .primary-nav a::after { background: var(--h27-accent-l); }
+.hh27 .lang-switch__item { color: #c9e8dc; }
+.hh27 .lang-switch__item:hover { color: #fff; background: rgba(255, 255, 255, .1); }
+.hh27 .lang-switch__item.is-active { background: #d8f3e6; color: var(--h27-ink); }
+@media (max-width: 1000px) { .hh27 .primary-nav { background: var(--h27-head); } .hh27 .primary-nav a, .hh27 .primary-nav .sub-menu a { color: #fff; } }
 /* Video đầu trang: khung kính mờ denim, tiêu đề chữ có chân, dòng viết tay */
-.hh27 .hero--video .hero__content.h27-hero { background: rgba(31, 58, 82, .36); border-color: rgba(255, 255, 255, .22); border-radius: 4px; padding: 30px 34px 32px; max-width: min(560px, calc(100% - 32px)); }
-.h27-hand { font: 400 1.75rem/1 var(--h27-hand); color: #dcecf8; margin: 0; }
+.hh27 .hero--video .hero__content.h27-hero { background: rgba(10, 52, 43, .42); border-color: rgba(255, 255, 255, .22); border-radius: 4px; padding: 30px 34px 32px; max-width: min(560px, calc(100% - 32px)); }
+.h27-hand { font: 400 1.75rem/1 var(--h27-hand); color: #d8f3e6; margin: 0; }
 .h27-hero__title { font: 400 clamp(2.1rem, 4vw, 3.4rem)/1.15 var(--h27-serif); color: #fff; margin: 10px 0 12px; letter-spacing: -.01em; }
 .h27-hero__text { color: rgba(255, 255, 255, .92); margin: 0; font-size: 1.02rem; line-height: 1.65; }
 .hh27 .h27-hero .btn--gold { background: var(--h27-act); border-color: var(--h27-act); color: #fff; }
@@ -1757,7 +1758,7 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 .h27-btn { display: inline-flex; align-items: center; min-height: 50px; padding: 0 26px; border: 1px solid transparent; font-size: .8rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; transition: background .2s, color .2s; }
 .h27-btn--ink { background: var(--h27-ink); color: #fff; }
 .h27-btn--ink:hover { background: var(--h27-ink2); color: #fff; }
-/* Màu quyết định: cam san hô chỉ dùng cho nút liên hệ (gọi, Zalo, nhận thông tin, để lại nhu cầu); xanh denim cho nút xem, xanh nhạt cho tab và link. */
+/* Màu quyết định: xanh dương mạnh (Thủy sinh Mộc) chỉ dùng cho nút liên hệ (gọi, Zalo, nhận thông tin, để lại nhu cầu); xanh lá rừng cho nút xem, xanh ngọc cho tab và link. */
 .h27-btn--act { background: var(--h27-act); color: #fff; }
 .h27-btn--act:hover { background: var(--h27-act2); color: #fff; }
 .h27-btn--line { border-color: var(--h27-ink); color: var(--h27-ink); }
@@ -1786,7 +1787,7 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 /* Dự án nổi bật: ảnh tràn màn hình + thẻ trắng */
 .h27-spot { position: relative; min-height: 560px; height: min(86vh, 760px); background: var(--h27-sky); }
 .h27-spot__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
-.h27-spot__card { position: absolute; right: max(24px, calc((100vw - 1200px) / 2)); bottom: -60px; width: 460px; padding: 42px 44px 40px; background: #fff; box-shadow: 0 30px 60px -30px rgba(31, 58, 82, .4); z-index: 1; }
+.h27-spot__card { position: absolute; right: max(24px, calc((100vw - 1200px) / 2)); bottom: -60px; width: 460px; padding: 42px 44px 40px; background: var(--h27-card); box-shadow: 0 30px 60px -30px rgba(15, 58, 48, .45); z-index: 1; }
 .h27-spot__name { font: 400 2.35rem/1.15 var(--h27-serif); color: var(--h27-ink); margin: 16px 0 6px; }
 .h27-spot__meta { color: var(--h27-muted); font-size: .92rem; margin: 0; }
 .h27-spot__facts { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--h27-line); }
@@ -1797,9 +1798,9 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 /* Bộ sưu tập dự án: thẻ kiểu ảnh polaroid */
 .h27-proj { background: var(--h27-sky); padding: 160px 0 110px; }
 .h27-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-.h27-pc { display: block; background: #fff; padding: 12px 12px 22px; box-shadow: 0 22px 40px -26px rgba(31, 58, 82, .45); color: var(--h27-ink); transition: transform .25s; }
+.h27-pc { display: block; background: var(--h27-card); padding: 12px 12px 22px; box-shadow: 0 22px 40px -26px rgba(15, 58, 48, .45); color: var(--h27-ink); transition: transform .25s; }
 .h27-pc:hover { transform: translateY(-4px); color: var(--h27-ink); }
-.h27-pc__img { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #dde7f0; }
+.h27-pc__img { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #d9e8de; }
 .h27-pc__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .h27-pc:hover .h27-pc__img img { transform: scale(1.04); }
 .h27-pc__t { display: block; padding: 18px 8px 0; }
@@ -1807,9 +1808,9 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 .h27-pc__name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: 400 1.5rem/1.25 var(--h27-serif); margin: 10px 0 8px; }
 .h27-pc__meta { display: flex; justify-content: space-between; gap: 12px; color: var(--h27-muted); font-size: .88rem; }
 /* Khu vực + bảng giá: nền denim */
-.h27-areas { background: #23405a; color: #fff; }
+.h27-areas { background: var(--h27-deep); color: #fff; }
 .h27-areas__grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 680px; }
-.h27-areas__img { background: #35516b center / cover no-repeat; }
+.h27-areas__img { background: #0f4a44 center / cover no-repeat; }
 .h27-areas__body { padding: 96px max(24px, calc((100vw - 1200px) / 2)) 96px 80px; }
 .h27-areas .h27-h2 { color: #fff; }
 .h27-areas .h27-rule { background: var(--h27-accent-l); }
@@ -1820,16 +1821,16 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 .h27-alist b { font: 400 1.35rem/1.2 var(--h27-serif); }
 .h27-alist span { font-size: .8rem; letter-spacing: .06em; color: var(--h27-accent-l); white-space: nowrap; }
 .h27-prices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 40px; }
-.h27-prices a { display: block; padding: 15px 18px; border: 1px solid rgba(207, 226, 242, .4); color: #fff; line-height: 1.45; transition: background .2s; }
+.h27-prices a { display: block; padding: 15px 18px; border: 1px solid rgba(158, 224, 207, .45); color: #fff; line-height: 1.45; transition: background .2s; }
 .h27-prices a:hover { background: rgba(255, 255, 255, .06); color: #fff; }
 .h27-prices b { display: block; font-weight: 500; font-size: .95rem; }
 .h27-prices span { display: block; color: rgba(255, 255, 255, .62); font-size: .8rem; }
 /* Nhà đất mới */
-.h27-list { background: #fff; padding: 110px 0; }
+.h27-list { background: var(--h27-paper); padding: 110px 0; }
 .h27-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
 .h27-lc { display: block; color: var(--h27-ink); }
 .h27-lc:hover { color: var(--h27-accent); }
-.h27-lc__img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #dde7f0; }
+.h27-lc__img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #d9e8de; }
 .h27-lc__img img { width: 100%; height: 100%; object-fit: cover; }
 .h27-lc small { display: block; margin-top: 18px; font-size: .72rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--h27-accent); line-height: 1.3; }
 .h27-lc__title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 10px 0; font-weight: 500; font-size: 1rem; line-height: 1.5; }
@@ -1837,7 +1838,7 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 /* Hoàng Hiệp: ảnh polaroid, 4 bước */
 .h27-about { background: var(--h27-sand); padding: 120px 0; }
 .h27-about__grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 96px; align-items: center; }
-.h27-polaroid { position: relative; margin: 0; padding: 18px 18px 78px; background: #fff; box-shadow: 0 30px 50px -28px rgba(31, 58, 82, .5); transform: rotate(-2deg); }
+.h27-polaroid { position: relative; margin: 0; padding: 18px 18px 78px; background: var(--h27-card); box-shadow: 0 30px 50px -28px rgba(15, 58, 48, .5); transform: rotate(-2deg); }
 .h27-polaroid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; }
 .h27-polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font: 400 1.85rem/1 var(--h27-hand); color: var(--h27-ink); }
 .h27-quote { font: 400 1.28rem/1.65 var(--h27-serif); color: var(--h27-ink); margin: 8px 0 32px; }
@@ -1860,17 +1861,19 @@ body .home-2027 .h27-center, body .home-2027 .h27-cta :is(p, h2) { text-align: c
 .h27-nrow__title { display: block; font-weight: 500; font-size: .97rem; line-height: 1.5; }
 .h27-nbig:hover, .h27-nrow:hover { color: var(--h27-accent); }
 /* Hẹn lịch xem nhà */
-.h27-cta { position: relative; padding: 140px 0; color: #fff; background: linear-gradient(rgba(31, 58, 82, .5), rgba(31, 58, 82, .6)), var(--h27-cta, none) center / cover no-repeat, #23405a; }
+.h27-cta { position: relative; padding: 140px 0; color: #fff; background: linear-gradient(rgba(12, 52, 43, .52), rgba(12, 52, 43, .62)), var(--h27-cta, none) center / cover no-repeat, var(--h27-ink); }
 .h27-cta .h27-h2 { color: #fff; font-size: clamp(2rem, 4vw, 3.2rem); margin: 18px 0 14px; }
 .h27-cta p { color: rgba(255, 255, 255, .88); max-width: 560px; margin: 0 auto; }
 .h27-cta .h27-btns { justify-content: center; }
-/* Khối đăng ký tư vấn và chân trang theo tông 1989 (chỉ trang chủ xem thử) */
+/* Khối đăng ký tư vấn và chân trang cùng tông xanh lá (chỉ trang chủ xem thử) */
 .hh27 .cta { background: var(--h27-ink); }
 .hh27 .cta .eyebrow--light, .hh27 .cta__person span { color: var(--h27-accent-l); }
 .hh27 .cta__person img { border-color: var(--h27-accent-l); }
+.hh27 .cta .hh-form { background: var(--h27-card); border-top-color: var(--h27-act); }
+.hh27 .primary-nav .sub-menu { border-top-color: var(--h27-act); }
 .hh27 .cta .hh-form button[type="submit"] { background: var(--h27-act); }
 .hh27 .cta .hh-form button[type="submit"]:hover { background: var(--h27-act2); }
-.hh27 .site-footer { background-color: #1b3247; }
+.hh27 .site-footer { background-color: #0f3a30; }
 @media (max-width: 900px) {
 	.hh27 .hero--video .hero__content.h27-hero { padding: 22px 20px 24px; }
 	.h27-hand { font-size: 1.5rem; }

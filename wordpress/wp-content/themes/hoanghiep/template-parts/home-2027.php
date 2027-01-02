@@ -1,11 +1,11 @@
 <?php
 /**
- * Trang chủ 2027 – kiểu web chủ đầu tư, tông màu 1989 (anh Hiệp duyệt 02/01/2027).
+ * Trang chủ 2027 – kiểu web chủ đầu tư (anh Hiệp duyệt 02/01/2027), màu hợp mệnh Mộc của anh Hiệp.
  *
- * Xanh trời nhạt, trắng polaroid, be cát, chữ xanh denim; tiêu đề chữ có chân, điểm nhấn chữ viết tay.
+ * Xanh lá rừng, xanh ngọc, kem; nút liên hệ xanh dương; tiêu đề chữ có chân, điểm nhấn chữ viết tay.
  * Thứ tự: giới thiệu + con số → dự án nổi bật (khung lớn) → bộ sưu tập dự án (tab) → khu vực + bảng giá
  * → nhà đất mới (tab) → Hoàng Hiệp (ảnh polaroid, 4 bước) → tin tức → hẹn lịch xem nhà.
- * Chỉ hiện khi hh_home_2027() (xem thử: ?giao-dien=2027). CSS: khối "Trang chủ 2027 – tông 1989" trong main.css.
+ * Chỉ hiện khi hh_home_2027() (xem thử: ?giao-dien=2027). CSS: khối "Trang chủ 2027 – kiểu web chủ đầu tư" trong main.css.
  */
 
 $hh27_tab = static function ( $group, $tabs ) {

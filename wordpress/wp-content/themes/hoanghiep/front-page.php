@@ -47,7 +47,7 @@ $hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'a
 		<p class="hero__credit">Video: Ruvim M, Jess Loiterton / Pexels</p>
 	<?php endif; ?>
 	<?php if ( $featured_projects->have_posts() && $hh_video && hh_home_2027() ) : ?>
-		<?php // Trang chủ 2027 (tông 1989): 1 khung kính mờ cố định trên video, dự án nổi bật chuyển xuống khối riêng bên dưới. ?>
+		<?php // Trang chủ 2027: 1 khung kính mờ cố định trên video, dự án nổi bật chuyển xuống khối riêng bên dưới. ?>
 		<h1 class="sr-only"><?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) . ' – ' . hoanghiep_opt( 'hh_person_title' ) ); ?></h1>
 		<div class="hero__slide is-active">
 			<div class="container hero__content h27-hero">

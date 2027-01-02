@@ -3,6 +3,13 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.643 (giao diện 2.17.12)
+
+- **Trang chủ xem thử `/?giao-dien=2027`: đổi sang màu mạnh, hợp mệnh Mộc (Đại Lâm Mộc) của anh Hiệp** (02/01/2027), thay tông 1989.
+  - 3 màu chủ đạo: xanh lá rừng #14463a (thanh menu, tiêu đề, khối đăng ký, chân trang), xanh ngọc #0c6e67 / #0b5a55 (chữ nhỏ, tab, link, khối khu vực), kem #f7f5ec / xanh lá nhạt #e7f1ea (nền các khối).
+  - Màu quyết định: xanh dương mạnh #1d5fd0 (Thủy sinh Mộc, chữ trắng tương phản 5,8:1) chỉ cho nút liên hệ: Gọi, Nhận thông tin, Nhắn Zalo, Để lại nhu cầu, Gửi thông tin, nút gọi trên menu.
+  - Hạn chế nền trắng, xám (Kim khắc Mộc): thẻ dự án, ảnh chân dung, form dùng nền kem.
+
 ## 2.20.642 (giao diện 2.17.11)
 
 - **Trang chủ xem thử `/?giao-dien=2027`: 3 màu chủ đạo + 1 màu quyết định** (anh Hiệp góp ý 02/01/2027).
