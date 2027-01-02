@@ -1721,7 +1721,7 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 .h27-tabs button:hover { color: var(--ink); }
 .h27-tabs button[aria-selected="true"] { background: var(--navy); color: var(--white); }
 .h27-tabs button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
-.h27-more { margin: 32px 0 0; text-align: center; }
+.h27-more { margin: 32px 0 0; text-align: center; text-align-last: center; }
 .home-2027 .project-card__dev, .home-2027 .project-card__parent, .home-2027 .project-card__extras, .home-2027 .project-card__market, .home-2027 .project-card__facts, .home-2027 .project-card__type { display: none; }
 .home-2027 .project-card__media { aspect-ratio: 3 / 2; }
 .home-2027 .project-card__body { padding: 16px 18px 18px; }
@@ -1750,4 +1750,5 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 	.home-2027 .grid--4.h27-cards { grid-auto-columns: 72%; }
 	.h27-steps { grid-template-columns: 1fr; }
 	.h27-more { margin-top: 16px; }
+	.h27-about .about-home__photo { width: min(100%, 300px); margin-inline: auto; }
 }
