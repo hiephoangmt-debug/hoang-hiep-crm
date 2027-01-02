@@ -6,13 +6,13 @@
  * Đã lọc: không dùng poster có logo đại lý, không dùng mặt bằng tầng có mã căn, không dùng bảng hàng, giá rumor,
  * ảnh pháp lý, ảnh tiến độ cũ 7/2026. Số căn từng loại và giá/m² giữ theo báo chí 2026 (tài liệu không có).
  *
- * NHÁP: chỉ chạy khi HH_MRIV_0127_DANG = true (đặt khi anh Hiệp trả lời "đăng").
+ * Anh Hiệp duyệt "đăng" 02/01/2027 (HH_MRIV_0127_DANG = true).
  */
 
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'HH_MRIV_0127_DANG' ) ) {
-	define( 'HH_MRIV_0127_DANG', false );
+	define( 'HH_MRIV_0127_DANG', true );
 }
 
 function hh_mriv_0127_img() {
