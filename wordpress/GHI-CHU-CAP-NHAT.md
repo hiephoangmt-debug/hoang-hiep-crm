@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.636
+- Trang Nhà ở xã hội An Trung 2: thêm lịch tiếp nhận kỹ thuật 5 – 24/1/2027 và bàn giao dự kiến cuối tháng 1/2027 (nguồn TTXVN 30/12/2026), tiêu đề và mô tả SEO mới.
+
 ## 2.20.635
 - Bài "Bất động sản Liên Chiểu: cảng Liên Chiểu và cơ hội 2026" thêm link về bài hạ tầng dùng chung cảng Liên Chiểu (đăng 02/01/2027).
 
