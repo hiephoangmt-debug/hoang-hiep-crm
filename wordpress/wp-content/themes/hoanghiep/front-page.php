@@ -34,14 +34,15 @@ if ( $featured_projects->posts ) {
 ?>
 <?php
 // Video nền đầu trang chủ (biển – cát – hàng dừa, 02/01/2027): có tệp video thì thay ảnh nền từng slide; chữ, nút dự án vẫn trượt bên trên.
-$hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'assets/video/bien-dua-1280.mp4' ) );
+$hh_vname = is_file( get_theme_file_path( 'assets/video/bien-dua-2-1280.mp4' ) ) ? 'bien-dua-2' : 'bien-dua'; // bien-dua-2: nước xanh biển trong (02/01/2027).
+$hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'assets/video/' . $hh_vname . '-1280.mp4' ) );
 ?>
 <section class="hero<?php echo $hh_video ? ' hero--video' : ''; ?>" data-slider>
 	<?php if ( $hh_video ) : ?>
 		<?php $hh_v = get_theme_file_uri( 'assets/video/' ); ?>
 		<div class="hero__media" aria-hidden="true">
-			<picture><source media="(max-width: 700px)" srcset="<?php echo esc_url( $hh_v . 'bien-dua-540.jpg' ); ?>"><img class="hero__still" src="<?php echo esc_url( $hh_v . 'bien-dua-1280.jpg' ); ?>" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
-			<video class="hero__video" muted loop playsinline preload="none" tabindex="-1" data-src="<?php echo esc_url( $hh_v . 'bien-dua-1280.mp4' ); ?>" data-src-m="<?php echo esc_url( $hh_v . 'bien-dua-540.mp4' ); ?>"></video>
+			<picture><source media="(max-width: 700px)" srcset="<?php echo esc_url( $hh_v . $hh_vname . '-540.jpg' ); ?>"><img class="hero__still" src="<?php echo esc_url( $hh_v . $hh_vname . '-1280.jpg' ); ?>" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
+			<video class="hero__video" muted loop playsinline preload="none" tabindex="-1" data-src="<?php echo esc_url( $hh_v . $hh_vname . '-1280.mp4' ); ?>" data-src-m="<?php echo esc_url( $hh_v . $hh_vname . '-540.mp4' ); ?>"></video>
 		</div>
 		<p class="hero__credit">Video: Ruvim M, Jess Loiterton / Pexels</p>
 	<?php endif; ?>
