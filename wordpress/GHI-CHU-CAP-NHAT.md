@@ -3,6 +3,9 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.637 (giao diện 2.17.6)
+- Trang chủ: đầu trang thay ảnh dự án bằng video nền biển – cát – hàng dừa (nhìn thẳng từ trên xuống, chữ "Đà Nẵng ♥" trên cát), không lớp phủ tối, không khung poster; chữ và nút của từng dự án vẫn trượt bên trên. Video tải sau khi trang mở xong (máy tính 2,9 MB, điện thoại 1,3 MB); bật giảm chuyển động hoặc tiết kiệm dữ liệu thì chỉ hiện ảnh tĩnh. Nguồn video Pexels (Ruvim M, Jess Loiterton).
+
 ## 2.20.636
 - Trang Nhà ở xã hội An Trung 2: thêm lịch tiếp nhận kỹ thuật 5 – 24/1/2027 và bàn giao dự kiến cuối tháng 1/2027 (nguồn TTXVN 30/12/2026), tiêu đề và mô tả SEO mới.
 

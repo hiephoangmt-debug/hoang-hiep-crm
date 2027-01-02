@@ -32,7 +32,19 @@ if ( $featured_projects->posts ) {
 	usort( $featured_projects->posts, static fn( $a, $b ) => array( '' === $hh_poster( $a->ID ), $order[ $a->ID ] ) <=> array( '' === $hh_poster( $b->ID ), $order[ $b->ID ] ) );
 }
 ?>
-<section class="hero" data-slider>
+<?php
+// Video nền đầu trang chủ (biển – cát – hàng dừa, 02/01/2027): có tệp video thì thay ảnh nền từng slide; chữ, nút dự án vẫn trượt bên trên.
+$hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'assets/video/bien-dua-1280.mp4' ) );
+?>
+<section class="hero<?php echo $hh_video ? ' hero--video' : ''; ?>" data-slider>
+	<?php if ( $hh_video ) : ?>
+		<?php $hh_v = get_theme_file_uri( 'assets/video/' ); ?>
+		<div class="hero__media" aria-hidden="true">
+			<picture><source media="(max-width: 700px)" srcset="<?php echo esc_url( $hh_v . 'bien-dua-540.jpg' ); ?>"><img class="hero__still" src="<?php echo esc_url( $hh_v . 'bien-dua-1280.jpg' ); ?>" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
+			<video class="hero__video" muted loop playsinline preload="none" tabindex="-1" data-src="<?php echo esc_url( $hh_v . 'bien-dua-1280.mp4' ); ?>" data-src-m="<?php echo esc_url( $hh_v . 'bien-dua-540.mp4' ); ?>"></video>
+		</div>
+		<p class="hero__credit">Video: Ruvim M, Jess Loiterton / Pexels</p>
+	<?php endif; ?>
 	<?php if ( $featured_projects->have_posts() ) : ?>
 		<h1 class="sr-only"><?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) . ' – ' . hoanghiep_opt( 'hh_person_title' ) ); ?></h1>
 		<?php
@@ -47,7 +59,8 @@ if ( $featured_projects->posts ) {
 			?>
 			<?php $poster = $hh_poster( get_the_ID() ); ?>
 			<div class="hero__slide<?php echo 0 === $i ? ' is-active' : ''; ?><?php echo $poster ? ' hero__slide--poster' : ''; ?>">
-				<?php if ( $poster ) : ?>
+				<?php if ( $hh_video ) : ?>
+				<?php elseif ( $poster ) : ?>
 					<?php ob_start(); ?><picture><source media="(max-width: 900px)" srcset="<?php echo esc_url( $poster ); ?>"><?php if ( has_post_thumbnail() ) { the_post_thumbnail( 'hh-hero', array( 'class' => 'hero__bg hero__bg--poster', 'loading' => 0 === $i ? 'eager' : 'lazy', 'fetchpriority' => 0 === $i ? 'high' : 'low', 'alt' => '' ) ); } else { echo '<img class="hero__bg hero__bg--poster" src="' . esc_url( $poster ) . '" alt="" loading="' . ( 0 === $i ? 'eager' : 'lazy' ) . '">'; } ?></picture><?php echo $hh_defer( ob_get_clean(), $i ); // phpcs:ignore ?>
 				<?php else : ?>
 					<?php
@@ -61,7 +74,7 @@ if ( $featured_projects->posts ) {
 					?>
 				<?php endif; ?>
 				<div class="container hero__content<?php echo $poster ? ' hero__content--poster' : ''; ?>">
-					<?php if ( $poster ) : ?><a class="hero__poster" href="<?php the_permalink(); ?>"><?php echo $hh_defer( '<img src="' . esc_url( $poster ) . '" alt="' . esc_attr( get_the_title() ) . '" width="1100" height="1430" loading="' . ( 0 === $i ? 'eager' : 'lazy' ) . '" decoding="async">', $i ); // phpcs:ignore ?></a><?php endif; ?>
+					<?php if ( $poster && ! $hh_video ) : ?><a class="hero__poster" href="<?php the_permalink(); ?>"><?php echo $hh_defer( '<img src="' . esc_url( $poster ) . '" alt="' . esc_attr( get_the_title() ) . '" width="1100" height="1430" loading="' . ( 0 === $i ? 'eager' : 'lazy' ) . '" decoding="async">', $i ); // phpcs:ignore ?></a><?php endif; ?>
 					<p class="eyebrow eyebrow--light">Dự án nổi bật<?php echo $status ? ' · ' . esc_html( $status ) : ''; ?></p>
 					<h2 class="hero__title"><?php the_title(); ?></h2>
 					<?php if ( hh_meta( 'hh_p_address' ) ) : ?>

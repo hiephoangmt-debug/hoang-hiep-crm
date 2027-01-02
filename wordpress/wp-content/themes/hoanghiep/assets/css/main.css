@@ -1681,3 +1681,15 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 	.nav-toggle { margin-left: 0; padding: 4px; }
 }
 @media (max-width: 380px) { .brand__mark { width: 38px; height: 38px; } .brand__name { font-size: 1rem; } }
+
+/* Video nền đầu trang chủ (02/01/2027): biển – cát – hàng dừa phủ cả khung, không lớp tối, không khung poster; chữ có bóng để dễ đọc. */
+.hero__media { position: absolute; inset: 0; z-index: 0; }
+.hero__media img, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 85%; }
+.hero__video { opacity: 0; transition: opacity .6s ease; }
+.hero__video.is-playing { opacity: 1; }
+.hero--video .hero__slide::before { display: none; }
+.hero--video .hero__content--poster > :not(.hero__poster) { max-width: none; }
+.hero--video .eyebrow, .hero--video .hero__title, .hero--video .hero__meta, .hero--video .hero__price { text-shadow: 0 1px 2px rgba(0, 0, 0, .75), 0 2px 16px rgba(0, 0, 0, .6); }
+.hero--video .hero__meta { color: #fff; }
+.hero--video .btn--ghost { background: rgba(10, 35, 66, .35); }
+.hero__credit { position: absolute; z-index: 3; top: 8px; right: 14px; margin: 0; font-size: 11px; color: rgba(255, 255, 255, .8); text-shadow: 0 1px 3px rgba(0, 0, 0, .7); pointer-events: none; }

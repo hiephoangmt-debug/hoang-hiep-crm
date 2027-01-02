@@ -70,6 +70,27 @@
 		onScroll();
 	}
 
+	// Video nền đầu trang chủ: tải sau khi trang mở xong; bỏ qua khi bật giảm chuyển động hoặc tiết kiệm dữ liệu (chỉ hiện ảnh tĩnh).
+	$$( '.hero__video' ).forEach( ( v ) => {
+		if ( reduceMotion || ( navigator.connection && navigator.connection.saveData ) ) {
+			return;
+		}
+		const start = () => {
+			v.src = window.matchMedia( '(max-width: 700px)' ).matches ? v.dataset.srcM : v.dataset.src;
+			v.muted = true;
+			v.addEventListener( 'playing', () => v.classList.add( 'is-playing' ), { once: true } );
+			const p = v.play();
+			if ( p && p.catch ) {
+				p.catch( () => {} );
+			}
+		};
+		if ( 'complete' === document.readyState ) {
+			start();
+		} else {
+			window.addEventListener( 'load', start, { once: true } );
+		}
+	} );
+
 	// Hero slider.
 	$$( '[data-slider]' ).forEach( ( slider ) => {
 		const slides = $$( '.hero__slide', slider );
