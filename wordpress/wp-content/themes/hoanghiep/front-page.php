@@ -46,7 +46,22 @@ $hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'a
 		</div>
 		<p class="hero__credit">Video: Ruvim M, Jess Loiterton / Pexels</p>
 	<?php endif; ?>
-	<?php if ( $featured_projects->have_posts() ) : ?>
+	<?php if ( $featured_projects->have_posts() && $hh_video && hh_home_2027() ) : ?>
+		<?php // Trang chủ 2027 (tông 1989): 1 khung kính mờ cố định trên video, dự án nổi bật chuyển xuống khối riêng bên dưới. ?>
+		<h1 class="sr-only"><?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) . ' – ' . hoanghiep_opt( 'hh_person_title' ) ); ?></h1>
+		<div class="hero__slide is-active">
+			<div class="container hero__content h27-hero">
+				<p class="h27-hand">Đà Nẵng · Hội An</p>
+				<p class="h27-hero__title">Sống bên biển,<br>giữa lòng Đà Nẵng</p>
+				<p class="h27-hero__text">Hiệp tư vấn căn hộ, biệt thự, đất nền các dự án Sun Group, Vinhomes, Masterise… Thông tin rõ ràng, giá tham khảo cập nhật.</p>
+				<div class="hero__actions">
+					<a class="btn btn--gold" href="#du-an-noi-bat">Khám phá dự án</a>
+					<a class="btn btn--ghost" href="tel:<?php echo esc_attr( hoanghiep_tel() ); ?>">Gọi <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
+				</div>
+			</div>
+		</div>
+		<?php wp_reset_postdata(); ?>
+	<?php elseif ( $featured_projects->have_posts() ) : ?>
 		<h1 class="sr-only"><?php echo esc_html( hoanghiep_opt( 'hh_person_name' ) . ' – ' . hoanghiep_opt( 'hh_person_title' ) ); ?></h1>
 		<?php
 		$i = 0;
@@ -119,9 +134,11 @@ $hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'a
 	<?php endif; ?>
 </section>
 
+<?php if ( ! hh_home_2027() ) : // Trang chủ 2027: bỏ ô tìm kiếm dưới video như mẫu đã duyệt (menu vẫn có trang tìm kiếm). ?>
 <div class="container search-wrap">
 	<?php hh_search_box(); ?>
 </div>
+<?php endif; ?>
 
 <?php if ( hh_home_2027() ) : ?>
 	<?php get_template_part( 'template-parts/home-2027' ); // Trang chủ 2027 gọn (02/01/2027). ?>

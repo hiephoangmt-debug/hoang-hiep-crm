@@ -3,6 +3,13 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.641 (giao diện 2.17.10)
+
+- **Trang chủ 2027 – tông màu 1989 (anh Hiệp duyệt 02/01/2027), chỉ ở trang xem thử `/?giao-dien=2027`.** Kiểu web chủ đầu tư: xanh trời nhạt, trắng polaroid, be cát, chữ xanh denim; tiêu đề chữ có chân Playfair Display, điểm nhấn chữ viết tay Patrick Hand (tải kèm giao diện, có dấu tiếng Việt).
+  - Đầu trang: video biển giữ nguyên, 1 khung kính mờ "Sống bên biển, giữa lòng Đà Nẵng" + 2 nút (Khám phá dự án, Gọi). Bỏ ô tìm kiếm dưới video trên trang xem thử.
+  - Thứ tự: giới thiệu + 3 con số → dự án nổi bật (ảnh tòa tháp tràn màn hình + thẻ trắng) → bộ sưu tập dự án dạng ảnh polaroid (tab Tổ hợp / Cao tầng / Thấp tầng) → nhà đất theo khu vực + bảng giá → nhà đất mới (tab Đang bán / Cho thuê) → Hoàng Hiệp (ảnh polaroid, 4 bước) → tin hạ tầng & thị trường → hẹn lịch xem nhà.
+  - Thanh menu xanh trời, chữ denim chỉ trên trang xem thử; trang chủ hiện tại và các trang khác giữ thanh menu xanh ngọc.
+
 ## 2.20.640 (giao diện 2.17.9)
 - Trang chủ 2027 gọn (bản xem trước, chưa bật cho khách): https://hiephoangmt.com/?giao-dien=2027. Dự án 3 nhóm gom 1 khối có tab, thẻ dự án chỉ còn ảnh, trạng thái, tên, khu vực, giá; nhà đất bán / cho thuê 1 khối có tab, mỗi tab 4 tin; Về Hiệp gộp quy trình 4 bước; bảng giá gộp khu vực; điện thoại trượt ngang thẻ. Bật cho khách: đặt HH_HOME_2027 = true (functions.php).
 

@@ -89,6 +89,9 @@ add_filter(
 		if ( hoanghiep_du_an_moi() ) {
 			$classes[] = 'du-an-moi';
 		}
+		if ( is_front_page() && function_exists( 'hh_home_2027' ) && hh_home_2027() ) {
+			$classes[] = 'hh27'; // Trang chủ 2027 tông 1989: đầu trang xanh trời, chữ xanh denim.
+		}
 		return $classes;
 	}
 );
