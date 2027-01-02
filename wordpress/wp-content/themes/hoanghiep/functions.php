@@ -89,8 +89,9 @@ add_filter(
 		if ( hoanghiep_du_an_moi() ) {
 			$classes[] = 'du-an-moi';
 		}
-		if ( is_front_page() && function_exists( 'hh_home_2027' ) && hh_home_2027() ) {
-			$classes[] = 'hh27'; // Trang chủ 2027: đầu trang xanh lá rừng (màu hợp mệnh Mộc).
+		// Màu hợp mệnh Mộc (thanh menu, chân trang, khối đăng ký xanh lá rừng): cả web khi bật trang chủ 2027, chỉ trang chủ khi xem thử ?giao-dien=2027.
+		if ( ( defined( 'HH_HOME_2027' ) && HH_HOME_2027 ) || ( is_front_page() && function_exists( 'hh_home_2027' ) && hh_home_2027() ) ) {
+			$classes[] = 'hh27';
 		}
 		return $classes;
 	}
@@ -725,10 +726,10 @@ foreach ( array( 'save_post_du-an', 'save_post_bat-dong-san', 'deleted_post', 't
 
 /**
  * Trang chủ 2027 gọn (template-parts/home-2027.php, 02/01/2027).
- * Chưa bật cho khách: chỉ xem trước bằng https://hiephoangmt.com/?giao-dien=2027. Anh Hiệp duyệt thì đặt HH_HOME_2027 = true.
+ * Đã bật cho khách ngày 02/01/2027 (anh Hiệp: "Cập nhật hết"). Muốn quay lại trang chủ cũ thì đặt HH_HOME_2027 = false.
  */
 if ( ! defined( 'HH_HOME_2027' ) ) {
-	define( 'HH_HOME_2027', false );
+	define( 'HH_HOME_2027', true );
 }
 function hh_home_2027() {
 	return HH_HOME_2027 || ( isset( $_GET['giao-dien'] ) && '2027' === $_GET['giao-dien'] ); // phpcs:ignore WordPress.Security.NonceVerification

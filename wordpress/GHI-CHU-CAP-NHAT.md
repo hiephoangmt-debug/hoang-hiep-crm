@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.644 (giao diện 2.17.13)
+
+- **Bật trang chủ 2027 cho khách** (anh Hiệp: "Cập nhật hết", 02/01/2027): `HH_HOME_2027 = true` trong functions.php. Muốn quay lại trang chủ cũ thì đặt lại `false`.
+- **Màu hợp mệnh Mộc cho cả web:** thanh menu và dòng trên cùng xanh lá rừng, chân trang, khối "Đăng ký nhận tư vấn" (nút Gửi thông tin xanh dương) trên mọi trang. Nội dung các trang khác giữ nguyên.
+
 ## 2.20.643 (giao diện 2.17.12)
 
 - **Trang chủ xem thử `/?giao-dien=2027`: đổi sang màu mạnh, hợp mệnh Mộc (Đại Lâm Mộc) của anh Hiệp** (02/01/2027), thay tông 1989.
