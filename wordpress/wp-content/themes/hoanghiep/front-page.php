@@ -123,6 +123,9 @@ $hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'a
 	<?php hh_search_box(); ?>
 </div>
 
+<?php if ( hh_home_2027() ) : ?>
+	<?php get_template_part( 'template-parts/home-2027' ); // Trang chủ 2027 gọn (02/01/2027). ?>
+<?php else : ?>
 <?php
 // Dự án theo nhóm: Cao tầng, Thấp tầng (kèm các loại con).
 $project_sections = array(
@@ -349,6 +352,8 @@ if ( $areas && ! is_wp_error( $areas ) ) :
 		</ol>
 	</div>
 </section>
+
+<?php endif; // hh_home_2027 ?>
 
 <?php get_template_part( 'template-parts/cta' ); ?>
 <?php

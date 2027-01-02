@@ -719,3 +719,14 @@ function hoanghiep_flush_price_boards() {
 foreach ( array( 'save_post_du-an', 'save_post_bat-dong-san', 'deleted_post', 'trashed_post' ) as $hoanghiep_hook ) {
 	add_action( $hoanghiep_hook, 'hoanghiep_flush_price_boards' );
 }
+
+/**
+ * Trang chủ 2027 gọn (template-parts/home-2027.php, 02/01/2027).
+ * Chưa bật cho khách: chỉ xem trước bằng https://hiephoangmt.com/?giao-dien=2027. Anh Hiệp duyệt thì đặt HH_HOME_2027 = true.
+ */
+if ( ! defined( 'HH_HOME_2027' ) ) {
+	define( 'HH_HOME_2027', false );
+}
+function hh_home_2027() {
+	return HH_HOME_2027 || ( isset( $_GET['giao-dien'] ) && '2027' === $_GET['giao-dien'] ); // phpcs:ignore WordPress.Security.NonceVerification
+}

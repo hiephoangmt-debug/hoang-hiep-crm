@@ -70,6 +70,28 @@
 		onScroll();
 	}
 
+	// Trang chủ 2027: tab (dự án theo nhóm, nhà đất bán / thuê); phím mũi tên trái / phải để chuyển tab.
+	$$( '[data-h27-tabs]' ).forEach( ( list ) => {
+		const tabs = Array.prototype.slice.call( list.querySelectorAll( '[role="tab"]' ) );
+		const select = ( t, focus ) => {
+			tabs.forEach( ( x ) => {
+				const on = x === t;
+				x.setAttribute( 'aria-selected', on ? 'true' : 'false' );
+				x.tabIndex = on ? 0 : -1;
+				const panel = document.getElementById( x.getAttribute( 'aria-controls' ) );
+				if ( panel ) { panel.hidden = ! on; }
+			} );
+			if ( focus ) { t.focus(); }
+		};
+		tabs.forEach( ( t, i ) => {
+			t.addEventListener( 'click', () => select( t ) );
+			t.addEventListener( 'keydown', ( e ) => {
+				const d = 'ArrowRight' === e.key ? 1 : ( 'ArrowLeft' === e.key ? -1 : 0 );
+				if ( d ) { e.preventDefault(); select( tabs[ ( i + d + tabs.length ) % tabs.length ], true ); }
+			} );
+		} );
+	} );
+
 	// Video nền đầu trang chủ: tải sau khi trang mở xong; bỏ qua khi bật giảm chuyển động hoặc tiết kiệm dữ liệu (chỉ hiện ảnh tĩnh).
 	$$( '.hero__video' ).forEach( ( v ) => {
 		if ( reduceMotion || ( navigator.connection && navigator.connection.saveData ) ) {

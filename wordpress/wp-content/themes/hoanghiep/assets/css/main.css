@@ -1710,3 +1710,44 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 .header-hotline small { color: #cdeff2; }
 .lang-switch__item { color: #e3f4f6; }
 @media (max-width: 1000px) { .primary-nav { background: #0a6f7a; } .primary-nav .sub-menu a { color: #dff3f5; } }
+
+/* Trang chủ 2027 (02/01/2027): ít khối hơn, thẻ dự án gọn (ảnh, trạng thái, tên, khu vực, giá), tab thay cho nhiều khối dài; điện thoại trượt ngang. */
+.home-2027 .section { padding-block: clamp(44px, 6vw, 80px); }
+.h27-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; margin-bottom: 28px; }
+.h27-head .eyebrow { margin-bottom: 6px; }
+.h27-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--tint); border: 1px solid var(--line); }
+.section--tint .h27-tabs { background: var(--white); }
+.h27-tabs button { appearance: none; border: 0; background: none; padding: 9px 20px; border-radius: 999px; font: inherit; font-size: .92rem; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; transition: background .2s, color .2s; }
+.h27-tabs button:hover { color: var(--ink); }
+.h27-tabs button[aria-selected="true"] { background: var(--navy); color: var(--white); }
+.h27-tabs button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.h27-more { margin: 32px 0 0; text-align: center; }
+.home-2027 .project-card__dev, .home-2027 .project-card__parent, .home-2027 .project-card__extras, .home-2027 .project-card__market, .home-2027 .project-card__facts, .home-2027 .project-card__type { display: none; }
+.home-2027 .project-card__media { aspect-ratio: 3 / 2; }
+.home-2027 .project-card__body { padding: 16px 18px 18px; }
+.home-2027 .project-card__title { font-size: 1.18rem; line-height: 1.3; margin-bottom: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.home-2027 .project-card .meta-line { margin-bottom: 14px; }
+.home-2027 .project-card__foot { padding-top: 12px; border-top: 1px solid var(--line); }
+.h27-about .about-home__text .lead { margin-bottom: 0; }
+.h27-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 26px 0 0; padding: 0; list-style: none; counter-reset: h27; }
+.h27-steps li { position: relative; padding: 14px 16px 14px 54px; border-radius: 12px; background: var(--tint); counter-increment: h27; }
+.home-2027 .h27-steps li { text-align: left !important; }
+.h27-steps li::before { content: counter(h27, decimal-leading-zero); position: absolute; left: 16px; top: 14px; font-family: var(--font-display); font-size: 1.3rem; color: var(--gold-2); line-height: 1; }
+.h27-steps strong { display: block; font-size: .95rem; color: var(--ink); }
+.h27-steps span { display: block; margin-top: 2px; font-size: .84rem; color: var(--muted); }
+.h27-areas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 26px; }
+.h27-areas__label { margin-right: 4px; font-weight: 700; color: var(--navy); }
+.h27-areas a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); color: var(--ink); font-size: .9rem; font-weight: 600; }
+.h27-areas a span { padding: 0 7px; border-radius: 999px; background: var(--tint); color: var(--muted); font-size: .75rem; }
+.h27-areas a:hover { border-color: var(--gold-2); color: var(--gold-2); }
+@media (max-width: 700px) {
+	.h27-head { align-items: flex-start; margin-bottom: 20px; }
+	.h27-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+	.h27-tabs button { padding: 8px 14px; }
+	.home-2027 .h27-cards { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; gap: 14px; margin-inline: -16px; padding: 4px 16px 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+	.home-2027 .h27-cards::-webkit-scrollbar, .h27-tabs::-webkit-scrollbar { display: none; }
+	.home-2027 .h27-cards > * { scroll-snap-align: start; }
+	.home-2027 .grid--4.h27-cards { grid-auto-columns: 72%; }
+	.h27-steps { grid-template-columns: 1fr; }
+	.h27-more { margin-top: 16px; }
+}
