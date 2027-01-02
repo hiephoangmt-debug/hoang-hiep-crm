@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.639 (giao diện 2.17.8)
+- Thanh menu và dải trên cùng đổi sang xanh ngọc đậm (#0a6f7a / #075a63, anh Hiệp chọn mẫu A); chữ cam nhỏ trên thanh menu (khẩu hiệu, dòng dưới tên, mục đang chọn) đổi sang trắng cho dễ đọc, gạch chân cam giữ nguyên; menu điện thoại cùng màu.
+- Đầu trang chủ: tên dự án, địa chỉ, giá nằm trong khung kính mờ gọn (anh Hiệp chọn kiểu 2), bỏ bóng đen lem quanh chữ; địa chỉ không còn bị giãn chữ trên điện thoại.
+
 ## 2.20.638 (giao diện 2.17.7)
 - Video đầu trang chủ: chỉnh màu nước sang xanh biển trong, cát sáng hơn, bọt sóng trắng lại (anh Hiệp chọn mức 1). Tệp mới bien-dua-2-*.mp4/jpg (đổi tên để trình duyệt không dùng bản cũ đã lưu); bỏ tệp bien-dua-* cũ.
 

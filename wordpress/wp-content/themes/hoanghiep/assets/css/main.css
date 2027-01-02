@@ -1689,7 +1689,24 @@ html:has(body.admin-bar) { scroll-padding-top: calc(32px + var(--header-h) + 60p
 .hero__video.is-playing { opacity: 1; }
 .hero--video .hero__slide::before { display: none; }
 .hero--video .hero__content--poster > :not(.hero__poster) { max-width: none; }
-.hero--video .eyebrow, .hero--video .hero__title, .hero--video .hero__meta, .hero--video .hero__price { text-shadow: 0 1px 2px rgba(0, 0, 0, .75), 0 2px 16px rgba(0, 0, 0, .6); }
+.hero--video .eyebrow, .hero--video .hero__title, .hero--video .hero__meta, .hero--video .hero__price { text-shadow: none !important; }
 .hero--video .hero__meta { color: #fff; }
 .hero--video .btn--ghost { background: rgba(10, 35, 66, .35); }
 .hero__credit { position: absolute; z-index: 3; top: 8px; right: 14px; margin: 0; font-size: 11px; color: rgba(255, 255, 255, .8); text-shadow: 0 1px 3px rgba(0, 0, 0, .7); pointer-events: none; }
+
+/* Chữ đầu trang trên video: khung kính mờ gọn sau tên dự án, địa chỉ, giá (anh Hiệp chọn kiểu 2, 02/01/2027). */
+.hero--video .hero__content { width: fit-content; max-width: min(600px, calc(100% - 32px)); margin-left: max(16px, calc((100vw - var(--container)) / 2)); padding: 22px 26px 24px; text-align: left; border-radius: 18px; background: rgba(6, 45, 60, .38); -webkit-backdrop-filter: blur(7px) saturate(1.1); backdrop-filter: blur(7px) saturate(1.1); border: 1px solid rgba(255, 255, 255, .18); }
+.hero--video .hero__content p { text-align: left; }
+.hero--video .eyebrow { color: #ffb27a; }
+@media (max-width: 760px) { .hero--video .hero__content { margin: 0 12px 70px; padding: 18px 18px 20px; } }
+
+/* Thanh menu xanh ngọc đậm (anh Hiệp chọn mẫu A, 02/01/2027): chữ cam nhỏ trên nền xanh ngọc khó đọc → đổi sang trắng; gạch chân cam giữ nguyên. */
+.topbar { background: #075a63; color: #d8f1f3; }
+.topbar__slogan { color: var(--white); }
+.topbar__contact li, .topbar__contact a { color: #eefbfc; }
+.site-header { background: #0a6f7a; }
+.brand__tag { color: #e3fafb; }
+.primary-nav > ul > li > a, .primary-nav > ul > li > a:hover, .primary-nav > ul > .current-menu-item > a { color: var(--white); }
+.header-hotline small { color: #cdeff2; }
+.lang-switch__item { color: #e3f4f6; }
+@media (max-width: 1000px) { .primary-nav { background: #0a6f7a; } .primary-nav .sub-menu a { color: #dff3f5; } }

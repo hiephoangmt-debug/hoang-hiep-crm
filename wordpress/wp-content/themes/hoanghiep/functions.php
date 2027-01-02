@@ -695,7 +695,7 @@ add_action(
 		var els=document.querySelectorAll('p, li, dd, blockquote');
 		for(var i=0;i<els.length;i++){
 			var el=els[i];
-			if(el.closest('nav, button, table, form, header, .tbl-wrap, .hhc, [contenteditable]')) continue;
+			if(el.closest('nav, button, table, form, header, .hero, .tbl-wrap, .hhc, [contenteditable]')) continue;
 			if((el.textContent||'').trim().length<40) continue;
 			var a=getComputedStyle(el).textAlign;
 			if(a==='left'||a==='start') el.classList.add('hh-just');
