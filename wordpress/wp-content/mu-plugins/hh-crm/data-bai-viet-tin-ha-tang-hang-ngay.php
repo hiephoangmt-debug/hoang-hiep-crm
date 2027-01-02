@@ -3705,5 +3705,84 @@ HTML
 		),
 	);
 
+
+	$posts[] = array(
+		'slug'           => 'hanbloom-garden-da-nang',
+		'title'          => 'HanBloom Garden: công viên 1.750 m² tại số 2 Trần Phú, ven sông Hàn sắp đón người dân',
+		'excerpt'        => 'HanBloom Garden là tên công viên công cộng 1.750 m² tại khu đất số 2 Trần Phú (phường Hải Châu), đầu tư theo hình thức xã hội hóa, lấy cảm hứng từ pháo hoa sông Hàn, đang hoàn thiện để đưa vào sử dụng.',
+		'keyword'        => 'HanBloom Garden',
+		'keywords_extra' => array( 'công viên số 2 Trần Phú', 'khu đất vàng Trần Phú Đà Nẵng', 'công viên ven sông Hàn', 'đất dôi dư Hải Châu' ),
+		'project'        => 'to-hop-16-bach-dang-da-nang',
+		'schedule'       => '2099-01-01 00:00', // NHÁP – chờ anh Hiệp trả lời "đăng".
+		'category'       => 'Hạ tầng & quy hoạch',
+		'tags'           => array( 'Sông Hàn', 'Hải Châu' ),
+		'image_alt'      => 'HanBloom Garden – công viên 1.750 m² tại số 2 Trần Phú, Hải Châu, Đà Nẵng',
+		'content'        => <<<'HTML'
+<p><strong>HanBloom Garden</strong> là tên chính thức của công viên công cộng mới tại khu "đất vàng" số 2 Trần Phú, phường Hải Châu – góc Trần Phú giao Đống Đa, sát bờ Tây sông Hàn. Khu đất rộng khoảng 1.750 m², được thành phố đầu tư theo hình thức xã hội hóa và đang hoàn thiện những khâu cuối để đưa vào sử dụng.</p>
+<!--hh-featured-->
+<h2>HanBloom Garden ở đâu, rộng bao nhiêu?</h2>
+<p>Ngày 22/10/2026, UBND TP Đà Nẵng cho biết đang triển khai phương án khai thác nhà, đất dôi dư sau sắp xếp bộ máy, trong đó có công viên tại khu đất số 2 Trần Phú với tổng diện tích 1.750 m² (<a href="https://tuoitre.vn/da-nang-se-xay-dung-cong-vien-tai-khu-dat-vang-dau-duong-tran-phu-100261022114425362.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>). Khu đất trước đây do chi nhánh một ngân hàng sử dụng; sau khi ngân hàng dời đi, các công trình cũ được hạ giải, giải phóng mặt bằng.</p>
+<p>Theo <a href="https://baodanang.vn/da-nang-se-xay-dung-cong-vien-cong-cong-tai-khu-dat-cong-so-2-tran-phu-3356048.html" target="_blank" rel="noopener">Báo Đà Nẵng</a>, công viên HanBloom Garden được làm theo hình thức xã hội hóa, tạo điểm nhấn cảnh quan và bổ sung không gian sinh hoạt công cộng cho khu vực ven sông Hàn.</p>
+<!--hh-img:img/hanbloom-garden/hanbloom-garden-phoi-canh-tren-cao-so-2-tran-phu.jpg|Phối cảnh HanBloom Garden nhìn từ trên cao: các vòng sân đồng tâm hướng về sân khấu trung tâm, góc Trần Phú – Đống Đa (ảnh minh họa phương án thiết kế)-->
+<h2>Thiết kế lấy cảm hứng từ pháo hoa sông Hàn</h2>
+<p>Phương án thiết kế cảnh quan sơ bộ định hướng HanBloom Garden thành vườn hoa cộng đồng kết hợp nghệ thuật ánh sáng, lấy cảm hứng từ những chùm pháo hoa bung nở trên bầu trời sông Hàn:</p>
+<ul>
+<li><strong>Không gian đồng tâm:</strong> các lớp sân mở rộng như cánh hoa đang nở, hội tụ về sân khấu trung tâm.</li>
+<li><strong>Cột ánh sáng:</strong> vươn cao như những tia pháo hoa; ban ngày là vườn cộng đồng, buổi tối hệ thống chiếu sáng tạo hình ảnh "bông hoa ánh sáng" bên sông Hàn.</li>
+<li><strong>Cây xanh:</strong> trồng theo phong cách tự nhiên có kiểm soát, mảng xanh liên tục dọc đường dạo, cây nhiệt đới làm phông nền; hoa và màu sắc được tiết chế.</li>
+</ul>
+<!--hh-img:img/hanbloom-garden/hanbloom-garden-phoi-canh-san-khau-trung-tam.jpg|Phối cảnh sân đa năng và sân khấu trung tâm HanBloom Garden, hai bên là giàn hoa giấy (ảnh minh họa phương án thiết kế)-->
+<h2>Các hạng mục trong công viên</h2>
+<p>Theo phương án mặt bằng tổng thể, HanBloom Garden gồm:</p>
+<ul>
+<li>Lối vào chính, các lối vào phụ và tuyến đi lại bên trong, kết nối giao thông xung quanh; cột an toàn giao thông dọc lối đi.</li>
+<li>Sân đa năng kết hợp sân khấu trung tâm diện tích 82,5 m² cho các hoạt động cộng đồng.</li>
+<li>Bậc ngồi cỏ hướng về sân khấu, vừa để nghỉ chân vừa làm khán đài.</li>
+<li>Khu thể thao ngoài trời, giàn hoa giấy, cột trang trí ánh sáng và ghế ngồi.</li>
+</ul>
+<h2>Hiện trạng: công viên đang hoàn thiện</h2>
+<p>Ảnh thực tế cho thấy biển tên HanBloom Garden đã dựng trên mặt đường Trần Phú; sân đá, bậc ngồi, giàn thép, cây xanh đã trồng và công nhân đang làm những hạng mục cuối. Thành phố chưa công bố ngày mở cửa chính thức – Hiệp sẽ cập nhật khi có thông báo.</p>
+<!--hh-img:img/hanbloom-garden/hanbloom-garden-thuc-te-mat-duong-tran-phu.jpg|Ảnh thực tế HanBloom Garden nhìn từ đường Trần Phú, biển tên công viên đã dựng-->
+<!--hh-img:img/hanbloom-garden/hanbloom-garden-thuc-te-san-da-nang-bac-ngoi.jpg|Ảnh thực tế sân đa năng và bậc ngồi trong HanBloom Garden, Hải Châu-->
+<!--hh-img:img/hanbloom-garden/hanbloom-garden-thuc-te-loi-vao-gian-hoa.jpg|Ảnh thực tế lối đi, giàn thép và cây xanh mới trồng trong HanBloom Garden-->
+<h2>Nằm trong chuỗi không gian công cộng ven sông Hàn</h2>
+<p>HanBloom Garden là một phần trong việc khai thác đất công dôi dư ở trung tâm Hải Châu. Ngày 16/11/2026, thành phố cũng định hướng dành khoảng 6.284,6 m² tại số 258 Bạch Đằng và 270 Trần Phú cho giao thông ngầm, bãi đỗ xe ngầm và công viên cây xanh trên mặt đất, gắn với <a href="/nut-giao-phia-tay-cau-rong/">nút giao phía Tây cầu Rồng</a> (<a href="https://tuoitre.vn/da-nang-danh-hon-6200m-dat-vang-bach-dang-tran-phu-lam-cong-vien-bai-do-xe-100261116103332289.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>). Cùng với dự án <a href="/cai-tao-canh-quan-hai-bo-song-han-29-ha/">cải tạo cảnh quan hai bờ sông Hàn</a>, trục ven sông đang có thêm chỗ dạo, nghỉ chân cho người dân và du khách.</p>
+<h2>Tác động / nhận định của Hoàng Hiệp</h2>
+<ul>
+<li><strong>Thêm mảng xanh giữa khu đất đắt nhất thành phố:</strong> khu đất vàng không bị xây kín mà thành công viên mở, giúp đầu Trần Phú – Bạch Đằng thoáng và dễ đi bộ hơn.</li>
+<li><strong>Tăng giá trị sống quanh khu trung tâm cũ:</strong> căn hộ, khách sạn quanh đầu đường Bạch Đằng – Trần Phú có thêm một điểm dạo bộ, sinh hoạt cộng đồng ngay cạnh.</li>
+<li><strong>Tín hiệu về cách dùng đất công dôi dư:</strong> HanBloom Garden cho thấy Đà Nẵng ưu tiên dành đất trung tâm cho không gian công cộng – yếu tố người mua nhà ở Hải Châu nên theo dõi khi chọn vị trí.</li>
+</ul>
+<h2>Dự án chịu ảnh hưởng</h2>
+<ul>
+<li><a href="/du-an/to-hop-16-bach-dang-da-nang/">Tổ hợp 16 Bạch Đằng</a> – cùng khu vực đầu đường Bạch Đằng, phía Bắc trung tâm Hải Châu.</li>
+<li><a href="/du-an/hilton-bach-dang-da-nang/">Hilton Bạch Đằng</a> – khách sạn, căn hộ trên trục Bạch Đằng ven sông Hàn.</li>
+<li><a href="/du-an/sun-symphony-residence/">Sun Symphony Residence</a> – dự án Sun Group bên kia sông Hàn, hưởng lợi khi hai bờ sông có thêm không gian cảnh quan.</li>
+</ul>
+<p>Xem thêm: <a href="/bat-dong-san-hai-chau-2026/">bất động sản Hải Châu 2026</a> và các dự án tại <a href="/khu-vuc/hai-chau/">khu vực Hải Châu</a>. Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo) để được tư vấn căn hộ ven sông Hàn gần HanBloom Garden.</p>
+<p class="src">Nguồn: Báo Đà Nẵng (phương án thiết kế HanBloom Garden), Tuổi Trẻ (22/10/2026 và 16/11/2026). Ảnh phối cảnh là ảnh minh họa phương án thiết kế; ảnh thực tế hiện trạng do anh Hiệp gửi. Thông tin tham khảo.</p>
+HTML
+		,
+		'seo'            => array(
+			'seo_title' => 'HanBloom Garden: công viên 1.750 m² số 2 Trần Phú Đà Nẵng',
+			'desc'      => 'HanBloom Garden: công viên 1.750 m² tại số 2 Trần Phú, Hải Châu, Đà Nẵng, lấy cảm hứng pháo hoa sông Hàn. Xem thiết kế, hạng mục và ảnh hiện trạng.',
+			'points'    => array(
+				'HanBloom Garden rộng khoảng 1.750 m² tại khu đất công số 2 Trần Phú, phường Hải Châu, đầu tư theo hình thức xã hội hóa',
+				'Thiết kế lấy cảm hứng từ pháo hoa sông Hàn: sân đồng tâm, cột ánh sáng, sân khấu trung tâm 82,5 m²',
+				'Công viên đang hoàn thiện để đưa vào sử dụng; chưa công bố ngày mở cửa',
+			),
+			'faq'       => array(
+				array( 'HanBloom Garden nằm ở đâu?', 'Tại khu đất công số 2 Trần Phú, góc Trần Phú – Đống Đa, phường Hải Châu, Đà Nẵng, sát bờ Tây sông Hàn.' ),
+				array( 'HanBloom Garden rộng bao nhiêu?', 'Khoảng 1.750 m², theo UBND TP Đà Nẵng và Báo Đà Nẵng.' ),
+				array( 'Công viên có những hạng mục gì?', 'Lối vào chính, sân đa năng, bậc ngồi cỏ, sân khấu 82,5 m², khu thể thao ngoài trời, giàn hoa giấy, cột trang trí ánh sáng, ghế ngồi và các hạng mục an toàn giao thông.' ),
+				array( 'Khi nào HanBloom Garden mở cửa?', 'Công viên đang hoàn thiện để đưa vào sử dụng; thành phố chưa công bố ngày mở cửa chính thức.' ),
+			),
+		),
+		'sources'        => array(
+			'https://baodanang.vn/da-nang-se-xay-dung-cong-vien-cong-cong-tai-khu-dat-cong-so-2-tran-phu-3356048.html',
+			'https://tuoitre.vn/da-nang-se-xay-dung-cong-vien-tai-khu-dat-vang-dau-duong-tran-phu-100261022114425362.htm',
+			'https://tuoitre.vn/da-nang-danh-hon-6200m-dat-vang-bach-dang-tran-phu-lam-cong-vien-bai-do-xe-100261116103332289.htm',
+		),
+	);
 	return $posts;
 }
