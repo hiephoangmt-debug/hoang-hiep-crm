@@ -580,6 +580,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'the-meridian-da-nang-co-nen-mua',
+		'rev'      => '2027-01-02a', // Thêm link về bài tiện ích quanh The Meridian (đăng 02/01/2027).
 		'title'    => 'The Meridian Đà Nẵng: có nên mua? Ưu điểm, giá và rủi ro',
 		'excerpt'  => 'The Meridian Đà Nẵng có 518 căn ven sông Hàn, giá khoảng 70 – 95 triệu/m², bàn giao dự kiến 2027. Phân tích ưu điểm, rủi ro và ai nên mua.',
 		'keyword'  => 'có nên mua The Meridian',
@@ -611,7 +612,7 @@ HTML
 <h3>Vị trí ven sông Hàn, hướng pháo hoa</h3>
 <p>Ban công nhiều căn nhìn trực diện khu bắn pháo hoa quốc tế Đà Nẵng. Từ dự án đi Lotte Mart, Asia Park chỉ vài phút; cầu Rồng và sân bay khoảng 10 phút.</p>
 <h3>Mật độ căn vừa phải</h3>
-<p>518 căn cho 2 tháp, 10 – 12 căn/tầng là mức tương đối thoáng so với nhiều dự án cao tầng. Hơn 30 tiện ích nội khu, trong đó có hồ bơi vô cực nhìn sông, gym, spa.</p>
+<p>518 căn cho 2 tháp, 10 – 12 căn/tầng là mức tương đối thoáng so với nhiều dự án cao tầng. Hơn 30 tiện ích nội khu, trong đó có hồ bơi vô cực nhìn sông, gym, spa. Trường học, chợ, bệnh viện và điểm vui chơi gần dự án xem ở bài <a href="/tien-ich-quanh-the-meridian-da-nang/">tiện ích quanh The Meridian Đà Nẵng</a>.</p>
 <h3>Lịch thanh toán giãn</h3>
 <p>Với mức 1%/tháng trong 24 tháng, người mua có thể chia nhỏ dòng tiền trong thời gian xây dựng thay vì đóng theo đợt lớn.</p>
 

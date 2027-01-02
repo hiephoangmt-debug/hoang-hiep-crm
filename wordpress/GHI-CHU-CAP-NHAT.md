@@ -3,6 +3,11 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.647 (02/01/2027)
+
+- Thêm link về bài mới "Tiện ích quanh The Meridian Đà Nẵng" (đăng 11:30 02/01/2027) từ 2 bài cũ: "The Meridian Đà Nẵng: có nên mua?" và "Bất động sản Hải Châu 2026" (đặt 'rev' để web cập nhật nội dung).
+- Bài tự đăng "Căn tầng 25 Cora Tower" và "Vay mua Cora Tower" thêm link về bài "Penthouse Cora Tower A1 hay A2" (đăng 17:30 02/01/2027).
+
 ## 2.20.646 (giao diện 2.17.13)
 
 - **M Riverside – sửa sau khi kiểm tra trang thật:** điểm nổi bật, tiện ích, bảng loại căn nay theo bản mới (lần trước trên web lưu xuống dòng kiểu khác nên chưa thay); ảnh layout xếp đúng thứ tự studio – 1PN – 2PN; đoạn nhận định và link liên quan tách thành mục riêng (trước bị ẩn cùng mục Pháp lý); ô chính sách tách dòng 3% và 2%; loại hình bỏ ngoặc cho thẻ Tổng quan hiện đủ.

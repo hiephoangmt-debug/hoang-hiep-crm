@@ -1727,7 +1727,7 @@
             "title": "Vay mua Cora Tower 2026: vay 70%, hỗ trợ lãi suất 24 tháng, Sun Early Key nhận nhà khi đóng 70%",
             "publish": "2026-12-03 09:30",
             "file": "bai/vay-mua-cora-tower-ho-tro-lai-suat.txt",
-            "rev": 2
+            "rev": 3
         },
         {
             "slug": "gia-can-ho-peninsula-private",
@@ -1901,7 +1901,8 @@
             "slug": "can-tang-25-cora-tower",
             "title": "Căn tầng 25 Cora Tower: 48 căn tầng đỉnh hai tòa A1, A2, diện tích 51,9 – 88,6 m²",
             "publish": "2026-12-10 14:00",
-            "file": "bai/can-tang-25-cora-tower.txt"
+            "file": "bai/can-tang-25-cora-tower.txt",
+            "rev": 2
         },
         {
             "slug": "the-filmore-da-nang-penthouse",

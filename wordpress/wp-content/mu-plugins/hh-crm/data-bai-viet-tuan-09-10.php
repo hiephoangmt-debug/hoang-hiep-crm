@@ -612,7 +612,7 @@ HTML
 
 	$posts[] = array(
 		'slug'     => 'bat-dong-san-hai-chau-2026',
-		'rev'      => '2026-11-09a', // Peninsula Private: sở hữu 50 năm (căn hộ dịch vụ), không phải lâu dài.
+		'rev'      => '2027-01-02a', // 02/01/2027: thêm link bài tiện ích quanh The Meridian. (2026-11-09a: Peninsula Private sở hữu 50 năm.)
 		'title'    => 'Bất động sản Hải Châu 2026: căn hộ ven sông Hàn và trung tâm',
 		'excerpt'  => 'Bất động sản Hải Châu 2026: Masteri, The Meridian, Danang Landmark, The Filmore, M Riverside, Peninsula Private, Vista Residence – giá tham khảo từng dự án.',
 		'keyword'  => 'bất động sản Hải Châu',
@@ -644,7 +644,7 @@ HTML
 <h3>Căn hộ hạng sang ven sông Hàn</h3>
 <p><a href="/du-an/the-filmore-da-nang/">The Filmore</a>, Danang Landmark và M Riverside nằm sát sông Hàn, giá cao nhất khu vực. The Filmore có lợi thế đã hoàn thiện; Danang Landmark thuộc danh sách dự án được bán cho người nước ngoài.</p>
 <h3>Căn hộ khu Hòa Cường – Quy Mỹ</h3>
-<p><a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a> và <a href="/du-an/the-meridian-da-nang/">The Meridian</a> có quy mô lớn hơn, tiện ích nội khu nhiều, giá vừa phải hơn. Phù hợp gia đình trẻ và khách đầu tư cho thuê dài hạn. Masteri là dự án căn hộ đầu tiên của Masterise Homes tại Đà Nẵng (xem <a href="https://vnexpress.net/masterise-homes-ra-mat-du-an-can-ho-dau-tien-tai-da-nang-4888365.html">VnExpress</a>); thông tin ra mắt The Meridian có trên <a href="https://thanhnien.vn/the-meridian-ra-mat-tai-da-nang-sieu-du-thuyen-kien-truc-chinh-thuc-ha-thuy-song-han-185260112084502674.htm">Thanh Niên</a>.</p>
+<p><a href="/du-an/masteri-da-nang/">Masteri Rivera Danang</a> và <a href="/du-an/the-meridian-da-nang/">The Meridian</a> có quy mô lớn hơn, tiện ích nội khu nhiều, giá vừa phải hơn. Phù hợp gia đình trẻ và khách đầu tư cho thuê dài hạn. Masteri là dự án căn hộ đầu tiên của Masterise Homes tại Đà Nẵng (xem <a href="https://vnexpress.net/masterise-homes-ra-mat-du-an-can-ho-dau-tien-tai-da-nang-4888365.html">VnExpress</a>); thông tin ra mắt The Meridian có trên <a href="https://thanhnien.vn/the-meridian-ra-mat-tai-da-nang-sieu-du-thuyen-kien-truc-chinh-thuc-ha-thuy-song-han-185260112084502674.htm">Thanh Niên</a>. Tiện ích xung quanh The Meridian (trường, chợ, bệnh viện, điểm vui chơi) có ở bài <a href="/tien-ich-quanh-the-meridian-da-nang/">tiện ích quanh The Meridian</a>.</p>
 <h3>Căn hộ giá mềm, nhận nhà ngay</h3>
 <p>Vista Residence có căn 2PN khoảng 4,5 – 5,56 tỷ, 3PN khoảng 6,8 – 7,56 tỷ, đã bàn giao – phù hợp khách cần ở ngay.</p>
 

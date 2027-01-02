@@ -2789,7 +2789,7 @@ function hh_posts_ve_tinh_a( $posts ) {
 		'keywords_extra' => array( 'hỗ trợ lãi suất Cora Tower', 'Sun Early Key Cora Tower' ),
 		'project'  => 'cora-tower',
 		'schedule' => '2026-12-03 09:30',
-		'rev'      => 2, // 26/12: chiết khấu thanh toán sớm tháng 01/2027.
+		'rev'      => 3, // 02/01/2027: link bài penthouse Cora Tower A1 hay A2. (2 – 26/12: chiết khấu tháng 01/2027.)
 		'category' => 'Kinh nghiệm mua nhà',
 		'tags'     => array( 'Cora Tower', 'Sun NeO City', 'Vay mua nhà' ),
 		'image'    => 'plugin:img/hoa-xuan/hoa-xuan-flycam-8-2025-toan-canh-ven-song-cam-le.jpg',
@@ -2847,7 +2847,7 @@ function hh_posts_ve_tinh_a( $posts ) {
 </ul>
 <p>Hồ sơ đủ sớm thì ngân hàng giải ngân đúng mốc, không ảnh hưởng tiến độ và quyền lợi hỗ trợ lãi suất. Xem thêm so sánh lãi suất các ngân hàng ở bài <a href="/vay-mua-can-ho-da-nang-2026-lai-suat/">vay mua căn hộ Đà Nẵng 2026</a> và thông tin tổng quan dự án trên <a href="https://cafeland.vn/du-an/sun-cora-tower-du-an-can-ho-tai-da-nang-4728.html">CafeLand</a>.</p>
 <h2>Cora Tower có gì để yên tâm vay dài hạn?</h2>
-<p>Cora Tower gồm hai tòa A1, A2 tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân). Mỗi tòa 616 căn hộ điển hình, căn hộ sở hữu lâu dài, bàn giao dự kiến 30/07/2027. Mặt bằng từng tầng, loại căn và tiện ích có trên <a href="/du-an/cora-tower/">trang Cora Tower Sun NeO City</a>; mốc bàn giao chi tiết ở bài <a href="/cora-tower-spana-tower-khi-nao-ban-giao/">Cora Tower khi nào bàn giao</a>.</p>
+<p>Cora Tower gồm hai tòa A1, A2 tại giao lộ Nguyễn Phước Lan – đường 29/3, trung tâm khu đô thị Sun NeO City (Hòa Xuân). Mỗi tòa 616 căn hộ điển hình, căn hộ sở hữu lâu dài, bàn giao dự kiến 30/07/2027. Mặt bằng từng tầng, loại căn và tiện ích có trên <a href="/du-an/cora-tower/">trang Cora Tower Sun NeO City</a>; mốc bàn giao chi tiết ở bài <a href="/cora-tower-spana-tower-khi-nao-ban-giao/">Cora Tower khi nào bàn giao</a>. Khách vay mua căn tầng đỉnh (đặt cọc 300 triệu) xem thêm bài <a href="/penthouse-cora-tower-a1-hay-a2/">penthouse Cora Tower A1 hay A2</a>.</p>
 <p>Muốn nhận phiếu tính vay mua Cora Tower cho đúng căn mình chọn (vay và không vay), anh chị nhắn <a href="/du-an/cora-tower/">Hoàng Hiệp – tư vấn Cora Tower</a> hoặc gọi/Zalo <strong>0904 567 009</strong>.</p>
 HTML
 		,
@@ -4265,6 +4265,7 @@ HTML
 		'keywords_extra' => array( 'tầng đỉnh Cora Tower', 'penthouse Cora Tower', 'Cora Tower Sun NeO City' ),
 		'project'  => 'cora-tower',
 		'schedule' => '2026-12-10 14:00',
+		'rev'      => 2, // 02/01/2027: link bài penthouse Cora Tower A1 hay A2.
 		'category' => 'Tin dự án',
 		'tags'     => array( 'Cora Tower', 'Penthouse', 'Sun NeO City' ),
 		'image'    => 'plugin:img/tin-tuc/gia-cora-tower-sun-neo-city.jpg',
@@ -4298,7 +4299,7 @@ HTML
 <li><strong>Hợp:</strong> người mua để ở lâu dài muốn tầm nhìn thoáng, ít căn chung tầng hơn tầng điển hình; người cần thêm phòng nếu phương án gợi ý được chủ đầu tư xác nhận.</li>
 <li><strong>Cân nhắc:</strong> phần chênh giá so với căn cùng loại tầng thấp, khả năng chống nóng, chống thấm của tầng mái.</li>
 </ul>
-<p>So sánh với Spana và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a>. Nhận mặt bằng tầng 25 hai tòa và bảng giá: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
+<p>So sánh với Spana và S-Light, anh chị xem bài <a href="{$neo}">penthouse Sun NeO City</a>; nên chọn tòa A1 hay A2 xem ở bài <a href="/penthouse-cora-tower-a1-hay-a2/">penthouse Cora Tower A1 hay A2</a>. Nhận mặt bằng tầng 25 hai tòa và bảng giá: <strong>Hoàng Hiệp – 0904 567 009</strong> (gọi/Zalo).</p>
 <p class="src">Nguồn: bộ layout tầng 25 tòa A1, A2 Cora Tower của chủ đầu tư (11/2026); chính sách bán hàng Cora Tower 11/2026. Thông số chính thức theo hợp đồng mua bán.</p>
 HTML
 		,
