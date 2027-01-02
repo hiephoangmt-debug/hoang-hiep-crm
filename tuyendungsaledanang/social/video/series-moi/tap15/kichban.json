@@ -1,0 +1,56 @@
+{
+"tap": 15,
+"ten": "Ai để khách chờ 3 ngày?",
+"icon": "🕵️❤️",
+"hook": "Khách nhắn từ thứ Hai.<br>Thứ Năm sếp mới biết <span>chưa ai trả lời</span> 😤",
+"tiep": "Tập 16: Ai hẹn khách lúc 6 giờ sáng? ⏰",
+"lat": [
+6
+],
+"msgs": [
+[
+"SEP",
+"Khách hỏi căn 2 phòng ngủ từ thứ Hai. Hôm nay thứ Năm. Ai giữ khách này?"
+],
+[
+"TUNG",
+"Không phải em, em dẫn khách cả tuần"
+],
+[
+"VY",
+"Chị thấy rồi, tưởng Tùng trả lời 🙂"
+],
+[
+"HAI",
+"Anh tưởng Vy trả lời"
+],
+[
+"STK",
+"SEP|🕵️|ĐIỀU TRA"
+],
+[
+"MOI",
+"Dạ… em trả lời rồi ạ 🥲"
+],
+[
+"MOI",
+"Em thả tim tin nhắn ạ ❤️"
+],
+[
+"STK",
+"VY|💀|THẢ TIM"
+],
+[
+"KH",
+"Cảm ơn em đã thả tim. Anh mua bên khác rồi nha ❤️"
+],
+[
+"SEP",
+"Từ mai thả tim xong phải gọi liền nha em 😌"
+],
+[
+"VY",
+"Từ mai chị ngồi kèm em trả lời khách 😂"
+]
+]
+}

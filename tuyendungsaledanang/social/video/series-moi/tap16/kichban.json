@@ -1,0 +1,56 @@
+{
+"tap": 16,
+"ten": "Ai hẹn khách lúc 6 giờ sáng?",
+"icon": "⏰🥱",
+"hook": "6 giờ sáng cả team đứng ở dự án.<br><span>Ai hẹn khách giờ này?</span> ⏰",
+"tiep": "Tập 17: Ai đặt mật khẩu 123456? 🔐",
+"lat": [
+6
+],
+"msgs": [
+[
+"TUNG",
+"6 giờ sáng rồi. Cả team đứng ngoài nhà mẫu 🥱"
+],
+[
+"VY",
+"Trời còn tối. Ai hẹn khách giờ này vậy?"
+],
+[
+"HAI",
+"Không phải anh. Anh còn chưa ăn sáng"
+],
+[
+"TUNG",
+"Em cũng không. Em chỉ đọc lịch trong nhóm"
+],
+[
+"STK",
+"VY|🥱|6 GIỜ SÁNG"
+],
+[
+"VY",
+"Vậy ai ghi lịch vào nhóm?"
+],
+[
+"TUNG",
+"Tin nhắn lịch hẹn là của… sếp 😶"
+],
+[
+"STK",
+"TUNG|😶|ỦA SẾP"
+],
+[
+"SEP",
+"Khách nói 6 giờ… chiều. Anh đọc thiếu chữ 🥲"
+],
+[
+"KH",
+"Sáng anh chạy bộ ngang qua thấy cả team đứng chờ. Chiều anh dẫn vợ qua xem nha"
+],
+[
+"VY",
+"Dậy sớm vẫn có khách 😂"
+]
+]
+}
