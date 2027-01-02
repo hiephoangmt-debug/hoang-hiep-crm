@@ -149,6 +149,7 @@ require HH_CRM_DIR . 'data-futa-kim-an.php';
 require HH_CRM_DIR . 'data-the-poet-residence.php';
 require HH_CRM_DIR . 'data-landmark.php';
 require HH_CRM_DIR . 'data-m-riverside.php';
+require HH_CRM_DIR . 'data-m-riverside-01-2027.php';
 require HH_CRM_DIR . 'data-san-pham-cao-tang.php';
 require HH_CRM_DIR . 'data-gia-thi-truong.php';
 require HH_CRM_DIR . 'data-tin-nha-dat.php';
