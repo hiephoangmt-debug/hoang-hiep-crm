@@ -46,7 +46,7 @@ function hh_mriv_0127_img() {
 
 function hh_mriv_0127_meta() {
 	return array(
-		'hh_p_type'             => 'Căn hộ thương mại kết hợp văn phòng (tầng 2 – 8) và căn hộ thương mại dịch vụ (tầng 9 – 25) ven sông Hàn, mô hình Work – Live – Resort',
+		'hh_p_type'             => 'Căn hộ thương mại dịch vụ và căn hộ kết hợp văn phòng ven sông Hàn, mô hình Work – Live – Resort',
 		'hh_p_scale'            => '1.853,25 m² đất',
 		'hh_p_unit_area'        => 'Khoảng 31,1 – 99,3 m²',
 		'hh_p_highlights'       => "Ba mặt tiền 2/9 – Bình Hiên – Đào Tấn, đối diện công viên APEC, cách cầu Rồng khoảng 300 m\nView trực diện sông Hàn, gần trung tâm tài chính quốc tế Đà Nẵng\nChủ đầu tư Nhật Bản Kyoritsu Maintenance – kinh nghiệm vận hành khách sạn, lưu trú\nMô hình Work – Live – Resort: co-working, nhà hàng, hồ bơi vô cực tầng thượng\nChính sách tới 31/01/2027: chiết khấu 17% khi thanh toán nhanh 95%, vay 70% lãi suất 0% trong 24 tháng\nTổng thầu Central, tư vấn quản lý dự án Artelia (Pháp)",
@@ -54,7 +54,7 @@ function hh_mriv_0127_meta() {
 		'hh_p_unit_types'       => "Studio (89 căn) | 31,1 – 45,7 m² | – | Khoảng 117 triệu/m² (tham khảo)\nCăn 1PN (129 căn) | 35,5 – 69,6 m² | 1 | Khoảng 126 triệu/m² (tham khảo)\nCăn 2PN (89 căn) | 76,8 – 99,3 m² | 2 | Khoảng 128 triệu/m² (tham khảo)\nCăn đặc biệt (5 căn) | – | – | Liên hệ",
 		'hh_p_amenities_in'     => "Hồ bơi vô cực tầng thượng nhìn sông Hàn\nLounge – bar tầng thượng\nPhòng gym – yoga, sauna\nNhà hàng – café, phòng họp (tầng 6)\nSảnh đón, không gian làm việc chung (tầng 1)",
 		'hh_p_ownership'        => 'Tài liệu chủ đầu tư ghi đất thương mại dịch vụ sử dụng lâu dài; căn hộ cấp giấy chứng nhận khi đủ điều kiện theo quy định (cần đối chiếu hợp đồng mua bán)',
-		'hh_p_policy'           => "Chính sách bán hàng của chủ đầu tư, áp dụng từ 01/11/2026 đến 31/01/2027:\nĐặt chỗ, ký cọc sớm: chiết khấu 3% cho 50 căn đầu tiên, 2% cho căn thứ 51 – 180\nThanh toán nhanh 95%: chiết khấu 17%\nMua từ căn thứ 2: chiết khấu 1% (áp dụng cho 50 căn đầu tiên)\nKhông dùng bảo lãnh ngân hàng: chiết khấu 0,5%\nVay tới 70%, lãi suất 0% và ân hạn nợ gốc 24 tháng hoặc tới khi bàn giao (tùy mốc nào đến sau)\nMiễn phí quản lý 24 tháng từ ngày bàn giao thực tế\nCác mức chiết khấu không cộng dồn, tính lần lượt theo thứ tự",
+		'hh_p_policy'           => "Chính sách bán hàng của chủ đầu tư, áp dụng từ 01/11/2026 đến 31/01/2027:\nĐặt chỗ, ký cọc sớm 50 căn đầu tiên: chiết khấu 3%\nĐặt chỗ, ký cọc căn thứ 51 – 180: chiết khấu 2%\nThanh toán nhanh 95%: chiết khấu 17%\nMua từ căn thứ 2: chiết khấu 1% (áp dụng cho 50 căn đầu tiên)\nKhông dùng bảo lãnh ngân hàng: chiết khấu 0,5%\nVay tới 70%, lãi suất 0% và ân hạn nợ gốc 24 tháng hoặc tới khi bàn giao (tùy mốc nào đến sau)\nMiễn phí quản lý 24 tháng từ ngày bàn giao thực tế\nCác mức chiết khấu không cộng dồn, tính lần lượt theo thứ tự",
 		'hh_p_offer_title'      => 'Chiết khấu 17% khi thanh toán nhanh 95%',
 		'hh_p_offer_note'       => 'Theo chính sách bán hàng của chủ đầu tư, áp dụng từ 01/11/2026 đến 31/01/2027. Các mức chiết khấu không cộng dồn.',
 		'hh_p_offer_stats'      => "17% | Chiết khấu khi thanh toán nhanh 95%\n3% | Chiết khấu 50 căn đầu tiên\n0% | Lãi suất 24 tháng, vay tới 70%\n24 tháng | Miễn phí quản lý",
@@ -65,7 +65,13 @@ function hh_mriv_0127_meta() {
 	);
 }
 
-function hh_mriv_0127_content() {
+/** Ô chính sách đã lên web lúc 15:33 02/01/2027 (dòng 3% – 2% gộp nên khung chỉ hiện số 2%). */
+function hh_mriv_0127_policy_v1() {
+	return str_replace( "Đặt chỗ, ký cọc sớm 50 căn đầu tiên: chiết khấu 3%\nĐặt chỗ, ký cọc căn thứ 51 – 180: chiết khấu 2%\n", "Đặt chỗ, ký cọc sớm: chiết khấu 3% cho 50 căn đầu tiên, 2% cho căn thứ 51 – 180\n", hh_mriv_0127_meta()['hh_p_policy'] );
+}
+
+/** Bản đã lên web lúc 15:33 02/01/2027 – mục nhận định nằm trong "Pháp lý và tiến độ" nên bị giao diện ẩn cùng mục đó. */
+function hh_mriv_0127_content_v1() {
 	return '<p><strong>M Riverside Đà Nẵng</strong> (M Riverside Danang) là tòa tháp 25 tầng nổi, 3 tầng hầm tại số 6 đường 2/9, phường Hải Châu, trên khu đất 1.853,25 m² có ba mặt tiền 2/9 – Bình Hiên – Đào Tấn, liền kề sông Hàn và đối diện công viên APEC. Dự án do Kyoritsu Maintenance Việt Nam (Nhật Bản) phát triển cùng Sao Mai Việt (HNX: UNI), tổng thầu Central, tư vấn quản lý dự án Artelia.</p>
 <h2>Công năng từng tầng</h2>
 <ul>
@@ -121,6 +127,11 @@ function hh_mriv_0127_content() {
 <p>Liên hệ <strong>Hoàng Hiệp – 0904 567 009</strong> để nhận bảng giá chi tiết, căn đẹp theo view và chính sách mới nhất của M Riverside Đà Nẵng.</p>';
 }
 
+/** Bản hiện hành: nhận định, link liên quan và liên hệ tách thành mục riêng để không bị ẩn cùng mục Pháp lý. */
+function hh_mriv_0127_content() {
+	return str_replace( '<p><strong>Nhận định của Hoàng Hiệp:</strong> ', "<h2>Nhận định của Hoàng Hiệp</h2>\n<p>", hh_mriv_0127_content_v1() );
+}
+
 /** Bản gốc (data-m-riverside.php) – chỉ thay ô nào trên web vẫn đúng bằng bản gốc, không đè chỗ anh Hiệp tự sửa. */
 function hh_mriv_0127_orig() {
 	$all = function_exists( 'hh_dataset_m_riverside' ) ? hh_dataset_m_riverside( array() ) : array();
@@ -152,7 +163,7 @@ add_filter(
 			$projects[ $i ]['meta']['hh_p_image_links'] = hh_mriv_0127_merge( $p['meta']['hh_p_image_links'] ?? '', hh_mriv_0127_img() );
 			$old = (string) ( $p['content'] ?? '' );
 			$projects[ $i ]['content']     = hh_mriv_0127_content();
-			$projects[ $i ]['fix_content'] = array_merge( (array) ( $p['fix_content'] ?? array() ), array( $old ) );
+			$projects[ $i ]['fix_content'] = array_merge( (array) ( $p['fix_content'] ?? array() ), array( $old, hh_mriv_0127_content_v1() ) );
 		}
 		return $projects;
 	},
@@ -196,3 +207,49 @@ function hh_mriv_0127_apply() {
 	}
 }
 add_action( 'init', 'hh_mriv_0127_apply', 120 );
+
+// Lần 2 (02/01/2027): trang đã nhận bản v1.
+// – Ô nhiều dòng trên web lưu xuống dòng kiểu \r\n nên lần 1 không khớp bản gốc (điểm nổi bật, tiện ích, loại căn) → so khớp bỏ \r.
+// – Loại hình bỏ ngoặc (thẻ Tổng quan cắt chữ ở dấu ngoặc); ô chính sách tách dòng 3% và 2%.
+// – Tách mục "Nhận định của Hoàng Hiệp" (lần 1 nằm trong mục Pháp lý nên bị ẩn cùng).
+// – Ảnh layout: trang dự án gắn ảnh theo thứ tự bảng loại căn → xếp studio, 1PN, 2PN mới lên đầu, bỏ ảnh layout studio cũ khỏi mục layout.
+function hh_mriv_0127_apply_b() {
+	if ( ! HH_MRIV_0127_DANG || ! get_option( 'hh_mriv_0127' ) || get_option( 'hh_mriv_0127b' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'm-riverside-da-nang', OBJECT, 'du-an' );
+	if ( ! $p ) {
+		return;
+	}
+	$nl   = static fn( $s ) => trim( str_replace( "\r", '', (string) $s ) );
+	$orig = hh_mriv_0127_orig();
+	foreach ( hh_mriv_0127_meta() as $k => $v ) {
+		$cur  = $nl( get_post_meta( $p->ID, $k, true ) );
+		$v1   = array(
+			'hh_p_policy' => hh_mriv_0127_policy_v1(),
+			'hh_p_type'   => 'Căn hộ thương mại kết hợp văn phòng (tầng 2 – 8) và căn hộ thương mại dịch vụ (tầng 9 – 25) ven sông Hàn, mô hình Work – Live – Resort',
+		);
+		$olds = array( $nl( $orig['meta'][ $k ] ?? "\0" ), isset( $v1[ $k ] ) ? $nl( $v1[ $k ] ) : "\0" );
+		if ( $cur !== $nl( $v ) && ( '' === $cur || in_array( $cur, $olds, true ) ) ) {
+			update_post_meta( $p->ID, $k, $v );
+		}
+	}
+	$norm = static fn( $s ) => preg_replace( '/\s+/', '', (string) $s );
+	if ( $norm( $p->post_content ) === $norm( hh_mriv_0127_content_v1() ) ) {
+		wp_update_post( wp_slash( array( 'ID' => $p->ID, 'post_content' => hh_mriv_0127_content() ) ) );
+	}
+	$done  = (array) get_post_meta( $p->ID, '_hh_img_links', true );
+	$key   = static fn( $f ) => 'plugin:img/m-riverside/m-riverside-da-nang-' . $f . '.jpg';
+	$first = array_values( array_filter( array_map( static fn( $f ) => is_int( $done[ $key( $f ) ] ?? null ) ? $done[ $key( $f ) ] : 0, array( 'layout-studio-1', 'layout-1pn-1', 'layout-2pn-1' ) ) ) );
+	if ( 3 === count( $first ) ) {
+		$oldly = is_int( $done[ $key( 'layout-can-studio' ) ] ?? null ) ? $done[ $key( 'layout-can-studio' ) ] : 0;
+		$cur   = array_filter( array_map( 'absint', explode( ',', (string) get_post_meta( $p->ID, 'hh_p_unit_layouts', true ) ) ) );
+		$rest  = array_diff( $cur, $first, array( $oldly ) );
+		update_post_meta( $p->ID, 'hh_p_unit_layouts', implode( ',', array_merge( $first, $rest ) ) );
+		update_option( 'hh_mriv_0127b', 1, false );
+	}
+	if ( function_exists( 'hh_cache_purge_ids' ) ) {
+		hh_cache_purge_ids( array( $p->ID ), 'M Riverside: sửa lần 2' );
+	}
+}
+add_action( 'init', 'hh_mriv_0127_apply_b', 121 );

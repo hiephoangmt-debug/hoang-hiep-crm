@@ -3,6 +3,10 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.646 (giao diện 2.17.13)
+
+- **M Riverside – sửa sau khi kiểm tra trang thật:** điểm nổi bật, tiện ích, bảng loại căn nay theo bản mới (lần trước trên web lưu xuống dòng kiểu khác nên chưa thay); ảnh layout xếp đúng thứ tự studio – 1PN – 2PN; đoạn nhận định và link liên quan tách thành mục riêng (trước bị ẩn cùng mục Pháp lý); ô chính sách tách dòng 3% và 2%; loại hình bỏ ngoặc cho thẻ Tổng quan hiện đủ.
+
 ## 2.20.645 (giao diện 2.17.13)
 
 - **Cập nhật trang M Riverside Đà Nẵng** theo bộ tài liệu chủ đầu tư anh Hiệp gửi (anh Hiệp duyệt "đăng" 02/01/2027): công năng từng tầng, chính sách bán hàng 01/11/2026 – 31/01/2027 (chiết khấu 3% 50 căn đầu, 17% thanh toán nhanh 95%, vay 70% lãi suất 0% 24 tháng, miễn phí quản lý 24 tháng), lịch thanh toán 15 đợt, tiêu chuẩn bàn giao; 23 ảnh mới (phối cảnh, nhà mẫu, layout 2.5D), ảnh đại diện mới. Chỉ thay ô nào trên web vẫn là bản cũ do web nhập.
