@@ -2,27 +2,44 @@
 "tap": 15,
 "ten": "Ai để khách chờ 3 ngày?",
 "icon": "🕵️❤️",
-"hook": "Khách nhắn từ thứ Hai.<br>Thứ Năm sếp mới biết <span>chưa ai trả lời</span> 😤",
+"hook": "Khách chờ 3 ngày không ai trả lời.<br>Sếp mở cuộc <span>điều tra</span> 🕵️",
 "tiep": "Tập 16: Ai hẹn khách lúc 6 giờ sáng? ⏰",
 "lat": [
-6
+11,
+13
 ],
 "msgs": [
 [
 "SEP",
-"Khách hỏi căn 2 phòng ngủ từ thứ Hai. Hôm nay thứ Năm. Ai giữ khách này?"
+"Khách hỏi căn hộ từ thứ Hai. Hôm nay thứ Năm. Cả phòng đứng dậy hết cho anh!"
 ],
 [
 "TUNG",
-"Không phải em, em dẫn khách cả tuần"
+"Thứ Hai em bận đi gặp khách ạ"
+],
+[
+"SEP",
+"Khách nào?"
+],
+[
+"TUNG",
+"Dạ… khách trên app hẹn hò ạ 🥲"
 ],
 [
 "VY",
-"Chị thấy rồi, tưởng Tùng trả lời 🙂"
+"Thứ Ba chị thấy tin rồi. Mà móng chị chưa khô 💅"
 ],
 [
 "HAI",
-"Anh tưởng Vy trả lời"
+"Thứ Tư anh soạn xong tin trả lời rồi"
+],
+[
+"SEP",
+"Rồi sao không gửi?"
+],
+[
+"HAI",
+"Anh sửa cho hay hơn. Tới giờ vẫn đang sửa 😎"
 ],
 [
 "STK",
@@ -30,11 +47,15 @@
 ],
 [
 "MOI",
-"Dạ… em trả lời rồi ạ 🥲"
+"Dạ… em trả lời khách ngay giây đầu tiên luôn ạ"
+],
+[
+"SEP",
+"Trả lời gì?"
 ],
 [
 "MOI",
-"Em thả tim tin nhắn ạ ❤️"
+"Em thả tim ạ ❤️"
 ],
 [
 "STK",
@@ -42,15 +63,19 @@
 ],
 [
 "KH",
-"Cảm ơn em đã thả tim. Anh mua bên khác rồi nha ❤️"
+"Thấy em thả tim, anh tưởng em đồng ý giá. Anh chuyển cọc rồi nha ❤️"
+],
+[
+"STK",
+"SEP|😳|CỌC?!"
 ],
 [
 "SEP",
-"Từ mai thả tim xong phải gọi liền nha em 😌"
+"Từ mai… cả phòng thả tim hết cho anh!"
 ],
 [
-"VY",
-"Từ mai chị ngồi kèm em trả lời khách 😂"
+"HAI",
+"Để anh soạn cái tim… cho hay hơn 😎"
 ]
 ]
 }

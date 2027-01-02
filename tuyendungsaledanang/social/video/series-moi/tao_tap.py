@@ -61,11 +61,12 @@ E.update({5: {'ten': 'Khách lưu tên em là gì?', 'icon': '📱😳', 'hook':
 
 # Mùa 2 (02/01/2027): kiểu "cả phòng điều tra, lật kèo cuối"
 E.update({
-15:dict(ten="Ai để khách chờ 3 ngày?",icon="🕵️❤️",hook="Khách nhắn từ thứ Hai.<br>Thứ Năm sếp mới biết <span>chưa ai trả lời</span> 😤",tiep="Tập 16: Ai hẹn khách lúc 6 giờ sáng? ⏰",lat=[6],msgs=[
-["SEP","Khách hỏi căn 2 phòng ngủ từ thứ Hai. Hôm nay thứ Năm. Ai giữ khách này?"],["TUNG","Không phải em, em dẫn khách cả tuần"],["VY","Chị thấy rồi, tưởng Tùng trả lời 🙂"],["HAI","Anh tưởng Vy trả lời"],
-["STK","SEP|🕵️|ĐIỀU TRA"],["MOI","Dạ… em trả lời rồi ạ 🥲"],["MOI","Em thả tim tin nhắn ạ ❤️"],["STK","VY|💀|THẢ TIM"],
-["KH","Cảm ơn em đã thả tim. Anh mua bên khác rồi nha ❤️"],["SEP","Từ mai thả tim xong phải gọi liền nha em 😌"],["VY","Từ mai chị ngồi kèm em trả lời khách 😂"]]),
-16:dict(ten="Ai hẹn khách lúc 6 giờ sáng?",icon="⏰🥱",hook="6 giờ sáng cả team đứng ở dự án.<br><span>Ai hẹn khách giờ này?</span> ⏰",tiep="Tập 17: Ai đặt mật khẩu 123456? 🔐",lat=[6],msgs=[
+15:dict(ten="Ai để khách chờ 3 ngày?",icon="🕵️❤️",hook="Khách chờ 3 ngày không ai trả lời.<br>Sếp mở cuộc <span>điều tra</span> 🕵️",tiep="Tập 16: Ai hẹn khách lúc 6 giờ sáng? ⏰",lat=[11,13],msgs=[
+  ["SEP","Khách hỏi căn hộ từ thứ Hai. Hôm nay thứ Năm. Cả phòng đứng dậy hết cho anh!"],["TUNG","Thứ Hai em bận đi gặp khách ạ"],["SEP","Khách nào?"],["TUNG","Dạ… khách trên app hẹn hò ạ 🥲"],
+  ["VY","Thứ Ba chị thấy tin rồi. Mà móng chị chưa khô 💅"],["HAI","Thứ Tư anh soạn xong tin trả lời rồi"],["SEP","Rồi sao không gửi?"],["HAI","Anh sửa cho hay hơn. Tới giờ vẫn đang sửa 😎"],
+  ["STK","SEP|🕵️|ĐIỀU TRA"],["MOI","Dạ… em trả lời khách ngay giây đầu tiên luôn ạ"],["SEP","Trả lời gì?"],["MOI","Em thả tim ạ ❤️"],["STK","VY|💀|THẢ TIM"],
+  ["KH","Thấy em thả tim, anh tưởng em đồng ý giá. Anh chuyển cọc rồi nha ❤️"],["STK","SEP|😳|CỌC?!"],["SEP","Từ mai… cả phòng thả tim hết cho anh!"],["HAI","Để anh soạn cái tim… cho hay hơn 😎"]]),
+  16:dict(ten="Ai hẹn khách lúc 6 giờ sáng?",icon="⏰🥱",hook="6 giờ sáng cả team đứng ở dự án.<br><span>Ai hẹn khách giờ này?</span> ⏰",tiep="Tập 17: Ai đặt mật khẩu 123456? 🔐",lat=[6],msgs=[
 ["TUNG","6 giờ sáng rồi. Cả team đứng ngoài nhà mẫu 🥱"],["VY","Trời còn tối. Ai hẹn khách giờ này vậy?"],["HAI","Không phải anh. Anh còn chưa ăn sáng"],["TUNG","Em cũng không. Em chỉ đọc lịch trong nhóm"],
 ["STK","VY|🥱|6 GIỜ SÁNG"],["VY","Vậy ai ghi lịch vào nhóm?"],["TUNG","Tin nhắn lịch hẹn là của… sếp 😶"],["STK","TUNG|😶|ỦA SẾP"],
 ["SEP","Khách nói 6 giờ… chiều. Anh đọc thiếu chữ 🥲"],["KH","Sáng anh chạy bộ ngang qua thấy cả team đứng chờ. Chiều anh dẫn vợ qua xem nha"],["VY","Dậy sớm vẫn có khách 😂"]]),

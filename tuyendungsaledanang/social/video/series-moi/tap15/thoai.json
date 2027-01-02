@@ -2,27 +2,47 @@
 [
 "N",
 "",
-"Khách nhắn từ thứ Hai. Thứ Năm sếp mới biết  chưa ai trả lời"
+"Khách chờ 3 ngày không ai trả lời. Sếp mở cuộc  điều tra"
 ],
 [
 "SEP",
 "",
-"Khách hỏi căn 2 phòng ngủ từ thứ Hai. Hôm nay thứ Năm. Ai giữ khách này?"
+"Khách hỏi căn hộ từ thứ Hai. Hôm nay thứ Năm. Cả phòng đứng dậy hết cho anh!"
 ],
 [
 "TUNG",
 "",
-"Không phải em, em dẫn khách cả tuần"
+"Thứ Hai em bận đi gặp khách ạ"
+],
+[
+"SEP",
+"",
+"Khách nào?"
+],
+[
+"TUNG",
+"",
+"Dạ. khách trên app hẹn hò ạ"
 ],
 [
 "VY",
 "",
-"Chị thấy rồi, tưởng Tùng trả lời"
+"Thứ Ba chị thấy tin rồi. Mà móng chị chưa khô"
 ],
 [
 "HAI",
 "",
-"Anh tưởng Vy trả lời"
+"Thứ Tư anh soạn xong tin trả lời rồi"
+],
+[
+"SEP",
+"",
+"Rồi sao không gửi?"
+],
+[
+"HAI",
+"",
+"Anh sửa cho hay hơn. Tới giờ vẫn đang sửa"
 ],
 [
 "STK",
@@ -32,12 +52,17 @@
 [
 "MOI",
 "",
-"Dạ. em trả lời rồi ạ"
+"Dạ. em trả lời khách ngay giây đầu tiên luôn ạ"
+],
+[
+"SEP",
+"",
+"Trả lời gì?"
 ],
 [
 "MOI",
 "",
-"Em thả tim tin nhắn ạ"
+"Em thả tim ạ"
 ],
 [
 "STK",
@@ -47,16 +72,21 @@
 [
 "KH",
 "",
-"Cảm ơn em đã thả tim. Anh mua bên khác rồi nha"
+"Thấy em thả tim, anh tưởng em đồng ý giá. Anh chuyển cọc rồi nha"
+],
+[
+"STK",
+"",
+""
 ],
 [
 "SEP",
 "",
-"Từ mai thả tim xong phải gọi liền nha em"
+"Từ mai. cả phòng thả tim hết cho anh!"
 ],
 [
-"VY",
+"HAI",
 "",
-"Từ mai chị ngồi kèm em trả lời khách"
+"Để anh soạn cái tim. cho hay hơn"
 ]
 ]
