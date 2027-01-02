@@ -3,6 +3,13 @@
 **File cài:** `hoang-hiep-tron-goi.zip` (giao diện Hoàng Hiệp **2.16.77** + plugin Hoàng Hiệp CRM **2.20.487**) · cập nhật nhanh bằng điện thoại: `cap-nhat-nhanh.zip`
 **Xem trước:** https://claude.ai/artifact/ACKuFhbbb8yj5VoU8Ty9X7 (riêng tư – bấm Chia sẻ nếu muốn gửi người khác)
 
+## 2.20.642 (giao diện 2.17.11)
+
+- **Trang chủ xem thử `/?giao-dien=2027`: 3 màu chủ đạo + 1 màu quyết định** (anh Hiệp góp ý 02/01/2027).
+  - Chủ đạo: xanh denim #1f3a52 (chữ, tiêu đề, khối khu vực, khối đăng ký), xanh trời #b3d0e9 / #e7f0f8 (menu, nền khối), be cát #f1e9dc (khối Hoàng Hiệp); nền trắng giấy.
+  - Màu quyết định cam san hô #c9502b (chữ trắng đạt độ tương phản 4,5:1) chỉ dùng cho nút liên hệ: Gọi (đầu trang), Nhận thông tin (dự án nổi bật), Nhắn Zalo (khối Hiệp), Để lại nhu cầu (khung cuối trang, kéo xuống form), nút Gửi thông tin của form.
+  - Ảnh dự án nổi bật chuyển thành thẻ ảnh có mô tả (alt); trên điện thoại thẻ thông tin nằm dưới ảnh, không che ảnh.
+
 ## 2.20.641 (giao diện 2.17.10)
 
 - **Trang chủ 2027 – tông màu 1989 (anh Hiệp duyệt 02/01/2027), chỉ ở trang xem thử `/?giao-dien=2027`.** Kiểu web chủ đầu tư: xanh trời nhạt, trắng polaroid, be cát, chữ xanh denim; tiêu đề chữ có chân Playfair Display, điểm nhấn chữ viết tay Patrick Hand (tải kèm giao diện, có dấu tiếng Việt).

@@ -124,7 +124,10 @@ $hh27_n_list = (int) wp_count_posts( 'bat-dong-san' )->publish;
 	$s_price  = $hh27_price( $s_id );
 	$s_type   = trim( explode( ' · ', (string) hh_project_types_label( $s_id ) )[0] );
 	?>
-	<section class="h27-spot" id="du-an-noi-bat"<?php echo $hh27_spot_img ? ' style="background-image:url(' . esc_url( $hh27_spot_img ) . ')"' : ''; ?>>
+	<section class="h27-spot" id="du-an-noi-bat">
+		<?php if ( $hh27_spot_img ) : ?>
+			<img class="h27-spot__img" src="<?php echo esc_url( $hh27_spot_img ); ?>" alt="<?php echo esc_attr( get_the_title( $s_id ) ); ?> – phối cảnh tòa tháp" loading="lazy">
+		<?php endif; ?>
 		<div class="h27-spot__card">
 			<p class="h27-eyebrow">Dự án nổi bật</p>
 			<h2 class="h27-spot__name"><?php echo esc_html( $hh27_short( get_the_title( $s_id ) ) ); ?></h2>
@@ -135,8 +138,8 @@ $hh27_n_list = (int) wp_count_posts( 'bat-dong-san' )->publish;
 				<li><span>Giá</span><b><?php echo esc_html( $hh27_noprice( $s_price ) ? 'Liên hệ nhận bảng giá' : $s_price ); ?></b></li>
 			</ul>
 			<div class="h27-btns">
-				<a class="h27-btn h27-btn--ink" href="<?php echo esc_url( get_permalink( $s_id ) ); ?>">Xem dự án</a>
-				<a class="h27-btn h27-btn--line" href="<?php echo esc_url( get_permalink( $s_id ) ); ?>#lien-he">Nhận thông tin</a>
+				<a class="h27-btn h27-btn--act" href="<?php echo esc_url( get_permalink( $s_id ) ); ?>#lien-he">Nhận thông tin</a>
+				<a class="h27-btn h27-btn--line" href="<?php echo esc_url( get_permalink( $s_id ) ); ?>">Xem dự án</a>
 			</div>
 		</div>
 	</section>
@@ -300,7 +303,7 @@ foreach ( array( 'ban' => 'Đang bán', 'thue' => 'Cho thuê' ) as $deal => $lab
 					<li><i>04</i><b>Công chứng &amp; bàn giao</b><span>Hỗ trợ vay, sang tên, nhận nhà.</span></li>
 				</ol>
 				<div class="h27-btns">
-					<a class="h27-btn h27-btn--ink" href="<?php echo esc_url( $hh27_zalo ); ?>" target="_blank" rel="noopener">Nhắn Zalo cho Hiệp</a>
+					<a class="h27-btn h27-btn--act" href="<?php echo esc_url( $hh27_zalo ); ?>" target="_blank" rel="noopener">Nhắn Zalo cho Hiệp</a>
 					<a class="h27-btn h27-btn--line" href="<?php echo esc_attr( $hh27_tel ); ?>">Gọi <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
 				</div>
 			</div>
@@ -360,8 +363,8 @@ if ( $news->have_posts() ) :
 			<h2 class="h27-h2">Hẹn lịch xem nhà cùng Hiệp</h2>
 			<p>Anh chị để lại nhu cầu, Hiệp gửi danh sách phù hợp và hẹn giờ xem thực tế.</p>
 			<div class="h27-btns">
-				<a class="h27-btn h27-btn--ink" href="<?php echo esc_url( $hh27_zalo ); ?>" target="_blank" rel="noopener">Nhắn Zalo <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
-				<a class="h27-btn h27-btn--ghost" href="<?php echo esc_attr( $hh27_tel ); ?>">Gọi ngay</a>
+				<a class="h27-btn h27-btn--act" href="#lien-he">Để lại nhu cầu</a>
+				<a class="h27-btn h27-btn--ghost" href="<?php echo esc_url( $hh27_zalo ); ?>" target="_blank" rel="noopener">Nhắn Zalo <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
 			</div>
 		</div>
 	</section>

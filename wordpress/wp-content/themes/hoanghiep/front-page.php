@@ -55,8 +55,8 @@ $hh_video = $featured_projects->have_posts() && is_file( get_theme_file_path( 'a
 				<p class="h27-hero__title">Sống bên biển,<br>giữa lòng Đà Nẵng</p>
 				<p class="h27-hero__text">Hiệp tư vấn căn hộ, biệt thự, đất nền các dự án Sun Group, Vinhomes, Masterise… Thông tin rõ ràng, giá tham khảo cập nhật.</p>
 				<div class="hero__actions">
-					<a class="btn btn--gold" href="#du-an-noi-bat">Khám phá dự án</a>
-					<a class="btn btn--ghost" href="tel:<?php echo esc_attr( hoanghiep_tel() ); ?>">Gọi <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
+					<a class="btn btn--gold" href="tel:<?php echo esc_attr( hoanghiep_tel() ); ?>">Gọi <?php echo esc_html( hoanghiep_opt( 'hh_phone' ) ); ?></a>
+					<a class="btn btn--ghost" href="#du-an-noi-bat">Khám phá dự án</a>
 				</div>
 			</div>
 		</div>
