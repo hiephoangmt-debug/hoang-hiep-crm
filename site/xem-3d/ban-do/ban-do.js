@@ -12,7 +12,7 @@ $('xo').onclick=()=>{if(quay)return dung();quay=1;$('xo').textContent='Dừng xo
 $('ve').onclick=()=>{dung();M.flyTo({...CAM,duration:1400})};$('tr').onclick=()=>{dung();M.easeTo({pitch:0,bearing:K=='solar'?CAM.bearing:0,duration:900})};
 const F=(p,g)=>({type:'Feature',properties:p,geometry:{type:'Polygon',coordinates:[[...g,g[0]]]}}),FC=a=>({type:'FeatureCollection',features:a}),them=(id,a,x={})=>{M.addSource(id,{type:'geojson',data:FC(a)});M.addLayer({id,type:'fill-extrusion',source:id,paint:{'fill-extrusion-color':['get','m'],'fill-extrusion-height':['get','h'],'fill-extrusion-base':['get','b'],'fill-extrusion-vertical-gradient':true,...x}})};
 const the=h=>{const t=$('the');if(!h){t.hidden=true;return}t.innerHTML='<button class="x" aria-label="Đóng">×</button>'+h;t.hidden=false;t.querySelector('.x').onclick=()=>{the();window.boChon&&boChon()};const a=t.querySelector('.hoi');return a};
-const nut=t=>`<a href="${ZL}" target="_blank" rel="noopener">${t}</a><a class="g" href="tel:0901654999">Gọi 0901 654 999</a>`;
+const nut=t=>`<a href="${ZL}" target="_blank" rel="noopener">${t}</a><a class="g" href="tel:0904567009">Gọi 0904 567 009</a>`;
 /* he toa do met quanh mot diem goc: x ve dong, y ve bac */
 const he=(o,goc)=>{const r=goc*Math.PI/180,C=Math.cos(r),S=Math.sin(r),kx=111320*Math.cos(o[1]*Math.PI/180),ky=110574;return(x,y)=>[o[0]+(x*C+y*S)/kx,o[1]+(-x*S+y*C)/ky]};
 const an=(poly)=>{/* bo nha cu cua ban do nam trong du an */M.setFilter('nha',['!',['within',{type:'Polygon',coordinates:[[...poly,poly[0]]]}]])};

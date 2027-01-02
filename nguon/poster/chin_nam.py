@@ -32,7 +32,7 @@ h=f'''<meta charset=utf8><style>body{{margin:0}}.n{{font:800 52px Montserrat;fil
 <circle cx="{cx}" cy="{cy}" r="{ri-10}" fill="#05423d"/><circle cx="{cx}" cy="{cy}" r="{ri-10}" fill="none" stroke="#FCB248" stroke-width="2.5"/>
 <text x="600" y="882" text-anchor="middle" style="font:800 148px Montserrat" fill="url(#v)">9</text><text x="600" y="928" text-anchor="middle" style="font:700 42px Montserrat" fill="#fff">NĂM</text>
 <clipPath id="b"><rect y="950" width="1200" height="550"/></clipPath><g clip-path="url(#b)"><image href="{I}doi-ngu-dinh-son-tra.jpg" x="0" y="800" width="1200" height="736"/></g><rect y="948" width="1200" height="4" fill="#FCB248"/>
-<rect y="1424" width="1200" height="76" fill="#05423d"/><text x="60" y="1473" style="font:600 27px Montserrat" fill="#fff">Hơn 100 con người, một lá cờ</text><text x="1140" y="1473" text-anchor="end" style="font:700 27px Montserrat" fill="#FCB248">0901 654 999</text>
+<rect y="1424" width="1200" height="76" fill="#05423d"/><text x="60" y="1473" style="font:600 27px Montserrat" fill="#fff">Hơn 100 con người, một lá cờ</text><text x="1140" y="1473" text-anchor="end" style="font:700 27px Montserrat" fill="#FCB248">0904 567 009</text>
 </svg>'''
 open('g.html','w').write(h)
 with P() as q:

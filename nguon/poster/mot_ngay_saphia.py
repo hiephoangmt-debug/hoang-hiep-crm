@@ -15,7 +15,7 @@ svg{{position:absolute;inset:0}}.k{{position:absolute;width:476px;height:366px;b
 <g clip-path="url(#a)"><image href="{N}" x="-742" y="327" width="1942" height="1085"/></g><path d="{C}" fill="none" stroke="#FCB248" stroke-width="3"/></svg>
 <img src="{I}tc-trang.svg" style="position:absolute;left:64px;top:56px;height:32px">
 <div class="t"><small>Một ngày thong thả ở</small><h1>Sun Saphia</h1></div>{k}
-<div class="c"><span>Sun Saphia Residence, Đà Nẵng. Hình phối cảnh.</span><b>0901 654 999</b></div>'''
+<div class="c"><span>Sun Saphia Residence, Đà Nẵng. Hình phối cảnh.</span><b>0904 567 009</b></div>'''
 open('/tmp/w/q6/g.html','w').write(h)
 with P() as p:
     b=p.chromium.launch();g=b.new_page(viewport={'width':1200,'height':1500},device_scale_factor=2);g.goto('file:///tmp/w/q6/g.html');g.wait_for_timeout(900);g.screenshot(path='/tmp/w/q6/o.png')

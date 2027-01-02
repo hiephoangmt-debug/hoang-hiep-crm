@@ -487,7 +487,7 @@ function pick(e) {
   c.innerHTML = `<button class="x" aria-label="Đóng">×</button><h4>${esc(TYPE_VI[t] || t)} · tòa ${TW} · tầng ${esc(floor)}</h4>
     <div class="s"><b>${String(tt(u)).replace('.', ',')} m²</b> thông thủy${san(u) ? `<br>${TD ? (hasSv(u, floor) ? 'Sân vườn' : 'Ban công') : 'Ban công, sân vườn'} <b>${vn(san(u))} m²</b>` : ''}</div>
     ${layImg(u, floor) ? `<a class="lay" href="${cardImg(u, floor)}" target="_blank" rel="noopener" title="Bấm để xem lớn"><img src="${cardImg(u, floor)}" alt="Mặt bằng căn ${esc(TYPE_VI[t] || t)} FourS Tower"></a>` : ''}
-    <div class="b">${layImg(u, floor) ? '<button type="button" data-v3>Xem 3D căn hộ</button>' : ''}<a class="n" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhận giá căn này qua Zalo</a><a class="g" href="tel:0901654999">Gọi 0901 654 999</a></div>`;
+    <div class="b">${layImg(u, floor) ? '<button type="button" data-v3>Xem 3D căn hộ</button>' : ''}<a class="n" href="https://zalo.me/0904567009" target="_blank" rel="noopener">Nhận giá căn này qua Zalo</a><a class="g" href="tel:0904567009">Gọi 0904 567 009</a></div>`;
   c.querySelector('.x').onclick = () => { c.hidden = true; $('lead').style.display = 'none'; sel = null; draw(); }; c.hidden = false; c.className = ''; c.style.transform = ''; placeCard();
   const vb = c.querySelector('[data-v3]'); if (vb) vb.onclick = () => open3D(u, '');
 }
